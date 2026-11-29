@@ -6,8 +6,8 @@ const base = process.env.PROJECT_TEST_ORIGIN || 'http://127.0.0.1:9401';
 const destinations = [
     ['newborn-forest', 'squareForest', 0, 0], ['centipede-cave', 'centipedeCave', 200, 0],
     ['lost-desert', 'lostDesert', 600, 0], ['stone-tomb', 'lostDesert', 600, 0],
-    ['woma', 'womaForestTemple', 1400, 0], ['zuma', 'womaTemple', 2500, 2],
-    ['demon-dragon', 'demonDragonWasteland', 4000, 4], ['fire-dragon', null, 0, 0]
+    ['woma', 'womaForestTemple', 1400, 10], ['zuma', 'womaTemple', 2500, 20],
+    ['demon-dragon', 'demonDragonWasteland', 4000, 40], ['fire-dragon', null, 0, 0]
 ];
 
 function ready(page, id) {
@@ -54,9 +54,9 @@ async function check(page, [id, target, gold, yuanbao]) {
         assert.deepEqual(await wallet(page), funds);
         await page.evaluate(id => {const map = __project.game.worldMap; map.open(); map.select(id);}, id);
     }
-    if (id === 'zuma') {
+    if (yuanbao > 0) {
         for (const [currency, warning] of [['gold', '金币不足'], ['yuanbao', '钻石不足']]) {
-            const short = {...funds, [currency]:funds[currency] - 1};
+            const short = {...funds, [currency]:(currency === 'gold' ? gold : yuanbao) - 1};
             await setWallet(page, short);
             await clickButton(page, 'WorldMapTravelConfirm');
             await page.waitForFunction(text => __project.game.messages.current?.text === text, warning);
@@ -65,9 +65,23 @@ async function check(page, [id, target, gold, yuanbao]) {
         }
         await setWallet(page, funds);
     }
-    if (process.env.PROJECT_TEST_OUTPUT && id === 'demon-dragon') {
-        await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
-        await page.screenshot({path:path.join(process.env.PROJECT_TEST_OUTPUT, 'magic-dragon-fare-390.png')});
+    if (id === 'demon-dragon') {
+        if (process.env.PROJECT_TEST_OUTPUT) {
+            await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+            await page.screenshot({path:path.join(process.env.PROJECT_TEST_OUTPUT, 'magic-dragon-fare-390.png')});
+        }
+        await page.evaluate(async () => {
+            const {director} = await window.System.import('cc');
+            director.loadScene = (name, callback) => {
+                callback(new Error('Simulated destination load failure'));
+                return false;
+            };
+        });
+        await clickButton(page, 'WorldMapTravelConfirm');
+        await page.getByRole('button', {name:'重新加载'}).click();
+        await ready(page, 'mengzhong');
+        assert.deepEqual(await wallet(page), funds);
+        await page.evaluate(id => {const map = __project.game.worldMap; map.open(); map.select(id);}, id);
     }
     await clickButton(page, 'WorldMapTravelConfirm');
     if (target) {
@@ -102,7 +116,7 @@ async function check(page, [id, target, gold, yuanbao]) {
             ['centipedeCave','steelFangSpiderNew'], ['centipedeCave','blackJawSpider'],
             ['womaForestTemple','womaGuard'], ['womaTemple','zumaStatue'], ['womaTemple','zumaGuardian']
         ].map(([map, kind]) => __project.game.economy.rewardPlan(map, kind).reward.experience));
-        assert.deepEqual(rewards, [19, 28, 120, 250, 350]);
+        assert.deepEqual(rewards, [19, 28, 150, 425, 595]);
         for (const entry of destinations) await check(page, entry);
         assert.deepEqual(errors, []);
     } finally { await browser.close(); }
