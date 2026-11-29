@@ -213,19 +213,17 @@ export class CombatMinimap {
         if (!path.length) return;
         const end = path[path.length - 1], ex = end.x * s, ey = end.y * s;
         // Space dots from the fixed destination so they disappear under the moving arrow.
-        let ax = ex, ay = ey, offset = 6;
+        const spacing = 4.5, radius = 1.45;
+        let ax = ex, ay = ey, offset = spacing;
         g.fillColor = new Color(255, 207, 94);
+        g.circle(ex, ey, radius);
         for (let i = path.length - 2; i >= -1; i--) {
             const b = i < 0 ? hero : path[i], bx = b.x * s, by = b.y * s;
             const dx = bx - ax, dy = by - ay, length = Math.hypot(dx, dy);
-            for (; offset < length; offset += 4.5) g.circle(ax + dx * offset / length, ay + dy * offset / length, 1.45);
+            for (; offset < length; offset += spacing) g.circle(ax + dx * offset / length, ay + dy * offset / length, radius);
             offset -= length; ax = bx; ay = by;
         }
         g.fill();
-        g.strokeColor = new Color(74, 47, 15); g.lineWidth = 3.2;
-        g.circle(ex, ey, 4.2); g.stroke();
-        g.strokeColor = new Color(255, 198, 72); g.lineWidth = 1.8;
-        g.circle(ex, ey, 4.2); g.stroke();
     }
 
     private createTimer(): RespawnTimer {
