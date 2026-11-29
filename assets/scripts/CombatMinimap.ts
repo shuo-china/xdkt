@@ -17,7 +17,7 @@ const TIMER_OFFSETS: Point[] = [
 type PinPool = { root: Node; frame: SpriteFrame; nodes: Node[]; used: number };
 type RespawnTimer = { node: Node; label: Label; seconds: number };
 
-/** North-up terrain, living units and the spawn sites of defeated bosses. */
+/** North-up terrain, living units and the defeat positions of bosses. */
 export class CombatMinimap {
     readonly root: Node;
     private expanded = false;
@@ -140,7 +140,7 @@ export class CombatMinimap {
             const boss = MONSTER_TEMPLATES[unit.kind]?.category === 'boss';
             const dead = unit.hp <= 0;
             if (dead && !boss) continue;
-            const point = dead ? unit.origin : unit;
+            const point = dead ? unit.deathPosition ?? unit.origin : unit;
             const x = (point.x - cx) * s, y = (point.y - cy) * s;
             const edge = this.expanded ? 0 : boss ? .06 : .028;
             if (Math.abs(x) > this.innerWidth * (.5 - edge) || Math.abs(y) > this.innerHeight * (.5 - edge)) continue;

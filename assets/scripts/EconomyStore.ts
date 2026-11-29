@@ -12,6 +12,7 @@ import { canWearEquipment, requireEquipmentLevel } from './Equipment';
 import type { Slot } from './Equipment';
 import { EquipmentMarket } from './EquipmentMarket';
 import { PlayerSaveError, PlayerSaveStorage } from './PlayerSaveStorage';
+import type { Point } from './Battle';
 export { shopEquipmentEligible, compareShopEquipment } from './EquipmentMarket';
 
 export const ECONOMY_KEY='project.economy.v1';
@@ -36,6 +37,9 @@ export interface EquipmentInstance {
     /** An empty array is a completed zero-line roll. Older weapon instances have no field. */
     weaponAffixes?:WeaponAffix[];
 }
+interface SpawnReceipt {
+    generation:number;availableAt:number;respawnMs?:number;deathPosition?:Readonly<Point>;
+}
 export interface EconomySave extends Money {
     activePlayMs?:number;receivedDragon?:true;
     legacyLevel80?:true;legacyWeapon10?:true;
@@ -43,7 +47,7 @@ export interface EconomySave extends Money {
     redeemedGiftCodes?:string[];
     version:1;skillRulesVersion?:2;ownerEquipmentReset20261116?:true;revision:number;nextId:number;rng:number;enhancementRng?:number;dropBonusRng?:number;vip:number;stone:number;
     skills:Record<SkillId,number>;instances:EquipmentInstance[];equipped:Partial<Record<Slot,string>>;
-    spawns:Record<string,{generation:number;availableAt:number;respawnMs?:number}>;
+    spawns:Record<string,SpawnReceipt>;
     /** Ignored legacy daily-limit fields remain readable in existing saves. */
     bossDay?:string;bossCount?:number;experienceMilli:number;lastClock:number;
     /** Device time sampled at lastClock when restoring a character on a slower clock. */
@@ -254,7 +258,8 @@ export class EconomyStore {
             if(!SLOTS.includes(slot as Slot)||!base||base.kind!==slot.replace(/Left|Right/,'')||worn.has(id))throw new Error('Invalid equipped slots');worn.add(id);
         }
         for(const row of Object.values(s.spawns))if(!integer(row.generation)||!integer(row.availableAt)
-            ||(row.respawnMs!==undefined&&(!integer(row.respawnMs)||row.respawnMs===0)))throw new Error('Invalid respawn');
+            ||(row.respawnMs!==undefined&&(!integer(row.respawnMs)||row.respawnMs===0))
+            ||(row.deathPosition!==undefined&&(!Number.isFinite(row.deathPosition?.x)||!Number.isFinite(row.deathPosition?.y))))throw new Error('Invalid respawn');
     }
     private transaction<T>(mutate:(s:EconomySave)=>T,notify=true):T{
         if(this.storage.getItem(this.key)!==this.raw)throw new Error('存档已在另一窗口更新，请刷新后继续');
@@ -451,9 +456,10 @@ export class EconomyStore {
         this.rollbackClock=null;
         return wall;
     }
-    spawnState(key:string){
+    spawnState(key:string):Pick<SpawnReceipt,'generation'|'availableAt'|'deathPosition'>{
         const row=this.state.spawns[key];
-        return {generation:row?.generation??0,availableAt:row?.availableAt??0};
+        const state={generation:row?.generation??0,availableAt:row?.availableAt??0};
+        return row?.deathPosition?{...state,deathPosition:{...row.deathPosition}}:state;
     }
     rewardPlan(mapId:string,kind:string,spawnKey?:string){
         const legacy=LEGACY_MONSTER_ECONOMY;
@@ -472,7 +478,7 @@ export class EconomyStore {
         const seedSalt=key==='weaponAffixRng'?0xc2b2ae35:key==='dropBonusRng'?0x85ebca6b:0x9e3779b9;
         let x=s[key]??((s.rng^seedSalt)>>>0);x=x||1;x^=x<<13;x^=x>>>17;x^=x<<5;s[key]=x>>>0||1;return s[key]/4294967296;
     }
-    claimKill(key:string,generation:number,mapId:string,kind:string,equipmentBonusBps=0):RewardReceipt|null{
+    claimKill(key:string,generation:number,mapId:string,kind:string,equipmentBonusBps=0,deathPosition?:Readonly<Point>):RewardReceipt|null{
         const plan=this.rewardPlan(mapId,kind,key),now=this.now(),old=this.spawnState(key);
         if(!plan||old.generation!==generation||old.availableAt>now)return null;
         return this.transaction(s=>{
@@ -526,8 +532,12 @@ export class EconomyStore {
             const before=Math.floor(s.experienceMilli/1000),base=reward?.experience??LEGACY_MONSTER_ECONOMY.baseExperience[boss?'boss':'normal'];
             s.experienceMilli+=base*(10000+this.membershipBonus.experienceBonusBps)/10;
             s.gold+=gold;s.yuanbao+=yuanbao;s.lastClock=now;
-            s.spawns[key]={generation:generation+1,availableAt:now+respawnMs};
-            if(isBoss)s.spawns[key].respawnMs=respawnMs;
+            const spawn:SpawnReceipt={generation:generation+1,availableAt:now+respawnMs};
+            if(isBoss){
+                spawn.respawnMs=respawnMs;
+                if(deathPosition)spawn.deathPosition={x:deathPosition.x,y:deathPosition.y};
+            }
+            s.spawns[key]=spawn;
             return {gold,yuanbao,items,experience:Math.floor(s.experienceMilli/1000)-before,boss:isBoss,respawnMs,eventId:key+':'+generation};
         });
     }

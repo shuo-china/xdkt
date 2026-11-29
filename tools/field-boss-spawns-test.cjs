@@ -71,9 +71,9 @@ for (const field of fields) {
     let raw = null, now = 1700000000000;
     const storage = {getItem:()=>raw, setItem:(_key,value)=>{raw=value;}};
     let store, battle;
-    function reload() {
+    function reload(spawnSeed=map.monsterSpawnSeed) {
         store = new EconomyStore(config,items,stones,storage,{},ECONOMY_KEY,()=>now);
-        battle = new Battle(data,map);
+        battle = new Battle(data,{...map,monsterSpawnSeed:spawnSeed});
         battle.attachEconomy(store,map);
         const liveBosses=battle.units.filter(u=>MONSTER_TEMPLATES[u.kind]?.category==='boss');
         assert.deepEqual(liveBosses.map(u=>u.economyKey).sort(),bossRows.map(r=>r.spawnId).sort(),field.id+' approved bosses');
@@ -103,7 +103,9 @@ for (const field of fields) {
         if(delay!==oldDelay)assert.equal(store.snapshot.spawns[pending].respawnMs,delay);
         assert.equal(battle.nextBossRespawnMs,due-now);
         assert.equal(byKey(pending).hp,0);
+        assert.deepEqual(byKey(pending).deathPosition,map[encounter.kind+'Spawns'].find(p=>p.spawnId===pending));
         assert.equal(byKey(expired).hp,byKey(expired).maxHp);
+        assert.equal(byKey(expired).deathPosition,undefined);
         assert.equal(byKey(expired).economyGeneration,6);
         for (const row of bossRows.filter(row=>!savedKeys.includes(row.spawnId))){
             assert.equal(byKey(row.spawnId).hp,byKey(row.spawnId).maxHp);
@@ -165,22 +167,34 @@ for (const field of fields) {
             assert.equal(plan.respawnMs,delay);
         }
     }
+    const deathPositions=new Map();
     function kill(key) {
         const unit=byKey(key);
         assert(unit.hp>0,key);
+        const generation=unit.economyGeneration;
+        const deathPosition=[{x:unit.x+.25,y:unit.y-.25},{x:unit.x-.25,y:unit.y+.25}]
+            .find(p=>ground.contains(p,unit.radius));
+        assert(deathPosition,key+' has room to move before the kill');
+        Object.assign(unit,deathPosition);
         battle.events=[];
         battle.applyHit({...battle.hero,attrs:{...battle.hero.attrs,3:1000000}},unit,{dmg:10000});
         const receipt=battle.events.find(event=>event.type==='death'&&event.unit===unit.id)?.reward;
         assert(receipt?.boss,key+' real boss reward');
         assert.equal(receipt.respawnMs,delay);
-        assert.equal(receipt.eventId,key+':0');
-        assert.equal(store.claimKill(key,0,field.id,unit.kind),null,key+' duplicate');
+        assert.equal(receipt.eventId,key+':'+generation);
+        assert.deepEqual(unit.deathPosition,deathPosition);
+        assert(distance(deathPosition,unit.origin)>0);
+        assert.equal(store.claimKill(key,generation,field.id,unit.kind,0,unit.origin),null,key+' duplicate');
+        deathPositions.set(key,deathPosition);
         return receipt;
     }
     const initialWallet=store.wallet, initialItems=store.ownedItems.length, firstReceipt=kill(first);
     const firstDue=now+firstReceipt.respawnMs;
-    reload();
+    reload(map.monsterSpawnSeed+1);
     assert.equal(byKey(first).hp,0);
+    assert.deepEqual(byKey(first).deathPosition,deathPositions.get(first));
+    battle.restart(map.heroSpawn,map.monsterSpawnSeed+2);
+    assert.deepEqual(byKey(first).deathPosition,deathPositions.get(first));
     assert(byKey(second).hp>0);
     assert.equal(battle.respawnRemainingMs(byKey(first)),delay);
     assert.equal(battle.respawnRemainingMs(byKey(second)),0);
@@ -191,22 +205,32 @@ for (const field of fields) {
     assert.equal(store.wallet.gold,initialWallet.gold+firstReceipt.gold+secondReceipt.gold);
     assert.equal(store.wallet.yuanbao,initialWallet.yuanbao+firstReceipt.yuanbao+secondReceipt.yuanbao);
     assert.equal(store.ownedItems.length,initialItems+firstReceipt.items.length+secondReceipt.items.length);
-    assert.deepEqual(store.spawnState(first),{generation:1,availableAt:firstDue});
+    assert.deepEqual(store.spawnState(first),{generation:1,availableAt:firstDue,deathPosition:deathPositions.get(first)});
     assert.equal(store.snapshot.spawns[first].respawnMs,delay);
-    assert.deepEqual(store.spawnState(second),{generation:1,availableAt:secondDue});
+    assert.deepEqual(store.spawnState(second),{generation:1,availableAt:secondDue,deathPosition:deathPositions.get(second)});
     assert.equal(store.snapshot.spawns[second].respawnMs,delay);
+    assert.deepEqual([byKey(first).deathPosition,byKey(second).deathPosition],[deathPositions.get(first),deathPositions.get(second)]);
     const camp=byKey(first).origin;
     battle.hero.x=camp.x;battle.hero.y=camp.y;
     now=firstDue-1;battle.step();assert.equal(byKey(first).hp,0);assert.equal(byKey(second).hp,0);
     assert.equal(battle.respawnRemainingMs(byKey(first)),1);
     assert.equal(battle.respawnRemainingMs(byKey(second)),secondDue-now);
     now=firstDue;battle.step();assert(byKey(first).hp>0);assert.equal(byKey(second).hp,0);
+    assert.equal(byKey(first).deathPosition,undefined);
     assert(distance(byKey(first),battle.hero)>=byKey(first).radius+battle.hero.radius);
     assert(distance(byKey(first),camp)>4);
     assert(ground.contains(byKey(first),byKey(first).radius));
     assert.equal(battle.respawnRemainingMs(byKey(first)),0);
     assert.equal(battle.nextBossRespawnMs,secondDue-firstDue);
     now=secondDue;battle.step();assert(byKey(first).hp>0);assert(byKey(second).hp>0);
+    if(field.id==='squareForest'){
+        const previousPosition=deathPositions.get(first);
+        kill(first);
+        assert.notDeepEqual(deathPositions.get(first),previousPosition);
+        reload(map.monsterSpawnSeed+3);
+        assert.deepEqual(store.spawnState(first),{generation:2,availableAt:now+delay,deathPosition:deathPositions.get(first)});
+        assert.deepEqual(byKey(first).deathPosition,deathPositions.get(first));
+    }
     const otherKeys=bossRows.map(row=>row.spawnId).filter(key=>key!==first&&key!==second);
     if(otherKeys.length){
         for(const key of otherKeys)kill(key);
@@ -214,10 +238,10 @@ for (const field of fields) {
         assert(byKey(first).hp>0&&byKey(second).hp>0);
         for(const key of otherKeys){
             assert.equal(byKey(key).hp,0);
-            assert.deepEqual(store.spawnState(key),{generation:1,availableAt:now+delay});
+            assert.deepEqual(store.spawnState(key),{generation:1,availableAt:now+delay,deathPosition:deathPositions.get(key)});
         }
         now+=delay;battle.step();
         for(const key of otherKeys)assert.equal(byKey(key).hp,byKey(key).maxHp);
     }
 }
-console.log('PASS six active map populations, reachable bosses, preserved save identities, regional deadlines, staggered respawns and empty closed fire canyon');
+console.log('PASS six active map populations, reachable bosses, preserved save identities, persisted defeat positions, staggered respawns and empty closed fire canyon');

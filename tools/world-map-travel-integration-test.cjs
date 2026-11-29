@@ -4,10 +4,10 @@ const path = require('node:path');
 
 const base = process.env.PROJECT_TEST_ORIGIN || 'http://127.0.0.1:9401';
 const destinations = [
-    ['newborn-forest', 'squareForest', 0, 0], ['centipede-cave', 'centipedeCave', 200, 0],
-    ['lost-desert', 'lostDesert', 600, 0], ['stone-tomb', 'lostDesert', 600, 0],
-    ['woma', 'womaForestTemple', 1400, 10], ['zuma', 'womaTemple', 2500, 20],
-    ['demon-dragon', 'demonDragonWasteland', 4000, 40], ['fire-dragon', null, 0, 0]
+    ['newborn-forest', 'squareForest', 0, 0], ['centipede-cave', 'centipedeCave', 500, 0],
+    ['lost-desert', 'lostDesert', 1500, 0], ['stone-tomb', 'lostDesert', 1500, 0],
+    ['woma', 'womaForestTemple', 3000, 10], ['zuma', 'womaTemple', 6000, 20],
+    ['demon-dragon', 'demonDragonWasteland', 12000, 40], ['fire-dragon', null, 0, 0]
 ];
 
 function ready(page, id) {
@@ -54,9 +54,10 @@ async function check(page, [id, target, gold, yuanbao]) {
         assert.deepEqual(await wallet(page), funds);
         await page.evaluate(id => {const map = __project.game.worldMap; map.open(); map.select(id);}, id);
     }
-    if (yuanbao > 0) {
-        for (const [currency, warning] of [['gold', '金币不足'], ['yuanbao', '钻石不足']]) {
-            const short = {...funds, [currency]:(currency === 'gold' ? gold : yuanbao) - 1};
+    if (gold > 0 || yuanbao > 0) {
+        for (const [currency, cost, warning] of [['gold', gold, '金币不足'], ['yuanbao', yuanbao, '钻石不足']]) {
+            if (cost === 0) continue;
+            const short = {...funds, [currency]:cost - 1};
             await setWallet(page, short);
             await clickButton(page, 'WorldMapTravelConfirm');
             await page.waitForFunction(text => __project.game.messages.current?.text === text, warning);

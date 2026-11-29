@@ -20,15 +20,10 @@ function art(name:string,parent:Node,frame:SpriteFrame|null,x:number,y:number,w:
     node.getComponent(UITransform).setContentSize(w,h);
     return node;
 }
-function paperRow(parent:Node,w:number,h:number,highlight=false){
+function paperRow(parent:Node,w:number,h:number){
     const g=parent.addComponent(Graphics);
-    if(highlight){
-        g.fillColor=new Color(255,219,137);g.strokeColor=new Color(217,164,88);g.lineWidth=2;
-        g.roundRect(-w/2,-h/2,w,h,18);g.fill();g.stroke();
-    }else{
-        g.strokeColor=new Color(203,160,112,135);g.lineWidth=2;
-        g.moveTo(-w/2,-h/2);g.lineTo(w/2,-h/2);g.stroke();
-    }
+    g.strokeColor=new Color(203,160,112,135);g.lineWidth=2;
+    g.moveTo(-w/2,-h/2);g.lineTo(w/2,-h/2);g.stroke();
 }
 function leftText(name:string,parent:Node,text:string,x:number,y:number,size:number,w:number){
     const label=uiText(name,parent,text,x,y,size,w);
@@ -120,7 +115,7 @@ export class SoundSettingsPopup {
         }
         if(cloudArt){
             const entry=hitArea('CloudSaveEntry',surface,0,rowY(1+Number(!!redeem)),802,210);
-            paperRow(entry,802,210,true);art('SaveIcon',entry,cloudArt.upload,-292,0,150,150);
+            art('SaveIcon',entry,cloudArt.upload,-292,0,150,150);
             leftText('SaveEntryTitle',entry,'存档管理',-146,0,53,450);
             uiText('SaveChevron',entry,'›',334,0,66,70,ink);tap(entry,()=>this.showCloud(true));
             this.cloudPage=uiNode('CloudSaveControls',this.template.root);this.cloudPage.active=false;

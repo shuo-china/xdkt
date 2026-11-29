@@ -39,7 +39,7 @@ export interface Unit extends Point {
     defenseRange?:AttributeRange; attackRange?:AttributeRange; castSpeedBps?:number;
     castIntervalMs?:number; lastAttackAt?:number; castAttack?:number; castCritical?:CriticalStats; nextAttackAt?:number; moveReadyAt?:number;
     experienceReward?:number; experienceGranted?:boolean;
-    economyKey?:string;economyGeneration?:number;
+    economyKey?:string;economyGeneration?:number;deathPosition?:Readonly<Point>;
 }
 export interface BattleEvent {reward?:RewardReceipt}
 export type PreparedSwordAbility = 'kaitian'|'zhuri';
@@ -135,7 +135,16 @@ export class Battle {
         const key=this.spawnKey(u.kind,u.origin);if(!this.economicSpawns.has(key))return;
         const state=this.economy.spawnState(key);u.economyKey=key;u.economyGeneration=state.generation;
         const remaining=state.availableAt-this.economy.now();
-        if(remaining>0){u.hp=0;u.state='die';u.castPhase='none';this.respawns.set(u.id,this.time);}
+        if(remaining>0){
+            u.hp=0;u.state='die';u.castPhase='none';this.respawns.set(u.id,this.time);
+            if(MONSTER_TEMPLATES[u.kind]?.category==='boss'){
+                // Old saves have only the timer. Use the configured camp so the pin stays stable.
+                const spawnId=u.origin.spawnId;
+                u.deathPosition=state.deathPosition??(spawnId
+                    ?this.map[u.kind+'Spawns']?.find((point:Point)=>point.spawnId===spawnId)
+                    :u.origin);
+            }
+        }
     }
     attackRange=[30,30]; enabled={kaitian:true,zhuri:true,liehuo:true}; cooldowns={kaitian:0,zhuri:0,liehuo:0};
     private respawns=new Map<number,number>();
@@ -861,12 +870,14 @@ export class Battle {
         }
         target.hp=Math.max(0,target.hp-hit.amount);this.emit('hit',source.id,{target:target.id,...hit,...(ability?{ability}:{})});
         if(!target.hp){
+            const deathPosition=MONSTER_TEMPLATES[target.kind]?.category==='boss'?{x:target.x,y:target.y}:undefined;
             let reward:RewardReceipt|null=null;
             if(this.economy&&source.kind==='hero'&&target.economyKey){
                 try{reward=this.economy.claimKill(target.economyKey,target.economyGeneration,this.map.id,target.kind,
-                    Math.max(0,this.attributes.dropRateBonusBps-this.economy.membershipBonus.equipmentDropBonusBps));this.refreshEconomy();}
+                    Math.max(0,this.attributes.dropRateBonusBps-this.economy.membershipBonus.equipmentDropBonusBps),deathPosition);this.refreshEconomy();}
                 catch(error){target.hp=1;this.economyError=String(error);return;}
             }
+            if(deathPosition)target.deathPosition=deathPosition;
             target.state='die';target.castPhase='none';target.target=-1;this.emit('death',target.id,{...(reward?{reward}:{})});
             if(target.kind!=='hero'){
                 this.kills++;this.respawns.set(target.id,target.economyKey?this.time:this.time+5000);
