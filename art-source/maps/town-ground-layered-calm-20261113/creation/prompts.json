@@ -1,0 +1,50 @@
+{
+  "route": "builtin-imagegen only",
+  "jobs": [
+    {
+      "key": "grass-base",
+      "transparent": false,
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\topheroes-ground-study.png",
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\approved-house-style.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create ORIGINAL polished hand-painted 2D game GROUND artwork, compatible with the supplied warm red-roof fantasy town house. The native reference sheet is DESIGN STUDY ONLY: observe layered grass values, quiet dirt and restrained ground tufts, never reproduce its pixels, labels, diamond tiles or dark desaturated palette. Soft broad stylized shapes, clean readable HD paint, low visual noise, no photographic grain or pixel grid. Upper-left diffuse light. No text, grid lines, labels, watermark, UI, border, tree, building, furniture, lamp, path network or characters. One square OPAQUE grass material swatch filling the canvas edge to edge. Healthy warm olive-meadow green, average close to RGB(132,155,65), flat ground seen from directly above. Broad very gentle irregular color drift and tiny soft brush variation, consistent lighting without central spotlight or vignette. Calm wide-open meadow, not a carpet of detailed individual blades. Visible surface should stay smooth and quiet at game scale. No grass clumps, clover, stones, flowers, soil, directional shadow, horizon or circular island. No repeating cross-hatch, checker or diagonal stripe. Material only, not a map."
+    },
+    {
+      "key": "meadow-tone",
+      "transparent": false,
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\topheroes-ground-study.png",
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\approved-house-style.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create ORIGINAL polished hand-painted 2D game GROUND artwork, compatible with the supplied warm red-roof fantasy town house. The native reference sheet is DESIGN STUDY ONLY: observe layered grass values, quiet dirt and restrained ground tufts, never reproduce its pixels, labels, diamond tiles or dark desaturated palette. Soft broad stylized shapes, clean readable HD paint, low visual noise, no photographic grain or pixel grid. Upper-left diffuse light. No text, grid lines, labels, watermark, UI, border, tree, building, furniture, lamp, path network or characters. One square OPAQUE slightly cooler meadow grass material swatch, edge-to-edge, average close to RGB(110,143,64). Very subtle broad moss-green and leaf-green variation, matte and calm, not dark forest. Flat directly overhead surface, soft diffuse light, no vignette, linear strokes, repeated geometric pattern or hard patches. No identifiable clumps, stones, dirt, leaves, flowers, horizon, shadows or objects. This is a secondary low-contrast material that will blend softly into the main olive lawn, not a distinct floor tile or a scene."
+    },
+    {
+      "key": "grass-tuft",
+      "transparent": true,
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\topheroes-ground-study.png",
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\approved-house-style.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create ORIGINAL polished hand-painted 2D game GROUND artwork, compatible with the supplied warm red-roof fantasy town house. The native reference sheet is DESIGN STUDY ONLY: observe layered grass values, quiet dirt and restrained ground tufts, never reproduce its pixels, labels, diamond tiles or dark desaturated palette. Soft broad stylized shapes, clean readable HD paint, low visual noise, no photographic grain or pixel grid. Upper-left diffuse light. No text, grid lines, labels, watermark, UI, border, tree, building, furniture, lamp, path network or characters. ONE small low ground-dressing cluster: 5 to 7 short soft meadow grass tufts arranged in an irregular loose horizontal group with little transparent gaps, a few broad tiny rounded leaves mixed between the blades. Fresh medium olive-green with restrained brighter tips, not neon. Orthographic isometric view, flattened oval footprint, about 2.3 times as wide as high; plants only a few centimeters tall, not a shrub, fern, bush or tall reeds. No soil patch, opaque green ground disk, flowers, pebbles, roots, object shadow or separate scenery. Entire cluster on actual transparent alpha with generous clear margins, crisp soft painted edges."
+    },
+    {
+      "key": "clover-patch",
+      "transparent": true,
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\topheroes-ground-study.png",
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\approved-house-style.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create ORIGINAL polished hand-painted 2D game GROUND artwork, compatible with the supplied warm red-roof fantasy town house. The native reference sheet is DESIGN STUDY ONLY: observe layered grass values, quiet dirt and restrained ground tufts, never reproduce its pixels, labels, diamond tiles or dark desaturated palette. Soft broad stylized shapes, clean readable HD paint, low visual noise, no photographic grain or pixel grid. Upper-left diffuse light. No text, grid lines, labels, watermark, UI, border, tree, building, furniture, lamp, path network or characters. ONE sparse flat ground cluster of 5 or 6 small clover leaf rosettes and 3 very short grass shoots, gently irregular arrangement, leafy muted medium green with a few yellow-green highlights. Low flattened oval isometric footprint, around 2.2 times wider than tall. Very small simple leaves, minimal height; the soil must show through the transparent spaces between plants. No blossoms, mushrooms, tree, tall plants, bush, opaque green ground island, rim, dirt mound, stones or glow. Native transparent alpha outside the individual plants and between them; generous clear margins, compact single patch."
+    },
+    {
+      "key": "worn-earth",
+      "transparent": true,
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\topheroes-ground-study.png",
+        "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\references\\approved-house-style.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create ORIGINAL polished hand-painted 2D game GROUND artwork, compatible with the supplied warm red-roof fantasy town house. The native reference sheet is DESIGN STUDY ONLY: observe layered grass values, quiet dirt and restrained ground tufts, never reproduce its pixels, labels, diamond tiles or dark desaturated palette. Soft broad stylized shapes, clean readable HD paint, low visual noise, no photographic grain or pixel grid. Upper-left diffuse light. No text, grid lines, labels, watermark, UI, border, tree, building, furniture, lamp, path network or characters. ONE very flat subtle worn-earth ground decal: an irregular shallow scuffed patch of warm muted ochre-tan dusty earth, with an extremely soft feathered organic perimeter and tiny transparent gaps. A few pinhead-sized beige grit flecks, maximum three, no raised stones. Isometric flattened oval about 2.5 times as wide as high. Colour close to RGB(164,132,79), low contrast and matte. No crater, hole, mound, border, bricks, footprints, wheel marks, grass, weeds, object shadow or glowing halo. No solid opaque rectangle. True transparent alpha smoothly fading around the patch, generous clear margin. Small ground wear, not a path, road, platform or large bare field."
+    }
+  ]
+}

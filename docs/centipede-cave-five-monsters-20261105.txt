@@ -1,0 +1,16 @@
+Project 蜈蚣洞五种怪物接入 — 2026-11-05
+
+用户确认：黑色恶蛆、巨型蠕虫、蜈蚣、邪恶钳虫、蝎蛇放进蜈蚣洞，各一种。
+原五个出生点和人物出生、地图场景、碰撞、导航、1740摆件、264地图PNG均保持。
+巨型蠕虫与邪恶钳虫已有资源保持；黑色恶蛆使用 outputs/black-maggot-20261103/native-spine 原成品；蜈蚣从 outputs/centipede-20261103 原函数按原网格精度采样172姿态导出Spine3.8，9部件RGBA逐像素保持，101关节标记骨骼，未重画。两者原为独立预览包，不误称原本已在Demo运行中。蝎蛇直接复制Demo当前 upright-body-v4 的 Pixels二进制/atlas/PNG原字节，不恢复密集腹节版本。
+新增黑色恶蛆/蜈蚣/蝎蛇目录项和独立ID610074/610073/610130，沿用洞内HP150、攻击8、速度1.55、400ms命中及原掉落/5秒重生。蝎蛇原run移动、攻击1.5倍播放保留；无独立hurt素材，沿用受击闪色，其余四种hurt已接。未重配掉率、经验、背包或货币规则。
+自身运行7改（3TS、3目录JSON、1地图JSON）、21新增（每种3资源/meta及目录meta），0删除。Demo同期DemoGame.ts及ReturnToTown.ts/meta变化单列，不由本任务写入。
+
+验证：typecheck、完整npm test、Creator exit36、finish-build、3065全局资源通过；9编译资源、4JsonAsset、3完整TS源映射与运行源一致。黑色恶蛆160帧最大顶点误差0.00001685px；蜈蚣172帧0.00003223px。9蜈蚣部件RGBA在新atlas原像素一致。
+逻辑检查：五种各一、原坐标/场景不变、400ms攻击正伤害、死亡后5000ms重生、混合/单怪阵容复制不写源图、迷失沙漠/火龙峡谷仍空图。
+IAB主9400：正式资源加载五种名称、比例与动画；运行战斗处理器逐一300ms死亡/5300ms重生/5600ms再死亡与两次掉落，受击恢复、蝎蛇攻击速率通过，project存储保持。原生点击调试确认五种目录及默认各一阵容文字。390×844与320×568实际CSS重载通过，最终QA控制台error/warn0。原生Spine与IAB验证不等于实体手机/独立ChromeEdge全套测试，本轮未测后者。临时QA人物位置与强化攻击仅在测试页内，最终关闭清除，正式入口不带test。
+
+证据：reports/centipede-cave-five-monsters-20261105/ 下import/compiled/native/logic/browser-runtime/scope-validation及五种iab-*-390.png。
+权威：art-source/monsters/cave-five-active.json；地图active保留原地图revision/source，追加rosterRevision/rosterSource。tools/cave-five-monsters-verify.py verify/compiled/scope；旧centipede-cave.py对应检查跟随新验证，旧安装仍拒绝覆盖新阵容。安装脚本一次性防重复；导出脚本可重复核验。
+
+最终正式页面：centipedeCave/mixed，五种各1，原井中月与战神盔甲保持，651×622CSS DPR3，error/warn0；QA页关闭、视口重置。证据iab-final-state.json / iab-final.png。

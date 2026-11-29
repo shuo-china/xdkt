@@ -1,0 +1,10 @@
+Project 魔血石升级弹窗文字删减
+
+按用户截图移除“当前属性”“生命恢复：待配置”（包括已配置时的对应整行）和“强化后属性”，同时清除两处标题饰线及当前属性底牌。
+保留当前石图标、名称、等级，以及下面生命恢复（点/秒）、左右数值对比、强化概率、元宝、强化按钮。布局坐标、强化未开放逻辑及游戏数据不改。
+内置imagegen一次编辑透明底图，原图保留，新文件skin-clean-labels-20261105.png；无单独计费API。完整提示词和原生成PNG在同名art-source目录。
+Creator36/finish-build、typecheck、编译新PNG与源字节及BloodstoneUpgradePanel源映射一致通过。未重跑完整npm和跨浏览器套件。全局资源验证遇同期equipment-detail-faithful/information.png登记缺失，初次浏览器载入遇同期skill-list-expanded配置尚未落盘，见验证记录。
+
+最终IAB复验暂被共享技能资源缺失阻塞，已保存shared-preview-blocked.jpg并Esc返回游戏；未宣称新版实机通过。详reports同名validation.json/design-qa.md。
+
+最终补验：共享技能manifest补齐后已重新构建。新PNG和Panel编译一致复核通过；IAB主9400实际弹窗视觉确认三行与饰线已移除，保留其他内容，截图reports/bloodstone-upgrade-clean-labels-20261105/iab-final-clean.jpg。此前浏览器资源阻塞已解除。同期详情页目前无升级入口按钮，通过既有showBloodstoneUpgrade方法打开正式弹窗进行视觉检查；未改同期入口，不称完整原生链路通过。全局资源登记阻塞仍在，完整npm未重跑。

@@ -1,0 +1,36 @@
+{
+  "revision": "forward-stride-v3-20261105",
+  "status": "independent-preview",
+  "installedInGame": false,
+  "M": "Lets-Go-Legends-Original monster 1039",
+  "gripShiftPixels": 52.8,
+  "walkDurationSeconds": 1.08,
+  "walkSupportFraction": 0.56,
+  "walkFootLift": 8,
+  "walkStrideHalfAmplitude": 16,
+  "partCount": 8,
+  "bones": 16,
+  "meshes": 9,
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "hurt",
+    "die"
+  ],
+  "walkScreenFacingVector": [
+    1,
+    -0.35
+  ],
+  "walkFootLaneCenters": {
+    "near": [
+      -38,
+      26
+    ],
+    "far": [
+      30,
+      47
+    ]
+  },
+  "previousRevision": "lower-grip-grounded-walk-v2-20261105"
+}

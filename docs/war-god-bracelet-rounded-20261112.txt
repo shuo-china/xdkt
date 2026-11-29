@@ -1,0 +1,23 @@
+战神手镯圆润版：war-god-bracelet-rounded-20261112
+
+用户在已安装的手绘版上反馈“这个图案的棱角有点多，改一下”。本次使用内置image_gen编辑1次，将红金纹饰底部尖角倒圆，减少筒身、圆环和纹饰的大量硬三角切面，改为连贯的手绘明暗。保留浅斜轴线、左开口视角、规整同心圆环、绿色筒身与红金图案，不增添新装饰。
+
+原始输出：art-source/ui/war-god-bracelet-rounded-20261112/approved-original.png
+完整提示词：同目录prompt.txt。
+运行贴图：assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png
+最终512×512 RGBA，最长可见边420，alphaBounds=[46,86,466,425]。
+SHA256=76e136cc040ead4fc1876dd161331cf0a3b464d45660fd29befb09f2e6a968f7。
+
+沿当前透明包装标准，仅做alpha<=3杂点清理、紧裁、预乘透明等比缩放和居中，未用程序绘改美术。稳定装备ID、目录、meta/UUID、属性、显示倍率和掉落倍率均保持。4937个assets文件中仅本PNG改变，其余4936项SHA保持；0运行TS改动。旧手绘版及本轮before均完整保留。
+
+inventory-icons-active.json的braceletOverrideSource已指向本轮registration，通用inventory-redesign登记只更新本装备收据，并通过previousApprovedReceipt保留旧链。tools/war-god-bracelet-approved.py的verify/compiled默认跟随当前active，install支持显式新revision和生成图路径，拒绝重复覆盖源目录。
+
+已通过：Creator成功与finish-build；63件源/运行/编译PNG一致；本轮运行范围、原目录逐字节核对；Chrome1280×900、390×844、320×568三组装备分类、详情、实际穿戴左手、场景可见掉落、关闭及刷新。三组均核对浏览器真实加载PNG SHA、共用SpriteFrame、原512帧尺寸与显示倍率，error/warn均0。
+Creator再次自动改写7份无关衣服PNG.meta；已保存自动版，并按安装前SHA完全匹配的原件还原。最终范围检查已通过。
+测试使用隔离临时浏览器上下文，未刷新或修改用户正式页/存档。未测实体手机/完整经济，本次无运行逻辑改动，未重复未改TS单元测试。
+上轮已确认的全局monster-pixels登记不一致仍属既有问题；本次未重跑同一全局失败项，也未修改怪物资源。报告不代表全局资源校验通过。
+
+复核：python -X utf8 tools/war-god-bracelet-approved.py compiled
+全部图标：python -X utf8 tools/inventory-redesign.py compiled
+浏览器：node reports/war-god-bracelet-rounded-20261112/browser-check.cjs
+报告和三尺寸实拍：reports/war-god-bracelet-rounded-20261112。

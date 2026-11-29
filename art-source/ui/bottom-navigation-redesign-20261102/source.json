@@ -1,0 +1,94 @@
+{
+  "version": "bottom-navigation-redesign-20261102",
+  "runtime": "assets/resources/art/bottom-navigation.png",
+  "master": "art-source/ui/bottom-navigation-redesign-20261102/production-atlas.png",
+  "sha256": "418b8116c61f2f1822466968aa14f834edc903413eecd23a4adec6bc4f20834b",
+  "size": [
+    1536,
+    1024
+  ],
+  "frames": {
+    "base": [
+      34,
+      196,
+      427,
+      186
+    ],
+    "normal": [
+      500,
+      145,
+      310,
+      269
+    ],
+    "active": [
+      881,
+      142,
+      331,
+      274
+    ],
+    "reserved": [
+      1270,
+      156,
+      218,
+      265
+    ],
+    "skills": [
+      34,
+      546,
+      362,
+      360
+    ],
+    "equipment": [
+      422,
+      539,
+      339,
+      351
+    ],
+    "shop": [
+      800,
+      554,
+      367,
+      327
+    ],
+    "close": [
+      1204,
+      553,
+      300,
+      339
+    ]
+  },
+  "generator": "built-in imagegen",
+  "generationCount": 1,
+  "original": "C:/Users/Administrator/.codex/generated_images/01a19739-b7f0-7b62-9cf5-259a244156bc/exec-f7b5c95c-08b5-44b2-8513-5168f05f750b.png",
+  "prompt": "production-prompt.txt",
+  "promptSha256": "9c180eacefe52e1a51c3e5c5396f873ebcc280d3039c77c2b644441a4a8ad437",
+  "reference": "user-reference.png",
+  "referenceSha256": "fb5db644e26dc9facf3af79308fb400c277bdd1c85ceb2b12112716a1c000ab6",
+  "alpha": "Raw RGBA preserved without editing; fully transparent outside sprite bounds",
+  "layout": {
+    "width": 720,
+    "height": 96,
+    "touchHeight": 104,
+    "cellWidth": 144,
+    "bay": [
+      132,
+      84
+    ],
+    "iconMax": [
+      82,
+      60
+    ],
+    "labelSize": 20,
+    "closeMax": [
+      88,
+      82
+    ]
+  },
+  "order": [
+    "?",
+    "技能",
+    "装备",
+    "?",
+    "商店"
+  ]
+}

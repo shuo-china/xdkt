@@ -1,0 +1,18 @@
+{
+  "id": "sheep",
+  "contactFrameIndex": 4,
+  "hitSeconds": 0.4,
+  "existingAttackTimeScale": 1,
+  "sourceContactTime": 0.4,
+  "attackDuration": 0.800000011920929,
+  "otherDurations": {
+    "idle": 1.600000023841858,
+    "move": 1,
+    "attack": 0.800000011920929,
+    "die": 1.2000000476837158,
+    "hurt": 0.4000000059604645
+  },
+  "skeletonSha256": "06ff5674cb943302833f1c2e0f1fbae4b5b1b9d2fc217819878f633c29d7b352",
+  "method": "Reviewed contact frame maps to unchanged combat event; other clip durations preserved; no gameplay changes",
+  "moveCadenceRevision": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\sheep.json"
+}

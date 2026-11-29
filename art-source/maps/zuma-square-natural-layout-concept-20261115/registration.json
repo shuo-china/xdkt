@@ -1,0 +1,47 @@
+{
+  "revision": "zuma-square-natural-layout-concept-20261115",
+  "status": "design only; awaiting visual feedback",
+  "request": "New imagegen design with a less regular, naturally weathered interior; keep square boundary, same elements, open walking space.",
+  "route": "built-in image_gen",
+  "art_source": "host_image",
+  "generationCalls": 1,
+  "successful": 1,
+  "failed": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "original": "D:\\Codex\\Home\\generated_images\\01a1d51f-fbf4-7ca0-9ef0-eb555b8fc1cb\\exec-fe909c72-2847-4dfb-9732-7616c4f483ef.png",
+  "file": "natural-design.png",
+  "size": [
+    1254,
+    1254
+  ],
+  "sha256": "48c4a296de4d3e40d0952a22ce96d2ff73e9c960e36ca2cf21dc27613a4faf3f",
+  "prompt": "prompt.txt",
+  "promptSHA256": "451809447a97ce3d370fd9dce70dd98bbb2f91f9bcfed5a0c70476a588e2f3cb",
+  "reference": {
+    "file": "references/previous-square-concept.png",
+    "sha256": "d231b40e3d94395571cd2b57ef641c680f57e8e28115e7586cd4f23f439862cb"
+  },
+  "visualReview": {
+    "originalSquareBoundaryKept": true,
+    "threePoolsKept": true,
+    "noLongParallelRockStripes": true,
+    "brokenUnequalOutcrops": true,
+    "asymmetricGuardiansAndOffsetAltar": true,
+    "noEnclosingGeometricCourt": true,
+    "noStairsUnderMainDeity": true,
+    "markedColumnBehindMainDeity": true,
+    "northApproachToSouthwestShrineOpen": true,
+    "sparseTreesAndWideOpenGround": true
+  },
+  "runtimeInstalled": false,
+  "runtimeScopeChanges": 0,
+  "runtimeMapSHA256": "418c59ec7555ea38754b3727dc35b7d9db580ee58521053d8a271d42685edd33",
+  "runtimeMapUnchanged": true,
+  "productionRevision": "zuma-square-design-installed-20261115",
+  "newIndependentTiles": 0,
+  "limits": [
+    "Concept image is not a calibrated game-world map or an installable flattened floor.",
+    "No new collision/navigation/engine verification; existing production map is unchanged."
+  ]
+}

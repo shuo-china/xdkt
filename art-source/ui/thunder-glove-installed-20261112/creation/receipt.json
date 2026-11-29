@@ -1,0 +1,69 @@
+{
+  "asset": "雷霆手套",
+  "catalog_reference_name": "雷霆护腕",
+  "catalog_id": "bracelets-0225",
+  "catalog_image_kind": "items (backpack)",
+  "catalog_icon_index": 766,
+  "generation_mode": "built-in image_gen",
+  "generation_calls": 1,
+  "separately_billed_api_calls": 0,
+  "prompt": "E:\\game\\outputs\\thunder-glove-20261112\\prompt.txt",
+  "references": [
+    {
+      "source": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\000766.png",
+      "copy": "E:\\game\\outputs\\thunder-glove-20261112\\references\\雷霆护腕-items-000766.png",
+      "sha256": "2c052d3b762d04cdd334a9634822f2b02f0a98e18aefb0b7db2230e035f8549c"
+    },
+    {
+      "source": "E:\\game\\outputs\\mir-thunder-accessories-8x-20261030\\sources\\雷霆护腕-原图主体-8倍查看.png",
+      "copy": "E:\\game\\outputs\\thunder-glove-20261112\\references\\雷霆护腕-原图8倍查看.png",
+      "sha256": "39706837a9e10ea415f6d40101e312331141111ba9e0f8d5c2972ffe0e96e034"
+    },
+    {
+      "source": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\王室戒指.png",
+      "copy": "E:\\game\\outputs\\thunder-glove-20261112\\references\\王室戒指.png",
+      "sha256": "c718d84b49dd51630a28dbae1a5974084d8ee723da1491a3d98353c64ba8a59b"
+    },
+    {
+      "source": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\兽牙项链.png",
+      "copy": "E:\\game\\outputs\\thunder-glove-20261112\\references\\兽牙项链.png",
+      "sha256": "9bd7517f2b9cccf43fc5c71429667fe64449cdaf52a041b0becd92860dd72a43"
+    }
+  ],
+  "raw": {
+    "path": "E:\\game\\outputs\\thunder-glove-20261112\\generated-original.png",
+    "sha256": "8b0d7e574a20e64c3f5efa9a626225ab3bbd2231b59b556ffa8f13689d9bc4f9",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  "export": {
+    "path": "E:\\game\\outputs\\thunder-glove-20261112\\雷霆手套.png",
+    "sha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      3,
+      512,
+      508
+    ],
+    "subject_size": [
+      512,
+      505
+    ],
+    "source_crop": [
+      81,
+      72,
+      1203,
+      1179
+    ],
+    "resample": "premultiplied LANCZOS, uniform scale",
+    "alpha_cleanup": "raw alpha <= 8 and exported alpha <= 3 set to 0"
+  },
+  "runtime_installed": false
+}

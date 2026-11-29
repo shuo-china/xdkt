@@ -1,0 +1,118 @@
+{
+  "revision": "monster-three-walk-strides-20261105",
+  "receipts": [
+    {
+      "id": "wolf",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "sha256": "4ca08d71f3b177555f4803fafb30bb81a64a4e1931287c722c6808739070962d",
+      "beforeSha256": "96427f932ea95886070cf40b98c31cb2e1584b9575245aab137c2420dae619ac",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "restored": true,
+      "duration": 0.5,
+      "inherited": true
+    },
+    {
+      "id": "bloodZombie",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "sha256": "4f14aa14ecf0499cbb368f12c2b61e0d52b756bf43462a5e5a7453b8ef569a74",
+      "beforeSha256": "200e2f31f28c477ccb8ab9ccb38449b1bfb1db0ff1b4b6c0824264e943ca95a4",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "restored": true,
+      "duration": 1,
+      "inherited": true
+    },
+    {
+      "id": "hongmoPigGuard",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "sha256": "9c964b3a179a9d027fd64108bcccca5f9a15d61b7afa34b7e95b2db7e5bba918",
+      "beforeSha256": "1612ec92983d2bf54b771c73585f02669c6304d7a038625f5be9a8b3b4edeb45",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "restored": true,
+      "duration": 1,
+      "inherited": true
+    },
+    {
+      "id": "demonDragonBruiser",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "sha256": "3e00e4be76c721696de563755eb327df53b7a82b38ce0af3529751659488402e",
+      "beforeSha256": "27abcb556e134f47b2baad152ed7d2fe68cf8b08b74201b033daca4257ccbcf5",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "restored": true,
+      "duration": 1,
+      "inherited": true
+    },
+    {
+      "id": "zumaGuardian",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "sha256": "90b79bf1cc0d7da035fd366ddd5bd71daaf5414b2e8640cf6bab77924b2f9f2b",
+      "beforeSha256": "208db71e187e4cc7be552aa44d06e1493d4883c295750253c329568c774edcdf",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "restored": true,
+      "duration": 1,
+      "inherited": true
+    },
+    {
+      "id": "zumaStatue",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "master": "art-source/monsters/monster-three-walk-strides-20261105/generated/assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "sha256": "628fe781c262683d58f57ff2b76bf24f4296f5433a42ca74b116aa63f6ce07e2",
+      "beforeSha256": "aa055781357222eb3678d9a2d58b200d24957716a8ec899014f3ecb70d688bd8",
+      "revised": true,
+      "duration": 1.4,
+      "supportDuty": 0.68,
+      "strideAmplitude": 15.2295,
+      "footLift": 6.230250000000001,
+      "bodyClearance": 8.076249999999996,
+      "strideGain": 1.65
+    },
+    {
+      "id": "womaLeader",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "master": "art-source/monsters/monster-three-walk-strides-20261105/generated/assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "sha256": "511b8630cc309cebf944e18934c4452af2c4c3611ae4de7bb27654ad0a0e4f64",
+      "beforeSha256": "b73b4653f84635b791b43de6320d74a9a65e293203ac32dce7540540800b18ca",
+      "revised": true,
+      "duration": 1.4,
+      "supportDuty": 0.68,
+      "strideAmplitude": 24.27348,
+      "footLift": 9.93006,
+      "bodyClearance": 11.952850000000003,
+      "strideGain": 1.65
+    },
+    {
+      "id": "niumoKing",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "master": "art-source/monsters/monster-three-walk-strides-20261105/generated/assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "sha256": "0137a775d52a79b7594f2ee916855608ffc101f0238473576c18d6fc7087d6e6",
+      "beforeSha256": "81d39088f43bc9610e47d92d6765f2ad5a4bcba0b9a7e7b46e8f006bb6247d05",
+      "revised": true,
+      "duration": 1.5,
+      "supportDuty": 0.68,
+      "strideAmplitude": 21.277812500000003,
+      "footLift": 10.942874999999999,
+      "bodyClearance": 10.942874999999999,
+      "strideGain": null
+    }
+  ],
+  "changedIds": [
+    "zumaStatue",
+    "womaLeader",
+    "niumoKing"
+  ],
+  "preservedRestoredIds": [
+    "wolf",
+    "bloodZombie",
+    "hongmoPigGuard",
+    "demonDragonBruiser",
+    "zumaGuardian"
+  ],
+  "previousSource": "art-source/monsters/monster-five-moves-restored-20261105/registration.json",
+  "method": "Increase the two supported boss strides 1.65x and foot lift 1.35x; author Niumo King alternating supported walking with stable foot matrices and fixed leg lengths. Only move tracks change.",
+  "imagegenCalls": 0,
+  "paidApiCalls": 0
+}

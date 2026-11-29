@@ -1,0 +1,31 @@
+{
+  "revision": "bloodstone-world-map-resources-20261115",
+  "runtime": {
+    "assets/scripts/BloodstoneUpgradePanel.ts": "007154b53cd2b4c14f54274f24a04433bb9c4a7a80ac05cb344b27bf5c903fe8"
+  },
+  "previousSource": {
+    "revision": "bloodstone-upgrade-selected-second-20261115",
+    "source": "art-source/ui/bloodstone-upgrade-selected-second-20261115/registration.json",
+    "previousSource": {
+      "revision": "bloodstone-upgrade-reference-sizing-20261105",
+      "source": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/source.json"
+    },
+    "navigationRevision": "bloodstone-single-window-20261115",
+    "navigationSource": "art-source/ui/bloodstone-single-window-20261115/registration.json",
+    "sizingRevision": "bloodstone-membership-sizing-20261115",
+    "sizingSource": "art-source/ui/bloodstone-membership-sizing-20261115/registration.json"
+  },
+  "reference": {
+    "assets/scripts/ResourceSummary.ts": "c749ba3c6002bc7af5188998068fd0192b71940cbca2b0655f5b616b60c61434",
+    "assets/scripts/WorldMapTravelModal.ts": "5ea36fc9c4b833c692b525ded7fa43a6ab20a2e5d93434ee1fca81a25f02e7d9"
+  },
+  "behavior": [
+    "Remove success-rate label and old separate gold divider",
+    "Reuse the world-map resourceHeading and resourceAmount helpers",
+    "Show live required/owned yuanbao; insufficient balance remains red",
+    "Keep existing membership footprint, upgrade transaction and single-window return"
+  ],
+  "generationCalls": 0,
+  "pngChanges": 0,
+  "economyChanges": 0
+}

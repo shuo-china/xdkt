@@ -1,0 +1,313 @@
+{
+  "arch": {
+    "texture": "maps/mengzhong/arch",
+    "width": 512,
+    "height": 500,
+    "sha256": "7bbfc681081d3187c25b1915c0a23b09fa1c970a691a7327b3047c7f6047b0c6",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      0,
+      0,
+      512,
+      500
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      512,
+      500
+    ]
+  },
+  "shop": {
+    "texture": "maps/mengzhong/shop",
+    "width": 512,
+    "height": 487,
+    "sha256": "1d3760d023136533605fa3ca054d33963b918eb881f7c64e52608a25a4b4eb47",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      512,
+      0,
+      1024,
+      500
+    ],
+    "alphaCrop": [
+      0,
+      13,
+      512,
+      500
+    ]
+  },
+  "stall": {
+    "texture": "maps/mengzhong/stall",
+    "width": 508,
+    "height": 483,
+    "sha256": "22f6802284d4f6bf2a8d4b371c102337202dae20473eeb10d50b696241e02d94",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      1024,
+      0,
+      1536,
+      500
+    ],
+    "alphaCrop": [
+      0,
+      17,
+      508,
+      500
+    ]
+  },
+  "hall": {
+    "texture": "maps/mengzhong/hall",
+    "width": 512,
+    "height": 514,
+    "sha256": "25e52d99be285ec7325ca170edee05e7f0d5541c3c6ad6ea2db31fa967073950",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      0,
+      510,
+      512,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      512,
+      514
+    ]
+  },
+  "crystal": {
+    "texture": "maps/mengzhong/crystal",
+    "width": 512,
+    "height": 514,
+    "sha256": "9337fd7896fa9ef797d2618019bc735c30fb8a09f11956faae82b0d2b3cace37",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      512,
+      510,
+      1024,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      512,
+      514
+    ]
+  },
+  "gate": {
+    "texture": "maps/mengzhong/gate",
+    "width": 511,
+    "height": 514,
+    "sha256": "aa96c25e7773d40d07c3054195afeb93fe86db6b13886871500517d1a782cc43",
+    "sourceSheet": "structures",
+    "sourceRect": [
+      1024,
+      510,
+      1536,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      511,
+      514
+    ]
+  },
+  "wall-up": {
+    "texture": "maps/mengzhong/wall-up",
+    "width": 487,
+    "height": 341,
+    "sha256": "d0657314818ac277780b15bae3700eb26419a3505b29d339ee2d0399f60a2fd5",
+    "sourceSheet": "props",
+    "sourceRect": [
+      0,
+      0,
+      512,
+      341
+    ],
+    "alphaCrop": [
+      25,
+      0,
+      512,
+      341
+    ]
+  },
+  "wall-down": {
+    "texture": "maps/mengzhong/wall-down",
+    "width": 511,
+    "height": 341,
+    "sha256": "c3bc0933341d2c9aeb38a4c670d8249ae8a5a24ebd3faaf7e6aecd4885114525",
+    "sourceSheet": "props",
+    "sourceRect": [
+      512,
+      0,
+      1024,
+      341
+    ],
+    "alphaCrop": [
+      1,
+      0,
+      512,
+      341
+    ]
+  },
+  "tower": {
+    "texture": "maps/mengzhong/tower",
+    "width": 474,
+    "height": 331,
+    "sha256": "f7f6772e08d3e8d4f53e4a284be3097a5690b7d8b14d592b29496af561d5884c",
+    "sourceSheet": "props",
+    "sourceRect": [
+      1024,
+      0,
+      1536,
+      341
+    ],
+    "alphaCrop": [
+      0,
+      9,
+      474,
+      340
+    ]
+  },
+  "palm": {
+    "texture": "maps/mengzhong/palm",
+    "width": 512,
+    "height": 341,
+    "sha256": "74a9953d5c406d29624088f2d243c1f128f6259d1a66790f67450aaf926d416e",
+    "sourceSheet": "props",
+    "sourceRect": [
+      0,
+      341,
+      512,
+      682
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      512,
+      341
+    ]
+  },
+  "rocks": {
+    "texture": "maps/mengzhong/rocks",
+    "width": 512,
+    "height": 341,
+    "sha256": "11867f358ad4eb59b2fbf2a291f6ea4dc029ad9d1e958408e27c7ba19f0b90f8",
+    "sourceSheet": "props",
+    "sourceRect": [
+      512,
+      341,
+      1024,
+      682
+    ],
+    "alphaCrop": [
+      0,
+      0,
+      512,
+      341
+    ]
+  },
+  "crates": {
+    "texture": "maps/mengzhong/crates",
+    "width": 487,
+    "height": 337,
+    "sha256": "1296940eaa142c308dcbc0af8033e1e1daa5f2b86ed8a790a775622228e32faa",
+    "sourceSheet": "props",
+    "sourceRect": [
+      1024,
+      341,
+      1536,
+      682
+    ],
+    "alphaCrop": [
+      1,
+      2,
+      488,
+      339
+    ]
+  },
+  "well": {
+    "texture": "maps/mengzhong/well",
+    "width": 512,
+    "height": 325,
+    "sha256": "7ba17c226faf8a98c0bad4d5971e54b78b1a2246ed4e9d3f1e6bbaaba2acc162",
+    "sourceSheet": "props",
+    "sourceRect": [
+      0,
+      682,
+      512,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      1,
+      512,
+      326
+    ]
+  },
+  "pad": {
+    "texture": "maps/mengzhong/pad",
+    "width": 512,
+    "height": 321,
+    "sha256": "43599f819bc0979b3426adaa4943a60aba7a6891467ee71feebfd92647e9f326",
+    "sourceSheet": "props",
+    "sourceRect": [
+      512,
+      682,
+      1024,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      1,
+      512,
+      322
+    ]
+  },
+  "bush": {
+    "texture": "maps/mengzhong/bush",
+    "width": 508,
+    "height": 340,
+    "sha256": "267a7dfd863757421e8ed489883001709d4a5285b71abbc4f4379969912ceb33",
+    "sourceSheet": "props",
+    "sourceRect": [
+      1024,
+      682,
+      1536,
+      1024
+    ],
+    "alphaCrop": [
+      0,
+      2,
+      508,
+      342
+    ]
+  },
+  "gate-left": {
+    "texture": "maps/mengzhong/gate-left",
+    "width": 255,
+    "height": 514,
+    "sha256": "401b91ab6bebb2afdfc048b5629f65a8101af00d7e0836946acdb789ce294a12",
+    "parent": "gate",
+    "pixelRect": [
+      0,
+      0,
+      255,
+      514
+    ]
+  },
+  "gate-right": {
+    "texture": "maps/mengzhong/gate-right",
+    "width": 256,
+    "height": 514,
+    "sha256": "24226f7864ce78b1658ac8dd723dfceefba673558471513b3bc80ca639b3af30",
+    "parent": "gate",
+    "pixelRect": [
+      255,
+      0,
+      511,
+      514
+    ]
+  }
+}

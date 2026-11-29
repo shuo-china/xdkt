@@ -1,0 +1,27 @@
+战神项链接入 Project：war-god-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=war-god-necklace-installed-20261103
+底栏“装备” → 项链分类 → 战神项链。
+
+直接采用本聊天完成的 240×240 透明紧裁 PNG，接入新增生图 0 次。
+图鉴 items/frames/000682.png 原画布32×30、非透明主体30×30，固定8倍；保留确认稿原字节。
+确认/归档/运行 PNG SHA256：bd7d6229aa6a085a60365ab84fa92622cacc6051ef2622e38bf8572eaf25f401。
+运行ID：necklace-war-god-necklace-8x-20261103。
+权威：art-source/accessories/necklaces-active.json 的 sources 多项登记并存，不以单个 source 回退其他项链。
+素材、原始生成图、完整Prompt、原items、两张风格参考、尺寸与数值快照保存在 art-source/accessories/war-god-necklace-installed-20261103/。
+
+复用已有背包项链分类、详情、穿戴槽、卸下、调试、localStorage恢复、拾取和掉落预览。
+沿用全部饰品公共400×400显示基准、0°、y=-2，不新设逐件倍率。
+背包格图标67.2×67.2、穿戴槽74.4×74.4、详情126×126设计单位。
+场景掉落沿用非武器密度0.38，图标91.2×91.2设计单位；2.2秒掉落/停留/收取时序保持。
+攻击3–8来自本地已归档classic-accessories.txt的战神项链行；品质未指定，普通框、不创建品级特效。
+
+本任务运行修改只有backpack-catalog.json追加战神项链，新增对应PNG/meta两份，未编辑任何运行TS或Demo。
+同一工作区其他项链接入及其运行TS变更独立保留；scope.json明确区分本任务与并发新增/修改。
+旧记录对照按精确ID与实时来源登记核对，不恢复其他作者的同步改动；并发金项链rank修订详见concurrent-catalog-records.json。
+
+验证详情：reports/war-god-necklace-installed-20261103/summary.json、scope.json、browser-validation.json及截图。
+工具：python -X utf8 tools/war-god-necklace.py prepare|install|verify|compiled|scope（每次一个操作；prepare仅首次）。
+浏览器：设置NECKLACE_ID=necklace-war-god-necklace-8x-20261103、NECKLACE_VERSION=war-god-necklace-installed-20261103后运行node tools/ghost-necklace-browser-test.cjs。
+
+最终验证：Creator36/finish-build、typecheck、完整npm test、834资源核验和8条项链编译PNG原字节一致通过。Chrome/Edge各1280×900、390×844、320×568共6组，战神项链点击/详情/穿戴卸下/攻击范围/刷新恢复/调试同步/掉落通过；当前全部60件共360次掉落布局与生命周期、12次真实击杀重生检查通过，页面错误0；未测物理手机。初次测试遇同期重建时的刷新超时，完整重跑6组通过。

@@ -1,0 +1,77 @@
+{
+  "id": "shura-262-width14-wide-socket-grip12-20261029",
+  "replacedId": "shura-262-width14-root-broader-v2-20261029",
+  "name": "修罗·1.4",
+  "sourceSha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712",
+  "sourceSize": [
+    164,
+    262
+  ],
+  "sourceGrip": [
+    76,
+    212.66713681241185
+  ],
+  "entry": {
+    "id": "shura-262-width14-wide-socket-grip12-20261029",
+    "name": "修罗·1.4",
+    "sprite": "art-source/weapons/catalog/shura-262-width14-wide-socket-grip12-20261029.png",
+    "sha256": "29250189851c0f2c6bac2416ede157e74594c6c53c5adf5dde488fae72005a1d",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\shura-262-width14-wide-socket-grip12-20261029\\修罗.png",
+    "sourceSha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712",
+    "sourceGrip": [
+      76,
+      212.66713681241185
+    ],
+    "rotation": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "alphaBounds": [
+      126,
+      179,
+      394,
+      347
+    ],
+    "straightAlphaPackedSha256": "4c0e4c970a452b5c1bcded0948d57c2365fff6d59cde8b1841003b262ebdb842",
+    "alphaEncoding": "premultiplied",
+    "alphaEncodingReason": "Existing hero Spine consumes premultiplied pages. Only packed RGB*=alpha; source and alpha remain unchanged."
+  },
+  "sharedCanvas": [
+    896,
+    480
+  ],
+  "sharedGrip": [
+    176,
+    288
+  ],
+  "weaponCount": 27,
+  "defaultId": "judgement-rod-192-width13-nocord-20261028",
+  "request": "User explicitly requested replacing the game Shura with the new image from this chat.",
+  "additionalImagegenCalls": 0,
+  "report": "E:\\game\\Demo\\reports\\shura-262-width14-wide-socket-grip12-20261029",
+  "status": "installed; Creator, TypeScript, npm, Chrome/Edge picker/touch/outfits/poses/restarts and source/compiled hashes verified",
+  "validation": {
+    "creatorExitCode": 36,
+    "typecheck": true,
+    "npmTest": true,
+    "browserCombinations": {
+      "chrome": 3888,
+      "msedge": 3888
+    },
+    "poseCount": 8,
+    "maxGripError": 1.4845845600075598e-05,
+    "fiveRestartsMaxBindingError": 0,
+    "unchangedExistingAssets": 638,
+    "sourceReproducedSha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712",
+    "compiledTexture": {
+      "passed": true,
+      "id": "shura-262-width14-wide-socket-grip12-20261029",
+      "uuid": "e5f2131c-1f48-4caa-8584-53c77f1bfa66",
+      "sha256": "29250189851c0f2c6bac2416ede157e74594c6c53c5adf5dde488fae72005a1d",
+      "compiled": [
+        "build/web-desktop/assets/resources/native/e5/e5f2131c-1f48-4caa-8584-53c77f1bfa66.png"
+      ]
+    }
+  }
+}

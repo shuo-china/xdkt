@@ -1,0 +1,23 @@
+Project 怪物五动作统一 — 2026-11-05
+
+当前28种活跃怪物的实际加载Pixels骨架，均且仅包含：待机idle、移动move、攻击attack、死亡die、受击hurt，共140个动作。
+新增15种受击：蝎蛇、红野猪、黑野猪、白野猪、魔龙刀兵、祖玛卫士、狼、多钩猫、半兽人、稻草人、沃玛战士、牛魔王、血僵尸、魔龙力士、虹魔猪卫。
+每个新增受击为0.4秒、25个采样关键姿态，沿当前骨骼进行上身后仰/回缩，支撑脚保持，末姿恢复到idle首姿；不是新绘帧。原有13种受击保留。
+已有待机、选定移动、攻击、死亡以及已有受击轨道保持。选定walk/run重命名为move，移除其余技能、眩晕、循环、出生召唤及重复移动动画。原始完整资源包含全部旧动作，冻结保存在同名art-source/before目录；未删历史素材。
+
+正式战斗与怪物测试共用五动作。全部怪物在未死亡且不处于攻击时播放独立受击，恢复时间读取当前hurt动画时长；保留攻击不被受击打断的现有规则。五项预览顺序与文字一致，修正祖玛旧“无独立死亡”说明。攻击命中时间、移动速度、碰撞和死亡淡出规则不改；有死亡动作不等于所有旧死亡素材都会在战斗淡出前完整播放。
+当前PNG物理四倍导出、虚拟atlas逻辑页、归一UV、模型大小、地图阵容、经济、Battle.ts、人物及武器服装均保持。
+
+运行范围：28个当前Pixels骨架和3个既有TS，0运行增删、0PNG/atlas/地图/经济修改、0生图/付费API。Creator未引入额外meta差异。
+来源：art-source/monsters/actions-active.json；各怪物active追加actionStandardSource，保留全部geometry/texture/appearance/placement来源。
+工具：tools/monster-five-actions.cjs prepare/build/install/rebuild/verify/compiled；prepare拒重复，build校验不可变原稿；旧geometry安装器拒覆盖，新资源验证最后合并动作来源。纹理验证显式继承此次动作修订。
+公共规则升级v1.6，v1.5归档在prompts/history。
+
+验证：typecheck、完整npm test、4396资源、Creator退出36与finish-build通过；84个当前编译骨架/atlas/PNG与5份完整TS源码映射一致。
+独立JavaScript运行时：3255保留动作姿态误差0；375新增受击姿态有限、非静态、端点恢复与脚点误差0。
+原生Cocos Spine 3.8 WASM：10004双向姿态、19486372有限顶点，保留动作和新增受击端点误差0。
+浏览器：Chrome1280×900、Chrome390×844、Edge320×568三组，28怪×5动作×双向×3时间点共2520预览状态。逐图检查全部28种实际演员受击、恢复、移动、攻击保护与死亡事件，暂停/重播/原尺寸/关闭/刷新通过，error/warn均0。预览期间战斗快照与全部localStorage保持。
+未测实体手机或原生触摸；只使用隔离浏览器，未刷新用户正式页面或改正式存档。没有重新进行完整奖励/重生经济回归，本轮未改经济与Battle.ts。
+
+实拍：reports同名目录，含各组28怪受击截图和new-hurt-contact-sheet.jpg。初轮脚点与QA工具修正详qa-history.json。
+预览：http://127.0.0.1:9400/monster-actions-preview.html；游戏右上角“怪物测试”。

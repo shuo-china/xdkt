@@ -1,0 +1,198 @@
+{
+  "revision": "skill-list-expanded-20261105",
+  "textures": [
+    "art/skill-list-expanded-20261105/icons/texture",
+    "art/skill-list-expanded-20261105/skin/texture"
+  ],
+  "frames": {
+    "gongsha": {
+      "rect": [
+        64,
+        38,
+        436,
+        436
+      ],
+      "texture": "art/skill-list-expanded-20261105/icons/texture"
+    },
+    "cisha": {
+      "rect": [
+        552,
+        38,
+        436,
+        436
+      ],
+      "texture": "art/skill-list-expanded-20261105/icons/texture"
+    },
+    "liehuo": {
+      "rect": [
+        1038,
+        38,
+        436,
+        436
+      ],
+      "texture": "art/skill-list-expanded-20261105/icons/texture"
+    },
+    "kaitian": {
+      "rect": [
+        64,
+        532,
+        436,
+        436
+      ],
+      "texture": "art/skill-list-expanded-20261105/icons/texture"
+    },
+    "zhuri": {
+      "rect": [
+        552,
+        532,
+        436,
+        436
+      ],
+      "texture": "art/skill-list-expanded-20261105/icons/texture"
+    },
+    "header": {
+      "rect": [
+        104,
+        4,
+        749,
+        240
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "counter": {
+      "rect": [
+        927,
+        82,
+        525,
+        132
+      ],
+      "insets": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "row": {
+      "rect": [
+        12,
+        274,
+        748,
+        254
+      ],
+      "insets": [
+        48,
+        48,
+        45,
+        45
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "row-selected": {
+      "rect": [
+        772,
+        270,
+        752,
+        260
+      ],
+      "insets": [
+        52,
+        52,
+        48,
+        48
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "button-green": {
+      "rect": [
+        39,
+        562,
+        473,
+        181
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "button-blue": {
+      "rect": [
+        530,
+        560,
+        476,
+        182
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "button-disabled": {
+      "rect": [
+        1032,
+        565,
+        463,
+        177
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "max-badge": {
+      "rect": [
+        77,
+        793,
+        382,
+        213
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "book": {
+      "rect": [
+        519,
+        794,
+        205,
+        187
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "coin": {
+      "rect": [
+        784,
+        813,
+        165,
+        168
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "chevron": {
+      "rect": [
+        1017,
+        842,
+        156,
+        105
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    },
+    "lock": {
+      "rect": [
+        1258,
+        802,
+        153,
+        183
+      ],
+      "texture": "art/skill-list-expanded-20261105/skin/texture"
+    }
+  }
+}

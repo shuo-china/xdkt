@@ -1,0 +1,93 @@
+[
+  {
+    "id": "scuff",
+    "route": "built-in image_gen",
+    "art_source": "host_image",
+    "prompt": "Use case: stylized-concept. Generate ONE original game-ready flat ROAD WEAR DECAL on genuine transparent alpha. Reference image 1 (a tiny Top Heroes road tile) is design inspiration ONLY for the low contrast small irregular darker scuffs; reference 2 is our current polished cartoon town and its warm ochre road colour. The output is NOT a road tile, map, rectangle or scene: it is a single loose horizontal cluster of 9-13 small gently irregular rounded dusty scuff marks, a few partially overlapping in two uneven bands, with clear TRANSPARENT GAPS between them. Muted medium warm ochre-brown and soft dusty tan, approximately RGB 158,125,77 through 177,143,91, soft diffuse painted edges. Top-down flat isometric ground detail, footprint around 2.7 times wider than tall. Broad quiet shapes readable small, slight value variation, no grainy noise, no embossed/raised relief. Scuffs subtly indicate everyday foot traffic without recognisable footprints, track lines or repeated pattern. Native alpha outside the marks and in gaps. Do not paint a continuous opaque tan oval, green/gray/white backing, platform, dirt carpet, border or ground underneath. No stones, grass, leaves, flowers, buildings, characters, text, arrows, shadows, glow or rim. Generous transparent margins. A low-key ground decal for compositing over an existing road.",
+    "references": [
+      "references/native-Tile_Road_17.png",
+      "references/current-town.png"
+    ],
+    "originalPath": "D:\\Codex\\Home\\generated_images\\01a1dd61-863a-7610-845b-6efb2ed6366d\\exec-39b4bb00-9bc8-4b39-b222-232370137847.png",
+    "savedFile": "scuff.png",
+    "sha256": "4a3caf606ec187264b1068282ce7b1c686515a8827a0be7171937ebdffa78d6e",
+    "size": [
+      2061,
+      763
+    ],
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "model": "not exposed by built-in host tool",
+    "estimateUsd": null,
+    "costNote": "No separate API/CLI used; host tool does not expose a per-call USD estimate."
+  },
+  {
+    "id": "pebbles",
+    "route": "built-in image_gen",
+    "art_source": "host_image",
+    "prompt": "Use case: stylized-concept. Generate ONE original game-ready SMALL PEBBLE SCATTER DECAL on genuine transparent alpha. First reference is Top Heroes tiny Dec_Stone_5 and is shape/scale-language inspiration only; second reference is our current polished hand-painted cartoon town. A loose asymmetrical group of only 6 tiny flat warm beige/tan stone chips with 2 pinhead grit specks, separated by generous transparent gaps. Three chips slightly larger, the rest smaller; all are low flat rounded irregular pebbles, a few shallow facets, subtle muted soft warm light from upper-left. Compact flattened isometric footprint roughly 2.4 times wider than tall. Soft friendly readable simple forms, clean painted edges; visible individual chips should look about shoe-to-thumb-size at game scale, NOT large rocks. Natural scattered arrangement, not a ring, line, pile, wall or paved tile. No rock base, stone mound, earth oval, grass, leaves, green halo, white glow, hard large cast shadow, grid or ground plane. Entire transparent image contains only this one small pebble group with ample transparent margin. Colours gently match a warm ochre town road, beige highlights not bright white.",
+    "references": [
+      "references/native-Dec_Stone_5.png",
+      "references/current-town.png"
+    ],
+    "originalPath": "D:\\Codex\\Home\\generated_images\\01a1dd61-863a-7610-845b-6efb2ed6366d\\exec-221b4abe-50a7-4a27-96ea-aac54f53bd61.png",
+    "savedFile": "pebbles.png",
+    "sha256": "68298ecc29d4cf4a9c0947c5b6fa4a4759bb7a449bddb4cd928f046831e2d201",
+    "size": [
+      1942,
+      809
+    ],
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "model": "not exposed by built-in host tool",
+    "estimateUsd": null,
+    "costNote": "No separate API/CLI used; host tool does not expose a per-call USD estimate."
+  },
+  {
+    "id": "leaves",
+    "route": "built-in image_gen",
+    "art_source": "host_image",
+    "prompt": "Use case: stylized-concept. Generate ONE original game-ready FALLEN LEAF SCATTER DECAL on genuine transparent alpha. First reference is Top Heroes tiny Dec_Grass_4 and is design inspiration only for a few small low ground accents; second reference is our current warm green and ochre polished cartoon town. ONE sparse asymmetrical cluster of 5 small fallen oval leaves with a few short curved stems, separated by clear transparent space. Two pale muted ochre-gold leaves, two subdued olive-green dry leaves, one soft brown leaf. Quiet natural palette harmonising with warm dirt, no red/orange autumn carpet. Leaves lying completely flat against ground, 3/4 overhead isometric view, flattened footprint 2.5 times wider than high. Friendly simple readable shapes, subtle central vein at most, polished soft hand-painted cartoon game finish. Each leaf a small ground fleck at final game scale. No upright plants, branches, tall grass, flowers, rocks, pot, wind, motion, ground, soil disk, opaque coloured patch, shadow blob, halo, glow, frame, text or grid. Native transparent background outside each leaf and throughout gaps. Plenty of transparent margin.",
+    "references": [
+      "references/native-Dec_Grass_4.png",
+      "references/current-town.png"
+    ],
+    "originalPath": "D:\\Codex\\Home\\generated_images\\01a1dd61-863a-7610-845b-6efb2ed6366d\\exec-00af3d7b-d275-4f11-a586-ef6005e76fab.png",
+    "savedFile": "leaves.png",
+    "sha256": "544671123e15a83c5bd9531e62fca21ced8dfc9be6d60b4c4434afb4ec89ae44",
+    "size": [
+      1983,
+      793
+    ],
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "model": "not exposed by built-in host tool",
+    "estimateUsd": null,
+    "costNote": "No separate API/CLI used; host tool does not expose a per-call USD estimate."
+  },
+  {
+    "id": "scuff-refined",
+    "route": "built-in image_gen",
+    "originalPath": "D:\\Codex\\Home\\generated_images\\01a1dd61-863a-7610-845b-6efb2ed6366d\\exec-7eec7893-2c5f-47f4-b723-d6be2d2b390e.png",
+    "prompt": "Precise colour refinement of the attached transparent ROAD SCUFF DECAL only. Preserve the same separated irregular flat scuff shapes, transparent gaps and full transparent canvas. Change all scuff paint to DARKER WARM OCHRE-BROWN, around RGB(151,112,61), with subtle variation from (143,105,56) to (166,127,73). It must read as compacted slightly darkened dirty wear on a road whose average is RGB(183,138,78), not gray, pink, pale dust, highlights or stones. Remove the existing gray-beige cool cast. Keep softly feathered painted edges and restrained material variation. Completely FLAT ground marks, no shadows or raised relief. Do not add any objects, ground rectangle, backdrop, white halo, grain, text or border. Preserve native transparent alpha outside the marks and gaps. This image is a small isolated compositing decal, not a scene.",
+    "references": [
+      "creation/scuff.png"
+    ],
+    "savedFile": "scuff-refined.png",
+    "sha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "size": [
+      2061,
+      763
+    ],
+    "art_source": "host_image",
+    "model": "not exposed by built-in host tool",
+    "estimateUsd": null,
+    "costNote": "No separate API/CLI used; host tool does not expose a per-call USD estimate."
+  }
+]

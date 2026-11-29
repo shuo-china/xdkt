@@ -1,0 +1,86 @@
+{
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "attachment": "art-source/skills/cisha-style-only-20261123/generated-right.png",
+  "attachmentSha256": "dee1acf43de91b305c73310e814dcfb450d11da57951bf39c7da3ba8e2dc6aec",
+  "inbetweensSha256": "fa4be08d8a7c1f81739cb6601fffe33f41119c1adf3f02060c3895495ef740d1",
+  "master": "art-source/skills/cisha-release-six-20261123/atlas.png",
+  "runtime": "assets/resources/art/cisha-extension.png",
+  "sha256": "e328f47de6915422c157508497fca541344d2582bd9ea2623ce1ebd463c82333",
+  "frames": [
+    {
+      "frame": 1,
+      "ms": 255,
+      "anchor": [
+        352.8933462466514,
+        388.8237515439051
+      ],
+      "nativePerPixel": 0.22556390977443608,
+      "nativeReach": 38.62329781138401,
+      "source": "attachment",
+      "sourceCell": 1
+    },
+    {
+      "frame": 2,
+      "ms": 289,
+      "anchor": [
+        306.0203331457375,
+        380.84100705307884
+      ],
+      "nativePerPixel": 0.19770258980785296,
+      "nativeReach": 47.46188970806796,
+      "source": "inbetween",
+      "sourceCell": 1
+    },
+    {
+      "frame": 3,
+      "ms": 323,
+      "anchor": [
+        236.3040371848693,
+        372.65114736630505
+      ],
+      "nativePerPixel": 0.16984126984126985,
+      "nativeReach": 56.3004816047519,
+      "source": "attachment",
+      "sourceCell": 2
+    },
+    {
+      "frame": 4,
+      "ms": 357,
+      "anchor": [
+        195.60260131384808,
+        370.03570813421163
+      ],
+      "nativePerPixel": 0.17874475460682357,
+      "nativeReach": 69.80119428056129,
+      "source": "inbetween",
+      "sourceCell": 2
+    },
+    {
+      "frame": 5,
+      "ms": 391,
+      "anchor": [
+        160.1854961430343,
+        367.231873896638
+      ],
+      "nativePerPixel": 0.18764823937237732,
+      "nativeReach": 83.30190695637069,
+      "source": "inbetween",
+      "sourceCell": 3
+    },
+    {
+      "frame": 6,
+      "ms": 425,
+      "anchor": [
+        129.974732874317,
+        364.55980533360736
+      ],
+      "nativePerPixel": 0.19655172413793104,
+      "nativeReach": 96.80261963218008,
+      "source": "attachment",
+      "sourceCell": 3
+    }
+  ],
+  "fadeStartMs": 510,
+  "endMs": 570
+}

@@ -1,0 +1,44 @@
+{
+  "tool": "built-in image_gen",
+  "source_path": "E:/game/传奇图鉴/02_装备/名称参考图/圣战项链_items_229.png",
+  "source_canvas": [
+    32,
+    25
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    31,
+    25
+  ],
+  "source_subject": [
+    31,
+    25
+  ],
+  "scale": 8,
+  "target_subject": [
+    248,
+    200
+  ],
+  "generated_canvas": [
+    1397,
+    1126
+  ],
+  "final_canvas": [
+    248,
+    200
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    248,
+    200
+  ],
+  "final_alpha_extrema": [
+    0,
+    255
+  ],
+  "final_sha256": "2a6183830ff22c4cb7d4079d7d501fee4cd372831b2a85705d06154c89c8d944",
+  "prompt": "prompt.txt",
+  "postprocess": "System.Drawing HighQualityBicubic exact size export, removed empty last row and refitted to target"
+}

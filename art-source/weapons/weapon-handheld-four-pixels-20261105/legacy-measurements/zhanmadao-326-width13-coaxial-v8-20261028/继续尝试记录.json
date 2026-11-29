@@ -1,0 +1,121 @@
+[
+  {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "29d8d0e0-f8f2-4dfb-9c95-8a3557301190",
+    "prompt_file": "生成提示词-握段继续01.txt",
+    "output_created": false,
+    "source": "斩马刀-三稿.png",
+    "note": "用户要求继续后，以相同握段局部校准任务重试内置生图；未切换工具或改写任务绕过拦截。"
+  },
+  {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "521f1a91-64c0-4b38-aad1-3f5d919cdb2f",
+    "prompt_file": "生成提示词-握段继续02.txt",
+    "output_created": false,
+    "source": "斩马刀-三稿.png",
+    "note": "用户再次要求继续尝试后，重试相同的内置生图握段修正；没有生成新图。"
+  },
+  {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "8b6b70f2-22b2-4a5f-99f4-1ec724477fad",
+    "prompt_file": "生成提示词-握段继续02.txt",
+    "output_created": false,
+    "note": "本轮开始，继续重试原局部握段修正；未产出新图。"
+  },
+  {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "29a28221-8f57-4215-861e-dc17021a6ddf",
+    "prompt_file": "生成提示词-共轴v2.txt",
+    "output_created": false,
+    "note": "共轴v2局部修正被拦截，未产出新图。"
+  },
+  {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "d218da17-8ef1-4f0d-9843-522a7057911e",
+    "prompt_file": "生成提示词-共轴v2.txt",
+    "output_created": false,
+    "note": "相同共轴v2修正重试仍被拦截，未产出新图。"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-独立重绘01.txt",
+    "output_file": "斩马刀-独立重绘01-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-独立重绘01尺寸校准.txt",
+    "output_file": "斩马刀-独立重绘01-尺寸校准原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-独立重绘01握段校准.txt",
+    "output_file": "斩马刀-独立重绘01-握段校准原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-独立重绘01末轮微调.txt",
+    "output_file": "斩马刀-独立重绘01-末轮微调原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v1.txt",
+    "output_file": "斩马刀-共轴v1-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴独立重绘v3.txt",
+    "output_file": "斩马刀-共轴v3-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v4柄组对齐.txt",
+    "output_file": "斩马刀-共轴v4-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v5视觉对齐.txt",
+    "output_file": "斩马刀-共轴v5-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v6尺寸校准.txt",
+    "output_file": "斩马刀-共轴v6-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v7木剑握段对照.txt",
+    "output_file": "斩马刀-共轴v7-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  },
+  {
+    "status": "success",
+    "prompt_file": "生成提示词-共轴v8握段微调.txt",
+    "output_file": "斩马刀-共轴v8-原图.png",
+    "output_created": true,
+    "generator": "built-in image_gen"
+  }
+]

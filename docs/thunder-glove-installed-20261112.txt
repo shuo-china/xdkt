@@ -1,0 +1,21 @@
+雷霆手套外观接入：thunder-glove-installed-20261112
+
+用户确认本聊天生成图后要求“替换到游戏”。将该512×512透明PNG原字节替换普通雷霆护腕，未重绘、缩放或旋转，接入阶段0生图、0单独计费AI API。
+游戏名称保持雷霆护腕，ID bracelet-thunder-wristguard-8x-20261030、手镯分类、名器、rank9、攻击1–4、dropIconScale0.40625和meta UUID均不改；强化雷霆护腕保持原图。
+运行图SHA256：904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f。
+RGBA512×512，alpha边界[0,3,512,508]，可见主体512×505，宽顶边。仅1个运行PNG变化，其余4995项assets文件保持。
+
+权威登记：art-source/ui/thunder-glove-installed-20261112/registration.json。
+inventory总登记仅更新目标行并保留previousApprovedReceipt，active追加thunderGloveOverrideSource，旧两护腕来源仍保留以记录强化款；alpha-bounds仅改目标项。resource-manifest仅更新目标行，其旧SHA已与本装备历史原图字节核实。
+确认PNG、生成原稿、三参考、图鉴items766身份、原始提示词和导出脚本在同名source/creation；被替换图、catalog、PNG meta及各登记原件保存在before，不覆盖。
+inventory-redesign.py接受新active来源；thunder-bracers-handpaint.py的verify/compiled跟随新来源，旧安装器拒绝重复，旧rollback仍通过收据检查拒绝覆盖新图。
+
+验证：typecheck、Creator36及finish-build、63件装备运行与编译PNG字节核对通过。Chrome1280×900、390×844、320×568独立上下文检查真实加载PNG SHA、背包及详情、装备及详情、左手镯穿戴、掉落、关闭、刷新；错误及警告均0。主9400另完成390复核。正常背包预览前后localStorage一致。实拍与browser-validation.json、main-smoke-validation.json在reports同名目录。
+未操作用户正式浏览器或正式存档，未测实体手机和完整经济；无TS或玩法修改，未重复既有TS单测及已知旧monster-pixels来源验证失败项。
+qa-history记录了快照复制未结束时验证服务提前启动的错误；复制完成后重新启动并通过全部验证，运行图不受影响。
+
+复核：python -X utf8 tools/thunder-glove-approved.py verify
+编译核对：python -X utf8 tools/thunder-glove-approved.py compiled
+全63装备核对：python -X utf8 tools/inventory-redesign.py compiled
+入口：http://127.0.0.1:9400/ → 背包或装备 → 手镯 → 雷霆护腕。
+后续勿用旧护腕形态覆盖本次手套，也勿将本次图替换到强化雷霆护腕。

@@ -1,0 +1,101 @@
+{
+  "revision": "monster-five-actions-20261105",
+  "passed": true,
+  "activeMonsters": 28,
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "die",
+    "hurt"
+  ],
+  "totalActions": 140,
+  "newHurt": 15,
+  "removedOriginalClips": 39,
+  "retainedGeometryError": 0,
+  "newHurtFootEndpointError": 0,
+  "nativePoses": 10004,
+  "nativeVertices": 19486372,
+  "nativeRetainedError": 0,
+  "nativeHurtEndpointError": 0,
+  "browserGroups": [
+    {
+      "channel": "chrome",
+      "width": 1280,
+      "height": 900,
+      "previewStates": 840,
+      "fieldKinds": 28,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "chrome",
+      "width": 390,
+      "height": 844,
+      "previewStates": 840,
+      "fieldKinds": 28,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "msedge",
+      "width": 320,
+      "height": 568,
+      "previewStates": 840,
+      "fieldKinds": 28,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "compiledResources": 84,
+  "completeCompiledTS": [
+    "DemoGame.ts",
+    "MonsterTestViewer.ts",
+    "MonsterConfig.ts",
+    "Battle.ts",
+    "DisplaySettings.ts"
+  ],
+  "scope": {
+    "changed": [
+      "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "assets/resources/spine/chicken/ChickenPixels.json",
+      "assets/resources/spine/deer/DeerPixels.skel",
+      "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "assets/resources/spine/orc/OrcPixels.skel",
+      "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "assets/resources/spine/sheep/SheepPixels.json",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/MonsterConfig.ts",
+      "assets/scripts/MonsterTestViewer.ts"
+    ],
+    "added": [],
+    "removed": []
+  },
+  "PNGAtlasMapsRostersEconomyBattleAndDisplayScalePreserved": true,
+  "originalsArchived": "art-source\\monsters\\monster-five-actions-20261105\\before",
+  "imagegenCalls": 0,
+  "paidApiCalls": 0,
+  "physicalPhoneTested": false,
+  "formalBrowserOrStorageTouched": false
+}

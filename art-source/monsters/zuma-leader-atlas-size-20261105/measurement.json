@@ -1,0 +1,72 @@
+{
+  "revision": "zuma-leader-atlas-size-20261105",
+  "reference": {
+    "练功师": {
+      "id": "appr-72",
+      "preview": "E:\\game\\传奇图鉴\\07_怪物\\怪物形象\\appr-72\\预览.png",
+      "frame": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon8\\frames\\000760.png",
+      "measurement": {
+        "canvas": [
+          68,
+          85
+        ],
+        "bounds": [
+          0,
+          0,
+          36,
+          71
+        ],
+        "width": 36,
+        "height": 71,
+        "sha256": "eec62dac8ee3e8fea38e50570a83a8059fb80e701347bdc89c47f8b5dd4055f6"
+      }
+    },
+    "祖玛教主": {
+      "id": "appr-63",
+      "preview": "E:\\game\\传奇图鉴\\07_怪物\\怪物形象\\appr-63\\预览.png",
+      "frame": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon7\\frames\\001380.png",
+      "measurement": {
+        "canvas": [
+          140,
+          111
+        ],
+        "bounds": [
+          0,
+          0,
+          101,
+          111
+        ],
+        "width": 101,
+        "height": 111,
+        "sha256": "f99720d4d14c2da83db56820a88d9169ced622ddfd71357943fca87c13a507b8"
+      }
+    }
+  },
+  "M": {
+    "name": "Troll",
+    "source": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Troll.prefab(9bf886348640d0636546144a3a4b5511)_4dd011059888\\Troll_5963516692234366690.png",
+    "sha256": "1d108e2adc4f74503cd4bd0d02233770c7a5e03f6fb88c89ba3cac3dba9bd67e",
+    "reason": "Muscular humanoid monster, shoulder/wrist armor, tusks; style reference only, not the size denominator."
+  },
+  "method": "Exact atlas card stand frame, direction 4; exclude transparent pixels and original checkerboard shadow color RGB(16,8,8). Include horns, armor, hands and feet. No card canvas or ground shadow counted. Source files unchanged.",
+  "trainerTargetHeight": 320,
+  "h": 1.5633802816901408,
+  "w": 1.4225352112676057,
+  "targetWidth": 455,
+  "targetHeight": 500,
+  "previous": {
+    "height": 500,
+    "width": 358.45588235294116,
+    "shadowX": 0,
+    "shadowWidth": 260,
+    "previewBounds": [
+      -370,
+      -30,
+      420,
+      560
+    ]
+  },
+  "scaleX": 1.2693333333333334,
+  "scaleY": 1.0,
+  "newImageGenerationCalls": 0
+}

@@ -1,0 +1,46 @@
+--- before/PickupFeed.ts
++++ after/PickupFeed.ts
+@@ -6,9 +6,11 @@
+ type Row={root:Node;icon:Sprite;label:Label;opacity:UIOpacity;serial:number};
+ export const PICKUP_ART={experience:'art/pickup-feed-transparent/experience/spriteFrame',
+     gold:'art/pickup-feed-transparent/gold/spriteFrame',yuanbao:'art/pickup-feed-transparent/yuanbao/spriteFrame'} as const;
+-const RESOURCE_ICON_SIZE=46;
++const RESOURCE_ICON_HEIGHT=46;
+ // Exact non-transparent bounds in the original PNGs; discard padding without repainting the art.
+ const RESOURCE_ICON_RECTS={experience:[1,3,1032,442],gold:[5,2,109,104],yuanbao:[7,6,143,94]} as const;
++const RESOURCE_ICON_LEFT=10;
++const RESOURCE_LABEL_LEFT=RESOURCE_ICON_LEFT+Math.max(...Object.values(RESOURCE_ICON_RECTS).map(r=>r[2]/r[3]*RESOURCE_ICON_HEIGHT))+14;
+ 
+ /** Passive screen-space feed; no input listeners or BlockInputEvents. */
+ export class PickupFeed {
+@@ -96,7 +98,7 @@
+             row.label.string=pickupQuantity(entry.reward.amount);
+             const reward=entry.reward,icon=row.icon;
+             row.label.fontSize=reward.kind==='equipment'?25:29;
+-            let width=244,tint=new Color(10,17,9);
++            let width=244,labelLeft=83,tint=new Color(10,17,9);
+             if(reward.kind==='equipment'){
+                 const item=this.items.find(i=>i.id===reward.itemId)!;
+                 const layout=equipmentIconLayout(item,{baseWidth:400,baseHeight:400},58);
+@@ -108,13 +110,17 @@
+                 tint=new Color(...color);
+                 width=Math.min(this.parent.getComponent(UITransform).width-12,Math.max(244,98+Array.from(item.name).length*29));
+             }else{
+-                icon.spriteFrame=this.frames[reward.kind];icon.node.angle=0;icon.node.setPosition(33,0);
+-                const r=this.frames[reward.kind].rect,fit=RESOURCE_ICON_SIZE/Math.max(r.width,r.height);icon.node.getComponent(UITransform).setContentSize(r.width*fit,r.height*fit);
++                icon.spriteFrame=this.frames[reward.kind];icon.node.angle=0;
++                const r=this.frames[reward.kind].rect,fit=RESOURCE_ICON_HEIGHT/r.height,iconWidth=r.width*fit;
++                icon.node.getComponent(UITransform).setContentSize(iconWidth,RESOURCE_ICON_HEIGHT);
++                icon.node.setPosition(RESOURCE_ICON_LEFT+iconWidth/2,0);
++                labelLeft=RESOURCE_LABEL_LEFT;width+=labelLeft-83;
+                 row.label.color=reward.kind==='experience'?new Color(185,255,125):new Color(255,221,112);
+             }
+             row.root.getComponent(UITransform).setContentSize(width,58);
+-            row.label.node.getComponent(UITransform).setContentSize(width-98,44);
+-            row.label.node.setPosition(83+(width-98)/2,0);
++            const labelWidth=width-labelLeft-15;
++            row.label.node.getComponent(UITransform).setContentSize(labelWidth,44);
++            row.label.node.setPosition(labelLeft+labelWidth/2,0);
+             const background=row.root.getChildByName('PickupBackground'),wash=background.getComponent(Graphics);
+             background.getComponent(UITransform).setContentSize(width,48);wash.clear();
+             for(let x=0;x<width;x+=4){wash.fillColor=new Color(tint.r,tint.g,tint.b,Math.round(54*Math.sin(Math.PI*x/width)));wash.rect(x,-24,Math.min(4,width-x),48);wash.fill();}

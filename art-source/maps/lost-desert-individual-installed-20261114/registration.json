@@ -1,0 +1,743 @@
+{
+  "revision": "lost-desert-individual-installed-20261114",
+  "status": "installed and verified",
+  "mapId": "lostDesert",
+  "name": "迷失沙漠",
+  "worldSize": [
+    160,
+    160
+  ],
+  "sourceSize": [
+    10240,
+    10240
+  ],
+  "pixelsPerWorld": 64,
+  "displayScale": 0.7692307692307693,
+  "generationCalls": 23,
+  "successfulCalls": 23,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "art_source": "host_image",
+  "individualMasters": 23,
+  "independentPlacements": 1555,
+  "groundChunks": 100,
+  "runtimeTextures": {
+    "assets/resources/maps/lost-desert-individual-installed-20261114/bones-large.png": "31c1699c2dbef1e1c2943aea1d09890e076619fd3ff82a409407c375fcd22bdf",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/bones-small.png": "9e80636838f9e01aff26d5fa6fc6cdc1f0e17d46260162428e06e5e039f4f10b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/brazier.png": "587657c2957135b1059aba41903f6af201644edad151fc83f8d2d8ca41f8fbc4",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/cactus-branch.png": "516a9ef22e62894b5103bd39effa051a4bed791305fe3e2661d13c85191cf7d2",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/cactus-round.png": "de61790588731144eed836460cd713e6795649899a7dbece9f9bc920dcd36dd2",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/column.png": "906dcd9457951604503f8fe9fdc73d81590547103459efb5c864c03e892096a8",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/dry-grass.png": "57ff3a79492a73b2d9b5f17f6d95306149b29b556c2690a476a099d0b8f0e481",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/gate-broken.png": "00f50898917a581de1492ab9d90174c72bbdb762ba6d59914fa282c09d0ea9a3",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/gate.png": "1d66adabe412d0630124204248395071a754b19f5caa97de6916dfa12a3fbe21",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-0.png": "d8c0f4d9ed98848d6eab0e378028ad5540ecab2207fab6027fee5d8874a8dff7",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-1.png": "196a470f171b06379f9d13a7022ffe0c8aa09a74fe4c7143249e74518ec30649",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-2.png": "db279deb1bbc63830762cbbce95689906ecc27426820a1814cdf95e36ea18e0a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-3.png": "f131a4468c35c124d81c344d73d55be6d7240f9c80065c791d5520055d2e61b8",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-4.png": "36bc16b6a714ef8bf140e326595f3c8f073a3452c402f231f887666b3b25b7ba",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-5.png": "730b55fccb6fcda13d122a9db2d6f3455584edc1abe33083b8cf2e3cf581cb7d",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-6.png": "c909a93b16ced7fe453859f55992bd0c1a02484f5f495a5ffe71cdc37ef8ca83",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-7.png": "ab682ac2f0e58717068764ca762e6e1c1f2e314085e4d43b238783423b1c0052",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-8.png": "4bd1866884f1ebaa013408076ae6fd9d81dd5706d1f9a24ae02bafc445979403",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-0-9.png": "06d3307ba6538527f4a6fed9e5f70961740aa6eb885f70a87292db3400e3cd90",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-0.png": "b4f3a234e0ceaf0f29af1d307ba886014938c281ce757ef8773100b1eee44521",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-1.png": "60a5ebb038b4c97d51959c820e508fd82d6604919ce3bf6324e99c75a94fe7af",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-2.png": "bf206bebdd4d05356d4794ab49486df4af7de56f0d7a5e46d1c2e025985572aa",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-3.png": "0825ce12387942f02f54d75f5764b475c3b7b2a745c82c022d36550edb4c63f1",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-4.png": "5a5a6439da55fd55eae347a7030d15eb4936e783e1d4f9ed97f5e536f6d98bc0",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-5.png": "ba9fb58d1d1914463c73cba6f1eef51425448500e79db7e0214bcc8e92fe266b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-6.png": "0d6950f4fddcc238235566192533ed1c6a03740b00daf50c330b66572e61dbab",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-7.png": "c1328d1bcd3c79753e013df0d5bf3c9c3475db435f55fb5f2bbaf6d2e2fbeb4d",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-8.png": "d3efbdc7d4c7e795ba766b59dee17c52b482f8a3954dba8afe3fea1cbbf35b26",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-1-9.png": "04d7c09bcb4ef15fdef44416b722e1e5b2b4207bb370ab7567bb9a131f025f76",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-0.png": "ccbe854627337f9c0ad1b7e43ed5a731a9bb37df4b0200007dc290a7158d147a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-1.png": "12e1c10cbaa145577b681e7c7665703929754eb3487d0e4ff87d190a97ff6d7b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-2.png": "0c8dc1449c023009602aa975d7e729ca675a443243eaf5115b1cadc6c6a6d411",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-3.png": "3da3eed7b7d7cb55b8defb7ca510ebd6f248d6eea65218103840081a148bfb88",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-4.png": "1da0281ed1a0bd175d93b907c0c5781d2fdfaf55e12526fc12f691a425f1c446",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-5.png": "2882a749a177df926f6c9e708cae04c9dd1c64cfc2dad659df3cfc3387886a62",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-6.png": "935ea0a524e85a46137155903cf82cb4b3718e82a6127bdfb2c2fcec0643f6ce",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-7.png": "a8328e6cbe1d6d15a60cd6c51cf45037bb24e13c3fc455662c790d2887bbdd21",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-8.png": "e48e7a853d25e318e52f145e09a53c5f9dca7ec753028e20257564819d242d19",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-2-9.png": "5556040ecc457c23ac5c530350ed5ee182d62611803deade64f114488937b1f6",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-0.png": "102a697d8c3761afce1645bfc0310f9b876d68137f2b4ca9048d50ae2bf16faf",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-1.png": "57c1b1177560e3a02c62b282059575b6e23f9fb20bcdfd26ca33f7400eff30e3",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-2.png": "198919cb1c7786dc26d722020ed6d10389e4746c0dccae3023c267097fa6cdbd",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-3.png": "0f83e7b41d91c7804bab3085d7949b7bdc0a3836633bc2c819c77714c4629e6b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-4.png": "90cc672f8765ce58ab5b5200953873cc3d1b8501e12147a38bc15b37a2489873",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-5.png": "c1b2dcabbe73482b948fa753df4018fce897d6a6098148b412e0f46fe73c6320",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-6.png": "0e03fe683c295f4fcd7a0377ecc298c13dbdc7914986e949603681aab8442638",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-7.png": "da17d0f2f590790fcb500c325cd088e8931ec6a95f88195e51b10c9e5701ee1f",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-8.png": "a70fcfdc7e5d8f971768f0fa9501c3d9427e0e2756086d94f71ccd498d76991a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-3-9.png": "9861aa00b2575741c1fe4cf5fdf6a73d9d0d04042f4a5ef76c15a7eea1ac8b77",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-0.png": "98cfaad47dbcfeec785feb06bd52cc8d8b647955f7f6c9d689a0689ccc2fd543",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-1.png": "7dffb59671b6449b74f56a62710350144c0e9dc5b941b9ec2028150e17645706",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-2.png": "0f14aca291fe17f238fbe4363277e0b43e6a748091b8caac300c3281cd23604f",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-3.png": "02783603ac606c78cd81d94728e5efb7aff2a1c5241ccaa329cde410f147907e",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-4.png": "b4a65029adb9b4770640c99a041bac2a8f56d8c2ca36e550a781be3f4d0eba37",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-5.png": "ecdf815e58be765055f7efa97a6af1a4122b6207e72da4998ba24030efa43de0",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-6.png": "a01442836081bcd057aefb54b6b8e7b2d1bc1a8cf535289c4fdc3cfadf81bd5a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-7.png": "c99f32301720574be52cd0520c9cd34f5271ca202048a6a143540a4848411b47",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-8.png": "6c630ce1c985a33bb1a38908a9b00f1652a76d51cad942bbe35a55434efa51cd",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-4-9.png": "d25afd24704458edc16a18f47cc63ecbb109624763784b123b89a39a8220965a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-0.png": "704f11be1359bb5b0319180d628709e039ba0dee08a308988333568915ffdba2",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-1.png": "f6f410db038e2f1f23c1f6b7cdc4e959518fd8942c9442400a3a59560b2cd310",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-2.png": "9c7e4341c77b0ea50e92250753356ddca2451a019d25dfea2454d23d0017d48f",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-3.png": "37bc054858071bc4366447be8771fa55b42a3adb39f43d66c0db5506e1c62cf3",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-4.png": "ceecdacd188a6d312e5257df73241173fdfbf9c8c075862ce7fe389688a0a76e",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-5.png": "9b884d65e1f59eb9137fa0d7a3ed24e28af1aa18339adf1072ce913c9acf0d88",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-6.png": "523e6a029933f031b869d90afd40376b790325af0c0cf3ab7d5a52224232721e",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-7.png": "ec7c0f6478d7e1c6d3b883cd0ab7262bab579070bdb7a087ed449918570f904c",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-8.png": "308a200cf18dbccd3b4a86a3ef52a683f737771a677d94dbc21cdcdcf97f83a5",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-5-9.png": "062c16f2a8de57a00531e9e9253f0d94918bf35232becb80ddfe76b3eeb83c58",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-0.png": "02e408d83912c816c1eda38ae8d4d5160542225fd20f530c6c16f5befd8229d9",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-1.png": "f6d9efb57a7dc4738ce640c7986e821c40d65f2b0412251f0bd274a2d2ad5990",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-2.png": "61dd31028910c68a35e74bfb4a6be6c13929d18e3eb9b1f730c5ca3f7628f52b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-3.png": "c17a6f8b4b45c2d849be0eb8b9871789c3135dfc956bfcdc07653c587c6710c7",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-4.png": "2be4d5490cc967c000861d0280a3cf96126297d89fe84579cc8bb7a3ffa40281",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-5.png": "bfed4ead66fc8939aa6080166f098afe35ebcd0f5c543dcd36dbee4cdc25fb0a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-6.png": "f22408742d3072858eb010a6683a8da26485cf952e7da4868be037a7c9c76d8a",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-7.png": "049ac6f9bc075961ccd129486a071d6e9480ae3d32b30efba27b659236fa6c03",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-8.png": "894031a15e0df066e7e4cbde57fe4e833ea551c33fd02bebb07af6b5fc80df3f",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-6-9.png": "0f42e6d9d3d46d0a15158ce451e074856fd98ce9eb6e3f56ed2b4517b43e2519",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-0.png": "8d287f2bc9c5bc51fc7c3cabbd04828993dae569d79e0d691ce4862a61346b01",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-1.png": "92f4c3f5d214fd5eddf261cd43996eb9017f5feef177cdfdd01de4bb88b9887f",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-2.png": "6e1261012fcd6ad64f0f9bd3618bec6b9a4991844addb809b9961dd62bdca906",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-3.png": "35f9c286d83069e578143eab9a85eb584960b99282d9648cbf2073705ec1e5e7",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-4.png": "98a55c581522be4911107aac3d3d99a7e380fcad756c2aa1fc3bcdc53893a64b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-5.png": "63a4c01a23aaa57fa8f785873c27b3b389b293b001f0abd4324c50151a3a026b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-6.png": "f1d9b2a16afa0671b9ffe153cc55a2240612e13dbadcf899a673f98f207d1000",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-7.png": "b697cbfbe9337eeb4a049c6dea30154deff6c1ad220a154b027b45fbef7e138b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-8.png": "b2105dea230c444d707ef30ff9cf2c4e9e514b708c3535223c8a50176c7235b8",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-7-9.png": "43a057fc21321587de74872214ebe8016835331739435def0080a51894513602",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-0.png": "d5eaa7cb87bf85536c7de0c99fb282a4d6329ebe7373de4eae2472febfef0002",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-1.png": "526a4e0c22652fe8af8cc159c965015cd52c0c53df52808ac88129d6d7d49fc6",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-2.png": "0dd8e2c678df38cfbe339eb6bd9fd33e93c05f4ba24b19ad1467a9f55917ad39",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-3.png": "396eb6a5abdc376148d729dc652ae47d797f4c5cd1133bab43232921bfbc1999",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-4.png": "7f885237bff27966b1de031b892a5076b1e1e18a82b239c82770f637adfb0b65",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-5.png": "f54787d97fe1e473b55dba69f591cf597ff63835af4269799a1747d95778aba1",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-6.png": "413ddb43ac1d6119bac68e453bfeb52a1f64b4c7cf3fe97b5a5eb4fbb89c942c",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-7.png": "fb6932ce05fb7a09be5eb62cea7b9421671fa56f72d87235845d0486a0fa99e2",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-8.png": "5cbdd7ac029025dc8215d25c809e109a4b7557c17c031ff4dc86b51376ba9d63",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-8-9.png": "c332b5732399ce97988f70f67f84eaaebfbe34cd752518d52177533eb6f3eeeb",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-0.png": "5cae550a81c7cdcc4e7018e3dfb0fbaad86fbe363d56f41b97958aa268c07b6c",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-1.png": "40f18e36215464f9dc767a922f1d3145cbbe8c4cfb22fa28f88c68a55e76ad42",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-2.png": "eb38630f322ebe247ede470f3edf00b642436b661cc578e19d2b6e2437aace43",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-3.png": "1e5c7fe4eb4446d8cd81fedccd4a4a83e599d7ba4e3fc3e6915a9f6ec4537d0d",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-4.png": "5913eaea52d5a3ddd194eab5af69973fa4cbcbcbd75403045f28855f5395e9d2",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-5.png": "b5139236254a8e5ed41f13efe7f718b3886669982d659e11a157cce04d6bc5b6",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-6.png": "fe1a3849c3f7892ff5a90557fca9ad70f1ba8ff6d9e1f4aae346cc664802467e",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-7.png": "70954e9b694639767987a854ab4214a406b8dd5214b2166a6233190b7356c709",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-8.png": "a6b293845ea5b7783de4dc434584e1a9d59655a5e230319d7b1c3711518233e0",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/ground-9-9.png": "533762f4131edf8bed43e06002a0899e76ee307a23c286c7be525ee2224f978b",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/hut.png": "2953f0ec3434c2e2424996e71aee2d4c2ca1ce6cc9454dd51efd7f538c84e795",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/obelisk.png": "3ece0f4324fffac60d614fcc819ba85423a1fea2b92d2a510e0e22b541bd3052",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/paving.png": "c844b9165c553502673c332ed47e86679c35b5008af8be80840799b1aeb03a9d",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/pot.png": "3b3d8d771f622cd7a2cb440aa95a62f70484200a1be09a1d102cab40f25619fc",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/pyramid.png": "109e3d6a0ff839dcd7009bf7ec031530df9f8fba9cde72e54d21373f5bed6673",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/rock-large.png": "29b2f5ec58f7d692e69e17b03094cf0418df060cf30b9e7ae3601babb2106643",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/rock-small.png": "08d9561076dbd7b11f78ae13636b9b010c178aa42653842d7de0607be83267d7",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/sphinx.png": "3296cde8d92f91e3dbd9bf7562589d6a3a71d4118420304f9e9e14c3d83b861c",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/tree.png": "b1f896798bc60a5f32e4ccfdcbd34d929212c382cbc09bbfadc409f379cd31e1",
+    "assets/resources/maps/lost-desert-individual-installed-20261114/wall.png": "88a7f3690b6f4fbcfa1c19e36a585490251e93b0b1ff81151b4a3a0a89a2c5a6"
+  },
+  "runtimeConceptRGBPixels": 0,
+  "wholeMapPictureRuntimeTextures": 0,
+  "originalTopHeroesTextureReuse": 0,
+  "scaleAudit": {
+    "world": [
+      160,
+      160
+    ],
+    "sourcePixelsPerWorld": 64,
+    "displayScale": 0.7692307692307693,
+    "actorAndCameraSourceUnchanged": true,
+    "items": [
+      {
+        "id": "pyramid",
+        "targetWorld": [
+          15.21,
+          13.05
+        ],
+        "actualWorld": [
+          15.530372492836676,
+          13.05
+        ],
+        "scale": 0.7977077363896848
+      },
+      {
+        "id": "sphinx",
+        "targetWorld": [
+          8.411,
+          6.396
+        ],
+        "actualWorld": [
+          7.4227422096317275,
+          6.396
+        ],
+        "scale": 0.3865382436260623
+      },
+      {
+        "id": "gate",
+        "targetWorld": [
+          5.98,
+          5.54
+        ],
+        "actualWorld": [
+          5.639461400359067,
+          5.54
+        ],
+        "scale": 0.3182764811490126
+      },
+      {
+        "id": "gate-broken",
+        "targetWorld": [
+          5.52,
+          5.38
+        ],
+        "actualWorld": [
+          4.770044286979628,
+          5.38
+        ],
+        "scale": 0.304977856510186
+      },
+      {
+        "id": "column",
+        "targetWorld": [
+          1.37,
+          4.17
+        ],
+        "actualWorld": [
+          1.357009493670886,
+          4.17
+        ],
+        "scale": 0.14075949367088608
+      },
+      {
+        "id": "hut",
+        "targetWorld": [
+          6.0,
+          5.8
+        ],
+        "actualWorld": [
+          6.730792377131394,
+          5.8
+        ],
+        "scale": 0.37231695085255767
+      },
+      {
+        "id": "obelisk",
+        "targetWorld": [
+          2.1,
+          4.67
+        ],
+        "actualWorld": [
+          1.927045977011494,
+          4.67
+        ],
+        "scale": 0.17177011494252872
+      },
+      {
+        "id": "rock-large",
+        "targetWorld": [
+          3.72,
+          2.98
+        ],
+        "actualWorld": [
+          3.72,
+          2.4891851851851854
+        ],
+        "scale": 0.19595061728395063
+      },
+      {
+        "id": "rock-small",
+        "targetWorld": [
+          2.4,
+          1.9
+        ],
+        "actualWorld": [
+          2.4,
+          1.5292225201072385
+        ],
+        "scale": 0.13726541554959784
+      },
+      {
+        "id": "wall",
+        "targetWorld": [
+          3.4,
+          2.3
+        ],
+        "actualWorld": [
+          8.236802030456852,
+          2.3
+        ],
+        "scale": 0.37360406091370557
+      },
+      {
+        "id": "tree",
+        "targetWorld": [
+          2.67,
+          4.31
+        ],
+        "actualWorld": [
+          4.542188552188551,
+          4.31
+        ],
+        "scale": 0.30958473625140287
+      },
+      {
+        "id": "cactus-branch",
+        "targetWorld": [
+          2.21,
+          3.35
+        ],
+        "actualWorld": [
+          2.21,
+          3.1724193548387096
+        ],
+        "scale": 0.15208602150537634
+      },
+      {
+        "id": "cactus-round",
+        "targetWorld": [
+          2.01,
+          1.9
+        ],
+        "actualWorld": [
+          1.7369261477045908,
+          1.9
+        ],
+        "scale": 0.12135728542914172
+      },
+      {
+        "id": "dry-grass",
+        "targetWorld": [
+          1.7,
+          1.2
+        ],
+        "actualWorld": [
+          1.7,
+          0.8852459016393442
+        ],
+        "scale": 0.10491803278688525
+      },
+      {
+        "id": "bones-large",
+        "targetWorld": [
+          5.51,
+          5.02
+        ],
+        "actualWorld": [
+          5.794570312499999,
+          5.02
+        ],
+        "scale": 0.31375
+      },
+      {
+        "id": "bones-small",
+        "targetWorld": [
+          1.26,
+          0.65
+        ],
+        "actualWorld": [
+          1.2038847117794487,
+          0.65
+        ],
+        "scale": 0.05213032581453634
+      },
+      {
+        "id": "brazier",
+        "targetWorld": [
+          0.94,
+          1.1
+        ],
+        "actualWorld": [
+          0.8712871287128714,
+          1.1
+        ],
+        "scale": 0.06970297029702971
+      },
+      {
+        "id": "pot",
+        "targetWorld": [
+          0.8,
+          1.0
+        ],
+        "actualWorld": [
+          0.8,
+          0.8878155872667399
+        ],
+        "scale": 0.05620197585071351
+      },
+      {
+        "id": "paving",
+        "targetWorld": [
+          1.8,
+          1.1
+        ],
+        "actualWorld": [
+          1.8,
+          1.0907063197026021
+        ],
+        "scale": 0.08565055762081784
+      }
+    ]
+  },
+  "landmarks": [
+    {
+      "name": "pyramid-front",
+      "source": [
+        296,
+        337
+      ],
+      "world": {
+        "x": -42.125,
+        "y": 37.125
+      }
+    },
+    {
+      "name": "pyramid-west",
+      "source": [
+        155,
+        262
+      ],
+      "world": {
+        "x": -60.125,
+        "y": 46.625
+      }
+    },
+    {
+      "name": "north-small-pool",
+      "source": [
+        570,
+        268
+      ],
+      "world": {
+        "x": -7.375,
+        "y": 45.875
+      }
+    },
+    {
+      "name": "oasis-northwest",
+      "source": [
+        852,
+        265
+      ],
+      "world": {
+        "x": 28.375,
+        "y": 49.125
+      }
+    },
+    {
+      "name": "oasis-south",
+      "source": [
+        955,
+        419
+      ],
+      "world": {
+        "x": 41.875,
+        "y": 26.625
+      }
+    },
+    {
+      "name": "sphinx-front",
+      "source": [
+        617,
+        591
+      ],
+      "world": {
+        "x": -1.375,
+        "y": 4.625
+      }
+    },
+    {
+      "name": "central-gate",
+      "source": [
+        623,
+        458
+      ],
+      "world": {
+        "x": -0.625,
+        "y": 21.625
+      }
+    },
+    {
+      "name": "west-camp-upper",
+      "source": [
+        340,
+        650
+      ],
+      "world": {
+        "x": -36.625,
+        "y": -2.875
+      }
+    },
+    {
+      "name": "west-camp-lower",
+      "source": [
+        383,
+        796
+      ],
+      "world": {
+        "x": -31.125,
+        "y": -21.625
+      }
+    },
+    {
+      "name": "southwest-oasis-north",
+      "source": [
+        278,
+        821
+      ],
+      "world": {
+        "x": -44.625,
+        "y": -24.875
+      }
+    },
+    {
+      "name": "southwest-oasis-south",
+      "source": [
+        292,
+        1029
+      ],
+      "world": {
+        "x": -42.625,
+        "y": -51.375
+      }
+    },
+    {
+      "name": "east-small-pool",
+      "source": [
+        1055,
+        784
+      ],
+      "world": {
+        "x": 54.625,
+        "y": -20.125
+      }
+    },
+    {
+      "name": "obelisk-court",
+      "source": [
+        936,
+        973
+      ],
+      "world": {
+        "x": 39.375,
+        "y": -44.125
+      }
+    },
+    {
+      "name": "obelisk-front",
+      "source": [
+        938,
+        1121
+      ],
+      "world": {
+        "x": 39.625,
+        "y": -63.125
+      }
+    },
+    {
+      "name": "south-open-sand",
+      "source": [
+        633,
+        1111
+      ],
+      "world": {
+        "x": 0.875,
+        "y": -61.875
+      }
+    },
+    {
+      "name": "west-perimeter",
+      "source": [
+        85,
+        783
+      ],
+      "world": {
+        "x": -69.125,
+        "y": -19.875
+      }
+    },
+    {
+      "name": "east-perimeter",
+      "source": [
+        1167,
+        875
+      ],
+      "world": {
+        "x": 68.875,
+        "y": -31.625
+      }
+    }
+  ],
+  "spawnRemap": [
+    {
+      "key": "heroSpawn",
+      "old": {
+        "x": -65.25,
+        "y": -86.75
+      },
+      "desired": {
+        "x": -40.78125,
+        "y": -54.21875
+      },
+      "new": {
+        "x": -40.875,
+        "y": -54.125
+      },
+      "clearanceAdjustment": 0.13258252147247765
+    },
+    {
+      "key": "wolfSpawns",
+      "old": {
+        "x": 48.75,
+        "y": -16.75
+      },
+      "desired": {
+        "x": 30.46875,
+        "y": -10.46875
+      },
+      "new": {
+        "x": 30.375,
+        "y": -10.375
+      },
+      "clearanceAdjustment": 0.13258252147247765
+    },
+    {
+      "key": "redBoarSpawns",
+      "old": {
+        "x": 77.75,
+        "y": 24.25
+      },
+      "desired": {
+        "x": 48.59375,
+        "y": 15.15625
+      },
+      "new": {
+        "x": 48.625,
+        "y": 15.125
+      },
+      "clearanceAdjustment": 0.04419417382415922
+    },
+    {
+      "key": "whiteBoarSpawns",
+      "old": {
+        "x": 67.75,
+        "y": 80.25
+      },
+      "desired": {
+        "x": 42.34375,
+        "y": 50.15625
+      },
+      "new": {
+        "x": 43.375,
+        "y": 51.875
+      },
+      "clearanceAdjustment": 2.004389713853072
+    },
+    {
+      "key": "blackBoarSpawns",
+      "old": {
+        "x": -9.25,
+        "y": 11.25
+      },
+      "desired": {
+        "x": -5.78125,
+        "y": 7.03125
+      },
+      "new": {
+        "x": -5.875,
+        "y": 7.125
+      },
+      "clearanceAdjustment": 0.13258252147247765
+    },
+    {
+      "key": "hookCatSpawns",
+      "old": {
+        "x": -55.25,
+        "y": -75.75
+      },
+      "desired": {
+        "x": -34.53125,
+        "y": -47.34375
+      },
+      "new": {
+        "x": -34.625,
+        "y": -47.375
+      },
+      "clearanceAdjustment": 0.09882117688026186
+    },
+    {
+      "key": "orcSpawns",
+      "old": {
+        "x": -44.75,
+        "y": -62.75
+      },
+      "desired": {
+        "x": -27.96875,
+        "y": -39.21875
+      },
+      "new": {
+        "x": -27.875,
+        "y": -39.125
+      },
+      "clearanceAdjustment": 0.13258252147247765
+    }
+  ],
+  "runtimeTsChanges": 0,
+  "runtimeCatalogChanges": 0,
+  "enemyEconomyPolicy": "Preserve all current species, spawn counts, IDs, stats, skills and drop rules. Only remap existing positions into the compact new collision geometry.",
+  "sourceFreeze": "art-source/maps/lost-desert-individual-installed-20261114/accepted-source-files.json",
+  "nativeNavigation": {
+    "passed": true,
+    "world": [
+      160,
+      160
+    ],
+    "actualHeroRadius": 0.54,
+    "standableCells": 290743,
+    "connectedCells": 290743,
+    "isolatedStandableCells": 0,
+    "landmarks": 17,
+    "physicalTicks": 8493,
+    "walkedDistance": 891.7650000000998,
+    "baseEnemies": 6,
+    "approvedEnemies": 2,
+    "spawnCountsAndCombatValuesPreserved": true,
+    "actorAndSceneScalePreserved": true
+  },
+  "browserValidation": "reports/lost-desert-individual-installed-20261114/browser-validation.json",
+  "originalGameScaleComparison": "reports/lost-desert-individual-installed-20261114/original-game-scale-comparison.json",
+  "acceptance": {
+    "typecheck": "pass",
+    "npmTest": "pass",
+    "creatorBuild": "exit 36 + finish-build",
+    "standardNavigation": "pass; zero pockets and thin gaps; 17 targets",
+    "preview": "installed Chrome; 17/17 actual walker routes",
+    "browserViewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "primary": "9400 normal mode, separate headless context",
+    "httpItems": 120
+  },
+  "limitations": [
+    "No physical phone or native touch device test; CDP touch simulation only.",
+    "Building heights calibrated to old desert; new silhouettes have different widths. No nonuniform stretch.",
+    "No user browser profile or actual saved game was opened or written.",
+    "Water and flame prop art is static; combat/economy and approved monster filtering remain existing rules."
+  ]
+}

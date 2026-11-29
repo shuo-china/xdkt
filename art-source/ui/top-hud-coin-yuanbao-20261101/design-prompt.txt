@@ -1,0 +1,9 @@
+Mode: built-in image_gen, one targeted edit; concept only.
+Edit target: design-v1.png
+Output: design-v2-coin-gold-ingot.png
+
+Use case: precise-object-edit.
+Edit the supplied top HUD concept image. Make ONLY these two currency icon changes:
+1. LEFT currency counter (amount '395.6K'): replace the gold yuanbao ingot with a ROUND GOLD COIN icon. Thick golden coin with a simple embossed circular center, warm amber edge, cream highlight, clean readable round silhouette, hand-painted chunky Top Heroes casual fantasy UI style.
+2. RIGHT currency counter (amount '370'): replace the SILVER yuanbao with a GOLD YUANBAO INGOT icon. Traditional Chinese boat-shaped sycee, upturned ends and rounded raised central belly, bright warm yellow-gold, soft painted facets and cream highlights. Similar shape to the previous left icon.
+Invariants: preserve both counter positions, sizes, brown translucent backgrounds, every numeral ('395.6K', '370'), the experience bar and '57.66%', the empty left profile area, the entire background, camera/composition, canvas dimensions, fonts, lighting, style, and spacing. Left currency must clearly be a round coin; right currency must clearly be a golden sycee. No silver currency, no diamond, no extra UI elements, no avatar, nickname, combat power, labels or watermark. Output ONE revised image.

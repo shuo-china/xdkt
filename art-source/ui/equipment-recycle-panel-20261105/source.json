@@ -1,0 +1,43 @@
+{
+  "revision": "equipment-recycle-panel-20261105",
+  "mode": "ui-only",
+  "approvedDesign": "art-source/ui/equipment-recycle-panel-20261105/approved-design.png",
+  "approvedDesignSha256": "3d372d15eee7dfcdb99691b10fa6717f5b0d35ad57e93ac12aab5727f6dcada6",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-recycle-panel/skin.png",
+      "master": "art-source/ui/equipment-recycle-panel-20261105/generated/skin.png",
+      "sha256": "687201d3bd76cba2130b6d219fd9238b60dcb626be441b3f6edc3202821543af"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-recycle-panel/controls.png",
+      "master": "art-source/ui/equipment-recycle-panel-20261105/generated/controls.png",
+      "sha256": "2e2ac6a532a00fc8e5563b797e04e359716e132094bbc786496bd8c1d86c9ef2"
+    }
+  ],
+  "entry": "装备 → 装备回收",
+  "selection": "existing equipment catalog; currently worn items excluded; actual six tier names",
+  "rules": {
+    "configured": false,
+    "prices": null,
+    "inventoryConsumption": false,
+    "writesCurrency": false,
+    "writesEquipment": false,
+    "writesStorage": false,
+    "userDecision": "先接界面，回收规则后续再配"
+  },
+  "runtimeFiles": [
+    "assets/scripts/PopupManager.ts",
+    "assets/scripts/EquipmentRecycleModel.ts",
+    "assets/scripts/EquipmentRecycleModel.ts.meta",
+    "assets/scripts/EquipmentRecycleAssets.ts",
+    "assets/scripts/EquipmentRecycleAssets.ts.meta",
+    "assets/scripts/EquipmentRecyclePanel.ts",
+    "assets/scripts/EquipmentRecyclePanel.ts.meta",
+    "assets/resources/art/equipment-recycle-panel.meta",
+    "assets/resources/art/equipment-recycle-panel/skin.png",
+    "assets/resources/art/equipment-recycle-panel/skin.png.meta",
+    "assets/resources/art/equipment-recycle-panel/controls.png",
+    "assets/resources/art/equipment-recycle-panel/controls.png.meta"
+  ]
+}

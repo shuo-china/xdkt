@@ -1,0 +1,51 @@
+{
+  "id": "dragon-slayer-378-width12-20261029",
+  "name": "屠龙刀·1.2",
+  "replacedId": "dragon-slayer-378-width11-first-20261028",
+  "entry": {
+    "id": "dragon-slayer-378-width12-20261029",
+    "name": "屠龙刀·1.2",
+    "sprite": "art-source/weapons/catalog/dragon-slayer-378-width12-20261029.png",
+    "sha256": "e9ba2140c163279cb15b63f88835af852efa4c20465686ebf004dea2f321cbbe",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\dragon-slayer-378-width12-20261029\\屠龙刀.png",
+    "sourceSha256": "c2c9f5991e24a24d03e440d197f1735b07928dd447d94dbec898806168b66a21",
+    "sourceGrip": [
+      56.606896551724134,
+      342
+    ],
+    "rotation": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "alphaBounds": [
+      140,
+      179,
+      516,
+      331
+    ],
+    "straightAlphaPackedSha256": "b486f596e0906cad968cff76007af77604aae33ca0850924cbd84d48c662bb54",
+    "alphaEncoding": "premultiplied",
+    "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true; only packed RGB*=alpha, preserving source pixels and alpha."
+  },
+  "sourceSize": [
+    116,
+    378
+  ],
+  "sourceGrip": [
+    56.606896551724134,
+    342
+  ],
+  "publicCanvas": [
+    896,
+    480
+  ],
+  "publicGrip": [
+    176,
+    288
+  ],
+  "defaultId": "judgement-rod-192-width13-nocord-20261028",
+  "weaponCount": 27,
+  "status": "installed; Creator build, TypeScript, full npm test, Chrome/Edge picker and touch checks, grip/pixel-density checks, resource preservation, compiled-PNG equality and byte reproduction passed",
+  "report": "reports/dragon-slayer-378-width12-20261029"
+}

@@ -1,0 +1,18 @@
+Use case: precise-object-edit
+Asset type: transparent UI controls atlas for the attached approved equipment-enhancement grid.
+Use the attached approved game UI as the EXACT art reference. Extract/recreate only these EMPTY controls, keeping its chunky polished fantasy mobile-game bevels, cream rim highlights, soft dark outer shadows, rounded corners and material. No redesign.
+
+Output one transparent RGBA atlas, desired canvas 1536 x 1024. All controls axis-aligned, separated by transparent gutters, with no touching or overlap. No background, no paper, no title, no item illustrations, no letters, no numbers, no grid lines.
+
+ROW 1 at y=80:
+FIVE EMPTY square equipment slot frames, each approximately 240 x 240 including rim, with substantial center area. Left edges x=56,352,648,944,1240.
+Exact left-to-right slot color order: BROWN, GREEN, BLUE, PURPLE, GOLD.
+Match these frames from the reference: glossy rounded thick rim, thin cream highlight on upper/left outer lip, deep saturated colored upper-left corner and lighter softly shaded lower-right interior. The center is a filled colored slot background, NOT a transparent hole. Each frame has consistent geometry. No weapons, clothing, jewelry, +0 or any other marks.
+
+ROW 2 at y=480:
+Two EMPTY WIDE capsule category buttons, each approximately 300 x 130 including shadow. Left one at x=300 is normal unselected cream-brown, matching the reference's five pictogram filters. Right one at x=900 is selected golden-yellow, matching the reference's 全部 filter. Preserve thick brown edge, cream highlight, soft bottom shadow and glossy rounded capsule silhouette. Empty center, absolutely no icon and no text.
+
+ROW 3:
+ONE vertical scrollbar thumb, approximately 40 x 180 at x=748,y=750. Cream/ivory fill, softly rounded ends, thin warm tan rim and gentle shading, matching the reference's narrow pale scrollbar thumb. Thumb only, no brown track or bar behind it.
+
+Outside the seven button/slot controls and single thumb: genuine transparent alpha. Keep shadows tightly local to each control. Use the full suggested canvas with sufficient gutters to make each SpriteFrame crop independently measurable. Do not draw checkerboard, guide boxes, captions, decorations or a mockup panel.

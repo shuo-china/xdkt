@@ -1,0 +1,67 @@
+{
+  "version": "pickup-icons-plus10-20261115",
+  "request": "Make the current pickup icons a little bigger. Apply one shared10% increase.",
+  "previousSource": "art-source/ui/pickup-currencies-legends-original-20261115/source.json",
+  "reference": "reference.json",
+  "receipts": [
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Exp_5378858931810703572.png",
+      "runtime": "assets/resources/art/pickup-original/experience.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/experience.png",
+      "sha256": "6e703e6d1350116e49d93d8874f3babfe6cb3f3d94fa216e303b5b479b0f489a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Coin_3478976132497754467.png",
+      "runtime": "assets/resources/art/pickup-original/gold.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/gold.png",
+      "sha256": "79518d3246c2b8db252d55ee5126aedb682435f2a17ef905f156ea1665f8103a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Diamond_2491032426279335289.png",
+      "runtime": "assets/resources/art/pickup-original/yuanbao.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/yuanbao.png",
+      "sha256": "35ea8378b5daba23c5036b72f5eb41c75096ef4816b0192a53bd8d44c3dbde0c"
+    }
+  ],
+  "runtimeFiles": [
+    "assets/scripts/PickupFeed.ts"
+  ],
+  "runtimeSha256": {
+    "assets/scripts/PickupFeed.ts": "692fbcae48d5f2634f02aa4af9cab2cce3569296cf8660a408551bf5f89b6c71"
+  },
+  "ownAdded": [],
+  "scaleFromPrevious": 1.1,
+  "resourceIconRects": {
+    "experience": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "gold": [
+      6,
+      7,
+      115,
+      113
+    ],
+    "yuanbao": [
+      4,
+      17,
+      115,
+      94
+    ]
+  },
+  "resourceFrameHeights": {
+    "experience": 44.733333333333334,
+    "gold": 40.53958333333333,
+    "yuanbao": 40.53958333333333
+  },
+  "visibleHeightCssAt390Newest": 19.763046875,
+  "amountColumnLeft": 73.59629875886525,
+  "preserved": "Original EXP/coin/blue premium diamond PNGs, each aspect ratio, same visible height, shared quantity width146 and gap>=14, font/colors, equipment rows, age shrinking and duration, reward/storage rules.",
+  "imageGenerationCalls": 0,
+  "runtimePngChanged": 0,
+  "runtimeDeleted": 0,
+  "runtimeAdded": 0,
+  "oldArtRetained": true
+}

@@ -1,0 +1,44 @@
+Project 左侧拾取提示 · pickup-feed-topheroes-20261102
+
+历史木框试做，已按用户最新要求由 pickup-feed-transparent-20261102 替代。
+当前说明见 docs/pickup-feed-transparent-20261102.txt。以下仅用于过程追溯。
+
+入口：http://127.0.0.1:9400/ → 调试 → 拾取提示预览。
+复用“掉落装备”选择；支持重播提示、选择装备、返回战斗、Escape。
+预览每 2.2 秒循环一组：所选装备 +1、经验 +3,800、金币 +4,000。
+预览明确标注示例数值，不改变正式拾取记录、存档、装备属性、经验条或货币。
+
+正式拾取：原 EquipmentDropEffects 的自动吸取完成后推入装备 +1。
+每次死亡仍依原装备序列去重，重生允许同 ID 再次掉落，原 0.3/0.5/0.3 秒时序保持。
+该项目目前掉落仍为表现演示，没有新增装备库存或奖励经济。
+按用户本轮选择，经验和金币只接收外部已确定的奖励数值，不为怪物虚构奖励。
+
+接口：game.equipmentDrops.feed.notifyRewards(eventId, rewards)
+eventId 是一笔奖励的唯一标识；重复调用同标识不重复显示（保留最近 256 个标识）。
+rewards 数组示例：
+  [{kind:'equipment', itemId:'目录中的稳定ID', amount:1},
+   {kind:'experience', amount:3800}, {kind:'gold', amount:4000}]
+只接受正安全整数；未知装备过滤；接口只通知 UI，不负责结算或保存。
+未来奖励服务应在结算完成后调用，并自行管理余额和持久化。
+
+参考证据：Lets-Go-Legends-Original 的 PartMenu.ItemDropLog / ShowDropItemsIE、
+AlarmDropItem.SlotSetting / SlotAdd、AlarmDropItemTf 预制体及 ItemDropSlotFalse_clip。
+保持左侧纵列、左图标右 +数量、新提示在下、五槽循环与 0.9/0.85/0.8/0.75/0.7 缩小。
+原动画约 1.25 秒、0.05 秒淡入、约 0.85 秒开始淡出、约 1.1167 秒透明。
+本版为 Project 可读性使用 244×58 设计底条、60 行距；队列每 0.12 秒展示一条。
+五个节点固定复用、待展示最多 64 条；溢出保留最新提示，余额不受影响。
+暂停冻结正式提示；弹窗隐藏并冻结；预览独立模型和时钟；重开和销毁清空。
+提示层无输入监听或 BlockInputEvents，不遮挡移动、攻击和触屏摇杆。
+
+美术：内置 image_gen 1 次。手绘深木色底板、暖金细边、金币和绿色经验晶石。
+PNG 1536×1024 原 RGBA 字节复制，运行时 SpriteFrame 切片，未重画或修改 alpha。
+装备图标复用当前 52 件派生/原 PNG 与公共 400 基准；原掉落尺寸、背包、手持和光柱不改。
+源图、完整 prompt、切片与 SHA：art-source/ui/pickup-feed-topheroes-20261102/。
+权威登记：art-source/ui/pickup-feed-active.json。
+
+检查：npm test；npm run typecheck；npm run build；npm run verify:resources；
+node tools/pickup-feed-browser-test.cjs。
+浏览器报告：reports/pickup-feed-topheroes-20261102/validation.json。
+Chrome/Edge 各 1280×900、390×844、320×568：52 件图标、真实击杀与同 ID 重生、
+五槽/队列/消失/暂停/弹窗/预览隔离/返回/重播/鼠标及浏览器触屏事件穿透。
+未测物理手机。

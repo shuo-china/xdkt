@@ -1,0 +1,129 @@
+{
+  "revision": "white-boar-idle-fix-20261113",
+  "runtime": "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json",
+  "before": "08683e0fd299ab2bd24a1283896ebc2b54568aa9a2dc602b9f945672ce653e3a",
+  "after": "0629312768cc72e0952301629256fc910f50ea2299b56619c322ac414dcd4886",
+  "method": "Translate idle region attachments only using the midpoint of two opaque hoof components; exclude hanging weapon. No image changes/resampling. Preserve all other attachments and all timelines.",
+  "anchorsTexturePixels": [
+    [
+      203.25,
+      255.5
+    ],
+    [
+      203.0,
+      256.0
+    ],
+    [
+      203.75,
+      254.5
+    ],
+    [
+      202.25,
+      255.5
+    ],
+    [
+      203.0,
+      255.5
+    ],
+    [
+      204.0,
+      255.0
+    ],
+    [
+      204.0,
+      255.5
+    ],
+    [
+      204.0,
+      255.0
+    ],
+    [
+      203.0,
+      255.5
+    ],
+    [
+      202.25,
+      255.5
+    ],
+    [
+      203.75,
+      254.5
+    ],
+    [
+      203.0,
+      256.0
+    ]
+  ],
+  "target": [
+    203.25,
+    255.5
+  ],
+  "offsetSpineUnits": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.5004940711462451,
+      1.0
+    ],
+    [
+      -1.0009881422924902,
+      -2.0
+    ],
+    [
+      2.0019762845849804,
+      0.0
+    ],
+    [
+      0.5004940711462451,
+      0.0
+    ],
+    [
+      -1.5014822134387351,
+      -1.0
+    ],
+    [
+      -1.5014822134387351,
+      0.0
+    ],
+    [
+      -1.5014822134387351,
+      -1.0
+    ],
+    [
+      0.5004940711462451,
+      0.0
+    ],
+    [
+      2.0019762845849804,
+      0.0
+    ],
+    [
+      -1.0009881422924902,
+      -2.0
+    ],
+    [
+      0.5004940711462451,
+      1.0
+    ]
+  ],
+  "anchorRangeBefore": [
+    1.75,
+    1.5
+  ],
+  "anchorRangeAfter": [
+    0,
+    0
+  ],
+  "frameCount": 12,
+  "duration": 3.25,
+  "nonIdleUnchanged": true,
+  "unchangedOtherResourceHashes": {
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": true,
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png.meta": true,
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": true,
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas.meta": true,
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json.meta": true
+  }
+}

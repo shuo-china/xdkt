@@ -1,0 +1,94 @@
+{
+  "file": "轮3-步骤1.png",
+  "size": [
+    751,
+    2095
+  ],
+  "alpha8": {
+    "threshold": 8,
+    "total_components": 55,
+    "main": {
+      "area": 454176,
+      "box": [
+        51,
+        13,
+        701,
+        2073
+      ]
+    },
+    "detached_components": 54,
+    "detached_pixels": 208,
+    "largest_detached": [
+      {
+        "area": 46,
+        "box": [
+          483,
+          461,
+          484,
+          507
+        ]
+      },
+      {
+        "area": 24,
+        "box": [
+          483,
+          508,
+          484,
+          532
+        ]
+      },
+      {
+        "area": 21,
+        "box": [
+          483,
+          899,
+          484,
+          920
+        ]
+      },
+      {
+        "area": 16,
+        "box": [
+          485,
+          324,
+          486,
+          340
+        ]
+      },
+      {
+        "area": 13,
+        "box": [
+          486,
+          1075,
+          487,
+          1088
+        ]
+      },
+      {
+        "area": 12,
+        "box": [
+          485,
+          1057,
+          486,
+          1069
+        ]
+      }
+    ]
+  },
+  "alpha128": {
+    "threshold": 128,
+    "total_components": 1,
+    "main": {
+      "area": 449297,
+      "box": [
+        51,
+        14,
+        700,
+        2073
+      ]
+    },
+    "detached_components": 0,
+    "detached_pixels": 0,
+    "largest_detached": []
+  }
+}

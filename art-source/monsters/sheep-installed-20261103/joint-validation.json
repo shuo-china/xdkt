@@ -1,0 +1,62 @@
+[
+  {
+    "action": "idle",
+    "samples": 160,
+    "maxEndpointTargetError": 2.929642751054232e-14,
+    "worst": {
+      "phase": 0.23076923076923078,
+      "leg": "hind-far",
+      "error": 2.929642751054232e-14
+    }
+  },
+  {
+    "action": "walk",
+    "samples": 100,
+    "maxEndpointTargetError": 4.263256414560601e-14,
+    "worst": {
+      "phase": 0.4583333333333333,
+      "leg": "hind-near",
+      "error": 4.263256414560601e-14
+    }
+  },
+  {
+    "action": "run",
+    "samples": 68,
+    "maxEndpointTargetError": 3.1776437161565096e-14,
+    "worst": {
+      "phase": 0.4375,
+      "leg": "hind-near",
+      "error": 3.1776437161565096e-14
+    }
+  },
+  {
+    "action": "attack",
+    "samples": 84,
+    "maxEndpointTargetError": 3.1776437161565096e-14,
+    "worst": {
+      "phase": 0.35,
+      "leg": "hind-near",
+      "error": 3.1776437161565096e-14
+    }
+  },
+  {
+    "action": "hit",
+    "samples": 44,
+    "maxEndpointTargetError": 2.842170943040401e-14,
+    "worst": {
+      "phase": 0.1,
+      "leg": "hind-far",
+      "error": 2.842170943040401e-14
+    }
+  },
+  {
+    "action": "die",
+    "samples": 120,
+    "maxEndpointTargetError": 4.0194366942304644e-14,
+    "worst": {
+      "phase": 0.1724137931034483,
+      "leg": "hind-near",
+      "error": 4.0194366942304644e-14
+    }
+  }
+]

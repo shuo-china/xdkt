@@ -1,0 +1,34 @@
+{
+  "version": "flower-kiss-spider-installed-20261103",
+  "id": "flowerKissSpider",
+  "catalogId": "appr-117",
+  "M": "Lets-Go-Legends 1014",
+  "body": [
+    543,
+    454
+  ],
+  "target": [
+    550,
+    451
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.json",
+      "master": "art-source/monsters/flower-kiss-spider-installed-20261103/FlowerKissSpiderPixels.json",
+      "sha256": "6bdc81d8e9b8ac5f09bc9472c236818a87aded1330e41d4f334e029633bd056c"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.atlas",
+      "master": "art-source/monsters/flower-kiss-spider-installed-20261103/FlowerKissSpiderPixels.atlas",
+      "sha256": "b844eb8ceb59a3526e155aa47c6d71fb9cebe970f3379af4b77b7e136f3f8c3d"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider/FlowerKissSpider.png",
+      "master": "art-source/monsters/flower-kiss-spider-installed-20261103/FlowerKissSpider.png",
+      "sha256": "83999b67fcfc249fca1e5bf7933201ee26103eb9765cf1689d04c7fe5fbb9190"
+    }
+  ],
+  "animationMethod": "Approved custom continuous mesh sampled at 30 fps into Spine 3.8 deform timelines; joint marker bones accompany the mesh. M has sprites, no source skeleton. Death is authored.",
+  "combat": "Existing deer baseline, separate IDs, bite at 400ms; default mixed roster unchanged.",
+  "sourceOutput": "E:/game/outputs/flower-kiss-spider-20261102"
+}

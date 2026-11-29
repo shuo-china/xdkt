@@ -1,0 +1,248 @@
+{
+  "weapon": "凌风",
+  "generator": "built-in image_gen",
+  "status": "首稿由ImageGen生成；按用户数值要求定尺导出。比例重绘请求被服务拒绝，没有二稿。",
+  "target": {
+    "weapon": "凌风",
+    "body_width_multiplier": 1.4,
+    "reference_scale": "Both stateitem sources at native 1:1 scale; horizontal mirror once before upright rotation",
+    "source_wood_length_px": 63,
+    "source_target_length_px": 109,
+    "length_ratio": 1.7301587301587302,
+    "defined_wood_length_px": 192,
+    "output_target_length_px": 332,
+    "source_body_width_px": 8,
+    "source_body_width_method": "Alpha>=128 outer-contour median over prepared target rows 20..74, excludes tip, collar and human hand",
+    "output_body_width_formula": "332 / 109 * 8 * 1.4",
+    "output_body_width_exact_px": 34.11376146788991,
+    "output_body_width_rounded_px": 34,
+    "actual_grip_target_width_px": 11,
+    "actual_grip_target_length_px": 31.25885558583107,
+    "actual_grip_basis": "Existing accepted 192px wooden sword, dimensions and grip record copied into references",
+    "source_binding_status": "原有参考绑定；开源参考图号，需以本客户端画面核对，不代表服务器属性"
+  },
+  "preprocessing_file": "预处理.json",
+  "coordinates": "左上原点，x向右、y向下。裁后握点=裁前握点-裁切偏移；归一化=x/图宽,y/图高。",
+  "generated_images": [
+    {
+      "file": "凌风-首稿.png",
+      "size": [
+        1101,
+        1428
+      ],
+      "grip_center_px": [
+        550.5,
+        1197.0
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8382352941176471
+      ],
+      "contact_y": [
+        1129.0,
+        1265.0
+      ],
+      "contact_width_px": 55,
+      "contact_length_px": 136,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "ImageGen新生成首稿，未定尺"
+    }
+  ],
+  "highres_crop": {
+    "file": "凌风-高清裁切.png",
+    "size": [
+      103,
+      1344
+    ],
+    "grip_center_px": [
+      51.5,
+      1158.0
+    ],
+    "grip_normalized": [
+      0.5,
+      0.8616071428571429
+    ],
+    "grip_before_crop": [
+      550.5,
+      1197.0
+    ],
+    "crop_box": [
+      499,
+      39,
+      602,
+      1383
+    ],
+    "crop_offset": [
+      499,
+      39
+    ],
+    "status": "首稿透明边裁切，保留未定尺原比例"
+  },
+  "output": {
+    "file": "凌风.png",
+    "size": [
+      36,
+      332
+    ],
+    "grip_center_px": [
+      18.5,
+      290.3705722070845
+    ],
+    "grip_normalized": [
+      0.5138888888888888,
+      0.8746101572502545
+    ],
+    "grip_before_crop": [
+      26.5,
+      290.3705722070845
+    ],
+    "crop_box": [
+      8,
+      0,
+      44,
+      332
+    ],
+    "crop_offset": [
+      8,
+      0
+    ],
+    "contact_y": [
+      274.74114441416896,
+      306
+    ],
+    "contact_length_px": 31.25885558583107,
+    "grip_width": {
+      "median": 11,
+      "minimum": 11,
+      "maximum": 11,
+      "rows": [
+        280,
+        301
+      ],
+      "alpha_threshold": 128
+    },
+    "body_width": {
+      "median": 34,
+      "minimum": 34,
+      "maximum": 34,
+      "rows": [
+        60,
+        247
+      ],
+      "alpha_threshold": 128
+    },
+    "alpha_bbox": [
+      0,
+      0,
+      36,
+      332
+    ]
+  },
+  "preview": {
+    "file": "凌风-3倍预览.png",
+    "size": [
+      108,
+      996
+    ],
+    "grip_center_px": [
+      55.5,
+      871.1117166212534
+    ],
+    "grip_normalized": [
+      0.5138888888888888,
+      0.8746101572502545
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "contact_y": [
+      824.2234332425069,
+      918
+    ],
+    "display_scale": 3
+  },
+  "export": {
+    "method": "仅对成功生成的首稿按用户指定像素长度、剑身宽度及木剑统一握段做连续重采样定尺；未手工重绘、未调用其他生成服务。",
+    "source_y_control_points": [
+      39.0,
+      1064.0,
+      1129.0,
+      1265.0,
+      1383.0
+    ],
+    "output_y_control_points": [
+      0.0,
+      257.74114441416896,
+      274.74114441416896,
+      306.0,
+      332.0
+    ],
+    "source_body_width_fit_coefficients": [
+      0.02972819775724007,
+      69.05756571125342
+    ],
+    "blade_target_width_exact": 34.11376146788991,
+    "source_axis_x": 550.5,
+    "output_blade_axis_x_before_crop": 26.0,
+    "output_grip_axis_x_before_crop": 26.5,
+    "grip_pixel_phase": "奇数11px握段使用半像素轴心；护手范围内平滑过渡0.5px",
+    "grip_scale_x": 0.2,
+    "source_grip_y": [
+      1129.0,
+      1265.0
+    ],
+    "alpha_cleanup_threshold": 16,
+    "supersample": 4
+  },
+  "verification": {
+    "length_target": 332,
+    "length_actual": 332,
+    "body_width_target_exact": 34.11376146788991,
+    "body_width_actual": {
+      "median": 34,
+      "minimum": 34,
+      "maximum": 34,
+      "rows": [
+        60,
+        247
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_width_target": 11,
+    "grip_width_actual": {
+      "median": 11,
+      "minimum": 11,
+      "maximum": 11,
+      "rows": [
+        280,
+        301
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_length_target": 31.25885558583107,
+    "grip_length_actual": 31.258855585831043,
+    "actual_grip_center": [
+      18.5,
+      290.3705722070845
+    ],
+    "hand_removed": true,
+    "transparent_background": true,
+    "game_integration": "已接入Demo，ID=lingfeng-332-width14-20261028"
+  },
+  "generation_log": {
+    "successful_first_draft_source": "C:/Users/Administrator/.codex/generated_images/01a18101-2614-7ba1-974d-2aa00767e76a/exec-2fa2a2be-b20f-4326-b9b6-59bd79ad84f8.png",
+    "revision_status": "moderation_blocked",
+    "revision_category": "violence",
+    "revision_request_id": "abf0b888-d885-413d-82b9-d345b07b1e0b",
+    "revision_output": null
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-比例校准.txt"
+  ],
+  "integration_status": "已接入Demo武器清单，详见integration.json；制作阶段的定尺结果原样以公共像素尺度1:1打包。"
+}

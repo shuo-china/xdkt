@@ -1,0 +1,51 @@
+{
+  "revision": "lost-desert-regenerated-art-design-20261113",
+  "status": "all-art-regenerated map design ready for visual review; not installed",
+  "userRequest": "If current map art includes Top Heroes, regenerate it with differences.",
+  "supersededArtPolicy": "Previous native-source sprite reuse is superseded for this design. Old files retained only as history/reference.",
+  "previousNativeSourceDesign": "art-source/maps/lost-desert-native-new-design-20261113/registration.json",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": "not exposed by tool",
+  "estimateUsd": null,
+  "generationAttemptsThisRevision": 1,
+  "successfulCompleteMapImages": 1,
+  "separateProductionSpriteAssetsGenerated": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "referenceRole": "Layout, environment categories and high game camera only; not runtime sprite compositing.",
+  "reference": "references/native-layout-only-reference.png",
+  "referenceSHA256": "9b8706fba95f0cab391704836ca9f71c76e30cac47b3540e5de4b8f4220b8503",
+  "sourceGeneratedPNG": "D:\\Codex\\Home\\generated_images\\01a1d53d-1fe7-7751-b355-9180847b3c8f\\exec-816145d7-c553-4837-bd2d-9cfdd56ce59b.png",
+  "artifact": "E:\\game\\outputs\\lost-desert-regenerated-art-design-20261113\\desert-regenerated-art-design.png",
+  "artifactSHA256": "282a6bfb914a4c9900887c390985404f7e20b6aa7c5d63f244e85e18cbeff8bc",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "prompt": "prompt.txt",
+  "promptSHA256": "8a20308944339a7b1d98e63ec6c69a8e9410997f9b16b84cb7e337395e03271e",
+  "proposedWorld": [
+    160,
+    160
+  ],
+  "runtimeWorld": [
+    256,
+    256
+  ],
+  "runtimeWrites": [],
+  "runtimeActiveChanged": false,
+  "newDesignFamilies": [
+    "pyramids",
+    "sphinx",
+    "gatesAndColumns",
+    "camp",
+    "obelisks",
+    "rocksAndPerimeter",
+    "vegetation",
+    "groundAndWater",
+    "bonesBraziersAndPots"
+  ],
+  "visualReview": "reports/lost-desert-regenerated-art-design-20261113/visual-review.json",
+  "scopeLimit": "Complete map concept only; no claim that 48/50 individual original game textures have already been replaced in runtime or exported as new sprite PNGs."
+}

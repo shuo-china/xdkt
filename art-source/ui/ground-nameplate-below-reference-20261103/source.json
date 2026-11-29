@@ -1,0 +1,21 @@
+{
+  "version": "ground-nameplate-below-reference-20261103",
+  "source": "User-confirmed 640x360 image in this chat; followed by request to shrink whole nameplate slightly and retain below-item placement.",
+  "reference": "art-source/ui/ground-nameplate-below-reference-20261103/user-reference.png",
+  "referenceSha256": "0a4311b19b7d4d652c90be7b4a604217e850d808bdaeae648bb9882d49c04ade",
+  "referenceFontCss": 24,
+  "finalFontCss": 20,
+  "wholePlateScale": 0.8333333333333334,
+  "minimumPlateWidthCss": 130,
+  "plateHeightCss": 31.666666666666668,
+  "position": "Keep approved centre below complete rotated equipment bounding rectangle; dense drops stagger downward.",
+  "preserved": "Original PNG bytes, colors, bold/outline style, icons, effects, pickup feed, timings, combat, equipment, Demo.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/ground-nameplate-gradation.png",
+      "master": "art-source/ui/ground-nameplate-topheroes-20261102/original-gradation.png",
+      "sha256": "4a73428ed8f6e491e1b159beb2c9e3eb48249676bab9c3deba105165128d9320"
+    }
+  ],
+  "imageGenerationCalls": 0
+}

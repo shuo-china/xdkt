@@ -1,0 +1,94 @@
+{
+  "file": "轮1-步骤1.png",
+  "size": [
+    881,
+    1785
+  ],
+  "alpha8": {
+    "threshold": 8,
+    "total_components": 15,
+    "main": {
+      "area": 338205,
+      "box": [
+        152,
+        12,
+        729,
+        1774
+      ]
+    },
+    "detached_components": 14,
+    "detached_pixels": 14,
+    "largest_detached": [
+      {
+        "area": 1,
+        "box": [
+          492,
+          93,
+          493,
+          94
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          525,
+          232,
+          526,
+          233
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          540,
+          1018,
+          541,
+          1019
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          306,
+          1183,
+          307,
+          1184
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          619,
+          1236,
+          620,
+          1237
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          279,
+          1284,
+          280,
+          1285
+        ]
+      }
+    ]
+  },
+  "alpha128": {
+    "threshold": 128,
+    "total_components": 1,
+    "main": {
+      "area": 333734,
+      "box": [
+        152,
+        13,
+        729,
+        1772
+      ]
+    },
+    "detached_components": 0,
+    "detached_pixels": 0,
+    "largest_detached": []
+  }
+}

@@ -1,0 +1,41 @@
+绿色项链接入 Project：green-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=green-necklace-installed-20261103
+底栏“装备” → 第五个项链分类 → 绿色项链。
+
+直接使用本聊天用户确认的 outputs/green-necklace-20261103/绿色项链.png，接入新增生图0次。
+items_240 主体27×28，固定8倍，216×224 RGBA，alpha边界(0,0,216,224)，四周没有透明外边距。
+确认稿、源档、运行和编译PNG SHA256均为：
+08a45073caebef6ca4f2cc02f241735bf5c1b1b14c3b86ded63f33c52e46ac4d
+
+ID：necklace-green-necklace-8x-20261103。
+沿用已有项链分类、穿戴槽、详情、卸下、调试同步和localStorage恢复；初始不自动穿戴。
+400×400公共基准、0°朝向、原y=-2保持，无逐件倍率和偏移。
+格子60.48×62.72，穿戴槽66.96×69.44，详情113.4×117.6。
+掉落沿用非武器.38密度：82.08×85.12，原统一挂点与2.2秒时序保持。
+普通死亡掉落现有五类轮换中自然遍历两条项链，仅演示拾取，不增加库存/经济结算。
+
+攻击2–5，来源：传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt 的绿色项链行。
+完整数值资料快照保存在本版art-source。未指定品质，tier为空，沿用普通框，无品质光柱。
+原53件目录记录和equipmentDisplay逐字段保持，现54件；幽灵项链仍在第一位，绿色项链追加第二位。
+
+权威：art-source/accessories/necklaces-active.json，sources同时保留幽灵项链与绿色项链登记。
+源图、完整Prompt、原始生成图、参考图、原items、制作尺寸记录及本次registration：
+art-source/accessories/green-necklace-installed-20261103/。
+verify-resources支持多条独立项链来源；旧幽灵项链接入工具保留新登记，旧verify不因追加装备失效。
+
+验证通过：Creator exit36/finish-build、typecheck、完整npm test、822资源核验、两条项链编译PNG一致。
+Chrome/Edge各1280×900、390×844、320×568共6组：真实鼠标或模拟触屏点击、格子/详情/穿戴几何、卸下、攻击范围、刷新恢复、调试选择和掉落预览。
+6组全部54件掉落布局/生命周期共324件，以及12次同ID真实击杀/重生通过，页面错误0。
+目视核查桌面背包、390详情与掉落、320穿戴截图。触屏为浏览器模拟，未测物理手机。
+重复安装后runtime scope保持一致，工具不会重写已有meta。
+
+运行文件：仅backpack-catalog.json改变，新增PNG/meta两份；892个既有运行文件保持，无删除，无运行TS改动。
+本任务没有向Demo写入。
+报告：reports/green-necklace-installed-20261103/，含scope.json、summary.json、browser-validation.json和24张实机截图。
+
+工具：python -X utf8 tools/green-necklace.py install|verify|compiled|scope，每次一个操作；prepare仅首次，禁止覆盖基线。
+浏览器专项：在PowerShell设置
+$env:NECKLACE_ID='necklace-green-necklace-8x-20261103'
+$env:NECKLACE_VERSION='green-necklace-installed-20261103'
+node tools/ghost-necklace-browser-test.cjs

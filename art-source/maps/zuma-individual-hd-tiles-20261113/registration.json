@@ -1,0 +1,1118 @@
+{
+  "revision": "zuma-individual-hd-tiles-20261113",
+  "name": "沃玛寺庙",
+  "runtimeMapId": "womaForestTemple",
+  "runtimeMap": "assets/resources/data/maps/woma-forest-temple.json",
+  "worldSize": [
+    144,
+    144
+  ],
+  "sourceSize": [
+    9216,
+    9216
+  ],
+  "pixelsPerWorld": 64,
+  "displayScale": 0.7692307692307693,
+  "layoutSource": "zuma-expanded-replica-20261113",
+  "layoutAudit": {
+    "world": [
+      144,
+      144
+    ],
+    "source": [
+      9216,
+      9216
+    ],
+    "scaleFromReference": 7.349282296650718,
+    "placements": 810,
+    "trees": 443,
+    "rocks": 252,
+    "paving": 62,
+    "wallParts": 29,
+    "landmarksUnmoved": true,
+    "referenceFootAnchorMaximumError": 3.2155493553843715e-13,
+    "clippedBorderAssets": 72,
+    "pixelPolicy": "All prop RGB from newly generated independent masters; reference contributes coordinates only."
+  },
+  "assetTypes": 16,
+  "masters": 15,
+  "generationCalls": 24,
+  "successfulCalls": 24,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "art_source": "host_image",
+  "runtimeReferencePicturePixels": 0,
+  "wholePictureRuntimeTextures": 0,
+  "groundChunks": 81,
+  "independentPlacements": 810,
+  "runtimeTextures": {
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-000.png": "6d2f16dbe04d15b04aed1020811f6faa1019ae8b4273a4f3391ac7e513491805",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-001.png": "a4c24bb20d1dc02c446a0bbd99ebe40942e709a2bd34cff1e8cf8c115762c32e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-002.png": "126ddfe0bcfdd39e325c6a1e634a561bdeda6c1e2279772a602ac32a2ffb9a62",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-003.png": "b8cd15b2500b534dd823d741924624e0c787c6f30d352f112b76728160ccde66",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-004.png": "4e88ab8a6af5e9c8676d343b53a2bf43d29c8fb328fdd1d0da4952a49f29d0df",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-005.png": "b8cd15b2500b534dd823d741924624e0c787c6f30d352f112b76728160ccde66",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-006.png": "449de6b3e86a305c6914848208e80d504f4ca16d29bbc29d6a8d2af965b26626",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-007.png": "b5e6b8204b7328e86733f657f2cd1661dcf9b5e84a22a690ea70f3b90f577b54",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-008.png": "36a1cf8d59b1930316d35a1dcc9bf35760583a86128f6fd6b0b6a67787f1eb9a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-009.png": "54027d4db907bb567d222d6b56884b7bb1f5e712d56d3274792a3481ed77a985",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-010.png": "c841d983a49d615b831c7780c720c6c0c345f1a542fd4589d1042a6715e11ad3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-011.png": "591554fa6bc53efb019130d3bf9cc5c80740e878b31710667d3f8e27485d5e2b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-012.png": "3274e0ee72d4f8753133e4d5c5bf1b2017e1af1311d75dfe2b2a786e2d836972",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-013.png": "9a4cfffada75173a8ff4d2742e09f0b6da65a873d3d82d621290c84e59adba7b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-014.png": "c76e847309795ae6292b96751aefd9fd320f0abe861857b78a0be08886c06213",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-015.png": "0c7b1e8d0d15e55e3d68f509c643aac62afe28e6d84ada01bdfd087dd51c52e7",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-016.png": "7f581e5af6676b2af48bc8ecb9e3905cb9a87f11b102c166c9258a9a2d3b2791",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-017.png": "adba2a613eaab18b299d2c54bef27b8c710be6f3f28a0e908c50a085c9948c9d",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-018.png": "b4091127b00f2702cdd3777ed07ca260ce23024805883834321c118ffa8a0165",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-019.png": "ea441c64e5211371a0a6e20c89b07c5f48a8d4709ce10985df7cd870dd5e09f0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-020.png": "088406bf30efa112c930b73512cb8eeaac56383ef68b7878adba797e5f4ec0cb",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-021.png": "31629bd0017277ef064e0f6060a6e1eb8e3948e0e79f88dcfb1ae4a18678546c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-022.png": "6bf2d8ac0e3a418223f54fa1a030740c5050b6e143616eeb444670daabedffe7",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-023.png": "156a8dd5fc67aa0765fb480297c0c30be523f1f8e0a9fcce2249b3eda298528b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-024.png": "e4bfa651b972c52652f84543ab9baa631ce8e33521a03c7dfabe97065a0b277a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-025.png": "6ccaace01d4e3d9dffd8596356da932fe696cb4d3cb4f896b789c77e7b986b28",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-026.png": "630bc9790c2b567302a7c36456005a226df4459b3c21e51bdf0db20045422e02",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-027.png": "940827ee69cbe4138f50554a4ff7d1f235cfa72c5b4eb849a8ff9e1bc024f20c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-028.png": "a061d79498c4db81dbb3f58e817ce589d18337baae64a1e6dcc86ec084249c2a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-029.png": "7173170180a992ddf0cf1d1d9770b27edeb0b1ebaf92ee73869d1e1f5e911e4e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-030.png": "8507a7a193106741545b5bd1777264ac5eded1ee9a49f884414ba34b9b448cd9",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-031.png": "bb6845d274b8490722d9345bff2c3f639d8fbb44ece1eda1d208e31e4d045f53",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-032.png": "a41c06ff00fc6b8b21f1f2e77cefdb36780f1727a73bd9953d71f3bc9ad2ccc3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-033.png": "8f572538751bc57589f093d27c20324bbfb01fc54c8a704bf27b91ad88bfa764",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-034.png": "67d3cb6e04adef3873cd63adc9ce0a8f57ee733b51b1d01df92a0f01ab92922e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-035.png": "b3cbe94b4d1bc4d6160413ae770b21bd48531498f0905c68d6dd46f4ce6661d0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-036.png": "df01c081f8f079ba14124542197c4089dab6c779e65ec5f978610615e8ab0c2a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-037.png": "db1dee9624f4d2f78679465c5070404e997d039296e5d6731437065cbca925a3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-038.png": "e4cfb6a4d664cd0f8214ab12e722bf91fd630fc309611f6a26f281731ad08267",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-039.png": "c9a1b23867391daa4f730e23b510b2002ad386ba4f4f9e4dfa559301a89064e8",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-040.png": "e3d0ad52374d7d1855ae25753c170632d4ae180c71764b8890bcc91cf3e54a54",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-041.png": "e61dab308891c89c489df91843e1da18ce48c08239ecbb3b27948ac4bc4497e5",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-042.png": "1b0c51b84cea5f57bde38f021ffe5c46d62797929f5e1f942cd2c62793aec6c1",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-043.png": "ca457c2f32d69b07fff2191c56b21ef03fbccd5e5f48a82153f05b56272e7ffd",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-044.png": "a0a2b573380b735793dcc4cadfa8d17c4b78f6510cde7aaffd125790a261a4f8",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-045.png": "d487e627ceb5d40aaf068b18c727ba79a6d32f17eb7ca07be33b7c05dd094e59",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-046.png": "dccf89598075f7331e17b0c6c9ab034be74a36851cf100d1824d222549a59919",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-047.png": "4721817fb62675b2d8603de581686001f2a09cb7289c4ce8f6041b6847fef3bb",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-048.png": "2a75be5e7c7904b42b06ec2e3650fe10717cb2bb987c7846a4ae322676e1840f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-049.png": "fbb4b19a178acaab4ebae165230d2c45fadeedcd36520f0069f5e03329f50ea4",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-050.png": "40b80cdfbc07c658e775eee4e9fec1a019ce8622434b862c44e6270482bcb27e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-051.png": "82c58c49d9f03e5ca3b8e1f4f588282e81b3531bcc103bff2bf1c98319fb6ac3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-052.png": "6c3f5985761fb7a2da41141c222ee9aa947067a7d0a459741c5880120f9c6574",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-053.png": "babd530f2b3d5b631e6120d1ec744ac42d9578be47d37ec2b49c84e4308afb38",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-054.png": "74643685b98a403fa253c781f41ed691eb0a446a7fe3822503d977fbbc3cc7fc",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-055.png": "bedfc6e5d06a9eac0afc2f48826c55ba2b21dd1721a1618ac39e3fa957251752",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-056.png": "431b234645328775d8df3de933eb804a85948980ae9d16988ae601f335d0c2e3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-057.png": "fc4e7f441ae9b1fe8e7c146c9497bcca3fc490fc20f178bf9d09792ed28d269d",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-058.png": "8f949f9d8b4ff2ea4ccb5447497cb4bc505e7cd7e67b97f4cdaefbae98b5b656",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-059.png": "6c3f5985761fb7a2da41141c222ee9aa947067a7d0a459741c5880120f9c6574",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-060.png": "bb253ccb3a6f4e154773d8e4429936ea536505377eb45f1cd7e6af483b7c5e9c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-061.png": "6937726fce9694bc2dfff087160b28238274f0983f23d765552774a98daab723",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-062.png": "1bb20a7bd26221f8eb936cce59fec740f12daed9576e9ba852ce95ccdea44531",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-063.png": "6f5ad4176667c59c8d4fd4dfec3913c38394c8fe6eb8bcdc50d049d1d045b0fe",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-064.png": "198c2965c8ad8a449b48e9eb322580f29ceaa4592f1a662454db720a9e58724f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-065.png": "34df04d9a459fa8318ba3ae95d80b1436b1f5a89fc9219d16f207ddaf666192c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-066.png": "9f4ae69aefcf44687207c9a3be013b3c5ae8d146f9ce8b26049e11c9fdc818fb",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-067.png": "143614ee52b7f3a0f44193d1210fb9b9ef20a117caad2b7c75b5859e9c8950b9",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-068.png": "104780897cc938ba4af262e367e37425c81b2dd1e5177d907fc141a88aa91cd4",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-069.png": "6967b41537e2d2e6acb27905966e7e4299e24cbbac77eb39a1b38d359dc79219",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-070.png": "82bc454d314b9217a0173fbc691f79d3559b82d1c4fdc2e8c1377d64b3b809b0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-071.png": "b74eb2183236e0c10c224f3c90b5d70c9d3e2be460c8ebd8644b22305fb81029",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/fern.png": "cc27b5a0789da8186c45bb598de4579db018ba80086f2e7c455c23dbc63037f4",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-0.png": "4ada4754487743cee638018d6a3661e7b3b84a9eefe0e2f909a29b0725b9c3b0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-1.png": "bd6681190b9a730750d04e6071de84e2221d8c3c1a3687290a9c4370c73eca02",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-2.png": "52ea449c82c6f44f1e52b456748943c9c91c54451f8300495204af48cbcf2dbc",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-3.png": "fc05f0b446ce5bad6e7496a26895155af213cfc63a3087a5d6aac99e9991100a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-4.png": "a0350295fd8110229294b60df83b7074ed7523153de60158d67613a9bae680e6",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-5.png": "77e920fffd4b7dcc2f1e83e8a368738987b80db4e26f373be7a1a87db9c85f50",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-6.png": "4cdef005fa99ec6fa0dab7653bb2ba9d874bcb3f6d9ee1a93448aef0947da067",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-7.png": "4e166289037c6cb848994a15d39224ffb51b4f0494a77f7ebb1bce3bdf594186",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-8.png": "b5feaf96ba7c5095c21ab6655fbccc36ae89c8d380fa69bd9bd9cfe1250eb46e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-0.png": "5d0879c075b20e94d3d5e7b2603b13b114bc863e4a3accf3fe899980dc4ce7a1",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-1.png": "7d9895cdd522beebd2180a3879ff5089acdcfc82f21d11c9773ac10fba99ffc0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-2.png": "149835d8558bdef22485d178d88795fc9911c6d269c4752485faa6003a75c3bf",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-3.png": "c35a38690883d86ce3ed3938756cf6773035e7ff7bb783c2974a3d50acf4d709",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-4.png": "b5994f8d1b6859b1663ba8d88965e26d68bbe87309379bad9608c2583c869930",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-5.png": "45a8e09fee47285fcf00cd1b09801f6ba1e983c0de9c6a26e1fff1722b2667fc",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-6.png": "b6469b242df4f1487f40bf6bdd986c5f8cc333f055cd694c0cff977733f83e8f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-7.png": "7c9c65a6acd1537dcde44fe31935798ec59b7f2791b348f8b9059330a6e43e51",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-8.png": "627c942d867f94c4379ae441f3248b2114e72f61db4087f700dd63abf1e1e626",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-0.png": "0348abccfc69b71fe7012aadff2de909694998837f8f8833da9718be0b825c31",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-1.png": "4477704c2e82e6d5a9685b463aec1e1bde4b0cfdb4a17b20a8a63f60e08afee0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-2.png": "8f3e5087da4c9a1aef51fb2671f59ac154b13b6d62fae756fb0458a571322451",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-3.png": "9fa0d4c87d178f5bcb4a0022157bc44f7973fb3844f20e5192cda48ba3f768dd",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-4.png": "2fb4861efdea050c0699dae941f547d0510e385553de07d0cc87ae60f0c46b8b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-5.png": "44dc4dda34aff05214ccc7cace2444ddae97fb0ebbf7f05183c5273bfeb01543",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-6.png": "bc8e6697a53b4955382f7f04ab8adfef93aabf5df0b4c086b90e71fdbcec9c0a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-7.png": "5e1e38f4c1805796722d0c33bf02d30ce1128b0d231390f5f955a69e48a9354c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-8.png": "7332531fb4a0aeb087be489fe9e85834240c398da86f1c8988966e878cfc8372",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-0.png": "8ca0f977d07f22d35d872dec7408c957e0fa9b14a4010c2ade543b5ae3fab00e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-1.png": "4b89eed6d59edb9da1e0c429a0cd6c1d5e56877b96f6043b37561319e0fc78c9",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-2.png": "8cdd1bb37e82261e067e254478d513c61e00f9788a993f1b1c43a2de79cbca04",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-3.png": "7d268bdb9ad626f051552cf04c8f169cc85a89505c2e7599a6d3e150dedd6c44",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-4.png": "4c1d018ac8a6dfb32ee62a27d01ee32423247c2c88e3341cf3f264ef19a4ea4c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-5.png": "403060bfd75b4fa7fbab5a98e28f11efd4247f9369dc7b4fb8fdae09c1bd0531",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-6.png": "20e458e39a498f988e74a565b280f08e98c02f30a82249990f60b03de7d7a391",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-7.png": "636abdadff2d7a691b5ee4594eb00dc4b93b496bd1f34881105c8813e0cc1eb9",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-8.png": "3dfa2363a7c86c2edd94b81bf552bfb05bfef165455e7275c57421293e6adb54",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-0.png": "93ac5b21cdfe7ca2cee65a8e4af34ef9d1a97d8ab682c5b09cf8148ed814eb8a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-1.png": "2a5e1957d2b342f1d79ac2cc9cc8316b17887813e438b6331f938e95d3cc7cef",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-2.png": "f39240b993e254f502c9dfed11b90a9f9131d8db947e53ab492b361cc7a955b8",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-3.png": "8aacb5fc2a8b86c8a68907c24c24156a72945b1d867f65bb2155971f368dfd8f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-4.png": "cf4b763bce1822d62d8f41eb9fb5bbdfaecf8cde3e6bb2f3f73a422f9eab1c9d",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-5.png": "532ff8d2965d5e51bf972f9f05af29abb2c92aac63cd32f16a54d901f4383aa9",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-6.png": "c20beb7c2fb961c38875560125bd593a87cdb73c76cd1bb4e967473b1dd2c07b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-7.png": "de9a89deb0a041e146393c14d475ca8f8c8aab29e79898ec81c2c0f8d669288c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-8.png": "0a7704b140ee92eab96da09b608bc416f478dc743b1c5e4e5a822add2731fc10",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-0.png": "f1403881b9b167e00cc95463051523a9c47ecd943061643bdb9011d5ee0e8817",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-1.png": "4da1ae1e3abff7f6766c59ccc60ad13c444e5439f1300b2465912d13a6f0207b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-2.png": "c412f6a27cac4ac31a827b67bfc2d8eba888cd06f43f7a8d624e3d9a6f703e0f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-3.png": "ac3820b48354ec81b2bd881fc37152306a93713d4ef43db309da06ac16bdb8f1",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-4.png": "e980386608d013d66134a9f62d4aca3bcc22cb132de3cfebb598a1a81c61d75d",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-5.png": "81795f9eafc3482f05f2af40fe29f3c8c5a92874e515fa06e4a4a7adc98beb8f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-6.png": "c293e168e59e6692957919744a194d49a2124bfca30c8f210a552f48fa2aae00",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-7.png": "c27f2e5ff4c6ad52dac3fbc66678a0ea4b556a4616df5fa24ba57cee50ea0225",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-8.png": "1d58c6c1ce45471fe7254b9f87dd141982ab37c8bb2ac6bc643559ad5fe3a310",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-0.png": "e9c77f2987a51cbd0e84c89d69027416a3322f4bab58cb88d0bbac76ed75fcbf",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-1.png": "bf7730acef369c2769397ff89c597b8fd7ad1ff4bbc602977bfbaaf2b920d1b6",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-2.png": "b3f92009c2cbacfceb7304f884990e24030f5b6c2f7a038188c1c000e1063400",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-3.png": "a3bdfd9fd4763659df8387a6043ce67501042aaa5f305e51e00352dd3678b5be",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-4.png": "6705622c3a8b2595e3e391b99c3b21713eb485e4bad33ce6a4117104020bce83",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-5.png": "acd7b46aee625ede262106bddc86eeef8efd6ca076dafa299501b63cafd9aaa0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-6.png": "1c5df702a0a454eae28a25cc39bf399dedbed1e07992dd19e0aaad408c222fb3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-7.png": "db02e687a512809f090208c2cb1bfd367088cacb2b2f9175ca638ce9da971e37",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-8.png": "9dd6ac25b091fe66fafe0fc7f0581523cedfba71c59c724aceac4b3176885346",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-0.png": "c1abcda2058b44dbaec6de6a4a847a9b61baa1d3c58f5b456b243f028fa2ca7f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-1.png": "4fab7f914aaf63c5f810a0d267ab1dbb0b53a9b42fc457b1de3bcc45abe0e394",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-2.png": "33d66a2937739585342662d40d1cf82f27429823e4216ca44192d84098dbfdad",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-3.png": "6c4dae05d966926a4706a36479fc3d8564b6b2ff3f028311910ff533b9c77dcd",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-4.png": "d6da04d6b9a617bbea8aca097a31083c82eb0b1d01a14a9bef3fe1e4be4f6dd0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-5.png": "6b1e3dbe77a5bebdfb03c214a871c080492cd77c358a49400a4b5c2439cfb3e5",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-6.png": "2c7b3320db0463b9fd8541f4334f45191aaacce814b2d0532bed7637d80ac058",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-7.png": "02cf21b7ecf5f21606a81a55335b720a1ce9d85c75d5055684c6c4a8d3babfae",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-8.png": "bd2732c28cebca0f295bd708ae83e8ac8f129d1c67c093e3ff5808ad0d9fd47a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-0.png": "82b44d953ed7b2cb38958ab6018417f56d2055eddc38fb9d3f729bf57b76ded2",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-1.png": "41b2da98d0e8bbc7f1966c14dc07a7b32b90c186db26661706561b5df2eab44a",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-2.png": "e868e9cba58dd193f5ff7585664de32ea95a469cb55d4d79cfcb4d68f0a886ac",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-3.png": "444ec9c9ca1df699fb757b763f27525e88a30ba706adb5d17018168d7f6cda69",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-4.png": "2813336e189f95a1235beb2f42ba2ae6ff73f7f0d5e803241f96f2e70ac420a0",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-5.png": "ee4bf7141adb4ad5891fb599df650c8df93fa5cb2d341a7b7ebcc6301e9b0b1e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-6.png": "0ded5e06a0b0c883d312bbf40480c1cce0b3fab5d1a5b01447fc53208972eed8",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-7.png": "22cbf32d5dfa5054160a2b67d371138032e489c35e9d00a0ca5ecd7e3e3ab7a1",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-8.png": "f5e3d52dda71c8df70d6bdc9fd37b8e47e7f0c314d46289d237ee68a84522238",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-00-0-0.png": "1287992470bfc5e06df30d80753c81f3cac382d588230eaecdffecbb4b7f18da",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-00-0-1.png": "1287992470bfc5e06df30d80753c81f3cac382d588230eaecdffecbb4b7f18da",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-01-0-0.png": "ae50f181cc2b7dbae17d3da384719c59dd53a2d2c6b42c727ca15d4b9867049f",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-02-0-0.png": "de9df90cbdd32acabb43706b450d8fe38fb159e55ae5c73c08be593a5b23c640",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-02-0-1.png": "de9df90cbdd32acabb43706b450d8fe38fb159e55ae5c73c08be593a5b23c640",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-03-0-0.png": "caa0f60a48ec127c4025237337862839e570b6cda0d7510947b5cdf991c8fd53",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-03-1-0.png": "ab2310852d38d059d2997d885d1ac3473b8732a7fdfb0e9aab340ed7c04cd51c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-03-1-1.png": "ab2310852d38d059d2997d885d1ac3473b8732a7fdfb0e9aab340ed7c04cd51c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-04-0-0.png": "ec8c7aaf1ecf09b67ec5ca598d83169dded93c0bb1e79d7fed26349500f28b02",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-04-0-1.png": "ec8c7aaf1ecf09b67ec5ca598d83169dded93c0bb1e79d7fed26349500f28b02",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-04-1-0.png": "c101754f95caef9788d509882d3e0c6ede9d0e0fa16b1bf173c1e0ca8ecedf92",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-05-0-0.png": "f4df55d2b0d36ca8a10bb0cbd9c0d3722886fc9d54632ab17113f69994087a9e",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-06-0-0.png": "409d35646eb57322258642754dc5aca79b49a17c09c8a3fc184ec4d9a92b1552",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-06-0-1.png": "409d35646eb57322258642754dc5aca79b49a17c09c8a3fc184ec4d9a92b1552",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-07-0-0.png": "48a7743ab4fa877740b63c632127c1efe1f0d94f89e14cdcf00d7b614937386b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-07-1-0.png": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-08-0-0.png": "3cf39338605ccbd8aae191a2b36151817cb7a5714a97299d759ac01cbe7ae48c",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-09-0-0.png": "1b66cba176f712d66b809a52782666e3e449eccf1b99f086613f3ca31ee11e8b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-09-0-1.png": "1b66cba176f712d66b809a52782666e3e449eccf1b99f086613f3ca31ee11e8b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-10-0-0.png": "783b12733337e11f4b6c420d163ea268d0796bd1d183ce816c9554dcfaf565cb",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-11-0-0.png": "a90f3d6828774e1ed3a234ff636207957c2261eeac6186d638e17b9fc80691e3",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-12-0-0.png": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-12-0-1.png": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-13-0-0.png": "c80b38a8d6f488572523cbdeb431afe9d6f87580fb7f9ac87b5915d415ebb112",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-14-0-0.png": "1b221e5b597ca179742365be2af4ad5f2c57e46fb104648f8109e961a9762c68",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-15-0-0.png": "12097a0934d287510cb07a2a016ab05d5cc09c7d57db41f88d1545f3a8ce0b0d",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-18-0-0.png": "32856eb52fa302297692b734f11ce0e8512978333bd15e15ac4c604daad6b436",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/masonry-19-0-0.png": "69916e05fefb92dd559cf26238ae2d771a01cd832d602dfb7d6ef9242aeda396",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/paving.png": "1193018ab4d38e497b48ff71cbbda6da193022bccafca7032435fc0c0ee96cfe",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar-broken.png": "9da4b9f450b355a5b9e2897a896d2dce05fb31575bcf03216885b5bc9ab7b796",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar.png": "0139b5d35efc69ea73f86093fc18a77cda1f0d59a0856053a8271caacb2110d2",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-large.png": "b1acf4e1b37d10963a12bd652bcb4acd0ff51f85878cd44a3526bd0b655e4994",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-small.png": "12c3f5d21e9cfa1d9ff7346f40adc38ae1b5aefb0d63c5c9ad5cd05e573eada6",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/sapling.png": "12ca8dcc93001a4432ada378993de51180daff975277aeb68e82b504e42177f5",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-a.png": "cf2f48507d75013af8d5dbe3cedfc3fd5e8ecbfb93b3104406e4a7bbedb16b63",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-b.png": "cf2f48507d75013af8d5dbe3cedfc3fd5e8ecbfb93b3104406e4a7bbedb16b63",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-curve.png": "c9ed48196bc87d749f8521d1725a1b7eb1b796b3938a3cae15ad96509cf60066",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-down.png": "03b8899af96d9dd7c2c5052f5530c3df9e94f17b1418814239a4c79857b886dd",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-up.png": "fccc429b905c4a8a933f3fdc6e9e1966ddd4607f65d4570a202b3d6093b1a721"
+  },
+  "landmarks": [
+    {
+      "name": "centre",
+      "requested": [
+        620,
+        595
+      ],
+      "source": [
+        619.0,
+        595.0
+      ],
+      "world": {
+        "x": -0.9186602870813516,
+        "y": 3.674641148325364
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "northeast-court",
+      "requested": [
+        829,
+        383
+      ],
+      "source": [
+        829.0,
+        383.0
+      ],
+      "world": {
+        "x": 23.19617224880382,
+        "y": 28.019138755980862
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "western-court",
+      "requested": [
+        380,
+        543
+      ],
+      "source": [
+        379.0,
+        543.0
+      ],
+      "world": {
+        "x": -28.478468899521538,
+        "y": 9.645933014354071
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "southeast-court",
+      "requested": [
+        821,
+        839
+      ],
+      "source": [
+        821.0,
+        839.0
+      ],
+      "world": {
+        "x": 22.27751196172248,
+        "y": -24.344497607655498
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "northwest-clearing",
+      "requested": [
+        231,
+        143
+      ],
+      "source": [
+        231.0,
+        143.0
+      ],
+      "world": {
+        "x": -45.473684210526315,
+        "y": 55.578947368421055
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "north-loop",
+      "requested": [
+        584,
+        169
+      ],
+      "source": [
+        583.0,
+        169.0
+      ],
+      "world": {
+        "x": -5.05263157894737,
+        "y": 52.5933014354067
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "northeast-clearing",
+      "requested": [
+        1035,
+        151
+      ],
+      "source": [
+        1035.0,
+        151.0
+      ],
+      "world": {
+        "x": 46.85167464114832,
+        "y": 54.66028708133972
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "east-loop",
+      "requested": [
+        1100,
+        371
+      ],
+      "source": [
+        1099.0,
+        371.0
+      ],
+      "world": {
+        "x": 54.200956937799035,
+        "y": 29.397129186602875
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "east-water-north",
+      "requested": [
+        944,
+        567
+      ],
+      "source": [
+        943.0,
+        567.0
+      ],
+      "world": {
+        "x": 36.28708133971291,
+        "y": 6.889952153110059
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "east-water-south",
+      "requested": [
+        880,
+        714
+      ],
+      "source": [
+        879.0,
+        713.0
+      ],
+      "world": {
+        "x": 28.9377990430622,
+        "y": -9.875598086124398
+      },
+      "displacementSourcePx": 1.4142135623730951
+    },
+    {
+      "name": "southeast-clearing",
+      "requested": [
+        1065,
+        1015
+      ],
+      "source": [
+        1065.0,
+        1017.0
+      ],
+      "world": {
+        "x": 50.29665071770334,
+        "y": -44.784688995215305
+      },
+      "displacementSourcePx": 2.0
+    },
+    {
+      "name": "south-loop",
+      "requested": [
+        665,
+        1120
+      ],
+      "source": [
+        665.0,
+        1119.0
+      ],
+      "world": {
+        "x": 4.36363636363636,
+        "y": -56.49760765550238
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "southwest-clearing",
+      "requested": [
+        239,
+        1057
+      ],
+      "source": [
+        239.0,
+        1057.0
+      ],
+      "world": {
+        "x": -44.55502392344498,
+        "y": -49.377990430622006
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "west-loop",
+      "requested": [
+        135,
+        755
+      ],
+      "source": [
+        135.0,
+        755.0
+      ],
+      "world": {
+        "x": -56.49760765550239,
+        "y": -14.698564593301427
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "west-water-west",
+      "requested": [
+        220,
+        378
+      ],
+      "source": [
+        219.0,
+        377.0
+      ],
+      "world": {
+        "x": -46.85167464114833,
+        "y": 28.708133971291872
+      },
+      "displacementSourcePx": 1.4142135623730951
+    },
+    {
+      "name": "west-water-south",
+      "requested": [
+        320,
+        447
+      ],
+      "source": [
+        319.0,
+        447.0
+      ],
+      "world": {
+        "x": -35.36842105263158,
+        "y": 20.66985645933015
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "west-water-east",
+      "requested": [
+        392,
+        376
+      ],
+      "source": [
+        391.0,
+        375.0
+      ],
+      "world": {
+        "x": -27.100478468899524,
+        "y": 28.937799043062206
+      },
+      "displacementSourcePx": 1.4142135623730951
+    }
+  ],
+  "layoutCollisionDataPreserved": false,
+  "collisionPolicy": "Visible native tree/rock/column bases, wall ground traces and approved pond outlines. Canopies do not block.",
+  "newMapEnemyCount": 0,
+  "protectedExistingMaps": {
+    "assets/resources/data/maps/woma-temple.json": "fbfc176f19ac8a49bc5f4b19ea791ebb863676390d12339046a5d29c11597d61",
+    "art-source/maps/zuma-temple-active.json": "c2dc7476e10184e371c79db3772db9539d23317b800bc009a334a3d10e6fa5f6",
+    "art-source/maps/woma-temple-active.json": "1a098595deb01e3ef49293bc68783f5e9554e47f3ce792e9a28182da4ef13df1",
+    "assets/resources/data/mengzhong-world-map.json": "08fb224b7e35911ca1a44a03188fe68c517e279486a0456b088c856a91d56a9a"
+  },
+  "userDecision": "This three-ruin/two-pond layout becomes a separate new map; preserve the concurrent 256-square statue Zuma.",
+  "runtimeTsChanges": 0,
+  "status": "installed and verified; standard four-neighbour sampler retains 10 one-cell notices, native connectivity and all routes passed",
+  "navigationRefinement": {
+    "reason": "Close all 136 unreachable or immobile samples between outer trees/rocks and pond bank props (the standard report groups 38 cells into 10 pockets); no route, target, hero point or visible art changed.",
+    "cells": [
+      [
+        23,
+        138
+      ],
+      [
+        23,
+        140
+      ],
+      [
+        25,
+        138
+      ],
+      [
+        25,
+        140
+      ],
+      [
+        26,
+        128
+      ],
+      [
+        26,
+        129
+      ],
+      [
+        26,
+        130
+      ],
+      [
+        26,
+        131
+      ],
+      [
+        26,
+        132
+      ],
+      [
+        26,
+        133
+      ],
+      [
+        26,
+        134
+      ],
+      [
+        26,
+        135
+      ],
+      [
+        29,
+        113
+      ],
+      [
+        29,
+        114
+      ],
+      [
+        29,
+        115
+      ],
+      [
+        29,
+        116
+      ],
+      [
+        29,
+        117
+      ],
+      [
+        29,
+        118
+      ],
+      [
+        39,
+        565
+      ],
+      [
+        44,
+        445
+      ],
+      [
+        67,
+        561
+      ],
+      [
+        68,
+        556
+      ],
+      [
+        68,
+        558
+      ],
+      [
+        68,
+        560
+      ],
+      [
+        69,
+        561
+      ],
+      [
+        70,
+        556
+      ],
+      [
+        70,
+        558
+      ],
+      [
+        70,
+        560
+      ],
+      [
+        96,
+        617
+      ],
+      [
+        102,
+        68
+      ],
+      [
+        103,
+        67
+      ],
+      [
+        131,
+        377
+      ],
+      [
+        133,
+        17
+      ],
+      [
+        133,
+        19
+      ],
+      [
+        133,
+        377
+      ],
+      [
+        146,
+        5
+      ],
+      [
+        148,
+        5
+      ],
+      [
+        148,
+        423
+      ],
+      [
+        150,
+        423
+      ],
+      [
+        150,
+        500
+      ],
+      [
+        152,
+        500
+      ],
+      [
+        181,
+        268
+      ],
+      [
+        181,
+        270
+      ],
+      [
+        181,
+        272
+      ],
+      [
+        183,
+        268
+      ],
+      [
+        183,
+        270
+      ],
+      [
+        183,
+        272
+      ],
+      [
+        185,
+        45
+      ],
+      [
+        185,
+        47
+      ],
+      [
+        187,
+        45
+      ],
+      [
+        187,
+        47
+      ],
+      [
+        187,
+        181
+      ],
+      [
+        189,
+        345
+      ],
+      [
+        191,
+        345
+      ],
+      [
+        199,
+        473
+      ],
+      [
+        201,
+        473
+      ],
+      [
+        203,
+        473
+      ],
+      [
+        205,
+        619
+      ],
+      [
+        205,
+        620
+      ],
+      [
+        205,
+        621
+      ],
+      [
+        249,
+        30
+      ],
+      [
+        249,
+        32
+      ],
+      [
+        251,
+        30
+      ],
+      [
+        251,
+        32
+      ],
+      [
+        254,
+        32
+      ],
+      [
+        254,
+        33
+      ],
+      [
+        254,
+        34
+      ],
+      [
+        254,
+        35
+      ],
+      [
+        254,
+        36
+      ],
+      [
+        268,
+        518
+      ],
+      [
+        270,
+        518
+      ],
+      [
+        278,
+        211
+      ],
+      [
+        280,
+        211
+      ],
+      [
+        284,
+        238
+      ],
+      [
+        284,
+        239
+      ],
+      [
+        284,
+        240
+      ],
+      [
+        284,
+        241
+      ],
+      [
+        284,
+        242
+      ],
+      [
+        287,
+        244
+      ],
+      [
+        287,
+        246
+      ],
+      [
+        287,
+        248
+      ],
+      [
+        289,
+        246
+      ],
+      [
+        289,
+        248
+      ],
+      [
+        300,
+        607
+      ],
+      [
+        302,
+        607
+      ],
+      [
+        302,
+        609
+      ],
+      [
+        302,
+        611
+      ],
+      [
+        302,
+        613
+      ],
+      [
+        303,
+        66
+      ],
+      [
+        304,
+        611
+      ],
+      [
+        304,
+        613
+      ],
+      [
+        305,
+        66
+      ],
+      [
+        311,
+        495
+      ],
+      [
+        311,
+        496
+      ],
+      [
+        313,
+        495
+      ],
+      [
+        313,
+        496
+      ],
+      [
+        316,
+        577
+      ],
+      [
+        336,
+        618
+      ],
+      [
+        336,
+        620
+      ],
+      [
+        338,
+        618
+      ],
+      [
+        338,
+        620
+      ],
+      [
+        340,
+        114
+      ],
+      [
+        342,
+        114
+      ],
+      [
+        384,
+        430
+      ],
+      [
+        393,
+        208
+      ],
+      [
+        393,
+        210
+      ],
+      [
+        393,
+        521
+      ],
+      [
+        393,
+        523
+      ],
+      [
+        395,
+        208
+      ],
+      [
+        395,
+        210
+      ],
+      [
+        395,
+        521
+      ],
+      [
+        395,
+        523
+      ],
+      [
+        423,
+        43
+      ],
+      [
+        423,
+        45
+      ],
+      [
+        425,
+        43
+      ],
+      [
+        425,
+        45
+      ],
+      [
+        444,
+        240
+      ],
+      [
+        451,
+        228
+      ],
+      [
+        451,
+        230
+      ],
+      [
+        453,
+        228
+      ],
+      [
+        453,
+        230
+      ],
+      [
+        461,
+        5
+      ],
+      [
+        463,
+        5
+      ],
+      [
+        542,
+        403
+      ],
+      [
+        544,
+        403
+      ],
+      [
+        547,
+        402
+      ],
+      [
+        613,
+        521
+      ],
+      [
+        613,
+        522
+      ],
+      [
+        613,
+        523
+      ],
+      [
+        613,
+        524
+      ],
+      [
+        613,
+        525
+      ],
+      [
+        613,
+        527
+      ],
+      [
+        614,
+        258
+      ],
+      [
+        616,
+        258
+      ],
+      [
+        616,
+        516
+      ],
+      [
+        616,
+        518
+      ]
+    ],
+    "cellWorldSize": 0.22966507177033493,
+    "initialNativeIsolatedPositions": 1
+  },
+  "masonryPolicy": "Native wall strips share a 12-reference-pixel height; length is cropped/tiled, never changing brick size.",
+  "validation": {
+    "typecheck": true,
+    "npmTests": true,
+    "creatorExitCode": 36,
+    "nativeStandableConnected": 341273,
+    "nativeRoutes": 17,
+    "nativeTicks": 7149,
+    "standardSamplerNotice": {
+      "id": "unreachable_walkable_area",
+      "value": {
+        "pockets": 10,
+        "cells": 10
+      },
+      "threshold": "reported"
+    },
+    "portableChromeRoutes": 17,
+    "browserViewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "browserErrors": 0,
+    "browserWarnings": 0,
+    "primaryNormalMode": true,
+    "mainAndReviewHTTP": 195,
+    "existingZumaPreserved": true,
+    "physicalMobileTested": false
+  }
+}

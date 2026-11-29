@@ -1,0 +1,8 @@
+Project掉落尺寸修订 equipment-drop-native-size-20261102
+用户明确场景掉落无需乘0.28，优先于此前与背包槽大小一致的掉落规则。
+仅EquipmentDropEffects.ts变化：装备节点宽高使用Project目录原图width/height，原旋转不变，源像素光学偏移不再乘0.28。仍保留-2基础偏移、已有参考shift/lift及场景倍率actorDisplayScale(hero)/0.6。
+当前TopHeroes场景倍率0.39384615384615385，掉落尺寸比上一版增大1/0.28=3.57142857倍。
+光柱/环/粒子、背包格0.28、人物及手持尺寸、名字字体均保持；名称牌仍按实际旋转边界避让。
+Creator36+finish-build、typecheck、npm test通过。IAB52件原图尺寸/背包仍0.28/品级/拾取/去重/重生/上限/销毁通过，页面console错误0。未重跑手机及独立Chrome/Edge。
+手持对比：当前青铜剑骨骼姿态附件每源像素约0.8867/0.8905，人物body倍率0.23630769，实际约0.20954/0.21044场景单位；掉落每像素0.393846，因此当前姿态约1.88倍，并非同倍率。骨骼动作会影响手持尺寸。
+截图与核验在Project/reports/equipment-drop-native-size-20261102/。Demo运行文件全保持。

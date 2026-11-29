@@ -1,0 +1,11 @@
+# 魔血石升级弹窗紧凑布局
+
+final result: passed (scoped desktop IAB validation)
+
+下方属性对比、元宝、强化按钮及命中区域相对顶部整体上移140设计像素。弹窗设计高度1354→1214，减少约10.34%；宽度、原显示缩放、字号、图标和按钮大小保持。通过独立SpriteFrame的上下固定区收合500–640空白带，原PNG全部字节保持。三行已删除文字及标题装饰继续不显示；强化规则仍待配置。
+
+通过：typecheck、Creator36/finish-build，最终构建Panel源码映射逐字一致。IAB主9400原生点击装备→当前魔血石→Esc返回操作区→魔血石升级，正式弹窗打开；强化未开放提示、关闭及重开正常，存档无变化。高度1214，缩放与调整前相同。最终截图iab-final-compact.jpg；iab-before.jpg为调整前，layout-comparison.json保留测量数据。
+
+中途共享会员皮肤PNG尚未落盘，曾独立实例化正式编译组件验证。其临时组件预览只保留在iab-component-preview.jpg；最终共享资源补齐后重新构建、刷新，全部临时对象已清除，并走正式入口重验。最终截图来自正式弹窗。
+
+自身只改BloodstoneUpgradePanel.ts；没有新增或修改PNG、没有生图、没有Demo写入。同期装备详情/会员/回收等工作原样保留，详scope.json。未重跑完整npm、全局资源验证、独立Chrome/Edge或实体手机；本次不称这些项目通过。最终保留正式弹窗打开，用户视口、装备和存档未改。

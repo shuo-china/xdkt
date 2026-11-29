@@ -1,0 +1,64 @@
+{
+  "name": "强化雷霆项链",
+  "catalog_id": "necklaces-0363",
+  "entry": "E:/game/传奇图鉴.html",
+  "atlas": "E:/game/传奇图鉴/战士资源索引.html",
+  "source_items": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\000776.png",
+  "source_canvas": [
+    36,
+    30
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    34,
+    30
+  ],
+  "source_body": [
+    34,
+    30
+  ],
+  "scale": 8,
+  "target": [
+    272,
+    240
+  ],
+  "binding_status": "多源冲突参考",
+  "selected_index": 776,
+  "alternate_reference_index": 1152,
+  "index_policy": "采用图鉴当前绑定776；保留来源冲突，不推断其他图号。",
+  "generator": "built-in image_gen",
+  "runtime_installed": false,
+  "generation_count": 1,
+  "generated_original": "E:\\game\\outputs\\mir-enhanced-thunder-necklace-8x-20261103\\generated-a1.png",
+  "generated_size": [
+    1334,
+    1179
+  ],
+  "generated_alpha_bbox": [
+    0,
+    0,
+    1316,
+    1179
+  ],
+  "export_crop": [
+    39,
+    0,
+    1311,
+    1154
+  ],
+  "final": "E:\\game\\outputs\\mir-enhanced-thunder-necklace-8x-20261103\\强化雷霆项链.png",
+  "final_canvas": [
+    272,
+    240
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    272,
+    240
+  ],
+  "final_sha256": "d98921fc6e5a8960a5a43433c8129620dd98fdbada61071aeed75bbada6b4915",
+  "postprocess": "以目标分辨率alpha主体范围排除外围不可见alpha微尘，紧裁；预乘alpha Lanczos采样至272x240；未添加边距。",
+  "prompt_file": "E:\\game\\outputs\\mir-enhanced-thunder-necklace-8x-20261103\\prompt.txt"
+}

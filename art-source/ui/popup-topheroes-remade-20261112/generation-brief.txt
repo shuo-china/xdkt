@@ -1,0 +1,13 @@
+Runtime production: two built-in imagegen calls, genuine transparent RGBA PNG output.
+User approved layout: approved-layout.png (latest Top Heroes style image from this chat).
+User authorization: “可以 接入到游戏中”; then “素材全部重做”.
+
+Final production prompt set
+
+1. Shared popup sheet: redraw all twenty original common UI sprites in the approved warm Top Heroes art direction. Four columns and five rows. Warm cream center, terracotta rails, softly rounded forms, restrained highlights, warm brown outlines. No ornate gold shield or old artwork reuse. Transparent gutters, no captions. Ordered sprites: panel/brown/green/blue; purple/gold/empty/inactive tab; selected tab/action/circular coral close/bronze lock; sword/chest armor/bracelet/ring category glyphs; hollow selection outline/green check toggle/brown minus toggle/green status badge. Empty centers for live content. Independent top and bottom rail crops use this newly generated panel. The actual runtime center is a single solid #F0E5D3 fill so no generated shading or noise enters it.
+
+2. Bottom navigation sheet: redraw every bottom navigation component to match the approved image. Four columns and three rows, transparent RGBA, generous gutters, no text or captions. Ordered sprites: terracotta base/plain normal bay/empty inset U-shaped active bay/circular coral-red close with cream X; gold hero emblem/skill book with cyan gem/silver-blue gold-trim helmet/orange leather backpack without gem; merchant bag with cyan gem/bronze lock/red notification dot/green up arrow. Runtime supplies Chinese labels and existing page behavior. No hand, no background haze, no ornate metal filigree.
+
+Inputs: original popup-skin sheet was a functional arrangement reference for sheet 1 only; all of its artwork was redrawn. The user-approved latest layout was the style reference for both calls. Source PNG bytes are copied unchanged into production-popup-atlas.png and production-navigation-atlas.png and into the two existing runtime PNG paths. Only SpriteFrame rectangles provide cropping; no pixel edits, recoloring or resampling were performed on production outputs.
+
+The 32 generated materials are a UI material kit, including two optional notification marker assets. Those markers do not add new notification or upgrade rules. Existing five real navigation destinations are character, skills, equipment, backpack and shop. The illustrative locked-world slot in the concept is not introduced as a new game feature.

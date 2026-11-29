@@ -1,0 +1,25 @@
+{
+  "revision": "bloodstone-upgrade-panel-20261104",
+  "mode": "ui-only",
+  "approvedDesign": "art-source/ui/bloodstone-upgrade-panel-20261104/approved-design.png",
+  "prompt": "art-source/ui/bloodstone-upgrade-panel-20261104/generated/prompt.txt",
+  "tool": "built-in imagegen",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin.png",
+      "master": "art-source/ui/bloodstone-upgrade-panel-20261104/generated/blank-skin.png",
+      "sha256": "b9cd2356ff69813f86a949c1c7abc14b83817cb5d1bd913bf1147110bdfa3aec"
+    }
+  ],
+  "rules": {
+    "enhancement": "unconfigured",
+    "cost": "unconfigured",
+    "probability": "unconfigured",
+    "attributeSource": "CharacterAttributes.itemAttributeBonus for active map profile",
+    "iconSource": "currently equipped bloodstone",
+    "levelSource": "current catalog rank; no maximum displayed",
+    "writesEquipment": false,
+    "writesCurrency": false
+  },
+  "entry": "equipment -> worn bloodstone -> 魔血石升级"
+}

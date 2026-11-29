@@ -1,0 +1,287 @@
+{
+  "weapon": "裁决",
+  "catalog_name": "裁决之杖",
+  "generator": "built-in image_gen",
+  "measurement_file": "测量.json",
+  "targets": {
+    "wood_length_px": 192,
+    "r": 2.3346456692913384,
+    "length_px": 448,
+    "body_multiplier": 1.3,
+    "body_width_exact_px": 52.052613827993255,
+    "body_width_rounded_px": 52
+  },
+  "grip_basis": {
+    "source": "E:\\game\\outputs\\木剑-木剑192-主体2-20261028\\尺寸与握点.json",
+    "type": "现有192px木剑实际接触段",
+    "width_px": 11,
+    "usable_length_px": 31.25885558583107,
+    "raster_length_px": 31,
+    "note": "采用已存在木剑成品的实际宽度和可握长度，而非被手部遮挡的原型估测值。仅统一掌部接触段，护手、柄尾与额外杆身不限。"
+  },
+  "coordinate_system": "左上角为原点，x向右y向下；几何坐标按像素边界计，归一化=(x/图宽,y/图高)。",
+  "generated_images": [
+    {
+      "file": "裁决-含尾绳生成原图.png",
+      "size": [
+        1073,
+        1466
+      ],
+      "grip_center_px": [
+        540,
+        1017.5
+      ],
+      "grip_normalized": [
+        0.5032618825722274,
+        0.6940654843110505
+      ],
+      "contact_rows": [
+        967,
+        1068
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "uncertainty_px": 2,
+      "status": "去绳前过程稿，不接入游戏"
+    },
+    {
+      "file": "裁决-生成原图.png",
+      "size": [
+        1073,
+        1466
+      ],
+      "grip_center_px": [
+        538.5,
+        1019.0
+      ],
+      "grip_normalized": [
+        0.5018639328984157,
+        0.6950886766712142
+      ],
+      "contact_rows": [
+        968.0,
+        1070.0
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "uncertainty_px": 2
+    }
+  ],
+  "export": {
+    "source_crop_box": [
+      425,
+      0,
+      652,
+      1463
+    ],
+    "source_crop_offset": [
+      425,
+      0
+    ],
+    "source_grip_before_crop": [
+      538.5,
+      1019.0
+    ],
+    "source_grip_after_crop": [
+      113.5,
+      1019.0
+    ],
+    "source_grip_normalized": [
+      0.5,
+      0.696514012303486
+    ],
+    "source_body_width": {
+      "median": 168.5,
+      "min": 158,
+      "max": 224,
+      "center_median": 112.0,
+      "rows": [
+        281,
+        561
+      ],
+      "alpha_threshold": 128
+    },
+    "source_grip_width": {
+      "median": 75.0,
+      "min": 75,
+      "max": 77,
+      "center_median": 113.5,
+      "rows": [
+        978,
+        1060
+      ],
+      "alpha_threshold": 128
+    },
+    "source_body_sample_rows": [
+      281,
+      561
+    ],
+    "body_scale_x": 0.3086053412462908,
+    "grip_scale_x": 0.14666666666666667,
+    "source_y_knots": [
+      0,
+      968.0,
+      1070.0,
+      1463
+    ],
+    "output_y_knots": [
+      0,
+      296.42105263157896,
+      327.67990821741,
+      448
+    ],
+    "note": "按用户指定几何进行主体宽度、掌部宽度及掌部可握长度校准；各段之间使用平滑尺寸过渡。像素来自image_gen，未重画轮廓或材质。透明边裁切、4倍采样缩小；仅清除alpha<8的近透明游离噪点。"
+  },
+  "output": {
+    "file": "裁决.png",
+    "size": [
+      70,
+      354
+    ],
+    "length_px": 354,
+    "length_includes": "仅至封闭金属柄尾，已移除双尾绳",
+    "body_width": {
+      "median": 52.0,
+      "min": 48,
+      "max": 69,
+      "center_median": 35.0,
+      "rows": [
+        87,
+        171
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "median": 11.0,
+      "min": 11,
+      "max": 11,
+      "center_median": 35.5,
+      "rows": [
+        300,
+        324
+      ],
+      "alpha_threshold": 128
+    },
+    "contact_region_y": [
+      296.42105263157896,
+      327.67990821741
+    ],
+    "contact_length_px": 31.25885558583107,
+    "grip_before_crop": [
+      80.5,
+      312.0504804244945
+    ],
+    "crop_box": [
+      45,
+      0,
+      115,
+      354
+    ],
+    "crop_offset": [
+      45,
+      0
+    ],
+    "grip_center_px": [
+      35.5,
+      312.0504804244945
+    ],
+    "grip_normalized": [
+      0.5071428571428571,
+      0.8814985322725832
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      70,
+      354
+    ]
+  },
+  "preview": {
+    "file": "裁决-3倍预览.png",
+    "size": [
+      210,
+      1062
+    ],
+    "scale": 3,
+    "grip_center_px": [
+      106.5,
+      936.1514412734834
+    ],
+    "grip_normalized": [
+      0.5071428571428571,
+      0.8814985322725832
+    ],
+    "crop_offset": [
+      0,
+      0
+    ]
+  },
+  "validation": {
+    "body_width_pass": true,
+    "grip_width_pass": true,
+    "length_pass": true,
+    "grip_length_pass": true,
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "mirror_count_in_art_reference": 1,
+    "visual_notes": [
+      "原型中的手部不绘入成品",
+      "主体轮廓连续平滑，未复刻原始像素毛刺",
+      "保留深色金属、三段大块亮面、铜箍、棕色柄及封闭金属柄尾；两根尾绳均已移除",
+      "暗侧位于镜像参考的左侧，生成后没有再次镜像"
+    ]
+  },
+  "tail_removal": {
+    "removed": "两根尾绳、红色缠绕、金属吊坠及绳结附件",
+    "retained": "封闭圆头金属柄尾",
+    "original_full_scale_length_px": 448,
+    "original_full_reference_bbox": [
+      428,
+      0,
+      651,
+      1463
+    ],
+    "edited_visible_bbox": [
+      425,
+      0,
+      652,
+      1154
+    ],
+    "final_visible_length_px": 354,
+    "method": "保留含绳参考的纵向标定，去绳后只裁切空白，不拉长主体。"
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "去尾绳提示词.txt"
+  ],
+  "qa_preview": {
+    "file": "尺寸验收预览.jpg",
+    "size": [
+      760,
+      1030
+    ],
+    "weapon_display_scale": 2,
+    "weapon_offset": [
+      100,
+      85
+    ],
+    "grip_center_px": [
+      171.0,
+      709.100960848989
+    ],
+    "grip_normalized": [
+      0.225,
+      0.6884475348048437
+    ],
+    "crop_offset": [
+      0,
+      0
+    ]
+  }
+}

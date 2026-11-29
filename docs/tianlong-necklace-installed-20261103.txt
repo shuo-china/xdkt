@@ -1,0 +1,41 @@
+天龙项链接入 Project：tianlong-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=tianlong-necklace-installed-20261103
+底栏“装备” → 第五个项链分类 → 天龙项链。
+
+直接采用本聊天确认的264×240透明紧裁PNG，接入新增生图0次。
+原图来自传奇图鉴背包items零基图号823：原画布36×30，alpha主体33×30，固定8倍。
+确认稿、Project源档、运行PNG及编译PNG字节一致；不重新绘制、旋转或改变图标尺寸。
+ID：necklace-tianlong-necklace-8x-20261103。
+
+沿用已有项链分类、穿戴槽、详情、卸下、调试同步、localStorage刷新恢复和五类掉落。
+显示共用400×400基准、0°与原y=-2；背包73.92×67.2、穿戴81.84×74.4、详情138.6×126。
+掉落沿用非武器.38密度，图标100.32×91.2，原挂点、动态光柱、拾取提示及2.2秒时序保持。
+天龙品质复用现有金框、金色名称与动态金光柱，不改变其他装备品质。
+攻击3–9来自本地图鉴归档tianlong-accessories.txt的天龙项链(战)行。
+幸运+2、等级60、防爆+6与套装说明仅保留来源；Project当前只接攻击，不新增这些属性机制。
+初始不自动穿戴。rank=3仅表示本任务安装时的第三件项链排序，不是新数值属性。
+
+权威：art-source/accessories/necklaces-active.json的sources包含本版登记，并保留所有并行新增来源。
+源图、实际完整Prompt、原生成稿、items及风格参考、尺寸记录、数值快照：
+art-source/accessories/tianlong-necklace-installed-20261103/。
+
+本任务只追加目录条目及PNG/meta，原54件目录记录与显示配置保持。
+同期另有金项链、战神、圣战、雷霆、强化雷霆接入及4个运行TS调整，均保留并在scope.json单列。
+本任务未向Demo写入；不把并行任务的文件改动归为天龙项链制作。
+
+验证：Creator36/finish-build、typecheck、完整npm test、资源核验、PNG编译字节一致及重复安装幂等通过。
+共享预览在并行构建时曾出现旧配置对应资源404；最终浏览器验证使用固定编译副本，原始结果在报告中。
+Chrome/Edge各1280×900、390×844、320×568共6组天龙项链专项通过：
+真实点击/浏览器模拟触屏、详情、穿戴卸下、攻击范围、刷新恢复、调试选择、金色掉落。
+每组全部60件装备的布局与生命周期，共360件，并验证12次同ID真实攻击击杀/重生，页面错误0。
+另有390持续掉落实图，确认光柱、名称牌与活动粒子。
+完整背包Chrome/Edge各1280×900、390×844、320×844、320×568共8组回归通过，180次装备操作；
+技能/商店/暂停/关闭、滚动、加载取消与失败重试通过，页面错误0。
+结果见reports/tianlong-necklace-installed-20261103/popups/。
+未测试物理手机。
+
+工具：python -X utf8 tools/tianlong-necklace.py prepare|install|verify|compiled|scope（每次一个操作；prepare仅首次）。
+浏览器专项沿用tools/ghost-necklace-browser-test.cjs，支持NECKLACE_ID、NECKLACE_VERSION、NECKLACE_CATALOG及PROJECT_TEST_URL。
+本次固定副本在reports/tianlong-necklace-installed-20261103/verified-build/，由tools/tianlong-necklace-snapshot-serve.cjs提供9417本机QA入口。
+汇总：reports/tianlong-necklace-installed-20261103/summary.json。

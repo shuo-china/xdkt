@@ -1,0 +1,48 @@
+{
+  "approved_file": "approved-01-chestnut.png",
+  "approved_sha256": "bc2c617b9c6fb93d01f937dd78f810826996a878478755e0e471c86712c2d644",
+  "source_size": [
+    1430,
+    1100
+  ],
+  "band_crop_xyxy_exclusive": [
+    0,
+    212,
+    1430,
+    323
+  ],
+  "donor_source": "Second strip in the same approved concept, plus clean matching grain from the right of the first strip when both foregrounds overlap.",
+  "band_png": "assets/resources/art/global-message-toast-chestnut-20261125/band.png",
+  "band_sha256": "4ae8b89d4d4d27cdd7b91f06c7894ada568814cd46d32ae692ee67a86c86a4eb",
+  "master_size": [
+    1430,
+    111
+  ],
+  "texture_size": [
+    780,
+    60
+  ],
+  "opaque": true,
+  "already_unobstructed_pixels": 101196,
+  "unobstructed_pixels_changed": 0,
+  "existing_icons_compared_on_opaque_pixels": {
+    "hammer": {
+      "original_sample_best_fit_xywh": [
+        377,
+        210,
+        109,
+        111
+      ],
+      "pearson_rgb": 0.97163
+    },
+    "warning": {
+      "original_sample_best_fit_xywh": [
+        516,
+        625,
+        110,
+        111
+      ],
+      "pearson_rgb": 0.98514
+    }
+  }
+}

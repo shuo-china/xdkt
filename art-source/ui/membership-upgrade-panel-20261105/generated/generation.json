@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "edit",
+  "successfulCalls": 2,
+  "separatelyBilledApiCalls": 0,
+  "approvedSource": "D:/Codex/Home/generated_images/01a1a733-eb46-7d12-ad73-d7d076d53151/exec-eee58c6f-b094-4b8b-9c02-38472594ebe1.png",
+  "originalGeneratedPath": "D:/Codex/Home/generated_images/01a1a755-6aad-79b0-9d65-70da7a4248ff/exec-e776b04d-ce11-419f-9ce3-b682b6681498.png",
+  "prompt": "prompt.txt",
+  "result": "skin.png",
+  "width": 1091,
+  "height": 1442,
+  "format": "RGBA",
+  "postprocessing": "none; original returned PNG copied byte-for-byte",
+  "inspection": "All runtime UI text and numbers removed. Tiny painted book lettering retained as illustration. No X. Crown, five arrows, four row illustrations, divider lines, ingot and blue button remain visually aligned with approved source.",
+  "alphaNote": "All corners alpha 0. Generated interior alpha is 250-254 rather than uniformly 255; exterior residual alpha 1-3 occurs at some outermost edge pixels. Raw generated alpha preserved. These faint residuals should be checked in rendered runtime; no postprocessing performed.",
+  "analysisNote": "Initial numpy inspection hit OpenBLAS allocation failure; validation completed using Pillow and Python stdlib only. No source or output image modifications.",
+  "selectedAttempt": 1,
+  "rejectedAttempt": {
+    "result": "edge-cleanup-candidate.png",
+    "prompt": "prompt-edge-cleanup.txt",
+    "originalGeneratedPath": "D:/Codex/Home/generated_images/01a1a755-6aad-79b0-9d65-70da7a4248ff/exec-820b01cf-2c3f-43bf-bd43-8f64566ab547.png",
+    "width": 1057,
+    "height": 1488,
+    "reason": "Canvas dimensions changed and exterior low-alpha residue not improved; not selected, not installed."
+  },
+  "runtimeInstruction": "skin.png remains the first 1091x1442 original returned PNG. Inspect this selected file in actual rendered game; do not substitute rejected edge candidate."
+}

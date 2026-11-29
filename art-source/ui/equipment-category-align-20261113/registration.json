@@ -1,0 +1,15 @@
+{
+  "revision": "equipment-category-align-20261113",
+  "runtime": "assets/scripts/PopupManager.ts",
+  "master": "art-source/ui/equipment-category-align-20261113/runtime/assets/scripts/PopupManager.ts",
+  "sha256": "70e2922676142985f48f6414204f50eb0cc1e93a43c8a47bc9e4f4c49a635b14",
+  "previousPreview": {
+    "revision": "equipment-popup-taller-20261113",
+    "source": "art-source/ui/equipment-popup-taller-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-fluid-width-20261113/registration.json",
+    "equipmentIconLayoutSource": "art-source/ui/inventory-worn-padding-20pct-20261113/registration.json",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-fluid-width-20261113/registration.json"
+  },
+  "browserResults": "reports/equipment-category-align-20261113/browser-validation.json",
+  "policy": "Only category-strip width and x positions follow the scaled existing equipment grid. Preserve worn region, five columns, frame sizes/gaps, 20% padding, 50% taller popup and all artwork."
+}

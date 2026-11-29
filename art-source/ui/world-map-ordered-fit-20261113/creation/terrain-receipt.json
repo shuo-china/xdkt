@@ -1,0 +1,25 @@
+{
+  "tool": "built-in image_gen",
+  "input": "E:/game/Project/art-source/ui/world-map-ordered-fit-20261113/references/map-before.png",
+  "result": "D:/Codex/Home/generated_images/01a1d49e-ee06-7a72-ae47-9139feb1d442/exec-a66fe197-4cb1-4b0b-82a6-0c658814275f.png",
+  "saved": "E:/game/Project/art-source/ui/world-map-ordered-fit-20261113/creation/map-ordered.png",
+  "prompt": "Use case: precise-object-edit. Edit the supplied image as the exact source map, not as a loose moodboard. This is a clean portrait fantasy-game continent terrain asset. Preserve its tall aspect, target 949 pixels wide by 1658 pixels high, and preserve the same camera, painterly 3D style, warm lighting, river, cliffs, clouds and region sizes. No canvas cropping, phone/UI frame, labels, markers, text, badges, plaques, symbols or header/footer.\n\nONLY change the following THREE LANDMARK REGIONS in a three-way relocation cycle. Keep all other landmark identities and positions as closely as possible:\nA. The BOAR-FACED STONE TOMB currently at LOWER LEFT (source x~50–470, y~1060–1390) must move to the RIGHT-HAND SECOND REGION slot, replacing the current stepped sandstone Zuma pyramid (source x~480–948, y~540–820). It must remain recognizable as the boar-faced tomb, with its large carved boar snout, tusks, lit entrance, tomb stairs and stone walls. Integrate its sandy/stone setting naturally at that right-side height.\nB. The STEPPED SANDSTONE ZUMA TEMPLE currently at RIGHT SECOND (source x~480–948, y~540–820) must move to the RIGHT-HAND THIRD REGION slot, replacing the current purple demon-dragon wasteland (source x~480–948, y~840–1160). Keep its stepped pyramid, broad stairs and two stone guardians; its new landscape should be honey-colored rock/sand rather than purple dragon land.\nC. The PURPLE DEMON-DRAGON WASTELAND currently at RIGHT THIRD (source x~480–948, y~840–1160) must move to the LOWER-LEFT slot vacated by the stone tomb (source x~0–480, y~1060–1410). Keep the pale dragon skull/rib skeleton, ruined dark keep, purple cracked earth and lilac mist. Integrate it as a coherent lower-left region.\n\nCRITICAL top-to-bottom vertical order of the SIX COMBAT LANDMARKS must now be, staggering left/right exactly in this order:\n1. CENTIPEDE CAVE on LEFT, center around source (245,550): rocky chitin-ribbed purple cave mouth.\n2. STONE TOMB on RIGHT, center around source (700,670): carved boar-faced tomb, NOT a pyramid.\n3. WOMA on LEFT, center around source (205,885): wooded emerald stone arch sanctuary.\n4. ZUMA on RIGHT, center around source (730,1030): sandstone stepped temple with guardians, NOT purple dragon bones.\n5. DEMON DRAGON on LOWER LEFT, center around source (270,1220): purple wasteland, pale dragon bones, dark keep, NOT boar tomb.\n6. FIRE DRAGON at BOTTOM RIGHT, center around source (746,1370): black basalt dragon-head volcanic sanctuary and glowing red-orange lava.\n\nKEEP the large forest-trial tree/green arch at TOP LEFT and the terracotta-roofed walled main town at UPPER RIGHT, above these six combat regions. KEEP the centipede cave, Woma woodland sanctuary and bottom-right Fire Dragon as they are; do not exchange them. There must be exactly EIGHT total distinct landmark regions: two upper forest/town landmarks plus the six combat landmarks listed above. Do not duplicate the boar tomb, Zuma pyramid or dragon-bone castle in their old slots. Roads, river bridges, cliffs and coast should smoothly connect the new terrain. The lower-left purple region may meet the lower-right lava biome naturally, but they must remain visually distinct. This is still one connected continent, not cards or separated floating islands.\n\nOutput a single complete map-only painted image filling the entire rectangular canvas, no names or interface, at the same tall 949:1658 aspect ratio.",
+  "sha256": "4119f4ec5b3a7d86b4324573e6809a570bb04790cec093b2b8af2937268afba2",
+  "actualSize": [
+    986,
+    1596
+  ],
+  "inspection": {
+    "cleanMapOnly": true,
+    "threeRegionCycleCorrect": true,
+    "combatOrder": [
+      "centipede-cave",
+      "stone-tomb",
+      "woma",
+      "zuma",
+      "demon-dragon",
+      "fire-dragon"
+    ],
+    "note": "Woma and Zuma are close in the broad third band; name anchors stagger them in requested order. Local art and aspect differ, not pixel-identical."
+  }
+}

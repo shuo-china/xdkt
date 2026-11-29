@@ -1,0 +1,122 @@
+[
+  {
+    "id": "smith-building",
+    "source": "assets/smith-workshop.png",
+    "alphaBox": [
+      1,
+      0,
+      350,
+      322
+    ],
+    "groundAnchor": [
+      -1.5,
+      -1.5
+    ],
+    "mode": "front-corner"
+  },
+  {
+    "id": "smith-npc",
+    "source": "assets/iron-npc.png",
+    "alphaBox": [
+      1,
+      1,
+      126,
+      105
+    ],
+    "groundAnchor": [
+      -11.5,
+      -3.5
+    ],
+    "mode": "cell-center"
+  },
+  {
+    "id": "vip-npc",
+    "source": "assets/vip-npc.png",
+    "alphaBox": [
+      1,
+      3,
+      90,
+      111
+    ],
+    "groundAnchor": [
+      3.0,
+      -1.5
+    ],
+    "mode": "cell-center"
+  },
+  {
+    "id": "merchant-building",
+    "source": "assets/merchant-house.png",
+    "alphaBox": [
+      0,
+      0,
+      340,
+      258
+    ],
+    "groundAnchor": [
+      2.5,
+      -2.5
+    ],
+    "mode": "front-corner"
+  },
+  {
+    "id": "recycle-npc",
+    "source": "assets/recycle-npc.png",
+    "alphaBox": [
+      4,
+      0,
+      139,
+      106
+    ],
+    "groundAnchor": [
+      2.0,
+      -2.5
+    ],
+    "mode": "cell-center"
+  },
+  {
+    "id": "bloodstone-building",
+    "source": "assets/altar-base.png",
+    "alphaBox": [
+      0,
+      0,
+      304,
+      136
+    ],
+    "groundAnchor": [
+      -3.0,
+      66.5
+    ],
+    "mode": "front-corner"
+  },
+  {
+    "id": "bloodstone-npc",
+    "source": "assets/bloodstone-npc.png",
+    "alphaBox": [
+      0,
+      4,
+      100,
+      105
+    ],
+    "groundAnchor": [
+      -1.5,
+      -3.5
+    ],
+    "mode": "cell-center"
+  },
+  {
+    "id": "portal",
+    "source": "assets/portal-crystal.png",
+    "alphaBox": [
+      0,
+      26,
+      328,
+      357
+    ],
+    "groundAnchor": [
+      -2.5,
+      -2.5
+    ],
+    "mode": "front-corner"
+  }
+]

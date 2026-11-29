@@ -1,0 +1,139 @@
+{
+  "mode": "built-in imagegen",
+  "successfulImages": 12,
+  "externalApiCalls": 0,
+  "prompts": [
+    {
+      "asset": "cottage",
+      "prompt": "Create ONE isolated small cottage building game sprite closely matching either of the two small red-roof cottages flanking the tavern at the TOP of the REFERENCE IMAGE. Same 3/4 isometric camera, polished hand-painted warm cartoon Top Heroes style as attached tavern. A modest single-room tan plaster and golden timber cottage, simple terracotta roof tiles with gold ridge beams, one short square cream stone chimney, arched wooden entrance and one glowing amber window. Much simpler and smaller than tavern, no sign. Front faces down-right like the cottage to left of tavern. Entire isolated building visible, centered with 10% transparent padding. Real transparent RGBA. Upper-left sunlight. No people, ground tile, trees, fence, decoration clutter, text, UI, walls or extra buildings.",
+      "rawImage": "cottage.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-2f65b50d-4163-49c2-9cc4-12f028f13d86.png",
+      "sha256": "984452677b1ad081391529ca87fdace14b398a28c269f9d8c803c07217b815e3",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "crystal-counter-kit",
+      "prompt": "Create ONE transparent game prop atlas with THREE separate isolated sprites arranged in ONE horizontal row, 3 columns. One complete sprite in each cell with 12% transparent safety padding, no overlap, no labels. Same reference image's polished hand-painted isometric mobile game style, soft upper-left light and warm rounded stone/wood forms. LEFT CELL: a faceted glowing purple teleport crystal floating just above a low square gray stone plinth with beveled golden-brown trim, matching the central purple portal in the reference; no grass, no extra rocks. MIDDLE CELL: a cluster of three bright red faceted crystals on a low chunky gray stone altar with steps, matching the reference lower central red altar; no people, no plants. RIGHT CELL: one LONG LOW outdoor merchant display table, simple honey-gold wooden tabletop on four slender legs with a few small scrolls and hand tools on top. The merchant table should be much wider than tall, screen width to total height at least 2.3 to 1, no cabinet, no drawers, no awning or sign, no people. Whole sprites fully visible. Genuine transparent RGBA background, no ground tile, floor, wall, buildings, people, text or UI. High resolution 1536x768 preferred.",
+      "rawImage": "crystal-counter-kit.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-88d821e2-beab-4e5f-b359-ec34d8aa8b46.png",
+      "sha256": "93bbb526252e7a7e0989a58af8b4013176ac35693065225d822af34f9368a3a0",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "ecology-kit",
+      "prompt": "Create ONE game vegetation prop atlas, strict 3 columns x 3 rows, NINE SEPARATE isolated sprites, ONE per cell on genuine transparent RGBA. NO grid lines or labels. Leave 12% transparent safety padding within each cell. Nothing touches or crosses cell boundaries. Match the attached REFERENCE IMAGE's bright green, soft rounded, polished hand-painted isometric game vegetation, camera and upper-left sunlight. Row1: left one round broadleaf apple-green tree with a short visible brown trunk; middle one taller broadleaf tree with three clustered lime-green canopy lobes and visible brown trunk; right one conical dark green pine with visible trunk. Row2: left a low irregular cluster of pink and purple flowers with green leaves; middle a low cluster of yellow daisies with green leaves; right a low cluster of white daisies with green leaves. Row3: left one rounded leafy green shrub; middle three low gray natural stones with a tuft of green grass; right a few green lily pads with one tiny white lily, no water. Isolated props only, NO ground tiles, soil bases, buildings, characters, wall, UI, text. Genuine transparent alpha. High resolution atlas 1536x1536 preferred.",
+      "rawImage": "ecology-kit.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-5e85c7c8-4934-4b3f-be9e-f6323d071e27.png",
+      "sha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "forge",
+      "prompt": "Create ONE isolated game-ready blacksmith forge building sprite extremely close to the right-side smithy in the supplied REFERENCE IMAGE. Reference is identity and style guidance. Isometric 3/4 camera identical to reference, entrance facade faces down-left and right wall recedes right, warm polished hand-painted mobile game art. Chunky tan plaster and honey-gold timber, broad red terracotta roof with thick gold beams and silver beam caps, a small crossed silver swords sign, red and cream striped awning over storefront entrance, a BIG stone outdoor furnace attached on the right with high rectangular gray brick chimney and glowing orange fire opening. Include only attached structural pieces. NO people, NO anvil, NO weapon racks, NO tables, NO trees, NO grass tile, NO surrounding ground, NO castle walls, no UI, no text. Rounded charming shapes and crisp readable edges, soft upper-left lighting, match the supplied tavern style. Entire full building including chimney, roof and doorstep centered visible with 7% transparent margin. Genuine transparent RGBA background. High resolution.",
+      "rawImage": "forge.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-952d77c5-5442-42a5-8eff-7336c7731d53.png",
+      "sha256": "db72466d23e39aac56fdc3a3543c6043e7c62efac508a85f40272928a3e9fe0d",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "furniture-kit",
+      "prompt": "Create ONE game prop atlas, a strict 3 columns x 3 rows layout on a genuine transparent RGBA background. NINE SEPARATE isolated sprites, ONE per cell, each complete, 12% blank transparent safety padding inside each cell, nothing crossing cells, NO grid lines, NO labels, NO text. Match the REFERENCE IMAGE's warm charming hand-painted isometric mobile game art and camera exactly, golden brown wood, rounded sturdy forms, soft upper-left lighting. Row1 left: square tavern picnic table with two low benches and two silver mugs; middle: one tall wooden lamppost with a golden glowing lantern; right: freestanding wooden clothing rack with hanging red blue and yellow tunics. Row2 left: wooden weapons display rack with four silver swords; middle: small two-wheel fruit pushcart with red-and-cream striped canopy and apples; right: market seller's wooden counter displaying a few scrolls and tools, with NO people. Row3 left: wooden four-wheel cargo wagon loaded with crates and tied sacks, no animals or people; middle: short sturdy honey-brown wooden picket fence section receding isometrically; right: two golden wooden poles joined by a sagging string of colorful triangular festive bunting. No ground tiles, trees, buildings, castle walls, people, UI or words. Keep each sprite independent and its silhouette easy to extract by cell. High resolution atlas 1536x1536 preferred.",
+      "rawImage": "furniture-kit.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-160aa7d8-8f80-47d1-b6ef-c45e74491287.png",
+      "sha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "gemshop",
+      "prompt": "Create ONE isolated game-ready jewelry/gem shop building sprite matching the lower LEFT shop in the REFERENCE IMAGE. Use reference and supplied tavern's polished hand-painted isometric Top Heroes style, same camera, chunky warm honey-gold roof beams and silver collars, red terracotta tiled roof, tan plaster and timber walls, arched wooden door on left facade, wide vivid PURPLE scalloped awning over a shop display window on right/front facade, big round purple and gold sign with a golden DIAMOND pictogram above awning, glowing warm window. Include attached small display shelf with a few rings, but NO merchant or people, NO loose barrels or furniture, NO grass tile or ground, no wall, no trees. Entire sprite centered completely visible with transparent margin all around. Genuine transparent RGBA background, upper-left light. No text or UI. High resolution.",
+      "rawImage": "gemshop.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-af4508cb-977a-4f97-9929-ca4e8def6c37.png",
+      "sha256": "25e2060f69210038680b4e670d724ea6589f4a22045f08540ea975bc401578b7",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "people-kit",
+      "prompt": "Create ONE atlas of SIX static full-body town character master sprites, strict 3 columns x 2 rows, ONE character per cell, no animation frames. Genuine transparent RGBA background, no grid, no labels, no text, each character centered fully visible with 15% transparent padding inside cell, nobody crosses cell boundaries. Match the REFERENCE IMAGE's small friendly chibi fantasy townspeople, isometric 3/4 camera looking slightly down, painterly polished mobile game art, big head and small sturdy body, upper-left light. Row1 left: friendly blacksmith man in white shirt, brown leather apron and red headband holding a small smith hammer, no anvil or table; middle: kindly female cleric in RED robe with white hood and gold trim, hands together, for the red crystal altar; right: little blue wizard in pointed blue hat with gold trim holding a short staff, for VIP service. Row2 left: friendly male market merchant in red cap, white shirt and brown vest with a small scroll in hand, no table; middle: brown-haired village woman in cream blouse and brown dress with white apron, standing; right: male explorer with wide straw hat, blue tunic and brown boots standing with a small satchel. All six same character scale and foot line within their own cells. No ground, floor tiles, shadows spreading to other cells, furniture, buildings, trees, creatures or UI. High resolution 1536x1024 preferred.",
+      "rawImage": "people-kit.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-644c92a0-17a7-4527-b03e-1776668ac5a0.png",
+      "sha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "pond",
+      "prompt": "Create ONE isolated terrain decoration sprite of the small double-lobed pond at the RIGHT LOWER side of the REFERENCE IMAGE. This is a game ground surface, same 3/4 isometric camera and polished hand-painted mobile game style. An irregular two-bay curving blue pond connected by a narrow S-shaped waist, smaller upper-right lobe, larger lower-left lobe. Natural rounded sandy beige shoreline with soft shallow-water transition, clear vivid blue calm water, a few tiny lily pads and one white lily. NO white foam outlines or white wave rings. A very narrow soft green grass fringe at outer bank only. NO trees, rocks, people, buildings, benches, lamps, floor tiles, text, walls, UI. Do not make it circular or rectangular. Entire pond centered fully visible with 10% transparent margin, real transparent RGBA background around the bank. Wide low footprint like reference pond, approximately width to height 1.55 to 1 in screen view. Soft upper-left sunlight, no cast shadow or platform base. High resolution.",
+      "rawImage": "pond.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-9a9cda60-55c9-4f45-adcc-2a4b10fe9590.png",
+      "sha256": "61d58895a046d5f5a24053db32088e85cb3cd95ece49f1a740a1e2041e382435",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "road-material",
+      "prompt": "Create ONE seamless square ground material texture for the warm beige village paving shown in the REFERENCE IMAGE. This is a TEXTURE, top-down orthographic flat view, no perspective, no isometric diamond outline: the engine will project it. Fill the whole image edge to edge with approximately 24 by 24 small sandstone square and slightly rectangular pavers laid on a regular square grid, soft subtle narrow beige grout, gently imperfect rounded corners, restrained natural color variation, warm honey-tan and sandy cream. Match the reference's village pathways, charming polished hand-painted mobile game art. Flat even diffuse lighting, no shadows or vignette. Perfectly tileable all four edges. No grass, borders, isolated tiles, objects, people, buildings, text or UI. Opaque 1024x1024 square texture.",
+      "rawImage": "road-material.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-7b977eaa-1fd5-480b-8579-2f641ffab308.png",
+      "sha256": "4e909fff972bd49577c4cad9f566ce7e5f6b518d135c1eb06c20bb229f2f1389",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "tailor",
+      "prompt": "Create ONE isolated game-ready clothing shop building sprite matching the green-and-cream awning clothing shop at the LEFT of the REFERENCE IMAGE. Match the reference and supplied tavern's polished hand-painted isometric mobile game look, rounded terracotta red roof tiles, honey-gold chunky wooden ridge beams with silver metal collars, tan plaster and timber facade, small chimney, golden hanging T-SHIRT pictogram over entrance, wide green and cream striped cloth awning, glowing amber windows. Facade looks down-right like reference left shop, not a flat front elevation. Building only, no people, no freestanding furniture or racks, no fences, no ground, no trees, no castle wall. Isolated full building visible with transparent padding all around, upper-left light. Genuine transparent RGBA background. No text, no UI. High resolution.",
+      "rawImage": "tailor.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-dd562e56-689b-4d56-964b-19512eb45ddd.png",
+      "sha256": "3e528fbd300dff3a716b68f12baa6d3e8bee5571b93a26ffe546c05f67ce0398",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "tavern",
+      "prompt": "Create ONE isolated game-ready tavern building sprite closely matching the large upper central tavern in the supplied REFERENCE IMAGE. The reference is style and identity guidance, not a background to edit. Isometric 3/4 view, same camera elevation and visible front and right side as reference, soft polished hand-painted Top Heroes mobile game style, warm terracotta overlapping roof tiles, thick honey-gold timber roof beams with silver metal caps, pale tan plaster walls and chunky wooden frame, large arched wooden entrance on front/right-facing facade, glowing amber windows, hanging golden beer-mug sign on the right. A broad two-level red tiled roof with the small upper ridge. The building only with a couple attached barrels and tiny doorstep, NO tables, NO people, NO trees, NO grass ground tile, NO walls, NO text or UI. Maintain the reference's charming rounded proportions, crisp readable contours, soft upper-left light, warm saturated colors. Entire sprite completely visible including roof and base, centered with generous 8% transparent margin. Real transparent RGBA background; soft tiny contact shadow permitted. High resolution 1024x1024 or larger. Do not add a tall tower or extra buildings.",
+      "rawImage": "tavern.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-9c9ec691-f105-46cf-908b-dfb2f8ccc5d1.png",
+      "sha256": "c8e21ca8740d702a1b7ec20e338b6cc38b8bdde6c7eabf1d84d0d3aaef0ede60",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    },
+    {
+      "asset": "utility-kit",
+      "prompt": "Create ONE small game utility prop atlas, strict 3 columns by 2 rows on genuine transparent RGBA, SIX separate complete sprites, ONE per cell, 15% transparent padding within every cell. Match the attached REFERENCE IMAGE's warm rounded polished hand-painted isometric mobile game style and upper-left light. Row1 left: one simple park bench with wooden slat seat and backrest facing down-left; middle: one dark gray blacksmith anvil on a short squat wooden stump; right: one small blacksmith workbench with tongs, a hammer and a silver blade laid on top. Row2 left: a group of two upright wooden barrels with dark metal hoops; middle: one wooden crate beside two tied beige sacks; right: a simple golden-brown wooden bar counter with two small mugs. NO people, buildings, trees, grass tiles, surrounding floor, grid lines, labels, text, UI. Every sprite isolated completely and no overlap between cells. High resolution 1536x1024 preferred.",
+      "rawImage": "utility-kit.png",
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-4795d48e-e064-481a-b2c2-7af66907fe45.png",
+      "sha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "externalApiCalls": 0,
+      "estimateUsd": 0
+    }
+  ]
+}

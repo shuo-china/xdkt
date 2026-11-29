@@ -1,0 +1,192 @@
+{
+  "version": "equipment-page-second-20261113",
+  "size": [
+    2048,
+    1562
+  ],
+  "frames": {
+    "brown": {
+      "rect": [
+        8,
+        8,
+        330,
+        325
+      ]
+    },
+    "green": {
+      "rect": [
+        346,
+        8,
+        331,
+        325
+      ]
+    },
+    "blue": {
+      "rect": [
+        685,
+        8,
+        331,
+        325
+      ]
+    },
+    "purple": {
+      "rect": [
+        1024,
+        8,
+        331,
+        329
+      ]
+    },
+    "gold": {
+      "rect": [
+        1363,
+        8,
+        331,
+        328
+      ]
+    },
+    "empty": {
+      "rect": [
+        1702,
+        8,
+        331,
+        328
+      ]
+    },
+    "selection": {
+      "rect": [
+        8,
+        345,
+        339,
+        329
+      ]
+    },
+    "equippedRibbon": {
+      "rect": [
+        355,
+        345,
+        348,
+        109
+      ]
+    },
+    "upgradeArrow": {
+      "rect": [
+        711,
+        345,
+        190,
+        217
+      ]
+    },
+    "category-weapon-normal": {
+      "rect": [
+        909,
+        345,
+        554,
+        198
+      ]
+    },
+    "category-weapon-selected": {
+      "rect": [
+        1471,
+        345,
+        114,
+        49
+      ]
+    },
+    "category-outfit-normal": {
+      "rect": [
+        1593,
+        345,
+        103,
+        45
+      ]
+    },
+    "category-outfit-selected": {
+      "rect": [
+        8,
+        682,
+        559,
+        197
+      ]
+    },
+    "category-bracelet-normal": {
+      "rect": [
+        575,
+        682,
+        102,
+        45
+      ]
+    },
+    "category-bracelet-selected": {
+      "rect": [
+        685,
+        682,
+        559,
+        200
+      ]
+    },
+    "category-ring-normal": {
+      "rect": [
+        1252,
+        682,
+        100,
+        45
+      ]
+    },
+    "category-ring-selected": {
+      "rect": [
+        1360,
+        682,
+        558,
+        198
+      ]
+    },
+    "category-necklace-normal": {
+      "rect": [
+        1926,
+        682,
+        108,
+        45
+      ]
+    },
+    "category-necklace-selected": {
+      "rect": [
+        8,
+        890,
+        558,
+        196
+      ]
+    },
+    "inventoryWell": {
+      "rect": [
+        574,
+        890,
+        1335,
+        664
+      ],
+      "insets": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  "provenance": "art-source/ui/equipment-page-second-20261113/registration.json",
+  "userButtons": {
+    "source": "art-source/ui/equipment-page-second-20261113/user-category-strip.png",
+    "sha256": "95fc43a05fa2f5bf85f8cabed890f348175ccd58bd6b762b4515311341168883",
+    "extraction": "Original foreground RGB; exterior background alpha only"
+  },
+  "pageDesign": {
+    "nativePopupHeight": 1440,
+    "designWidth": 720,
+    "categories": [
+      "weapon",
+      "outfit",
+      "bracelet",
+      "ring",
+      "necklace"
+    ]
+  }
+}

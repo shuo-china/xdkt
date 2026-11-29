@@ -1,0 +1,33 @@
+{
+  "revision": "lost-desert-regenerated-art-design-20261113",
+  "request": "这里面的图片贴图是Top Heroes里的元素还是自己生成的；如果有Top Heroes，就重新生成，要有区别。",
+  "previousArtSource": "Existing native Top Heroes PNG kit; confirmed by prior registration and 330 recorded SHA references.",
+  "newArtPolicy": "Generate all visible art anew with changed silhouettes, construction, materials and motifs. Use previous image for layout/camera reference only; no direct original PNG composition.",
+  "scope": "Full map design concept first, not installation or a claim of separately generated game-ready sprite files.",
+  "worldIntent": [
+    160,
+    160
+  ],
+  "keep": [
+    "near-overhead native game camera",
+    "compact layout",
+    "one sphinx",
+    "three pyramids",
+    "two principal oases plus small pools",
+    "gates, camp, obelisks, rocks, desert plants, bones and braziers",
+    "open continuous sand; no narrow paths"
+  ],
+  "regions": [
+    "northwest pyramids",
+    "northeast oasis",
+    "central single-sphinx ruins",
+    "western hut camp",
+    "southwest oasis",
+    "southeast obelisks"
+  ],
+  "runtimeWrites": [],
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "apiCalls": 0,
+  "cliCalls": 0
+}

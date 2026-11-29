@@ -1,0 +1,13 @@
+世界地图：同宽适配与明确地区顺序
+
+用户截图显示标题栏/底部说明远宽于中间地图。现按实际可用高度和地形比例统一计算整列宽度，标题、地图、提示和底部框同宽；小框采用标题/说明上下排、右侧独立禁用按钮，中文逗号不再出现在新行开头。普通竖屏一次看到八个名称；极矮横屏可纵向拖动地图。
+
+用户最后明确的六区从上到下为：蜈蚣洞、石墓、沃玛、祖玛、魔龙、火龙。此次同时变更三地区地貌、名称位置、地标中心与点击多边形：石墓至右侧第二段，祖玛至右侧第三段，魔龙至左下。森林试炼场和盟重省仍在上方。其余地图ID、可见性、说明与未开放传送规则沿用。
+
+仅MengzhongWorldMap.ts与世界图JSON两个既有运行改；新增map/controls两个PNG及meta、目录meta共五文件，0删除、0本任务旧PNG修改。内置imagegen两次，纯底图986×1596、透明界面图集1254×1254，均保存生成原字节及提示词收据；没有备用CLI/API或代码改画美术。Cocos原生裁片/九切片与动态文字用于适配。
+
+typecheck、完整npm与九尺寸顺序/同宽/点击/中文断行测试、Creator+finish、稳定及主构建完整TS/JSON和两PNG映射及HTTP通过。独立IAB9540的390×844、320×568、543×595（用户截图比例）、1280×900各八区真实点选、暂停/返回和全存储刷新保持；八地标、双入口、拖动取消、缩放、改变尺寸和Escape均通过，error/warn0。原生触摸/实体手机未测，未操作用户9400正式浏览器或真实存档。
+
+同期town-ranking-board注册的城镇/碰撞与怪物、共享代码变化单列留证保留，不用本任务快照回退，不认证其完整功能。传送石、NPC纯图标/六帧上限、经济和游戏地图目录均非本任务修改范围。
+
+权威art-source/ui/world-map-portrait-active.json继承前版source；源/docs/reports/outputs同名，before不可覆盖。390-final.png与user-before-after.png为实机和对照。复核python -X utf8 tools/world-map-ordered.py verify/compiled/compiled primary/http_verify；node tools/world-map-portrait-test.cjs。旧world-map-portrait验证入口转当前；旧登记/快照拒覆盖后版，package仅首装。后续不得恢复旧六区次序、宽框窄图或句首逗号。

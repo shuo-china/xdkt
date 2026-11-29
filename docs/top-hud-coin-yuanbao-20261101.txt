@@ -1,0 +1,44 @@
+Project 顶部经验条与双货币 — top-hud-coin-yuanbao-20261101
+
+入口 http://127.0.0.1:9400/，接入目标仅Project。
+顶部全宽经验条，下一行右侧为金币、金元宝；头像、昵称、战力、等级及其底板均不创建。
+本聊天最终确认稿为outputs/top-hud-topheroes-20261101/design-v2-coin-gold-ingot.png。
+当前战斗工程没有经验、货币结算规则，因此初始经验进度/金币/元宝均为0。
+没有新增击杀奖励、掉落、升级曲线、商城交易、充值、货币保存或余额消耗。
+
+美术
+  内置image_gen制作生产素材1次，transparent_background=true。
+  输入确认稿与完整Prompt、原始透明输出在art-source/ui/top-hud-coin-yuanbao-20261101/。
+  approved-design.png为确认稿；production-master.png是1944×809无数字透明素材，含空经验框、金币框、金元宝框和独立青色填充。
+  运行art/top-hud.png与生产原始输出、Creator编译PNG逐字节一致，原alpha保持，无程序RGB重画或滤镜。
+  SHA256=4a074add44b37cf7da8f773026872c90fbc2748958956256fcdcabf8ed7d84e1。
+  SpriteFrame只选用source.json登记的四个矩形；透明空白及生成稿外围低覆盖杂点不作为整体贴图显示。
+  原稿示意地图不进入Project；Project原绿地与人物/怪物/装备/技能资源不变。
+
+尺寸与层级
+  720宽设计下，经验条宽688、高18、顶部边距14；占用高度104。
+  两货币框以.36统一等比显示，均在右半屏，图标不逐轴拉伸；数字独立Label。
+  全宽经验轨道和内部进度填充作为可伸缩进度条；填充采用Sprite.Type.FILLED并实时更新fillRange。
+  顶部TopHUD与底部BottomNavigation同属独立HUD层。HUD按实际相机可视尺寸计算；Widget贴实际屏幕顶部。
+  镜头、人物、地图移动不会带动顶部；没有改变相机、角色倍率或世界尺寸。
+  仅经验条和货币框阻断场景点击，头像移除后的左侧空白继续允许场景拖动。
+  原调试按钮收起时移到右侧top:96px避开经验条和货币，打开时回top:12px以保留面板可用空间。
+  调试/技能/装备/商店面板继续由同一暂停控制器管理，两个HUD保持可见并位于遮罩下。
+
+更新接口
+  game.topHud.setValues({ experienceProgress: 0.5766, gold: 395600, yuanbao: 370 })。
+  显示57.66% / 395.6K / 370。这里只更新界面，不影响Battle数值。
+  experienceProgress为0..1，越界钳制；金币/元宝为非负整数并限制在安全整数范围。
+  非有限数值转0；部分更新保留未指定值；values返回副本，避免外部绕过界面更新。
+  大数字采用K/M/B/T，保留一位有效小数并处理1000K进位；普通整数直接显示。
+  刷新恢复0，当前UI状态不写入装备、战斗配置或本地余额。
+
+验证与保全
+  Creator3.8.8构建成功码36，typecheck、npm test、590资源来源核验通过。
+  test:top-hud：Chrome/Edge×1280/390/320，覆盖初始0值、示例值、动态进度、格式化/边界、头像空白区、屏幕锚点、图标比例、真实鼠标/触屏点击、调试及刷新，0页面异常。
+  test:navigation：双浏览器三尺寸、真实鼠标/触屏、三个入口/占位/暂停/取消拖动与底部贴边回归通过。
+  test:browser：两浏览器各52件装备、4阵容、暂停/持久化/移动与三尺寸通过。
+  本轮632份既有运行文件仅DemoGame.ts和ProjectDebug.ts变化，630保持；新增TopHud.ts/meta和top-hud.png/meta四份。
+  Battle、Equipment、SkillConfig、MonsterConfig、底栏代码及其PNG均保持；Demo未改。
+  npm run build重建，npm run test:top-hud复测，npm run verify:resources核对美术与当前图鉴。
+  实机图、源图/实机合成对照及validation在reports/top-hud-coin-yuanbao-20261101/；根design-qa.md登记本轮视觉检查。

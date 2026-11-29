@@ -1,0 +1,8 @@
+const {chromium}=require('@playwright/test'),fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const R=path.resolve(__dirname,'../reports/steel-fang-spider-installed-20261102');
+(async()=>{const result=[];for(const channel of ['chrome','msedge']){const b=await chromium.launch({channel,headless:true}),p=await b.newPage({viewport:{width:1440,height:1050}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto('http://127.0.0.1:9400/monster-actions-preview.html#steelFangSpider');await p.waitForFunction(()=>window.ACTIONS_READY);
+ const samples=await p.evaluate(()=>{let count=0;for(const v of views)v.playing=false;const vv=views.filter(v=>v.monster.id==='steelFangSpider');if(vv.length!==5)throw Error('clips');for(const side of [-1,1]){flip=side;for(const v of vv)for(let i=0;i<=20;i++){draw(v,Math.round((v.frames.length-1)*i/20));const rgba=v.ctx.getImageData(0,0,540,400).data;let n=0;for(let j=3;j<rgba.length;j+=4)if(rgba[j]>32)n++;if(n<2000)throw Error('Empty mesh');count++;}}flip=1;for(const v of vv)draw(v,Math.round(v.frames.length*.4));return count;});
+ assert.equal(samples,210);await p.screenshot({path:path.join(R,channel+'-all-actions.png'),fullPage:true});await p.locator('section#steelFangSpider .enlarge').first().click();assert(await p.locator('dialog').isVisible());await p.locator('#zoomClose').click();await p.locator('#flip').click();await p.locator('#speed').selectOption('0.25');await p.locator('#restart').click();assert.deepEqual(errors,[]);result.push({channel,samples,errors});await b.close();}
+ fs.writeFileSync(path.join(R,'preview-validation.json'),JSON.stringify(result,null,2));console.log(result);
+})().catch(e=>{console.error(e);process.exit(1)});

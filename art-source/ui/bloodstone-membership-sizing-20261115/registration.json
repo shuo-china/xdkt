@@ -1,0 +1,72 @@
+{
+  "revision": "bloodstone-membership-sizing-20261115",
+  "runtime": {
+    "assets/scripts/BloodstoneUpgradePanel.ts": "ac4b3e205cc91f287bb713a23b7a1b0924db1d5d09ffcb2c1c0887457032ba82"
+  },
+  "previousSource": {
+    "revision": "bloodstone-upgrade-selected-second-20261115",
+    "source": "art-source/ui/bloodstone-upgrade-selected-second-20261115/registration.json",
+    "previousSource": {
+      "revision": "bloodstone-upgrade-reference-sizing-20261105",
+      "source": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/source.json"
+    },
+    "navigationRevision": "bloodstone-single-window-20261115",
+    "navigationSource": "art-source/ui/bloodstone-single-window-20261115/registration.json"
+  },
+  "reference": {
+    "file": "membership-reference.ts",
+    "sha256": "0bc076dfc9d24a9dfff4440de963a3602c6ead629809bbf4c760267465d98208",
+    "screen": [
+      852,
+      1846
+    ],
+    "card": [
+      817,
+      1231
+    ],
+    "cardCenterY": 849.5
+  },
+  "behavior": [
+    "Uniformly contain existing 928x1440 bloodstone card inside the membership 817x1231 footprint",
+    "Use membership screen scale and vertical center",
+    "Detached public close remains 52 CSS px, 14 CSS px below card",
+    "Keep minimum 14.2 CSS px body text and 44.5 CSS px upgrade target"
+  ],
+  "generationCalls": 0,
+  "pngChanges": 0,
+  "economyChanges": 0,
+  "concurrentSharedModal": {
+    "baselineSha256": "d8199d5af87b3c2f204131aee0ce70ea2c9adac84042a28f54a1c4625edbdba0",
+    "sha256": "6067a8f737b8c59b54be1ee94a5f1ce2131dc325dea2f946ccc55a7ed78c3a7a",
+    "source": {
+      "revision": "npc-modal-reference-card-20261115",
+      "source": "art-source/ui/npc-modal-reference-card-20261115/registration.json",
+      "tool": "tools/npc-modal-reference-card.py",
+      "skinSource": "art-source/ui/npc-modal-reference-card-20261115/registration.json",
+      "cardMarginSource": "art-source/ui/npc-modal-reference-card-20261115/registration.json",
+      "previousSource": {
+        "revision": "scene-modal-template-topheroes-20261113",
+        "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+        "tool": "tools/scene-modal-template.py",
+        "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json",
+        "skinSource": "art-source/ui/npc-modal-reference-20261114/registration.json",
+        "cardMarginSource": "art-source/ui/npc-modal-transparent-card-margin-20261115/registration.json"
+      }
+    },
+    "unchangedByThisTask": true,
+    "reviewedImpact": "Shared surface artwork and title changed concurrently; public layout API retained. Size/close/text validation must be rerun against this skin."
+  },
+  "concurrentOwnFile": {
+    "sha256": "fa03103bda2adcc8d4fbd49693a7584253d976482577f8ebfe12fe7af6c5dc37",
+    "revision": "bloodstone-world-map-resources-20261115",
+    "originalSizingStatementsPreserved": true,
+    "additionalLayoutCall": "layoutResources",
+    "scope": "Concurrent resource row and owned balance changes preserved; own sizing code remains identical",
+    "previousCapture": {
+      "sha256": "bb0104eb649b666be719341fb1452fa6558d6a7e2b98218dc921ae4f83e3291a",
+      "revision": "bloodstone-world-map-resources-20261115",
+      "sizingMethodIdentical": true,
+      "scope": "Separate concurrent resource presentation update, retained without certifying its full flow"
+    }
+  }
+}

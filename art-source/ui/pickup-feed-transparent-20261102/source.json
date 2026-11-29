@@ -1,0 +1,72 @@
+{
+  "version": "pickup-feed-transparent-20261102",
+  "generation": {
+    "tool": "built-in image_gen",
+    "calls": 1,
+    "only": "EXP letters",
+    "prompt": "prompt.txt",
+    "raw": "generated-exp.png",
+    "expCrop": [
+      110,
+      442,
+      1036,
+      445
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/experience.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/experience.png",
+      "sha256": "f5709f3c77d5ab5c014398656e4e0d8a5c3e25b960aa76b894827182bad68551"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/gold.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/gold.png",
+      "sha256": "9182877fdfa704bebdf06e3cad5c3f1786a913066cd7d20f43ceb833bf42bdd0"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/yuanbao.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/yuanbao.png",
+      "sha256": "f8611a257ddec8c2121b4fd772918a9dcb21df0e81ff817f8cd451c2de849e05"
+    }
+  ],
+  "currencies": {
+    "source": "assets/resources/art/top-hud.png",
+    "sourceSha256": "4a074add44b37cf7da8f773026872c90fbc2748958956256fcdcabf8ed7d84e1",
+    "crops": {
+      "gold": [
+        1090,
+        148,
+        120,
+        110
+      ],
+      "yuanbao": [
+        1520,
+        150,
+        154,
+        106
+      ]
+    },
+    "extraction": "original RGB copied exactly; outer dark-contour mask separates icon from existing counter plate; no currency regeneration"
+  },
+  "presentation": {
+    "background": "transparent dark wash, max alpha54/255, fading sides; no frame or wood",
+    "slots": 5,
+    "scales": [
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7
+    ],
+    "lifetime": 1.25,
+    "iconOrder": "equipment, EXP, gold, yuanbao",
+    "previewAmounts": [
+      1,
+      3800,
+      4000,
+      20
+    ],
+    "settlement": false
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "status": "pass",
+  "revision": "equipment-detail-third-installed-20261113",
+  "ownChanged": 4,
+  "ownAdded": 3,
+  "ownDeleted": 0,
+  "newGeneratedPngs": 1,
+  "existingPngChangesByThisTask": 0,
+  "commonModalCodeAndPngsUnchanged": true,
+  "selectedDisplayedImage": 3,
+  "selectedImageSha256": "7c2d8a1911c29565886673734b8d3611617bc8fb05c351e2bedaf52fdcfecfb5",
+  "activeSource": {
+    "revision": "equipment-detail-third-installed-20261113",
+    "appearanceRevision": "equipment-detail-third-installed-20261113",
+    "source": "art-source/ui/equipment-detail-third-installed-20261113/source.json",
+    "tool": "tools/equipment-detail-third.py",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-frame-size-124-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-detail-actions-20261105/source.json",
+    "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json"
+  },
+  "manifestOwnRecordsUpdated": [
+    "assets/resources/art/equipment-detail-third-installed-20261113.meta",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png.meta",
+    "assets/resources/data/equipment-detail-faithful.json"
+  ],
+  "concurrentManifestChangesPreserved": [
+    "assets/resources/data/maps/mengzhong.json",
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png"
+  ],
+  "otherManifestEntriesUnchanged": true,
+  "compiledEquipmentPngs": 71,
+  "completeCompiledJsons": 3,
+  "httpChecks": 156,
+  "browser": {
+    "status": "pass",
+    "browser": "IAB",
+    "base": "http://127.0.0.1:9538",
+    "source": "Frozen final build",
+    "actualCssViewports": [
+      {
+        "width": 320,
+        "height": 568
+      },
+      {
+        "width": 320,
+        "height": 844
+      },
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 1280,
+        "height": 900
+      }
+    ],
+    "coldViewportCorrection": "IAB viewport request was halved by the system scale; actual innerWidth/innerHeight were checked and doubled physical requests yielded the intended CSS sizes.",
+    "catalogImages": 71,
+    "visibleTitle": false,
+    "inlineClose": false,
+    "commonModalClosePreserved": true,
+    "originalStorageRestoredAndReloaded": true,
+    "readOnlyStorageUnchanged": true,
+    "attributeScrolling": "8 base rows + 3 validated bonus rows reached the native scroll bottom; fixture only",
+    "errors": [],
+    "warnings": [],
+    "userBrowserOrStorageAccessed": false,
+    "physicalMobileDeviceTested": false
+  },
+  "globalResourceCheck": {
+    "status": "blocked",
+    "check": "Existing full-project verify-resources.py",
+    "failure": "Missing pre-existing source receipt for assets/resources/art/mengzhong-square-icons/recycle.png",
+    "unchangedFromBefore": true,
+    "sha256": "27823d1f3b3623fdba7083f5885a187a5c56a98ae6b24725c1a1fd0e23487ce4",
+    "thisTaskMaterialsVerifiedSeparately": true
+  },
+  "concurrentScope": {
+    "assets/resources/data/maps/mengzhong.json": "03bf4f647ff4e317816b8d7942feabaa1018252c16bf94254eefd0b222f3fba8",
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png": "ecaf2d9ad9e31667e1311b30c4af07435fea298b857e72e239af7965a73c07e2"
+  },
+  "beforeAssetsSha256": "afca56bbe80cd5ded6630f9dbf9d29330179fd2a60832d83e7a377923da9db0f"
+}

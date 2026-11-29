@@ -1,0 +1,8 @@
+迷失沙漠内置生图成功稿（lost-desert-compact-generated-20261113）
+用户要求重试内置生图。本次内置image_gen 1次成功，前后累计5请求/4网络失败/1成功，0备用API/CLI。纯文字输入基于此前已核对的当前沙漠元素，不是假称本次图片参考上传。原PNG与提示词保留，原生1254×1254，字节SHA见registration。
+
+本稿拟按160×160世界范围设计，相对当前256×256每边62.5%、面积39.0625%；PNG像素不代表已经校准的游戏地图尺寸。三座金字塔、两狮身像、两处左侧主绿洲、东侧水洼、石门断墙古柱、营地矮石屋、方尖碑、岩群、树木、仙人掌、草、沙纹、石块、骨骸、火盆与陶罐均可见。原环境被重新构图；西北小瀑布等属于生成图局部再解释，未部署为游戏功能。
+
+仅概念图，待用户视觉反馈。未修改256×256沙漠运行JSON、lostDesert目录条目或runtime active，未做碰撞/导航/出生/原生运行/怪物经济变更，不宣称可玩地图完成。前轮48类素材/1046主景/2668草稿数仅适用于原素材排布预览，不适用于本生成PNG。
+
+输出E:/game/outputs/lost-desert-compact-generated-20261113/desert-compact-generated.png；prompt.txt是实际本次提示词。源/docs/reports/outputs同名，concept-active仅记录概念来源，不改正式lost-desert-active。

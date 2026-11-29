@@ -1,0 +1,25 @@
+{
+  "revision": "legends-default-male-20261110",
+  "scope": "Default cloth male only",
+  "approvedReferenceLibraryId": "libfile_fde3_f-f7cc0b85f5cc81919e6e557929706b5e_c3eb1d9e49c081918eb6e6fe9b0f4f91",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.png",
+      "master": "art-source/characters/legends-default-male-20261110/candidate/human.png",
+      "sha256": "7924a620a539696bfb3295bba74eac1bda782a63bc6b41f31cc5b1c79155a296",
+      "beforeSha256": "21280e7448f4fc39dbeb9626c3540dbcfc662118056354d1281065cfc689f507"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.skel",
+      "master": "art-source/characters/legends-default-male-20261110/candidate/human.skel",
+      "sha256": "dc9854876642d79654a65df69306b7356b3b69146918ffe21fe3e5c1091cb9e3",
+      "beforeSha256": "05b0a49f2fdc6e515c938fd7f596baab23141a69240460cc1a656025623ddefa"
+    }
+  ],
+  "animationsByteIdentical": true,
+  "limitations": [
+    "Head has no independent blinking or mouth swaps.",
+    "Existing bare upper-arm artwork remains."
+  ],
+  "restore": "python art-source/characters/legends-default-male-20261110/install.py restore; npm run build"
+}

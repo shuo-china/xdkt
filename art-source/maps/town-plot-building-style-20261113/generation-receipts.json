@@ -1,0 +1,159 @@
+{
+  "revision": "town-plot-building-style-20261113",
+  "route": "builtin-imagegen",
+  "apiOrCliFallbackUsed": false,
+  "modelAndPriceReturnedByHost": false,
+  "acceptedAssets": 7,
+  "unusedEditOutputs": 3,
+  "jobs": [
+    {
+      "key": "ground-parcel",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-6b2c2dee-fab6-49b6-9962-cf2286b671e0.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\ground-parcel.png",
+      "sourceSha256": "1cdd52d653803ef46732db46038f33b8cdc74358d770f627d15e4c1b027ce0b4",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\ground-parcel.png",
+      "finalSha256": "13e7ea04e0443cd6c88823af7509cc90825ae8ccbef83b12e3fe592a873ae9ef",
+      "finalPrompt": "Use case: stylized-concept. Create a SINGLE EMPTY orthographic isometric ground parcel tile for the supplied ORIGINAL TOP HEROES reference buildings, matching the native thin pale stone perimeter and grassy earth foundation. True transparent PNG. The parcel is a COMPLETE RHOMBUS with all four sharp grid corner points and all four sides visible: horizontal/vertical diagonals ratio 1.6354 to 1; ground edge families +/-31.44 degrees. Center the complete rhombus with generous clear transparent margins. Thin low pale warm gray stone curb outlines all four edges continuously, hand-painted irregular individual stones that form straight grid-aligned sides and neat mitered corner joins. A very shallow darker bevel is visible on the TWO lower-facing edges only, about 1 percent of tile height, not a raised pedestal. Fill the entire interior edge-to-edge with subtle mottled olive meadow grass and a small soft warm packed-earth patch in the center, no black holes or transparent gaps. It is a broad flat BUILDING FOOTPRINT BASEPLATE, empty, no building. Native hand-painted mobile fantasy strategy material style, gentle upper-left light, subdued olive greens and gray-beige stone. No house, roof, people, fence, lamp, flowers, rock piles, paths, stairs, signs, white grid, arrows, text, outside cast shadow or glow. Do not add any ground outside this one square ground parcel. All four sides must read as the exact edge of ONE square ground footprint seen in isometric projection, not a circular island.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "forge-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-cfb5ca80-0154-4d0d-808d-8b352fc09f1d.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\forge-house-u.png",
+      "sourceSha256": "e0559395b3f057a6a08f6b86929c499543d86f9784f5091c2e204b6372f57f73",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\forge-house-u.png",
+      "finalSha256": "8ea9bad6892487b88ebb5c4d87a9fcebb1771a47829e6f90fbeab8f53c078ddb",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a wide, solid ONE-STOREY weapons shop and enhancement forge. Timber and pale gray stone, a broad red clay tile roof with a small crossed-swords carved wood crest on its front, a robust stone chimney integrated on the left/rear side, an open warm orange furnace arch integrated in the left wall, one sturdy arched customer door and a glowing window on the right front facade. No outdoor anvil or worktable, because working NPCs are separate. A low wide roofline and broad facade: main silhouette roughly 1.4 to 1.5 times wider than tall. Design to occupy 70-80 percent of a 3-by-3 ground parcel in plan view, with a door scaled to a 110px chibi adult when this building is about 330px high.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "tailor-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-5695da2c-2372-4434-85ad-201c3997d4c1.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\tailor-house-u.png",
+      "sourceSha256": "f1b2be796d16e76a3db6905dd38e58b3bf62e94e4923e60c982eca24ec282f20",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\tailor-house-u.png",
+      "finalSha256": "c035d05fac1e9e830a617b4649b35e48a08bf9ef2eb0fa0ee76309f493a4382c",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a wide ONE-STOREY clothing shop. Broad terracotta clay tile roof, cream plaster and golden brown timber, small carved wooden tunic emblem, attached green-and-cream striped short awning across the RIGHT front storefront, sturdy right-side wooden entry door, warm small windows with folded cloth visible INSIDE only. Broad low roof and clear real wall thickness, no exterior clothes rack or sales counter. Silhouette roughly 1.4 to 1.5 times wider than tall. Designed to occupy 70-80 percent of a 3-by-3 ground parcel in plan view; the entire shop fits inside its separate fenced yard, no fence in this asset.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "jeweller-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-e25712fe-1756-4723-9188-270c07466f9b.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\jeweller-house-u.png",
+      "sourceSha256": "2e6f1b837e43ec78b2f515b72772e504c45cfaa519689178b8cbdaab0a881e8b",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\jeweller-house-u.png",
+      "finalSha256": "566af89d9f24b6a6d34a084a9c8774fbc01474ef7fa2831303391f12cce105d3",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a wide ONE-STOREY jewelry and accessories shop, equal scale and mass to the clothing shop. Terracotta roof, pale stone foundation, cream plaster and gold-brown timber, restrained purple fabric awning on the RIGHT front facade, a small carved gold gem medallion above the entry, softly lit glass window with tiny jewelry trays INSIDE only, sturdy right-side entry door. No outdoor cabinet, gems, pedestal or loose props. Broad squat inviting structure, silhouette roughly 1.4 to 1.5 times wider than tall. Designed to occupy 70-80 percent of a 3-by-3 ground parcel in plan view, no fence in this asset. CRITICAL PNG MATTE: outside the exact solid roof, wall, timber and chimney silhouette, alpha MUST be exactly 0. Do not paint ANY gray or brown aura, fog, blur, light bloom or translucent shadow around the house. Crisp clean 1-pixel antialiased silhouette, like an exported native game sprite.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "membership-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-acc2d6eb-5c99-4a03-95b0-f947dcc2c795.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\membership-house-u.png",
+      "sourceSha256": "6bbfbb015d6a5ae4bb4460122b334d4a02076acff2c8056975510b542cd227e3",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\membership-house-u.png",
+      "finalSha256": "dabea2cd5cb3158e5511638ef184ad03e5cc966b0dd80123980554f447c3ac66",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a compact sturdy ONE-STOREY guild membership service cottage. A simple broad red tile roof, pale stone lower walls, cream plaster, dark gold-brown timber framing, one small blue shield badge with a simple gold star (NO LETTERS), a wooden customer door on the RIGHT front side and two small warm windows. Modest welcoming medieval cottage, no castle tower, no gold palace. Squat substantial silhouette roughly 1.25 times wider than tall. Designed to cover most of a 2-by-2 ground parcel, door appropriate for a 110px chibi adult when the building is about 260px high. CRITICAL PNG MATTE: outside the exact solid roof, wall, timber and chimney silhouette, alpha MUST be exactly 0. Do not paint ANY gray or brown aura, fog, blur, light bloom or translucent shadow around the house. Crisp clean 1-pixel antialiased silhouette, like an exported native game sprite.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "recycle-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-3d59af80-c58c-47e4-be57-0f27371b9892.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\recycle-house-u.png",
+      "sourceSha256": "67692dd589b4de6a3f677713ab693a70487614a73fe279ce85c5786fa08d72bb",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\recycle-house-u.png",
+      "finalSha256": "d453d310cab1bb3e406c3e89e3469c534d369baff58ca288958bcaa09d0a1db2",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a compact sturdy ONE-STOREY equipment reclamation cottage/workshop, equal scale to a small guild cottage. Broad terracotta roof with a small short chimney, pale stone footing, cream plaster and weathered golden brown timber, a simple carved wooden badge showing TWO curved arrows without text, one customer door on the RIGHT front facade and one warm workshop window. Practical tidy working building, no outdoor junk pile, crates, barrels, counter or NPC. Squat substantial silhouette roughly 1.25 times wider than tall. Covers most of a 2-by-2 ground parcel, door appropriate for a 110px chibi adult at 260px building height. CRITICAL PNG MATTE: outside the exact solid roof, wall, timber and chimney silhouette, alpha MUST be exactly 0. Do not paint ANY gray or brown aura, fog, blur, light bloom or translucent shadow around the house. Crisp clean 1-pixel antialiased silhouette, like an exported native game sprite.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "bloodstone-house-u",
+      "accepted": true,
+      "route": "builtin-imagegen",
+      "transparentBackground": true,
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-41d2fb0f-8943-4dd6-9b57-f4af41396d24.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\bloodstone-house-u.png",
+      "sourceSha256": "88696cbefd20794a6976a7ab5f06cc3eb1d6e8318fb93d2ecc7fbcb0afddf180",
+      "finalPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-plot-building-style-20261113\\bloodstone-house-u.png",
+      "finalSha256": "11f408cff9926257dfd7302d043ff96b4d3cd79e331a4e4d339bce19e7b900c7",
+      "finalPrompt": "Use case: stylized-concept. A standalone production PNG for an orthographic isometric fantasy town, matching the supplied ORIGINAL TOP HEROES building references: hand-painted mobile strategy art, broad squat chunky structure, clean slightly angular stone and timber forms, restrained warm colors, terracotta roof, substantial natural material shading, soft upper-left light. Less tall and toylike than a narrow chibi house. Exact projected ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, all posts/chimney vertical. FRONT DOOR is on the RIGHT visible facade, faces DOWN-RIGHT U+, its front wall/base beam follows V. Entire complete building including roof, eaves, threshold and short stone footing; no cropping. True transparent alpha with 6% clear margin. NO people, NPC faces, character silhouettes, tools lying outside, separate furniture, barrels, crates, flowers, fence, lamps, text, labels, smoke, sparks, glow, floating shadow, grass island, yard or large ground diamond. Only the building on its short integral wall footing; the ground parcel is a separate game layer. Primary subject: a compact sturdy ONE-STOREY bloodstone upgrade shrine cottage, same scale as a small guild cottage. A broad warm red clay tile roof, cream limestone walls with restrained gold-brown timber, one small carved red crystal badge over a wooden arched door on the RIGHT front facade, two warm amber windows. Quiet medieval service hut, no giant crystal, altar or magical FX: the red altar and cleric are separate map objects. Squat substantial silhouette roughly 1.25 times wider than tall. Covers most of a 2-by-2 ground parcel, door appropriate for a 110px adult at 260px building height. CRITICAL PNG MATTE: outside the exact solid roof, wall, timber and chimney silhouette, alpha MUST be exactly 0. Do not paint ANY gray or brown aura, fog, blur, light bloom or translucent shadow around the house. Crisp clean 1-pixel antialiased silhouette, like an exported native game sprite.",
+      "declaredReferencePaths": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-forge.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-courtyard.png",
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/references/native-building-base.png"
+      ]
+    },
+    {
+      "key": "forge-alpha-edit",
+      "accepted": false,
+      "route": "builtin-imagegen",
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-808b8aec-555b-414f-856d-cc7eaa3baf2b.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\unused-alpha-edit-forge.png",
+      "sha256": "ba289fd5f9725389f8d6614fca41e8b84a2c68fdf92127cf90334957775174b4",
+      "promptRecord": "creation/alpha-edit-prompts.json",
+      "reason": "Originals already had transparent exterior; retained original architecture after green-composite verification"
+    },
+    {
+      "key": "tailor-alpha-edit",
+      "accepted": false,
+      "route": "builtin-imagegen",
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-e3474c3b-4c0b-4b45-bacf-185af64d45ea.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\unused-alpha-edit-tailor.png",
+      "sha256": "37f0199d6897eb673190f6f01a0b37e8eb0d853c30d76bc0aeac643c7c79c962",
+      "promptRecord": "creation/alpha-edit-prompts.json",
+      "reason": "Originals already had transparent exterior; retained original architecture after green-composite verification"
+    },
+    {
+      "key": "jeweller-alpha-edit",
+      "accepted": false,
+      "route": "builtin-imagegen",
+      "originalHostOutput": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-9f52af2d-aec6-4148-b766-af74449c211c.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-plot-building-style-20261113\\creation\\unused-alpha-edit-jeweller.png",
+      "sha256": "706800c6f14ce1842eb77a8b59df23aa58465b9370f0a163dc2e95bff975af5f",
+      "promptRecord": "creation/alpha-edit-prompts.json",
+      "reason": "Originals already had transparent exterior; retained original architecture after green-composite verification"
+    }
+  ]
+}

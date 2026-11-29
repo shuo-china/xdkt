@@ -1,0 +1,67 @@
+最新尺寸微调（2026-11-02）：青铜斧、炼狱相对本轮前缩小10%，开天、屠龙放大5%。均从原母版重新导出；下文初次制作的尺寸示例为历史基线。
+
+Project 武器背包/掉落派生图标 — weapon-inventory-derived-20261102
+
+已接入18把武器，背包、穿戴槽、详情和掉落共用新透明PNG。26件饰品、8件衣服沿用现图。
+0次生图。所有原PNG保留，人物手持、骨骼、握点、技能、Battle、Demo不变；本次0运行TypeScript修改。
+
+制作原则
+1. 每次从Project原始直立武器PNG重新取样，绝不从上次派生图加工。原文件继续作为母版和历史来源。
+2. 以本地传奇图鉴对应items图的实际alpha轮廓×8为参考范围，不包含原参考图的透明留白。
+3. 默认保持现有展示角度：17件-45°、井中月-51°；将旋转烘焙入PNG，目录displayRotation变为0，避免重复旋转。
+4. 单一等比倍率=min(参考宽/旋转轮廓宽,参考高/旋转轮廓高)×sizePercent/100。宽高不强制同时填满；原造型、长宽比不变。
+5. 从源图一次仿射变换，4倍超采样、预乘alpha、Lanczos降采样，4px透明安全边；不重画、不锐化、不加粗轮廓。
+6. 自动重新计算实际alpha中心；井中月既有人工视觉微调按派生比例转换，避免直接沿用旧PNG中心偏移。
+7. 保留共同400基准、UI下移2、掉落视觉中心及10/31偏移。可调倍率仍只在DisplaySettings.ts；全部默认1.0。
+
+1:8是制作参考，并非显示倍率，也不是把原图缩成1/8。
+例如木剑目标范围264×192，等比后主体约193.0×192；屠龙目标232×224，主体232×202.9。
+木剑约放大1.371倍、青铜斧1.566倍；屠龙约0.791倍、开天0.766倍。
+此后图标大小按传奇背包尺寸参照，不再保持原手持武器之间的绝对长度比例；人物手持仍完整保留原规则。
+落地沿用同张派生图，仍乘dropEquipment固定38/100和场景倍率，不另套dnitems缩小饰品。
+
+日常用法（在 E:\game\Project 执行）
+  npm run icons:build
+    从母版重建18PNG、registration.json和reports/weapon-inventory-derived-20261102/comparison.png。
+    不修改游戏目录。可先查看对照图。
+  npm run icons:install
+    核验母版/配方未变化，接入生成图、稳定UUID及背包目录。
+  npm run build
+    Creator构建和finish-build，刷新9400预览。
+
+一条命令完成重建、接入、构建及编译PNG核验：
+  npm run icons:update
+
+检查：
+  python -X utf8 tools/weapon-inventory-icons.py verify
+  python -X utf8 tools/weapon-inventory-icons.py compiled
+  npm run test:weapon-icons
+  npm run test:display-scale
+
+配方：art-source/weapons/weapon-inventory-derived-20261102/recipe.json
+  referencePixels：统一图鉴像素密度，当前8。
+  weapons[].sizePercent：可选的正整数制作百分比，默认100。青铜斧/炼狱90，开天/屠龙105；烘焙进PNG，不新增运行时倍率。
+  weapons[].master：原PNG母版路径，不能指向derived-weapons。
+  weapons[].reference：本地图鉴对应items图；图号映射记录atlasId。
+  weapons[].angle：烘焙角度，不在运行时重复设置。
+  weapons[].opticalNudge：原母版像素单位的人工视觉偏移，按旋转后x向右/y向上记录。
+  只修改角度或偏移也必须重新build、install，工具会拒绝安装过期结果。
+
+权威登记：art-source/weapons/inventory-icons-active.json。
+派生图：assets/resources/art/backpack/derived-weapons/。
+母版、参考图、配方、PNG的SHA及源尺寸/角度/目标/实际主体/中心都在registration.json。
+装备ID、equipId、名称、排序、品级、攻击值不变。禁止旧工具把当前catalog恢复到原直立PNG的宽高/角度。
+equipment-icon-layout.py已经转发当前派生工具；verify-resources识别新来源。
+其它历史武器制作脚本是原稿工序；更新母版后应执行icons:update，不直接保留历史脚本写入的旧图标目录几何。
+
+验证完成
+Creator退出36、finish-build、typecheck、npm test、637资源核验通过；18派生PNG字节重现，18编译PNG与源一致。
+Chrome/Edge：1280×900、390×844、320×568，312格子/136详情/136穿戴；真实鼠标和浏览器触屏注入。
+52件资源共用、名称避让注册、品级特效、31秒粒子、24组上限、拾取/暂停/重开/同ID重生、两次真实攻击击杀掉落，各浏览器桌面与390通过。
+另六组完整显示对比179520数值，针对新图标尺寸/中心/已烘焙角度与名称避让更新预期，其余人物手持、144换装、技能、特效、HUD与不可变旧基线完整比较；最大误差7.11e-15。
+目视检查18件同尺度对照图、390背包页、天龙详情和王者掉落GPU截图。
+运行基线665文件中664保持，仅backpack-catalog.json改；新增18PNG+18meta+1目录meta，无删除。
+Demo assets/tools/docs/art-source全量哈希保持。物理手机未测试。
+
+报告：reports/weapon-inventory-derived-20261102/，含comparison.png、size-validation.json、scope.json、geometry/、drops/。
+预览：http://127.0.0.1:9400/，装备入口；调试→装备掉落预览。

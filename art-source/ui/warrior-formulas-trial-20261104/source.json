@@ -1,0 +1,91 @@
+{
+  "revision": "warrior-formulas-trial-20261104",
+  "parentRules": "art-source/ui/character-eight-attributes-20261104/source.json",
+  "appearanceRevision": "character-panel-compact-20261104",
+  "appearanceSource": "art-source/ui/character-panel-compact-20261104/source.json",
+  "receipts": [
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/atlas.png",
+      "runtime": "assets/resources/art/character-panel-faithful/atlas.png",
+      "sha256": "542374030fd41406ce6138184989d608063b6afb0e63942d13215ecf4bd7166e"
+    },
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/manifest.json",
+      "runtime": "assets/resources/data/character-panel-faithful.json",
+      "sha256": "79a38e0d8f3a9bbac3c3e10a630982a567d92481d8dbd17a2cbd05b44c3e59b8"
+    }
+  ],
+  "runtimeSourceSha256": {
+    "assets/scripts/AttributeTrial.ts": "0225142609cd194f798ee3a98ad6d2b03d7f3a498f9f9cf8e4a3400c12f36d32",
+    "assets/scripts/Battle.ts": "02cc8a06f607d696d5070cbdbf760c6b04764396d0fd77d34f92a5d1367bceae",
+    "assets/scripts/CharacterAttributes.ts": "2d3299a1b5b067ee412e100a54d1ba5fb269dbb4584fa63bc026b1b52a87902b",
+    "assets/scripts/CharacterStats.ts": "fd31adcc12a280902de8d41f4b2233f32d47f8b1bcc24a3fdec7941ce3c6b79c",
+    "assets/scripts/DemoGame.ts": "ddbbd7fb9a0e56565fb4eecd78dbfcfbb9c13af7c34e132491d2b6349f0f6643",
+    "assets/scripts/Equipment.ts": "27512d9f739d12ab25d90e6f3efa5fd240b7936b3caeb2340f4c9760fdf36f58",
+    "assets/scripts/ProjectUIState.ts": "63a6dc7228df2c883f62bc4dc58cc20da82a1ab7f2c406f5c77714e3504223b3",
+    "assets/scripts/WarriorProgression.ts": "65c8f00f92b37b0e570edf45756a73e31b062926e26e12f7d57bd0325a080c8d",
+    "assets/scripts/WarriorProgression.ts.meta": "a78eb357b06db4f0ce6e353c7eb5159e41bb95dfb51ed4dfc500e14c4cb05178"
+  },
+  "referenceInputs": {
+    "公式统一整理.txt": "f7d3e3d41341b520249c91f63bd77b8106f55f2218718d87ef942703b1fdcde3",
+    "升级经验方案.json": "b55e09c33b8590630c6a9bab71c722366dab5d50e0c24d767885b3220f851af6",
+    "开源参考_三职业成长.json": "cb29af82879d1549c7051215db08bbc19f838de2bca82c155911ffa42d0a2536",
+    "开源参考_怪物属性与掉落.json": "e3c4be540b40a9c2cb30e7119273758cfe19e6d4eccb954c309c896c50ea0115"
+  },
+  "profile": "classic",
+  "map": "attributeTrial",
+  "defaultProfile": "legacy",
+  "class": "warrior",
+  "progression": {
+    "storageKey": "project.attributeTrial.progression.v1",
+    "initialLevel": 1,
+    "initialExperience": 0,
+    "formula": "100L + 100max(0,L-5)^2",
+    "restart": "preserve level and experience",
+    "levelUpHealth": "add positive maximum HP difference while alive"
+  },
+  "combat": {
+    "luck": 0,
+    "physicalDefense": "two independent draws",
+    "minimumDamage": 0,
+    "speedGate": "1400-min(800,min(370,14L)+60S)",
+    "comparison": "elapsed > gate for hero",
+    "stepMs": 50,
+    "limits": {
+      "maxHp": 65535,
+      "rangeEndpoint": 255
+    }
+  },
+  "sheep": {
+    "hp": 20,
+    "attack": [
+      1,
+      3
+    ],
+    "defense": [
+      0,
+      0
+    ],
+    "attackIntervalMs": 3000,
+    "damageBps": 10000,
+    "experience": 20,
+    "respawnMs": 5000,
+    "sourceMovementImported": false
+  },
+  "loot": {
+    "woodSwordProbabilityBps": 1000,
+    "testFixture": true,
+    "rngSeparate": true
+  },
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  },
+  "deferred": [
+    "production monster/reward/drop balance",
+    "mage/taoist",
+    "equipment luck",
+    "complete equipment attributes",
+    "recovery stone tiers 2-8"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "revision": "bloodstone-membership-sizing-20261115",
+  "ownRuntimeChanges": [
+    "assets/scripts/BloodstoneUpgradePanel.ts"
+  ],
+  "ownRuntimeAdded": [],
+  "ownRuntimeRemoved": [],
+  "ownPNGChanges": 0,
+  "newGenerationCalls": 0,
+  "reference": "Current membership 852x1846 screen, 817x1231 card, Y849.5 center; preserve bloodstone 928:1440 aspect",
+  "closeCSS": {
+    "size": 52,
+    "gap": 14
+  },
+  "oldPNGCountUnchanged": 4324,
+  "typecheck": "pass",
+  "completeNpmTest": "pass",
+  "ownPrimaryCreatorBuild": "standard npm build exit 0, enforces Creator 36 and finish-build",
+  "finalBrowserCases": [
+    [
+      390,
+      844,
+      2
+    ],
+    [
+      320,
+      568,
+      3
+    ],
+    [
+      390,
+      1000,
+      1
+    ],
+    [
+      1280,
+      900,
+      1
+    ]
+  ],
+  "finalBrowser": "Isolated fixed current shared skin/resource presentation; real upgrade 1 to 8, insufficient/full level atomicity, equipment return, live resize, full storage reload, page/console errors and warnings 0",
+  "finalPrimary": "9400 normal 390, resize to 320 short, close and all-storage reload, errors/warnings 0",
+  "finalPrimaryCompiled": "78 current full TS, 31 current full JSON, 4430 native PNG identities",
+  "finalFrozenCompiled": "Required sizing exact; later concurrent resource-row TS and map JSON/new native differences listed individually, not copied back",
+  "sameFileConcurrency": "Latest separate resource presentation changes retained, including added layoutResources; original sizing block exact",
+  "sharedTemplateConcurrency": "npc-modal-reference-card-20261115 preserved, final visuals rerun",
+  "screenshots": {
+    "preview-390.png": "Primary current 9400 normal browser",
+    "preview-320.png": "Final fixed build"
+  },
+  "baseline": "Immutable original runtime snapshot; before images reconstruct only its original layout with current art and do not claim a separate old complete game build",
+  "notTested": [
+    "User formal browser or real save",
+    "Physical phone or native touch",
+    "Complete concurrent map/resource feature workflows"
+  ],
+  "laterSharedModal": "Additional shared canvas resize synchronization appeared after fixed-candidate validation; preserved and listed in scope, full unrelated flow not certified"
+}

@@ -1,0 +1,15 @@
+{
+  "revision": "orc-frame-sample-20261110",
+  "status": "User review sample; other monsters paused",
+  "method": "Built-in image generation; full-body raster images, no skeletal animation rendering",
+  "successfulCalls": 3,
+  "selectedSource": "../orc-generated.png",
+  "rejectedSources": ["../orc-attack-rejected.png", "../orc-attack-alpha-rejected.png"],
+  "rejectionReason": "Separate attack regeneration and background removal retry returned opaque backgrounds. Neither is installed or used in sample.",
+  "references": ["E:/game/传奇图鉴/07_怪物/怪物形象/appr-100/动作总览.png", "../orc-original-actions.jpg", "E:/game/Project/art-source/monsters/deer-frame-animation-20261109/generated-sheet.png"],
+  "sourceSheet": {"width": 1374, "height": 1145, "columns": 6, "rows": 5},
+  "frameSelection": {"idle": [[0,0],[0,1],[0,2],[0,5]], "move": [[1,0],[1,1],[1,2],[1,3],[1,4],[1,5]], "attack": [[2,0],[2,1],[2,2],[2,3],[2,4],[2,5]], "hurt": [[3,0],[3,1]], "die": [[3,2],[3,3],[3,4],[3,5],[4,0],[4,1],[4,2],[4,3],[4,4],[4,5]]},
+  "export": {"alphaFloor": 8, "frameCanvas": [320,320], "cellSize": 229, "fixedOffset": [45,84], "attackXBoundaries": [0,229,458,650,908,1145,1374], "note": "Attack sprite crosses nominal grid line but does not overlap neighboring sprite. Custom cell windows preserve entire artwork. Paste X = 45 + cropLeft - column*229. No independent per-frame scaling or grounding."},
+  "verifiedMotion": "Original cached 4/6/6/2/10 pose sequences visually inspected. Overhead club strike and backward collapse reproduced as authored interpretation, not exact original frames or certified original timing.",
+  "limitations": "AI-art small silhouette, facial detail and walking scale drift remain. Left/right uses horizontal mirroring. Full visual acceptance pending user review."
+}

@@ -1,0 +1,34 @@
+{
+  "version": "steel-fang-spider-installed-20261102",
+  "id": "steelFangSpider",
+  "catalogId": "appr-114",
+  "M": "Lets-Go-Legends 1014",
+  "body": [
+    431,
+    364
+  ],
+  "target": [
+    433,
+    361
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.json",
+      "master": "art-source/monsters/steel-fang-spider-installed-20261102/SteelFangSpiderPixels.json",
+      "sha256": "bb1e637c07bb3bb82398e731f794e0da90d70428b6e7279815430d630ec74d21"
+    },
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.atlas",
+      "master": "art-source/monsters/steel-fang-spider-installed-20261102/SteelFangSpiderPixels.atlas",
+      "sha256": "391c906913e8ef109971bd7ab8c223d38fce2ecce682434d468534b9770836d8"
+    },
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider/SteelFangSpider.png",
+      "master": "art-source/monsters/steel-fang-spider-installed-20261102/SteelFangSpider.png",
+      "sha256": "e680f9f2d777b54f1cef26082a22414a24179ed766f7285956d8a5f967c53955"
+    }
+  ],
+  "animationMethod": "Approved custom continuous mesh sampled at 30 fps into Spine 3.8 deform timelines; joint marker bones accompany the mesh. M has sprites, no source skeleton. Death is authored.",
+  "combat": "Existing deer baseline, separate IDs, bite at 400ms; default mixed roster unchanged.",
+  "sourceOutput": "E:/game/outputs/steel-fang-spider-20261102"
+}

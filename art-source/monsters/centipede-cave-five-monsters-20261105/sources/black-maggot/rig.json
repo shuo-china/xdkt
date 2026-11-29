@@ -1,0 +1,244 @@
+{
+  "version": "black-maggot-20261103",
+  "units": "pixels at trainer body height 320",
+  "source": "M1014 original sprite frame reference; authored articulated rig, no extracted native skeleton",
+  "outputScale": [
+    0.9395348837209302,
+    1.1840490797546013
+  ],
+  "outputScaleOrigin": [
+    240,
+    200
+  ],
+  "exportNote": "Independent axis size registration to formula target, raw generated atlas and whole image preserved",
+  "center": [
+    250,
+    215
+  ],
+  "pieces": {
+    "body": {
+      "pivot": [
+        79,
+        283
+      ],
+      "anchor": [
+        177,
+        232
+      ],
+      "scale": 0.4
+    },
+    "head": {
+      "pivot": [
+        278,
+        196
+      ],
+      "anchor": [
+        177,
+        232
+      ],
+      "scale": 0.21
+    },
+    "jaw": {
+      "pivot": [
+        108,
+        58
+      ],
+      "anchor": [
+        129,
+        250
+      ],
+      "scale": 0.14
+    }
+  },
+  "legs": [
+    {
+      "id": "leg-0-0",
+      "pivot": [
+        166,
+        66
+      ],
+      "knee": [
+        78,
+        134
+      ],
+      "toe": [
+        25,
+        248
+      ],
+      "anchor": [
+        192,
+        251
+      ],
+      "scale": 0.16,
+      "rotation": 0,
+      "phase": 0.0,
+      "layer": "front"
+    },
+    {
+      "id": "leg-0-1",
+      "pivot": [
+        131,
+        62
+      ],
+      "knee": [
+        76,
+        126
+      ],
+      "toe": [
+        36,
+        238
+      ],
+      "anchor": [
+        244,
+        253
+      ],
+      "scale": 0.16,
+      "rotation": 0,
+      "phase": 0.5,
+      "layer": "front"
+    },
+    {
+      "id": "leg-0-2",
+      "pivot": [
+        126,
+        62
+      ],
+      "knee": [
+        63,
+        125
+      ],
+      "toe": [
+        86,
+        223
+      ],
+      "anchor": [
+        294,
+        250
+      ],
+      "scale": 0.17,
+      "rotation": 0,
+      "phase": 0.0,
+      "layer": "front"
+    },
+    {
+      "id": "leg-1-0",
+      "pivot": [
+        119,
+        54
+      ],
+      "knee": [
+        64,
+        107
+      ],
+      "toe": [
+        14,
+        193
+      ],
+      "anchor": [
+        183,
+        242
+      ],
+      "scale": 0.15,
+      "rotation": 0,
+      "phase": 0.5,
+      "layer": "rear"
+    },
+    {
+      "id": "leg-1-1",
+      "pivot": [
+        96,
+        52
+      ],
+      "knee": [
+        49,
+        108
+      ],
+      "toe": [
+        53,
+        192
+      ],
+      "anchor": [
+        233,
+        245
+      ],
+      "scale": 0.15,
+      "rotation": 0,
+      "phase": 0.0,
+      "layer": "rear"
+    },
+    {
+      "id": "leg-1-2",
+      "pivot": [
+        103,
+        44
+      ],
+      "knee": [
+        52,
+        91
+      ],
+      "toe": [
+        67,
+        174
+      ],
+      "anchor": [
+        286,
+        240
+      ],
+      "scale": 0.15,
+      "rotation": 0,
+      "phase": 0.5,
+      "layer": "rear"
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6,
+      "basis": "M1014 Idle breathing, supported feet"
+    },
+    {
+      "id": "walk",
+      "label": "爬行",
+      "duration": 0.8,
+      "basis": "M1014 Move compact body gait, authored short-leg IK"
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "duration": 0.8,
+      "basis": "M1014 Attack 8 frames, action frame 5, anticipation-forward snap-recover"
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.55,
+      "basis": "M1014 Hit recoil, authored return"
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4,
+      "basis": "Authored loss of support and collapse; M1014 DeathMotion=false"
+    }
+  ],
+  "jointCoverage": "full painted padded neck and hip roots concealed under overlapping carapace; continuous two-bone limb mesh, shared triangle vertices",
+  "hierarchy": {
+    "root": [
+      "body"
+    ],
+    "body": [
+      "head",
+      "six hips"
+    ],
+    "head": [
+      "jaw"
+    ],
+    "hip": [
+      "knee"
+    ],
+    "knee": [
+      "toe"
+    ]
+  }
+}

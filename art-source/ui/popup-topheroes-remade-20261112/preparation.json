@@ -1,0 +1,321 @@
+{
+  "version": "popup-topheroes-remade-20261112",
+  "approvedSha256": "2b133262bea0d24331a7b4f95126221f52c75781cb27d1821c699f65f1fcf2a0",
+  "generationCount": 2,
+  "popupSize": [
+    916,
+    1717
+  ],
+  "navigationSize": [
+    1448,
+    1086
+  ],
+  "newMaterialCount": 32,
+  "popupFrames": {
+    "panel": {
+      "rect": [
+        15,
+        143,
+        211,
+        220
+      ],
+      "insets": [
+        12,
+        12,
+        30,
+        30
+      ]
+    },
+    "brown": {
+      "rect": [
+        240,
+        149,
+        210,
+        211
+      ]
+    },
+    "green": {
+      "rect": [
+        464,
+        149,
+        211,
+        211
+      ]
+    },
+    "blue": {
+      "rect": [
+        690,
+        149,
+        211,
+        211
+      ]
+    },
+    "purple": {
+      "rect": [
+        12,
+        450,
+        214,
+        213
+      ]
+    },
+    "gold": {
+      "rect": [
+        240,
+        451,
+        211,
+        212
+      ]
+    },
+    "empty": {
+      "rect": [
+        464,
+        451,
+        212,
+        212
+      ]
+    },
+    "tab": {
+      "rect": [
+        687,
+        506,
+        220,
+        106
+      ],
+      "insets": [
+        28,
+        28,
+        20,
+        20
+      ]
+    },
+    "tabSelected": {
+      "rect": [
+        10,
+        793,
+        222,
+        110
+      ],
+      "insets": [
+        28,
+        28,
+        20,
+        20
+      ]
+    },
+    "action": {
+      "rect": [
+        238,
+        793,
+        220,
+        110
+      ],
+      "insets": [
+        28,
+        28,
+        20,
+        20
+      ]
+    },
+    "close": {
+      "rect": [
+        474,
+        752,
+        191,
+        195
+      ]
+    },
+    "lock": {
+      "rect": [
+        711,
+        746,
+        168,
+        198
+      ]
+    },
+    "weapon": {
+      "rect": [
+        33,
+        1037,
+        180,
+        184
+      ]
+    },
+    "outfit": {
+      "rect": [
+        239,
+        1036,
+        212,
+        187
+      ]
+    },
+    "bracelet": {
+      "rect": [
+        473,
+        1050,
+        195,
+        159
+      ]
+    },
+    "ring": {
+      "rect": [
+        710,
+        1025,
+        168,
+        202
+      ]
+    },
+    "selection": {
+      "rect": [
+        12,
+        1316,
+        214,
+        217
+      ]
+    },
+    "on": {
+      "rect": [
+        235,
+        1360,
+        220,
+        138
+      ]
+    },
+    "off": {
+      "rect": [
+        461,
+        1360,
+        219,
+        138
+      ]
+    },
+    "badge": {
+      "rect": [
+        687,
+        1376,
+        218,
+        103
+      ],
+      "insets": [
+        24,
+        24,
+        18,
+        18
+      ]
+    },
+    "panelTop": {
+      "rect": [
+        18,
+        145,
+        207,
+        30
+      ],
+      "insets": [
+        14,
+        14,
+        0,
+        0
+      ]
+    },
+    "panelBottom": {
+      "rect": [
+        18,
+        332,
+        207,
+        29
+      ],
+      "insets": [
+        14,
+        14,
+        0,
+        0
+      ]
+    }
+  },
+  "navigationFrames": {
+    "base": [
+      23,
+      129,
+      327,
+      132
+    ],
+    "normal": [
+      390,
+      129,
+      310,
+      132
+    ],
+    "active": [
+      741,
+      125,
+      326,
+      141
+    ],
+    "close": [
+      1137,
+      63,
+      254,
+      263
+    ],
+    "character": [
+      46,
+      405,
+      278,
+      284
+    ],
+    "skills": [
+      406,
+      412,
+      279,
+      278
+    ],
+    "equipment": [
+      760,
+      401,
+      283,
+      291
+    ],
+    "backpack": [
+      1118,
+      401,
+      295,
+      289
+    ],
+    "shop": [
+      36,
+      787,
+      302,
+      245
+    ],
+    "reserved": [
+      445,
+      802,
+      201,
+      216
+    ],
+    "notification": [
+      820,
+      832,
+      160,
+      163
+    ],
+    "upgrade": [
+      1160,
+      791,
+      210,
+      233
+    ]
+  },
+  "runtimeNavigation": {
+    "width": 720,
+    "height": 96,
+    "touchHeight": 104,
+    "slots": [
+      "character",
+      "skills",
+      "equipment",
+      "backpack",
+      "shop"
+    ]
+  },
+  "scope": "shared popup materials and navigation; live page content and game rules retained"
+}

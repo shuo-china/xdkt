@@ -1,0 +1,77 @@
+{
+  "ownChanged": {
+    "assets/resources/data/maps/mengzhong.json": {
+      "before": "60a72e3614803b2d6781512ce7eca38728873e8d5958bac166be3e7f05790cab",
+      "after": "76e3bece4a580162031c74803e6dc1e1ca8e573a7e91c2d549ed20a0a7502a4b"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-1-2.png": {
+      "before": "525b81cba723b0177c62af768781af9e4689b16f85be7cc4f38dbb41c5953bee",
+      "after": "8cba7a78a423dc41133d0066478c57ec996f669643c8cc833b79d347956a9351"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-1-3.png": {
+      "before": "a79a659036150d2b20063b42a601f2df927769304502d34513ff4d67bf20e92d",
+      "after": "84b99958d3c3048f2b4b07fd86223896d88b1900395bc33fc28d5b7cd36d3d9d"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-2-2.png": {
+      "before": "6af24b3ef9734a4978908afc2b368079cc1219e7e110b702e677fbe0196fdac4",
+      "after": "ec3841d66239271d490b80eb8ee289e00cca29cc00e27f7d0af4b37582a3cd70"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-2-3.png": {
+      "before": "ef22db56420dbe023a86a3ac8d1905f3acfae4327e594a8a0493b976e66ecaa6",
+      "after": "8c8e0b8781cfd88a2bf29bc3fa89536df6d757a25102b19f4431ddf05ba32edd"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-2-4.png": {
+      "before": "6e416118744542009796e1e4fcaa10e513ae196481dcc9dd5b3e8143b2e86a51",
+      "after": "a542fa8a99624659269872513ee7fc6e5e78479a46b4d43c044bcadb2707f521"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-3-2.png": {
+      "before": "cd1e01df979dae64f140b1614394c0e655a831622903fc7ba7e196355b55b6cd",
+      "after": "f0408d87aef5c5e00b617c0efe8daf4d3edecc4701db2e5e8abbb99151122fb7"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-3-3.png": {
+      "before": "90f8f2cbed67742d5001db5caa669f62fa91c1bdb22b2c6967f80ec980477556",
+      "after": "32de9d47247a4f4a616762d644216d0602c13836ea263c25d8b97dfa9b3dff0b"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-3-4.png": {
+      "before": "1e889cad643aa98aa6614f92563e5e14aa1374ab63400fad8150d03b0a927478",
+      "after": "85cb888b3e543158e0e9cb758c31a178e474b7db0f52672c512f3ad7ae4aaff7"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-4-2.png": {
+      "before": "0b7c5b1573da753df0c795ffc5a7d0a7fce9346dd86ec8800f922ea767f5b48e",
+      "after": "becf5fe0d20b84eda3eecbca04b18894550a8871e817676cb4084b0ec8696fc0"
+    },
+    "assets/resources/maps/mengzhong-original-art/ground-4-3.png": {
+      "before": "2209c0f806992cc06481f1e11fac48e60e188d064cdae71b1778eff008cf08f1",
+      "after": "96372b1f100b5288b4dbbd147925038f7a5604c6c74cf5a2f3cfb1ea9888ab74"
+    }
+  },
+  "foreignChanged": {
+    "assets/resources/data/monster-pixels.json": {
+      "before": "25d647489cfab29c32e4f3ad327061f62bb4e388fbefb21d9f1cbb07f59496a9",
+      "after": "d8e840a558cd6485432c537f29ae14399dea7931be18c6c11a0eac2fe1c38b6c"
+    },
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFrames.png": {
+      "before": "fa45e0c9a35910b4775752c81f7fa35f5997959128651b284671bf6ba7c227f5",
+      "after": "eabdf314d2310cb15c78672674038d7c1f666a58e4e4a43bd6272726a4ca2d5c"
+    },
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.atlas": {
+      "before": "7f6d462da4a01ba497bf88db3741e66b7d98bd173ccc5ac5470f9e1d7aecaa3a",
+      "after": "95d297876d67907142ac5afab52bf09ce63b84bc9b4c9bc39953aa0f9307b917"
+    },
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json": {
+      "before": "4e3ca3205dcdfa1bb52563316c62ec71bf7e43a2eb8e2ba70a42987f2aa99301",
+      "after": "dada0d7a7a61bac19fef95dbd268bd15700d2cbdd8b841b41146bd9027508d51"
+    },
+    "assets/scripts/DemoGame.ts": {
+      "before": "98852a52e5197ba5f7dd9787307e55e2cb1392c9092ec1bc1b83e7b29b0d23e9",
+      "after": "f62cc9f124c7c030a6614175c27aa073e433c75fdcc9b47c36ea9b61b654f698"
+    },
+    "assets/scripts/MengzhongWorldMap.ts": {
+      "before": "1b51285d7ebafdbd3d86fe2f03e66abfafffd4c7eba5bc08996163454e31c067",
+      "after": "97f9bac7f90bf6e51a26e7016e89275643c5711ed912163f08a300ab2aef150f"
+    }
+  },
+  "foreignAdded": [],
+  "foreignRemoved": [],
+  "unchangedExistingAssets": 5685
+}

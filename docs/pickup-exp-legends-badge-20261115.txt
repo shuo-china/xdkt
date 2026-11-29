@@ -1,0 +1,13 @@
+EXP图标改为Let's Go Legends紧凑圆形徽章
+版本：pickup-exp-legends-badge-20261115
+
+用户指出EXP仍大，要求参考Let's Go Legends重做。查明此前虽按61/1080换算高度，仍使用1032:442的横排立体绿色字样，导致视觉宽度过大。此次直接复用已在Project导入的原版青蓝圆形EXP徽章64×64原PNG，SHA与本地com.gear2.letsgolegends原资源一致；保持原生透明留白[0,2,61,60]，无新生图/无新PNG，不声称新绘。
+绘制框仍是原版61×720/1080，保留最新行.9缩放。390屏最新一行可见约18.8957×17.9664CSSpx，之前46.2887×19.825，宽度缩小约59.18%。金币和元宝自身图案、原裁框与尺寸保持。公共数量列随较小图标收至85.86525设计单位，维持146列宽和至少14间距；装备行/字体/时间/数量格式/经济存档未变。
+
+仅PickupFeed.ts一个既有运行文件改，运行0增删、0PNG修改，4282旧PNG保持。旧绿色字样保留而不再被拾取提示引用。权威pickup-feed-active.json指本source.json，继承前版尺寸来源；前两版只读核验转当前。
+
+typecheck、完整npm、独立Creator退出36与finish-build通过。390×844/DPR1、320×568、320×844、1280×900、390×844/DPR2五组真实GPU，验证原版64×64纹理/完整原矩形/alpha边界、图形等比、数字间距、三种资源最新行与原版预览高度、播放/定格/重播/返回、全存储和暂停/隐藏恢复/过期，error/warn0。独立候选与9400各实际击杀红野猪，真实经验金币提示和原版EXP矩形通过；两来源HTML/JS、两全文拾取TS与三原PNG HTTP身份通过，候选另核对原版预览全文TS，共3相关TS。
+
+隔离候选冻结13107文件。较后EquipmentEnhancementPanel/PopupManager源码有并发更新，整包当前性断言已拒验；旧候选未回写主构建。主构建已由同期流程编译含本图标，直接核对并实测采用，不认证其他功能完整流程。初次组合构建命令策略拒绝后拆分完成、原Creator配置提示留qa-history-notices。未动正式浏览器/真实存档，未测实体手机。
+
+来源、精确patch、before、原PNG收据与QA保留。tools/pickup-exp-legends-badge.py verify/compiled/http_verify/scope复核。preview-390.png、preview-320.png和primary-real-kill-390.png可查。

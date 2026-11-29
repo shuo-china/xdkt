@@ -1,0 +1,77 @@
+{
+  "revision": "world-map-forest-identity-20261115",
+  "previousSource": {
+    "revision": "world-map-individual-previews-20261115",
+    "source": "art-source/ui/world-map-individual-previews-20261115/registration.json",
+    "tool": "tools/world-map-individual-previews.py",
+    "previousSource": {
+      "revision": "world-map-footer-rim-match-20261115",
+      "source": "art-source/ui/world-map-footer-rim-match-20261115/registration.json",
+      "tool": "tools/world-map-footer-rim-match.py",
+      "previousSource": {
+        "revision": "world-map-region-preview-20261115",
+        "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+        "tool": "tools/world-map-region-preview.py",
+        "previousSource": {
+          "revision": "world-map-proportional-footer-20261115",
+          "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+          "tool": "tools/world-map-proportional-footer.py",
+          "previousSource": {
+            "revision": "world-map-cloud-header-20261114",
+            "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+            "tool": "tools/world-map-cloud-header.py",
+            "previousSource": {
+              "revision": "world-map-cloud-idle-20261113",
+              "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+              "tool": "tools/world-map-cloud-idle.py",
+              "previousSource": {
+                "revision": "world-map-ordered-fit-20261113",
+                "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+                "tool": "tools/world-map-ordered.py",
+                "previousSource": {
+                  "revision": "world-map-portrait-continent-20261113",
+                  "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+                  "selectedConcept": 1,
+                  "previousCatalogRevision": "world-map-single-line-clean-20261105",
+                  "tool": "tools/world-map-portrait.py"
+                }
+              }
+            }
+          }
+        },
+        "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+      }
+    }
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "612f4c7e72632a383322ac8c3e507ce41962da58724d3cf954bfd0020b548cc8",
+    "assets/resources/data/mengzhong-world-map.json": "643ef6ea4e150585e3369de76ac2a187df8a7f59d1541bf249bc9a6d480c190c",
+    "assets/resources/art/world-map-forest-identity-20261115.meta": "222625fc6f993e9b0dd723d002fd1ce415f8a4100fa1417efe9d1d2b926d20e5",
+    "assets/resources/art/world-map-forest-identity-20261115/map.png": "a3879ce274c58d18a391e9b27464f3f0150fa3511e1055b85506bf690679c371",
+    "assets/resources/art/world-map-forest-identity-20261115/map.png.meta": "e536c18e5a8429d729786b3a26ed1e9d900dcd0eb0ceed63f70278860c8c479f",
+    "assets/resources/art/world-map-forest-identity-20261115/preview.png": "9431e4c10f7dbc92d877f9d1d1d984c8ee9b51138f39010318ba1d08fa27e3e7",
+    "assets/resources/art/world-map-forest-identity-20261115/preview.png.meta": "bf4fae8fc751bbd615ed3bbad882c955b0c0d7bae1a1e90e9816bdfda008e5a2"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [
+    "assets/resources/art/world-map-forest-identity-20261115.meta",
+    "assets/resources/art/world-map-forest-identity-20261115/map.png",
+    "assets/resources/art/world-map-forest-identity-20261115/map.png.meta",
+    "assets/resources/art/world-map-forest-identity-20261115/preview.png",
+    "assets/resources/art/world-map-forest-identity-20261115/preview.png.meta"
+  ],
+  "ownRemoved": [],
+  "dependencyUnchanged": {
+    "assets/scripts/WorldMapTravelModal.ts": "5ea36fc9c4b833c692b525ded7fa43a6ab20a2e5d93434ee1fca81a25f02e7d9"
+  },
+  "imageGenerationCalls": 2,
+  "route": "built-in image_gen",
+  "apiOrCliCalls": 0,
+  "existingPngEdits": 0,
+  "mapUse": "Only native source rectangle [25,365,390,258] from the generated full-map edit is shown over the existing map; all other source areas are unused.",
+  "forestIdentity": "Natural trees, grass clearing, woodland path and creek. No portal, horns, temple, guardians or formal stairs.",
+  "preserved": "Original map PNG and outside-region rendering; Woma and seven other previews, all region geometry/order, modal, footer, disabled travel, balances and storage."
+}

@@ -1,0 +1,93 @@
+{
+  "revision": "dragon-plague-rosters-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.atlas",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-guardian/ZumaGuardianPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.atlas",
+      "sha256": "c6cc2dc68eb95135077ea45ce383328a808a01b11127b60d12aa4d9051501f18"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardian.png",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-guardian/ZumaGuardian.png",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-guardian/ZumaGuardian.png",
+      "sha256": "caa885a4299455c4cfc9e355474c557fe4b4c3961e0569087267daa85f819634"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-guardian/ZumaGuardianPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "sha256": "77882b9ce4720b2c2240ddc2b16df9fa78593b38aa9f7068f66ac93379de9a07"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-statue/ZumaStatuePixels.atlas",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-statue/ZumaStatuePixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-statue/ZumaStatuePixels.atlas",
+      "sha256": "3ec1972e22729b2109ba1d6c04d5f9bd823a0d3cfb1cdbb30713e9299a4c2d2b"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-statue/ZumaStatue.png",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-statue/ZumaStatue.png",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-statue/ZumaStatue.png",
+      "sha256": "541ef9f0df41786271644def724d43165e99dc8d426f861f6e5b68cfc2c0fd7d"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-statue/ZumaStatuePixels.skel",
+      "master": "art-source/monsters/dragon-plague-rosters-20261105/masters/zuma-statue/ZumaStatuePixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/zuma-statue/ZumaStatuePixels.skel",
+      "sha256": "fd220502060a58b4c105672745b9ad64178dceb17ebe2c322762cf6a3b18c079"
+    }
+  ],
+  "placements": {
+    "scorching-canyon": {},
+    "demon-dragon-wasteland": {
+      "demonDragonBladesmanSpawns": [
+        {
+          "x": -86.75,
+          "y": -52.25
+        }
+      ],
+      "magicDragonLordSpawns": [
+        {
+          "x": -76.75,
+          "y": -49.25
+        }
+      ]
+    },
+    "plague-land": {
+      "zumaGuardianSpawns": [
+        {
+          "x": -62.25,
+          "y": 2.75
+        }
+      ],
+      "zumaStatueSpawns": [
+        {
+          "x": -13.25,
+          "y": 37.25
+        }
+      ]
+    }
+  },
+  "sourceVersions": {
+    "zumaGuardian": "mesh-outline-fit-v3-20261029",
+    "zumaStatue": "broad-swing-v4-20261030"
+  },
+  "movedBoss": "magicDragonLord",
+  "bossEconomyMap": "demonDragonWasteland",
+  "normalEconomy": "Existing Project per-map reward/respawn configuration used unchanged.",
+  "sourceAnimations": "All eight source clips preserved; battle idle/run/attack/die, hurt flashes as in Demo.",
+  "ownRuntimeFiles": [
+    "assets/scripts/Battle.ts",
+    "assets/scripts/MonsterConfig.ts",
+    "assets/resources/data/monster-catalog.json",
+    "assets/resources/data/monster-pixels.json",
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/economy-config.json",
+    "assets/resources/data/maps/scorching-canyon.json",
+    "assets/resources/data/maps/demon-dragon-wasteland.json",
+    "assets/resources/data/maps/plague-land.json"
+  ],
+  "newImageGeneration": 0,
+  "paidApiCalls": 0
+}

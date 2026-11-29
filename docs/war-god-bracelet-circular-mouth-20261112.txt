@@ -1,0 +1,29 @@
+战神手镯圆口与装饰对齐修订
+版本：war-god-bracelet-circular-mouth-20261112
+
+用户先以红线指定中央装饰的中轴角度，随后指出两端圆口不规整，并再次标出需修正的外轮廓。本轮累计3次内置image_gen编辑：第1次仅部分校正装饰，第2次继续校正装饰及圆环，第3次结合独立数学椭圆构造参考重做圆口，采用第3次。前两次原始输出保留在iterations，全部提示词、用户标注和几何参考均留档。未使用单独计费API。
+
+当前源：art-source/ui/war-god-bracelet-circular-mouth-20261112/registration.json。
+最终原始输出：同目录approved-original.png，完整提示词prompt.txt。
+几何参考：同目录ellipse-guide.svg/png；由精确椭圆参数构造，作为image_gen参考，不是替代最终美术的代码图。
+中央红金装饰沿用户红线保持上端偏左、下端偏右的倾角；保留圆润手绘明暗、绿色筒身与红金配色。修整前后环口的上部扁折和下部收尖。圆口在既有斜视相机下仍应是椭圆投影，没有把整件护腕改成正视图。
+视觉按参考轮廓核对；手绘栅格边缘不宣称每一像素都严格落在数学圆锥曲线上。
+
+运行贴图：assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png。
+512×512 RGBA；按现有alpha<=3清理、紧裁、预乘透明等比缩至最长420后居中，alphaBounds=[46,88,466,423]。
+SHA256=d081f3dde19b01239fdb8a859a9cbf3ea015cac122bc056852607ad950c8dff7。
+
+装备ID、名称、目录字节、属性、meta/UUID、显示倍率和掉落倍率保持。4937个assets文件仅本PNG变化，其余4936项SHA256与安装前一致。0运行TS修改。旧版完整保留，active的braceletOverrideSource指向本轮；通用登记只更新本装备收据并保留previousApprovedReceipt旧链。
+
+验证：Creator成功+finish-build；63件图标源/运行/编译PNG一致；本轮范围与原目录逐字节核对；Chrome1280×900、390×844、320×568三组实际鼠标/CDP触屏分类、详情、穿戴左手、可见场景掉落、关闭和重载。浏览器实际加载原生PNG SHA、共用SpriteFrame及512帧尺寸/原倍率核对，error/warn0。
+Creator自动改写7份无关衣服human.png.meta，已根据本轮before精确SHA还原，自动版留qa-history。工具新增显式restore-import-meta步骤，后续构建可复核还原；它只允许还原已备份并匹配安装前SHA的这些meta。
+未刷新/修改用户正式浏览器和存档，测试均为隔离临时上下文。未测实体手机/原生触摸/完整经济，无运行逻辑改动，未重复未改TS单元测试。
+此前已确认的全局monster-pixels登记不一致未涉及本次，不冒称全局资源校验通过。
+
+复核命令：
+python -X utf8 tools/war-god-bracelet-approved.py compiled
+python -X utf8 tools/inventory-redesign.py compiled
+node reports/war-god-bracelet-circular-mouth-20261112/browser-check.cjs
+
+构建后的元数据还原：python -X utf8 tools/war-god-bracelet-approved.py restore-import-meta
+报告与三尺寸实拍：reports/war-god-bracelet-circular-mouth-20261112。

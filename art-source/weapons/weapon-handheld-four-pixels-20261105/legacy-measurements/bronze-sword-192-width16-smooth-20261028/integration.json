@@ -1,0 +1,48 @@
+{
+  "weapon": {
+    "id": "bronze-sword-192-width16-smooth-20261028",
+    "name": "青铜剑",
+    "sprite": "art-source/weapons/catalog/bronze-sword-192-width16-smooth-20261028.png",
+    "sha256": "d268124eebc702507d2a3e13f6a3e1edaeb2465a9cc197421f420949afd69bde",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\bronze-sword-192-width16-smooth-20261028\\青铜剑.png",
+    "sourceSha256": "03d3fa7955b45a58b85d4b94c620cc6838fae14435feba264c3eba62d55a7801",
+    "sourceGrip": [
+      22.6757425742574,
+      189.245901639344
+    ],
+    "rotation": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "alphaBounds": [
+      143,
+      208,
+      361,
+      275
+    ]
+  },
+  "sourceArtifactDirectory": "E:\\game\\outputs\\青铜剑-木剑192-主体1.6-20261028",
+  "sourceMetadataNote": "尺寸与握点.json中生成过程图片与提示词路径均相对于sourceArtifactDirectory；本目录保留最终青铜剑.png的同字节副本。",
+  "publicCanvas": [
+    896,
+    448
+  ],
+  "publicGrip": [
+    176,
+    256
+  ],
+  "previousWeaponsPreserved": true,
+  "buildPassed": true,
+  "typecheckPassed": true,
+  "assetVerificationPassed": true,
+  "switchTestPassed": true,
+  "poseAndOutfitCombinations": 48,
+  "poseGripDensityTestPassed": true,
+  "runtimePerWeaponScaling": false,
+  "reports": [
+    "reports/bronze-sword-20261028/switch-tests.json",
+    "reports/bronze-sword-20261028/poses/poses.json"
+  ],
+  "previewUrl": "http://127.0.0.1:9317/?weapon=bronze-sword-192-width16-smooth-20261028"
+}

@@ -1,0 +1,23 @@
+{
+  "weapon": "赤血魔剑",
+  "wood_length_native": 63,
+  "target_length_native": 133,
+  "length_ratio": 2.111111111111111,
+  "wood_length_defined": 192,
+  "target_length": 405,
+  "body_region_native_y": [
+    28,
+    83
+  ],
+  "body_width_native": 7,
+  "body_width_method": "主体中段逐行alpha>=128轮廓跨度中位数；排除护手、手部、柄尾",
+  "body_width_multiplier": 1.5,
+  "body_width_target": 31.973684210526315,
+  "body_width_raster": 32,
+  "grip_width_target": 11,
+  "grip_length_target": 31.25885558583107,
+  "grip_basis": "现有192px木剑成品实测握段",
+  "reference_scale": "两图同属stateitem原生尺度，均先水平镜像一次后刚性旋转；未分别缩放到同高",
+  "source_status": "赤血魔剑：图号对照，本地mir100/stateitem.wzl零基66；木剑：原有参考绑定；参考Lv.35与Lv.1，不代表当前服务器属性",
+  "uncertainty": "原图低分辨率轮廓量化约±1原生像素"
+}

@@ -1,0 +1,17 @@
+Project 怪物阵容调整：祖玛教主、两种蜘蛛、沙漠恶蛆（2026-11-05）
+
+已完成用户请求：
+1. 瘟疫之地新增祖玛教主1只，位置(47.25,-24.25)。原祖玛卫士、祖玛雕像、牛魔王、血僵尸保持。
+2. 沃玛寺庙新增钢牙蜘蛛1只(-46.25,15.25)、花吻蜘蛛1只(-4.25,8.25)。原沃玛战士与沃玛教主保持。
+3. 迷失沙漠 blackMaggotSpawns 清空；现有三猪、狼、多钩猫、半兽人保持。蜈蚣洞黑色恶蛆及怪物目录保留。指正式地图阵容，不移除调试目录中的物种。
+
+直接使用 Project 已接入的现有资源，不重新生成或导入素材。三张地图仅改指定出生数组，全部地形、PNG、摆件、碰撞、人物出生及其他地图原字节保持；地图目录更新对应说明。
+祖玛教主沿现有B3配表启用正式部署：enabled=true、currentDeployedMapId=plagueLand、去掉名字中的未配置出生说明。原属性/奖励/45分钟重生/每日共享限制不变（60000金币、180–220元宝、既有装备抽取）。蜘蛛沿当前沃玛普通怪奖励及15秒重生。未新配任何伤害、奖励数值或技能。
+
+运行变更仅5个JSON，0运行TS/新增/删除/PNG改动，Demo17910文件保持。两地图active保留地图来源及雕像外观等后续字段，三图rosterRevision/source追加本版；祖玛教主美术active保留原版，仅加placement字段；经济active追加zumaPlacement字段。旧九怪及祖玛接入工具转向本次检查，拒绝旧安装恢复。
+验证通过：typecheck、完整npm、Creator36/finish-build；5编译JSON与Battle/MonsterConfig/DemoGame/EconomyStore/MapCatalog五项完整TS映射一致。
+路径：祖玛教主在25532身体连通格内，实际1268tick；钢牙蜘蛛/花吻蜘蛛在20790身体连通格内，实际235/661tick。路径测试仅隔离怪物，地形与碰撞用正式配置。三怪原400ms命中、真实战斗奖励、存档冷却、到期重生通过；沙漠仅移除恶蛆、洞内恶蛆仍1只通过。
+Chrome1280×900、Edge390×844正式9400两组检查通过，error/warn=0：三图精确阵容、三怪现有主要动作/镜像/受击恢复、两次真实击杀与奖励、死亡淡出、重生、刷新保存冷却、原生地图菜单。沙漠预置旧物种保存后重载仍无恶蛆。截图人工观察：祖玛教主位于遗迹水池旁，两蜘蛛在柱厅及折廊，遮挡沿现有深度规则。未改用户IAB、正式存档或装备；浏览器为独立上下文和QA经济存档。未测实体手机/原生触摸，未重新全套验证既有美术。
+初次install在prepare快照尚未结束时调用，因备份不存在而在写入前拒绝；等待快照完成后安装通过，运行状态未受影响。
+
+记录：art-source/monsters/zuma-spiders-map-rosters-20261105/registration.json；active为zuma-spiders-rosters-active.json；tools/zuma-spiders-rosters.py verify/compiled/scope。源码快照在同名art-source/runtime，报告与截图在reports/zuma-spiders-map-rosters-20261105。后续勿恢复沙漠恶蛆或移除本次三怪。

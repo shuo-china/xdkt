@@ -1,0 +1,18 @@
+Project 刺杀剑气与命中中线对位 — cisha-hitline-20261101
+
+问题：用户截图中左下方的红蛇受到伤害，剑气亮弧却从其左侧经过。上版虽然将刀刃注册轴转向attack.direction，但沿用了旧握点与刀刃segment；刀刃轴不是生成稿的剑气亮弧中轴，后两帧产生约28～31度差异，握点的横向偏移也使整条视觉线偏离Battle命中线。
+
+修正：只改Project/assets/scripts/DemoGame.ts。每帧测量现有右向724格中剑气前沿亮弧中心，以其y作为视觉中线、沿用原纵向x注册；左向使用同帧724-x精确镜像。旋转直接采用swordOrientation(本刀冻结direction)，不再减去旧刀刃轴角。
+创建本刀时复制冻结attack.origin。剑气放在此原点加原SWORD_CAST_HEIGHT对应的统一身高平面，使亮弧中线与Battle的origin+direction命中线一致。剑气改用命中线发射点，不再从有横向偏差的武器握点出发。释放后不跟随人物移动/换装，角色骨骼不随特效旋转。
+原PNG/alpha/RGB、逐帧密度、宽高比例、配色、帧序、前三空槽、0.57秒生命周期及淡出保持。没有拉伸、重绘、补伤害或改命中范围。烈火与攻杀的绘制循环及烈火生成函数逐字节保持。Battle、开天、逐日、怪物、Demo全部既有assets保持。0次生图，0新增运行资源。
+
+数据：Project/art-source/skills/cisha-hitline-20261101/wave-center-registration.json。算法为原右向帧alpha>0.5、Rec709亮度>170，取亮区x范围前沿20%，用(alpha*luminance)^2求中心；记录图内实际像素及SHA，不编辑PNG。保留用户截图与接入前DemoGame.ts.before。
+
+验证：Chrome/Edge各三把武器（青铜剑、木剑、井中月）×十方向×三阶段=90次实际Sprite亮弧像素投影。修改前最大横偏91.58世界绘制单位；修改后最大2.84e-14，三帧亮弧中心均在真实命中中线上。左下红蛇同场景/同尺度/同阶段前后原画与带辅助线截图保留。
+Creator退出36及finish-build、typecheck、npm test、596资源核验通过。Chrome/Edge各429组方向/阶段、22真实attack/release/hit路线、40既有释放回归及鼠标/390真实触屏移动取消和释放锁定通过，0页面异常。当前编译sourcemap源字节与运行源码一致，六剑术相关PNG在编译目录与源字节一致，原PNG总集合保持。
+本轮基线中除DemoGame.ts外存在装备弹窗作者同期的backpack-catalog/EquipmentViews/PopupSkin修改，已原样保留，不用旧快照恢复。
+
+游戏：http://127.0.0.1:9400/ （刷新）
+测试：node Project/tools/cisha-hitline-test.cjs before（仅修改前取证）；node Project/tools/cisha-hitline-test.cjs after（当前版）；既有cisha-liehuo-direction-test.cjs及cisha-liehuo-input-test.cjs已更新为命中线契约。
+报告：Project/reports/cisha-hitline-20261101/before-validation.json、after-validation.json、final-scope-validation.json、implementation.diff、comparison.html/png及逐帧实机图。
+本记录优先于cisha-direction-20261101的旧“原武器握点保持”部分；任意方向和烈火不改的规则继续有效。

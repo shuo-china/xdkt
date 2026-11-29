@@ -1,0 +1,49 @@
+{
+  "version": "pickup-feed-topheroes-20261102",
+  "tool": "built-in image_gen",
+  "generationCount": 1,
+  "master": "art-source/ui/pickup-feed-topheroes-20261102/generated-a1.png",
+  "runtime": "assets/resources/art/pickup-feed-topheroes.png",
+  "sha256": "5d77571c5e514456ff58fae1f35be106859ce1d43af32020c41288070e2120bb",
+  "rgba": "1536x1024; original bytes and alpha preserved",
+  "frames": {
+    "plaque": [
+      80,
+      180,
+      1380,
+      240
+    ],
+    "gold": [
+      280,
+      560,
+      400,
+      350
+    ],
+    "experience": [
+      930,
+      520,
+      310,
+      390
+    ]
+  },
+  "layoutReference": "Lets-Go-Legends-Original AlarmDropItemTf / AlarmDropItem / PartMenu.ShowDropItemsIE",
+  "original": {
+    "slots": 5,
+    "scales": [
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7
+    ],
+    "lifetime": 1.25,
+    "layout": "bottom left aligned vertical list, newest last/below; icon left, quantity right"
+  },
+  "adaptation": {
+    "intervalSeconds": 0.12,
+    "rows": "five fixed reusable nodes",
+    "amount": "native Label with grouping separators",
+    "preview": "separate clock/model; 3800 experience and 4000 gold are samples only",
+    "rewards": "no balance or inventory mutations; future notifyRewards(eventId,rewards) accepts caller amounts"
+  }
+}

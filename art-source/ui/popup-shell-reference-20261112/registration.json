@@ -1,0 +1,38 @@
+{
+  "revision": "popup-shell-reference-20261112",
+  "previousSource": "art-source/ui/popup-topheroes-remade-20261112/registration.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/popup-skin.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-popup-atlas.png",
+      "sha256": "6459fdf5d8e031a0a13b36fced750cc90820e5721ba29c5f19f63b4e96be6cec"
+    },
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/data/popup-skin.json",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/popup-skin.json",
+      "sha256": "14fa6d3db2d4755c57770bb37657947e2a7bec9daf7b21dff7a5d0037b1991f2"
+    },
+    {
+      "runtime": "assets/resources/art/popup-shell-reference.png",
+      "master": "art-source/ui/popup-shell-reference-20261112/reference.png",
+      "sha256": "aa00e723dc42acfb0e43c497f6a554087dbc09383d5fd7f11bd82a908a42bbf5"
+    }
+  ],
+  "referenceSize": [
+    1207,
+    1303
+  ],
+  "bodySourceRows": [
+    39,
+    1067
+  ],
+  "widthScaling": "uniform",
+  "liveContent": true,
+  "runtimeEntry": "assets/scripts/ReferencePopup.ts",
+  "verification": "reports/popup-shell-reference-20261112/verification.json"
+}

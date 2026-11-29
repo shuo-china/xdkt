@@ -1,0 +1,687 @@
+{
+  "catalog": "传奇图鉴/03_技能/补充打击效果/开天斩.html",
+  "variant": "long",
+  "frameMs": 85,
+  "foot": [
+    24,
+    17
+  ],
+  "layers": {
+    "kaitian-long-blade": [
+      {
+        "id": 470,
+        "direction": 0,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -47,
+          -37
+        ],
+        "source": "原始帧/magic5/000470.png",
+        "sha256": "92b72ef739efbcc36b56ae7687a23129cb88bc7f09623ce5f47f4bd9bc3db6d1"
+      },
+      {
+        "id": 471,
+        "direction": 0,
+        "frame": 1,
+        "cell": 1,
+        "offset": [
+          -136,
+          -140
+        ],
+        "source": "原始帧/magic5/000471.png",
+        "sha256": "5d3f66db227cc235cb58d4162c934fc00e62a54c0c0418ecf93f2bfec17736da"
+      },
+      {
+        "id": 472,
+        "direction": 0,
+        "frame": 2,
+        "cell": 2,
+        "offset": [
+          -140,
+          -79
+        ],
+        "source": "原始帧/magic5/000472.png",
+        "sha256": "425f179fe385383e1eec29346a70b6605cdb31661fd153cecf823a163e0cb6c0"
+      },
+      {
+        "id": 473,
+        "direction": 0,
+        "frame": 3,
+        "cell": 3,
+        "offset": [
+          -14,
+          -135
+        ],
+        "source": "原始帧/magic5/000473.png",
+        "sha256": "247cfa40ed47e3df8d9b8e02424b8e7c6927bdf0766cb300d40488334d2b22ce"
+      },
+      {
+        "id": 474,
+        "direction": 0,
+        "frame": 4,
+        "cell": 4,
+        "offset": [
+          -129,
+          -235
+        ],
+        "source": "原始帧/magic5/000474.png",
+        "sha256": "4febbeba5b879689e0e11b3f7ea7120726f5f159c121d5cd56e6e9467d66ad9c"
+      },
+      {
+        "id": 475,
+        "direction": 0,
+        "frame": 5,
+        "cell": 5,
+        "offset": [
+          9,
+          -97
+        ],
+        "source": "原始帧/magic5/000475.png",
+        "sha256": "00d6bc19b3daaf4eb1e94d1bb60ca23dff6f421db5c9183e1c32d18e440a6cff"
+      },
+      {
+        "id": 480,
+        "direction": 1,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -47,
+          -37
+        ],
+        "source": "原始帧/magic5/000480.png",
+        "sha256": "92b72ef739efbcc36b56ae7687a23129cb88bc7f09623ce5f47f4bd9bc3db6d1"
+      },
+      {
+        "id": 481,
+        "direction": 1,
+        "frame": 1,
+        "cell": 6,
+        "offset": [
+          -177,
+          -87
+        ],
+        "source": "原始帧/magic5/000481.png",
+        "sha256": "ab5c566b9972de5c41b8a5deac36609124e1b5b597e145a212fd82c2d6e2fe56"
+      },
+      {
+        "id": 482,
+        "direction": 1,
+        "frame": 2,
+        "cell": 7,
+        "offset": [
+          -211,
+          -81
+        ],
+        "source": "原始帧/magic5/000482.png",
+        "sha256": "e90f3b33a6b3b27f8f77a04620e8ba753d0e07a1f93de2f64616b15ab5e6ef32"
+      },
+      {
+        "id": 483,
+        "direction": 1,
+        "frame": 3,
+        "cell": 8,
+        "offset": [
+          -106,
+          -86
+        ],
+        "source": "原始帧/magic5/000483.png",
+        "sha256": "d107a23c8fb50bcb65b985bee9977c82eb0e8098d98a6375c6a30606367ec03e"
+      },
+      {
+        "id": 484,
+        "direction": 1,
+        "frame": 4,
+        "cell": 9,
+        "offset": [
+          30,
+          -217
+        ],
+        "source": "原始帧/magic5/000484.png",
+        "sha256": "c593b6ae398e4f653e6c6190e9fbecdcec0d65ed4e1e9f7a0abd95c6ca0b314a"
+      },
+      {
+        "id": 485,
+        "direction": 1,
+        "frame": 5,
+        "cell": 10,
+        "offset": [
+          39,
+          -72
+        ],
+        "source": "原始帧/magic5/000485.png",
+        "sha256": "893f3ec4f1752c5739879b4bfebdb18dce83d89e7533c91ea40a71fc150b0386"
+      },
+      {
+        "id": 490,
+        "direction": 2,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -47,
+          -37
+        ],
+        "source": "原始帧/magic5/000490.png",
+        "sha256": "92b72ef739efbcc36b56ae7687a23129cb88bc7f09623ce5f47f4bd9bc3db6d1"
+      },
+      {
+        "id": 491,
+        "direction": 2,
+        "frame": 1,
+        "cell": 11,
+        "offset": [
+          -145,
+          -159
+        ],
+        "source": "原始帧/magic5/000491.png",
+        "sha256": "328ef76c848ffe30dbe8ee49f2db8535214e9e71c5ba0da75bfde6103c14eb97"
+      },
+      {
+        "id": 492,
+        "direction": 2,
+        "frame": 2,
+        "cell": 12,
+        "offset": [
+          -161,
+          -144
+        ],
+        "source": "原始帧/magic5/000492.png",
+        "sha256": "afd9488dfa6f0489643eed28cbf057f7b893a294030dc2dc1d10052ee1ea2e53"
+      },
+      {
+        "id": 493,
+        "direction": 2,
+        "frame": 3,
+        "cell": 13,
+        "offset": [
+          -172,
+          -86
+        ],
+        "source": "原始帧/magic5/000493.png",
+        "sha256": "0550ef45026b3ea8c7cc1312c9419025210c319a9a51523a421e6e5143f77ab2"
+      },
+      {
+        "id": 494,
+        "direction": 2,
+        "frame": 4,
+        "cell": 14,
+        "offset": [
+          14,
+          -162
+        ],
+        "source": "原始帧/magic5/000494.png",
+        "sha256": "448f34abba63eb6434e22fa3aed26d7f65ffd4d654d2534421b4e5a01547826b"
+      },
+      {
+        "id": 495,
+        "direction": 2,
+        "frame": 5,
+        "cell": 15,
+        "offset": [
+          33,
+          -16
+        ],
+        "source": "原始帧/magic5/000495.png",
+        "sha256": "ea76da8a000a6340c153448c2a72647b77c21a4b2d4bd8b04e4e1a02db8db629"
+      },
+      {
+        "id": 500,
+        "direction": 3,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -47,
+          -37
+        ],
+        "source": "原始帧/magic5/000500.png",
+        "sha256": "92b72ef739efbcc36b56ae7687a23129cb88bc7f09623ce5f47f4bd9bc3db6d1"
+      },
+      {
+        "id": 501,
+        "direction": 3,
+        "frame": 1,
+        "cell": 16,
+        "offset": [
+          -92,
+          -188
+        ],
+        "source": "原始帧/magic5/000501.png",
+        "sha256": "9845e5739ce106183b3c5837fc204935d2f36e796bbf4b4bc036fd0041490b75"
+      },
+      {
+        "id": 502,
+        "direction": 3,
+        "frame": 2,
+        "cell": 17,
+        "offset": [
+          -74,
+          -191
+        ],
+        "source": "原始帧/magic5/000502.png",
+        "sha256": "19278857e1da8bad3d46082d1aeb7727b745c41c217a554de5629071dcf6a227"
+      },
+      {
+        "id": 503,
+        "direction": 3,
+        "frame": 3,
+        "cell": 18,
+        "offset": [
+          -124,
+          -164
+        ],
+        "source": "原始帧/magic5/000503.png",
+        "sha256": "b98890830c0e7d8646ad29373348d285151f20f60c06ed8da8c4e692e18f711b"
+      },
+      {
+        "id": 504,
+        "direction": 3,
+        "frame": 4,
+        "cell": 19,
+        "offset": [
+          -68,
+          -84
+        ],
+        "source": "原始帧/magic5/000504.png",
+        "sha256": "cfc15740b746eb9a5376463bf54e61d79f1e68bf75edb05716a5b4c1240fe799"
+      },
+      {
+        "id": 505,
+        "direction": 3,
+        "frame": 5,
+        "cell": 20,
+        "offset": [
+          13,
+          -3
+        ],
+        "source": "原始帧/magic5/000505.png",
+        "sha256": "6766da3477e404cde6ebd6bc56cd2c393416410d8f807cb6462ea1f02301464c"
+      },
+      {
+        "id": 510,
+        "direction": 4,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -47,
+          -37
+        ],
+        "source": "原始帧/magic5/000510.png",
+        "sha256": "92b72ef739efbcc36b56ae7687a23129cb88bc7f09623ce5f47f4bd9bc3db6d1"
+      },
+      {
+        "id": 511,
+        "direction": 4,
+        "frame": 1,
+        "cell": 21,
+        "offset": [
+          -92,
+          -189
+        ],
+        "source": "原始帧/magic5/000511.png",
+        "sha256": "5408ad7f5a16567899d54235b4570eb25855bc72959c1d18ad0536d706d1919d"
+      },
+      {
+        "id": 512,
+        "direction": 4,
+        "frame": 2,
+        "cell": 22,
+        "offset": [
+          -62,
+          -153
+        ],
+        "source": "原始帧/magic5/000512.png",
+        "sha256": "3485e1dde0f37096729a46a76ec490a2acd152dc035c1596195d957e16a2b729"
+      },
+      {
+        "id": 513,
+        "direction": 4,
+        "frame": 3,
+        "cell": 23,
+        "offset": [
+          -111,
+          -198
+        ],
+        "source": "原始帧/magic5/000513.png",
+        "sha256": "f899f813bd9414c716d0a4ef94f372aa7f84d20881984ed2b0cb133ca7fbfeed"
+      },
+      {
+        "id": 514,
+        "direction": 4,
+        "frame": 4,
+        "cell": 24,
+        "offset": [
+          -103,
+          -139
+        ],
+        "source": "原始帧/magic5/000514.png",
+        "sha256": "f049cc111a62f210f8d4b84d0c66274c317bb47cd46fe36a442465067fb47a2a"
+      },
+      {
+        "id": 515,
+        "direction": 4,
+        "frame": 5,
+        "cell": 25,
+        "offset": [
+          3,
+          0
+        ],
+        "source": "原始帧/magic5/000515.png",
+        "sha256": "78aed1c3397ac2f169676983a473cd8cf08f53fdb925592a0b8f20f97b0a03eb"
+      }
+    ],
+    "kaitian-long-wave": [
+      {
+        "id": 555,
+        "direction": 0,
+        "frame": 0,
+        "cell": 0,
+        "offset": [
+          -29,
+          -194
+        ],
+        "source": "原始帧/magic5/000555.png",
+        "sha256": "b0466610865f737b07c0a952567184596a3ce14e67d422033e7bf5987e955873"
+      },
+      {
+        "id": 556,
+        "direction": 0,
+        "frame": 1,
+        "cell": 1,
+        "offset": [
+          -34,
+          -214
+        ],
+        "source": "原始帧/magic5/000556.png",
+        "sha256": "5b3a51af8bc5f27c0373b0c5dda7b6a4eb22f0980256e63880dbbff191043a8a"
+      },
+      {
+        "id": 557,
+        "direction": 0,
+        "frame": 2,
+        "cell": 2,
+        "offset": [
+          -34,
+          -200
+        ],
+        "source": "原始帧/magic5/000557.png",
+        "sha256": "069115d078e735b507e98bd30428c3a93a38d1732d98428cebd1c69f68328650"
+      },
+      {
+        "id": 558,
+        "direction": 0,
+        "frame": 3,
+        "cell": 3,
+        "offset": [
+          -34,
+          -209
+        ],
+        "source": "原始帧/magic5/000558.png",
+        "sha256": "b77bd981bdd7f75ce61b8c1c2894044a23441628b631984c3e1a3fba78b4b720"
+      },
+      {
+        "id": 559,
+        "direction": 0,
+        "frame": 4,
+        "cell": 4,
+        "offset": [
+          -24,
+          -217
+        ],
+        "source": "原始帧/magic5/000559.png",
+        "sha256": "cf5942a924b90d58ccd0e71da212d940f38ea1deea253377bd737bd4cfe28cd8"
+      },
+      {
+        "id": 565,
+        "direction": 1,
+        "frame": 0,
+        "cell": 5,
+        "offset": [
+          0,
+          -169
+        ],
+        "source": "原始帧/magic5/000565.png",
+        "sha256": "0f568481af55f9b304855ec54e0d5a39180c9aac5cac1a597c25fa3a2e8be301"
+      },
+      {
+        "id": 566,
+        "direction": 1,
+        "frame": 1,
+        "cell": 6,
+        "offset": [
+          -14,
+          -200
+        ],
+        "source": "原始帧/magic5/000566.png",
+        "sha256": "66bade8ceb999fb94ca50dc095dd8f2c710519ba0e1b9bba9fe313a6ded22ecc"
+      },
+      {
+        "id": 567,
+        "direction": 1,
+        "frame": 2,
+        "cell": 7,
+        "offset": [
+          -2,
+          -194
+        ],
+        "source": "原始帧/magic5/000567.png",
+        "sha256": "6c890f2a56e307588bfe21c79e0c8e77e3b8203951758ab9f5b4272e83118f4c"
+      },
+      {
+        "id": 568,
+        "direction": 1,
+        "frame": 3,
+        "cell": 8,
+        "offset": [
+          29,
+          -164
+        ],
+        "source": "原始帧/magic5/000568.png",
+        "sha256": "1a0497dac92cd5f2708f850bb837d3a5eeb959778ad1aecf94eef403a417e55f"
+      },
+      {
+        "id": 569,
+        "direction": 1,
+        "frame": 4,
+        "cell": 9,
+        "offset": [
+          29,
+          -161
+        ],
+        "source": "原始帧/magic5/000569.png",
+        "sha256": "80071d323c6a24acc86c491e8a4375b8184de71385242d5daee4a89b6ceb8cc9"
+      },
+      {
+        "id": 575,
+        "direction": 2,
+        "frame": 0,
+        "cell": 10,
+        "offset": [
+          43,
+          -79
+        ],
+        "source": "原始帧/magic5/000575.png",
+        "sha256": "76c80bcde94f2c2cfff495de538b3e4b729b60aa53fa266184f0b8f67e747357"
+      },
+      {
+        "id": 576,
+        "direction": 2,
+        "frame": 1,
+        "cell": 11,
+        "offset": [
+          33,
+          -108
+        ],
+        "source": "原始帧/magic5/000576.png",
+        "sha256": "84c24ba6c7358d5aed3438281517fe507c95df843f71b8ea650c966fe6d62b24"
+      },
+      {
+        "id": 577,
+        "direction": 2,
+        "frame": 2,
+        "cell": 12,
+        "offset": [
+          30,
+          -108
+        ],
+        "source": "原始帧/magic5/000577.png",
+        "sha256": "a82a6c041248f97ffc5697a7dae7120b2cd78a1c985331e670f71cb17ee22194"
+      },
+      {
+        "id": 578,
+        "direction": 2,
+        "frame": 3,
+        "cell": 13,
+        "offset": [
+          43,
+          -87
+        ],
+        "source": "原始帧/magic5/000578.png",
+        "sha256": "cf3e626ee278584c4b84ce4d8de70eff8e65657a1c10a434123a70f7efc99ef8"
+      },
+      {
+        "id": 579,
+        "direction": 2,
+        "frame": 4,
+        "cell": 14,
+        "offset": [
+          54,
+          -75
+        ],
+        "source": "原始帧/magic5/000579.png",
+        "sha256": "a0c35b925d9fe4b0286f78a3dd5d9c8beedceec8fd7280473331c6439c69a6b4"
+      },
+      {
+        "id": 585,
+        "direction": 3,
+        "frame": 0,
+        "cell": 15,
+        "offset": [
+          27,
+          -35
+        ],
+        "source": "原始帧/magic5/000585.png",
+        "sha256": "c1fde7833308ba5bcae0b38b9890c3f60a11ec96af3adebb7f67ce0d8a44a274"
+      },
+      {
+        "id": 586,
+        "direction": 3,
+        "frame": 1,
+        "cell": 16,
+        "offset": [
+          24,
+          -63
+        ],
+        "source": "原始帧/magic5/000586.png",
+        "sha256": "ac27cb92024c30477ae2f1fc392b35f7e1a663ba4b756e46b34716ba2dcf11d5"
+      },
+      {
+        "id": 587,
+        "direction": 3,
+        "frame": 2,
+        "cell": 17,
+        "offset": [
+          24,
+          -48
+        ],
+        "source": "原始帧/magic5/000587.png",
+        "sha256": "995b96c1c13960d2588c51dcef55a8217847f661432fd8c01bcf49427515af17"
+      },
+      {
+        "id": 588,
+        "direction": 3,
+        "frame": 3,
+        "cell": 18,
+        "offset": [
+          27,
+          -19
+        ],
+        "source": "原始帧/magic5/000588.png",
+        "sha256": "0eef3dc246d0efd339874ecda7d27ca7be5fc38ece87f6317022cacd357f9421"
+      },
+      {
+        "id": 589,
+        "direction": 3,
+        "frame": 4,
+        "cell": 19,
+        "offset": [
+          39,
+          10
+        ],
+        "source": "原始帧/magic5/000589.png",
+        "sha256": "e805b90bc838601cffc2cf0eec368ba0bb4ffff3071b7585c338390c3694c21b"
+      },
+      {
+        "id": 595,
+        "direction": 4,
+        "frame": 0,
+        "cell": 20,
+        "offset": [
+          -28,
+          0
+        ],
+        "source": "原始帧/magic5/000595.png",
+        "sha256": "fe011f0edd734509ce616bb4324c55039a9985df85cd8bf7aefe7b4008e2c8b6"
+      },
+      {
+        "id": 596,
+        "direction": 4,
+        "frame": 1,
+        "cell": 21,
+        "offset": [
+          -32,
+          -3
+        ],
+        "source": "原始帧/magic5/000596.png",
+        "sha256": "5e598b846965225ec7150ce3a33cf64fdaaa31b7d1706ad8d617e4104e138523"
+      },
+      {
+        "id": 597,
+        "direction": 4,
+        "frame": 2,
+        "cell": 22,
+        "offset": [
+          -32,
+          -2
+        ],
+        "source": "原始帧/magic5/000597.png",
+        "sha256": "36bcc1c4d2a6383f71f90f0c1a2035ff79a68592e145d4e29f1b163e3fe06596"
+      },
+      {
+        "id": 598,
+        "direction": 4,
+        "frame": 3,
+        "cell": 23,
+        "offset": [
+          -33,
+          3
+        ],
+        "source": "原始帧/magic5/000598.png",
+        "sha256": "8724f28fb0420bb195f3d8153de766f42dbc7a9510357c4c7ca2becc7a6949f3"
+      },
+      {
+        "id": 599,
+        "direction": 4,
+        "frame": 4,
+        "cell": 24,
+        "offset": [
+          -37,
+          24
+        ],
+        "source": "原始帧/magic5/000599.png",
+        "sha256": "646140792ec541099cd929bcf1c15d7b969a86cf3d585f5e563fa9e2634d82ef"
+      }
+    ]
+  },
+  "receipts": [
+    {
+      "master": "art-source/skills/kaitian-catalog-liehuo-locked-20261123/kaitian-long-blade.png",
+      "runtime": "assets/resources/art/kaitian-long-blade.png",
+      "sha256": "c676d50521aea3ebdeb73764af00c219eecd352735ab813aa0d4f3412f9abaed"
+    },
+    {
+      "master": "art-source/skills/kaitian-catalog-liehuo-locked-20261123/kaitian-long-wave.png",
+      "runtime": "assets/resources/art/kaitian-long-wave.png",
+      "sha256": "1d2968502694a2d0fac0ee52fe7c9fcb755da2bff964641bb720c7acd3f9816e"
+    }
+  ]
+}

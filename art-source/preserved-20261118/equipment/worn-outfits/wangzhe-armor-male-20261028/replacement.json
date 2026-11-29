@@ -1,0 +1,185 @@
+{
+  "enabled": true,
+  "outfitId": "wangzhe-armor-male-20261028",
+  "name": "王者战甲·男",
+  "tool": "image_gen built-in",
+  "master": "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/master-current.png",
+  "prompt": "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/collar-a1-prompt.txt",
+  "alphaFloor": 4,
+  "atlasPixelFormat": "premultiplied-rgba",
+  "packedRotation": 90,
+  "patches": [
+    {
+      "region": "archer23",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer23.png",
+      "rect": [
+        943,
+        89,
+        188,
+        102
+      ],
+      "rotated": false,
+      "sheetRect": [
+        8,
+        8,
+        188,
+        102
+      ]
+    },
+    {
+      "region": "archer18",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer18.png",
+      "rect": [
+        1592,
+        66,
+        91,
+        125
+      ],
+      "rotated": true,
+      "sheetRect": [
+        212,
+        8,
+        125,
+        91
+      ]
+    },
+    {
+      "region": "archer15",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer15.png",
+      "rect": [
+        1548,
+        14,
+        129,
+        51
+      ],
+      "rotated": false,
+      "sheetRect": [
+        353,
+        8,
+        129,
+        51
+      ]
+    },
+    {
+      "region": "archer19",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer19.png",
+      "rect": [
+        1321,
+        99,
+        100,
+        92
+      ],
+      "rotated": true,
+      "sheetRect": [
+        8,
+        126,
+        92,
+        100
+      ]
+    },
+    {
+      "region": "archer20",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer20.png",
+      "rect": [
+        1321,
+        14,
+        96,
+        84
+      ],
+      "rotated": true,
+      "sheetRect": [
+        116,
+        126,
+        84,
+        96
+      ]
+    },
+    {
+      "region": "zuojiao",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/zuojiao.png",
+      "rect": [
+        446,
+        15,
+        78,
+        49
+      ],
+      "rotated": false,
+      "sheetRect": [
+        216,
+        126,
+        78,
+        49
+      ]
+    },
+    {
+      "region": "archer21",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer21.png",
+      "rect": [
+        605,
+        2,
+        68,
+        65
+      ],
+      "rotated": true,
+      "sheetRect": [
+        310,
+        126,
+        65,
+        68
+      ]
+    },
+    {
+      "region": "archer16",
+      "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/archer16.png",
+      "rect": [
+        800,
+        2,
+        69,
+        68
+      ],
+      "rotated": true,
+      "sheetRect": [
+        397,
+        126,
+        68,
+        69
+      ]
+    }
+  ],
+  "backAccessory": {
+    "sprite": "art-source/outfits/wangzhe-armor-male-20261028/parts/back-accessory.png",
+    "config": "art-source/outfits/wangzhe-armor-male-20261028/back-config.json"
+  },
+  "extraSources": [
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/selection.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/packing.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/generation-record.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-collar-view-v3-20261029/reference-source.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-spread-v4-20261029/reference-source.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-spread-v4-20261029/selection.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-spread-v4-20261029/packing.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-spread-v4-20261029/generation-record.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/collar-cape-jinniu-v5-20261030/reference-source.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/collar-cape-jinniu-v5-20261030/selection.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/collar-cape-jinniu-v5-20261030/packing.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/collar-cape-jinniu-v5-20261030/generation-record.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/collar-cape-jinniu-v5-20261030/prompt-variables.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-exact-v6-20261030/reference-source.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-exact-v6-20261030/packing.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-jinniu-exact-v6-20261030/generation-record.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-micro-size-v7-20261030/selection.json",
+    "art-source/outfits/wangzhe-armor-male-20261028/cape-micro-size-v7-20261030/change-record.json"
+  ],
+  "activeRevision": "collar-cape-jinniu-v5-20261030",
+  "backRevision": {
+    "id": "cape-micro-size-v7-20261030",
+    "sourceRevision": "cape-jinniu-exact-v6-20261030",
+    "uniformDisplayFactor": 0.95,
+    "unchangedBitmap": true
+  },
+  "neckRevision": {
+    "id": "collar-cape-jinniu-v5-20261030",
+    "structureReference": "jinniu-armor-male-20261028 collar-cape-inner-v3",
+    "design": "Legendary Wangzhe #1396 angular warm-gold/silver shoulder ornament and continuous dark collar"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "id": "redSnake",
+  "name": "RedSnakeFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 420,
+  "groundY": 300,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "appearance": "appr-36",
+    "viewed": "original five-action contact sheet",
+    "timing": "template only, not certified official",
+    "attackContactIndex": 4
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "generated.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "generated.png",
+          "crop": [
+            0,
+            229,
+            229,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            229,
+            229,
+            458,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            458,
+            229,
+            687,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            687,
+            229,
+            916,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            916,
+            229,
+            1145,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            458
+          ],
+          "position": [
+            65,
+            135
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated.png",
+          "crop": [
+            0,
+            458,
+            229,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            229,
+            458,
+            458,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            458,
+            458,
+            687,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            687,
+            458,
+            916,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            916,
+            458,
+            1145,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            1145,
+            458,
+            1374,
+            687
+          ],
+          "position": [
+            65,
+            130
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated.png",
+          "crop": [
+            916,
+            0,
+            1145,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            1145,
+            0,
+            1374,
+            229
+          ],
+          "position": [
+            65,
+            107
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "generated.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            687,
+            687,
+            916,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            916,
+            687,
+            1145,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            1145,
+            687,
+            1374,
+            916
+          ],
+          "position": [
+            65,
+            136
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ],
+          "position": [
+            65,
+            150
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ],
+          "position": [
+            65,
+            150
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ],
+          "position": [
+            65,
+            150
+          ]
+        },
+        {
+          "file": "generated.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ],
+          "position": [
+            65,
+            150
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

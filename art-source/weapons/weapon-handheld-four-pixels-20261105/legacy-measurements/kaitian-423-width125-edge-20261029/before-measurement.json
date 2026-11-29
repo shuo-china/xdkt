@@ -1,0 +1,314 @@
+{
+  "weapon": "开天",
+  "version": "初稿短链完整合规r1s2",
+  "generator": "built-in image_gen",
+  "source": "唯一轮次起点.png",
+  "source_sha256": "308fb116567468bb38a1ad6e43726dd12df8b31705a08cd9ca4b05784ffbacc6",
+  "source_identity": "用户本次同尺度对比图所对应的未改顶底的原始高清图。",
+  "policy": "每轮从同一初稿重启，最多两次有效生成；不合格不续第三次。",
+  "rounds": 1,
+  "generated_images_this_round": 2,
+  "service_rejected_requests_without_image": 1,
+  "targets": {
+    "length": 423,
+    "body_width": 79,
+    "contact_grip_width": 11,
+    "contact_grip_length": 31.25885558583107
+  },
+  "tolerances": {
+    "length": 0,
+    "body_width": 2,
+    "grip_width": 1,
+    "grip_length": 1
+  },
+  "coordinates": "左上角原点，x向右、y向下；归一化为x/画布宽、y/画布高；像素边界坐标。",
+  "image_records": [
+    {
+      "file": "唯一轮次起点.png",
+      "size": [
+        1018,
+        1545
+      ],
+      "grip_before_crop": [
+        509.5,
+        1289.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center": [
+        509.5,
+        1289.5
+      ],
+      "grip_normalized": [
+        0.50049115913556,
+        0.8346278317152104
+      ],
+      "contact_y": [
+        1234,
+        1345
+      ],
+      "localization_uncertainty_source_px": 2,
+      "method": "逐图定位上下金色箍之间实际窄接触段，外描边计入外宽；护手、箍和柄尾不计入握段。"
+    },
+    {
+      "file": "round-01/step-01.png",
+      "size": [
+        968,
+        1625
+      ],
+      "grip_before_crop": [
+        482.5,
+        1346.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center": [
+        482.5,
+        1346.5
+      ],
+      "grip_normalized": [
+        0.4984504132231405,
+        0.8286153846153846
+      ],
+      "contact_y": [
+        1282,
+        1411
+      ],
+      "localization_uncertainty_source_px": 2,
+      "method": "逐图定位上下金色箍之间实际窄接触段，外描边计入外宽；护手、箍和柄尾不计入握段。"
+    },
+    {
+      "file": "round-01/step-02.png",
+      "size": [
+        968,
+        1625
+      ],
+      "grip_before_crop": [
+        483,
+        1334
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center": [
+        483,
+        1334
+      ],
+      "grip_normalized": [
+        0.4989669421487603,
+        0.820923076923077
+      ],
+      "contact_y": [
+        1280,
+        1388
+      ],
+      "localization_uncertainty_source_px": 2,
+      "method": "逐图定位上下金色箍之间实际窄接触段，外描边计入外宽；护手、箍和柄尾不计入握段。"
+    }
+  ],
+  "highres": {
+    "file": "开天-合规高清裁切.png",
+    "source": "round-01/step-02.png",
+    "size": [
+      549,
+      1467
+    ],
+    "crop_box": [
+      208,
+      14,
+      757,
+      1481
+    ],
+    "crop_offset": [
+      208,
+      14
+    ],
+    "grip_before_crop": [
+      483,
+      1334
+    ],
+    "grip_center": [
+      275,
+      1320
+    ],
+    "grip_normalized": [
+      0.5009107468123861,
+      0.8997955010224948
+    ]
+  },
+  "export": {
+    "method": "整图一次尺寸导出；不作局部拉伸、拼接、滤镜、程序绘制或重画。",
+    "scale_x": 0.2696245733788396,
+    "scale_y": 0.2883435582822086,
+    "horizontal_pixel_phase": 0.9,
+    "final_crop_box": [
+      1,
+      0,
+      149,
+      423
+    ],
+    "alpha": "保留生成RGBA；alpha>=16用于有效裁切，alpha>=128用于宽度测量。"
+  },
+  "final": {
+    "file": "开天.png",
+    "size": [
+      148,
+      423
+    ],
+    "length_px": 423,
+    "body_width": {
+      "rows": [
+        80,
+        250
+      ],
+      "min": 78,
+      "median": 79.0,
+      "max": 79,
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "rows": [
+        379,
+        394
+      ],
+      "min": 12,
+      "median": 12,
+      "max": 12,
+      "alpha_threshold": 128
+    },
+    "contact_y": [
+      365.04294478527606,
+      396.18404907975463
+    ],
+    "contact_length_px": 31.141104294478566,
+    "grip_before_crop": [
+      75.0467576791809,
+      380.6134969325153
+    ],
+    "crop_offset": [
+      1,
+      0
+    ],
+    "grip_center": [
+      74.0467576791809,
+      380.6134969325153
+    ],
+    "grip_normalized": [
+      0.5003159302647358,
+      0.8997955010224948
+    ],
+    "grip_localization_uncertainty_px": 0.5766871165644172,
+    "sha256": "8ebf40ab574d16d3147de99c363aceab59297f016b6ce2a2b1b3d933d93fc560"
+  },
+  "errors": {
+    "body_width_px": 0.0,
+    "grip_width_px": 1,
+    "grip_length_px": -0.11775129135250495
+  },
+  "visual_review": "分别检查高清刀面、握段局部与游戏尺度成品：色面平静，银金浮雕分面清晰；左上刀锋、圆柄尾与连续描边通过；没有背景光晕。",
+  "checks": {
+    "length": true,
+    "body": true,
+    "grip_width": true,
+    "grip_length": true,
+    "clean_materials": true,
+    "upper_left_head": true,
+    "small_round_pommel": true,
+    "continuous_contour": true,
+    "no_more_than_two_generated_images_in_round": true,
+    "no_local_pixel_warp_or_paste": true
+  },
+  "inspection_images": [
+    {
+      "file": "同尺度合规检查.png",
+      "size": [
+        660,
+        540
+      ],
+      "weapons": [
+        {
+          "name": "木剑",
+          "grip_center": [
+            90.36875,
+            447.29972752043597
+          ],
+          "grip_normalized": [
+            0.1369223484848485,
+            0.8283328287415481
+          ]
+        },
+        {
+          "name": "旧候选",
+          "grip_center": [
+            305.3757939308398,
+            431.2074805928017
+          ],
+          "grip_normalized": [
+            0.46269059686490877,
+            0.7985323714681513
+          ]
+        },
+        {
+          "name": "本次合规",
+          "grip_center": [
+            524.0467576791809,
+            430.6134969325153
+          ],
+          "grip_normalized": [
+            0.7940102389078499,
+            0.7974324017268802
+          ]
+        }
+      ]
+    }
+  ],
+  "integration": {
+    "weapon_id": "kaitian-423-shortchain-r1s2-20261028",
+    "replaced_id": "kaitian-423-cleanfirst-a2-20261028",
+    "display_name": "开天·净化版",
+    "public_canvas": [
+      896,
+      480
+    ],
+    "public_grip": [
+      176,
+      288
+    ],
+    "rotation": -78,
+    "pixel_scale": [
+      1,
+      1
+    ],
+    "default_id": "judgement-rod-192-width13-nocord-20261028",
+    "packed_entry": {
+      "id": "kaitian-423-shortchain-r1s2-20261028",
+      "name": "开天·净化版",
+      "sprite": "art-source/weapons/catalog/kaitian-423-shortchain-r1s2-20261028.png",
+      "sha256": "5c185e8f9a31a0d5cb424eb858f04d8a690c73a41639e7bd9edca77477db6104",
+      "source": "E:\\game\\Demo\\art-source\\weapons\\kaitian-423-shortchain-r1s2-20261028\\开天.png",
+      "sourceSha256": "8ebf40ab574d16d3147de99c363aceab59297f016b6ce2a2b1b3d933d93fc560",
+      "sourceGrip": [
+        74.0467576791809,
+        380.6134969325153
+      ],
+      "rotation": -78,
+      "scale": [
+        1,
+        1
+      ],
+      "alphaBounds": [
+        134,
+        167,
+        542,
+        352
+      ]
+    },
+    "other_entries_preserved": true,
+    "character_pixels_and_config_unchanged": true
+  }
+}

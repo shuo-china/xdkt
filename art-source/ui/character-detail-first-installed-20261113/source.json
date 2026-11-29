@@ -1,0 +1,58 @@
+{
+  "revision": "character-detail-first-installed-20261113",
+  "selectedImage": "selected/displayed-1.png",
+  "selectedSha256": "252d819477c2946c396e7f916395bc87557dc2944359ec62a28577248a1fbd22",
+  "parent": {
+    "revision": "warrior-formulas-trial-20261104",
+    "source": "art-source/ui/warrior-formulas-trial-20261104/source.json",
+    "tool": "tools/warrior-formulas.py",
+    "appearanceRevision": "character-panel-compact-20261104",
+    "appearanceSource": "art-source/ui/character-panel-compact-20261104/source.json"
+  },
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterPanelFaithful.ts": "8679c14b38c9a289e4cfce6e07376eb759d54661a8a1efb682b3a1e6786b86d3",
+    "assets/scripts/PopupSkin.ts": "524c7920dd9366da8d3d581674d14f16a6871355da347517294919f4bc9458b4",
+    "assets/scripts/PopupManager.ts": "69a01b77cbf2776f320190ac5aa0f5d57e8160b6eb87717789f40c150193b631"
+  },
+  "runtime": {
+    "assets/scripts/CharacterPanelFaithful.ts": "8679c14b38c9a289e4cfce6e07376eb759d54661a8a1efb682b3a1e6786b86d3",
+    "assets/scripts/PopupSkin.ts": "524c7920dd9366da8d3d581674d14f16a6871355da347517294919f4bc9458b4",
+    "assets/scripts/PopupManager.ts": "69a01b77cbf2776f320190ac5aa0f5d57e8160b6eb87717789f40c150193b631",
+    "assets/resources/data/character-detail-first.json": "5d309d4d9194bff1f1563175e54efd12ee3e1ecd4848fc5af9a09d92eebdc890",
+    "assets/resources/data/character-detail-first.json.meta": "57f43cbe06e039a816e08fd3f69b2f82330760a857af5acaeb44e31ce2d0f808",
+    "assets/resources/art/character-detail-first-installed-20261113.meta": "e532bfbe0f639d8185606e40a2ced6746853d1e258a95fd3ef579ce89abfa1f7",
+    "assets/resources/art/character-detail-first-installed-20261113/character-clean.png": "0b013e024873ee95d42f866827357c99160524f9e00c94a73bb27a918b711e47",
+    "assets/resources/art/character-detail-first-installed-20261113/character-clean.png.meta": "ef4429175188ad245432dea06d6034a1346852ebc1abb830fa838614533d12e7"
+  },
+  "protected": {
+    "assets/scripts/CharacterStats.ts": "cd6a43971e94491ce29d210e19a0ca34956d331564af0c48a2bf7b782e28fcfa",
+    "assets/scripts/CharacterAttributes.ts": "098f2982ebc9fa55bb59124a00fdbcb4cfc6b1c454debe94db3d821770324956",
+    "assets/scripts/EquipmentViews.ts": "1c034e0f2f7d921a476c1d366b13b7bc6e4d36660d30f683253f316a498eae06",
+    "assets/scripts/ReferencePopup.ts": "14054808bd8a30284bd781595db76fa18ba5e3b03a496bfe01b23be412df251f",
+    "assets/scripts/BottomNavigation.ts": "f30071a4670f20b172c61e5e47a26eb6170f63144617700d0c1f092482770f48",
+    "assets/scripts/Battle.ts": "48b7cb2d3f713a2a8ab91e58f6d91de3b6c17bca9a14eaa1e0061687337478bc",
+    "assets/scripts/PopupPresentation.ts": "8fbab1db49ef765828c848a3513efb096cad7422e94258237b672607da36fd50",
+    "assets/scripts/ModalTemplate.ts": "3dd3a70117c67ec85719c3f84ad9fcc65582b670ef56734f3c71e51e9f5dc3f3",
+    "assets/scripts/EconomyStore.ts": "17df896b1dee162adf83b6084c3bb026324fdf832ce76e30794358efbd3f5684",
+    "assets/scripts/WarriorProgression.ts": "65c8f00f92b37b0e570edf45756a73e31b062926e26e12f7d57bd0325a080c8d",
+    "assets/scripts/ProjectUIState.ts": "e876b53eb981f1a3884c6bdd6ffe0eb53369fb7823c353ad5ec9686bca5c1df4"
+  },
+  "concurrentPreserved": {
+    "assets/scripts/ModalTemplate.ts": "06e4dfc58195b9d4018445237088778e0e9ab61e100c4ae37acf79fd3c22bf02"
+  },
+  "generation": {
+    "builtInCalls": 1,
+    "cliCalls": 0,
+    "apiCalls": 0,
+    "purpose": "Remove sample hero and all baked text from the exact selected first design; retain frame, courtyard and icons"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/character-detail-first-installed-20261113/character-clean.png",
+      "master": "art-source/ui/character-detail-first-installed-20261113/creation/character-clean-generated.png",
+      "sha256": "0b013e024873ee95d42f866827357c99160524f9e00c94a73bb27a918b711e47",
+      "originalBytes": true
+    }
+  ],
+  "dataPolicy": "All identity/experience/8 values come from existing CharacterStats. Avatar is the existing CharacterPreview bound to current actual hero, outfit, weapon and back accessory. Existing combat, economy, saves, item data and bottom navigation are unchanged."
+}

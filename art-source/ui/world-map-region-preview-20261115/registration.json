@@ -1,0 +1,55 @@
+{
+  "revision": "world-map-region-preview-20261115",
+  "previousSource": {
+    "revision": "world-map-proportional-footer-20261115",
+    "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+    "tool": "tools/world-map-proportional-footer.py",
+    "previousSource": {
+      "revision": "world-map-cloud-header-20261114",
+      "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+      "tool": "tools/world-map-cloud-header.py",
+      "previousSource": {
+        "revision": "world-map-cloud-idle-20261113",
+        "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+        "tool": "tools/world-map-cloud-idle.py",
+        "previousSource": {
+          "revision": "world-map-ordered-fit-20261113",
+          "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+          "tool": "tools/world-map-ordered.py",
+          "previousSource": {
+            "revision": "world-map-portrait-continent-20261113",
+            "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+            "selectedConcept": 1,
+            "previousCatalogRevision": "world-map-single-line-clean-20261105",
+            "tool": "tools/world-map-portrait.py"
+          }
+        }
+      }
+    }
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "a31dd8a4a3bca9239529c9f94d4ea3702bf3603b99b3d97ed33b3430b22b1171",
+    "assets/scripts/WorldMapTravelModal.ts": "836c92063a2707f17c710abad48de4fc0228402d28d3d8a79f8a0d49843409c2"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/scripts/WorldMapTravelModal.ts"
+  ],
+  "ownAdded": [],
+  "ownRemoved": [],
+  "generationCalls": 0,
+  "pngEdits": 0,
+  "userChoice": "Keep approved world-map style and focus on Mengzhong castle",
+  "cropSource": "art/world-map-approved-main-20261114/reference",
+  "nativeCrop": [
+    393,
+    525,
+    441,
+    222
+  ],
+  "previewDesignHeight": 330,
+  "previewAspect": "441/222",
+  "destinationTitleDesignFont": 78,
+  "previousTitleDesignFont": 90,
+  "scope": "Presentation only: region geometry/order, map/footer, modal outer dimensions/close, live wallet, disabled travel and storage preserved."
+}

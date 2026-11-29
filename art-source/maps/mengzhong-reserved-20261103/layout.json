@@ -1,0 +1,272 @@
+{
+  "id": "mengzhong",
+  "name": "盟重省",
+  "revision": "mengzhong-reserved-20261103",
+  "width": 116,
+  "height": 96,
+  "heroSpawn": {
+    "x": 0,
+    "y": -22
+  },
+  "courts": [
+    [
+      -32,
+      25
+    ],
+    [
+      -43,
+      2
+    ],
+    [
+      -32,
+      -22
+    ],
+    [
+      32,
+      25
+    ],
+    [
+      43,
+      2
+    ],
+    [
+      32,
+      -22
+    ]
+  ],
+  "shops": [
+    [
+      -20,
+      2
+    ],
+    [
+      -16,
+      17
+    ],
+    [
+      0,
+      21
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      20,
+      2
+    ]
+  ],
+  "slots": [
+    {
+      "id": "portal-01",
+      "kind": "portal",
+      "name": "传送台 01",
+      "x": -35.4,
+      "y": 21.6,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-02",
+      "kind": "portal",
+      "name": "传送台 02",
+      "x": -28.6,
+      "y": 21.6,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-03",
+      "kind": "portal",
+      "name": "传送台 03",
+      "x": -46.4,
+      "y": -1.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-04",
+      "kind": "portal",
+      "name": "传送台 04",
+      "x": -39.6,
+      "y": -1.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-05",
+      "kind": "portal",
+      "name": "传送台 05",
+      "x": -35.4,
+      "y": -25.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-06",
+      "kind": "portal",
+      "name": "传送台 06",
+      "x": -28.6,
+      "y": -25.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-07",
+      "kind": "portal",
+      "name": "传送台 07",
+      "x": 28.6,
+      "y": 21.6,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-08",
+      "kind": "portal",
+      "name": "传送台 08",
+      "x": 35.4,
+      "y": 21.6,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-09",
+      "kind": "portal",
+      "name": "传送台 09",
+      "x": 39.6,
+      "y": -1.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-10",
+      "kind": "portal",
+      "name": "传送台 10",
+      "x": 46.4,
+      "y": -1.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-11",
+      "kind": "portal",
+      "name": "传送台 11",
+      "x": 28.6,
+      "y": -25.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "portal-12",
+      "kind": "portal",
+      "name": "传送台 12",
+      "x": 35.4,
+      "y": -25.4,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "npc-01",
+      "kind": "npc",
+      "name": "服务位置 01",
+      "x": -20,
+      "y": -2.2,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "npc-02",
+      "kind": "npc",
+      "name": "服务位置 02",
+      "x": -16,
+      "y": 12.8,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "npc-03",
+      "kind": "npc",
+      "name": "服务位置 03",
+      "x": 0,
+      "y": 16.8,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "npc-04",
+      "kind": "npc",
+      "name": "服务位置 04",
+      "x": 16,
+      "y": 12.8,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "npc-05",
+      "kind": "npc",
+      "name": "服务位置 05",
+      "x": 20,
+      "y": -2.2,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "extension-01",
+      "kind": "extension",
+      "name": "扩展空地 01",
+      "x": -23,
+      "y": -29,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "extension-02",
+      "kind": "extension",
+      "name": "扩展空地 02",
+      "x": -13,
+      "y": -32,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "extension-03",
+      "kind": "extension",
+      "name": "扩展空地 03",
+      "x": 13,
+      "y": -32,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    },
+    {
+      "id": "extension-04",
+      "kind": "extension",
+      "name": "扩展空地 04",
+      "x": 23,
+      "y": -29,
+      "enabled": false,
+      "targetMap": null,
+      "serviceId": null
+    }
+  ],
+  "notes": "预留配置，enabled=false 的位置仅显示尚未开放；目标地图与服务处理器尚未绑定。位置以世界单位计，修改后运行 assemble 并构建。"
+}

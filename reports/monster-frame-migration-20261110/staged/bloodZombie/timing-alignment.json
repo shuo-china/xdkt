@@ -1,0 +1,18 @@
+{
+  "id": "bloodZombie",
+  "contactFrameIndex": 4,
+  "hitSeconds": 0.4,
+  "existingAttackTimeScale": 1.3333333333333333,
+  "sourceContactTime": 0.5333333333333333,
+  "attackDuration": 1.3333333730697632,
+  "otherDurations": {
+    "idle": 1.6666666269302368,
+    "move": 1,
+    "attack": 1.3333333730697632,
+    "die": 1.6666666269302368,
+    "hurt": 0.4000000059604645
+  },
+  "skeletonSha256": "14149f1b5b7b4f9ea55dfc04ee513f9c7a629748276944c39822c46af4749ad8",
+  "method": "Reviewed contact frame maps to unchanged combat event; other clip durations preserved; no gameplay changes",
+  "moveCadenceRevision": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\bloodZombie.json"
+}

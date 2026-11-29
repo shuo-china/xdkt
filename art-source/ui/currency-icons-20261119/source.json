@@ -1,0 +1,81 @@
+{
+  "version": "currency-icons-20261119",
+  "generation": "built-in image_gen",
+  "referenceStyleOnly": [
+    {
+      "path": "Top-Heroes-Original/resources/textures/ActivitySlackingMain.prefab(b18837c6436bdb8271200b67f7383fb8_d9beda351d75/icon_10001_8728281231162712705.png",
+      "sha256": "472c110529fafdab777fd1772f2b234a65e8c1127fcb6d345ad8d8e99904a111"
+    }
+  ],
+  "raw": {
+    "gold": {
+      "original": "gold-original.png",
+      "sha256": "3f504f5e6fda8ff3f73a24d8fe691d63fc0c74e4fe95e43b63e7fc7782769e7a",
+      "size": [
+        1254,
+        1254
+      ],
+      "prompt": "gold-prompt.txt",
+      "cropLTRB": [
+        142,
+        145,
+        1091,
+        1117
+      ]
+    },
+    "diamond": {
+      "original": "diamond-original.png",
+      "sha256": "b7507d00333a650d62f03672374cbfb163a6349685e6717bd9e8816132ff537f",
+      "size": [
+        1254,
+        1254
+      ],
+      "prompt": "diamond-prompt.txt",
+      "cropLTRB": [
+        56,
+        167,
+        1194,
+        1112
+      ]
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/currency-icons-20261119/gold.png",
+      "master": "art-source/ui/currency-icons-20261119/gold.png",
+      "sha256": "aae4828f08e1c5f80222375b00e2d18910b218d88cc146428954ec01ad34f938",
+      "size": [
+        128,
+        128
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/currency-icons-20261119/diamond.png",
+      "master": "art-source/ui/currency-icons-20261119/diamond.png",
+      "sha256": "bc3e60b627c9a132c13f0fdddcd3119fc677b1c5bd64a5a2bdb4716a6eb395e5",
+      "size": [
+        128,
+        128
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/currency-icons-20261119/hud-counter.png",
+      "master": "art-source/ui/currency-icons-20261119/hud-counter.png",
+      "sha256": "a774076d3d420df9c9816b5f2df6348da80f506a388c6d1e6ad64b669e968937",
+      "size": [
+        438,
+        124
+      ]
+    }
+  ],
+  "hudCounterSource": {
+    "path": "assets/resources/art/top-hud.png",
+    "sha256": "4a074add44b37cf7da8f773026872c90fbc2748958956256fcdcabf8ed7d84e1",
+    "rightHalf": [
+      1282,
+      139,
+      219,
+      124
+    ]
+  }
+}

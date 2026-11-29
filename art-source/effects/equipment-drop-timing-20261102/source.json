@@ -1,0 +1,27 @@
+{
+  "version": "equipment-drop-timing-20261102",
+  "beforeSeconds": {
+    "land": 0.3,
+    "wait": 0.5,
+    "collect": 0.3,
+    "total": 1.1
+  },
+  "afterSeconds": {
+    "land": 0.5,
+    "wait": 1.2,
+    "collect": 0.5,
+    "total": 2.2
+  },
+  "noGrowOnSpawn": true,
+  "preserved": "Artwork, dimensions, trajectory shape, nameplate skin/position, particle speed, existing shrink during absorption, combat and reward scope unchanged",
+  "runtime": "assets/scripts/EquipmentDropModel.ts LOOT_TIMING; EquipmentDropEffects consumes the same timing for particles/flash/nameplate reservations",
+  "scope": {
+    "changed": [
+      "assets/scripts/EquipmentDropEffects.ts",
+      "assets/scripts/EquipmentDropModel.ts"
+    ],
+    "added": [],
+    "removed": [],
+    "unchanged": 726
+  }
+}

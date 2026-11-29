@@ -1,0 +1,25 @@
+战神手镯：已确认的规整圆环／原视角／手绘装备画风接入
+版本：war-god-bracelet-handpaint-20261112
+
+用户确认形状后，要求参考金色手甲画风，并明确“替换到游戏中”。本次采用本聊天最终批准的内置 image_gen 原始输出 exec-760b7466-0f9a-4ff4-ae83-39ecbb2c8a1b.png。安装阶段没有新生图或单独计费 API 调用。
+
+实际装备：战神手镯，稳定 ID bracelet-war-god-bracelet-8x-20261030。
+运行：assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png。
+沿现有背包标准移除 alpha<=3 的微弱杂点、按 alpha 紧裁、预乘透明等比缩至最长边420，居中包装为512×512 RGBA。未旋转或重绘，保留用户确认的浅斜轴线视角、规整圆环、绿色筒身与红金装饰。
+最终 alphaBounds=[46,86,466,425]，SHA256=306bc1bbefb4f71c7b225992db6bd9f2d6f044bdbe059e3563ae088861f7ea63。
+
+权威源：art-source/ui/war-god-bracelet-handpaint-20261112/registration.json。
+批准原图、视角原图、批准形状图、手绘风格参考和旧版运行资源均已留档。本次在 inventory-redesign-20261110/registration.json 只更新这一项收据；inventory-icons-active.json 追加 braceletOverrideSource，保留既有武器等指针和其余62项收据。后续不得用旧版斜长多装饰战神手镯覆盖本版。
+
+范围：4937个 assets 文件中仅1张运行 PNG 改变，其余4936项与安装前 SHA256 一致；装备目录逐字节一致；meta/UUID、装备 ID、属性、显示倍率、掉落倍率、运行TS、其他美术不变。旧原图与旧收据保留。Creator 自动改写7份无关衣服PNG.meta后，已根据安装前SHA匹配的备份逐字节还原；生成内容和还原记录在 reports/war-god-bracelet-handpaint-20261112/qa-history。
+
+检查通过：npm run typecheck；npm run build（Creator成功+finish-build）；63装备的源/运行/编译贴图一致；本次资产范围与原装备目录一致；Chrome1280×900、390×844、320×568三组实际鼠标／CDP触屏点击装备分类、战神详情、穿戴左手、掉落预览、关闭及重载。三组均核对浏览器实际加载PNG的SHA256、共用SpriteFrame、512帧尺寸、原倍率和0错误/警告；Cocos动态纹理图集可为2048，帧本身仍512，检查按帧尺寸判断。
+浏览器为隔离临时上下文；未刷新或写入用户正式页面/存档。未测实体手机/原生触摸/完整经济流程，因无运行逻辑改动未重复未改TS单元测试。
+
+全局 npm run verify:resources 仍失败：现有 assets/resources/data/monster-pixels.json 与 frame-runtime-masters/179e08a58f43d0853a6bc10ae5687450bf6644650b5854fd419435273b67e532/monster-pixels.json 的登记不一致。安装前后该运行文件SHA均为9e4e6d48714314731772149da9a9e44e5f68bb03d5d82cfd4eea32bb855e650c，证明此为既有问题；本次未修改怪物或放宽校验。不得把本次结果称为全局资源检查通过。
+
+复核：python -X utf8 tools/war-god-bracelet-approved.py compiled
+通用图标复核：python -X utf8 tools/inventory-redesign.py compiled
+浏览器复核：node reports/war-god-bracelet-handpaint-20261112/browser-check.cjs
+报告与三尺寸实际截图：reports/war-god-bracelet-handpaint-20261112。
+入口：http://127.0.0.1:9400/，装备→手镯→战神手镯。

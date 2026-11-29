@@ -1,0 +1,70 @@
+{
+  "id": "magicDragonLord",
+  "beforeKeys": [
+    {
+      "time": 0.0,
+      "name": "move_00"
+    },
+    {
+      "time": 0.133333,
+      "name": "move_01"
+    },
+    {
+      "time": 0.266667,
+      "name": "move_02"
+    },
+    {
+      "time": 0.4,
+      "name": "move_03"
+    },
+    {
+      "time": 0.533333,
+      "name": "move_04"
+    },
+    {
+      "time": 0.666667,
+      "name": "move_05"
+    },
+    {
+      "time": 0.8,
+      "name": "move_00"
+    }
+  ],
+  "afterKeys": [
+    {
+      "time": 0.0,
+      "name": "move_00"
+    },
+    {
+      "time": 0.166667,
+      "name": "move_01"
+    },
+    {
+      "time": 0.333333,
+      "name": "move_02"
+    },
+    {
+      "time": 0.5,
+      "name": "move_03"
+    },
+    {
+      "time": 0.666667,
+      "name": "move_04"
+    },
+    {
+      "time": 0.833333,
+      "name": "move_05"
+    },
+    {
+      "time": 1.0,
+      "name": "move_00"
+    }
+  ],
+  "beforeSeconds": 0.8,
+  "afterSeconds": 1,
+  "frameCount": 6,
+  "nonMoveDataUnchanged": true,
+  "frameNamesAndOrderUnchanged": true,
+  "physicalSpeedAndCombatCodeUnchanged": true,
+  "limitations": "Equal cycle timing is not gait-quality approval; real support/left-right phase and seam review remain required"
+}

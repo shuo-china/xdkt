@@ -1,0 +1,36 @@
+{
+  "route": "builtin-imagegen",
+  "jobs": [
+    {
+      "key": "smith-master",
+      "prompt": "Use case: stylized-concept. Original hand-painted 2D fantasy mobile town artwork, warm red-roof cottage-compatible colors, chunky clean readable shapes, soft upper-left light, full color HD illustration, no pixel grid. Orthographic isometric ground axes (+1,+0.61147) and (-1,+0.61147), all posts vertical. True transparent alpha, clear margins, no cropping, lettering, logos, UI, magic effects or separate scenery. ONE stationary service character and their attached work prop in a single sprite. Canonical facing DOWN-RIGHT U+ at 45 degrees on the ground, head, torso and feet all oriented coherently. Three-head-tall adult chibi, large expressive readable face, broad simple material shapes, never a rough pixel-sprite. Feet planted; no cast shadow outside the subject. Leave 16 percent empty top margin for a small working gesture; keep generous side margin. Subject: an ORIGINAL friendly male forge artisan wearing a red folded bandana, cream rolled-sleeve shirt, brown leather apron, dark trousers and sturdy boots, short brown beard and thick eyebrows. He stands slightly behind and to the left of a solid dark steel anvil mounted on a round oak block with metal bands, exactly as a working smith. His near right hand holds a short wooden-handled blacksmith hammer low over the anvil in a relaxed ready pose, far hand holds metal tongs on a tiny steel piece. Keep the anvil small enough for the whole compact human/work cluster to read vertically. Base rest pose, both eyes open. The screenshot is work-role/composition reference ONLY; rebuild the face and all tools as polished HD art in the approved house style. No background floor, forge building or bubble.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\user-working-npcs.png",
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\approved-forge-style.png"
+      ]
+    },
+    {
+      "key": "weapons-master",
+      "prompt": "Use case: stylized-concept. Original hand-painted 2D fantasy mobile town artwork, warm red-roof cottage-compatible colors, chunky clean readable shapes, soft upper-left light, full color HD illustration, no pixel grid. Orthographic isometric ground axes (+1,+0.61147) and (-1,+0.61147), all posts vertical. True transparent alpha, clear margins, no cropping, lettering, logos, UI, magic effects or separate scenery. ONE stationary service character and their attached work prop in a single sprite. Canonical facing DOWN-RIGHT U+ at 45 degrees on the ground, head, torso and feet all oriented coherently. Three-head-tall adult chibi, large expressive readable face, broad simple material shapes, never a rough pixel-sprite. Feet planted; no cast shadow outside the subject. Leave 16 percent empty top margin for a small working gesture; keep generous side margin. Subject: an ORIGINAL friendly male weapon merchant/artisan in an olive green soft cap, short brown hair and neat moustache, cream rolled sleeves, russet waistcoat and dark boots. He sits or stands naturally behind a compact waist-high oak workbench with a tiny silver short-sword blade, leather roll and sharpening tool. He is inspecting the blade with his near right hand held low, left hand steady on the table. No weapons rack, no extra tools outside the compact single character-and-bench cluster. Base rest pose, eyes open. Rebuild the old screenshot figure in polished HD house-compatible art, not a blown-up pixel sprite. Face and feet down-right U+, bench edges exactly parallel to the two ground axes.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\user-working-npcs.png",
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\approved-forge-style.png"
+      ]
+    },
+    {
+      "key": "greatwall-module",
+      "prompt": "Use case: stylized-concept. Original hand-painted 2D fantasy mobile town artwork, warm red-roof cottage-compatible colors, chunky clean readable shapes, soft upper-left light, full color HD illustration, no pixel grid. Orthographic isometric ground axes (+1,+0.61147) and (-1,+0.61147), all posts vertical. True transparent alpha, clear margins, no cropping, lettering, logos, UI, magic effects or separate scenery. One SHORT MODULAR STRAIGHT SECTION of the Chinese Great Wall. Follow the supplied geometry guide for the parallel camera and exact down-right slope. Grey-tan stone bricks, thick masonry, a narrow flat walkable stone top, Chinese-style solid parapet with square crenellations and arrow slits, 5 or 6 evenly spaced battlements. No blue roof, conical tower, European castle turret, flag, banner, roof, people, foliage, rocks, symbols or extra floor. This is a low wall run, not a building or a tower. Both ends must be clean and joinable to another identical run; no protruding pillars or oversized end cap. Minimal integral footing, no surrounding dirt island. Crenellated top line and the bottom contact line run parallel to (+1,+0.61147). Material shading should be compatible with the approved warm stone/timber town houses. Complete wall with transparent clear padding.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\wall-camera-guide.png",
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\approved-forge-style.png"
+      ]
+    },
+    {
+      "key": "greatwall-tower",
+      "prompt": "Use case: stylized-concept. Original hand-painted 2D fantasy mobile town artwork, warm red-roof cottage-compatible colors, chunky clean readable shapes, soft upper-left light, full color HD illustration, no pixel grid. Orthographic isometric ground axes (+1,+0.61147) and (-1,+0.61147), all posts vertical. True transparent alpha, clear margins, no cropping, lettering, logos, UI, magic effects or separate scenery. One compact square BEACON WATCHTOWER inspired by the Chinese Great Wall, roofless crenellated terrace and solid grey-tan brick masonry. Two equally visible vertical wall faces; both base edges exactly parallel to the two isometric grid axes. Small arched observation opening/arrow slit on each face, broad chunky stone corner blocks, subtle weathering. Low military stone beacon tower, not an inhabited house. No blue pointed roof, no pagoda roof, no European conical castle turret, no flag, no text, no adjoining wall runs or ground patch. Modestly tall silhouette, about 1.5 times as tall as wide, so it works as the four corners of an existing enclosure. Flat crenellated top, warm upper-left daylight, true transparent cutout.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\approved-forge-style.png"
+      ]
+    }
+  ]
+}

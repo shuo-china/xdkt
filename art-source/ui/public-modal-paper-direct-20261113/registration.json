@@ -1,0 +1,27 @@
+{
+  "revision": "public-modal-paper-direct-20261113",
+  "color": "#f7dfce",
+  "method": "Direct existing panel.png paper pixels; original frame retained. Removed native Graphics and HTML pseudo-element overlays.",
+  "runtime": {
+    "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png": "1e84643712bc44fdefd47e00ab36f028ddc6559a534cc0db79738c2a7f8a549c",
+    "assets/scripts/ModalTemplate.ts": "3dd3a70117c67ec85719c3f84ad9fcc65582b670ef56734f3c71e51e9f5dc3f3",
+    "assets/scripts/MapSelection.ts": "600e89c31165e558519e31304a78b2fd13ba16a91c72c4ab347f57938d12fd41"
+  },
+  "ownAdded": [],
+  "ownDeleted": [],
+  "generation": {
+    "builtInCalls": 1,
+    "cliCalls": 0,
+    "apiCalls": 0,
+    "editedMaster": "creation/generated-edit.png",
+    "finishing": "Connected original-paper mask, exact user RGB quantization; frame pixels copied unchanged."
+  },
+  "master": "art-source/ui/public-modal-paper-direct-20261113/master/panel.png",
+  "masterSha256": "1e84643712bc44fdefd47e00ab36f028ddc6559a534cc0db79738c2a7f8a549c",
+  "previous": {
+    "revision": "scene-modal-template-topheroes-20261113",
+    "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "tool": "tools/scene-modal-template.py",
+    "paperColorSource": "art-source/ui/public-modal-paper-peach-20261113/registration.json"
+  }
+}

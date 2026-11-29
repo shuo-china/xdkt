@@ -1,0 +1,38 @@
+{
+  "revision": "global-message-toast-chestnut-20261125",
+  "generator": "ImageGen for the selected concept, then registered pixel extraction",
+  "prompt": "Use case: precise-object-edit. Create one production-quality game UI design concept, “栗棕织边”. Image 1 is the locked visual composition and edit target: two different ACTUAL views from the same Chinese mobile RPG, stacked, showing the same global transient toast system in two states. Both are 390 CSS px mobile-width; output same 780:600 board ratio as image 1, all pixels outside the two toast areas faithful. Image 2 is the real Top Heroes SimpleNoticePanel sprite, a style reference for original art. Edit just the existing top notification in each view in place, no other redesign or added text/headlines. Do not depict the reference as an extra swatch.\nMake a restrained matte chestnut / roasted cocoa horizontal woven band that runs straight and flush to BOTH screen edges. Very shallow; approx 34 CSS px tall, centered at the original text baseline in each crop, beneath the resource HUD above and above the large cloud title in the lower crop. Dark satin undershadow + a very fine tan top welt, a row of miniature, very low contrast inward triangular brocade cuts near top and bottom, smooth dark quiet center. Restrained low-poly hand-painted mobile fantasy, broad controlled light and shade. No separate icon, rolled ends, wood planks, separate medallions, sparks, bevel crest, stitching across the text, button, watermark or poster decorations. The top line reads exactly \"强化成功　木剑 +1\" as a single centered line in soft warm-white heavy upright Simplified Chinese with a restrained dark edge, +1 in honey gold. Bottom says exactly \"金币不足\" centered in ivory. 17–18 CSS px text, immediately readable among the detailed softened game art. The top and bottom notifications are precisely the same design, same height; only the message changes. Keep the game scenery, rest of HUD, title, colors, original narrow separator, and positions from image 1 fixed. A focused actual small in-game UI presentation, edge to edge, no phone bezel, no other illustration or UI.",
+  "conceptRuntimeReferences": [
+    "E:/game/outputs/global-message-toast-concepts-20261125/research/current-game-two-toasts.png",
+    "E:/game/outputs/global-message-toast-concepts-20261125/research/top-heroes-simple-notice-original.png"
+  ],
+  "original": "approved-01-chestnut.png",
+  "originalSha256": "bc2c617b9c6fb93d01f937dd78f810826996a878478755e0e471c86712c2d644",
+  "cleanMaster": "clean-band-1430.png",
+  "extraction": "extraction.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/global-message-toast-chestnut-20261125/band.png",
+      "master": "art-source/ui/global-message-toast-chestnut-20261125/band.png",
+      "sha256": "4ae8b89d4d4d27cdd7b91f06c7894ada568814cd46d32ae692ee67a86c86a4eb",
+      "spriteFrame": "7d0698d7-3f30-41e0-816d-6add8db7d822@f9941"
+    },
+    {
+      "runtime": "assets/resources/art/global-message-toast-chestnut-20261125/hammer.png",
+      "master": "art-source/ui/global-message-toast-chestnut-20261125/hammer.png",
+      "sha256": "6793e539951ab38eaae8726b603be0d57425cbe9d72138df8af21068ead4a347",
+      "spriteFrame": "bca8bb5c-c0f3-4598-b212-49bb51f7f806@f9941"
+    },
+    {
+      "runtime": "assets/resources/art/global-message-toast-chestnut-20261125/warning.png",
+      "master": "art-source/ui/global-message-toast-chestnut-20261125/warning.png",
+      "sha256": "a9201b4fd802f141322aaab23a6ca994db3e53d25ef79eb7c6845ab510014b07",
+      "spriteFrame": "1f1000ed-6a7e-4352-ab0d-464c9f5ecb1e@f9941"
+    }
+  ],
+  "bandSliceInsets": {
+    "top": 29,
+    "bottom": 30
+  },
+  "iconExtraction": "extract-icons.py"
+}

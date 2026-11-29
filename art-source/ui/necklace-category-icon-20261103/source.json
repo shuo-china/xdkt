@@ -1,0 +1,38 @@
+{
+  "version": "necklace-category-icon-20261103",
+  "request": "项链标识不要拿幽灵项链，参考手镯、戒指、衣服图标",
+  "generator": "built-in imagegen",
+  "generationCount": 1,
+  "original": "D:\\Codex\\Home\\generated_images\\01a1a200-ad0e-7040-958a-f6fd18156c1b\\exec-a1d79acf-0a00-46a3-9dae-2d26f0fe323f.png",
+  "prompt": "art-source/ui/necklace-category-icon-20261103/prompt.txt",
+  "references": [
+    {
+      "path": "art-source/ui/necklace-category-icon-20261103/reference-outfit.png",
+      "role": "Style reference; exact crop from existing popup-skin atlas"
+    },
+    {
+      "path": "art-source/ui/necklace-category-icon-20261103/reference-bracelet.png",
+      "role": "Style reference; exact crop from existing popup-skin atlas"
+    },
+    {
+      "path": "art-source/ui/necklace-category-icon-20261103/reference-ring.png",
+      "role": "Style reference; exact crop from existing popup-skin atlas"
+    }
+  ],
+  "receipts": [
+    {
+      "master": "art-source/ui/necklace-category-icon-20261103/necklace-category-icon.png",
+      "runtime": "assets/resources/art/necklace-category-icon.png",
+      "sha256": "15344d409a75db1afff36f73390f28ad0550235b4c65de21587d6d48561e9bf0",
+      "size": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "uses": [
+    "necklace empty worn slot",
+    "necklace category tab"
+  ],
+  "policy": "Independent generic necklace symbol. Runtime item icons, catalogue tiers, attacks, geometry and original atlas unchanged. Empty slot uses same full-color treatment as other equipment placeholders."
+}

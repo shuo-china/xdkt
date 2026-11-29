@@ -1,0 +1,20 @@
+蓝色翡翠项链接入Project
+版本：blue-jade-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=blue-jade-necklace-installed-20261103
+操作：装备 → 项链 → 蓝色翡翠项链。支持详情、穿戴、卸下、刷新恢复、调试选择和五类掉落。
+
+直接采用本聊天确认透明紧裁PNG，256×216；图鉴蓝翡翠项链items_246主体32×27，固定8倍。接入0次生图，不重新编码PNG。
+SHA256：e622032f3d24beeb8acf3cfe654a6c709fb575dcaca96a3f02d516a6213973cd
+ID：necklace-blue-jade-necklace-8x-20261103
+攻击2–2取自已归档classic-accessories蓝翡翠项链等级23行。等级/耐久/重量仅归档，品质未指定，普通框无光柱。rank只表示显示顺序。
+沿用公共400基准、0°、背包y=-2、非武器掉落.38、现有0.5/1.2/0.5秒共2.2秒。
+
+本任务运行范围：backpack-catalog.json追加一条，新增本项链PNG/meta两份；原60条记录保持，未修改运行TS、未向Demo写入。同期传统/魔鬼项链登记保留，当前63件/11项链。
+权威登记：art-source/accessories/necklaces-active.json的sources追加并存，非覆盖旧登记。
+来源档案：art-source/accessories/blue-jade-necklace-installed-20261103/，包含确认PNG、原生成图、完整Prompt、items_246、两参考、数值快照、registration.json。
+工具：python -X utf8 tools/blue-jade-necklace.py install/verify/compiled/scope。prepare仅首次，禁止重建已有before基线。install重复运行哈希一致。
+
+验证：Creator预期36及finish-build、typecheck、完整npm、840资源、当前11项链编译字节一致通过；主9400实点详情/穿戴/刷新及HTTP PNG哈希通过。
+Chrome/Edge各1280×900、390×844、320×568共6组，桌面鼠标点击和小屏浏览器模拟触屏、详情/穿戴卸下/攻击/刷新/调试/掉落通过，页面错误0。固定编译副本共61件、9项链，366装备生命周期与12次同ID真实击杀重生通过；未测物理手机。首次测试误拿同期63条源目录比较61条编译副本导致数量断言失败，随后提取编译JsonAsset对应目录并完整重跑6组通过，未忽略异常。
+Demo四目录26341文件哈希保持。详细证据：reports/blue-jade-necklace-installed-20261103/summary.json、scope.json、browser-validation.json、main-smoke.json及截图。

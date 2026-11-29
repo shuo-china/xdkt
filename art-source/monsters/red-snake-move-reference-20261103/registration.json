@@ -1,0 +1,39 @@
+{
+  "version": "red-snake-move-reference-20261103",
+  "id": "redSnake",
+  "catalogId": "appr-36",
+  "M": "Lets-Go-Legends 1007",
+  "body": [
+    390,
+    188
+  ],
+  "target": [
+    386,
+    193
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.json",
+      "master": "art-source/monsters/red-snake-move-reference-20261103/RedSnakePixels.json",
+      "sha256": "32da8a1a67f3284769cf62a49a4714f59f234217879b3d489df510e5b35ce624"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.atlas",
+      "master": "art-source/monsters/red-snake-move-reference-20261103/RedSnakePixels.atlas",
+      "sha256": "61654551af64ada08195482fcfceed8d3e071bf81065cd89e4bf6ada660df45b"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-approved-20261103/RedSnake.png",
+      "master": "art-source/monsters/red-snake-move-reference-20261103/RedSnake.png",
+      "sha256": "2c980f419eaadbe2431bc7083866f08a14ce600cf60439c5e2d2f175e6dbc4f3"
+    }
+  ],
+  "animationMethod": "Original four-part rig and all non-walk clips retained. Only walk replaced with measured legacy-relative displacement, an anchored lower body, smooth forebody extension and following tail.",
+  "combat": "Existing redSnake unit610036/projectile61003601 HP150 attack8 speed1.55 400ms contact 800ms attack unchanged. Existing mixed roster and counts retained.",
+  "sourceOutput": "E:/game/outputs/red-snake-20261103",
+  "newImageGenerationsDuringIntegration": 0,
+  "legacyAssets": "Original spine/red-snake assets retained byte-for-byte; active catalog selects new sibling directory.",
+  "walkDuration": 1,
+  "previousVersion": "red-snake-installed-20261103",
+  "movementSource": "Project retained legacy spine/red-snake/RedSnakePixels walk1.0s"
+}

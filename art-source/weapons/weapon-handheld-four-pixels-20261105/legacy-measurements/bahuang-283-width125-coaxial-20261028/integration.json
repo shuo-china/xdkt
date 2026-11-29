@@ -1,0 +1,102 @@
+{
+  "weaponId": "bahuang-283-width125-coaxial-20261028",
+  "name": "八荒·1.25",
+  "userRequest": "替换到游戏中；采用用户已看到尺寸偏差并确认接入的共轴候选。",
+  "sourceOutput": "E:\\game\\outputs\\八荒-木剑192-主体1.25-20261028",
+  "source": "E:\\game\\Demo\\art-source\\weapons\\bahuang-283-width125-coaxial-20261028\\八荒.png",
+  "sourceSize": [
+    63,
+    283
+  ],
+  "sourceSha256": "1344f42b79fa69ecdcf87ebb9b2a6d955b071c91c1860fdc6f2fb2f9917293ef",
+  "sourceGrip": [
+    41.43690851735016,
+    243.60118632240057
+  ],
+  "sourceGripNormalized": [
+    0.6577287066246057,
+    0.860781577110956
+  ],
+  "rotationCCW": -78,
+  "scale": [
+    1,
+    1
+  ],
+  "sharedCanvas": [
+    896,
+    480
+  ],
+  "sharedGrip": [
+    176,
+    288
+  ],
+  "retainedIds": [
+    "wood-sword-192-width2-20261028",
+    "bronze-sword-192-width16-smooth-20261028",
+    "dragon-slayer-378-width11-first-20261028",
+    "judgement-rod-192-width13-nocord-20261028",
+    "lianyu-326-width14-candidate-20261028",
+    "fate-blade-360-width13-20261028",
+    "iron-sword-238-width14-20261028",
+    "shura-262-width15-candidate-20261028",
+    "bronze-axe-210-width2-fullhead-20261028",
+    "blood-warblade-506-width11-v2-20261028",
+    "jingzhongyue-308-stateitem-ratio-v5-20261028",
+    "king-blade-381-width12-v2-20261028",
+    "tianlong-sword-411-first-20261028",
+    "radiance-warblade-430-width11-20261028",
+    "crimson-magic-sword-405-width15-20261028",
+    "shenlong-warblade-741-width11-20261028",
+    "lingfeng-332-width14-20261028",
+    "frost-sword-305-width128-20261028",
+    "haoyue-divine-sword-485-first-20261028",
+    "premium-legendary-sword-515-cleanfirst-a1-20261028",
+    "kaitian-423-cleanfirst-a2-20261028",
+    "shenshe-warblade-738-first-20261028"
+  ],
+  "preservedDefaultId": "judgement-rod-192-width13-nocord-20261028",
+  "protectedFileCount": 1072,
+  "gameURL": "http://127.0.0.1:9317/?weapon=bahuang-283-width125-coaxial-20261028",
+  "actualBodyWidth": 24,
+  "actualGripWidth": 13,
+  "actualGripLength": 28.24075366364272,
+  "targetDeviation": "按用户确认的候选本身接入；不通过打包或运行时缩放补偿原图尺寸偏差。",
+  "reportFolder": "E:\\game\\Demo\\reports\\bahuang-283-width125-coaxial-20261028",
+  "validation": {
+    "build": "passed",
+    "typescript": "passed",
+    "assetVerification": "passed",
+    "switching": "passed",
+    "poseAndGrip": "passed",
+    "weaponCountAtTest": 25,
+    "poseOutfitFacingCombinations": 600,
+    "renderPoseCount": 8,
+    "protectedFileCount": 1072,
+    "protectedCharacterConfigurationAndScriptsUnchanged": true,
+    "protectedFileChangesDuringConcurrentWork": [
+      "assets/resources/spine/outfits/thunder-armor/human.png",
+      "assets/resources/spine/outfits/tianmo-armor/human.png",
+      "assets/resources/spine/outfits/war-god/human.png"
+    ],
+    "concurrentChangesManifestVerification": "passed",
+    "priorWeaponEntriesUnchangedAtRegistration": true,
+    "concurrentCatalogEntryChangesSinceRegistration": [
+      "shura-262-width15-candidate-20261028"
+    ],
+    "liveCatalogCountAtFinalization": 26,
+    "defaultPreserved": true,
+    "visualReview": "已检查右向待机、左向跑动与左右挥击；握点贴合、轮廓完整，mouth-v3配置与原始分件保持。",
+    "switchReport": "E:\\game\\Demo\\reports\\bahuang-283-width125-coaxial-20261028\\switch\\switch-tests.json",
+    "posesReport": "E:\\game\\Demo\\reports\\bahuang-283-width125-coaxial-20261028\\poses\\poses.json",
+    "buildNote": "重建过程中曾遇到同期新增条目尚未发布和内置材质启动错误；随后成功构建并通过完整切换验证。未改动引擎源代码或构建脚本。",
+    "concurrencyNote": "完成接入后仍有同期任务更新服装图集、修罗清稿与新增武器，保留这些实时更新；未回滚或重新加入旧修罗条目。"
+  },
+  "packedSprite": "art-source/weapons/catalog/bahuang-283-width125-coaxial-20261028.png",
+  "packedSha256": "88a24d93043d689bd3ea23c08ab32bd01e3d94e1d5eb229fd5118dc74053aa02",
+  "packedAlphaBounds": [
+    137,
+    197,
+    407,
+    305
+  ]
+}

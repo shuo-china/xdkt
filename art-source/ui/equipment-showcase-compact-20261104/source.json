@@ -1,0 +1,29 @@
+{
+  "revision": "equipment-showcase-compact-20261104",
+  "request": "Shrink the upper equipment/character showcase so more of the backpack is visible.",
+  "runtimeSourceSha256": {
+    "assets/scripts/PopupManager.ts": "21ff919431cb2ad7a46b331fe0f8bf549eb816733c890f5ec884176eb61377b3"
+  },
+  "previousRuntimeSourceSha256": {
+    "assets/scripts/PopupManager.ts": "99bd99e1c01f549f5a2e0bd7a08e1e475faeeecd4394cfdd5787af51543820c7"
+  },
+  "referenceSha256": "21cd4faf342a42ccfaf9c6dcbdb752bbbcffdbf207332b846fff9baab2e9e7c8",
+  "layout": {
+    "showcaseScale": 0.75,
+    "showcaseHeight": 399,
+    "previousShowcaseHeight": 532,
+    "wornCellSize": 93,
+    "previousWornCellSize": 124,
+    "inventoryTop": 499,
+    "previousInventoryTop": 632,
+    "inventoryHeightGain": 133,
+    "inventoryCellSize": 112,
+    "inventoryRowPitch": 126,
+    "panelWidth": 704,
+    "navbarVisualHeight": 96
+  },
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  }
+}

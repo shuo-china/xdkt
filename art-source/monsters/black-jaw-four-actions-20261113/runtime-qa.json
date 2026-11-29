@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "results": {
+    "idle": {
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ],
+      "frames": [
+        "idle_00",
+        "idle_01",
+        "idle_02",
+        "idle_03",
+        "idle_04",
+        "idle_05",
+        "idle_06",
+        "idle_07",
+        "idle_08",
+        "idle_09",
+        "idle_10",
+        "idle_11"
+      ],
+      "last": "idle_02",
+      "loop": true,
+      "duration": 4.4583330154418945
+    },
+    "move": {
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ],
+      "frames": [
+        "move_00",
+        "move_01",
+        "move_02",
+        "move_03",
+        "move_04",
+        "move_05",
+        "move_06",
+        "move_07",
+        "move_08",
+        "move_09",
+        "move_10",
+        "move_11"
+      ],
+      "last": "move_03",
+      "loop": true,
+      "duration": 1.2000000476837158
+    },
+    "attack": {
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ],
+      "frames": [
+        "attack_00",
+        "attack_01",
+        "attack_02",
+        "attack_03",
+        "attack_04",
+        "attack_05",
+        "attack_06",
+        "attack_07",
+        "attack_08",
+        "attack_09",
+        "attack_10",
+        "attack_11"
+      ],
+      "last": "attack_11",
+      "loop": false,
+      "duration": 0.800000011920929
+    },
+    "die": {
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ],
+      "frames": [
+        "die_00",
+        "die_01",
+        "die_02",
+        "die_03",
+        "die_04",
+        "die_05",
+        "die_06",
+        "die_07"
+      ],
+      "last": "die_07",
+      "loop": false,
+      "duration": 0.9599999785423279
+    }
+  },
+  "transitions": [
+    "idle_00",
+    "move_00",
+    "attack_00",
+    "idle_00",
+    "die_00",
+    "idle_00"
+  ],
+  "orientation": {
+    "right": 0.2363076923076923,
+    "left": -0.2363076923076923,
+    "density": 0.2363076923076923,
+    "metrics": {
+      "height": 220,
+      "width": 364,
+      "shadowX": 0,
+      "shadowWidth": 170,
+      "previewBounds": [
+        -220,
+        -44,
+        292,
+        340
+      ]
+    }
+  },
+  "errors": []
+}

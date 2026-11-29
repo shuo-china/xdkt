@@ -1,0 +1,36 @@
+=== GRID ===
+Use case: ui-mockup
+Asset type: revised equipment enhancement backpack selection popup.
+Edit target Image 1: existing warm orange wooden equipment grid with 30 occupied slots. Preserve its overall frame, title 强化装备, cream parchment, five columns by six rows, dense icon-only inventory, slot geometry, enhancement-level corner markers, scroll bar, small external bottom red X.
+Reference Image 2: actual Project backpack screenshot. Use ONLY its thin rounded horizontal category pills, embossed cream/brown edges, tiny pictogram category icons and gold selected-tab treatment. Do not copy its character preview, HUD or bottom navigation.
+
+Requested changes:
+1. Replace the seven tall text tabs with ONE compact horizontal strip of SIX equal rounded capsule tabs, shaped like the existing backpack screenshot. The first is the current "全部" filter, gold selected, with the text "全部". The remaining FIVE show only cream/brown equipment pictograms, in this exact order: a sword (weapons), a tunic (outfits), a thick bracelet/cuff (bracelets), a small ring with raised round setting (rings), a hanging necklace (necklaces). No text labels on those five pictogram tabs, matching the backpack. The icon tabs are shorter and flatter than the old large rectangular text tabs. Keep 全部 selected to explain the mixed equipment shown.
+2. COMPLETELY REMOVE the 魔血石 category and ALL red gem / bloodstone items. There are exactly six tabs, no seventh tab and no magic stone icon.
+3. In the grid, replace the red gem in row 3 column 5 with a recognizable silver-blue sword; replace the red gem in row 5 column 5 with a recognizable gold-and-green necklace. Use the same slot backgrounds and +0 corner markers as those cells already had. Keep all 30 cells occupied. Also make row 6 column 5 clearly a finger RING with an open circular band and a small blue gem, never a crown or helmet.
+4. Preserve all other existing weapons, outfits, bracelets, rings and necklaces. In particular the blue-and-gold necklace with oval green gem at row 2 column 3 stays in its GOLD slot, marked +3. The details screen opens this item, so keep it visually consistent.
+5. Keep the instructional line 点击装备查看强化 modest and short; grid remains main area.
+
+Render one full portrait popup, not a multi-screen collage. Preserve all other portions of Image 1, including the warm fantasy mobile-game visual style. No helmet, boots, shield, bloodstone, crystal resource, success probability, extra equipment category, separate per-item action button, stats under each icon, or multiselect checkboxes. This is a single-item selection grid for a subsequent enhancement detail screen.
+
+=== DETAIL ===
+Use case: ui-mockup
+Asset type: revised equipment enhancement detail popup, reached by clicking 天龙项链 +3 in the backpack grid.
+Image 1 EDIT TARGET: complete existing necklace enhancement detail popup. Preserve its warm orange-brown frame, cream parchment, top title 装备强化, small top-left 返回, identity block with gold-framed blue-and-gold necklace with oval green gem, name 天龙项链 +3 and type 项链, and external bottom red X.
+Image 2 USER LAYOUT REFERENCE: exact desired before/after comparison treatment. Two side-by-side softly rounded cards, beige on left and pale green on right, each with a small inset title capsule, a large blue enhancement level and one attack line below. A small gold arrow sits in the gap between the cards.
+Image 3 USER LAYOUT REFERENCE: exact desired resource cards and enhancement action. Two side-by-side outlined cream cards, each has a small purple square resource icon tile on left and three lines of text on right; beneath them a centered blue rounded 强化 button with dark rim, about half the content width. It is not a full-width action.
+
+Change the middle and lower layout of Image 1 to match these two user references:
+- Delete the old 强化预览 heading, decoration and comparison TABLE entirely, including 强化等级 and the vertical row labels.
+- Replace with the two-card comparison of Image 2, with exact content adapted to this necklace:
+LEFT BEIGE CARD: small title 强化前; centered blue +3; bottom line 攻击 3–9 in dark brown.
+RIGHT PALE GREEN CARD: small title 强化后; centered blue +4; bottom line 攻击 3–10 with 3–10 green.
+A gold right arrow between the cards. Both cards same size and baseline; content large and legible.
+- Below, keep a compact centered 消耗资源 title with the reference's small diamond end ornaments.
+- Below this title, use TWO ENCLOSED RESOURCE CARDS exactly like Image 3. The icon tiles have PURPLE square backgrounds and beveled borders. Left tile shows a gold coin, right shows a gold ingot. To the right of each tile, text must be:
+LEFT: 金币 / 消耗 2,000 / 拥有 12,500
+RIGHT: 元宝 / 消耗 20 / 拥有 180
+- Beneath both cards, a centered BLUE 强化 button of medium width, about 50–55% of inner panel width and similar proportions to Image 3. No full-width button.
+- Tighten vertical gaps and shorten the overall parchment if necessary so there is no large empty region. Keep the top identity readable and keep the red X separated just outside the bottom frame.
+- Keep every name, item, +3/+4 and example stat/cost exactly as specified. Do not substitute a weapon or add a weapon selection button.
+One complete portrait popup only. No grid in this image, no table, no strengthening success rate, no new resource or mechanic, no explanatory annotation, no watermark. These values are mockup examples; do not print this caveat inside the game UI.

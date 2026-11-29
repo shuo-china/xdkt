@@ -1,0 +1,157 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "steps": [
+        {
+          "prompt": "轮1-步骤1-提示词.txt",
+          "status": "not_compliant",
+          "step": 1,
+          "input": "初稿.png",
+          "output": "轮1-步骤1.png",
+          "actual_estimate": {
+            "body_width": 38,
+            "grip_width": 14,
+            "grip_length": 23
+          }
+        },
+        {
+          "step": 2,
+          "input": "轮1-步骤1.png",
+          "chain_origin": "初稿.png",
+          "status": "not_compliant",
+          "prompt": "轮1-步骤2-提示词.txt",
+          "output": "轮1-步骤2.png",
+          "actual_estimate": {
+            "length": 411,
+            "body_width": 43,
+            "grip_width": 12,
+            "grip_length": 32.4
+          },
+          "reason": "主体仍偏窄，停止本轮；不进行第三步。"
+        }
+      ],
+      "status": "discarded_and_reset"
+    },
+    {
+      "round": 2,
+      "steps": [
+        {
+          "step": 1,
+          "input": "初稿.png",
+          "status": "not_compliant",
+          "prompt": "轮2-步骤1-提示词.txt",
+          "output": "轮2-步骤1.png",
+          "actual_estimate": {
+            "body_width": 39.5,
+            "grip_length": 32.3
+          },
+          "reason": "握长接近，主体偏窄、握宽稍粗。"
+        },
+        {
+          "step": 2,
+          "input": "轮2-步骤1.png",
+          "chain_origin": "初稿.png",
+          "status": "not_compliant",
+          "prompt": "轮2-步骤2-提示词.txt",
+          "output": "轮2-步骤2.png",
+          "actual_estimate": {
+            "body_width": 52,
+            "grip_length": 26
+          },
+          "reason": "生成改变了构图比例，握段过短；废弃本轮，从初稿重启。"
+        }
+      ],
+      "status": "discarded_and_reset"
+    },
+    {
+      "round": 3,
+      "steps": [
+        {
+          "step": 1,
+          "input": "初稿.png",
+          "status": "not_compliant",
+          "prompt": "轮3-步骤1-提示词.txt",
+          "working_prompt_compensation": "根据前两轮模型偏差加强宽刃/细柄指令；最终验收目标仍为47±2、11±1、31.26±1.5。",
+          "output": "轮3-步骤1.png",
+          "actual_estimate": {
+            "body_width": 42,
+            "grip_length": 35.3
+          },
+          "reason": "主体仍偏窄，握段稍长，进入该轮最后微调。"
+        },
+        {
+          "step": 2,
+          "input": "轮3-步骤1.png",
+          "status": "not_compliant",
+          "prompt": "轮3-步骤2-提示词.txt",
+          "output": "轮3-步骤2.png",
+          "reason": "出现明显边缘彩色脏边和半透明残留，视觉未通过；不继续本轮第三步。"
+        }
+      ],
+      "status": "discarded_and_reset"
+    },
+    {
+      "round": 4,
+      "steps": [
+        {
+          "step": 1,
+          "input": "初稿.png",
+          "status": "partial_pass",
+          "prompt": "轮4-步骤1-提示词.txt",
+          "output": "轮4-步骤1.png",
+          "actual": {
+            "length": 411,
+            "body_width": 48,
+            "grip_width": 14,
+            "grip_length": 29.195
+          },
+          "reason": "主体合格，仅握段略粗短，第二步局部调整握段。"
+        },
+        {
+          "step": 2,
+          "input": "轮4-步骤1.png",
+          "status": "accepted_with_small_deviation",
+          "prompt": "轮4-步骤2-提示词.txt",
+          "output": "轮4-步骤2.png",
+          "actual": {
+            "length": 411,
+            "body_width": 49,
+            "grip_width": 13,
+            "grip_length": 28.891798759476217
+          },
+          "reason": "画面干净、连接自然；尺寸偏差约2px，按用户允许少许误差采用。"
+        }
+      ],
+      "status": "accepted"
+    }
+  ],
+  "max_steps_per_round": 2,
+  "input_sha256": "9ad73944f68e0ebc9d5c51042855fb0bbc27ae831bd461767fd482591d880440",
+  "targets": {
+    "body_width_exact": 46.88444444444444,
+    "grip_length_tolerance": 2.5,
+    "body_width_raster": 47,
+    "length_px": 411,
+    "grip_width": 11,
+    "grip_length": 31.25885558583107,
+    "clean_art": true,
+    "body_width_tolerance": 2,
+    "grip_width_tolerance": 2
+  },
+  "policy": "每轮从同一初稿重新开始，最多1-2次生成/修正；不合规则废弃本轮，重新从初稿开始下一轮，直至全部合规。",
+  "global_call_limit": null,
+  "initial": "初稿.png",
+  "current_game": "tianlong-sword-411-shortchain-r4-a2-20261028",
+  "tolerance_basis": "用户允许些许误差；最终按约2px宽度偏差、约2.5px可握长偏差人工验收。临时参考阈值不是用户指定硬性数值，实测误差完整披露。",
+  "second_step_policy": "用户明确允许每轮第二次基于该轮第一次候选微调。若第二次仍不合规才从初稿重开下一轮。",
+  "selected_round": 4,
+  "selected_step": 2,
+  "fully_compliant": true,
+  "compliance_note": "按用户允许小误差的最新标准接受，不宣称实际值与最初目标逐像素相同。",
+  "total_generation_calls_this_workflow": 8,
+  "selected": "轮4-步骤2.png",
+  "game_URL": "http://127.0.0.1:9317/?weapon=tianlong-sword-411-shortchain-r4-a2-20261028",
+  "game_validation_passed": true,
+  "game_combinations": 2688
+}

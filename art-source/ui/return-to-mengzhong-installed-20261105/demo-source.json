@@ -1,0 +1,18 @@
+{
+  "revision": "return-to-mengzhong-20261105",
+  "request": "人物不在盟重时右下角显示传送石同款回城图标，位置大小参考Top Heroes，点击直接回城。",
+  "reference": "references/MainUIMediator.cs: OnCityBtnClick and MainUISkin cityBtn binding; original MainUI prefab nodes; ScreenAdapter 750x1334",
+  "metrics": "source-metrics.json",
+  "behavior": "Only instantiated outside mengzhong. Actual tap navigates current Demo entry to map=mengzhong without a confirmation/world-map page; removes monster/spawn/bag/loot URL flags. Uses existing map startup and town heroSpawn, preserving existing saved preferences and equipment selection. Existing map reload initializes a fresh battle; no new currency/item cost or persistent-state write.",
+  "layout": "113.28 x 117.12 design-unit hit area; square portal 113.28; right-center 65.95207; lower skill row top -366 plus 16 gap; center (294.04793,-291.44). Font 28.8. All proportions scale from 750 to720. Original vertical layout depends on visible city/world controls; adapted to Demo combat HUD.",
+  "art": "Existing portal.png byte-for-byte, no new image or altered PNG.",
+  "imageGenerationCalls": 0,
+  "separatelyBilledApiCalls": 0,
+  "runtimeSha256": {
+    "assets/scripts/DemoGame.ts": "2fc6b493932b8baf5bbd5bdb5189595645df840d910292266a4a382d81235654",
+    "assets/scripts/ReturnToTown.ts": "688b22d362e23d08e191095e969d4ada03be97b531db76f27a60dd0bee3e7c5b",
+    "assets/scripts/ReturnToTown.ts.meta": "5051459c25efa878bb159d95fb033bf27aa6f9b77563d67cc7f3538e381a4d66",
+    "assets/resources/art/mengzhong-square-icons/portal.png": "10526201af1d092c1764c6df4ee2dac8a4ee0bdea3441f48f525df7fee508c75",
+    "assets/resources/art/mengzhong-square-icons/portal.png.meta": "c56b2061223bd44eb0931c10c6162fe5f6c29b60b784c19945f1623164bdb5bd"
+  }
+}

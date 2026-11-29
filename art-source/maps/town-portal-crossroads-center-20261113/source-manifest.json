@@ -1,0 +1,76 @@
+{
+  "revision": "town-portal-crossroads-center-20261113",
+  "previousSource": {
+    "revision": "town-npc-six-frame-cap-20261113",
+    "source": "art-source/maps/town-npc-six-frame-cap-20261113/registration.json",
+    "mode": "safe",
+    "tool": "tools/town-npc-six-frame-cap.py",
+    "previousSource": {
+      "revision": "town-original-art-animated-npcs-20261113",
+      "source": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+      "mode": "safe",
+      "tool": "tools/town-original-animation.py",
+      "previousSource": {
+        "revision": "town-editor-layout-installed-20261113",
+        "source": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+        "mode": "safe",
+        "tool": "tools/town-editor-layout-install.py",
+        "previousSource": {
+          "revision": "town-reference-interior-20261112",
+          "source": "art-source/maps/town-reference-interior-20261112/registration.json",
+          "mode": "safe",
+          "tool": "tools/town-reference-interior.py",
+          "previousSource": {
+            "revision": "town-native-terrain-edges-20261112",
+            "source": "art-source/maps/town-native-terrain-edges-20261112/registration.json",
+            "mode": "safe",
+            "tool": "tools/town-terrain-edges.py",
+            "previousSource": {
+              "revision": "town-natural-approved-20261112",
+              "source": "art-source/maps/town-natural-approved-20261112/registration.json",
+              "mode": "safe",
+              "tool": "tools/town-natural-approved.py",
+              "previousSource": {
+                "revision": "return-to-mengzhong-installed-20261105",
+                "source": "art-source/ui/return-to-mengzhong-installed-20261105/source.json",
+                "sourceRevision": "mengzhong-plaza-expanded-padding-20261104",
+                "mode": "safe",
+                "tool": "tools/return-to-town.py",
+                "interactionsRevision": "mengzhong-npc-interactions-installed-20261105",
+                "interactionsSource": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json"
+              },
+              "sourceRevision": "town-natural-approved-20261112",
+              "interactionsRevision": "town-natural-approved-20261112",
+              "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+            },
+            "sourceRevision": "town-native-terrain-edges-20261112",
+            "interactionsRevision": "town-natural-approved-20261112",
+            "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+          },
+          "sourceRevision": "town-reference-interior-20261112",
+          "interactionsRevision": "town-reference-interior-20261112",
+          "interactionsSource": "art-source/maps/town-reference-interior-20261112/registration.json"
+        },
+        "sourceRevision": "town-editor-layout-installed-20261113",
+        "interactionsRevision": "town-editor-layout-installed-20261113",
+        "interactionsSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+        "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+      },
+      "sourceRevision": "town-original-art-animated-npcs-20261113",
+      "interactionsRevision": "town-original-art-animated-npcs-20261113",
+      "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+      "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+    },
+    "sourceRevision": "town-npc-six-frame-cap-20261113",
+    "interactionsRevision": "town-original-art-animated-npcs-20261113",
+    "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+    "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+  },
+  "processing": "placement-receipt.json",
+  "originalApprovedLayout": "outputs/resolved-editor-scene.json and retained approvedLayout in map",
+  "newGenerationCalls": 0,
+  "runtime": "registration.json and runtime/",
+  "immutableBefore": "before/ and before-assets.json",
+  "scope": "Only portal visible ground alignment, its depth/collider and 24 local grid cells; original 17 logical anchors/other 92 props/road art/spawn/NPC UI and six-frame policy retained",
+  "userBrowserOrSaveOperated": false
+}

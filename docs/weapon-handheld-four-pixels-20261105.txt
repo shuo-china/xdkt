@@ -1,0 +1,65 @@
+Project 手持武器：原图参考像素 ×4
+版本：weapon-handheld-four-pixels-20261105
+
+适用范围
+只修改 Project 当前正式目录内18把手持武器；保留原ID和顺序。
+背包、掉落、衣服、饰品继续沿用各自现有素材和显示规则。Demo不迁移。
+
+后续制作的直接公式
+L = 同一原生像素尺度下，水平镜像一次、主轴归正后的武器长度。
+W = 同一口径测量的主体宽度；不含手部、护手、柄和透明留白。
+M = 本把武器经确认的主体宽度倍数。
+
+成品长度 = round(L × 4)
+成品主体目标宽度 = round(W × M × 4)
+
+按非负数四舍五入到整数像素。不先取整长度倍率再换算宽度。
+不分别将参考图缩放到同高；不再使用“木剑192”作为新素材制作基准。
+不把旧成品尺寸乘1.3125作为后续制作规则。
+
+木剑：L=63、W=3、M=2，所以长度252px、主体目标宽24px。
+例：原图L=100、W=8、M=1.3，则长度400px、主体目标宽42px。
+
+命令：
+python -X utf8 tools/weapon-four-pixels.py dimensions --length 63 --body-width 3 --multiplier 2
+输出：{"length":252,"bodyWidth":24}
+
+手持显示与贴图分辨率分开
+共用参考坐标画布：294 × 157.5。
+共用参考坐标握点：(57.75, 94.5)。
+以4像素/参考单位直接导出：1176 × 630 PNG，握点(231, 378)。
+竖直稿打包朝向沿现有顺时针78度。
+
+UV = 参考坐标 / 参考画布尺寸 = 导出像素坐标 / 导出画布尺寸。
+屏幕位置 = 现有Spine加权网格在该UV与当前动作下的位置。
+已有网格顶点、权重、动画、人物缩放和技能定位保持。
+此处无需给武器增加1.3125或其它运行补偿倍率。
+不能把新画布的宽高直接写进现有网格顶点，否则会改变手持大小。
+未来若改成另一种附件/图集接入方式，需要明确保持此UV到网格的约定。
+
+当前18把旧稿的迁移
+每张当前Project正式页在迁移前原字节归档为immutable master。
+一次性将其已确认外形校准到上述共同参考坐标，再按4像素/参考单位采样。
+build永远读取归档master，不能读取上一次生成的PNG重复缩放。
+四个已存通道独立采样，保留各页既有直通/预乘alpha编码。
+本次未重画、未新生成细节、未调用生图或单独计费API。
+
+保留当前已确认的主体加宽、握段、短柄、去绳、缩刀和既有栅格取整偏差。
+特别包括裁决无尾绳、炼狱短柄、井中月校准、开天当前轮廓，以及Project独有赤血魔剑385px旧尺度短稿。
+“新制作公式的名义尺寸”不等于把历史艺术修订恢复到未经修改的图鉴轮廓。
+旧文件名中的192/405等数字只作为稳定ID历史，不表示当前贴图尺寸，不更名以免影响存档。
+
+权威记录与复现
+art-source/weapons/handheld-active.json
+art-source/weapons/weapon-handheld-four-pixels-20261105/standard.json
+art-source/weapons/weapon-handheld-four-pixels-20261105/recipe.json
+art-source/weapons/weapon-handheld-four-pixels-20261105/registration.json
+
+python -X utf8 tools/weapon-four-pixels.py build
+python -X utf8 tools/weapon-four-pixels.py install
+python -X utf8 tools/weapon-four-pixels.py verify
+python -X utf8 tools/weapon-four-pixels.py compiled
+
+prepare只允许首次归档；后续不得重置来源。
+完整验证结果见reports/weapon-handheld-four-pixels-20261105。
+浏览器使用隔离上下文；没有刷新用户正式浏览器或修改其正式存储。

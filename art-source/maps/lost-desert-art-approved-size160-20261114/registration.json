@@ -1,0 +1,48 @@
+{
+  "revision": "lost-desert-art-approved-size160-20261114",
+  "status": "artwork approved; design world size confirmed; not installed",
+  "userApproval": "可以，只要大小和之前差不多，还是按之前的地图大小做。",
+  "explicitSizeReply": "按缩小版160×160",
+  "approvedWorld": [
+    160,
+    160
+  ],
+  "extentWorld": {
+    "x": [
+      -80,
+      80
+    ],
+    "y": [
+      -80,
+      80
+    ]
+  },
+  "edgeRatioToRuntime": 0.625,
+  "areaRatioToRuntime": 0.390625,
+  "approvedArtSource": "art-source/maps/lost-desert-regenerated-art-design-20261113/registration.json",
+  "approvedArt": "E:\\game\\outputs\\lost-desert-regenerated-art-design-20261113\\desert-regenerated-art-design.png",
+  "approvedArtSHA256": "282a6bfb914a4c9900887c390985404f7e20b6aa7c5d63f244e85e18cbeff8bc",
+  "art_source": "host_image",
+  "newImageCalls": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "mapCameraPolicy": "Retain established near-overhead orthographic view; use normal game actor/camera scale in later implementation.",
+  "retainedDesignConstraints": [
+    "one sphinx",
+    "three pyramids",
+    "seven huts",
+    "seven obelisks",
+    "two main oases plus two small pools",
+    "open sandy circulation with no narrow paths",
+    "newly generated visual designs, not direct Top Heroes PNG reuse"
+  ],
+  "runtimeMapId": "lostDesert",
+  "runtimeWorld": [
+    256,
+    256
+  ],
+  "runtimeMapSHA256": "1538821ac3e4284950258a7db394f6bdcd96f9aaaa8fee74040d11be541b45a2",
+  "runtimeWrites": [],
+  "runtimeInstallationStatus": "Current task scope remains approved design/size; no runtime replacement performed.",
+  "productionAssetStatus": "Approved complete-map concept only. Separate production sprite generation, collision/navigation and scale calibration remain future implementation work."
+}

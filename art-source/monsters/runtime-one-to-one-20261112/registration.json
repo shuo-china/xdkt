@@ -1,0 +1,356 @@
+{
+  "monsters": [
+    {
+      "id": "deer",
+      "beforeBytes": 481276,
+      "pages": [
+        {
+          "name": "DeerFrames-h4-p000.png",
+          "width": 996,
+          "height": 140,
+          "bytes": 155982,
+          "decodedRGBA": 557760
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "evilCentipede",
+      "beforeBytes": 1541725,
+      "pages": [
+        {
+          "name": "EvilCentipedeFrames-h4-p000.png",
+          "width": 968,
+          "height": 300,
+          "bytes": 473684,
+          "decodedRGBA": 1161600
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "redBoar",
+      "beforeBytes": 1471359,
+      "pages": [
+        {
+          "name": "RedBoarFrames-h4-p000.png",
+          "width": 1004,
+          "height": 316,
+          "bytes": 439701,
+          "decodedRGBA": 1269056
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "attack",
+        "die",
+        "move"
+      ]
+    },
+    {
+      "id": "whiteBoar",
+      "beforeBytes": 1716840,
+      "pages": [
+        {
+          "name": "WhiteBoarFrames-h4-p000.png",
+          "width": 992,
+          "height": 348,
+          "bytes": 520977,
+          "decodedRGBA": 1380864
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "magicDragonLord",
+      "beforeBytes": 11462286,
+      "pages": [
+        {
+          "name": "MagicDragonLordFrames-h4-p000.png",
+          "width": 1024,
+          "height": 908,
+          "bytes": 1334763,
+          "decodedRGBA": 3719168
+        },
+        {
+          "name": "MagicDragonLordFrames-h4-p001.png",
+          "width": 948,
+          "height": 992,
+          "bytes": 1603927,
+          "decodedRGBA": 3761664
+        },
+        {
+          "name": "MagicDragonLordFrames-h4-p002.png",
+          "width": 900,
+          "height": 352,
+          "bytes": 530353,
+          "decodedRGBA": 1267200
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "womaLeader",
+      "beforeBytes": 3773097,
+      "pages": [
+        {
+          "name": "WomaLeaderFrames-h4-p000.png",
+          "width": 1008,
+          "height": 984,
+          "bytes": 1152968,
+          "decodedRGBA": 3967488
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "demonDragonBladesman",
+      "beforeBytes": 2742090,
+      "pages": [
+        {
+          "name": "DemonDragonBladesmanFrames-h4-p000.png",
+          "width": 1020,
+          "height": 508,
+          "bytes": 820597,
+          "decodedRGBA": 2072640
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "zumaGuardian",
+      "beforeBytes": 2268687,
+      "pages": [
+        {
+          "name": "ZumaGuardianFrames-h4-p000.png",
+          "width": 1024,
+          "height": 492,
+          "bytes": 683641,
+          "decodedRGBA": 2015232
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "zumaStatue",
+      "beforeBytes": 2408003,
+      "pages": [
+        {
+          "name": "ZumaStatueFrames.png",
+          "width": 1016,
+          "height": 556,
+          "bytes": 710511,
+          "decodedRGBA": 2259584
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "orc",
+      "beforeBytes": 1804290,
+      "pages": [
+        {
+          "name": "OrcFrames.png",
+          "width": 1004,
+          "height": 328,
+          "bytes": 535226,
+          "decodedRGBA": 1317248
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "niumoKing",
+      "beforeBytes": 9808212,
+      "pages": [
+        {
+          "name": "NiumoKingFrames-h4-p000.png",
+          "width": 936,
+          "height": 956,
+          "bytes": 946868,
+          "decodedRGBA": 3579264
+        },
+        {
+          "name": "NiumoKingFrames-h4-p001.png",
+          "width": 996,
+          "height": 996,
+          "bytes": 1413296,
+          "decodedRGBA": 3968064
+        },
+        {
+          "name": "NiumoKingFrames-h4-p002.png",
+          "width": 996,
+          "height": 588,
+          "bytes": 620713,
+          "decodedRGBA": 2342592
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "scorpion",
+      "beforeBytes": 907674,
+      "pages": [
+        {
+          "name": "ScorpionFrames-h4-p000.png",
+          "width": 984,
+          "height": 440,
+          "bytes": 294864,
+          "decodedRGBA": 1731840
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "huangquanLeader",
+      "beforeBytes": 5076241,
+      "pages": [
+        {
+          "name": "HuangquanLeaderFrames-h4-p000.png",
+          "width": 1012,
+          "height": 960,
+          "bytes": 1481761,
+          "decodedRGBA": 3886080
+        },
+        {
+          "name": "HuangquanLeaderFramesPixels-half-1.png",
+          "width": 328,
+          "height": 80,
+          "bytes": 44286,
+          "decodedRGBA": 104960
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "womaGuard",
+      "beforeBytes": 1783751,
+      "pages": [
+        {
+          "name": "WomaGuardFrames-h4-p000.png",
+          "width": 996,
+          "height": 452,
+          "bytes": 534751,
+          "decodedRGBA": 1800768
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    },
+    {
+      "id": "womaWarlord",
+      "beforeBytes": 1880135,
+      "pages": [
+        {
+          "name": "WomaWarlordFrames-h4-p000.png",
+          "width": 1024,
+          "height": 380,
+          "bytes": 577539,
+          "decodedRGBA": 1556480
+        }
+      ],
+      "sourceResolution": 0.25,
+      "displayCoordinates": "unchanged; all 15 share quarter-master-resolution textures at original world geometry",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ]
+    }
+  ],
+  "removed": [],
+  "retained": []
+}

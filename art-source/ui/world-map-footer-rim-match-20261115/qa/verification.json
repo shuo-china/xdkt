@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "baselineFiles": 9184,
+  "ownChanged": {
+    "assets/scripts/MengzhongWorldMap.ts": {
+      "before": "a31dd8a4a3bca9239529c9f94d4ea3702bf3603b99b3d97ed33b3430b22b1171",
+      "after": "4cdfac2db68b336b83cc7ba39d184b2789b8de42b3e1e9ed44a5dd668d045cad"
+    },
+    "assets/resources/data/mengzhong-world-map.json": {
+      "before": "275cbe88d586774f1d3b96556b632a87f18e6fa18bbbce72cc0f465c06605922",
+      "after": "3ec272aa71645e4658e01f9786389233a49d072bbc20ba7e6525960a2edc3649"
+    }
+  },
+  "ownAdded": [],
+  "ownRemoved": [],
+  "unchangedPngCount": 4228,
+  "concurrentChangedPreservedNotCertified": {
+    "assets/resources/art/membership-first-faithful-20261115.meta": {
+      "before": "8980a7fd2e0b744f058ec87e78ec6eace06fcca6d2bc57a3f1f9196c0fc8fe71",
+      "after": "98033106775f8375b6be2d51532fb8010833399e9112ca0de007467d88e032eb"
+    },
+    "assets/scripts/BloodstoneUpgradePanel.ts": {
+      "before": "92471ced438acd39242ea74e0ac1c1ff7872f03cb35b614f285040016cbba5a9",
+      "after": "cecc4a5730f678992ebd8dd8125d29ae92ac6e42cff1792bae80a8ed5f94d424"
+    },
+    "assets/scripts/MembershipUpgradePanel.ts": {
+      "before": "f3395a928260cc7b3ab3c3855d7e3d91e0d887e3cda4d010399fa6153bd47863",
+      "after": "0bc076dfc9d24a9dfff4440de963a3602c6ead629809bbf4c760267465d98208"
+    },
+    "assets/scripts/PickupFeed.ts": {
+      "before": "43d6860066d70b65796a817da32170c122509521cdfd0d10f05e4d4a73341da3",
+      "after": "cf7760328b0be488eccda737cacad5fb5dc73d9588e82f006b0e7f565b16630b"
+    },
+    "assets/scripts/PopupSkin.ts": {
+      "before": "6fcaffe97801606b7b81bffc8a253bb683cecba76b61d50011009d39d91ed972",
+      "after": "e8c2efb51dabc14e5c080382d157d021a1f9d3cbce83ed9794f3b2639b5302a2"
+    },
+    "assets/scripts/SkillListPanel.ts": {
+      "before": "db7f671edbe04f1c220868754ef0579906796cd99625243cf632e0931062565c",
+      "after": "2a9f60cc845865f5f3d30268562931f61a43504c31ee4b76a5f8908d86f59951"
+    }
+  },
+  "concurrentAddedPreserved": [
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/selected-design.png",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/selected-design.png.meta"
+  ]
+}

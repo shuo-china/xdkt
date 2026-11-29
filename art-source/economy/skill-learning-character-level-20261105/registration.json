@@ -1,0 +1,65 @@
+{
+  "revision": "skill-learning-character-level-20261105",
+  "levels": {
+    "gongsha": 1,
+    "cisha": 10,
+    "liehuo": 20,
+    "kaitian": 30,
+    "zhuri": 40
+  },
+  "maxSkillLevel": 4,
+  "unlearnedLevel": 0,
+  "thresholdSource": "Project pacing adaptation: level gates 1/10/20/30/40, not an official Mir 2 full numeric reproduction",
+  "userInstructions": [
+    "技能学习的门槛是等级，而不是上一项技能；去掉图中提示",
+    "技能一共就4级，参考传奇",
+    "删除返回按钮和转移强化，保留底部关闭"
+  ],
+  "reference": [
+    {
+      "url": "https://mir2.sdo.com/web7/newsdetail.html?id=300",
+      "use": "Official introduction of fourth-level skills, used as structural reference; does not establish universal four-level caps for every official skill"
+    }
+  ],
+  "removePersistentFooter": true,
+  "preserveLearnedSkills": true,
+  "preserveTotalCostsAndMaxMultipliers": true,
+  "levelGroups": [
+    [
+      1
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10
+    ]
+  ],
+  "legacyMapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 4,
+    "9": 4,
+    "10": 4
+  },
+  "migration": "Once per legacy save; retain currencies, owned gear, receipts and learned skills; round old skills up to their group endpoint; add skillRulesVersion=2",
+  "enhancementReturnButton": false,
+  "enhancementTransfer": false,
+  "enhancementBottomClose": true,
+  "legacyEnhancementCredits": "Previously paid credits remain spendable on upgrades; no new transfers"
+}

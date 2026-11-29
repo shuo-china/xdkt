@@ -1,0 +1,44 @@
+{
+  "revision": "membership-banner-bleed-20261125",
+  "previousSource": {
+    "revision": "membership-first-faithful-20261115",
+    "source": "art-source/ui/membership-first-faithful-20261115/registration.json",
+    "previousSource": {
+      "revision": "membership-redesign-20261115",
+      "source": "art-source/ui/membership-redesign-20261115/registration.json",
+      "previousSource": {
+        "revision": "membership-upgrade-panel-20261105",
+        "source": "art-source/ui/membership-upgrade-panel-20261105/source.json"
+      }
+    },
+    "tool": "tools/membership-first-faithful.py"
+  },
+  "generation": {
+    "tool": "image_gen",
+    "original": "master.png",
+    "originalSha256": "f2bd98c86e567556900b4178a65788de33e48086caaa11e9a33ab10d6f2fd53c",
+    "prompt": "prompt.txt"
+  },
+  "export": {
+    "width": 1200,
+    "height": 400,
+    "lowerEdgeFeatherPixels": 76
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/membership-upgrade-panel/skin.png",
+      "master": "art-source/ui/membership-upgrade-panel-20261105/generated/skin.png",
+      "sha256": "b89a25e8e745b3abf1bc9aef433fed5e8c84a2b9ee5fb70ec333934bdce36800"
+    },
+    {
+      "runtime": "assets/resources/art/membership-first-faithful-20261115/reference-atlas.png",
+      "master": "art-source/ui/membership-first-faithful-20261115/runtime/assets/resources/art/membership-first-faithful-20261115/reference-atlas.png",
+      "sha256": "482f6b9d65c7cbc0e915eb3fff62c546de38a0fe3d1ae212d54a26e0cb71ce2e"
+    },
+    {
+      "runtime": "assets/resources/art/membership-first-faithful-20261115/crown-banner.png",
+      "master": "art-source/ui/membership-banner-bleed-20261125/crown-banner.png",
+      "sha256": "8438e65c533b69f2e77bf050676e66071f864586566be9ff48eb27663e8b2c48"
+    }
+  ]
+}

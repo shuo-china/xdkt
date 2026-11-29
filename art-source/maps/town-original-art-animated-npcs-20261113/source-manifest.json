@@ -1,0 +1,69 @@
+{
+  "revision": "town-original-art-animated-npcs-20261113",
+  "previousSource": {
+    "revision": "town-editor-layout-installed-20261113",
+    "source": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+    "mode": "safe",
+    "tool": "tools/town-editor-layout-install.py",
+    "previousSource": {
+      "revision": "town-reference-interior-20261112",
+      "source": "art-source/maps/town-reference-interior-20261112/registration.json",
+      "mode": "safe",
+      "tool": "tools/town-reference-interior.py",
+      "previousSource": {
+        "revision": "town-native-terrain-edges-20261112",
+        "source": "art-source/maps/town-native-terrain-edges-20261112/registration.json",
+        "mode": "safe",
+        "tool": "tools/town-terrain-edges.py",
+        "previousSource": {
+          "revision": "town-natural-approved-20261112",
+          "source": "art-source/maps/town-natural-approved-20261112/registration.json",
+          "mode": "safe",
+          "tool": "tools/town-natural-approved.py",
+          "previousSource": {
+            "revision": "return-to-mengzhong-installed-20261105",
+            "source": "art-source/ui/return-to-mengzhong-installed-20261105/source.json",
+            "sourceRevision": "mengzhong-plaza-expanded-padding-20261104",
+            "mode": "safe",
+            "tool": "tools/return-to-town.py",
+            "interactionsRevision": "mengzhong-npc-interactions-installed-20261105",
+            "interactionsSource": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json"
+          },
+          "sourceRevision": "town-natural-approved-20261112",
+          "interactionsRevision": "town-natural-approved-20261112",
+          "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+        },
+        "sourceRevision": "town-native-terrain-edges-20261112",
+        "interactionsRevision": "town-natural-approved-20261112",
+        "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+      },
+      "sourceRevision": "town-reference-interior-20261112",
+      "interactionsRevision": "town-reference-interior-20261112",
+      "interactionsSource": "art-source/maps/town-reference-interior-20261112/registration.json"
+    },
+    "sourceRevision": "town-editor-layout-installed-20261113",
+    "interactionsRevision": "town-editor-layout-installed-20261113",
+    "interactionsSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+    "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+  },
+  "route": "built-in imagegen only",
+  "generationCalls": 29,
+  "prompts": [
+    "creation/master-prompts.json",
+    "creation/terrain-prompts.json",
+    "creation/pose-prompts.json",
+    "creation/ui-prompts.json",
+    "creation/ui-panel-fix-prompt.txt",
+    "creation/smith-recover-alpha-prompt.txt"
+  ],
+  "originals": "creation/host-outputs.json and corresponding original PNGs, byte-identical",
+  "acceptedExistingGeneratedArt": "origin-audit.json and previous source chain",
+  "processing": "processing-receipts.json",
+  "immutableBefore": "before/ plus before-assets.json",
+  "runtime": "registration.json and runtime/",
+  "scope": "Current town scene/NPC entry art only; player and unrelated maps/pages unchanged",
+  "latestWallOverride": "Great Wall art replaces old preserve-wall-PNG condition. Existing twenty placement records, wall line and collision remain identical. Native outside grass is also remade, so outside pixel identity is superseded.",
+  "animation": "Seven PNG pose loops, 24 unique poses; actual generated key poses with fixed master feet/work-prop compositing; no video/CLI/API generation",
+  "approvedUserLayout": "User 04-55-34 JSON remains identical; two fenced shops still have no separate parcels",
+  "formalBrowserOrSaveOperated": false
+}

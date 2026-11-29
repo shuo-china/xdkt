@@ -1,0 +1,8 @@
+import { GONGSHA_LIGHT } from './GongshaEffect';
+export const CISHA_EXTENSION = {framePixels:724,columns:3,directions:2,frames:3,startSlot:3,frameSeconds:.085,duration:6*.085+.06,nativeCellSize:320,displayScale:1,heroArtHeight:320,nativeActorHeights:{2:74,6:74},sourcePixelsPerWorld:GONGSHA_LIGHT.sourcePixelsPerWorld} as const;
+const REGISTRATION = [{"nativePerPixel":0.22556390977443608,"anchor":[0.48445432780847153,0.45538876611418044],"segment":[33.356,-28.568,58.243,-23.308]},{"nativePerPixel":0.16984126984126985,"anchor":[0.34387179222388603,0.29188335828987455],"segment":[50.962,-7.174,99.599,-0.189]},{"nativePerPixel":0.19655172413793104,"anchor":[0.17728675971697203,0.2661442279732481],"segment":[38.463,-1.106,92.579,10.672]}] as const;
+export function cishaExtensionIndex(direction:number,frame:number){return (direction===6?3:0)+frame;}
+export function cishaExtensionNativePerPixel(frame:number){return REGISTRATION[Math.max(0,Math.min(2,frame))].nativePerPixel;}
+export function cishaExtensionSegment(direction:number,frame:number){const [ax,ay,bx,by]=REGISTRATION[Math.max(0,Math.min(2,frame))].segment;return direction===6?[-ax,ay,-bx,by]:[ax,ay,bx,by];}
+export function cishaExtensionAnchor(frame:number,direction=2){const [x,y]=REGISTRATION[Math.max(0,Math.min(2,frame))].anchor;return {x:direction===6?1-x:x,y};}
+export function cishaExtensionSample(age:number){const slot=Math.floor(age/.085+1e-7),frame=Math.max(0,Math.min(2,slot-3)),active=age>=3*.085&&age<CISHA_EXTENSION.duration,t=Math.max(0,Math.min(1,(age-6*.085)/.06));return {active,frame,opacity:active?255*(1-t*t*(3-2*t)):0};}

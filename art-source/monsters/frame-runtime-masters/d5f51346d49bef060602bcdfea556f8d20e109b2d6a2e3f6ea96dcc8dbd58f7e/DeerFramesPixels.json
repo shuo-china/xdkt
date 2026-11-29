@@ -1,0 +1,427 @@
+{
+  "skeleton": {
+    "spine": "3.8.99",
+    "fps": 30,
+    "width": 640,
+    "height": 384
+  },
+  "bones": [
+    {
+      "name": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "frame",
+      "bone": "root",
+      "attachment": "idle_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "frame": {
+          "idle_00": {
+            "type": "region",
+            "path": "idle_00",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "idle_01": {
+            "type": "region",
+            "path": "idle_01",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "idle_02": {
+            "type": "region",
+            "path": "idle_02",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "idle_03": {
+            "type": "region",
+            "path": "idle_03",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_00": {
+            "type": "region",
+            "path": "move_00",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_01": {
+            "type": "region",
+            "path": "move_01",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_02": {
+            "type": "region",
+            "path": "move_02",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_03": {
+            "type": "region",
+            "path": "move_03",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_04": {
+            "type": "region",
+            "path": "move_04",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "move_05": {
+            "type": "region",
+            "path": "move_05",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_00": {
+            "type": "region",
+            "path": "attack_00",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_01": {
+            "type": "region",
+            "path": "attack_01",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_02": {
+            "type": "region",
+            "path": "attack_02",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_03": {
+            "type": "region",
+            "path": "attack_03",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_04": {
+            "type": "region",
+            "path": "attack_04",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "attack_05": {
+            "type": "region",
+            "path": "attack_05",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "hurt_00": {
+            "type": "region",
+            "path": "hurt_00",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "hurt_01": {
+            "type": "region",
+            "path": "hurt_01",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_00": {
+            "type": "region",
+            "path": "die_00",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_01": {
+            "type": "region",
+            "path": "die_01",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_02": {
+            "type": "region",
+            "path": "die_02",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_03": {
+            "type": "region",
+            "path": "die_03",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_04": {
+            "type": "region",
+            "path": "die_04",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_05": {
+            "type": "region",
+            "path": "die_05",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_06": {
+            "type": "region",
+            "path": "die_06",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_07": {
+            "type": "region",
+            "path": "die_07",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_08": {
+            "type": "region",
+            "path": "die_08",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          },
+          "die_09": {
+            "type": "region",
+            "path": "die_09",
+            "x": -75.0,
+            "y": 92.0,
+            "width": 640,
+            "height": 384
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "idle_00"
+            },
+            {
+              "time": 0.5,
+              "name": "idle_01"
+            },
+            {
+              "time": 1.0,
+              "name": "idle_02"
+            },
+            {
+              "time": 1.5,
+              "name": "idle_03"
+            },
+            {
+              "time": 2.0,
+              "name": "idle_00"
+            }
+          ]
+        }
+      }
+    },
+    "move": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "move_00"
+            },
+            {
+              "time": 0.1,
+              "name": "move_01"
+            },
+            {
+              "time": 0.2,
+              "name": "move_02"
+            },
+            {
+              "time": 0.3,
+              "name": "move_03"
+            },
+            {
+              "time": 0.4,
+              "name": "move_04"
+            },
+            {
+              "time": 0.5,
+              "name": "move_05"
+            },
+            {
+              "time": 0.6,
+              "name": "move_00"
+            }
+          ]
+        }
+      }
+    },
+    "attack": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "attack_00"
+            },
+            {
+              "time": 0.1,
+              "name": "attack_01"
+            },
+            {
+              "time": 0.2,
+              "name": "attack_02"
+            },
+            {
+              "time": 0.3,
+              "name": "attack_03"
+            },
+            {
+              "time": 0.4,
+              "name": "attack_04"
+            },
+            {
+              "time": 0.5,
+              "name": "attack_05"
+            },
+            {
+              "time": 0.6,
+              "name": "attack_05"
+            }
+          ]
+        }
+      }
+    },
+    "hurt": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "hurt_00"
+            },
+            {
+              "time": 0.2,
+              "name": "hurt_01"
+            },
+            {
+              "time": 0.4,
+              "name": "hurt_01"
+            }
+          ]
+        }
+      }
+    },
+    "die": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "die_00"
+            },
+            {
+              "time": 0.1,
+              "name": "die_01"
+            },
+            {
+              "time": 0.2,
+              "name": "die_02"
+            },
+            {
+              "time": 0.3,
+              "name": "die_03"
+            },
+            {
+              "time": 0.4,
+              "name": "die_04"
+            },
+            {
+              "time": 0.5,
+              "name": "die_05"
+            },
+            {
+              "time": 0.6,
+              "name": "die_06"
+            },
+            {
+              "time": 0.7,
+              "name": "die_07"
+            },
+            {
+              "time": 0.8,
+              "name": "die_08"
+            },
+            {
+              "time": 0.9,
+              "name": "die_09"
+            },
+            {
+              "time": 1.0,
+              "name": "die_09"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

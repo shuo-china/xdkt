@@ -1,0 +1,85 @@
+{
+  "version": "navigation-icon-spacing-20261113",
+  "previousNavigation": {
+    "version": "bottom-navigation-original-rim-20261112",
+    "source": "art-source/ui/bottom-navigation-original-rim-20261112/registration.json",
+    "previousSource": "art-source/ui/compact-bottom-navigation-20261112/registration.json"
+  },
+  "runtime": "assets/resources/art/navigation-tab-art.png",
+  "master": "art-source/ui/navigation-icon-spacing-20261113/navigation-tab-art.png",
+  "sha256": "ee5d016902428547a2a4bc1daee603c78f09febf778827783bae7d1e32194e76",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-copper-strip.png",
+      "master": "art-source/ui/persistent-navigation-20261112/navigation-copper-strip.png",
+      "sha256": "50a312841eb81b8f354ba6756be2fc0b21e06d0675a73dcccbfe02ab96c1a579",
+      "sourceRows": [
+        1096,
+        1303
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/navigation-tab-art.png",
+      "master": "art-source/ui/navigation-icon-spacing-20261113/navigation-tab-art.png",
+      "sha256": "ee5d016902428547a2a4bc1daee603c78f09febf778827783bae7d1e32194e76"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-tab-art.png.meta",
+      "master": "art-source/ui/navigation-icon-spacing-20261113/navigation-tab-art.png.meta",
+      "sha256": "f8973da37991faf0eb494215a156f85f1dc6c8f8b2d0e1f0df942728c18b36c7"
+    }
+  ],
+  "runtimeEntry": "assets/scripts/BottomNavigation.ts",
+  "runtimeScriptSha256": "e3be1e0784956ea05d6a84bab55bdfc158a092e783da8986a0194f1c812bada9",
+  "sourceStripSize": [
+    1207,
+    207
+  ],
+  "designSize": [
+    1207,
+    160
+  ],
+  "artScale": 0.8,
+  "woodSample": [
+    692,
+    15,
+    61,
+    192
+  ],
+  "slots": [
+    "角色",
+    "技能",
+    "装备",
+    "背包",
+    "商店"
+  ],
+  "test": "npm run test:navigation",
+  "verification": "reports/navigation-icon-spacing-20261113/results.json",
+  "rimSample": [
+    692,
+    0,
+    61,
+    15
+  ],
+  "rimDesignHeight": 12,
+  "layout": {
+    "iconHeight": 82.4,
+    "iconBottom": 61.6,
+    "paintedCaptionScale": 0.8,
+    "uiCaptionFontSize": 41,
+    "uiCaptionScale": 0.8,
+    "notifications": {
+      "character": false,
+      "shop": false,
+      "equipmentUpgradeArrow": true
+    },
+    "printedArtSource": "assets/resources/art/navigation-copper-strip.png",
+    "skillsAndBackpackSource": "assets/resources/art/bottom-navigation.png",
+    "extraction": "Separated painted captions and icons at their touching contours. The two former badge footprints use the matching clean edge on the opposite side of the same item. Original navigation strip renders the rail and active close socket."
+  }
+}

@@ -1,0 +1,1815 @@
+{
+  "passed": true,
+  "id": "scorpionSnake",
+  "revision": "frames-batch-20261110",
+  "renderer": "whole-frame region swap; one fixed root and one fixed slot",
+  "directions": "left/right via existing runtime horizontal mirror; only one raster facing authored",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "uniqueFrameHashes": 28,
+  "nativeScale": 1.8174867021276595,
+  "existingMetrics": {
+    "height": 341.6875,
+    "width": 344.34999999999997,
+    "shadowX": 84.59574562499999,
+    "shadowWidth": 162.4125,
+    "previewBounds": [
+      -498.94861068725584,
+      -174.0147045135498,
+      421.4073879241943,
+      447.9308486938476
+    ]
+  },
+  "existingMetricsFileSha256": "13b43758114f8b668d7e936d83bdbe353838f8de29af0513c50e432d11dcd92f",
+  "firstIdleHeight": 341.6875,
+  "suggestedPreviewBounds": [
+    -212.64594414893617,
+    -5.452460106382978,
+    196.28856382978722,
+    345.32247340425533
+  ],
+  "referenceEvidence": {
+    "source": "appr-130",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Brown upright serpent-scorpion cream belly and pincers; lower body undulation and claw attack, side collapse. No legs as source. Some root drift."
+  },
+  "limitations": [
+    "Structural validation does not certify art quality, reference identity, action semantics, timing, or game integration.",
+    "No runtime files, catalog, metrics, character or head assets modified.",
+    "Height is preserved from monster-pixels.json; original width is recorded, not forced by stretching new art."
+  ],
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        0,
+        0,
+        229,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        65,
+        46,
+        236,
+        234
+      ],
+      "rgbaSha256": "c8ee4783b7a46cba322357dc5870543fa1a2cbbbab41f51b030a42bddcdb7539",
+      "packed": [
+        356,
+        0,
+        175,
+        192
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_00",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        63,
+        44,
+        238,
+        236
+      ]
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        229,
+        0,
+        458,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        69,
+        47,
+        234,
+        230
+      ],
+      "rgbaSha256": "719dc550b7598deb288edf9d1c3252874b5300e1904777ca719260250e1d7e6c",
+      "packed": [
+        702,
+        0,
+        169,
+        187
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_01",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        67,
+        45,
+        236,
+        232
+      ]
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        458,
+        0,
+        687,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        68,
+        54,
+        237,
+        233
+      ],
+      "rgbaSha256": "941dde0b9c111fe5a17962f97c27a58b5196f8e4acd6d2d02e28318340b95d91",
+      "packed": [
+        363,
+        196,
+        173,
+        183
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_02",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        66,
+        52,
+        239,
+        235
+      ]
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        687,
+        0,
+        916,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        68,
+        46,
+        235,
+        231
+      ],
+      "rgbaSha256": "bc23914a34a35a088257cd2dcbd15b7ade97d95a94b78e3a9c0c7a1d1a16f61c",
+      "packed": [
+        531,
+        0,
+        171,
+        189
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_03",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        66,
+        44,
+        237,
+        233
+      ]
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        0,
+        229,
+        229,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        55,
+        56,
+        234,
+        234
+      ],
+      "rgbaSha256": "4d41c1a5b91d26d4133c0f9a971e39d85736841848cb691a56b2b0f15f5af78f",
+      "packed": [
+        536,
+        196,
+        183,
+        182
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_00",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        53,
+        54,
+        236,
+        236
+      ]
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        229,
+        229,
+        458,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        43,
+        73,
+        234,
+        234
+      ],
+      "rgbaSha256": "16dc6e998d574369416af3de8664380a987c3d84752612e4916a0ae764040686",
+      "packed": [
+        564,
+        558,
+        195,
+        165
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_01",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        41,
+        71,
+        236,
+        236
+      ]
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        458,
+        229,
+        687,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        49,
+        61,
+        237,
+        234
+      ],
+      "rgbaSha256": "276745b81a02071538ee6e754e7878bcb3f3b832a587f11b56cf5db7582d07c8",
+      "packed": [
+        390,
+        380,
+        192,
+        177
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_02",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        47,
+        59,
+        239,
+        236
+      ]
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        687,
+        229,
+        916,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        48,
+        74,
+        247,
+        234
+      ],
+      "rgbaSha256": "c188de301b9ad905060df6c609461548e510efd53f87a9f96bff8f989d72573c",
+      "packed": [
+        0,
+        734,
+        203,
+        164
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_03",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        46,
+        72,
+        249,
+        236
+      ]
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        916,
+        229,
+        1145,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        40,
+        80,
+        250,
+        234
+      ],
+      "rgbaSha256": "f0dd12fae8285055e29ff1252c3605aa59c59ca363bf14d5c7a52a7b255ceb96",
+      "packed": [
+        203,
+        734,
+        214,
+        158
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_04",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        38,
+        78,
+        252,
+        236
+      ]
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        1145,
+        229,
+        1374,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        51,
+        72,
+        240,
+        234
+      ],
+      "rgbaSha256": "d43244586b9a15b8209c60c5f8355b96ce875b43751692a06989230aafd69c17",
+      "packed": [
+        371,
+        558,
+        193,
+        166
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_05",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        49,
+        70,
+        242,
+        236
+      ]
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        0,
+        458,
+        229,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        55,
+        54,
+        238,
+        234
+      ],
+      "rgbaSha256": "4362bdb51201cc9d5d493e736d9ab75e0c1c5e1cf43bdf8226edef5a04aea96b",
+      "packed": [
+        0,
+        196,
+        187,
+        184
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_00",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        53,
+        52,
+        240,
+        236
+      ]
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        229,
+        458,
+        458,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        41,
+        60,
+        248,
+        234
+      ],
+      "rgbaSha256": "6a0d9e902b22572566019e1bb1e60598ef54d9433dd28956223c7ad41632d7eb",
+      "packed": [
+        719,
+        196,
+        211,
+        178
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_01",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        39,
+        58,
+        250,
+        236
+      ]
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        458,
+        458,
+        685,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        62,
+        55,
+        234,
+        234
+      ],
+      "rgbaSha256": "949cd69ece6e5abd3f172aa69b9dde51e9cd2802949b0774ddc552d186b62c2c",
+      "packed": [
+        187,
+        196,
+        176,
+        183
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_02",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        60,
+        53,
+        236,
+        236
+      ]
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        685,
+        458,
+        912,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        27,
+        29
+      ],
+      "alphaBounds": [
+        29,
+        61,
+        237,
+        234
+      ],
+      "rgbaSha256": "b71622913863fa271cb57354a0b817634e0f48e8b63cabb19f3f1a68fea5fcfb",
+      "packed": [
+        178,
+        380,
+        212,
+        177
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_03",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        27,
+        59,
+        239,
+        236
+      ]
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        912,
+        458,
+        1145,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        25,
+        29
+      ],
+      "alphaBounds": [
+        27,
+        62,
+        241,
+        234
+      ],
+      "rgbaSha256": "2d28ccfddf7eb6fac31a58c6a4e0e2a5b6647a759336eddafc3392a2c5d719af",
+      "packed": [
+        582,
+        380,
+        218,
+        176
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_04",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        25,
+        60,
+        243,
+        236
+      ]
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        1145,
+        458,
+        1374,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        61,
+        60,
+        235,
+        234
+      ],
+      "rgbaSha256": "4ac5e257e228de5e79e9f44761a578d9993a0e846b0fa8d8b85ac1be2d762b09",
+      "packed": [
+        0,
+        380,
+        178,
+        178
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_05",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        59,
+        58,
+        237,
+        236
+      ]
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        916,
+        0,
+        1145,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        51,
+        44,
+        224,
+        232
+      ],
+      "rgbaSha256": "9c7c12bb9ddc863980297425a8ca86752f54bd084d89dd0f1b9c7c6bb57d4de5",
+      "packed": [
+        179,
+        0,
+        177,
+        192
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_00",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        49,
+        42,
+        226,
+        234
+      ]
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        1145,
+        0,
+        1374,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        64,
+        45,
+        239,
+        237
+      ],
+      "rgbaSha256": "28a4c08d25434ad7e74d094ae2c8b449a0e9e65256b7dd19a0b643eab708987d",
+      "packed": [
+        0,
+        0,
+        179,
+        196
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_01",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        62,
+        43,
+        241,
+        239
+      ]
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        0,
+        687,
+        229,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        62,
+        62,
+        239,
+        234
+      ],
+      "rgbaSha256": "7ed50367d6439911eb9d97256116d0a85faf08e048fbfc7feba7f4e800619920",
+      "packed": [
+        800,
+        380,
+        181,
+        176
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_00",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        60,
+        60,
+        241,
+        236
+      ]
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        229,
+        687,
+        458,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        66,
+        62,
+        242,
+        234
+      ],
+      "rgbaSha256": "fdb84a1c930f060759c993db7406dd64a0b33807f1d8074c2548fc450be37dd4",
+      "packed": [
+        0,
+        558,
+        180,
+        176
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_01",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        64,
+        60,
+        244,
+        236
+      ]
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        458,
+        687,
+        687,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        61,
+        63,
+        248,
+        234
+      ],
+      "rgbaSha256": "64c3d783f13eb316e4f7cec68f280b1775c19043d18c64bcff15c5737a3a7e87",
+      "packed": [
+        180,
+        558,
+        191,
+        175
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_02",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        59,
+        61,
+        250,
+        236
+      ]
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        687,
+        687,
+        916,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        41,
+        74,
+        250,
+        234
+      ],
+      "rgbaSha256": "a31d0bc1b019e149dbca800837d691c6027df84b1176da48d8e8218d0ae43868",
+      "packed": [
+        759,
+        558,
+        213,
+        164
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_03",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        39,
+        72,
+        252,
+        236
+      ]
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        916,
+        687,
+        1145,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        37,
+        89,
+        252,
+        234
+      ],
+      "rgbaSha256": "86852827170c5b851d241ef0a6819b3eb9489d1098df854b509c7138fe1c88ed",
+      "packed": [
+        417,
+        734,
+        219,
+        149
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_04",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        35,
+        87,
+        254,
+        236
+      ]
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        1145,
+        687,
+        1374,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        37,
+        111,
+        248,
+        234
+      ],
+      "rgbaSha256": "da87566bd045bf89034756c59b3ffadb2fbb1a24c28257c4022185ae02d22a00",
+      "packed": [
+        636,
+        734,
+        215,
+        127
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_05",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        35,
+        109,
+        250,
+        236
+      ]
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        0,
+        916,
+        229,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        44,
+        112,
+        252,
+        234
+      ],
+      "rgbaSha256": "2535915f82cd9d6e2a459c04b84eedab99e5bd8559447eac24a6dea813dd314e",
+      "packed": [
+        0,
+        898,
+        212,
+        126
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_06",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        42,
+        110,
+        254,
+        236
+      ]
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        229,
+        916,
+        458,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        40,
+        132,
+        250,
+        234
+      ],
+      "rgbaSha256": "b4843d73e0db754a08e5759fac439968cf86a868d9d03eeaf59bed72f34ee6d1",
+      "packed": [
+        212,
+        898,
+        214,
+        106
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_07",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        38,
+        130,
+        252,
+        236
+      ]
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        458,
+        916,
+        687,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        45,
+        135,
+        249,
+        234
+      ],
+      "rgbaSha256": "af9fb94bfa00b7fa1a0acd5bfba83879599855ecb489c8553527ec98c90c5e05",
+      "packed": [
+        426,
+        898,
+        208,
+        103
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_08",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        43,
+        133,
+        251,
+        236
+      ]
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\scorpionSnake\\generated-sheet.png",
+      "sourceSha256": "923bbde45d93725a60dd07ccccc36df58a83c1bb8252e2a07ab308de4d3bef3f",
+      "crop": [
+        687,
+        916,
+        916,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        29,
+        29
+      ],
+      "alphaBounds": [
+        44,
+        150,
+        246,
+        234
+      ],
+      "rgbaSha256": "0cdbd9d2d7a68a761971a1d88d5854b6cf834d5d7b93fe26aa9ce1063ba70d9f",
+      "packed": [
+        634,
+        898,
+        206,
+        88
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_09",
+        "x": 0,
+        "y": 163.57380319148936,
+        "width": 523.4361702127659,
+        "height": 523.4361702127659
+      },
+      "atlasTrimCrop": [
+        42,
+        148,
+        248,
+        236
+      ]
+    }
+  ],
+  "orientation": {
+    "authoredFacing": "left",
+    "runtimeFacing": "left",
+    "wholeCanvasMirrored": false
+  },
+  "actionAnchorCorrection": {
+    "source": "reports\\monster-frame-migration-20261110\\corrected-cave\\scorpionSnake\\grounding-correction-report.json",
+    "proof": [
+      {
+        "frame": "idle_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          65,
+          46,
+          236,
+          234
+        ],
+        "afterBounds": [
+          65,
+          46,
+          236,
+          234
+        ]
+      },
+      {
+        "frame": "idle_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          69,
+          47,
+          234,
+          230
+        ],
+        "afterBounds": [
+          69,
+          47,
+          234,
+          230
+        ]
+      },
+      {
+        "frame": "idle_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          68,
+          54,
+          237,
+          233
+        ],
+        "afterBounds": [
+          68,
+          54,
+          237,
+          233
+        ]
+      },
+      {
+        "frame": "idle_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          68,
+          46,
+          235,
+          231
+        ],
+        "afterBounds": [
+          68,
+          46,
+          235,
+          231
+        ]
+      },
+      {
+        "frame": "move_00",
+        "deltaY": 12,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          55,
+          44,
+          234,
+          222
+        ],
+        "afterBounds": [
+          55,
+          56,
+          234,
+          234
+        ]
+      },
+      {
+        "frame": "move_01",
+        "deltaY": 25,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          43,
+          48,
+          234,
+          209
+        ],
+        "afterBounds": [
+          43,
+          73,
+          234,
+          234
+        ]
+      },
+      {
+        "frame": "move_02",
+        "deltaY": 24,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          49,
+          37,
+          237,
+          210
+        ],
+        "afterBounds": [
+          49,
+          61,
+          237,
+          234
+        ]
+      },
+      {
+        "frame": "move_03",
+        "deltaY": 26,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          48,
+          48,
+          247,
+          208
+        ],
+        "afterBounds": [
+          48,
+          74,
+          247,
+          234
+        ]
+      },
+      {
+        "frame": "move_04",
+        "deltaY": 27,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          40,
+          53,
+          250,
+          207
+        ],
+        "afterBounds": [
+          40,
+          80,
+          250,
+          234
+        ]
+      },
+      {
+        "frame": "move_05",
+        "deltaY": 19,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          51,
+          53,
+          240,
+          215
+        ],
+        "afterBounds": [
+          51,
+          72,
+          240,
+          234
+        ]
+      },
+      {
+        "frame": "attack_00",
+        "deltaY": 11,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          55,
+          43,
+          238,
+          223
+        ],
+        "afterBounds": [
+          55,
+          54,
+          238,
+          234
+        ]
+      },
+      {
+        "frame": "attack_01",
+        "deltaY": 19,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          41,
+          41,
+          248,
+          215
+        ],
+        "afterBounds": [
+          41,
+          60,
+          248,
+          234
+        ]
+      },
+      {
+        "frame": "attack_02",
+        "deltaY": 18,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          62,
+          37,
+          234,
+          216
+        ],
+        "afterBounds": [
+          62,
+          55,
+          234,
+          234
+        ]
+      },
+      {
+        "frame": "attack_03",
+        "deltaY": 21,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          29,
+          40,
+          237,
+          213
+        ],
+        "afterBounds": [
+          29,
+          61,
+          237,
+          234
+        ]
+      },
+      {
+        "frame": "attack_04",
+        "deltaY": 20,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          27,
+          42,
+          241,
+          214
+        ],
+        "afterBounds": [
+          27,
+          62,
+          241,
+          234
+        ]
+      },
+      {
+        "frame": "attack_05",
+        "deltaY": 19,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          61,
+          41,
+          235,
+          215
+        ],
+        "afterBounds": [
+          61,
+          60,
+          235,
+          234
+        ]
+      },
+      {
+        "frame": "hurt_00",
+        "deltaY": 5,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          51,
+          39,
+          224,
+          227
+        ],
+        "afterBounds": [
+          51,
+          44,
+          224,
+          232
+        ]
+      },
+      {
+        "frame": "hurt_01",
+        "deltaY": 5,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          64,
+          40,
+          239,
+          232
+        ],
+        "afterBounds": [
+          64,
+          45,
+          239,
+          237
+        ]
+      },
+      {
+        "frame": "die_00",
+        "deltaY": 25,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          62,
+          37,
+          239,
+          209
+        ],
+        "afterBounds": [
+          62,
+          62,
+          239,
+          234
+        ]
+      },
+      {
+        "frame": "die_01",
+        "deltaY": 25,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          66,
+          37,
+          242,
+          209
+        ],
+        "afterBounds": [
+          66,
+          62,
+          242,
+          234
+        ]
+      },
+      {
+        "frame": "die_02",
+        "deltaY": 24,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          61,
+          39,
+          248,
+          210
+        ],
+        "afterBounds": [
+          61,
+          63,
+          248,
+          234
+        ]
+      },
+      {
+        "frame": "die_03",
+        "deltaY": 12,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          41,
+          62,
+          250,
+          222
+        ],
+        "afterBounds": [
+          41,
+          74,
+          250,
+          234
+        ]
+      },
+      {
+        "frame": "die_04",
+        "deltaY": 16,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          37,
+          73,
+          252,
+          218
+        ],
+        "afterBounds": [
+          37,
+          89,
+          252,
+          234
+        ]
+      },
+      {
+        "frame": "die_05",
+        "deltaY": 22,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          37,
+          89,
+          248,
+          212
+        ],
+        "afterBounds": [
+          37,
+          111,
+          248,
+          234
+        ]
+      },
+      {
+        "frame": "die_06",
+        "deltaY": 20,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          44,
+          92,
+          252,
+          214
+        ],
+        "afterBounds": [
+          44,
+          112,
+          252,
+          234
+        ]
+      },
+      {
+        "frame": "die_07",
+        "deltaY": 21,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          40,
+          111,
+          250,
+          213
+        ],
+        "afterBounds": [
+          40,
+          132,
+          250,
+          234
+        ]
+      },
+      {
+        "frame": "die_08",
+        "deltaY": 19,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          45,
+          116,
+          249,
+          215
+        ],
+        "afterBounds": [
+          45,
+          135,
+          249,
+          234
+        ]
+      },
+      {
+        "frame": "die_09",
+        "deltaY": 22,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          44,
+          128,
+          246,
+          212
+        ],
+        "afterBounds": [
+          44,
+          150,
+          246,
+          234
+        ]
+      }
+    ],
+    "method": "Reviewed action/landed-pose translation only; exact trimmed pixels preserved; no scale/timing/facing change"
+  },
+  "atlasOptimization": {
+    "id": "scorpionSnake",
+    "oldAtlasSize": [
+      2304,
+      1152
+    ],
+    "newAtlasSize": [
+      1024,
+      1024
+    ],
+    "oldRgbaMiB": 10.125,
+    "newRgbaMiB": 4.0,
+    "exactFullFrameRgbaRoundtrips": 28,
+    "maximumPixelWorldCoordinateError": 5.684341886080802e-14,
+    "padding": 2,
+    "method": "Atlas-only transparent crop; region size and center compensation; no resampling or source frame edits",
+    "applied": true
+  }
+}

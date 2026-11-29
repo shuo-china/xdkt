@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2",
+  "options": {
+    "model": "gpt-image-2",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  "promptSha256": "c09a9872c4139e8e40d8f0901add66b59157536b0d145fb91be47e753053f0d1",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\art-source\\maps\\zuma-open-sanctuary-installed-20261113\\references\\violet-pillar.png",
+      "sha256": "335c0e8c6dcf8f5f919d27a2a908b371d5a574d9ac2709b8b830ff135243697a",
+      "size": [
+        44,
+        85
+      ],
+      "mime": "image/png",
+      "bytes": 6748
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\maps\\zuma-open-sanctuary-installed-20261113\\generated\\violet-pillar",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": "medium",
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "5fdac3503cd2c910b71610006f95f3e8ef9b6631fe50585ac64b139bccb52a0a",
+  "estimate": {
+    "usd": 0.053,
+    "currency": "USD",
+    "basis": "1 output_image x 0.053 = 0.053 USD list price (verified 2026-10-06); excludes tax and rejected attempts; input image and text tokens are not included",
+    "pricesVersion": "2026-10-06",
+    "items": [
+      {
+        "unit": "output_image",
+        "quantity": 1,
+        "usdEach": 0.053,
+        "usd": 0.053,
+        "source": "https://developers.openai.com/api/docs/guides/image-generation",
+        "verifiedAt": "2026-10-06",
+        "quality": "medium",
+        "size": "1024x1024"
+      }
+    ]
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "calls": 1,
+    "estimateUsd": 0.053,
+    "apiHost": "api.openai.com"
+  },
+  "status": "done",
+  "clientRequestId": "eb310968595249f88739df39124fbff5",
+  "receipt": {
+    "startedAt": "2026-11-13T15:07:42.712Z",
+    "submittedAt": "2026-11-13T15:07:42.716Z",
+    "completedAt": "2026-11-13T15:08:19.047Z",
+    "wallMs": 36335,
+    "providerMs": 36313,
+    "attempt": 1,
+    "purpose": "Approved Zuma map independent violet-pillar",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "E:\\game\\Project",
+    "reservationId": "03cb1fa8622040d7ad1202cb97bb889d",
+    "status": "done"
+  },
+  "providerRequestId": "req_f6295aa3f2344dbc90a23d2ff21ebdc4",
+  "artifact": {
+    "path": "generated.png",
+    "bytes": 1034452,
+    "sha256": "a08dbde28a2eb967ddc053386de6407b60717fe8ee669a4266f1fa5f3a33cf16",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "hasAlphaChannel": false
+  },
+  "returnedModel": null,
+  "providerUsage": {
+    "input_tokens": 341,
+    "output_tokens": 1756,
+    "total_tokens": 2097
+  }
+}

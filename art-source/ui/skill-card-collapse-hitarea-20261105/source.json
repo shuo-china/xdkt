@@ -1,0 +1,24 @@
+{
+  "revision": "skill-card-collapse-hitarea-20261105",
+  "appearanceRevision": "skill-list-expanded-20261105",
+  "runtime": "assets/scripts/SkillListPanel.ts",
+  "sha256": "7922b52db5f1c1f819fec655f7494a40f7b81bc66e1b4efc0c2d00d8836a5de7",
+  "change": "Expanded row receives normal tap; child action/header hit areas stop bubbling. Existing drag cancellation is retained.",
+  "compiled": [
+    "build/web-desktop/assets/main/index.js.map"
+  ],
+  "runtimeAdded": 0,
+  "runtimeDeleted": 0,
+  "imageGenerationCalls": 0,
+  "paidApiCalls": 0,
+  "validation": {
+    "typecheck": "passed",
+    "build": "Creator exit 36 + finish-build passed",
+    "browser": "IAB 651x622 native marked-body click, header, arrow, upgrade isolation, drag/scroll, unchanged project saves; error/warn 0",
+    "notRun": [
+      "full npm",
+      "independent Chrome/Edge",
+      "physical mobile device"
+    ]
+  }
+}

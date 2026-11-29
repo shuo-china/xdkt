@@ -1,0 +1,29 @@
+会员升级页面重新设计 — membership-redesign-20261115
+
+已应用到当前游戏，NPC会员入口与商店会员入口使用同一新版公共弹窗。
+上方为皇冠与当前/下一等级卡，中间为四项会员权益对比，升级后列以浅绿色突出。
+底部直接调用世界地图目的地弹窗的 ResourceSummary.resourceHeading/resourceAmount，
+使用相同92×92紫框、原金币/元宝透明图，数值顺序为消耗/持有；零金币消耗如实显示。
+操作按钮复用世界地图弹窗相同的装备详情蓝色三段素材及轮廓。
+
+继续使用 EconomyStore 的真实会员等级、属性加成、费用、成功率与原子扣费事务，
+未修改配表、经济、存档键、公共弹窗素材及世界地图。资源不足显示红色费用和真实错误；
+满级时显示最高等级与已满级，点击不会扣费。开窗改变视口时沿用人物/装备详情的画布同步，
+按钮触区至少44 CSS像素，公共关闭继续由公共模板提供。
+
+自身运行变更：MembershipUpgradePanel.ts、PopupManager.ts、PopupSkin.ts，共3既有TS；
+0运行增删、0 PNG修改、0生图。同期SkillListPanel.ts改动保留，未认证其完整流程。
+
+验证：typecheck、完整npm测试、Creator构建及finish通过；当前78完整TS源码映射、31完整JSON
+与编译一致，9400 HTTP主构建身份通过。独立Chrome上下文检查390×844、320×568、320×844、
+1280×900：两个会员入口、资源与地图弹窗素材完全一致、正常真实升级/扣费/属性变化、
+资源不足不写入、满级不写入、公共关闭/Escape分层返回、缩放与刷新持久化均通过，error/warn均0。
+未访问用户正式浏览器或真实存档，未测实体手机和原生触摸。
+
+保留首次缩放检查失败与源码换行比较的修正记录；Creator两条已有配置提示见qa-history-notices.json。
+before不可覆盖。权威art-source/ui/membership-upgrade-active.json指向同名registration.json。
+旧membership-panel.py只读核验转当前，旧prepare/register拒绝回退。
+
+复核：python -X utf8 tools/membership-redesign.py verify / compiled / http
+浏览器：node tools/membership-redesign-test.cjs
+截图：reports/membership-redesign-20261115/after-390.png、after-320-short.png、after-desktop.png。

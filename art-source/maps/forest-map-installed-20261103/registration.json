@@ -1,0 +1,83 @@
+{
+  "revision": "forest-map-installed-20261103",
+  "source": "Demo/assets/resources/data/maps/novice-camp.json",
+  "sourceRevision": "forest-approved-v4-20261103",
+  "surfaceRevision": "forest-shore-native-transition-20261103",
+  "sourceMapSha256": "6e8b8b44703f46d5a435c9860e4606deec7d7c2603715b20e22e34e4612ab103",
+  "runtimeMap": "data/maps/novice-camp.json",
+  "worldSize": [
+    192,
+    192
+  ],
+  "textures": 271,
+  "props": 3329,
+  "spawnPlacements": [
+    {
+      "kind": "chickenSpawns",
+      "requested": {
+        "x": -71.75,
+        "y": 6.75
+      },
+      "actual": {
+        "x": -71.75,
+        "y": 6.75
+      }
+    },
+    {
+      "kind": "chickenSpawns",
+      "requested": {
+        "x": -69.75,
+        "y": 6.75
+      },
+      "actual": {
+        "x": -69.75,
+        "y": 6.75
+      }
+    },
+    {
+      "kind": "deerSpawns",
+      "requested": {
+        "x": -77.75,
+        "y": 8.75
+      },
+      "actual": {
+        "x": -77.75,
+        "y": 8.75
+      }
+    },
+    {
+      "kind": "deerSpawns",
+      "requested": {
+        "x": -79.75,
+        "y": 8.75
+      },
+      "actual": {
+        "x": -79.75,
+        "y": 8.75
+      }
+    },
+    {
+      "kind": "redSnakeSpawns",
+      "requested": {
+        "x": -72.75,
+        "y": 3.75
+      },
+      "actual": {
+        "x": -72.75,
+        "y": 4.75
+      }
+    },
+    {
+      "kind": "redSnakeSpawns",
+      "requested": {
+        "x": -70.75,
+        "y": 3.75
+      },
+      "actual": {
+        "x": -70.75,
+        "y": 3.75
+      }
+    }
+  ],
+  "notes": "Independent Project map; original Project actor density, monster stats and drop behavior retained. No new image generation."
+}

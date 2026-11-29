@@ -1,0 +1,22 @@
+{
+  "installed": true,
+  "counts": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "total": 44,
+  "build": true,
+  "typecheck": true,
+  "npmTests": true,
+  "sheepCombat400ms": true,
+  "runtimeFourActionsAndTransitions": true,
+  "actualGameDeathRespawn": true,
+  "noHurt": true,
+  "noDesktopControl": true,
+  "source": "approved existing sheep videos; approved death imagegen sheet",
+  "scale": "right D2 reference47px -> texture94px, world188; fixed ground registration; no per-frame rescaling",
+  "compiledPngAtlasHashesMatch": true,
+  "mapSpawnConfigurationChanged": false
+}

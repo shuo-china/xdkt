@@ -1,0 +1,216 @@
+{
+  "route": "builtin imagegen only",
+  "newGenerationCalls": 1,
+  "raw": "creation/balanced.png",
+  "rawSha256": "45412883ce96546769a2cbf41bd37d010e53d3935f56d45af225e32ed7cabfee",
+  "crop": [
+    208,
+    0,
+    1117,
+    1194
+  ],
+  "canvas": [
+    515,
+    768
+  ],
+  "runtimeAlphaBox": [
+    4,
+    51,
+    511,
+    717
+  ],
+  "uniformScale": 0.33783783783783783,
+  "visibleCenter": [
+    2842.5,
+    3732.305194805195
+  ],
+  "visibleSize": [
+    171.28378378378378,
+    225.0
+  ],
+  "priorVisibleSize": [
+    137.43975903614458,
+    180.0
+  ],
+  "linearEnlargement": 1.25,
+  "areaEnlargement": 1.5625,
+  "targetInkRows": 12,
+  "glyphsRemainIllegible": true,
+  "paintedMainAxisDegrees": -29.825211814952866,
+  "gridMainAxisDegrees": -31.444612433640785,
+  "axisDifferenceDegrees": 1.6194006186879193,
+  "whole4x4DiamondMaxRatio": 0.5514969680768742,
+  "priorProp": {
+    "assetId": "town-noticeboard",
+    "x": 2842.5,
+    "y": 3836.4015803473635,
+    "scale": 0.2710843373493976,
+    "width": 139.60843373493975,
+    "height": 208.19277108433732,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "rotation": 0,
+    "layer": "objects",
+    "depth": 3782.305194805195,
+    "role": "decoration",
+    "editorId": "noticeboard",
+    "spriteIndex": 0,
+    "flipX": false,
+    "gridFootprint": {
+      "col": 2,
+      "row": 4,
+      "columns": 2,
+      "rows": 2,
+      "wholeSpriteCentered": true
+    }
+  },
+  "newProp": {
+    "assetId": "town-noticeboard",
+    "x": 2842.5,
+    "y": 3862.0349245349244,
+    "scale": 0.33783783783783783,
+    "width": 173.98648648648648,
+    "height": 259.4594594594595,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "rotation": 0,
+    "layer": "objects",
+    "depth": 3794.805194805195,
+    "role": "decoration",
+    "editorId": "noticeboard",
+    "spriteIndex": 0,
+    "flipX": false,
+    "gridFootprint": {
+      "col": 1,
+      "row": 3,
+      "columns": 4,
+      "rows": 4,
+      "wholeSpriteCentered": true
+    }
+  },
+  "oldBlocker": {
+    "id": "noticeboard-base",
+    "kind": "segment",
+    "a": [
+      2788.6897590361446,
+      3812.5461586606166
+    ],
+    "b": [
+      2896.5813253012047,
+      3752.3654357690502
+    ],
+    "radius": 9
+  },
+  "newBlocker": {
+    "id": "noticeboard-base",
+    "kind": "segment",
+    "a": [
+      2775.439189189189,
+      3832.6430326430327
+    ],
+    "b": [
+      2908.885135135135,
+      3756.967356967357
+    ],
+    "radius": 11.25
+  },
+  "restoredPriorCells": [
+    [
+      117,
+      89
+    ],
+    [
+      117,
+      90
+    ],
+    [
+      118,
+      87
+    ],
+    [
+      118,
+      88
+    ],
+    [
+      118,
+      89
+    ],
+    [
+      119,
+      87
+    ]
+  ],
+  "newBlockedCells": [
+    [
+      117,
+      89
+    ],
+    [
+      117,
+      90
+    ],
+    [
+      117,
+      91
+    ],
+    [
+      118,
+      87
+    ],
+    [
+      118,
+      88
+    ],
+    [
+      118,
+      89
+    ],
+    [
+      118,
+      90
+    ],
+    [
+      119,
+      86
+    ],
+    [
+      119,
+      87
+    ],
+    [
+      119,
+      88
+    ],
+    [
+      120,
+      86
+    ]
+  ],
+  "changedCollisionCells": [
+    [
+      117,
+      91
+    ],
+    [
+      118,
+      90
+    ],
+    [
+      119,
+      86
+    ],
+    [
+      119,
+      88
+    ],
+    [
+      120,
+      86
+    ]
+  ],
+  "runtimeDimensionsMetaAndUuidUnchanged": true
+}

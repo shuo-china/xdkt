@@ -1,0 +1,686 @@
+{
+  "revision": "town-reference-interior-20261112",
+  "route": "host_image:built-in-imagegen + existing registered PNGs",
+  "assets": {
+    "tavern": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\tavern.png",
+      "sourceSha256": "c8e21ca8740d702a1b7ec20e338b6cc38b8bdde6c7eabf1d84d0d3aaef0ede60",
+      "box": null,
+      "alphaCrop": [
+        115,
+        123,
+        1140,
+        1104
+      ]
+    },
+    "subject-smith-building": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\forge.png",
+      "sourceSha256": "db72466d23e39aac56fdc3a3543c6043e7c62efac508a85f40272928a3e9fe0d",
+      "box": null,
+      "alphaCrop": [
+        168,
+        60,
+        1321,
+        1030
+      ]
+    },
+    "tailor": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\tailor.png",
+      "sourceSha256": "3e528fbd300dff3a716b68f12baa6d3e8bee5571b93a26ffe546c05f67ce0398",
+      "box": null,
+      "alphaCrop": [
+        258,
+        52,
+        1200,
+        1028
+      ]
+    },
+    "gemshop": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\gemshop.png",
+      "sourceSha256": "25e2060f69210038680b4e670d724ea6589f4a22045f08540ea975bc401578b7",
+      "box": null,
+      "alphaCrop": [
+        140,
+        79,
+        1095,
+        1119
+      ]
+    },
+    "cottage": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\cottage.png",
+      "sourceSha256": "984452677b1ad081391529ca87fdace14b398a28c269f9d8c803c07217b815e3",
+      "box": null,
+      "alphaCrop": [
+        249,
+        111,
+        1060,
+        1038
+      ]
+    },
+    "pond": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\pond.png",
+      "sourceSha256": "61d58895a046d5f5a24053db32088e85cb3cd95ece49f1a740a1e2041e382435",
+      "box": null,
+      "alphaCrop": [
+        72,
+        96,
+        1491,
+        922
+      ]
+    },
+    "picnic-table": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "alphaCrop": [
+        45,
+        116,
+        404,
+        376
+      ]
+    },
+    "lamp": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "alphaCrop": [
+        131,
+        55,
+        299,
+        393
+      ]
+    },
+    "clothing-rack": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "alphaCrop": [
+        35,
+        59,
+        368,
+        393
+      ]
+    },
+    "weapon-rack": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "alphaCrop": [
+        50,
+        39,
+        381,
+        387
+      ]
+    },
+    "fruit-cart": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "alphaCrop": [
+        31,
+        27,
+        359,
+        379
+      ]
+    },
+    "market-table": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "alphaCrop": [
+        31,
+        83,
+        367,
+        375
+      ]
+    },
+    "wagon": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "alphaCrop": [
+        47,
+        30,
+        396,
+        385
+      ]
+    },
+    "fence": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "alphaCrop": [
+        44,
+        72,
+        355,
+        350
+      ]
+    },
+    "bunting": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\furniture-kit.png",
+      "sourceSha256": "80162eb96af7ac42ea54d60c03867cf3eed1f94bb60881288ba67dc233c573c2",
+      "box": [
+        836,
+        836,
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        27,
+        40,
+        381,
+        358
+      ]
+    },
+    "tree-round": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "alphaCrop": [
+        76,
+        81,
+        343,
+        385
+      ]
+    },
+    "tree-tall": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "alphaCrop": [
+        63,
+        63,
+        354,
+        385
+      ]
+    },
+    "tree-pine": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "alphaCrop": [
+        89,
+        57,
+        331,
+        388
+      ]
+    },
+    "flowers-pink": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "alphaCrop": [
+        61,
+        117,
+        367,
+        304
+      ]
+    },
+    "flowers-yellow": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "alphaCrop": [
+        59,
+        122,
+        357,
+        301
+      ]
+    },
+    "flowers-white": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "alphaCrop": [
+        49,
+        115,
+        364,
+        304
+      ]
+    },
+    "bush": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "alphaCrop": [
+        64,
+        90,
+        360,
+        325
+      ]
+    },
+    "rocks": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "alphaCrop": [
+        54,
+        124,
+        342,
+        306
+      ]
+    },
+    "lilies": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\ecology-kit.png",
+      "sourceSha256": "db37143bb32e4f288fa559b8e4c19d32b8c963733a7337c171a5d629ef3f4b3d",
+      "box": [
+        836,
+        836,
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        41,
+        123,
+        345,
+        295
+      ]
+    },
+    "subject-smith-npc": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "alphaCrop": [
+        113,
+        54,
+        459,
+        492
+      ]
+    },
+    "subject-bloodstone-npc": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "alphaCrop": [
+        111,
+        56,
+        369,
+        492
+      ]
+    },
+    "subject-vip-npc": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "alphaCrop": [
+        73,
+        34,
+        409,
+        489
+      ]
+    },
+    "subject-recycle-npc": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "alphaCrop": [
+        132,
+        42,
+        433,
+        480
+      ]
+    },
+    "villager-woman": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "alphaCrop": [
+        115,
+        45,
+        368,
+        478
+      ]
+    },
+    "villager-explorer": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\people-kit.png",
+      "sourceSha256": "42989a85dc861d57ad04a0200d7062dfce00fc68902ff33a15e409a62fd41353",
+      "box": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "alphaCrop": [
+        68,
+        36,
+        397,
+        481
+      ]
+    },
+    "bench": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "alphaCrop": [
+        106,
+        109,
+        467,
+        464
+      ]
+    },
+    "anvil": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "alphaCrop": [
+        80,
+        107,
+        396,
+        471
+      ]
+    },
+    "smith-workbench": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "alphaCrop": [
+        33,
+        108,
+        434,
+        464
+      ]
+    },
+    "barrels": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "alphaCrop": [
+        105,
+        71,
+        444,
+        426
+      ]
+    },
+    "crates-sacks": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "alphaCrop": [
+        42,
+        88,
+        449,
+        417
+      ]
+    },
+    "bar-counter": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\utility-kit.png",
+      "sourceSha256": "120ef46d15c7e44d24365056a588104b317f58a27ad4bfead399fb5faa506358",
+      "box": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "alphaCrop": [
+        34,
+        82,
+        434,
+        436
+      ]
+    },
+    "mengzhong-center-teleport-stone": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\crystal-counter-kit.png",
+      "sourceSha256": "93bbb526252e7a7e0989a58af8b4013176ac35693065225d822af34f9368a3a0",
+      "box": [
+        0,
+        0,
+        585,
+        887
+      ],
+      "alphaCrop": [
+        64,
+        213,
+        543,
+        692
+      ]
+    },
+    "subject-bloodstone-building": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\crystal-counter-kit.png",
+      "sourceSha256": "93bbb526252e7a7e0989a58af8b4013176ac35693065225d822af34f9368a3a0",
+      "box": [
+        585,
+        0,
+        1126,
+        887
+      ],
+      "alphaCrop": [
+        29,
+        237,
+        483,
+        699
+      ]
+    },
+    "low-market-table": {
+      "art_source": "host_image",
+      "route": "built-in-imagegen",
+      "source": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\crystal-counter-kit.png",
+      "sourceSha256": "93bbb526252e7a7e0989a58af8b4013176ac35693065225d822af34f9368a3a0",
+      "box": [
+        1126,
+        0,
+        1774,
+        887
+      ],
+      "alphaCrop": [
+        39,
+        311,
+        596,
+        668
+      ]
+    },
+    "subject-merchant-building": {
+      "art_source": "existing",
+      "source": "E:\\game\\Project\\assets\\resources\\maps\\mengzhong-natural\\subject-merchant-building.png",
+      "sourceSha256": "8238469e790067db6d108dc68a166d94731cf993b51f952b517559b50f85f69f",
+      "previousRevision": "town-native-terrain-edges-20261112"
+    }
+  },
+  "generatedCalls": 12,
+  "externalApiCalls": 0
+}

@@ -1,0 +1,10 @@
+{
+  "retainedHistory": [
+    "Initial test bounds included descendants outside viewport masks; corrected to node own UI corners.",
+    "Initial resize test assumed the scrollable map title was fixed; only initial title visibility is required. Map/footer and live dialog bounds remain asserted after resize.",
+    "Concurrent public rebuilds temporarily removed application.js; initial browser load and primary compilation attempts failed. Later independent/main compiled, HTTP and browser checks passed.",
+    "Initial full-copy source recheck changed during concurrent rebuild. Candidate was retained, then independently verified for both own complete TS, all 31 JSON, nine exact PNGs, HTTP identity and the final browser suite. No initial full-file freeze pass is claimed.",
+    "Earlier local QA runs reported ERR_NO_BUFFER_SPACE and ERR_CONNECTION_REFUSED under the per-request threaded/logging Python static server. It was replaced by quiet async Node serving; the final suite also uses a fresh Chrome process per case.",
+    "Existing Creator plugin build-version and compression configuration messages are not changed by this task."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "styleReference": "../gongsha-figure-one-20261123/figure-one.png",
+  "layers": {
+    "liehuo-frames": {
+      "frames": 6,
+      "original": "1cee8cd09b79124455140eb497ce075b0a5890f1161278b25fed659926590034",
+      "generation": "28dbdc5a0fde9758ad016679d39bc3ab68770c876603dfbe619ab0e2578aec8e"
+    },
+    "kaitian-long-blade": {
+      "frames": 6,
+      "original": "18d6a23a4a6bef02ddddc0990ad196310b13e3d8ba674391f1a138b9a27aa698",
+      "generation": "d2aa5665523b84daa62806c0355d2b1d2769cb6bc1eeeadc7f368f6c5ae1ccb2"
+    },
+    "kaitian-long-wave": {
+      "frames": 5,
+      "original": "e69ef66463f2235aa1fc03ff3106e70e28d09be678fc398ed364c69fcbc0b95b",
+      "generation": "acfaa21cd6b7f864785a0eb1019e36ca7851ce770e568cedd54755e54137d899"
+    },
+    "zhuri": {
+      "frames": 6,
+      "original": "032f801f8f7b3f2c1e068d788737a2991cde6296437c5c95046030eaa3500be6",
+      "generation": "84dd722e6ed9a87fc919d596cd93c61d46b223287acfc67930554a24f1b8b0dd"
+    }
+  },
+  "receipts": [
+    {
+      "master": "art-source/skills/sword-family-figure-one-20261123/liehuo-frames.png",
+      "runtime": "assets/resources/art/liehuo-frames.png",
+      "sha256": "a2f8b52b3bf11b02ec67e2ffc6388bf8b582facc4c73af07637c48f1171e0c7e"
+    },
+    {
+      "master": "art-source/skills/sword-family-figure-one-20261123/kaitian-long-blade.png",
+      "runtime": "assets/resources/art/kaitian-long-blade.png",
+      "sha256": "74a6f41fb6e8189681fbb078d8c8334eff08ba7d7d3026eaa8f2a33d4e952141"
+    },
+    {
+      "master": "art-source/skills/sword-family-figure-one-20261123/kaitian-long-wave.png",
+      "runtime": "assets/resources/art/kaitian-long-wave.png",
+      "sha256": "c2c9ee63e3d98480f24094432053107c9e226f37f0e2fdd016a69656d6f6bc92"
+    },
+    {
+      "master": "art-source/skills/sword-family-figure-one-20261123/zhuri.png",
+      "runtime": "assets/resources/art/zhuri.png",
+      "sha256": "2a979651cf2f790ecec2fb1e3538778408040696579f5a1684eb730b50543c51"
+    }
+  ]
+}

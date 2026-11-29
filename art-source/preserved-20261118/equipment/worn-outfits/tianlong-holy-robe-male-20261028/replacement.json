@@ -1,0 +1,298 @@
+{
+  "enabled": true,
+  "outfitId": "tianlong-holy-robe-male-20261028",
+  "name": "天龙圣衣·男",
+  "tool": "image_gen built-in",
+  "master": "art-source/outfits/tianlong-holy-robe-male-20261028/master-final.png",
+  "prompt": "art-source/outfits/tianlong-holy-robe-male-20261028/prompt.txt",
+  "alphaFloor": 4,
+  "atlasPixelFormat": "premultiplied-rgba",
+  "packedRotation": 90,
+  "patches": [
+    {
+      "region": "archer23",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer23.png",
+      "rect": [
+        943,
+        89,
+        188,
+        102
+      ],
+      "rotated": false,
+      "sheetRect": [
+        8,
+        8,
+        188,
+        102
+      ]
+    },
+    {
+      "region": "archer18",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer18.png",
+      "rect": [
+        1592,
+        66,
+        91,
+        125
+      ],
+      "rotated": true,
+      "sheetRect": [
+        212,
+        8,
+        125,
+        91
+      ]
+    },
+    {
+      "region": "archer15",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer15.png",
+      "rect": [
+        1548,
+        14,
+        129,
+        51
+      ],
+      "rotated": false,
+      "sheetRect": [
+        353,
+        8,
+        129,
+        51
+      ]
+    },
+    {
+      "region": "archer19",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer19.png",
+      "rect": [
+        1321,
+        99,
+        100,
+        92
+      ],
+      "rotated": true,
+      "sheetRect": [
+        8,
+        126,
+        92,
+        100
+      ]
+    },
+    {
+      "region": "archer20",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer20.png",
+      "rect": [
+        1321,
+        14,
+        96,
+        84
+      ],
+      "rotated": true,
+      "sheetRect": [
+        116,
+        126,
+        84,
+        96
+      ]
+    },
+    {
+      "region": "zuojiao",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/zuojiao.png",
+      "rect": [
+        446,
+        15,
+        78,
+        49
+      ],
+      "rotated": false,
+      "sheetRect": [
+        216,
+        126,
+        78,
+        49
+      ]
+    },
+    {
+      "region": "archer21",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer21.png",
+      "rect": [
+        605,
+        2,
+        68,
+        65
+      ],
+      "rotated": true,
+      "sheetRect": [
+        310,
+        126,
+        65,
+        68
+      ]
+    },
+    {
+      "region": "archer16",
+      "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/archer16.png",
+      "rect": [
+        800,
+        2,
+        69,
+        68
+      ],
+      "rotated": true,
+      "sheetRect": [
+        397,
+        126,
+        68,
+        69
+      ]
+    }
+  ],
+  "backAccessory": {
+    "sprite": "art-source/outfits/tianlong-holy-robe-male-20261028/parts/back-accessory.png",
+    "config": "art-source/outfits/tianlong-holy-robe-male-20261028/back-config.json"
+  },
+  "extraSources": [
+    "art-source/outfits/tianlong-holy-robe-male-20261028/reference-source.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/variables.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/packing.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/legs-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/back-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/back-a2-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/far-leg-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/back-a3-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/candidate-sources.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/requirements.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/view-skirt-v2-20261028/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/requirements.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/anchor-measurement.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/a2-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/a3-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/template-snapshot.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/generated-a1.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/generated-a2.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/generated-a3-canvas.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/generated-a3.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/variables.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-angle-v3-20261028/lineweight.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-oblique-v5-20261029/scope.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-oblique-v5-20261029/latest-direction.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-oblique-v5-20261029/selection.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-oblique-v5-20261029/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-oblique-v5-20261029/back-config.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-reference-unified-v3-20261029/scope.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-reference-unified-v3-20261029/selection.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-reference-unified-v3-20261029/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-reference-unified-v3-20261029/back-config.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-upward-heads-v5-20261029/scope.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-upward-heads-v5-20261029/selection.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-upward-heads-v5-20261029/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/back-upward-heads-v5-20261029/back-config.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/candidate-human.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/edit-target.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/generated-a1-on-light.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/generated-a1.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/packing.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/prompt-a1.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/reference-source.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/selection.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/template-snapshot.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-back-config.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-generation-record.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-human.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-packing.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-replacement.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/before-selections.json",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/original-common-scale-3x.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/original-human-atlas.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/original-outfit-parts.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/original-parts-and-atlas.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/original-wearing-reference.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/reference-design.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/wangzhe-feet-reference.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/wangzhe-parts-and-wearing.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer15.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer16.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer18.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer21.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/archer23.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/back-accessory.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts/zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer15.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer16.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer18.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer21.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/archer23.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/references/parts-native/zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/edit-target-a2.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/generated-a2.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-wangzhe-v6-20261030/prompt-a2.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/before-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/before-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/before-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/candidate-human.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/generated-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/generated-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/mapped-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/mapped-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/mapped-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/original-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/original-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/original-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/parts-comparison.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/prompt-archer19.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/prompt-archer20.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-original-worn-v7-20261030/zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/before-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/before-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/before-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/candidate-human.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/generated-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/generated-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/mapped-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/mapped-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/mapped-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/original-archer19.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/original-archer20.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/original-zuojiao.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/parts-comparison.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/rejected-near-integration-prompt.txt",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/rejected-near-integration.png",
+    "art-source/outfits/tianlong-holy-robe-male-20261028/feet-no-extras-v8-20261030/zuojiao.png"
+  ],
+  "activeRevision": {
+    "id": "view-skirt-v2-20261028",
+    "scope": [
+      "archer19",
+      "archer20",
+      "back-accessory"
+    ],
+    "userCorrection": "外侧布长、内侧布短；脚向沿用原版各自投影；双龙三分之四投影且站立尽量露出龙头。"
+  },
+  "backRevision": {
+    "id": "back-upward-heads-v5-20261029",
+    "scope": "Approved Tianlong twin-dragon identity, with gold/ivory fins curling upward and raised heads exposed above the hero hair; original mild camera and root inclination retained."
+  },
+  "feetRevision": {
+    "id": "feet-no-extras-v8-20261030",
+    "regions": [
+      "archer19",
+      "archer20",
+      "zuojiao"
+    ],
+    "reference": "Original game size and toe direction retained; unpainted protruding wedges removed from the three boot shapes."
+  }
+}

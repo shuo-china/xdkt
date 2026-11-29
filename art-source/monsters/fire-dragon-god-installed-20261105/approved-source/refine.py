@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path(__file__).with_name('viewer.js');s=p.read_text()
+s=s.replace('near:{px:210,py:55,x:525,y:620,s:1},far:{px:60,py:230,x:770,y:715,s:.7}','near:{px:210,py:55,x:490,y:650,s:.9},far:{px:60,py:230,x:645,y:675,s:.7}')
+s=s.replace('function arm(ctx,id,B,q,angle){','function arm(ctx,id,B,q,angle,distal=false){')
+s=s.replace('ctx.scale(B.s,B.s);ctx.drawImage(images[id],-B.px,-B.py);','ctx.scale(B.s,B.s);if(distal){ctx.beginPath();ctx.rect(-B.px,140-B.py,images[id].width,images[id].height);ctx.clip()}ctx.drawImage(images[id],-B.px,-B.py);')
+s=s.replace("arm(ctx,'arm-far',BASE.far,q,-q.arm);neck(ctx,q);","arm(ctx,'arm-far',BASE.far,q,-q.arm);arm(ctx,'arm-near',BASE.near,q,q.arm);neck(ctx,q);")
+s=s.replace('[[0,184],[70,223],[170,235],[270,220],[385,185],[490,175],[540,220],[540,403],[0,403]]','[[0,165],[35,190],[70,205],[100,199],[126,200],[145,209],[160,219],[178,215],[200,217],[225,228],[243,242],[270,238],[292,243],[310,252],[350,245],[395,230],[440,212],[475,188],[510,175],[540,205],[540,403],[0,403]]')
+s=s.replace("ctx.restore();arm(ctx,'arm-near',BASE.near,q,q.arm);","ctx.restore();arm(ctx,'arm-near',BASE.near,q,q.arm,true);")
+s=s.replace("if(q.flame>.001&&images.flame){ctx.save();ctx.globalAlpha=q.flame;ctx.translate(714,373);ctx.drawImage(images.flame,0,-80,700,250);ctx.restore()}","if(q.flame>.001&&images.flames){ctx.save();ctx.globalAlpha=q.flame;ctx.translate(714,390);const fi=p<.51?0:p>.77?3:1+Math.floor(p*35)%2;ctx.drawImage(images.flames[fi],-45,-252,691.2,460.8);ctx.restore()}")
+s=s.replace('ctx.translate(-750,-750)','ctx.translate(-550,-620)')
+s=s.replace('if(DATA.flame)images.flame=await loadImage(DATA.flame);','if(DATA.flames)images.flames=await Promise.all(DATA.flames.map(loadImage));')
+p.write_text(s,encoding='utf-8')

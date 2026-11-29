@@ -1,0 +1,486 @@
+{
+  "weapon": "青铜剑",
+  "generator": "built-in image_gen",
+  "selected": "青铜剑.png",
+  "source_binding": "原有参考绑定；开源参考图号，需以本客户端画面核对，不代表服务器属性",
+  "measurement_file": "测量.json",
+  "reference_lengths": {
+    "wood": 63,
+    "bronze": 73
+  },
+  "ratio": 1.1587301587301588,
+  "defined_wood_length": 192,
+  "target_length": 222,
+  "target_body_width": 24.328767123287676,
+  "target_body_width_integer": 24,
+  "body_multiplier": 1.6,
+  "shared_grip": {
+    "width_target": 9,
+    "usable_length_target": 34,
+    "basis": "木剑图鉴原图镜像归正后，窄柄宽约3原像素、可握长度约11原像素，按192/63换算取整。手部遮挡区域属于重建估测，不把手部当握柄宽度。",
+    "uncertainty": "原型约±1像素；本图实际接触段已重新定位。"
+  },
+  "images": [
+    {
+      "file": "青铜剑-首稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_before_crop": [
+        512,
+        1307.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512,
+        1307.5
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8512369791666666
+      ],
+      "contact_y": [
+        1203,
+        1412
+      ],
+      "status": "留档：主体偏窄，未选用",
+      "measurement": "手工核对棕色实际接触段，原稿坐标误差约±3px"
+    },
+    {
+      "file": "青铜剑-二稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_before_crop": [
+        512,
+        1282.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512,
+        1282.5
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8349609375
+      ],
+      "contact_y": [
+        1167,
+        1398
+      ],
+      "status": "留档：握段偏宽，未选用",
+      "measurement": "手工核对棕色实际接触段，原稿坐标误差约±3px"
+    },
+    {
+      "file": "青铜剑-三稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_before_crop": [
+        512,
+        1281.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512,
+        1281.5
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8343098958333334
+      ],
+      "contact_y": [
+        1167,
+        1396
+      ],
+      "status": "留档：用户指出剑根折角，未选用",
+      "measurement": "手工核对棕色实际接触段，原稿坐标误差约±3px"
+    },
+    {
+      "file": "青铜剑-生成原图-顺滑版.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_before_crop": [
+        512,
+        1282
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512,
+        1282
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8346354166666666
+      ],
+      "contact_y": [
+        1171,
+        1393
+      ],
+      "status": "本轮最终绘图，剑根两侧已连贯顺滑",
+      "measurement": "手工核对棕色实际接触段，原稿坐标误差约±3px"
+    },
+    {
+      "file": "青铜剑-高清裁切.png",
+      "size": [
+        303,
+        1464
+      ],
+      "grip_before_crop": [
+        512,
+        1282
+      ],
+      "crop_offset": [
+        361,
+        34
+      ],
+      "grip_center_px": [
+        151,
+        1248
+      ],
+      "grip_normalized": [
+        0.49834983498349833,
+        0.8524590163934426
+      ],
+      "crop_box": [
+        361,
+        34,
+        664,
+        1498
+      ]
+    },
+    {
+      "file": "青铜剑.png",
+      "size": [
+        46,
+        222
+      ],
+      "grip_before_crop": [
+        22.675742574257423,
+        189.24590163934425
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        22.675742574257423,
+        189.24590163934425
+      ],
+      "grip_normalized": [
+        0.49295092552733527,
+        0.8524590163934426
+      ],
+      "crop_box": [
+        0,
+        0,
+        46,
+        222
+      ],
+      "contact_y": [
+        172.4139344262295,
+        206.077868852459
+      ],
+      "contact_length_px": 33.6639344262295,
+      "body_width": {
+        "rows": [
+          54,
+          109
+        ],
+        "median": 24,
+        "min": 24,
+        "max": 25,
+        "alpha_threshold": 128
+      },
+      "grip_width": {
+        "rows": [
+          178,
+          202
+        ],
+        "median": 9.0,
+        "min": 9,
+        "max": 9,
+        "alpha_threshold": 128
+      },
+      "length_px": 222,
+      "alpha_bounds": [
+        0,
+        0,
+        46,
+        222
+      ]
+    },
+    {
+      "file": "青铜剑-4倍预览.png",
+      "size": [
+        184,
+        888
+      ],
+      "grip_before_crop": [
+        90.7029702970297,
+        756.983606557377
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        90.7029702970297,
+        756.983606557377
+      ],
+      "grip_normalized": [
+        0.49295092552733527,
+        0.8524590163934426
+      ],
+      "scale_from_final": 4
+    },
+    {
+      "file": "校验预览.jpg",
+      "size": [
+        184,
+        888
+      ],
+      "grip_before_crop": [
+        90.7029702970297,
+        756.983606557377
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        90.7029702970297,
+        756.983606557377
+      ],
+      "grip_normalized": [
+        0.49295092552733527,
+        0.8524590163934426
+      ],
+      "scale_from_final": 4,
+      "note": "仅作不透明灰底视觉校验，使用青铜剑.png作为透明素材。"
+    },
+    {
+      "file": "青铜剑-剑根顺滑细节.png",
+      "size": [
+        185,
+        225
+      ],
+      "grip_before_crop": [
+        512,
+        1282
+      ],
+      "crop_offset": [
+        420,
+        900
+      ],
+      "grip_center_px": [
+        92,
+        382
+      ],
+      "grip_normalized": [
+        0.4972972972972973,
+        1.6977777777777778
+      ],
+      "note": "局部细节图不包含握段；坐标保留完整图的握点变换，故y超出本图。"
+    }
+  ],
+  "coordinate_system": "左上角原点，x向右，y向下。裁后握点=裁前握点-裁切偏移；归一化=(x/图宽,y/图高)。缩放后坐标分别乘实际x/y倍率。",
+  "export": {
+    "source": "青铜剑-生成原图-顺滑版.png",
+    "source_crop_box": [
+      361,
+      34,
+      664,
+      1498
+    ],
+    "working_body_width": {
+      "rows": [
+        357,
+        714
+      ],
+      "median": 164,
+      "min": 162,
+      "max": 166,
+      "alpha_threshold": 128
+    },
+    "requested_raster_size": [
+      45,
+      222
+    ],
+    "scale_x": 0.1485148514851485,
+    "scale_y": 0.15163934426229508,
+    "method": "全图整体宽高定尺校准，非分段拉伸；透明边裁切，清除alpha<24的近透明噪点，保留其余生成alpha与抗锯齿。",
+    "note": "横向按主体宽度24.328767px定尺，纵向按222px定尺；因生成几何误差，两轴倍率略有差异，未声称等比缩放。",
+    "width_candidate_measurements": [
+      {
+        "width": 44,
+        "phase_x": 0.0,
+        "measured_body_width": 24,
+        "measured_grip_width": 10.0
+      },
+      {
+        "width": 44,
+        "phase_x": 0.25,
+        "measured_body_width": 24,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 44,
+        "phase_x": 0.5,
+        "measured_body_width": 23,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 44,
+        "phase_x": 0.75,
+        "measured_body_width": 24,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 45,
+        "phase_x": 0.0,
+        "measured_body_width": 25,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 45,
+        "phase_x": 0.25,
+        "measured_body_width": 24,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 45,
+        "phase_x": 0.5,
+        "measured_body_width": 24,
+        "measured_grip_width": 10.0
+      },
+      {
+        "width": 45,
+        "phase_x": 0.75,
+        "measured_body_width": 24,
+        "measured_grip_width": 10.0
+      },
+      {
+        "width": 46,
+        "phase_x": 0.0,
+        "measured_body_width": 24,
+        "measured_grip_width": 10.0
+      },
+      {
+        "width": 46,
+        "phase_x": 0.25,
+        "measured_body_width": 25,
+        "measured_grip_width": 10.0
+      },
+      {
+        "width": 46,
+        "phase_x": 0.5,
+        "measured_body_width": 25,
+        "measured_grip_width": 9.0
+      },
+      {
+        "width": 46,
+        "phase_x": 0.75,
+        "measured_body_width": 25,
+        "measured_grip_width": 9.0
+      }
+    ],
+    "raster_width_selection": "在理论画布宽度附近，使用4倍超采样与四分之一像素平移，选择主体宽度最接近24.328767px且握段9px的栅格相位；整图共同平移，不改动局部形状。",
+    "raster_phase_x": 0.25,
+    "pre_crop_canvas_size": [
+      46,
+      222
+    ]
+  },
+  "user_revision": "按用户局部截图，删除剑根两侧突然内收的折角；连续平滑边线自然接入护手。",
+  "retained_identity": [
+    "灰绿浅银剑身",
+    "简洁黄铜护手与柄尾",
+    "棕色窄握段",
+    "竖直双刃长剑"
+  ],
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-比例修正.txt",
+    "生成提示词-握段与剑身校准.txt",
+    "生成提示词-剑根流畅修正.txt"
+  ],
+  "actual_output": {
+    "file": "青铜剑.png",
+    "size": [
+      46,
+      222
+    ],
+    "grip_before_crop": [
+      22.675742574257423,
+      189.24590163934425
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "grip_center_px": [
+      22.675742574257423,
+      189.24590163934425
+    ],
+    "grip_normalized": [
+      0.49295092552733527,
+      0.8524590163934426
+    ],
+    "crop_box": [
+      0,
+      0,
+      46,
+      222
+    ],
+    "contact_y": [
+      172.4139344262295,
+      206.077868852459
+    ],
+    "contact_length_px": 33.6639344262295,
+    "body_width": {
+      "rows": [
+        54,
+        109
+      ],
+      "median": 24,
+      "min": 24,
+      "max": 25,
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "rows": [
+        178,
+        202
+      ],
+      "median": 9.0,
+      "min": 9,
+      "max": 9,
+      "alpha_threshold": 128
+    },
+    "length_px": 222,
+    "alpha_bounds": [
+      0,
+      0,
+      46,
+      222
+    ]
+  }
+}

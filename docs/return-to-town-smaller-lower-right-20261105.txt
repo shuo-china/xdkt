@@ -1,0 +1,4 @@
+Project回城图标按用户要求缩小20%，图标90.624正方，命中90.624×93.696、字号23.04；右边距4，下边距112，离96底栏可见顶部16、104触摸区8。相对旧版中心右移16.6401、下移54.9344。
+只修改ReturnToTown.ts的尺寸、锚点和对应注释；透明PNG、回城逻辑、地图、装备存档、Demo保持。
+基础导入active revision/source保留，新布局由layoutRevision/layoutSource指本版；不恢复旧大尺寸与高位置。
+验证记录见同名reports，素材及完整编译检查继续用python -X utf8 tools/return-to-town.py compiled。

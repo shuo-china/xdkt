@@ -1,0 +1,13 @@
+拾取金币/元宝改用Let's Go Legends原版图标
+版本：pickup-currencies-legends-original-20261115
+
+金币复用已导入的原版Coin128×128PNG；元宝复用原版蓝钻Diamond128×128PNG（原版高级货币图形），项目仍保留元宝名称、数值、发放规则与存档key。EXP原版圆形徽章图形、64×64画布和尺寸不变。
+金币/蓝钻只通过SpriteFrame选取原alpha边界[6,7,115,113]/[4,17,115,94]，不编辑PNG。两者按EXP原alpha高度58/64统一可见高度，保留比例；三者390屏最新一行可见高度17.96640625CSSpx。数量同列左边界69.08754433设计单位，146列宽和>=14间距保持。旧行0.9/0.85/0.8/0.75/0.7递减、文字/装备行/生命周期及经济逻辑未变。
+
+仅PickupFeed.ts一个既有运行文件改，新增1原PNG及1meta，无运行删除/旧PNG改/生图。4323旧PNG字节保持，resource-manifest仅追加新PNG/meta两行。原稿/本地提取原路径与SHA、精确patch及before保留。
+
+typecheck、完整npm、独立Creator退出36与finish-build通过。五组390/320短/320长/1280/390DPR2，实际GPU验证三资源原纹理/裁框/alpha、EXP未变、同可见高度/等比、数字间距/列宽/不越屏、播放/定格/重播/返回、全存储和暂停/隐藏恢复/过期通过。独立候选和9400各实际击杀红野猪，真实XP/金币出现；元宝用隔离展示样例验证，不伪称普通怪掉元宝。主9400另测三资源预览。两来源HTML/JS、两全文拾取TS和三原PNG HTTP身份通过，候选另含原版预览全文TS，共3相关TS。page/console error/warn0。
+
+候选初次验证78完整TS/31完整JSON/4324PNG当前一致，冻结13233文件。之后并发源码变化，发布前源守卫拒绝复制，未用旧包回写。主构建已由同期流程独立编译含本变更，直接核对和实测采用；不认证其他功能完整流程。较后变化和Creator旧配置提示留qa-history-notices，不冒称整包末期仍全部当前一致。未操作正式浏览器/真实存档或实体手机。
+
+权威pickup-feed-active.json指本source，前三版只读核验转当前。tools/pickup-currencies-legends-original.py verify/compiled/http_verify/scope复核。源/docs/reports与outputs同名，preview-390.png、primary-real-kill-390.png、originals/可查，before不可覆盖。

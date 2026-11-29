@@ -1,0 +1,43 @@
+{
+  "id": "bronze-axe-210-width16-broad-root-20261029",
+  "name": "青铜斧·1.6",
+  "replacedId": "bronze-axe-210-width17-broad-root-20261029",
+  "entry": {
+    "id": "bronze-axe-210-width16-broad-root-20261029",
+    "name": "青铜斧·1.6",
+    "sprite": "art-source/weapons/catalog/bronze-axe-210-width16-broad-root-20261029.png",
+    "sha256": "06c5bc10c4684fab3eae36508d431107b898be46804ca589614ecfd6bc97d200",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\bronze-axe-210-width16-broad-root-20261029\\青铜斧.png",
+    "sourceSha256": "ae82d64edae9969af13723f1b8449d1c073a1a1cd699ebab964ed4606f9315ce",
+    "sourceGrip": [
+      31.5,
+      175.5
+    ],
+    "rotation": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "alphaBounds": [
+      141,
+      228,
+      361,
+      351
+    ],
+    "straightAlphaPackedSha256": "0d0858e9554b9a5bb40c72d816a119eea732180c4855b4745e61d1edb92d14db",
+    "alphaEncoding": "premultiplied",
+    "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true; packed RGB*=alpha only. Source, alpha and opaque pixels remain unchanged."
+  },
+  "sharedCanvas": [
+    896,
+    480
+  ],
+  "sharedGrip": [
+    176,
+    288
+  ],
+  "defaultId": "judgement-rod-192-width13-nocord-20261028",
+  "weaponCount": 27,
+  "verificationReport": "E:\\game\\Demo\\reports\\axe-joints-shura-and-bronze16-20261029",
+  "status": "installed; Creator build, TypeScript, full npm test, Chrome/Edge full catalog and real pose checks passed"
+}

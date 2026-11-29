@@ -1,0 +1,17 @@
+Project 魔血石升级弹窗 — bloodstone-upgrade-panel-20261104
+
+用户确认设计稿后要求接入 Project，并明确选择先接界面，强化规则后续再配。
+入口：装备 → 当前佩戴的魔血石 → 魔血石升级。可用右上关闭、Esc或遮罩逐层返回。
+保留批准稿橙棕框、浅色内页、强化属性棕色区、元宝素材与蓝色强化按钮；标题/等级/属性均为独立运行文字，显示当前佩戴石的原图标。
+等级显示当前catalog rank，不展示上限。当前生命恢复来自现行地图profile的itemAttributeBonus：试验场首阶0.2点/秒，其它未配置值显示待配置。正式地图仍原legacy行为。
+下一阶属性、强化概率、元宝费用显示待配置；强化按钮提示“强化功能暂未开放”。不创建升级表、经济系统、等级存档，不写元宝、装备或战斗数据。
+
+内置imagegen从批准图移除烘焙文字/主体图标并清除外背景，生成独立透明skin。完整prompt和PNG在art-source/ui/bloodstone-upgrade-panel-20261104/generated。无单独计费AI API。
+自身运行改PopupManager.ts/PopupSkin.ts，新BloodstoneUpgradePanel.ts/meta和skin.png/meta/目录meta；保留所有旧资源。同期新增EquipmentDetailFaithful.ts/EquipmentDetailModel.ts按scope单列，不覆盖。没有自身Demo写入。
+
+验证：Creator成功码36、finish-build、typecheck、完整npm test、2996资源核验通过；skin编译原字节一致，三份TS源映射与实时源一致。
+IAB主9400实机真实点击装备、当前石、入口、强化及关闭，Esc逐层返回，暂停保持/最后关闭恢复、刷新重开。390×844与320×568按各自尺寸重载验证；最后恢复默认1303×1244并保留升级弹窗。
+强化按钮前后project.*存档、装备、生命、战斗时间、元宝显示状态相同。八款外观的展示绑定依次检查后恢复当前石；未实际更换玩家装备。控制台错误0。
+未跑独立Chrome/Edge完整浏览器套件；IAB不支持CDP触摸模拟，本次不宣称触屏/实体手机通过。视口切换后重载，未把未重载的旧相机比例作为最终证据。
+
+权威登记：art-source/ui/bloodstone-upgrade-active.json；源及代码快照同名art-source目录；实拍/比对/验证记录reports同名；完整视觉QA见Project/design-qa.md。

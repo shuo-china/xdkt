@@ -1,0 +1,36 @@
+{
+  "revision": "equipment-detail-compact-autoheight-20261113",
+  "previous": {
+    "revision": "equipment-detail-pixel-faithful-20261113",
+    "appearanceRevision": "equipment-detail-pixel-faithful-20261113",
+    "source": "art-source/ui/equipment-detail-pixel-faithful-20261113/source.json",
+    "tool": "tools/equipment-detail-exact.py",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-frame-size-124-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-detail-third-installed-20261113/source.json",
+    "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json"
+  },
+  "runtime": {
+    "assets/scripts/EquipmentDetailFaithful.ts": "fa0d531db0beccb24fd8a89b703f49798843aae1b77d4cac8dbbb3859ec1647a",
+    "assets/scripts/EquipmentDetailModel.ts": "ed0bb6cacfafa95b543f1242db2649e16e14c764e18bcb250f6abf9898d82ba9",
+    "assets/resources/data/equipment-detail-faithful.json": "85ef97ec119618c6c451610f1b3647dc024beb588effb24cc30c90ba6f4c00e9",
+    "assets/scripts/EquipmentDetailLayout.ts": "9122a7e4cfd3b81b77d5032bc703a3c936388f38586e5e0f516c9d4eefb8980d",
+    "assets/scripts/EquipmentDetailLayout.ts.meta": "66e02101b3a486200fb32494461f1fef2ee4d9bf7fd974949a73bf7b2a37cfbb",
+    "assets/resources/art/equipment-detail-compact-autoheight-20261113.meta": "2a787b23a0893f52c90ef65e2e8e64167728d7e1ed1967048f335fa274d19c18",
+    "assets/resources/art/equipment-detail-compact-autoheight-20261113/reference.png": "da2ae13b8ebc5ab29cf90bd03b7f9fd4215d6c809ef25fc8062e137b1d7d3ccb",
+    "assets/resources/art/equipment-detail-compact-autoheight-20261113/reference.png.meta": "f7f3ebb35c7f3673ebb0a48d91c82bce8c168c64f759802e736836f1b956052a"
+  },
+  "selected": "selected/reference.png",
+  "selectedSha256": "da2ae13b8ebc5ab29cf90bd03b7f9fd4215d6c809ef25fc8062e137b1d7d3ccb",
+  "sharedPaperSource": {
+    "revision": "scene-modal-template-topheroes-20261113",
+    "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "tool": "tools/scene-modal-template.py",
+    "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json"
+  },
+  "maxCanvasWidth": 0.72,
+  "hideEmptyAdditional": true,
+  "height": "content, scroll only if viewport constrained",
+  "displayLevel60": "User-supplied Tianlong reference, display-only, no gameplay rule",
+  "generationCalls": 0
+}

@@ -1,0 +1,647 @@
+{
+  "unit": [
+    {
+      "id": 10001,
+      "name": "hero_name_10001",
+      "quality": 3,
+      "quality_b": null,
+      "mainAttribute": 1,
+      "race": 1,
+      "skinID": 10001,
+      "damage_volume": 45,
+      "volume": 54,
+      "model_scale": 48,
+      "type": 1,
+      "sub_type": 0,
+      "aiType": 1,
+      "skill": 10001001,
+      "cut_skill": 10001,
+      "dig_skill": 10002,
+      "developingID": 10001,
+      "addmeatproduction": null,
+      "carryoffset": null,
+      "npcid": null,
+      "show_id": 10001,
+      "captain_order": 30,
+      "basic_production": 4800,
+      "troop": 1,
+      "slg_volume": 72,
+      "slg_damage_volume": 45,
+      "awaken_replace_component": null,
+      "awaken_new_component": null,
+      "max_reward": 10,
+      "immediately_trigger_passive": null,
+      "gender": 1,
+      "title_1": [
+        2
+      ],
+      "title_2": [
+        2
+      ],
+      "component": [
+        1000101,
+        1000102,
+        1000111,
+        1000112
+      ],
+      "component_show": [
+        1000101,
+        1000102,
+        1000111,
+        1000112
+      ],
+      "troop_num": [
+        0,
+        0
+      ],
+      "troop_num_new": [
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": 60020,
+      "name": "hero_name_60020",
+      "quality": 3,
+      "quality_b": null,
+      "mainAttribute": 1,
+      "race": 4,
+      "title_1": null,
+      "title_2": null,
+      "skinID": 60020,
+      "damage_volume": 20,
+      "volume": 24,
+      "model_scale": 30,
+      "type": 2,
+      "sub_type": null,
+      "aiType": 2,
+      "skill": 60020001,
+      "cut_skill": null,
+      "dig_skill": null,
+      "component": null,
+      "component_show": null,
+      "developingID": 60020,
+      "addmeatproduction": null,
+      "carryoffset": null,
+      "npcid": null,
+      "show_id": null,
+      "captain_order": null,
+      "basic_production": null,
+      "troop": null,
+      "troop_num": null,
+      "slg_volume": 32,
+      "slg_damage_volume": 20
+    }
+  ],
+  "skin": [
+    {
+      "id": 10001,
+      "avatar": "Avatar/Spine/Hero/Human",
+      "show_avatar": null,
+      "name": "hero_name_10001",
+      "desc": "hero_desc_10001",
+      "head_Atlas": "Atlas/UI_Hero_Head",
+      "head": "Head_10001",
+      "image_Atlas": null,
+      "image": "Lihui_10001",
+      "deadAudio": "Battle_die_male_1",
+      "forward": 1,
+      "blood_hight": 170,
+      "bullet_hight": 68,
+      "hit_hight": 68,
+      "scale": 40,
+      "animationtype": 2,
+      "elc_hit": "Effect/Battle/Spine/hit_dian",
+      "horse": null,
+      "frameChar": "Avatar/CharFrame/CharFrame_Human",
+      "frameCharScale": 86,
+      "RageSkill_head": 4,
+      "show_id": 10001,
+      "avatar_mist": null,
+      "random_skin": null,
+      "pet_pos": null,
+      "pet_scale": null,
+      "star_head": null,
+      "star_image": null,
+      "star_frameChar": null,
+      "star_avatar": null,
+      "star_show_avatar": null,
+      "star_show_id": null,
+      "star_order": null,
+      "star_resize": null,
+      "resize": null,
+      "action_type": null,
+      "star_team_resize": null,
+      "title_hight": 113,
+      "frameCharFramerate": [
+        6,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "id": 60020,
+      "avatar": "Avatar/Spine/Monster/Wolf",
+      "show_avatar": null,
+      "name": "hero_name_60020",
+      "desc": "hero_desc_60020",
+      "head_Atlas": "Atlas/UI_Monster_Head",
+      "head": "Head_60020",
+      "image_Atlas": "Atlas/UI_Hero_Lihui",
+      "image": "Lihui_RareN60020",
+      "deadAudio": "death_monster",
+      "forward": -1,
+      "blood_hight": 100,
+      "bullet_hight": 40,
+      "hit_hight": 40,
+      "scale": 40,
+      "animationtype": 2,
+      "elc_hit": "Effect/Battle/Spine/hit_dian",
+      "horse": null,
+      "frameChar": null,
+      "frameCharScale": null,
+      "frameCharFramerate": null,
+      "RageSkill_head": null,
+      "show_id": null,
+      "avatar_mist": null,
+      "random_skin": null,
+      "pet_pos": null,
+      "pet_scale": null,
+      "star_head": null,
+      "star_image": null,
+      "star_frameChar": null,
+      "star_avatar": null,
+      "star_show_avatar": null,
+      "star_show_id": null,
+      "star_order": null,
+      "star_resize": null,
+      "resize": 50,
+      "action_type": null,
+      "star_team_resize": null,
+      "title_hight": 127
+    }
+  ],
+  "skill": [
+    {
+      "id": 60020001,
+      "originID": 60020001,
+      "level": 1,
+      "canUseCondition": null,
+      "name": null,
+      "desc": null,
+      "icon": null,
+      "type": 1,
+      "releasePriority": 0,
+      "IsMoveRelease": null,
+      "releaseCondition": null,
+      "releaseConditionParams": null,
+      "releaseConditionParams_2": null,
+      "enhance_releaseConditionParams": null,
+      "releaseProbability": null,
+      "get_holybeast_energy": null,
+      "replaceCondition": null,
+      "replaceSkill": null,
+      "range": 70,
+      "targetBase": 4,
+      "targetSide": null,
+      "targetType": null,
+      "targetParams": null,
+      "isContainSummon": 0,
+      "special_choose_rule": null,
+      "aiTarget": null,
+      "cdTime": 0,
+      "chargeTime": 0,
+      "delayTime": 500,
+      "reloadTime": 567,
+      "reUpdate": null,
+      "blackscreenTime": null,
+      "highlight_type": null,
+      "fireFX": null,
+      "fireFX_time": null,
+      "StartFX_new": null,
+      "fireFX_new": null,
+      "fireAudio": null,
+      "actName": "Attack",
+      "actName_Move": null,
+      "alterID": null,
+      "slg_range": 70,
+      "slg_targetBase": 4,
+      "slg_targetSide": null,
+      "slg_targetType": null,
+      "slg_targetParams": null,
+      "slg_isContainSummon": null,
+      "is_start_cooldown_time": 0,
+      "pvp_startcd": 0,
+      "mark": [
+        0
+      ],
+      "bullets": [
+        60001001
+      ],
+      "slg_bullets": [
+        60001001
+      ]
+    },
+    {
+      "id": 10001001,
+      "originID": 10001001,
+      "level": 1,
+      "canUseCondition": null,
+      "name": null,
+      "desc": null,
+      "icon": null,
+      "type": 1,
+      "releasePriority": 0,
+      "IsMoveRelease": null,
+      "releaseCondition": null,
+      "releaseConditionParams": null,
+      "releaseConditionParams_2": null,
+      "enhance_releaseConditionParams": null,
+      "releaseProbability": null,
+      "get_holybeast_energy": null,
+      "replaceCondition": null,
+      "replaceSkill": null,
+      "range": 60,
+      "targetBase": 1,
+      "targetSide": null,
+      "targetType": null,
+      "targetParams": null,
+      "isContainSummon": 0,
+      "special_choose_rule": null,
+      "aiTarget": null,
+      "cdTime": 0,
+      "chargeTime": 0,
+      "delayTime": 233,
+      "reloadTime": 767,
+      "reUpdate": null,
+      "blackscreenTime": null,
+      "highlight_type": null,
+      "fireFX": "Effect/Battle/Humam_Attack_02",
+      "fireFX_time": 1000,
+      "StartFX_new": null,
+      "fireAudio": null,
+      "actName": "attack",
+      "actName_Move": null,
+      "alterID": null,
+      "slg_range": 60,
+      "slg_targetBase": 1,
+      "slg_targetSide": null,
+      "slg_targetType": null,
+      "slg_targetParams": null,
+      "slg_isContainSummon": null,
+      "is_start_cooldown_time": 1,
+      "pvp_startcd": 0,
+      "mark": [
+        0
+      ],
+      "bullets": [
+        10001001
+      ],
+      "fireFX_new": [
+        10001011
+      ],
+      "slg_bullets": [
+        10001001
+      ]
+    }
+  ],
+  "bullet": [
+    {
+      "id": 60001001,
+      "delayTime": 0,
+      "offsetAngle": 0,
+      "offsetParam": null,
+      "offsetDistance": null,
+      "IsFollowtarget": null,
+      "speed": null,
+      "lifeTime": 0,
+      "decTime": 0,
+      "decLimit": 0,
+      "decTragetLimit": null,
+      "decOnCreation": null,
+      "decType": 2,
+      "size_change": null,
+      "decSide": -1,
+      "TargetFilteringRules": null,
+      "decFilter": null,
+      "skillDamageType": 0,
+      "use_buff_record_attr": null,
+      "dmg_atk_type": null,
+      "dmg": 25000,
+      "decParams": [
+        35
+      ],
+      "mark": [
+        0
+      ]
+    },
+    {
+      "id": 10001001,
+      "delayTime": 0,
+      "offsetAngle": 0,
+      "offsetParam": null,
+      "offsetDistance": null,
+      "IsFollowtarget": null,
+      "speed": null,
+      "lifeTime": 400,
+      "decTime": 367,
+      "decLimit": 0,
+      "decTragetLimit": null,
+      "decOnCreation": null,
+      "decType": 1,
+      "decParams": null,
+      "size_change": null,
+      "decSide": null,
+      "TargetFilteringRules": null,
+      "decFilter": null,
+      "skillDamageType": 0,
+      "use_buff_record_attr": null,
+      "dmg_atk_type": null,
+      "dmg": 5000,
+      "dmg_enhance": null,
+      "heal": null,
+      "heal_enhance": null,
+      "hpPercentDmg": null,
+      "hpPercentDmg_enhance": null,
+      "hpPercentHeal": null,
+      "hpPercentHeal_enhance": null,
+      "before_buffs": null,
+      "buffs": null,
+      "atker_buffs": null,
+      "gatherDmg": null,
+      "bulletTraceID": null,
+      "effectFX": "Effect/Battle/CommonEffect/Fx_WuLiMingZhong_Hit_01",
+      "effetFXBindPos": 0,
+      "effectFXTime": 500,
+      "effectAudio": "attack",
+      "mark": [
+        0,
+        10050,
+        10051
+      ],
+      "effectFX_new": [
+        101
+      ]
+    }
+  ],
+  "development": [
+    {
+      "id": 10001,
+      "component1_levelup": "5|25|45|65",
+      "component2_levelup": "10|30|50|70",
+      "component3_levelup": "15|35|55|75",
+      "component4_levelup": "20|40|60|80",
+      "attr_1": [
+        3,
+        25
+      ],
+      "attr_2": [
+        4,
+        100
+      ],
+      "attr_3": [
+        10,
+        10000
+      ],
+      "attr_4": [
+        5,
+        450
+      ],
+      "attr_5": [
+        23,
+        15
+      ],
+      "attr_6": [
+        24,
+        0
+      ],
+      "attr_1_grow": [
+        3,
+        5
+      ],
+      "attr_2_grow": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": 60020,
+      "attr_1": [
+        3,
+        3
+      ],
+      "attr_2": [
+        4,
+        5
+      ],
+      "attr_3": [
+        10,
+        10000
+      ],
+      "attr_4": [
+        5,
+        200
+      ],
+      "attr_5": [
+        23,
+        0
+      ],
+      "attr_6": [
+        24,
+        0
+      ],
+      "attr_1_grow": [
+        3,
+        3
+      ],
+      "attr_2_grow": [
+        4,
+        30
+      ]
+    }
+  ],
+  "hero_level": [
+    {
+      "id": 13001,
+      "mainAttribute": 1,
+      "quality": 3,
+      "level": 1,
+      "exp": 5,
+      "downgrade": 0,
+      "unlock_lv": 1,
+      "unlock_lv_new": 1,
+      "fightforce": 200,
+      "army_count": 2,
+      "attr_1": [
+        3,
+        30
+      ],
+      "attr_2": [
+        4,
+        200
+      ],
+      "attr_3": [
+        10,
+        5000
+      ],
+      "attr_4": [
+        5,
+        350
+      ],
+      "attr_5": [
+        57,
+        0
+      ],
+      "attr_6": [
+        24,
+        0
+      ],
+      "attr_7": [
+        1021,
+        410
+      ],
+      "prebuilding_level": [
+        117,
+        1
+      ]
+    }
+  ],
+  "hero_star": [
+    {
+      "id": 10001000,
+      "hero_id": 10001,
+      "star": 0,
+      "star_sub": 0,
+      "cosr": 1,
+      "desc": null,
+      "desc_2": null,
+      "desc_parameter": null,
+      "fightforce_ratio": "1",
+      "fightforce": 0,
+      "ratio_1": [
+        3,
+        1
+      ],
+      "ratio_2": [
+        4,
+        1
+      ],
+      "ratio_3": [
+        10,
+        1
+      ],
+      "ratio_4": [
+        5,
+        1
+      ],
+      "ratio_5": [
+        57,
+        1
+      ],
+      "ratio_6": [
+        24,
+        1
+      ],
+      "extra_1": [
+        3,
+        0
+      ],
+      "extra_2": [
+        4,
+        0
+      ],
+      "extra_3": [
+        10,
+        0
+      ],
+      "extra_4": [
+        5,
+        0
+      ],
+      "extra_5": [
+        57,
+        0
+      ],
+      "extra_6": [
+        24,
+        0
+      ]
+    }
+  ],
+  "monster": [
+    {
+      "id": 10711,
+      "name": null,
+      "unitID": 60020,
+      "Is_Boss": null,
+      "OutRangeRecaver": null,
+      "model_scale": 33,
+      "monster_attr": "3|1,4|90",
+      "elite_monster_attr": "3|1,4|198",
+      "monster_attr_group": 2,
+      "elite_monster_attr_group": 3,
+      "alert_range": 650,
+      "chase_range": 1200,
+      "relive_cdtime": 60000,
+      "elite_probability": null,
+      "patrol_range": 2000,
+      "patrol_distance": "700|200",
+      "patrol_idle_time": "3000|1000",
+      "kill_exp": 5,
+      "elite_kill_exp": 20,
+      "kill_exp_hero": 1,
+      "elite_kill_exp_hero": 1,
+      "level": 2,
+      "attr_level": 2,
+      "haloFX": null,
+      "haloFX__scale": null,
+      "map_id": 1,
+      "reward_id": [
+        1
+      ],
+      "elite_reward_id": [
+        1
+      ]
+    }
+  ],
+  "monster_attr": [
+    {
+      "id": 20002,
+      "attr_group": 2,
+      "level": 2,
+      "monster_attr": "3|1,4|3"
+    }
+  ],
+  "skill_effect": [
+    {
+      "id": 101,
+      "FX": "Effect/Battle/CommonEffect/Fx_WuLiMingZhong_Hit_01",
+      "FX_time": 500,
+      "type": 1,
+      "is_stop_delete": 0,
+      "bind": 1,
+      "parent": 1
+    },
+    {
+      "id": 10001011,
+      "FX": "Effect/Battle/Humam_Attack_02",
+      "FX_time": 500,
+      "type": 1,
+      "is_stop_delete": 1
+    }
+  ],
+  "fightsettings": {
+    "playerAlterRange": "350|400|450|500|500|500",
+    "logicalFrameInterval": "50",
+    "AlterJudgmentInterval": "500",
+    "PlayerChaseRange": "600",
+    "FightDefParameter": "3000|250|20|40000",
+    "FightRaceParameter": "14000|6000|5000"
+  }
+}

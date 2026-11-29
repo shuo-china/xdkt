@@ -1,0 +1,22 @@
+{
+  "revision": "lost-desert-native-square-20261104",
+  "request": "按原版迷失沙漠的布局和风格制作，概念图仅作辅助；保留稍大正方形范围。",
+  "originalMap": "field_map_10",
+  "nameKey": "map_name_11",
+  "artPolicy": "74 original sprite PNGs reused byte-for-byte at original foreground world scale. Source local region relationships retained through four rigid translations; native ground semantic masks feathered at joins and reassembled with native tile samples and colors. Square connector ground and perimeter authored separately.",
+  "sourceRecords": 32367,
+  "nativePngs": 74,
+  "terrainChunks": 256,
+  "props": 1872,
+  "worldSize": [
+    256,
+    256
+  ],
+  "pixelsPerWorldUnit": 64,
+  "generationCallsThisInstall": 0,
+  "separatelyBilledAiApiCalls": 0,
+  "auxiliaryConcept": "auxiliary-concept.png",
+  "tool": "tools/lost_desert.py",
+  "status": "installed-awaiting-user-visual-feedback",
+  "limitations": "Static water/dust/fire. No original tasks, account state, monsters or adjacent-map transitions. Adapted square layout, not original global coordinates or Unity shader reproduction."
+}

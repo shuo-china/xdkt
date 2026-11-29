@@ -1,0 +1,696 @@
+{
+  "rock-wall": {
+    "file": "../centipede-cave-design-replica-20261115/individual/rock-wall.png",
+    "width": 1040,
+    "height": 352,
+    "sha256": "7b0d1aa6d03c33abe94cbf4c5e8be6230ddcd59740272595a55493a9976d8d26",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/rock-wall.png",
+    "masterSHA256": "763e72d973abe239c648aa95df494ab266e9219e30f303645cf91db40a36c88e",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        143,
+        201,
+        1637,
+        691
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/rock-wall",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "stalactite-ledge": {
+    "file": "../centipede-cave-design-replica-20261115/individual/stalactite-ledge.png",
+    "width": 1040,
+    "height": 445,
+    "sha256": "9821e51366c727cb8a693a31fb22d2e96733cfc5e6229155d22f5e1f4e7791f5",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/stalactite-ledge.png",
+    "masterSHA256": "db258fff20edc832ef1855981173fb4f345919e86b7c1c0630daf6213f65a879",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        70,
+        101,
+        1703,
+        785
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/stalactite-ledge",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "stalagmite": {
+    "file": "../centipede-cave-design-replica-20261115/individual/stalagmite.png",
+    "width": 660,
+    "height": 839,
+    "sha256": "5dac02b59ecb51112a9a0afad643cec5a3817480b6e3ed08f8b31eb685c71b43",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/stalagmite.png",
+    "masterSHA256": "28c40b9bcf2310a4ebb2af5f6c3bd390726bd71ce1d6927d5257a4e20509dfa0",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        327,
+        167,
+        971,
+        990
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/stalagmite",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "boulder": {
+    "file": "../centipede-cave-design-replica-20261115/individual/boulder.png",
+    "width": 1040,
+    "height": 666,
+    "sha256": "f52b272d96d77951ef02a5c7c8dfdf3f6dc5942efd2636a237e1b4f8b7d6efea",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/boulder.png",
+    "masterSHA256": "f2837ac0e87f9a81f059dd986c61fcc8893d028f179628521a3a6ed75f9382c2",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        265,
+        107,
+        1365,
+        805
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/boulder",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "rubble": {
+    "file": "../centipede-cave-design-replica-20261115/individual/rubble.png",
+    "width": 926,
+    "height": 384,
+    "sha256": "42eafb1a7230ed12e49fea86d0b0d9b5609b536778482605097151f48362eabd",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/rubble.png",
+    "masterSHA256": "ccf82f777af5cdc28554669160cc85c2ff8b5ee636f0e9c3c46d78ec42369c4d",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        312,
+        321,
+        1222,
+        689
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/rubble",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "double-arch": {
+    "file": "individual/double-arch.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/double-arch",
+    "width": 1040,
+    "height": 884,
+    "sha256": "e8bf9afae2ad48755a114e0dd9248fd232c78e9c7a30c7058924c0e6cb55029c",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "kind": "prop",
+    "sourceKind": "host_image",
+    "master": "arcade-weathered-v2",
+    "masterSHA256": "9e556dd5ea4018a038f7a88151fe59603afb9adf06a1d5bc28dac51189b2b81c",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        192,
+        14,
+        1298,
+        952
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "pillar": {
+    "file": "individual/pillar.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/pillar",
+    "width": 447,
+    "height": 743,
+    "sha256": "a2fe07d07031300a7d58348f34d4133a29e07ab499954c111df184a77bdaffb1",
+    "pivot": [
+      0.5,
+      0.97
+    ],
+    "kind": "prop",
+    "sourceKind": "host_image",
+    "master": "pillar-weathered",
+    "masterSHA256": "1f52e0e31bc79081e512c06778af709d4ad1ff2ab3c45de117acfe9cac1fc230",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        536,
+        143,
+        967,
+        870
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "broken-wall": {
+    "file": "individual/broken-wall.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/broken-wall",
+    "width": 1040,
+    "height": 403,
+    "sha256": "7164770ba2028d2b8e9f3642ab2dffc1c0a27eea43ad3654e5f090aa9eabac86",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "kind": "prop",
+    "sourceKind": "host_image",
+    "master": "wall-weathered",
+    "masterSHA256": "806c9073f1d6b1bc54d79fc9ae2e39cb9564638ab61240db863632ca1eb96c0b",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        274,
+        339,
+        1347,
+        744
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "mine-mouth": {
+    "file": "../centipede-cave-design-replica-20261115/individual/mine-mouth.png",
+    "width": 1040,
+    "height": 658,
+    "sha256": "f577ba1d1c2a647d1a3b550d50b10630e03722c7b8e27e48a6e7d858410712c4",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-mouth.png",
+    "masterSHA256": "8737359414a79360abda32c2b3494afa5961462d236a4718b1e51a9f7903fb41",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        180,
+        146,
+        1346,
+        877
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/mine-mouth",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "mine-track": {
+    "file": "../centipede-cave-design-replica-20261115/individual/mine-track.png",
+    "width": 1040,
+    "height": 708,
+    "sha256": "6fac59c06d1ba56ea999f1526956adaee4346b085e9063d71f686728e79a52a6",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-track.png",
+    "masterSHA256": "a4eb7a6023a899d67ba1220bd528cc85f407631b54cbf7c5aa89eb928c72cd19",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        68,
+        46,
+        1452,
+        981
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/mine-track",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "mine-cart": {
+    "file": "../centipede-cave-design-replica-20261115/individual/mine-cart.png",
+    "width": 885,
+    "height": 839,
+    "sha256": "ecb69e0bb681bb3b01e088fad4f2e7f6910f7f3366816457309192c9fbb784cc",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-cart.png",
+    "masterSHA256": "db5270a883b1d6a9270a4171dd7766eb0c1e657be6165c6a6acadc94b3aeb6f0",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        223,
+        191,
+        1092,
+        1014
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/mine-cart",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "timber-brace": {
+    "file": "../centipede-cave-design-replica-20261115/individual/timber-brace.png",
+    "width": 1040,
+    "height": 773,
+    "sha256": "1ba2f3c1630e99aec1f90a9afb400e11308f32c15a665d73779ffb86f3d9fb82",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/timber-brace.png",
+    "masterSHA256": "52eba038c958e21d596eb92c76afaf39824ecd5cbc11897a03350b0fa68d9c7f",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        220,
+        109,
+        1297,
+        905
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/timber-brace",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "ore-vein": {
+    "file": "../centipede-cave-design-replica-20261115/individual/ore-vein.png",
+    "width": 1040,
+    "height": 597,
+    "sha256": "f76221931a2c9aa024a601e349158f14a93f143f140f7b68028c60652c688f58",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/ore-vein.png",
+    "masterSHA256": "e84d18f7c018431c9e8c8bb94e967365b34b9220e71c80c16cf6425e04052ac6",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        98,
+        133,
+        1440,
+        894
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/ore-vein",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "bones": {
+    "file": "../centipede-cave-design-replica-20261115/individual/bones.png",
+    "width": 1040,
+    "height": 621,
+    "sha256": "956e98ddb058e4c10ade4e84055078018c29227cac099b4b01b29741b2700d2d",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/bones.png",
+    "masterSHA256": "1c5164a695ee8a08f927cb1ca8d59bc3dad5c79d7c6ed6c3f620a004439d63d1",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        172,
+        188,
+        1336,
+        876
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/bones",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "eggs": {
+    "file": "../centipede-cave-design-replica-20261115/individual/eggs.png",
+    "width": 836,
+    "height": 730,
+    "sha256": "646ce2592b916dfe40921a0915a73d0ea3ceeb1499cdd6de6e7f9aaf60962e40",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/eggs.png",
+    "masterSHA256": "ba2e8471d97b1de209c6843dca618d9e2063d770c867964ebaf89613e286e40e",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        358,
+        233,
+        1178,
+        947
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/eggs",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "mushrooms": {
+    "file": "../centipede-cave-design-replica-20261115/individual/mushrooms.png",
+    "width": 762,
+    "height": 531,
+    "sha256": "ae5cd591606571ead24e2dc28f765dd86a320a98de4491906a21ea825141b5d0",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/mushrooms.png",
+    "masterSHA256": "35cd9710a9b6d2f2428d85d0aadfb8b3cb064e3a8ce2f93137299ced492eec43",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        380,
+        220,
+        1126,
+        735
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/mushrooms",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "pond-west": {
+    "file": "../centipede-cave-design-replica-20261115/individual/pond-west.png",
+    "width": 1040,
+    "height": 520,
+    "sha256": "ffe3498a4a46be1a0802b68481345b46c0a7e10a74f3aef84c532b9ee13ac51f",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/pond-west.png",
+    "masterSHA256": "99e0910b5969322bf986252d6c6cc0f11344d0e86672f659b3f8a049aa75439a",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        131,
+        178,
+        1433,
+        819
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/pond-west",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "pond-east": {
+    "file": "../centipede-cave-design-replica-20261115/individual/pond-east.png",
+    "width": 961,
+    "height": 965,
+    "sha256": "fbd85642927184f7c506019814c40d06dcc758435a6b1454162cb2b5e6ad6bb4",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/pond-east.png",
+    "masterSHA256": "f58b1e2315ab3bd4f87fea65d70cf5b88ddb11e31c0b9b3c090cf0bf90e62471",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        161,
+        121,
+        1106,
+        1070
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/pond-east",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "paving": {
+    "file": "individual/paving.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/paving",
+    "width": 1035,
+    "height": 524,
+    "sha256": "50c067a0fde1af7fd1b25f1a993bce139fc12458c665593a8e6fc86a72440988",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "kind": "baked",
+    "sourceKind": "host_image",
+    "master": "paving-worn",
+    "masterSHA256": "9306b91285ab0f030bc8c6440049edeea38f79ffd08d71081f657d3b2741f96c",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        259,
+        270,
+        1278,
+        778
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "cliff-platform": {
+    "file": "../centipede-cave-design-replica-20261115/individual/cliff-platform.png",
+    "width": 1040,
+    "height": 556,
+    "sha256": "5b982b7fd86979231abcab5e4295831636e2021e4d349707cab5348139909637",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/cliff-platform.png",
+    "masterSHA256": "7b9a8a0e12e4c5600f5b01eb27bfab1675fad52d63e754a8020879fb067764c1",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        24,
+        119,
+        1461,
+        877
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/cliff-platform",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "cave-rim": {
+    "file": "../centipede-cave-design-replica-20261115/individual/cave-rim.png",
+    "width": 1040,
+    "height": 566,
+    "sha256": "0a39519ad2e7c525948670f810eba9393b4a6b952649c09ecf56cd65b2412ba4",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/cave-rim.png",
+    "masterSHA256": "52822450985f6bf9e15da9bbbd8723030fce66b8b726ccc21cffc22b73f238c9",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        28,
+        121,
+        1500,
+        911
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/cave-rim",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "nest-pit": {
+    "file": "../centipede-cave-design-replica-20261115/individual/nest-pit.png",
+    "width": 1040,
+    "height": 562,
+    "sha256": "e936d4d95dc83d7b0ab367b01a130625455608730d60f7fbbce119bf6d25a60c",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/nest-pit.png",
+    "masterSHA256": "a69ace1b3d90c1718ab1294a25383030366f009fa9fcf3fc579fc5e503bf48a9",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        82,
+        138,
+        1448,
+        867
+      ],
+      "uniformResize": true,
+      "padding": 8
+    },
+    "texture": "maps/centipede-cave-design-replica-20261115/nest-pit",
+    "kind": "prop",
+    "sourceKind": "previous_generated"
+  },
+  "gravel-fine": {
+    "file": "individual/gravel-fine.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/gravel-fine",
+    "width": 779,
+    "height": 530,
+    "sha256": "c381e07ace700f129d0091eb384665a131b8dfabb590461adc2d6ebc6c0fce4e",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "kind": "prop",
+    "sourceKind": "host_image",
+    "master": "gravel-fine",
+    "masterSHA256": "40c1cce6aae8e5828f2ef506539e0d0b1e0d40928c8de4539ed1fe4c912b0348",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        361,
+        295,
+        1124,
+        809
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "ground-silt": {
+    "file": "individual/ground-silt.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/ground-silt",
+    "width": 1040,
+    "height": 294,
+    "sha256": "c4d02ab521f48d82a552e53624cc85af2326991233b6604aff05092fda87252d",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "kind": "baked",
+    "sourceKind": "host_image",
+    "master": "ground-silt-v2",
+    "masterSHA256": "34677b2cbbd08ef305a024d6da38a445674eacb9b93072b00b1fa6f540643c27",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        96,
+        276,
+        1681,
+        706
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "rim-variant": {
+    "file": "individual/rim-variant.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/rim-variant",
+    "width": 1040,
+    "height": 446,
+    "sha256": "47635510a8c1e3476dad99aa7377f8f4f90e4251ad08674ddb89e0d96dc6358c",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "kind": "prop",
+    "sourceKind": "host_image",
+    "master": "rim-variant",
+    "masterSHA256": "71b7151e8b69c9c5996cda66c1bbd9c16adc17f242ecbd5fbfda124004b3829a",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        68,
+        188,
+        1524,
+        799
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  },
+  "contact-shadow": {
+    "file": "individual/contact-shadow.png",
+    "texture": "maps/centipede-cave-natural-integration-20261115/contact-shadow",
+    "width": 1040,
+    "height": 265,
+    "sha256": "97082b3bf2fff303338d002c572ab343e8e58dbcffaa58b93869d176d04ba929",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "kind": "baked",
+    "sourceKind": "host_image",
+    "master": "contact-shadow",
+    "masterSHA256": "c336936e99f96c4169fc47dcc2b787738fe90993e823aacb83f96fc2fbc8787c",
+    "processing": {
+      "nativeAlphaBelow": 8,
+      "trim": [
+        102,
+        147,
+        2074,
+        626
+      ],
+      "maxUniformDimension": 1024,
+      "padding": 8
+    }
+  }
+}

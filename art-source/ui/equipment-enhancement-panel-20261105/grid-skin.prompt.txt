@@ -1,0 +1,16 @@
+Use case: precise-object-edit
+Asset type: transparent full-size game UI skin for a Cocos equipment enhancement selection popup.
+EDIT TARGET: the attached approved 1054 x 1492 portrait design. Keep its exact framing, full canvas, aspect ratio, positions and proportions. This is asset extraction and cleanup, not redesign.
+
+Preserve the orange-brown wooden outer popup frame, cream parchment interior, orange top banner and the Chinese title "强化装备" exactly. Preserve the instructional line "点击装备查看强化" and its fine horizontal lines/diamond ornaments at the same coordinates. Preserve the small red round X close button centered outside the bottom frame. Preserve the thin tan vertical scroll track along the right side of the inventory.
+
+REMOVE these dynamic elements completely:
+- All 30 inventory item cells: remove every entire colored square frame/background, every weapon/outfit/jewelry illustration, and every +0/+1/+3 corner number. Replace the whole inventory area with uninterrupted matching cream parchment.
+- All SIX category pill buttons at the top of the cream area: remove their complete capsule frames/backgrounds, all icons and the word "全部". Replace this strip with uninterrupted matching cream parchment.
+- Remove only the small white scrollbar thumb; keep its tan track.
+Do not leave any placeholder squares, ghosts, outlines or stains where removed.
+
+Make the OUTSIDE of the popup silhouette and outside of the red round X genuinely transparent RGBA. Remove the dark-brown full-canvas backdrop. Preserve the visible soft shadow tight around the wooden frame and close button, with transparent exterior. The parchment remains opaque. Do not add a checkerboard image.
+
+Exact intended geometry in original pixel coordinates: whole canvas 1054 x 1492; wood frame approx x47–1007, y14–1368; title center approx (527,102); category area removed x83–972,y180–250; instructional line around y290; blank inventory region x90–949,y337–1317; vertical track x960–980,y329–1316; external close button around (527,1430). Match these original locations; do not tighten padding or re-center sections.
+One clean complete production skin, no new labels, no new art, no phone/browser mockup, no cropped borders.

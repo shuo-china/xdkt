@@ -1,0 +1,33 @@
+幽灵项链接入 Project：ghost-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=ghost-necklace-installed-20261103
+底栏“装备” → 第五个项链图标 → 幽灵项链。
+
+直接采用本聊天已完成的 240×224 RGBA 素材，接入新增生图 0 次。
+图鉴 items_219 非透明主体 30×28，固定 8 倍，四周无透明外边距；源/运行/编译 PNG 字节一致。
+权威：art-source/accessories/necklaces-active.json。
+源图、生成原图、实际完整 Prompt、两张画风参考与原 items、尺寸验证、数值参考快照：art-source/accessories/ghost-necklace-installed-20261103/。
+
+背包从四类扩为五类，五个分类按钮均分原行宽；启用原右侧第二行的项链槽，保留原有格子位置和 124 尺寸。
+幽灵项链支持格子/详情/穿戴/卸下/调试共用状态与 localStorage 恢复。初始不自动穿戴。
+全部装备沿用 400×400 源图显示基准，朝向 0°，无逐件新倍率或视觉偏移。
+项链格子 67.2×62.72、穿戴槽 74.4×69.44、详情 126×117.6；沿用原 y=-2。
+掉落沿用非武器密度 .38，图标 91.2×85.12，原统一挂点和 2.2 秒时序不变。
+普通表现掉落轮换加入第五类项链；仍仅演示拾取，不引入库存/经济/存档结算。
+
+攻击 0–5，来自图鉴已归档 classic-accessories.txt 中幽灵项链的等级24行，不自拟数值。
+品质尚未指定：不写入入门/成长等推断品质，详情只显示“项链”；复用普通框默认显示，不创建品级光柱。
+其它原52条装备记录和显示配置逐字段完全保持。
+
+验证：Creator exit36/finish-build、typecheck、完整 npm test、820资源核验、PNG编译一致、安装幂等均通过。
+Chrome/Edge 各 1280×900、390×844、320×568 共6组专项，项链真实点击/穿戴卸下/刷新恢复/调试同步/掉落预览通过。
+6组全部53件掉落布局与生命周期共318件、12次同ID真实击杀/重生验证通过，页面错误0。
+既有背包弹窗 Chrome/Edge 各 1280×900、390×844、320×844、320×568 共8组回归、160次装备操作通过；加载取消/失败重试/滚动/技能/商店/暂停/关闭回归通过。
+浏览器触屏模拟，不宣称物理手机通过。
+
+运行资源：8个既有文件改变（7TS+目录JSON）、新增PNG/meta共2个、原883个保持、无删除。
+本任务没有向 Demo 写入。同期 Demo forest-square 地图/工具/源档变化已记录在 scope.json，全部保留，不宣称 Demo 全目录哈希不变。
+
+工具：python -X utf8 tools/ghost-necklace.py install|verify|compiled|scope（每次一个操作）。
+专项浏览器：node tools/ghost-necklace-browser-test.cjs。
+报告：reports/ghost-necklace-installed-20261103/，summary.json、scope.json、runtime.diff、browser-validation.json、popups/popup-validation.json 与截图。

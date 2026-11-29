@@ -1,0 +1,20 @@
+{
+  "scope": "Current complete source capture; own map/catalog and map runtime exactly match verified main, later unrelated files listed separately. Not a claim all current unrelated UI/other-map files match the earlier compiled snapshot.",
+  "deltas": {
+    "passedOwnedScope": true,
+    "differencesAfterPassingFullBuild": [
+      "assets/scripts/ModalTemplate.ts",
+      "assets/resources/data/maps/woma-temple.json"
+    ],
+    "criticalMapSourcesExact": [
+      "assets/resources/data/maps/centipede-cave.json",
+      "assets/resources/data/map-catalog.json",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/SharedMapScene.ts",
+      "assets/scripts/Battle.ts",
+      "assets/scripts/MapCatalog.ts",
+      "assets/scripts/MonsterRoster.ts"
+    ],
+    "policy": "Keep later unrelated source edits. Full 78-TS compiled snapshot is historical evidence, not a claim of identity to later unrelated updates."
+  }
+}

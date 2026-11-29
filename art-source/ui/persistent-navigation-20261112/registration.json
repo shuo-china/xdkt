@@ -1,0 +1,99 @@
+{
+  "revision": "persistent-navigation-20261112",
+  "previousSharedPopup": {
+    "revision": "popup-shell-reference-20261112",
+    "source": "art-source/ui/popup-shell-reference-20261112/registration.json",
+    "previousSource": "art-source/ui/popup-topheroes-remade-20261112/registration.json"
+  },
+  "previousNavigation": {
+    "version": "popup-topheroes-remade-20261112",
+    "source": "art-source/ui/popup-topheroes-remade-20261112/registration.json",
+    "previousSource": "art-source/ui/bottom-navigation-redesign-20261102/source.json"
+  },
+  "runtime": "assets/resources/art/bottom-navigation.png",
+  "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+  "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/popup-skin.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-popup-atlas.png",
+      "sha256": "6459fdf5d8e031a0a13b36fced750cc90820e5721ba29c5f19f63b4e96be6cec"
+    },
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/data/popup-skin.json",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/popup-skin.json",
+      "sha256": "14fa6d3db2d4755c57770bb37657947e2a7bec9daf7b21dff7a5d0037b1991f2"
+    },
+    {
+      "runtime": "assets/resources/art/popup-shell-reference.png",
+      "master": "art-source/ui/popup-shell-reference-20261112/reference.png",
+      "sha256": "aa00e723dc42acfb0e43c497f6a554087dbc09383d5fd7f11bd82a908a42bbf5"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-copper-strip.png",
+      "master": "art-source/ui/persistent-navigation-20261112/navigation-copper-strip.png",
+      "sha256": "50a312841eb81b8f354ba6756be2fc0b21e06d0675a73dcccbfe02ab96c1a579",
+      "sourceRows": [
+        1096,
+        1303
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/popup-parchment-panel.png",
+      "master": "art-source/ui/persistent-navigation-20261112/popup-parchment-panel.png",
+      "sha256": "1cc46fd1fa33c23e9ae0e2e3482331c3ee34e07d3168e193ea4ac62860532d00",
+      "sourceRows": [
+        0,
+        1096
+      ]
+    }
+  ],
+  "referenceSize": [
+    1207,
+    1303
+  ],
+  "bodySourceRows": [
+    39,
+    1067
+  ],
+  "popupSourceRows": [
+    0,
+    1096
+  ],
+  "stationaryNavSourceRows": [
+    1096,
+    1303
+  ],
+  "slots": [
+    "角色",
+    "技能",
+    "装备",
+    "背包",
+    "商店"
+  ],
+  "selection": "Replace the selected icon and caption in its own slot with the reference close button",
+  "runtimeEntry": "assets/scripts/BottomNavigation.ts",
+  "test": "npm run test:navigation",
+  "verification": "reports/persistent-navigation-20261112/results.json",
+  "navigationComponent": "assets/scripts/BottomNavigation.ts",
+  "popupComponent": "assets/scripts/ReferencePopup.ts",
+  "presentation": "assets/scripts/PopupPresentation.ts",
+  "navigationEntry": "DemoGame.openNavigationPage",
+  "standaloneEntry": "DemoGame.openPopup",
+  "anchors": [
+    "top",
+    "center",
+    "bottom"
+  ],
+  "entries": [
+    "top",
+    "bottom",
+    "fade",
+    "none"
+  ]
+}

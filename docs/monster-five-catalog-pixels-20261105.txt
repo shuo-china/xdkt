@@ -1,0 +1,23 @@
+Project 五怪图鉴1:4贴图分辨率修正
+
+用户指定4钢牙蜘蛛、5邪恶钳虫、6花吻蜘蛛、7巨型蠕虫、25牛魔王，禁止重新生图；追问后明确只改PNG分辨率。
+本轮只改这五张PNG及Creator自动更新的meta，所有骨架/动作/网格/UV/逻辑atlas/TS/地图/体型/战斗/经济/武器/Demo保持原字节。
+当前工程将物理PNG分辨率与逻辑atlas和固定网格分开，实际浏览器证明PNG分辨率变化不会自动改变游戏体型。
+
+图鉴选择相近朝向站立帧：钢牙mon12/1460，钳虫mon13/380，花吻mon12/2540，蠕虫mon9/780，牛魔王mon21/3100。
+alpha>=32且RGB最大通道>24排除烘焙黑色阴影；牛魔王身体保留双翼，以翼至脚边界计量，排除影响外框的左侧刀头，组装侧排除polearm槽。
+图鉴主体分别91x67、142x86、115x98、100x57、137x153，对应4倍目标框364x268、568x344、460x392、400x228、548x612。
+现有绘制比例不同，因此保持原比例等比适配目标框，不逐轴拉伸；不声称两边均等于图鉴或每个旧部件密度精确一致。
+当前组装idle0的alpha边界按已冻结UV面积加权中位贴图密度换算后量分辨率，整张拼部件页的尺寸不当作怪物主体尺寸。
+PNG：999²→813²、1115²→1062²、1165²→918²、527x264→544x272、812²→768²。
+全部从旧版不可变高分辨率原画master逐RGBA通道BICUBIC一次导出，不链式缩放，保留straight/PMA约定。0生图/API。
+
+Creator构建和finish-build、4396资源、28当前编译PNG与六TS全文映射通过。
+Chrome1280x900/390x844、Edge320x568三组5怪5动作双向3时点共450状态，新PNG物理尺寸/原体型骨位/动作时长/播放暂停重播关闭刷新/error和warning0通过。
+390前后实际GPU轮廓、预览战斗及全部存储对照通过；原图未产生自动体型变化。未刷新或修改用户正式浏览器/存档。
+未测实体手机/原生触摸/完整经济，本轮未重复未修改TS单元测试。
+
+权威size-standard-active.textureSource和各怪textureStandardSource指向本registration（合并5修正+23原收据，previousSource保留旧链）。
+tools/monster-five-catalog-pixels.py prepare/build/install/verify/compiled，浏览器工具monster-five-catalog-pixels-browser.cjs。
+旧texture-four-pixels安装拒覆盖新修订，verify/compiled转发当前工具；before不覆盖。源/docs/reports同名。
+catalog-4x-comparison.png是图鉴4倍与当前贴图分辨率的组装诊断，显示游戏中的体型仍以before/after浏览器截图为准。

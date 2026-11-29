@@ -1,0 +1,413 @@
+{
+  "weapon": "斩马刀",
+  "generator": "built-in image_gen",
+  "selected": "斩马刀.png",
+  "status": "长度326px、主体代表宽度32px；握段12×29.77px，未完全达到木剑11×31.2588556px。最后一次微调被图像服务拦截。",
+  "source_measurements": "预处理.json",
+  "reference_lengths": {
+    "wood": 63,
+    "target": 107
+  },
+  "ratio": 1.6984126984126984,
+  "defined_wood_length": 192,
+  "target_length": 326,
+  "body_width_multiplier": 1.3,
+  "target_body_width_exact": 31.68598130841122,
+  "shared_grip_target": {
+    "width_px": 11,
+    "usable_length_px": 31.25885558583107,
+    "basis": "E:/game/Demo/art-source/weapons/wood-sword-192-width2-20261028/尺寸与握点.json -> output",
+    "note": "现有木剑成品实际手掌接触段；不使用旧9x34原型遮挡估测。护手、柄尾及额外连接段另计。"
+  },
+  "actual_output": {
+    "file": "斩马刀.png",
+    "size": [
+      68,
+      328
+    ],
+    "grip_before_crop": [
+      102.91918528252299,
+      279.19908015768726
+    ],
+    "crop_offset": [
+      58,
+      0
+    ],
+    "grip_center_px": [
+      44.91918528252299,
+      279.19908015768726
+    ],
+    "grip_normalized": [
+      0.6605762541547499,
+      0.851216707797827
+    ],
+    "crop_box": [
+      58,
+      0,
+      126,
+      328
+    ],
+    "alpha_bounds": [
+      0,
+      0,
+      68,
+      328
+    ],
+    "rigid_bounds_alpha128": [
+      3,
+      1,
+      65,
+      327
+    ],
+    "rigid_length_px": 326,
+    "body_region_y": [
+      1,
+      246
+    ],
+    "body_width": {
+      "rows": [
+        83,
+        164
+      ],
+      "median": 32,
+      "min": 31,
+      "max": 33,
+      "alpha_threshold": 128
+    },
+    "body_max_width": 36,
+    "contact_y": [
+      264.31274638633374,
+      294.0854139290407
+    ],
+    "contact_length_px": 29.772667542706984,
+    "grip_width": {
+      "rows": [
+        269,
+        290
+      ],
+      "median": 12,
+      "min": 12,
+      "max": 12,
+      "alpha_threshold": 128
+    }
+  },
+  "images": [
+    {
+      "file": "斩马刀-首稿.png",
+      "size": [
+        992,
+        1586
+      ],
+      "grip_before_crop": [
+        528.5,
+        1334
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        528.5,
+        1334
+      ],
+      "grip_normalized": [
+        0.5327620967741935,
+        0.8411097099621689
+      ],
+      "contact_y": [
+        1272,
+        1396
+      ],
+      "status": "留档：刀身偏窄，可握段偏短",
+      "measurement_uncertainty_source_px": 2,
+      "alpha_bounds": [
+        97,
+        32,
+        842,
+        1542
+      ]
+    },
+    {
+      "file": "斩马刀-二稿.png",
+      "size": [
+        992,
+        1585
+      ],
+      "grip_before_crop": [
+        533.5,
+        1332
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        533.5,
+        1332
+      ],
+      "grip_normalized": [
+        0.5378024193548387,
+        0.840378548895899
+      ],
+      "contact_y": [
+        1268,
+        1396
+      ],
+      "status": "留档：刀身接近目标，握段偏宽、偏短",
+      "measurement_uncertainty_source_px": 2,
+      "alpha_bounds": [
+        41,
+        21,
+        888,
+        1549
+      ]
+    },
+    {
+      "file": "斩马刀-三稿.png",
+      "size": [
+        992,
+        1585
+      ],
+      "grip_before_crop": [
+        535.5,
+        1324.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        535.5,
+        1324.5
+      ],
+      "grip_normalized": [
+        0.5398185483870968,
+        0.8356466876971609
+      ],
+      "contact_y": [
+        1255,
+        1394
+      ],
+      "status": "本轮成功生成候选；握段仍有偏差",
+      "measurement_uncertainty_source_px": 2,
+      "alpha_bounds": [
+        55,
+        21,
+        940,
+        1551
+      ]
+    },
+    {
+      "file": "斩马刀-高清裁切.png",
+      "size": [
+        885,
+        1530
+      ],
+      "grip_before_crop": [
+        535.5,
+        1324.5
+      ],
+      "crop_offset": [
+        55,
+        21
+      ],
+      "grip_center_px": [
+        480.5,
+        1303.5
+      ],
+      "grip_normalized": [
+        0.5429378531073447,
+        0.8519607843137255
+      ],
+      "crop_box": [
+        55,
+        21,
+        940,
+        1551
+      ]
+    },
+    {
+      "file": "斩马刀.png",
+      "size": [
+        68,
+        328
+      ],
+      "grip_before_crop": [
+        102.91918528252299,
+        279.19908015768726
+      ],
+      "crop_offset": [
+        58,
+        0
+      ],
+      "grip_center_px": [
+        44.91918528252299,
+        279.19908015768726
+      ],
+      "grip_normalized": [
+        0.6605762541547499,
+        0.851216707797827
+      ],
+      "crop_box": [
+        58,
+        0,
+        126,
+        328
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        68,
+        328
+      ],
+      "rigid_bounds_alpha128": [
+        3,
+        1,
+        65,
+        327
+      ],
+      "rigid_length_px": 326,
+      "body_region_y": [
+        1,
+        246
+      ],
+      "body_width": {
+        "rows": [
+          83,
+          164
+        ],
+        "median": 32,
+        "min": 31,
+        "max": 33,
+        "alpha_threshold": 128
+      },
+      "body_max_width": 36,
+      "contact_y": [
+        264.31274638633374,
+        294.0854139290407
+      ],
+      "contact_length_px": 29.772667542706984,
+      "grip_width": {
+        "rows": [
+          269,
+          290
+        ],
+        "median": 12,
+        "min": 12,
+        "max": 12,
+        "alpha_threshold": 128
+      }
+    },
+    {
+      "file": "斩马刀-3倍预览.png",
+      "size": [
+        204,
+        984
+      ],
+      "grip_before_crop": [
+        134.75755584756897,
+        837.5972404730618
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        134.75755584756897,
+        837.5972404730618
+      ],
+      "grip_normalized": [
+        0.6605762541547499,
+        0.851216707797827
+      ],
+      "display_scale": 3
+    }
+  ],
+  "coordinate_system": "左上角为原点，x向右、y向下。坐标按像素边界连续单位记录；裁后握点=裁前握点-裁切偏移；归一化=(x/图宽,y/图高)。",
+  "grip_measurement": "逐图人工核对实际深蓝皮革接触段，不包含黄铜上下圈、护手或环形柄尾。源图边界误差约±2px，成品约±0.43px。",
+  "export": {
+    "source": "斩马刀-三稿.png",
+    "source_sha256": "868207dc272551a6637f66e9a47bc559868b2f8f7c01cfbd5b2694ad0e88e636",
+    "source_rigid_bounds_alpha128": [
+      339,
+      24,
+      630,
+      1546
+    ],
+    "source_rigid_length_px": 1522,
+    "source_alpha_crop_box": [
+      55,
+      21,
+      940,
+      1551
+    ],
+    "uniform_scale": 0.21419185282522996,
+    "scale_x": 0.21419185282522996,
+    "scale_y": 0.21419185282522996,
+    "canvas_size": [
+      190,
+      328
+    ],
+    "final_alpha_crop_box": [
+      58,
+      0,
+      126,
+      328
+    ],
+    "method": "精确相同x/y倍率的仿射采样，4倍超采样后Lanczos缩小；仅裁剪全透明外行列。不做局部拼接、非等比拉伸或alpha阈值清理。",
+    "length_note": "原型和成品的刚性长度均以alpha>=128轮廓测量。成品文件328px高含完整抗锯齿边缘，刚性长度为326px，不把文件高度冒充刚性长度。"
+  },
+  "last_revision": {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "521f1a91-64c0-4b38-aad1-3f5d919cdb2f",
+    "prompt_file": "生成提示词-握段继续02.txt",
+    "output_created": false,
+    "source": "斩马刀-三稿.png",
+    "note": "用户再次要求继续尝试后，重试相同的内置生图握段修正；没有生成新图。"
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-尺寸校准.txt",
+    "生成提示词-握段校准.txt",
+    "生成提示词-握段微调.txt",
+    "生成提示词-握段继续01.txt",
+    "生成提示词-握段继续02.txt"
+  ],
+  "retained_identity": [
+    "左弯上段刀尖，右侧明亮刃口",
+    "长单刃刀身与低饱和暖灰钢面",
+    "深蓝黑皮革握柄及少量黄铜结构"
+  ],
+  "drawing_refinements": [
+    "原始像素阶梯与毛刺整理成长线条",
+    "去掉原型中手部遮挡，重新绘制连贯握柄结构"
+  ],
+  "game_integration": "本轮仅制作与交付素材，未接入Demo。",
+  "revision_attempts": [
+    {
+      "status": "blocked_by_image_service",
+      "category": "violence",
+      "request_id": "29d8d0e0-f8f2-4dfb-9c95-8a3557301190",
+      "prompt_file": "生成提示词-握段继续01.txt",
+      "output_created": false,
+      "source": "斩马刀-三稿.png",
+      "note": "用户要求继续后，以相同握段局部校准任务重试内置生图；未切换工具或改写任务绕过拦截。"
+    },
+    {
+      "status": "blocked_by_image_service",
+      "category": "violence",
+      "request_id": "521f1a91-64c0-4b38-aad1-3f5d919cdb2f",
+      "prompt_file": "生成提示词-握段继续02.txt",
+      "output_created": false,
+      "source": "斩马刀-三稿.png",
+      "note": "用户再次要求继续尝试后，重试相同的内置生图握段修正；没有生成新图。"
+    }
+  ],
+  "latest_candidate": {
+    "file": "斩马刀-共轴v8.png",
+    "measurement_file": "共轴v8-尺寸与握点.json",
+    "status": "共轴中线最大偏差0.5px；上段保留弯尖；旧斩马刀.png仍单独保留。"
+  },
+  "continued_attempts_file": "继续尝试记录.json"
+}

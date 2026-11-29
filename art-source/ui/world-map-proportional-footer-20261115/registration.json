@@ -1,0 +1,42 @@
+{
+  "revision": "world-map-proportional-footer-20261115",
+  "previousSource": {
+    "revision": "world-map-cloud-header-20261114",
+    "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+    "tool": "tools/world-map-cloud-header.py",
+    "previousSource": {
+      "revision": "world-map-cloud-idle-20261113",
+      "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+      "tool": "tools/world-map-cloud-idle.py",
+      "previousSource": {
+        "revision": "world-map-ordered-fit-20261113",
+        "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+        "tool": "tools/world-map-ordered.py",
+        "previousSource": {
+          "revision": "world-map-portrait-continent-20261113",
+          "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+          "selectedConcept": 1,
+          "previousCatalogRevision": "world-map-single-line-clean-20261105",
+          "tool": "tools/world-map-portrait.py"
+        }
+      }
+    }
+  },
+  "previousRuntimeRevision": "world-map-approved-bottom-back-20261114",
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "2edf93712953ff8129f79a6eb463de9bf7cbae9a117197e9d50e2d9bb52a8813",
+    "assets/scripts/WorldMapTravelModal.ts": "1fbe451ba510b0b9c66c51ecfa9280a258be5e73cdd3d0fb7e50f045b5e707af",
+    "assets/resources/data/mengzhong-world-map.json": "275cbe88d586774f1d3b96556b632a87f18e6fa18bbbce72cc0f465c06605922"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/scripts/WorldMapTravelModal.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [],
+  "ownRemoved": [],
+  "imageGenerationCalls": 0,
+  "artworkEdits": 0,
+  "behavior": "Native map/cloud aspect ratio; centered card in tall viewports; footer shares map width; travel panel <=76% screen width and <=360 CSS px; 52px panel-attached close.",
+  "unchanged": "Region geometry/order/artwork, disabled travel, live balances, gameplay and storage."
+}

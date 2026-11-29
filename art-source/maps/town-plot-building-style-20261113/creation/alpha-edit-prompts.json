@@ -1,0 +1,26 @@
+{
+  "route": "builtin-imagegen",
+  "jobs": [
+    {
+      "key": "forge-house-u",
+      "prompt": "Use case: background-extraction. EDIT THIS EXACT building sprite. Preserve the complete architecture, roof shape, emblem, colors, materials, view and door on the right visible facade. THE ONLY CHANGE: remove every soft gray/brown/white halo, aura, haze and cast shadow outside the solid building silhouette. Background extraction only: outside the roof, chimney, timbers, walls, threshold and stone footing must have alpha EXACTLY ZERO. Keep just a clean narrow antialiased edge, never a fuzzy translucent band. In particular remove the mist above the chimney and roof and the brown cloud underneath the footing. No replacement background, new shadow, glow or floor patch. Retain full building and transparent clear margins, no clipping. True transparent PNG alpha.",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/creation/forge-house-u-v1.png"
+      ]
+    },
+    {
+      "key": "tailor-house-u",
+      "prompt": "Use case: background-extraction. EDIT THIS EXACT building sprite. Preserve the complete architecture, roof shape, emblem, colors, materials, view and door on the right visible facade. THE ONLY CHANGE: remove every soft gray/brown/white halo, aura, haze and cast shadow outside the solid building silhouette. Background extraction only: outside the roof, chimney, timbers, walls, threshold and stone footing must have alpha EXACTLY ZERO. Keep just a clean narrow antialiased edge, never a fuzzy translucent band. In particular remove the mist above the chimney and roof and the brown cloud underneath the footing. No replacement background, new shadow, glow or floor patch. Retain full building and transparent clear margins, no clipping. True transparent PNG alpha.",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/creation/tailor-house-u-v1.png"
+      ]
+    },
+    {
+      "key": "jeweller-house-u",
+      "prompt": "Use case: background-extraction. EDIT THIS EXACT building sprite. Preserve the complete architecture, roof shape, emblem, colors, materials, view and door on the right visible facade. THE ONLY CHANGE: remove every soft gray/brown/white halo, aura, haze and cast shadow outside the solid building silhouette. Background extraction only: outside the roof, chimney, timbers, walls, threshold and stone footing must have alpha EXACTLY ZERO. Keep just a clean narrow antialiased edge, never a fuzzy translucent band. In particular remove the mist above the chimney and roof and the brown cloud underneath the footing. No replacement background, new shadow, glow or floor patch. Retain full building and transparent clear margins, no clipping. True transparent PNG alpha.",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-plot-building-style-20261113/creation/jeweller-house-u-v1.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "mode": "d2",
+  "installed": true,
+  "frames": [
+    {
+      "name": "die_00",
+      "sourceCrop": [
+        40,
+        39,
+        424,
+        393
+      ],
+      "pixelSize": [
+        102,
+        94
+      ],
+      "worldBodyHeight": 188.0
+    },
+    {
+      "name": "die_01",
+      "sourceCrop": [
+        41,
+        65,
+        415,
+        393
+      ],
+      "pixelSize": [
+        99,
+        87
+      ],
+      "worldBodyHeight": 174.0
+    },
+    {
+      "name": "die_02",
+      "sourceCrop": [
+        40,
+        98,
+        412,
+        392
+      ],
+      "pixelSize": [
+        99,
+        78
+      ],
+      "worldBodyHeight": 156.0
+    },
+    {
+      "name": "die_03",
+      "sourceCrop": [
+        31,
+        134,
+        402,
+        392
+      ],
+      "pixelSize": [
+        99,
+        69
+      ],
+      "worldBodyHeight": 138.0
+    },
+    {
+      "name": "die_04",
+      "sourceCrop": [
+        25,
+        143,
+        402,
+        379
+      ],
+      "pixelSize": [
+        100,
+        63
+      ],
+      "worldBodyHeight": 126.0
+    },
+    {
+      "name": "die_05",
+      "sourceCrop": [
+        21,
+        171,
+        410,
+        379
+      ],
+      "pixelSize": [
+        103,
+        55
+      ],
+      "worldBodyHeight": 110.0
+    },
+    {
+      "name": "die_06",
+      "sourceCrop": [
+        25,
+        179,
+        414,
+        378
+      ],
+      "pixelSize": [
+        103,
+        53
+      ],
+      "worldBodyHeight": 106.0
+    },
+    {
+      "name": "die_07",
+      "sourceCrop": [
+        28,
+        185,
+        417,
+        379
+      ],
+      "pixelSize": [
+        103,
+        52
+      ],
+      "worldBodyHeight": 104.0
+    }
+  ],
+  "uniformSourceScale": 0.2655367231638418,
+  "referenceBodyHeight": 47,
+  "targetResourceStandingHeight": 94,
+  "worldHeight": 188.0,
+  "pixelToWorld": 2.0,
+  "worldRatioAllActions": 1.0591549295774647,
+  "nonDeathPixelProof": "all old regions byte-identical",
+  "nonDeathTimelineProof": "idle/move/attack unchanged",
+  "noHurt": true,
+  "facing": "right facing, preserved from approved mother and old runtime",
+  "alphaFloor": 32,
+  "duration": 1.12,
+  "finalHold": "die_07",
+  "sourceHashes": {
+    "SheepFrames.png": "ca6c80f36503a03513068a21f849ed291a5d359513cc41a510d7cf8453bba5c3",
+    "SheepFramesPixels.atlas": "1beeedd08fa267d173f8f56b35a70a96e8242597615df5417a29b2518410191b",
+    "SheepFramesPixels.json": "733859bdac03ed5b901682744c043c700fa03ec7f82873964e8776b8c9d00db7"
+  },
+  "oldMetrics": {
+    "height": 177.5,
+    "width": 193.475,
+    "shadowX": 0,
+    "shadowWidth": 124.25,
+    "previewBounds": [
+      -91.81034482758619,
+      -1.2241379310344827,
+      179.94827586206895,
+      212.99999999999997
+    ]
+  },
+  "newMetrics": {
+    "height": 188.0,
+    "width": 204.92,
+    "shadowX": 0.0,
+    "shadowWidth": 131.6,
+    "previewBounds": [
+      -99.83448275862067,
+      -4.0,
+      193.1862068965517,
+      223.0068965517241
+    ]
+  },
+  "changed": [
+    "assets/resources/spine/sheep-frames/SheepFrames.png",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.json",
+    "assets/resources/data/monster-pixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json"
+  ],
+  "hashes": {
+    "assets/resources/spine/sheep-frames/SheepFrames.png": "2f6d8138b7cdb15a73aa3150c9cf91c5d0d08763fd0027282b123148f2ace5d8",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": "73382f45f0c8a64e880d9da7a04f01064d1b5740a320f7f7e30152071a3335d7",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.json": "c4875deeccca270a9ed07586708182185cace99501bcee13dc630f19a84963b2"
+  },
+  "nonDeathResolution": "Original pixels retained, uniform world geometry scaled to D2 body reference; no added detail claimed"
+}

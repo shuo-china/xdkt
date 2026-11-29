@@ -1,0 +1,17 @@
+--- before/PickupFeed.ts
++++ after/PickupFeed.ts
+@@ -6,10 +6,10 @@
+ type Row={root:Node;icon:Sprite;label:Label;opacity:UIOpacity;serial:number};
+ export const PICKUP_ART={experience:'art/pickup-original/experience/spriteFrame',
+     gold:'art/pickup-original/gold/spriteFrame',yuanbao:'art/pickup-original/yuanbao/spriteFrame'} as const;
+-// Let's Go Legends uses a 61-high pickup icon on its 1080-wide UI. Both feeds
+-// apply the same .9 newest-row scale, so only convert our 720-wide UI units.
+-const RESOURCE_ICON_HEIGHT=61*720/1080;
+-// Keep EXP unchanged. Fit the original coin and diamond to its visible height,
++// Use the Legends 61/1080 reference, then enlarge all three icons by the
++// requested 10%. Keep the existing .9 newest-row scale and older-row shrinking.
++const RESOURCE_ICON_HEIGHT=61*720/1080*1.1;
++// Fit the original coin and diamond to EXP's visible height,
+ // retaining each silhouette's aspect ratio and leaving the source PNGs intact.
+ const RESOURCE_VISIBLE_HEIGHT=RESOURCE_ICON_HEIGHT*58/64;
+ const RESOURCE_ICON_HEIGHTS={experience:RESOURCE_ICON_HEIGHT,gold:RESOURCE_VISIBLE_HEIGHT,yuanbao:RESOURCE_VISIBLE_HEIGHT} as const;

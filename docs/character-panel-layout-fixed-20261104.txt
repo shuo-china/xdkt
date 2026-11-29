@@ -1,0 +1,13 @@
+人物页底栏固定与满宽修正：character-panel-layout-fixed-20261104
+
+用户要求：点击人物后底部区域不能上移，人物页面左右要撑满。该要求覆盖上一版“替换整条参考图底栏”和“短屏整页等比缩小”策略。
+现与游戏/装备/技能共用同一底栏，视觉96、触控104，仅第一个按钮按已有规则切关闭；不改底栏高度、位置和其余四个按钮。人物框固定704游戏UI单位，与装备页一致，不再按高度缩窄。
+原图内容仍均匀缩放，不拉伸人物、字形或图标；短屏在固定原框/标题内纵向滑动查看完整属性，长屏仅延展空白纸面，不露出世界背景或重复内框。
+
+本轮0生图、0单独计费AI API，原PNG/JSON/其他美术与运行数值均保持。只改BottomNavigation.ts、CharacterPanelFaithful.ts、PopupManager.ts三个既有运行TS，无自身新增删除运行文件。并行Project迷失沙漠/目录及Demo更新由scope单列保留，不覆盖。
+Creator36/finish-build/typecheck/完整npm与人物测试/原图运行编译哈希通过。IAB 390×844、320×568、320×844、1280×900四组：底栏root/背景/五触控框/其他四项打开前后、滑动后、重开关闭完全同坐标尺寸；人物/实际边框/装备页宽都为704；短屏真实鼠标滚动能完整看到最后一行，标题边框底栏不随内容移动；144装备预览与原世界人物父节点缩放保持；warn/error0。未测模拟触屏、实体手机或独立Chrome/Edge。
+首次长屏视觉检查发现下方露出世界，已拆分固定图文区和可延展纸面并复测。遮罩采样使用自身矩形，不能用包含子节点的getBoundingBoxToWorld当裁剪边界；最终纸面颜色覆盖检查通过。
+
+权威art-source/ui/character-panel-active.json指本版，source.json保留对faithful原图素材的引用与当前3TS哈希。tools/character-panel-layout.py verify/compiled/scope/visual；npm run test:character；CUA回归character-panel-layout-browser-test.mjs。旧安装器拒绝覆盖本版。
+docs/reports/art-source同名；主截图iab-390x844-character.png，小屏滑动截图iab-320x568-character-scrolled.png，底栏对照navigation-before-after.png，browser-validation.json与paper-coverage-validation.json为检查记录，root design-qa.md已更新。
+入口9400/?rev=character-panel-layout-fixed-20261104，保留当前地图。

@@ -1,0 +1,29 @@
+{
+  "revision": "woma-forest-natural-integration-20261114",
+  "name": "沃玛寺庙",
+  "runtimeMapId": "womaForestTemple",
+  "world": [
+    144,
+    144
+  ],
+  "source": [
+    9216,
+    9216
+  ],
+  "pixelsPerWorld": 64,
+  "actorRadius": 0.54,
+  "mode": "scene_mode",
+  "route": "host_image; no API/CLI fallback",
+  "preserve": [
+    "three ruins, two ponds, loop paths, existing map identity",
+    "all other maps, town, world map, UI, economics and storage"
+  ],
+  "fixes": [
+    "whole stepped wall ends, no rectangular stone cuts",
+    "complete shore transitions",
+    "coherent tree/stone/pillar material and light",
+    "contact shadows and restrained clustered grass",
+    "broken paving instead of repetitive perfect slabs"
+  ],
+  "inspection": "all placements, all wall ends/joins and roots; contiguous gameplay viewport sweep plus temple/pond closeups; navigation and existing save checks"
+}

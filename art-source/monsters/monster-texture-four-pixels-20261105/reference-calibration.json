@@ -1,0 +1,567 @@
+{
+  "version": "monster-texture-four-pixels-20261105",
+  "pixelsPerReferencePixel": 4,
+  "policy": "One-time import of legacy artwork into immutable reference rectangles. Production output = round(referenceCanvas * 4). No chain resampling and no runtime size compensation.",
+  "items": [
+    {
+      "id": "deer",
+      "name": "鹿",
+      "base": "assets/resources/spine/deer/DeerPixels",
+      "runtime": "assets/resources/spine/deer/Deer.png",
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "referenceCanvas": [
+        138.75914582315352,
+        138.75914582315352
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 10694,
+        "unitsPerStoredTexel": 0.2710139566858467
+      }
+    },
+    {
+      "id": "chicken",
+      "name": "鸡",
+      "base": "assets/resources/spine/chicken/ChickenPixels",
+      "runtime": "assets/resources/spine/chicken/Chicken.png",
+      "logicalAtlasSize": [
+        1024,
+        1152
+      ],
+      "referenceCanvas": [
+        52.10215803167999,
+        58.61492778563999
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 10,
+        "unitsPerStoredTexel": 0.20352405481124997
+      }
+    },
+    {
+      "id": "redSnake",
+      "name": "红蛇",
+      "base": "assets/resources/spine/red-snake-flat-face/RedSnakePixels",
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnake.png",
+      "logicalAtlasSize": [
+        484,
+        256
+      ],
+      "referenceCanvas": [
+        56.70922504679054,
+        29.99496200821979
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 416,
+        "unitsPerStoredTexel": 0.4686712813784342
+      }
+    },
+    {
+      "id": "steelFangSpider",
+      "name": "钢牙蜘蛛",
+      "base": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels",
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "referenceCanvas": [
+        249.64167021227524,
+        249.64167021227524
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2568,
+        "unitsPerStoredTexel": 0.4875813871333501
+      }
+    },
+    {
+      "id": "evilCentipede",
+      "name": "邪恶钳虫",
+      "base": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels",
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "referenceCanvas": [
+        278.67311107999893,
+        278.67311107999893
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2568,
+        "unitsPerStoredTexel": 0.5442834200781229
+      }
+    },
+    {
+      "id": "flowerKissSpider",
+      "name": "花吻蜘蛛",
+      "base": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels",
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "referenceCanvas": [
+        291.3571373221542,
+        291.3571373221542
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2568,
+        "unitsPerStoredTexel": 0.5690569088323324
+      }
+    },
+    {
+      "id": "giantWorm",
+      "name": "巨型蠕虫",
+      "base": "assets/resources/spine/giant-worm/GiantWormPixels",
+      "runtime": "assets/resources/spine/giant-worm/GiantWorm.png",
+      "logicalAtlasSize": [
+        2048,
+        1024
+      ],
+      "referenceCanvas": [
+        131.77599266670092,
+        65.88799633335046
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 3009,
+        "unitsPerStoredTexel": 0.2573749856771502
+      }
+    },
+    {
+      "id": "sheep",
+      "name": "羊",
+      "base": "assets/resources/spine/sheep/SheepPixels",
+      "runtime": "assets/resources/spine/sheep/Sheep.png",
+      "logicalAtlasSize": [
+        2048,
+        1024
+      ],
+      "referenceCanvas": [
+        140.40621023928264,
+        70.20310511964132
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 1564,
+        "unitsPerStoredTexel": 0.2742308793735989
+      }
+    },
+    {
+      "id": "scorpionSnake",
+      "name": "蝎蛇",
+      "base": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels",
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnake.png",
+      "logicalAtlasSize": [
+        2816,
+        560
+      ],
+      "referenceCanvas": [
+        327.69397237994815,
+        65.16641496192152
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 217,
+        "unitsPerStoredTexel": 0.46547439258515366
+      }
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "base": "assets/resources/spine/red-boar/RedBoarPixels",
+      "runtime": "assets/resources/spine/red-boar/RedBoar.png",
+      "logicalAtlasSize": [
+        2048,
+        3220
+      ],
+      "referenceCanvas": [
+        67.84231632451777,
+        106.66614187741563
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 3458,
+        "unitsPerStoredTexel": 0.13250452407132376
+      }
+    },
+    {
+      "id": "blackBoar",
+      "name": "黑野猪",
+      "base": "assets/resources/spine/black-boar/BlackBoarPixels",
+      "runtime": "assets/resources/spine/black-boar/BlackBoar.png",
+      "logicalAtlasSize": [
+        2048,
+        3220
+      ],
+      "referenceCanvas": [
+        67.84231632451777,
+        106.66614187741563
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 3458,
+        "unitsPerStoredTexel": 0.13250452407132376
+      }
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "base": "assets/resources/spine/white-boar/WhiteBoarPixels",
+      "runtime": "assets/resources/spine/white-boar/WhiteBoar.png",
+      "logicalAtlasSize": [
+        2048,
+        3220
+      ],
+      "referenceCanvas": [
+        76.73873842828851,
+        120.65368053666455
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 3458,
+        "unitsPerStoredTexel": 0.149880348492751
+      }
+    },
+    {
+      "id": "zumaLeader",
+      "name": "祖玛教主",
+      "base": "assets/resources/spine/zuma-leader/ZumaLeaderPixels",
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "logicalAtlasSize": [
+        4096,
+        2048
+      ],
+      "referenceCanvas": [
+        1882.1631478040185,
+        941.0815739020093
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2,
+        "unitsPerStoredTexel": 1.8380499490273619
+      }
+    },
+    {
+      "id": "magicDragonLord",
+      "name": "魔龙教主",
+      "base": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels",
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLord.png",
+      "logicalAtlasSize": [
+        4096,
+        2048
+      ],
+      "referenceCanvas": [
+        529.201226781613,
+        264.6006133908065
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 5492,
+        "unitsPerStoredTexel": 0.5167980730289189
+      }
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "base": "assets/resources/spine/woma-leader/WomaLeaderPixels",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeader.png",
+      "logicalAtlasSize": [
+        2048,
+        1989
+      ],
+      "referenceCanvas": [
+        156.20027801501396,
+        151.70036766204237
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 20268,
+        "unitsPerStoredTexel": 0.30507866799807415
+      }
+    },
+    {
+      "id": "demonDragonBladesman",
+      "name": "魔龙刀兵",
+      "base": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels",
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesman.png",
+      "logicalAtlasSize": [
+        2048,
+        1182
+      ],
+      "referenceCanvas": [
+        182.9850186648538,
+        105.60951760832872
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 5072,
+        "unitsPerStoredTexel": 0.3573926145797926
+      }
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "base": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardian.png",
+      "logicalAtlasSize": [
+        2688,
+        1680
+      ],
+      "referenceCanvas": [
+        156.09067155576,
+        97.55666972235
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 715,
+        "unitsPerStoredTexel": 0.23227778505321428
+      }
+    },
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "base": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatue.png",
+      "logicalAtlasSize": [
+        1774,
+        887
+      ],
+      "referenceCanvas": [
+        133.82612861343367,
+        66.91306430671683
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 4530,
+        "unitsPerStoredTexel": 0.3017500081475393
+      }
+    },
+    {
+      "id": "fireDragonGod",
+      "name": "火龙神",
+      "base": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels",
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGod.png",
+      "logicalAtlasSize": [
+        4096,
+        2048
+      ],
+      "referenceCanvas": [
+        684.6565246582024,
+        342.3282623291012
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 226,
+        "unitsPerStoredTexel": 0.6686098873615258
+      }
+    },
+    {
+      "id": "wolf",
+      "name": "狼",
+      "base": "assets/resources/spine/mir-wolf/MirWolfPixels",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolf.png",
+      "logicalAtlasSize": [
+        1104,
+        1680
+      ],
+      "referenceCanvas": [
+        51.72436751537542,
+        78.7109940451365
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 560,
+        "unitsPerStoredTexel": 0.18740712867889645
+      }
+    },
+    {
+      "id": "hookCat",
+      "name": "多钩猫",
+      "base": "assets/resources/spine/hook-cat/HookCatPixels",
+      "runtime": "assets/resources/spine/hook-cat/HookCat.png",
+      "logicalAtlasSize": [
+        3868,
+        1608
+      ],
+      "referenceCanvas": [
+        167.35131024195508,
+        69.57107209644876
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2781,
+        "unitsPerStoredTexel": 0.17306236839912625
+      }
+    },
+    {
+      "id": "orc",
+      "name": "半兽人",
+      "base": "assets/resources/spine/orc/OrcPixels",
+      "runtime": "assets/resources/spine/orc/Orc.png",
+      "logicalAtlasSize": [
+        4096,
+        4096
+      ],
+      "referenceCanvas": [
+        144.39303272076756,
+        144.39303272076756
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 9820,
+        "unitsPerStoredTexel": 0.14100882101637457
+      }
+    },
+    {
+      "id": "scarecrow",
+      "name": "稻草人",
+      "base": "assets/resources/spine/scarecrow/ScarecrowPixels",
+      "runtime": "assets/resources/spine/scarecrow/Scarecrow.png",
+      "logicalAtlasSize": [
+        4096,
+        2327
+      ],
+      "referenceCanvas": [
+        124.72593006185718,
+        70.85870098973186
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 840,
+        "unitsPerStoredTexel": 0.1218026660760324
+      }
+    },
+    {
+      "id": "womaWarrior",
+      "name": "沃玛战士",
+      "base": "assets/resources/spine/woma-warrior/WomaWarriorPixels",
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarrior.png",
+      "logicalAtlasSize": [
+        1296,
+        1620
+      ],
+      "referenceCanvas": [
+        90.67636404247695,
+        113.34545505309619
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 344,
+        "unitsPerStoredTexel": 0.279865321118756
+      }
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "base": "assets/resources/spine/niumo-king/NiumoKingPixels",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKing.png",
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "referenceCanvas": [
+        202.93854461349355,
+        202.93854461349355
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 2400,
+        "unitsPerStoredTexel": 0.3963643449482296
+      }
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "base": "assets/resources/spine/blood-zombie/BloodZombiePixels",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombie.png",
+      "logicalAtlasSize": [
+        1296,
+        1620
+      ],
+      "referenceCanvas": [
+        153.43601062812652,
+        191.79501328515818
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 309,
+        "unitsPerStoredTexel": 0.4735679340374276
+      }
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "base": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiser.png",
+      "logicalAtlasSize": [
+        4096,
+        2048
+      ],
+      "referenceCanvas": [
+        358.4280124183657,
+        179.21400620918286
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 553,
+        "unitsPerStoredTexel": 0.35002735587731026
+      }
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "base": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png",
+      "logicalAtlasSize": [
+        2292,
+        996
+      ],
+      "referenceCanvas": [
+        237.87884966057146,
+        103.37143728705462
+      ],
+      "calibration": {
+        "pose": "idle at 0",
+        "method": "UV-area-weighted median native-coordinate units / stored texel; existing approved per-part density deviations retained",
+        "areaSamples": 502,
+        "unitsPerStoredTexel": 0.4151463344861631
+      }
+    }
+  ]
+}

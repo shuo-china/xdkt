@@ -1,0 +1,109 @@
+{
+  "revision": "town-ranking-board-20261113",
+  "previousSource": {
+    "revision": "town-road-soft-ponds-20261113",
+    "source": "art-source/maps/town-road-soft-ponds-20261113/registration.json",
+    "mode": "safe",
+    "tool": "tools/town-road-ponds.py",
+    "previousSource": {
+      "revision": "town-ground-layered-calm-20261113",
+      "source": "art-source/maps/town-ground-layered-calm-20261113/registration.json",
+      "mode": "safe",
+      "tool": "tools/town-ground-calm.py",
+      "previousSource": {
+        "revision": "town-portal-crossroads-center-20261113",
+        "source": "art-source/maps/town-portal-crossroads-center-20261113/registration.json",
+        "mode": "safe",
+        "tool": "tools/town-portal-center.py",
+        "previousSource": {
+          "revision": "town-npc-six-frame-cap-20261113",
+          "source": "art-source/maps/town-npc-six-frame-cap-20261113/registration.json",
+          "mode": "safe",
+          "tool": "tools/town-npc-six-frame-cap.py",
+          "previousSource": {
+            "revision": "town-original-art-animated-npcs-20261113",
+            "source": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+            "mode": "safe",
+            "tool": "tools/town-original-animation.py",
+            "previousSource": {
+              "revision": "town-editor-layout-installed-20261113",
+              "source": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+              "mode": "safe",
+              "tool": "tools/town-editor-layout-install.py",
+              "previousSource": {
+                "revision": "town-reference-interior-20261112",
+                "source": "art-source/maps/town-reference-interior-20261112/registration.json",
+                "mode": "safe",
+                "tool": "tools/town-reference-interior.py",
+                "previousSource": {
+                  "revision": "town-native-terrain-edges-20261112",
+                  "source": "art-source/maps/town-native-terrain-edges-20261112/registration.json",
+                  "mode": "safe",
+                  "tool": "tools/town-terrain-edges.py",
+                  "previousSource": {
+                    "revision": "town-natural-approved-20261112",
+                    "source": "art-source/maps/town-natural-approved-20261112/registration.json",
+                    "mode": "safe",
+                    "tool": "tools/town-natural-approved.py",
+                    "previousSource": {
+                      "revision": "return-to-mengzhong-installed-20261105",
+                      "source": "art-source/ui/return-to-mengzhong-installed-20261105/source.json",
+                      "sourceRevision": "mengzhong-plaza-expanded-padding-20261104",
+                      "mode": "safe",
+                      "tool": "tools/return-to-town.py",
+                      "interactionsRevision": "mengzhong-npc-interactions-installed-20261105",
+                      "interactionsSource": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json"
+                    },
+                    "sourceRevision": "town-natural-approved-20261112",
+                    "interactionsRevision": "town-natural-approved-20261112",
+                    "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+                  },
+                  "sourceRevision": "town-native-terrain-edges-20261112",
+                  "interactionsRevision": "town-natural-approved-20261112",
+                  "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+                },
+                "sourceRevision": "town-reference-interior-20261112",
+                "interactionsRevision": "town-reference-interior-20261112",
+                "interactionsSource": "art-source/maps/town-reference-interior-20261112/registration.json"
+              },
+              "sourceRevision": "town-editor-layout-installed-20261113",
+              "interactionsRevision": "town-editor-layout-installed-20261113",
+              "interactionsSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+              "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+            },
+            "sourceRevision": "town-original-art-animated-npcs-20261113",
+            "interactionsRevision": "town-original-art-animated-npcs-20261113",
+            "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+            "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+          },
+          "sourceRevision": "town-npc-six-frame-cap-20261113",
+          "interactionsRevision": "town-original-art-animated-npcs-20261113",
+          "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+          "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+        },
+        "sourceRevision": "town-portal-crossroads-center-20261113",
+        "interactionsRevision": "town-original-art-animated-npcs-20261113",
+        "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+        "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+      },
+      "sourceRevision": "town-ground-layered-calm-20261113",
+      "interactionsRevision": "town-original-art-animated-npcs-20261113",
+      "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+      "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+    },
+    "sourceRevision": "town-road-soft-ponds-20261113",
+    "interactionsRevision": "town-original-art-animated-npcs-20261113",
+    "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+    "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+  },
+  "editorRevision": "town-building-axis-fix-20261113",
+  "runtimeMapSha256": "559871ce8648beb387d2b32a6d39d83708a788c8f528e90cee9dea472913467d",
+  "runtime": {
+    "assets/resources/data/maps/mengzhong.json": "559871ce8648beb387d2b32a6d39d83708a788c8f528e90cee9dea472913467d",
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png": "2cc85929fef2ac2641323c862696a6d29fa56fac848a90391bbd84a42345ba1e"
+  },
+  "sourceJsonSha256": "5791f844fd212f2edd6631b177911125b2ae38675c7ff440c3066fa2386c197c",
+  "scope": "One generic noticeboard decoration inside user marked rectangle; no readable text/purpose, no click action; existing 93 props and floor preserved",
+  "route": "builtin imagegen only",
+  "newGenerationCalls": 5
+}

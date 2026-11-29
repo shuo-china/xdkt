@@ -1,0 +1,769 @@
+{
+  "revision": "scorpion-snake-single-attack-20261113",
+  "id": "scorpionSnake",
+  "counts": {
+    "idle": 8,
+    "move": 12,
+    "attack": 12,
+    "die": 12
+  },
+  "metrics": {
+    "height": 148,
+    "width": 210,
+    "shadowX": -18,
+    "shadowWidth": 126.0,
+    "previewBounds": [
+      -162,
+      -12,
+      158,
+      181
+    ]
+  },
+  "durations": {
+    "idle": 1.0,
+    "move": 1.0,
+    "attack": 1.0,
+    "die": 1.5
+  },
+  "attackContact": {
+    "frame": 6,
+    "nativeTime": 0.6,
+    "unchangedTrackSpeed": 1.5,
+    "combatHitSeconds": 0.4
+  },
+  "sourceVideo": "E:\\game\\outputs\\scorpion-snake-attack-fixed-backdrop-20261112\\scorpion-snake-attack-fixed-backdrop.mp4",
+  "sourceVideoSha256": "e60c5eb465308a554ede1f76435a2348e048eb5129586599f8c779b3009a16cf",
+  "sourceFrameIndices": [
+    0,
+    6,
+    10,
+    14,
+    17,
+    24,
+    28,
+    52,
+    54,
+    56,
+    58,
+    60
+  ],
+  "selectedSourceEvidence": [
+    {
+      "sourceFrame": 0,
+      "seconds": 0.0,
+      "backgroundRGB": [
+        254.0,
+        5.0,
+        249.0
+      ],
+      "backgroundBorderDeviation": 5.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        212,
+        146,
+        948,
+        666
+      ]
+    },
+    {
+      "sourceFrame": 6,
+      "seconds": 0.25,
+      "backgroundRGB": [
+        249.0,
+        98.0,
+        241.0
+      ],
+      "backgroundBorderDeviation": 8.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        220,
+        150,
+        918,
+        666
+      ]
+    },
+    {
+      "sourceFrame": 10,
+      "seconds": 0.4166666666666667,
+      "backgroundRGB": [
+        249.0,
+        155.0,
+        242.0
+      ],
+      "backgroundBorderDeviation": 7.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        200,
+        120,
+        848,
+        666
+      ]
+    },
+    {
+      "sourceFrame": 14,
+      "seconds": 0.5833333333333334,
+      "backgroundRGB": [
+        251.0,
+        219.0,
+        248.0
+      ],
+      "backgroundBorderDeviation": 5.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        188,
+        60,
+        805,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 17,
+      "seconds": 0.7083333333333334,
+      "backgroundRGB": [
+        252.0,
+        240.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        185,
+        54,
+        796,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 24,
+      "seconds": 1.0,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 3.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        184,
+        177,
+        1054,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 28,
+      "seconds": 1.1666666666666667,
+      "backgroundRGB": [
+        252.0,
+        242.0,
+        250.0
+      ],
+      "backgroundBorderDeviation": 4.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        164,
+        261,
+        1053,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 52,
+      "seconds": 2.1666666666666665,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        159,
+        265,
+        1054,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 54,
+      "seconds": 2.25,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        159,
+        242,
+        1065,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 56,
+      "seconds": 2.3333333333333335,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        182,
+        208,
+        1028,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 58,
+      "seconds": 2.4166666666666665,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        237,
+        154,
+        976,
+        668
+      ]
+    },
+    {
+      "sourceFrame": 60,
+      "seconds": 2.5,
+      "backgroundRGB": [
+        252.0,
+        243.0,
+        252.0
+      ],
+      "backgroundBorderDeviation": 2.0,
+      "backgroundConflictsWithOrangeArmor": false,
+      "sourceBodyBounds": [
+        226,
+        144,
+        951,
+        668
+      ]
+    }
+  ],
+  "removedMotion": "Skip repeated forward-pose pincer open/close cycles at source frames 30-50; retain first closure at frame 28, held closure 52, then recovery 54-60.",
+  "phaseByFrame": [
+    "ready",
+    "prepare",
+    "prepare",
+    "windup",
+    "windup",
+    "forward",
+    "single-impact",
+    "impact-hold",
+    "recover",
+    "recover",
+    "ready",
+    "ready"
+  ],
+  "unchangedFramePixels": {
+    "idle_00": "736911ab032e4bbc1c6ec8275365cf6754d39ed32866fdde9108a8bb31b0f721",
+    "idle_01": "30c03a7bac6e3744731bb77c336ac4740b636cf8604b93646ce262a7f2165db8",
+    "idle_02": "530f4765f114c546df613b87640326b1384442f5d31e432f51582315d549687d",
+    "idle_03": "8d28df6f7d5a3b0fac61377e4862540c9921f2121d4ba9169e61abae49a05b87",
+    "idle_04": "caf626a8a4f74c84fc5c93d552beed71d4137e2838177f9969b2342ead715a32",
+    "idle_05": "779741856527442366eb50ce33f07c1f02e3627aae950eb8d6fc9b52f8aeb2a8",
+    "idle_06": "ed31a99bf3277be3c62b60f27e340532b0f92d4a07bf4c5d171e79582f7d33ec",
+    "idle_07": "de7d0c6456389419973e287c9ec5502f64f6b59365f768a29a9af56e658908c6",
+    "move_00": "575d01896eb5f81197afe97126e1651d3a842bdf823e058a70cc2ff361eadfb2",
+    "move_01": "7f46e659e356c9cade66e03384b3761c1bc326c92e30ec8d189d209a70a307de",
+    "move_02": "ef41f2366d23f1c55789c3c8c7e43052506eabe5f21aaa3f8ae3fa854bc7e42d",
+    "move_03": "b0de08d1b5ee21cc3abb3ee4a10b4d1c2f28de383eea407a7dd423f6b57fbf77",
+    "move_04": "3129a9a6884a33c5e68bf82e69e79e90da15902fb020eb0547116317030d6ada",
+    "move_05": "c2f6912850949f686177812d038ad178ff8b57ee3ee3a84aec1a95a52274f756",
+    "move_06": "c4196016912d08c11ea630fb73a7a9e74a947c093b887922fcae0f2c2867347c",
+    "move_07": "080dbe7ab45138bcc70d1bdba5421bd67c868b53d4f14d43d9574db1cced1d83",
+    "move_08": "c01974064d75cd2cda7e770bab5928d7f27b5c483f8470abe7fbba4ac539a6a9",
+    "move_09": "aa79306920bf4b52b69ab46130447438f5c09dbfad59f82748c13a5441b3b310",
+    "move_10": "d8e7b5aa2500648197baf0df43ad98f95816a9769039e2cd0739207996ba7f50",
+    "move_11": "c5cd5cbcb0adca664ec42106e28bc8cb68a15f0d71ab6a09ef156ad8fbe0763d",
+    "die_00": "1b214e221ed1fef7c797bb21fcfc8f125063fe5f6967e485b5bc1c03644de617",
+    "die_01": "2a6ddca145130dcf371da2219360ab5ddc68db2700784d6fb65949fc05864a32",
+    "die_02": "85ef243e5e53b40d755a4152ec51ddc756edcd1b98749c1e195f74b453c3834d",
+    "die_03": "de33931af9d90b496ef0b147c0df8de08366263996038c1b473eaae4b67c660e",
+    "die_04": "329c4aae53e8236c1ab479bb8e4c92584b88ab367998d6de7a2783f2722810e0",
+    "die_05": "8c66b974048280155c08eed3a0754517b63850ad5b3f2cc9b11475b160954922",
+    "die_06": "f40e43c6573a531a692282a64e472a4f15d08dfe6ce72a1f48a7ff93f9fdcd9d",
+    "die_07": "34cbfc9ba316610854b0261c38ba4a6fab852624f56fbd941a00d5fb5675c101",
+    "die_08": "dd61a473acc62caa435078d1d4e65acd1e7aeff0a5680d51c3c9a8714a2c3b9e",
+    "die_09": "5e12f78b64529625adc1e3921e60bb024e91c7e66aea55352eb757fc27156c7f",
+    "die_10": "8f51f81ed279f19d6aa4c61178007d19f2451f73ade9251656ae8d2215662c62",
+    "die_11": "0e2a6f2ac4d0660186b280ace90bbb1689a4ddf92ca817e2b55934618a9469e6"
+  },
+  "newGenerationCalls": 0,
+  "fixedSourceScale": 0.2827052142488384,
+  "fixedSourceRoot": [
+    580.0,
+    666
+  ],
+  "atlasRegions": {
+    "idle_00": {
+      "xy": [
+        2,
+        2
+      ],
+      "wh": [
+        210,
+        148
+      ]
+    },
+    "idle_01": {
+      "xy": [
+        216,
+        2
+      ],
+      "wh": [
+        214,
+        151
+      ]
+    },
+    "idle_02": {
+      "xy": [
+        434,
+        2
+      ],
+      "wh": [
+        222,
+        154
+      ]
+    },
+    "idle_03": {
+      "xy": [
+        660,
+        2
+      ],
+      "wh": [
+        239,
+        153
+      ]
+    },
+    "idle_04": {
+      "xy": [
+        2,
+        160
+      ],
+      "wh": [
+        241,
+        152
+      ]
+    },
+    "idle_05": {
+      "xy": [
+        247,
+        160
+      ],
+      "wh": [
+        227,
+        148
+      ]
+    },
+    "idle_06": {
+      "xy": [
+        478,
+        160
+      ],
+      "wh": [
+        217,
+        148
+      ]
+    },
+    "idle_07": {
+      "xy": [
+        699,
+        160
+      ],
+      "wh": [
+        209,
+        149
+      ]
+    },
+    "move_00": {
+      "xy": [
+        2,
+        316
+      ],
+      "wh": [
+        236,
+        142
+      ]
+    },
+    "move_01": {
+      "xy": [
+        242,
+        316
+      ],
+      "wh": [
+        237,
+        143
+      ]
+    },
+    "move_02": {
+      "xy": [
+        483,
+        316
+      ],
+      "wh": [
+        239,
+        146
+      ]
+    },
+    "move_03": {
+      "xy": [
+        726,
+        316
+      ],
+      "wh": [
+        242,
+        148
+      ]
+    },
+    "move_04": {
+      "xy": [
+        2,
+        468
+      ],
+      "wh": [
+        244,
+        151
+      ]
+    },
+    "move_05": {
+      "xy": [
+        250,
+        468
+      ],
+      "wh": [
+        244,
+        152
+      ]
+    },
+    "move_06": {
+      "xy": [
+        498,
+        468
+      ],
+      "wh": [
+        237,
+        152
+      ]
+    },
+    "move_07": {
+      "xy": [
+        739,
+        468
+      ],
+      "wh": [
+        236,
+        152
+      ]
+    },
+    "move_08": {
+      "xy": [
+        2,
+        624
+      ],
+      "wh": [
+        232,
+        151
+      ]
+    },
+    "move_09": {
+      "xy": [
+        238,
+        624
+      ],
+      "wh": [
+        208,
+        148
+      ]
+    },
+    "move_10": {
+      "xy": [
+        450,
+        624
+      ],
+      "wh": [
+        212,
+        146
+      ]
+    },
+    "move_11": {
+      "xy": [
+        666,
+        624
+      ],
+      "wh": [
+        218,
+        142
+      ]
+    },
+    "attack_00": {
+      "xy": [
+        2,
+        779
+      ],
+      "wh": [
+        210,
+        148
+      ]
+    },
+    "attack_01": {
+      "xy": [
+        216,
+        779
+      ],
+      "wh": [
+        198,
+        147
+      ]
+    },
+    "attack_02": {
+      "xy": [
+        418,
+        779
+      ],
+      "wh": [
+        184,
+        156
+      ]
+    },
+    "attack_03": {
+      "xy": [
+        606,
+        779
+      ],
+      "wh": [
+        175,
+        173
+      ]
+    },
+    "attack_04": {
+      "xy": [
+        785,
+        779
+      ],
+      "wh": [
+        174,
+        174
+      ]
+    },
+    "attack_05": {
+      "xy": [
+        2,
+        957
+      ],
+      "wh": [
+        247,
+        140
+      ]
+    },
+    "attack_06": {
+      "xy": [
+        253,
+        957
+      ],
+      "wh": [
+        253,
+        116
+      ]
+    },
+    "attack_07": {
+      "xy": [
+        510,
+        957
+      ],
+      "wh": [
+        255,
+        115
+      ]
+    },
+    "attack_08": {
+      "xy": [
+        2,
+        1101
+      ],
+      "wh": [
+        257,
+        121
+      ]
+    },
+    "attack_09": {
+      "xy": [
+        263,
+        1101
+      ],
+      "wh": [
+        240,
+        131
+      ]
+    },
+    "attack_10": {
+      "xy": [
+        507,
+        1101
+      ],
+      "wh": [
+        210,
+        146
+      ]
+    },
+    "attack_11": {
+      "xy": [
+        721,
+        1101
+      ],
+      "wh": [
+        207,
+        149
+      ]
+    },
+    "die_00": {
+      "xy": [
+        2,
+        1254
+      ],
+      "wh": [
+        169,
+        148
+      ]
+    },
+    "die_01": {
+      "xy": [
+        175,
+        1254
+      ],
+      "wh": [
+        161,
+        151
+      ]
+    },
+    "die_02": {
+      "xy": [
+        340,
+        1254
+      ],
+      "wh": [
+        159,
+        146
+      ]
+    },
+    "die_03": {
+      "xy": [
+        503,
+        1254
+      ],
+      "wh": [
+        155,
+        143
+      ]
+    },
+    "die_04": {
+      "xy": [
+        662,
+        1254
+      ],
+      "wh": [
+        163,
+        142
+      ]
+    },
+    "die_05": {
+      "xy": [
+        829,
+        1254
+      ],
+      "wh": [
+        158,
+        127
+      ]
+    },
+    "die_06": {
+      "xy": [
+        2,
+        1409
+      ],
+      "wh": [
+        160,
+        105
+      ]
+    },
+    "die_07": {
+      "xy": [
+        166,
+        1409
+      ],
+      "wh": [
+        166,
+        83
+      ]
+    },
+    "die_08": {
+      "xy": [
+        336,
+        1409
+      ],
+      "wh": [
+        171,
+        86
+      ]
+    },
+    "die_09": {
+      "xy": [
+        511,
+        1409
+      ],
+      "wh": [
+        169,
+        77
+      ]
+    },
+    "die_10": {
+      "xy": [
+        684,
+        1409
+      ],
+      "wh": [
+        171,
+        65
+      ]
+    },
+    "die_11": {
+      "xy": [
+        2,
+        1518
+      ],
+      "wh": [
+        169,
+        60
+      ]
+    }
+  },
+  "stageRuntimeSha256": {
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": "72a9a7fa7f3a6fdfd0832d2666849af9b0b3731f5c09476187f2b4032120d167",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.atlas": "a4704fb96011c88958e9667847e02a3b26823f03a614d41ba8499c50243475cc",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.json": "016cb1e6c9c39c2bd3ceef89b637868cd20e4eeb8cd5a2a01b85062244fc9f84"
+  },
+  "runtimeSha256": {
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": "72a9a7fa7f3a6fdfd0832d2666849af9b0b3731f5c09476187f2b4032120d167",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.atlas": "a4704fb96011c88958e9667847e02a3b26823f03a614d41ba8499c50243475cc",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.json": "016cb1e6c9c39c2bd3ceef89b637868cd20e4eeb8cd5a2a01b85062244fc9f84"
+  },
+  "verification": {
+    "status": "installed-and-verified",
+    "summary": "reports/scorpion-snake-single-attack-20261113/summary.json",
+    "browser": "reports/scorpion-snake-single-attack-20261113/browser-validation.json",
+    "compiled": "reports/scorpion-snake-single-attack-20261113/compiled-validation.json"
+  }
+}

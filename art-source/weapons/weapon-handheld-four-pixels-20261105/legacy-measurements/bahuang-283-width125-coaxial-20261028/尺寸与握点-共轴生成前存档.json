@@ -1,0 +1,156 @@
+{
+  "weapon": "八荒",
+  "body_width_multiplier": 1.25,
+  "generator": "built-in image_gen",
+  "status": "未完成：候选存在刀身/刀柄轴线偏移，共轴重绘被图像服务拦截；无通过验收的最终成品。",
+  "target_file": "目标尺寸.json",
+  "preprocessing_file": "预处理.json",
+  "coordinates": "左上原点，x向右，y向下；裁后握点=裁前握点-裁切偏移；归一化为x/宽,y/高。候选原图未裁切，偏移均为0。",
+  "generated_images": [
+    {
+      "file": "八荒-生成原图-1.png",
+      "source_generated_file": "C:/Users/Administrator/.codex/generated_images/01a18141-c2d9-72d3-8964-418437c965f3/exec-5fe48b6e-b7e5-4909-9e74-5f020e07f6f3.png",
+      "size": [
+        1067,
+        1474
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_before_crop": [
+        567.5,
+        1251.0
+      ],
+      "grip_center_px": [
+        567.5,
+        1251.0
+      ],
+      "grip_normalized": [
+        0.5318650421743205,
+        0.8487109905020352
+      ],
+      "contact_y_estimate": [
+        1182,
+        1320
+      ],
+      "contact_length_px_estimate": 138,
+      "grip_measurement": {
+        "rows_y": [
+          1200,
+          1300
+        ],
+        "alpha_threshold": 128,
+        "width_median": 57.0,
+        "width_min_max": [
+          55,
+          58
+        ],
+        "center_x_median": 567.5
+      },
+      "body_measurement": {
+        "rows_y": [
+          500,
+          900
+        ],
+        "alpha_threshold": 128,
+        "width_median": 85.5,
+        "width_min_max": [
+          82,
+          92
+        ],
+        "center_x_median": 588.5
+      },
+      "body_to_grip_offset_x_px": 21.0,
+      "manual_contact_boundary_uncertainty_px": 3,
+      "status": "生成候选，未定尺、未通过共轴验收"
+    },
+    {
+      "file": "八荒-生成原图-2.png",
+      "source_generated_file": "C:/Users/Administrator/.codex/generated_images/01a18141-c2d9-72d3-8964-418437c965f3/exec-d97af5e7-a05d-4d62-95b9-fe5aaf4afec8.png",
+      "size": [
+        1067,
+        1474
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_before_crop": [
+        567.0,
+        1253.5
+      ],
+      "grip_center_px": [
+        567.0,
+        1253.5
+      ],
+      "grip_normalized": [
+        0.5313964386129335,
+        0.8504070556309362
+      ],
+      "contact_y_estimate": [
+        1184,
+        1323
+      ],
+      "contact_length_px_estimate": 139,
+      "grip_measurement": {
+        "rows_y": [
+          1200,
+          1300
+        ],
+        "alpha_threshold": 128,
+        "width_median": 70.0,
+        "width_min_max": [
+          70,
+          70
+        ],
+        "center_x_median": 567.0
+      },
+      "body_measurement": {
+        "rows_y": [
+          500,
+          900
+        ],
+        "alpha_threshold": 128,
+        "width_median": 128.0,
+        "width_min_max": [
+          122,
+          133
+        ],
+        "center_x_median": 592.0
+      },
+      "body_to_grip_offset_x_px": 25.0,
+      "manual_contact_boundary_uncertainty_px": 3,
+      "status": "生成候选，未定尺、未通过共轴验收"
+    }
+  ],
+  "final_output": null,
+  "game_integration": "本轮未接入Demo；未改动现有武器清单与人物。",
+  "prompt_files": [
+    "生成提示词.txt",
+    "修订提示词-宽度与净边.txt",
+    "修订提示词-刀身刀柄共轴.txt"
+  ],
+  "blocked_revision": {
+    "prompt_file": "修订提示词-刀身刀柄共轴.txt",
+    "error": "moderation_blocked",
+    "category": "violence",
+    "stage": "input",
+    "request_id": "14359d1d-15b8-4f9d-8b3c-69cce156fabe",
+    "output_file": null
+  },
+  "issues": [
+    "第一稿刀身偏窄，外部有游离灰色图形。",
+    "第二稿刀身加宽并去掉灰色图形，长刀身仍向右偏离握柄轴线。",
+    "两稿均未达到全部目标，握段需要在后续成功重绘后重新实测。"
+  ],
+  "continued_generation_attempt": {
+    "prompt_file": "修订提示词-刀身刀柄共轴.txt",
+    "error": "moderation_blocked",
+    "category": "violence",
+    "stage": "input",
+    "request_id": "71d748ba-c7d2-4153-90f0-7182b9e3dd28",
+    "output_file": null,
+    "note": "用户要求继续生成后，使用相同提示词与同一候选原图再次尝试，仍在输入阶段被拦截。"
+  }
+}

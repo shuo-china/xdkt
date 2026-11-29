@@ -1,0 +1,135 @@
+{
+  "sourceReference": "E:\\game\\output\\imagegen\\equipment-detail-concept-20261104-v5.png",
+  "sourceDimensions": [
+    1122,
+    1402
+  ],
+  "generatedOriginal": "D:\\Codex\\Home\\generated_images\\01a1a6d4-387b-7183-ba4c-887a18030766\\exec-74219a59-57f2-42ed-94be-2b134e2738ec.png",
+  "output": "E:\\game\\Project\\art-source\\ui\\equipment-detail-faithful-20261104\\creation\\panel-raw.png",
+  "outputDimensions": [
+    1072,
+    1467
+  ],
+  "mode": "RGBA",
+  "sha256": "0f4ce4936f419416a22f51d1cb9086f9c06a6d80dbf9402de0fd69bd12ea0281",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "alphaBoundsByThreshold": {
+    "1": [
+      15,
+      78,
+      1059,
+      1467
+    ],
+    "8": [
+      23,
+      82,
+      1052,
+      1333
+    ],
+    "32": [
+      23,
+      83,
+      1050,
+      1333
+    ],
+    "64": [
+      23,
+      83,
+      1049,
+      1333
+    ],
+    "128": [
+      24,
+      84,
+      1049,
+      1332
+    ],
+    "200": [
+      24,
+      84,
+      1048,
+      1332
+    ],
+    "240": [
+      24,
+      84,
+      1048,
+      1332
+    ],
+    "250": [
+      25,
+      84,
+      1047,
+      1331
+    ],
+    "253": [
+      32,
+      84,
+      1046,
+      1331
+    ],
+    "254": [
+      33,
+      84,
+      1046,
+      1331
+    ],
+    "255": [
+      39,
+      84,
+      1039,
+      1331
+    ]
+  },
+  "alphaMostCommon": [
+    [
+      253,
+      977434
+    ],
+    [
+      0,
+      306715
+    ],
+    [
+      254,
+      240402
+    ],
+    [
+      252,
+      15195
+    ],
+    [
+      1,
+      8279
+    ],
+    [
+      251,
+      3702
+    ],
+    [
+      2,
+      2258
+    ],
+    [
+      3,
+      2187
+    ],
+    [
+      4,
+      1395
+    ],
+    [
+      250,
+      1363
+    ]
+  ],
+  "method": "built-in image_gen, transparent_background=true, one generation, no pixel postprocessing",
+  "notes": [
+    "All equipment identity, stat content, and X button removed; static titles retained.",
+    "Output dimensions and silhouette geometry drifted from source; use measured sprite extraction/layout adaptation rather than claim exact full-image pixel identity.",
+    "Most interior alpha is 253-254, not fully opaque. Low-alpha RGB fringes exist outside the strong frame silhouette. Raw alpha preserved."
+  ]
+}

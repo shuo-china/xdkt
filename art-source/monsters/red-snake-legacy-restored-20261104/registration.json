@@ -1,0 +1,36 @@
+{
+  "version": "red-snake-legacy-restored-20261104",
+  "id": "redSnake",
+  "item": {
+    "id": "redSnake",
+    "name": "红蛇",
+    "skeleton": "spine/red-snake/RedSnake",
+    "spawnKey": "redSnakeSpawns"
+  },
+  "body": [
+    154,
+    163
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-snake/RedSnake.png",
+      "master": "art-source/monsters/red-snake-legacy-restored-20261104/native-spine/RedSnake.png",
+      "sha256": "ddb5a4218a02b1caafdb8015a94d63c91124ba956e9275798b1c7cda01a8267d"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake/RedSnakePixels.atlas",
+      "master": "art-source/monsters/red-snake-legacy-restored-20261104/native-spine/RedSnakePixels.atlas",
+      "sha256": "df859bd219f85053f54fc93f43775317ab27f6a3ae230b4045a7116e3e870f6b"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake/RedSnakePixels.skel",
+      "master": "art-source/monsters/red-snake-legacy-restored-20261104/native-spine/RedSnakePixels.skel",
+      "sha256": "7a4bec9a0f092862642f30b619c22e9b86188d025944596eff4bb0334c9fba9b"
+    }
+  ],
+  "successfulImageGenerations": 0,
+  "design": "User selected the exact legacy red snake on the left of the comparison. Reuse retained legacy PNG, atlas and skeleton byte-for-byte.",
+  "animationMethod": "All six original clips and 19-bone rig unchanged. Forward sign matches positive legacy root; hurt uses original0.3s.",
+  "combat": "Existing unit610036/projectile61003601, stats, spawns, loot and respawn unchanged.",
+  "previousVersion": "red-snake-natural-20261104"
+}

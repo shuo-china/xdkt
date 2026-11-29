@@ -1,0 +1,32 @@
+{
+  "mode": "native scene",
+  "viewportWidths": [
+    1280,
+    390,
+    320
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "world": [
+    96,
+    96
+  ],
+  "scale": 64,
+  "actorRadius": 0.54,
+  "sourceOrigin": [
+    3072,
+    3072
+  ],
+  "sourceCrossroads": [
+    3072,
+    3170.974025974026
+  ],
+  "preserve": "93 props, all house/NPC/wall/portal art, source user layout, services, camera, spawn, <=6-frame timelines and icons",
+  "road": "Straight-cross axes and core preserved; replace only a narrow shoulder with generated material/mask transition",
+  "oldPond": "Retain right-hand original pond including blue water and sandy rim; replace stale grass outside its native-alpha cutout",
+  "newPond": "Additional bottom/south pond, irregular oval with gentle asymmetric bays, all visual pixels inside wall and away from trunks/routes",
+  "artRoute": "builtin imagegen only",
+  "collision": "Water-silhouette mask adds only new pond cells; previous grid untouched elsewhere; native actual-radius connectivity proof required"
+}

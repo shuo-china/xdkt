@@ -1,0 +1,41 @@
+{
+  "request": "十字道路上太干净了，看看Top Heroes怎么做的学一学",
+  "mode": "native scene; visual floor dressing only",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "sourcePixelsPerWorld": 64,
+  "sourceOrigin": [
+    3072,
+    3072
+  ],
+  "crossroads": [
+    3072,
+    3170.974025974026
+  ],
+  "displayScale": 0.7692307692307693,
+  "actorRadius": 0.54,
+  "viewportSizes": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "study": "Top Heroes dirt tiles have darker rounded wear spots, irregular rims; Dec_Stone_5 is scattered tiny pale pebbles, Dec_Grass_4 is a few low fallen leaves. Official town roads stay broadly open. Decoration tile renderer keeps per-position decoration IDs separate from the road layout.",
+  "art": "Generate original flat scuff/pebble/leaf decals with built-in image_gen; reuse existing generated short grass and worn-earth. Do not install original game pixels.",
+  "preserve": "Current 242 independent props, 17 approved entities, all floor pixels outside road mask, road geometry/soft shoulders, ponds/wall, collision grid/spawn, NPCs and all gameplay. Keep crossing around portal calm. No lamps/furniture/idle NPCs.",
+  "integration": "Global 6144px composition then recut only changed original 1024px floor chunks; no runtime TS or additional sprite nodes."
+}

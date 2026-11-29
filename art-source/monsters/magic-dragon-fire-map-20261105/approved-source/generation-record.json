@@ -1,0 +1,72 @@
+{
+  "mode": "built-in image_gen",
+  "calls": [
+    {
+      "file": "source/master-a1.png",
+      "prompt": "prompt-master.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-3f5edc47-aa41-454c-a4d2-ec0cebcf6e51.png",
+      "sha256": "15639611126ca91f69ed976c36b3684554f8ef4d2d9a2402bbfdf2e51ad3e433",
+      "note": "initial complete character; wing envelope too narrow"
+    },
+    {
+      "file": "source/master-a2.png",
+      "prompt": "prompt-master-wings.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-9d925c04-2da3-424f-a78e-21fbae22d734.png",
+      "sha256": "b5cdca9f8eb297fc9a9ee1474f35f4bf3081b821dca40f01521e7a9163465533",
+      "note": "wing correction overshot width"
+    },
+    {
+      "file": "source/master-a3.png",
+      "prompt": "prompt-master-wings-v3.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-7e5dad4d-94f1-4a2e-8a5f-dd83dbb1102c.png",
+      "sha256": "9970d4bdc67740e9c66dc584634b762cda8ee811f84f994962359e997de47e47",
+      "note": "wings folded too tightly"
+    },
+    {
+      "file": "source/master-generated.png",
+      "prompt": "prompt-master-wings-v4.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-8dffe2b9-78a7-403a-a6b7-b54d7e3827ab.png",
+      "sha256": "b3b724fbe61e1330a74731d4e76faf094424fd63cfad449a716f8d3d17817c80",
+      "note": "selected complete character"
+    },
+    {
+      "file": "source/parts-core-generated.png",
+      "prompt": "prompt-parts-core.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-5179781e-93af-41e9-bb64-3f3a99d91abf.png",
+      "sha256": "c53a92e40d51f2eb6e547d9a989d671c6f9cc151ad7e1a3a1727f05ac907426a",
+      "note": "selected wings; separate head/torso trial retired"
+    },
+    {
+      "file": "source/parts-limbs-generated.png",
+      "prompt": "prompt-parts-limbs.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-98fbb8e6-4dfe-4bb4-842c-2d188998841f.png",
+      "sha256": "ed7944b3ca9be8560aea6c294baabd6fcae03cd1ab8c5aeae240f101b0106184",
+      "note": "four continuous limbs selected"
+    },
+    {
+      "file": "source/weapon-a1.png",
+      "prompt": "prompt-parts-weapon.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-ef1e0d4d-f428-46b9-afd9-222a11cfa42a.png",
+      "sha256": "8498e587cdc190d90b820a5829597173da4d036d30c8089845a6b0f360c5ca5f",
+      "note": "selected halberd; background alpha confirmed zero"
+    },
+    {
+      "file": "source/torso-generated.png",
+      "prompt": "prompt-parts-torso-repair.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-d087bf2b-4edd-41de-a8b6-6a1a07938c4d.png",
+      "sha256": "2c877db2f038c8fb5bffbea44db992951b8d922c9a61e6e84124cb15fe4853ac",
+      "note": "retired separate-torso trial; neck junction not natural enough"
+    },
+    {
+      "file": "source/core-continuous-generated.png",
+      "prompt": "prompt-core-continuous.txt",
+      "original": "D:\\Codex\\Home\\generated_images\\01a1a9ac-8530-7432-8f3e-e6cd6f9673cb\\exec-3a5d8b6d-eb20-456c-b9de-ba4db8d1256d.png",
+      "sha256": "e5f05041a3b313f1c47e18dea242ee4e7b5d2b24d53eb16c3ce5d6f6a5795536",
+      "note": "selected continuous head-neck-chest core"
+    }
+  ],
+  "builtInCalls": 9,
+  "separatelyBilledApiCalls": 0,
+  "unusedPrompt": "prompt-parts-weapon-clean.txt was prepared but not invoked after numeric alpha audit passed",
+  "newCharacterReferences": "Original Mir identity, LGL1084 motion and Top Heroes style only; no previous magic-dragon AI artwork used."
+}

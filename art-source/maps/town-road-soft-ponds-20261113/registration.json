@@ -1,0 +1,108 @@
+{
+  "revision": "town-road-soft-ponds-20261113",
+  "previousSource": {
+    "revision": "town-ground-layered-calm-20261113",
+    "source": "art-source/maps/town-ground-layered-calm-20261113/registration.json",
+    "mode": "safe",
+    "tool": "tools/town-ground-calm.py",
+    "previousSource": {
+      "revision": "town-portal-crossroads-center-20261113",
+      "source": "art-source/maps/town-portal-crossroads-center-20261113/registration.json",
+      "mode": "safe",
+      "tool": "tools/town-portal-center.py",
+      "previousSource": {
+        "revision": "town-npc-six-frame-cap-20261113",
+        "source": "art-source/maps/town-npc-six-frame-cap-20261113/registration.json",
+        "mode": "safe",
+        "tool": "tools/town-npc-six-frame-cap.py",
+        "previousSource": {
+          "revision": "town-original-art-animated-npcs-20261113",
+          "source": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+          "mode": "safe",
+          "tool": "tools/town-original-animation.py",
+          "previousSource": {
+            "revision": "town-editor-layout-installed-20261113",
+            "source": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+            "mode": "safe",
+            "tool": "tools/town-editor-layout-install.py",
+            "previousSource": {
+              "revision": "town-reference-interior-20261112",
+              "source": "art-source/maps/town-reference-interior-20261112/registration.json",
+              "mode": "safe",
+              "tool": "tools/town-reference-interior.py",
+              "previousSource": {
+                "revision": "town-native-terrain-edges-20261112",
+                "source": "art-source/maps/town-native-terrain-edges-20261112/registration.json",
+                "mode": "safe",
+                "tool": "tools/town-terrain-edges.py",
+                "previousSource": {
+                  "revision": "town-natural-approved-20261112",
+                  "source": "art-source/maps/town-natural-approved-20261112/registration.json",
+                  "mode": "safe",
+                  "tool": "tools/town-natural-approved.py",
+                  "previousSource": {
+                    "revision": "return-to-mengzhong-installed-20261105",
+                    "source": "art-source/ui/return-to-mengzhong-installed-20261105/source.json",
+                    "sourceRevision": "mengzhong-plaza-expanded-padding-20261104",
+                    "mode": "safe",
+                    "tool": "tools/return-to-town.py",
+                    "interactionsRevision": "mengzhong-npc-interactions-installed-20261105",
+                    "interactionsSource": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json"
+                  },
+                  "sourceRevision": "town-natural-approved-20261112",
+                  "interactionsRevision": "town-natural-approved-20261112",
+                  "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+                },
+                "sourceRevision": "town-native-terrain-edges-20261112",
+                "interactionsRevision": "town-natural-approved-20261112",
+                "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+              },
+              "sourceRevision": "town-reference-interior-20261112",
+              "interactionsRevision": "town-reference-interior-20261112",
+              "interactionsSource": "art-source/maps/town-reference-interior-20261112/registration.json"
+            },
+            "sourceRevision": "town-editor-layout-installed-20261113",
+            "interactionsRevision": "town-editor-layout-installed-20261113",
+            "interactionsSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+            "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+          },
+          "sourceRevision": "town-original-art-animated-npcs-20261113",
+          "interactionsRevision": "town-original-art-animated-npcs-20261113",
+          "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+          "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+        },
+        "sourceRevision": "town-npc-six-frame-cap-20261113",
+        "interactionsRevision": "town-original-art-animated-npcs-20261113",
+        "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+        "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+      },
+      "sourceRevision": "town-portal-crossroads-center-20261113",
+      "interactionsRevision": "town-original-art-animated-npcs-20261113",
+      "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+      "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+    },
+    "sourceRevision": "town-ground-layered-calm-20261113",
+    "interactionsRevision": "town-original-art-animated-npcs-20261113",
+    "interactionsSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+    "editorApprovedSource": "art-source/maps/town-building-axis-fix-20261113/registration.json"
+  },
+  "editorRevision": "town-building-axis-fix-20261113",
+  "runtimeMapSha256": "76e3bece4a580162031c74803e6dc1e1ca8e573a7e91c2d549ed20a0a7502a4b",
+  "runtime": {
+    "assets/resources/data/maps/mengzhong.json": "76e3bece4a580162031c74803e6dc1e1ca8e573a7e91c2d549ed20a0a7502a4b",
+    "assets/resources/maps/mengzhong-original-art/ground-1-2.png": "8cba7a78a423dc41133d0066478c57ec996f669643c8cc833b79d347956a9351",
+    "assets/resources/maps/mengzhong-original-art/ground-2-2.png": "ec3841d66239271d490b80eb8ee289e00cca29cc00e27f7d0af4b37582a3cd70",
+    "assets/resources/maps/mengzhong-original-art/ground-3-2.png": "f0408d87aef5c5e00b617c0efe8daf4d3edecc4701db2e5e8abbb99151122fb7",
+    "assets/resources/maps/mengzhong-original-art/ground-4-2.png": "becf5fe0d20b84eda3eecbca04b18894550a8871e817676cb4084b0ec8696fc0",
+    "assets/resources/maps/mengzhong-original-art/ground-1-3.png": "84b99958d3c3048f2b4b07fd86223896d88b1900395bc33fc28d5b7cd36d3d9d",
+    "assets/resources/maps/mengzhong-original-art/ground-2-3.png": "8c8e0b8781cfd88a2bf29bc3fa89536df6d757a25102b19f4431ddf05ba32edd",
+    "assets/resources/maps/mengzhong-original-art/ground-3-3.png": "32de9d47247a4f4a616762d644216d0602c13836ea263c25d8b97dfa9b3dff0b",
+    "assets/resources/maps/mengzhong-original-art/ground-4-3.png": "96372b1f100b5288b4dbbd147925038f7a5604c6c74cf5a2f3cfb1ea9888ab74",
+    "assets/resources/maps/mengzhong-original-art/ground-2-4.png": "a542fa8a99624659269872513ee7fc6e5e78479a46b4d43c044bcadb2707f521",
+    "assets/resources/maps/mengzhong-original-art/ground-3-4.png": "85cb888b3e543158e0e9cb758c31a178e474b7db0f52672c512f3ad7ae4aaff7"
+  },
+  "sourceJsonSha256": "5791f844fd212f2edd6631b177911125b2ae38675c7ff440c3066fa2386c197c",
+  "newGenerationCalls": 2,
+  "route": "builtin imagegen only",
+  "scope": "Narrow dirt shoulders, old right-hand pond grass matte repair, additional original organic oval pond at south and its water collision cells; 93 props/portal/7 NPCs/services unchanged"
+}

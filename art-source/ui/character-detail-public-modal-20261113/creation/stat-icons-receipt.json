@@ -1,0 +1,201 @@
+{
+  "generator": "built-in image_gen",
+  "builtInCalls": 1,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "source": "D:/Codex/Home/generated_images/01a1d53c-331f-7e21-988c-463364891054/exec-7cd4ca7a-21d1-40d4-8669-e3f37142455d.png",
+  "input": "E:/game/outputs/character-detail-first-installed-20261113/creation/character-clean-generated.png",
+  "output": "E:/game/outputs/character-detail-public-modal-20261113/creation/stat-icons-generated.png",
+  "promptFile": "stat-icons-prompt.txt",
+  "receipt": "Generated images are saved to D:\\Codex\\Home\\generated_images\\01a1d53c-331f-7e21-988c-463364891054 as D:\\Codex\\Home\\generated_images\\01a1d53c-331f-7e21-988c-463364891054\\exec-7cd4ca7a-21d1-40d4-8669-e3f37142455d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "postprocessed": false,
+  "sha256": "78b99d2037b821b0b21635ca4dbb39e40a266361ba2353332b60868a39f27f75",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "fullyTransparentFraction": 0.839018490113932,
+  "icons": [
+    {
+      "key": "maxHp",
+      "cellRect": [
+        0,
+        0,
+        627,
+        314
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        202,
+        84,
+        222,
+        195
+      ],
+      "recommendedCropRect": [
+        190,
+        72,
+        246,
+        219
+      ]
+    },
+    {
+      "key": "hpRegen",
+      "cellRect": [
+        627,
+        0,
+        627,
+        314
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        829,
+        83,
+        224,
+        195
+      ],
+      "recommendedCropRect": [
+        817,
+        71,
+        248,
+        219
+      ]
+    },
+    {
+      "key": "attack",
+      "cellRect": [
+        0,
+        314,
+        627,
+        313
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        212,
+        374,
+        214,
+        218
+      ],
+      "recommendedCropRect": [
+        200,
+        362,
+        238,
+        242
+      ]
+    },
+    {
+      "key": "defense",
+      "cellRect": [
+        627,
+        314,
+        627,
+        313
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        839,
+        377,
+        203,
+        220
+      ],
+      "recommendedCropRect": [
+        827,
+        365,
+        227,
+        244
+      ]
+    },
+    {
+      "key": "critical",
+      "cellRect": [
+        0,
+        627,
+        627,
+        313
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        203,
+        690,
+        219,
+        211
+      ],
+      "recommendedCropRect": [
+        191,
+        678,
+        243,
+        235
+      ]
+    },
+    {
+      "key": "criticalDamage",
+      "cellRect": [
+        627,
+        627,
+        627,
+        313
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        822,
+        677,
+        234,
+        223
+      ],
+      "recommendedCropRect": [
+        810,
+        665,
+        258,
+        247
+      ]
+    },
+    {
+      "key": "attackSpeed",
+      "cellRect": [
+        0,
+        940,
+        627,
+        314
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        206,
+        1000,
+        227,
+        202
+      ],
+      "recommendedCropRect": [
+        194,
+        988,
+        251,
+        226
+      ]
+    },
+    {
+      "key": "dropRate",
+      "cellRect": [
+        627,
+        940,
+        627,
+        314
+      ],
+      "alphaThreshold": 3,
+      "visibleRect": [
+        819,
+        992,
+        227,
+        219
+      ],
+      "recommendedCropRect": [
+        807,
+        980,
+        251,
+        243
+      ]
+    }
+  ]
+}

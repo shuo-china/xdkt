@@ -1,0 +1,61 @@
+{
+  "item": "幽灵项链",
+  "mode": "built-in image_gen",
+  "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\幽灵项链_items_219.png",
+  "source_size": [
+    32,
+    28
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    30,
+    28
+  ],
+  "source_subject_size": [
+    30,
+    28
+  ],
+  "scale": 8,
+  "target_subject_size": [
+    240,
+    224
+  ],
+  "generated_size": [
+    1298,
+    1212
+  ],
+  "generated_alpha_bbox": [
+    0,
+    0,
+    1282,
+    1212
+  ],
+  "alpha_edge_cleanup_passes": [
+    [
+      1,
+      0,
+      240,
+      222
+    ]
+  ],
+  "final": "E:\\game\\outputs\\ghost-necklace-20261103\\幽灵项链-8倍-240x224.png",
+  "final_size": [
+    240,
+    224
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    240,
+    224
+  ],
+  "transparency": true,
+  "final_sha256": "e19934be36d45ab55ca0f040eb2ada81b3dcee6c56c7655bd6e36da02d9d1e9c",
+  "prompt": "prompt.txt",
+  "postprocess": "Crop to nonzero alpha bounds; premultiplied-alpha Lanczos resize to exact requested subject dimensions; recrop resampling-introduced empty edge pixels and fit exact dimensions. No external empty margins.",
+  "references": [
+    "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\王室戒指.png",
+    "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\兽牙项链.png"
+  ]
+}

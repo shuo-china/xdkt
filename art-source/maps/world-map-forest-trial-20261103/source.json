@@ -1,0 +1,12 @@
+{
+  "revision": "world-map-forest-trial-20261103",
+  "status": "visual-design-draft",
+  "mode": "built-in image_gen",
+  "callsThisRevision": 1,
+  "prompt": "局部修改第一张完整大陆图。第二张图片只用于指明要修改的森林区域：它在整图中央土城正下方、左下村庄的右侧。把这片森林做成一眼可辨的独立小地图“森林试炼场”：整体是边界清楚的不规则森林盆地，四周用低矮岩壁、连续溪流与浓密树带自然围合，与村庄、沙漠城和石墓明显隔开；中间留出较大草地打怪空地及环形林间路径，保留几簇树、浅溪和小瀑布。靠近土城的一侧留唯一明显入口，用短小石桥接到城外道路；左侧与村庄用溪沟分开。不是人工竞技场，不加房屋、围栏、木桩、招牌或传送光圈。必须看起来像其他几个独立地区一样有完整地形轮廓和区域边界，而不是零散树林。第一张图最左下角原来的小村庄原样保留，包括木屋、风车、农田和篱笆。其余主城、洞穴、神殿、石墓、魔龙、火龙及海岸尽量保持。统一原有Top Heroes式圆润卡通手绘风格与3:2画幅。无文字、标签或UI。",
+  "referenceImage": "../world-map-nine-regions-20261103/world-map-base.png",
+  "userReference": "user-forest-reference.png",
+  "output": "world-map-base.png",
+  "description": "Forest south of Mengzhong becomes a bounded wilderness trial region. Southwest village restored. UI region ID retained, display name changed to 森林试炼场. No gameplay integration.",
+  "outstandingEarlierRequest": "Overall geographic distance progression has not been comprehensively rearranged in this local revision."
+}

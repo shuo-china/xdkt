@@ -1,0 +1,29 @@
+{
+  "revision": "zuma-natural-design-installed-20261115",
+  "approvedConcept": "zuma-square-natural-layout-concept-20261115",
+  "world": [
+    256,
+    256
+  ],
+  "ppu": 64,
+  "source": [
+    16384,
+    16384
+  ],
+  "actorRadius": 0.54,
+  "nativeSizes": "zuma-square-design-installed-20261115/native-size-table.json",
+  "art_source": "existing",
+  "newImageGeneration": 0,
+  "conceptRGBInRuntime": false,
+  "composition": "irregular interrupted rock outcrops, variable shore banks, asymmetrical temple, sparse nonuniform tree groups; original square border",
+  "passagePolicy": "Reserve invisible 6-world-wide travel bands before dressing; no rendered straight path lines; test using actual Battle collision at radius 3 and actual hero movement.",
+  "kept": [
+    "original hero/all monster spawns and economic identities",
+    "native individual prop dimensions",
+    "actor/camera code",
+    "square world and three pools",
+    "main deity on earth, rear pillar, altar clearance",
+    "open southwest north entry",
+    "all other maps and current UI"
+  ]
+}

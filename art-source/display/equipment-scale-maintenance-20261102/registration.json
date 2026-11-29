@@ -1,0 +1,56 @@
+{
+  "version": "equipment-scale-maintenance-20261102",
+  "scope": "Project only; preserve current default sizes, positions and trajectories",
+  "previousDisplayRegistration": "art-source/display/display-scale-cleanup-20261102/registration.json",
+  "currentDropGeometrySource": "art-source/effects/equipment-drop-derived-scale-20261102/registration.json",
+  "settings": "assets/scripts/DisplaySettings.ts",
+  "multipliers": {
+    "actors": 1.0,
+    "equipmentIcons": 1.0,
+    "characterPreview": 1.0,
+    "dropEquipment": 1.0,
+    "dropEffects": 1.0
+  },
+  "multiplierRule": "Positive, finite, at most one decimal; edit, rebuild and reload, not a live control API",
+  "fixedGeometry": {
+    "actor": {
+      "sourceExtent": 3250,
+      "displayExtent": 768
+    },
+    "sceneEffect": {
+      "sourceExtent": 325,
+      "displayExtent": 128
+    },
+    "characterPreview": {
+      "sourceExtent": 100,
+      "displayExtent": 58
+    },
+    "dropEquipment": {
+      "sourceExtent": 100,
+      "displayExtent": 38
+    },
+    "dropEffect": {
+      "sourceExtent": 100,
+      "displayExtent": 82
+    },
+    "pillarDisplaySize": 444.4,
+    "dropWeapon": {
+      "sourceExtent": 100,
+      "displayExtent": 46
+    }
+  },
+  "motion": {
+    "defaultArcWorldUnits": 38,
+    "relativeScale": "sceneDensity / (128/325)",
+    "defaultRelativeScale": 1
+  },
+  "pillar": {
+    "localConstant": "PILLAR_LOCAL_SIZE",
+    "localSize": "444.4 / (82/100)",
+    "displaySizeBeforeScene": "444.4 * dropEffects",
+    "note": "Conversion to effect-parent local units, not source PNG pixels. Default node geometry unchanged."
+  },
+  "categoryParameter": "Required ItemKind; no optional generic string",
+  "report": "reports/equipment-scale-maintenance-20261102",
+  "documentation": "docs/equipment-scale-maintenance-20261102.txt"
+}

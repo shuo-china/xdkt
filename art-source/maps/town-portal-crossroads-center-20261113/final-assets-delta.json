@@ -1,0 +1,76 @@
+{
+  "ownChanged": {
+    "assets/resources/data/maps/mengzhong.json": {
+      "before": "94486754d3b78fe421a99730841c6e80685981a75b31579f1dc70fecef6f5db2",
+      "after": "1845ee60bfc31f2422a5bd50777a1fb9b88fa5d66dd19613f058263c93b94a1a"
+    }
+  },
+  "foreignChanged": {
+    "assets/resources/data/monster-catalog.json": {
+      "before": "ca153df7e06a2d1cee85106ffbef6bca820956521009d0853a0729fc2a2ed98b",
+      "after": "e854e320a21adbc32862e44fa807feee35ec1013babed604f6c132255fc28870"
+    },
+    "assets/resources/data/monster-pixels.json": {
+      "before": "0c7b327b34a2c36f328d549c46c959098804180f7829d2e686d1159ec6691351",
+      "after": "6059d569960eca7f2ee6eca1c8688943648ea8ee08500390b384d29ac1298b65"
+    },
+    "assets/resources/data/maps/centipede-cave.json": {
+      "before": "8d404db58dc2bcc87480f476fc47ac8976a3782940425c2d76b0e7ddf3c26c65",
+      "after": "167eba89b7b48ed2f30e798f7823d1be15f947992aa6b5745217059d2ace1962"
+    },
+    "assets/resources/data/maps/woma-temple.json": {
+      "before": "ee6eae6e43bd1cc91b872a0c6099c4f93cd6f3de4495887755978cd8619c6716",
+      "after": "2520ee2a1af197a8d208f608fba3cb2f91e7240af204ea9e460d68e26251a4d2"
+    },
+    "assets/resources/spine/sheep-frames/SheepFrames.png": {
+      "before": "0864fc59e37b08814a450d98b5a4594758f8c4759ce7580df70835b09d20fb69",
+      "after": "fa77cfa8240c98f69b1bfa1928d77aa843173e3a5d5294e7b30cb669855fd6e2"
+    },
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": {
+      "before": "6843cbe0c73354917bde91917fbe9c169ef51df46f4295c6f0b9856c647e33fd",
+      "after": "f1a990d70f4d0ad628791b9ce14e4dc5cdc129553c2457b7ee588e51b5a41b49"
+    },
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.json": {
+      "before": "f78bcf7d44c4eb18499dd4c746bcd014900616c3cc1d561e8a9cdb98e6f803bf",
+      "after": "efbfae10b0abfd462f7f152258abe60fed2169760ab30615347d570fdb1609ef"
+    },
+    "assets/scripts/Battle.ts": {
+      "before": "d6ec4cf7df3b618b3391c3c8ea31a410d4e2f41ea9a62f7d5a344e07b4f68efa",
+      "after": "dd55db9f15581a8e7e6d31f6c8d978fa71f00b22d00335c006c4532e64409ea0"
+    },
+    "assets/scripts/DemoGame.ts": {
+      "before": "1b7f1687e70ab51de28fc7844049bdec0c3131d3d5e195910d84aee5a23a23d3",
+      "after": "3e6bbfd719978c96710c5dfccaff40041c19619d831b0c95d9a9f2a9b010cfa1"
+    },
+    "assets/scripts/MonsterConfig.ts": {
+      "before": "51c1bc443f828e73433b102e6f5da7392b3114dd8fe335fecbcfe19e8ac2b89d",
+      "after": "1993b9e9a6e373aad90a447fb33f017e3b5c6d5657e65d2ed9eef970006712ee"
+    }
+  },
+  "foreignAdded": [],
+  "ownRemoved": [],
+  "foreignMonsterRemoved": [
+    "assets/resources/spine/steel-fang-spider-frames.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider-sideview.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider.meta",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpider.png",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpider.png.meta",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.atlas",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.json",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.json.meta"
+  ],
+  "unchangedExistingAssets": 5679
+}

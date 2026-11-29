@@ -1,0 +1,19 @@
+# 魔血石升级弹窗原版字号与底部修正
+
+final result: passed (scoped IAB desktop/mobile viewport validation)
+
+已移除右上角X；底栏返回与Esc保留。逐项读取Top Heroes HeroSkillEnhanceUp prefab：Window宽732.27490234375，标题40、等级30、说明26、消耗30、按钮文字30，升级按钮251.041015625×100。Project所有字号按1161/732.27490234375换算；生命恢复、前后值、概率、元宝名称和临时提示采用说明26，元宝数值采用消耗30。数值不再因“待配置”或已配置切换字号。source-metrics.json保留原路径、prefabSHA、节点及原值。
+
+按钮拆为独立九宫格，直接复制该原版prefab使用的common_btn1_blue PNG原字节；文字和命中区同步采用原版比例。内置imagegen一次仅去除旧底图中的蓝按钮，输出1091×1442RGBA原字节存档和接入，以独立美术子节点映射回原1161×1354设计坐标。原skin PNG均保留，未调用付费API。
+
+底部根因：旧布局96底栏+12留白，又计入底图下方透明像素。新SpriteFrame裁至原生Y1399可见下边框，设计高1109.624133；可见边框精确停靠底栏96，去掉额外12，命中容器不再延伸进底栏透明区。仍0.2秒从底部滑入，关闭停止动画。当前石/等级/已删除文字和单位/UI-only配表边界保持。
+
+通过：typecheck、Creator36/finish-build、两份TS最终源映射精确匹配、两张新PNG编译字节一致。IAB主9400原生点击正式入口；默认651×622CSS与320×568CSS检查，无右上X，全部referenceFont与原版值对应，按钮反算251.041×100，底部均96。强化未开放提示、底栏逐层返回、Esc/重开、存档不变通过。最终文档error/warn为0；首次popup-skin资源曾短暂404，确认文件存在并刷新后通过，不把初次失败计成功。截图iab-final-reference.jpg与iab-320x568-reference.jpg；提示显示另存iab-unavailable-notice.jpg。
+
+自身2运行TS修改、2PNG/meta共4新增、0删除/Demo写入；同期修改保留于scope.json。未重跑完整npm/全局资源验证/独立ChromeEdge/实体手机/触摸。已重置测试视口、保留正式弹窗打开，未改用户装备或存档。
+
+资源与提示词（内置imagegen模式）：
+E:/game/Project/assets/resources/art/bloodstone-upgrade-panel/skin-reference-sizing-20261105.png
+E:/game/Project/assets/resources/art/bloodstone-upgrade-panel/button-reference-20261105.png
+E:/game/Project/art-source/ui/bloodstone-upgrade-reference-sizing-20261105/prompt.txt
+原RGBA与原版素材及完整来源登记：同版本art-source/ui目录与source.json。

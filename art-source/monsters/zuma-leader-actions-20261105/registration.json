@@ -1,0 +1,337 @@
+{
+  "revision": "zuma-leader-actions-20261105",
+  "previousRevision": "zuma-leader-topheroes-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "master": "art-source/monsters/zuma-leader-actions-20261105/masters/ZumaLeader.png",
+      "sha256": "2f0921afdbe5fafd12d02fa6aa61a855c02c799b30bb454fedb73a091d513aed"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+      "master": "art-source/monsters/zuma-leader-actions-20261105/masters/ZumaLeaderPixels.atlas",
+      "sha256": "3c43f2ee7c7dd468deeed96ffa202450e5f8d8ecffad527130b717aab32f1fa5"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "master": "art-source/monsters/zuma-leader-actions-20261105/masters/ZumaLeaderPixels.json",
+      "sha256": "41c13f4817331fb901f8e2e53283672c189bc7d993a706c1df562802e1ab2f25"
+    }
+  ],
+  "imageGenerationCalls": 10,
+  "separatelyBilledApiCalls": 0,
+  "rig": {
+    "parts": {
+      "far-leg": {
+        "anchor": [
+          450,
+          240
+        ],
+        "position": [
+          755,
+          750
+        ],
+        "scale": 0.36,
+        "sourceBox": [
+          66,
+          61,
+          1120,
+          1312
+        ],
+        "atlasRegion": [
+          2192,
+          1243,
+          1054,
+          1251
+        ],
+        "source": "generated/far-leg.png",
+        "sourceSha256": "240fd0a10c71509c39a0b276cbff05d1ccb0f05427a885031232370325fba09a",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "far-arm": {
+        "anchor": [
+          420,
+          315
+        ],
+        "position": [
+          842,
+          465
+        ],
+        "scale": 0.52,
+        "sourceBox": [
+          33,
+          23,
+          1110,
+          1254
+        ],
+        "atlasRegion": [
+          4,
+          1243,
+          1077,
+          1231
+        ],
+        "source": "generated/far-arm.png",
+        "sourceSha256": "62f99d0823e57b8e8500635b9cd7faf9ad42f18ec44899f8ba52b2b3282b1049",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "near-leg": {
+        "anchor": [
+          685,
+          330
+        ],
+        "position": [
+          470,
+          750
+        ],
+        "scale": 0.53,
+        "sourceBox": [
+          75,
+          136,
+          1170,
+          1214
+        ],
+        "atlasRegion": [
+          1089,
+          1243,
+          1095,
+          1078
+        ],
+        "source": "generated/near-leg.png",
+        "sourceSha256": "5429aaf65f0f100e7f9ebb62d49989682b27905207f5b953bfbd5c3de85e2235",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "torso": {
+        "anchor": [
+          620,
+          700
+        ],
+        "position": [
+          620,
+          710
+        ],
+        "scale": 0.58,
+        "sourceBox": [
+          2,
+          33,
+          1162,
+          1230
+        ],
+        "atlasRegion": [
+          4,
+          4,
+          1160,
+          1197
+        ],
+        "source": "generated/torso.png",
+        "sourceSha256": "0f7add79626439d58984997886309f026b4897cd41316da1440e106afd4438ea",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "near-arm": {
+        "anchor": [
+          790,
+          340
+        ],
+        "position": [
+          420,
+          472
+        ],
+        "scale": 0.584,
+        "sourceBox": [
+          47,
+          23,
+          1194,
+          1254
+        ],
+        "atlasRegion": [
+          2337,
+          4,
+          1147,
+          1231
+        ],
+        "source": "generated/near-arm.png",
+        "sourceSha256": "e9a18f909c157ba9436811dcdcec3343d83b34f50d172369862a4f078178c6f4",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "head": {
+        "anchor": [
+          660,
+          1020
+        ],
+        "position": [
+          665,
+          442
+        ],
+        "scale": 0.344,
+        "sourceBox": [
+          129,
+          37,
+          1286,
+          1177
+        ],
+        "atlasRegion": [
+          1172,
+          4,
+          1157,
+          1140
+        ],
+        "source": "generated/head.png",
+        "sourceSha256": "fc4032d733c75ac56c26ed833975783f6392c832d22ad72e39c564bd689ab6ed",
+        "mesh": [
+          16,
+          24
+        ]
+      },
+      "corpse": {
+        "anchor": [
+          73,
+          759
+        ],
+        "position": [
+          90,
+          1136
+        ],
+        "scale": 0.6352087114337568,
+        "sourceBox": [
+          70,
+          29,
+          1729,
+          887
+        ],
+        "atlasRegion": [
+          4,
+          2502,
+          1659,
+          858
+        ],
+        "source": "generated/corpse.png",
+        "sourceSha256": "6466c3dc6f12f27b88ff52a97f7f06715928dbcfd134a9f6ea20e4716c6ea1ea",
+        "mesh": [
+          1,
+          1
+        ]
+      }
+    },
+    "origin": [
+      615,
+      1218.52
+    ],
+    "uniformWorldScale": 0.4485624470696312,
+    "restJoints": {
+      "root": [
+        615,
+        1136
+      ],
+      "pelvis": [
+        620,
+        760
+      ],
+      "chest": [
+        620,
+        520
+      ],
+      "head": [
+        665,
+        442
+      ],
+      "near_upper": [
+        420,
+        472
+      ],
+      "near_lower": [
+        300.28,
+        647.2
+      ],
+      "far_upper": [
+        842,
+        465
+      ],
+      "far_lower": [
+        914.8,
+        623.6
+      ],
+      "near_thigh": [
+        470,
+        750
+      ],
+      "near_shin": [
+        435.55,
+        919.6
+      ],
+      "near_foot": [
+        419.65,
+        1052.1
+      ],
+      "far_thigh": [
+        755,
+        750
+      ],
+      "far_shin": [
+        816.2,
+        908.4
+      ],
+      "far_foot": [
+        791.0,
+        1023.5999999999999
+      ],
+      "corpse": [
+        615,
+        1136
+      ]
+    },
+    "parents": {
+      "root": null,
+      "pelvis": "root",
+      "chest": "pelvis",
+      "head": "chest",
+      "near_upper": "chest",
+      "near_lower": "near_upper",
+      "far_upper": "chest",
+      "far_lower": "far_upper",
+      "near_thigh": "pelvis",
+      "near_shin": "near_thigh",
+      "near_foot": "near_shin",
+      "far_thigh": "pelvis",
+      "far_shin": "far_thigh",
+      "far_foot": "far_shin",
+      "corpse": "root"
+    },
+    "durations": {
+      "idle": 1.2,
+      "walk": 0.8,
+      "attack": 0.8,
+      "hurt": 0.4,
+      "die": 1.5
+    },
+    "bodyHeight": 500,
+    "imageGenerationCalls": 10,
+    "rejected": [
+      "sheet-rejected",
+      "near-arm-rejected",
+      "near-leg-rejected"
+    ]
+  },
+  "combat": "400ms contact and all combat/economy/map data preserved",
+  "death": "Fall and collapse to authored prone pose by 0.933s, clip 1.5s, hold until 1.8s, fade complete 2.5s",
+  "scope": [
+    "assets/resources/spine/zuma-leader/ZumaLeader.png",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+    "assets/resources/data/monster-pixels.json",
+    "assets/scripts/DemoGame.ts"
+  ]
+}

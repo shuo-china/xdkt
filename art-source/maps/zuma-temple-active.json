@@ -1,0 +1,24 @@
+{
+  "revision": "zuma-map-dressing-20261129",
+  "source": "art-source/maps/zuma-map-dressing-20261129/registration.json",
+  "displayName": "祖玛寺庙",
+  "runtimeMapId": "womaTemple",
+  "runtimeResource": "data/maps/woma-temple",
+  "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+  "artAndGeometrySource": "art-source/maps/woma-temple-active.json",
+  "policy": "Native 64 PPU tiles; concept only supplies region layout. Actor, camera, economic origins and other maps unchanged.",
+  "previousSource": "art-source/maps/zuma-natural-design-installed-20261115/registration.json",
+  "layoutRevision": "zuma-natural-design-installed-20261115",
+  "tool": "art-source/maps/zuma-map-dressing-20261129/compose.py",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sourceRevision": "zuma-map-dressing-20261129",
+  "placementSource": "art-source/maps/zuma-map-dressing-20261129/registration.json",
+  "floorAppearanceRevision": "zuma-natural-design-installed-20261115",
+  "parentRevision": "zuma-natural-design-installed-20261115",
+  "previousSourceRevision": "zuma-expanded-replica-20261113",
+  "previousFloorAppearanceRevision": "zuma-expanded-replica-20261113",
+  "decorationRevision": "zuma-map-dressing-20261129"
+}

@@ -1,0 +1,81 @@
+{
+  "version": "display-scale-cleanup-20261102",
+  "scope": "Project only; preserve the approved default rendering and all source-pixel registrations",
+  "settings": "assets/scripts/DisplaySettings.ts",
+  "multipliers": {
+    "actors": 1.0,
+    "equipmentIcons": 1.0,
+    "characterPreview": 1.0,
+    "dropEquipment": 1.0,
+    "dropEffects": 1.0
+  },
+  "multiplierRule": "Finite positive numbers with at most one decimal place; edit settings and rebuild",
+  "fixedGeometry": {
+    "actor": {
+      "sourceExtent": 3250,
+      "displayExtent": 768
+    },
+    "sceneEffect": {
+      "sourceExtent": 325,
+      "displayExtent": 128
+    },
+    "characterPreview": {
+      "sourceExtent": 100,
+      "displayExtent": 58
+    },
+    "dropEquipment": {
+      "sourceExtent": 100,
+      "displayExtent": 38
+    },
+    "dropEffect": {
+      "sourceExtent": 100,
+      "displayExtent": 82
+    },
+    "pillarDisplaySize": 444.4
+  },
+  "calibrationHistory": {
+    "actor": "48 / 100 * 0.01 * (1280 / 26) = 768 / 3250",
+    "sceneEffect": "approved actor density / legacy 0.6 = 128 / 325",
+    "pillar": "121.2 * 1254 / 342 = 444.4; divide by fixed effect density for the local source-node size"
+  },
+  "preserved": {
+    "equipmentBaseFrame": [
+      400,
+      400
+    ],
+    "iconSizes": [
+      112,
+      124,
+      210
+    ],
+    "previewPosition": [
+      -14,
+      -430
+    ],
+    "dropVisualCenter": [
+      1.5104895104895104,
+      5.387755102040816
+    ],
+    "dropShiftLift": [
+      10,
+      31
+    ],
+    "inventoryYOffset": -2,
+    "allOriginalImages": true,
+    "skeletonsAndPivots": true,
+    "battleRules": true,
+    "Demo": true
+  },
+  "removed": [
+    "assets/scripts/BackpackPanel.ts",
+    "assets/scripts/BackpackPanel.ts.meta",
+    "assets/resources/data/actor-scale-profiles.json",
+    "assets/resources/data/actor-scale-profiles.json.meta",
+    "backpack-catalog.layout",
+    "unused scale query/storage parser, mode types, mode fields and buttons",
+    "unused EquipmentItem.displayScale",
+    "always-zero sword-layer-height calls in Project DemoGame"
+  ],
+  "baseline": "reports/display-scale-cleanup-20261102/before-Project.json",
+  "validation": "reports/display-scale-cleanup-20261102/after-validation.json"
+}

@@ -1,0 +1,153 @@
+{
+  "version": "hurt-legend-20261101",
+  "method": "Reference motion adaptation; not frame-for-frame reproduction. No new image generation.",
+  "specs": [
+    {
+      "id": "deer",
+      "dir": "deer",
+      "base": "Deer",
+      "label": "鹿",
+      "atlasId": "appr-161",
+      "bones": {
+        "shep2": {
+          "x": 5,
+          "y": -10,
+          "rotation": 2
+        },
+        "shep15": {
+          "rotation": 24,
+          "y": -4
+        },
+        "shep18": {
+          "rotation": -6
+        }
+      },
+      "reference": "低头、肩背下沉、四蹄保持接地，然后恢复。"
+    },
+    {
+      "id": "redSnake",
+      "dir": "red-snake",
+      "base": "RedSnake",
+      "label": "红蛇",
+      "atlasId": "appr-36",
+      "bones": {
+        "she7": {
+          "rotation": 12
+        },
+        "she8": {
+          "rotation": 16
+        },
+        "she9": {
+          "rotation": -15
+        },
+        "she10": {
+          "rotation": -13
+        },
+        "she11": {
+          "rotation": 9
+        },
+        "she4": {
+          "rotation": -4
+        },
+        "she5": {
+          "rotation": 5
+        }
+      },
+      "reference": "颈部回缩下压、蛇身弯曲，根部位置保持，然后恢复。"
+    },
+    {
+      "id": "chicken",
+      "dir": "chicken",
+      "base": "Chicken",
+      "label": "鸡",
+      "atlasId": "appr-160",
+      "bones": {
+        "Body": {
+          "x": 3.5,
+          "y": 2,
+          "rotation": -8
+        },
+        "Head": {
+          "x": 2,
+          "rotation": -13
+        },
+        "Wing": {
+          "rotation": 12
+        }
+      },
+      "reference": "受击后缩颈、昂头后仰，双脚留在原地，再恢复。"
+    }
+  ],
+  "receipts": [
+    {
+      "path": "assets/resources/spine/deer/Deer.skel",
+      "before": "7a2d01c53f5e69bf0f53ad1424b76a755e011a243cfa31155bb4972419669cd7",
+      "after": "4abc852ed1c295d77d03f52d3f0a70c1eb860e26b72a2e97bc873e4f4a563ea8",
+      "preservedAnimations": [
+        "attack",
+        "birth_summon",
+        "die",
+        "idle",
+        "run"
+      ],
+      "added": "hurt",
+      "duration": 0.3
+    },
+    {
+      "path": "assets/resources/spine/deer/DeerPixels.skel",
+      "before": "7a2d01c53f5e69bf0f53ad1424b76a755e011a243cfa31155bb4972419669cd7",
+      "after": "4abc852ed1c295d77d03f52d3f0a70c1eb860e26b72a2e97bc873e4f4a563ea8",
+      "preservedAnimations": [
+        "attack",
+        "birth_summon",
+        "die",
+        "idle",
+        "run"
+      ],
+      "added": "hurt",
+      "duration": 0.3
+    },
+    {
+      "path": "assets/resources/spine/red-snake/RedSnake.skel",
+      "before": "2c516735d149c5fff01897c5f7bedd55617a9bd0f004da7bb4286fcceae816d4",
+      "after": "6708f09b6374d9da4760ac04fe7dbf747ca7de82f7ba5947f257d8c20fe770cc",
+      "preservedAnimations": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "added": "hurt",
+      "duration": 0.3
+    },
+    {
+      "path": "assets/resources/spine/red-snake/RedSnakePixels.skel",
+      "before": "8c9094a38fb201850bf315e38201271ee028fa535e7a238eb4d872133218ab58",
+      "after": "c5d809cfd558b39323dff8aff58d8ffd237cfe58bc4426bc4454ea47ec2fa41c",
+      "preservedAnimations": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "added": "hurt",
+      "duration": 0.3
+    },
+    {
+      "path": "assets/resources/spine/chicken/Chicken.json",
+      "before": "0a1459d7c1037946db9b91615f0a59caf3796524f2de8ddd85f5be18e1992314",
+      "after": "d405f553aa220647248d2c6cc5f3a1566c7497ae4a47f3097ecbaefcbb009b05",
+      "updated": "hurt",
+      "duration": 0.3
+    },
+    {
+      "path": "assets/resources/spine/chicken/ChickenPixels.json",
+      "before": "e83c062cfe4d3015d532b82830620b3d6306d075ffcde47e5f88821cea182a9a",
+      "after": "f174bb6ead5704b3c34a440f43a89071d84b364e52ab23422653649dd63278b5",
+      "updated": "hurt",
+      "duration": 0.3
+    }
+  ]
+}

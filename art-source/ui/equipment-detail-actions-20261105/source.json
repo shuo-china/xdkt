@@ -1,0 +1,84 @@
+{
+  "revision": "equipment-detail-actions-20261105",
+  "parent": {
+    "revision": "equipment-detail-faithful-20261104",
+    "appearanceRevision": "equipment-detail-no-info-20261105",
+    "source": "art-source/ui/equipment-detail-faithful-20261104/source.json",
+    "tool": "tools/equipment-detail-faithful.py"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/layout-reference.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/reference/accepted-layout.png",
+      "sha256": "54a56016e93981525f9ade19553ff1acf30603aaa73e1114983f8afc13f27394",
+      "size": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/panel.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/panel-raw.png",
+      "sha256": "0f4ce4936f419416a22f51d1cb9086f9c06a6d80dbf9402de0fd69bd12ea0281",
+      "size": [
+        1072,
+        1467
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/information.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/info-button-raw.png",
+      "sha256": "263a0b59194a8136b36fddeccd0ca7e98a04b11fa8dfa20f842de4020241cb00",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-blue.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-blue.png",
+      "sha256": "323e1b6cf54e6f17c376527d9a03b97c5a3d448aa684ae82167986fa074e15a8",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-red.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-red.png",
+      "sha256": "86bae78b1fdc86b7e6c34c3f81157568dfed761679a1f76c68c37d21b4fefc8d",
+      "originalBytes": true
+    }
+  ],
+  "runtimeSourceSha256": {
+    "assets/resources/art/equipment-detail-actions-20261105.meta": "aac3da40176500df084fb7f3e5086ade5016db8b978da3ed399e4c5d5eecbbee",
+    "assets/resources/art/equipment-detail-actions-20261105/button-blue.png": "323e1b6cf54e6f17c376527d9a03b97c5a3d448aa684ae82167986fa074e15a8",
+    "assets/resources/art/equipment-detail-actions-20261105/button-blue.png.meta": "2582323b7f3384dc07b9128093d47ea14eb457e56d29747b8f4aa66dfddcf86c",
+    "assets/resources/art/equipment-detail-actions-20261105/button-red.png": "86bae78b1fdc86b7e6c34c3f81157568dfed761679a1f76c68c37d21b4fefc8d",
+    "assets/resources/art/equipment-detail-actions-20261105/button-red.png.meta": "6fe4161d108b15e1a0d6d607d223bb3ba47697680f7964b5c9dc2b6bc4616195",
+    "assets/resources/data/equipment-detail-faithful.json": "eadc6b5737bd3838c01ff0ba2151bd1dd45270a77d9763615c11fc349dabf7be",
+    "assets/scripts/EquipmentDetailFaithful.ts": "5afdbdc0c1f578a166e7a03f103a07eda1b2e87744f0336d445f1a0cd01e57c5",
+    "assets/scripts/EquipmentReplacementPanel.ts": "a0cc24925aef52adea7a7185be823f9914509eb7a58972f53010bd88b70fc2b8",
+    "assets/scripts/EquipmentReplacementPanel.ts.meta": "0304275127e52b040866d385a9011c1bfd568391313774a56845ca6bbd533ebb",
+    "assets/scripts/PopupManager.ts": "bc7281a0b3b5ecf4e8625f3d46a7174e1b96eb8af96c077c8fafda7abc2225fa"
+  },
+  "interaction": {
+    "removedEquipmentPage": [
+      "EquipmentEnhancementEntry",
+      "EquipmentRecycleEntry",
+      "EquipmentOperations"
+    ],
+    "detailFooter": "Wear/remove/replace and fixed bloodstone upgrade are contextual detail actions.",
+    "replace": "Open matching-slot candidates, explicitly click replace, update current detail; Escape returns one layer.",
+    "information": "Still removed; no top-right X/i restored"
+  },
+  "rules": "Existing EquipmentStore and active profile values only; no enhancement/recycling/economy rules changed.",
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  },
+  "sourceMetrics": "references/source-metrics.json"
+}

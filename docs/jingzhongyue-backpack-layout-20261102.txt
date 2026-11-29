@@ -1,0 +1,19 @@
+用户调节器导入最新值（参数文件(2)，优先于下文历史）：角度-51°，X=-16.2，Y=0.5，原图像素/400基准坐标。文件(1)的X=-17.2被本次替代，其余一致。仅井中月displayRotation/displayOffset及保持人工微调的派生displayOffsetAdjustment变化，原图/倍率/其他51件/全部运行代码/Demo保持。Creator36与finish-build、完整alpha边界校验、Chrome/Edge三尺寸背包/穿戴槽/详情精确参数与0页面异常通过。原文件、前后配置、实机截图、测量与范围核验在reports/jingzhongyue-backpack-layout-20261102/user-params-v2/。调节页本地初始值已同步。
+
+最新微调（用户：往右转一点、往左移一点）：角度-45°→-50°（顺时针再5°），X原图像素偏移1.4142135624→-6.5857864376（向左8），Y=-3.5355339059保持。基础倍率/400基准/图片保持。displayOffsetAdjustment记录相对自动居中的人工微调，校准工具install/verify均保留该微调并核验三种框中的完整轮廓边界。报告right5-left8/。以下-45°为前一版记录。
+
+井中月背包角度与偏移 — jingzhongyue-backpack-layout-20261102
+
+本次仅调整Project背包目录中井中月的displayRotation/displayOffset；人物手持/刀光轴线不在本次范围。
+旧：角度-62°、原图像素偏移[3.0235673918,-4.2079999493]。
+新：角度-45°、原图像素偏移[1.4142135624,-3.5355339059]。
+原因：原62°使刀柄相对其他武器偏平；改为刀柄斜45°，重新测量完整alpha轮廓并居中。
+
+400×400基准、基础倍率1、背包112倍率0.28保持。旋转后背包可见轮廓约49.1015×78.8，穿戴槽和详情按同一参数生效；原PNG110×308、全部属性/装备ID/排序保持。
+
+范围核验：1740个既有Project/Demo assets文件，仅Project/assets/resources/data/backpack-catalog.json变化；该JSON仅井中月两个展示字段变化，其余51件、所有PNG、全部运行代码、Demo逐字节保持。
+
+验证：Creator正常exit36与finish-build、npm test、596资源核验通过。Chrome/Edge各1280×900、390×844、320×568，52件格子回归，共312格子/136详情/136穿戴状态，0页面异常；井中月自身含6格子+2详情+2穿戴测量通过。两浏览器390尺寸同一场景临时复现旧参数并对照新参数，grid/detail before/after截图均留档，已目视检查。
+源参数：assets/resources/data/backpack-catalog.json。
+工具：tools/equipment-icon-layout.py verify校验/记录当前参数，install按当前角度校准中心；npm run test:equipment-size实机回归。
+报告：reports/jingzhongyue-backpack-layout-20261102/。

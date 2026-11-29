@@ -1,0 +1,13 @@
+NPC公共卡片 npc-modal-reference-card-20261115
+
+已按用户会员截图重做公共卡片，底部两角改为上方同款的小单卷纹。原始生成PNG直接作为原生SpriteFrame九切片；动态标题、功能内容、真实经济规则及存档保持。会员独立页面继续使用其已批准美术。
+
+内置image_gen共2次，0备用API/CLI。初稿1070x1470，角纹编辑稿1047x1503；原图、实际提示词与两份用户参考全部留档。最终使用连续编辑稿，未将局部拼接失败稿作为运行成品；不宣称编辑稿在角纹外逐像素不变。
+
+类型检查、完整npm、独立Creator36+finish、78当前TS/31当前JSON及发布前4432 PNG身份核对通过。13557文件独立构建经源文件复制前后守卫合并到主预览，0删除、跳过相同锁定原生纹理；此前主Creator EBUSY34与失败过程见qa-history-notices。
+
+隔离Chrome四尺寸390x844/DPR2、320x568/DPR3、390x1000/DPR1、1280x900/DPR1，七NPC真实气泡点击、关闭/Escape/遮罩、会员返回商店再真实关闭、开窗双向变尺寸、重开和全存储刷新通过；主9400另390/1280复核。主与独立各9 HTTP SHA身份通过。最终page/console error及warn均0。
+
+自身仅ModalTemplate.ts一既有运行文件改，新增两张原PNG/两meta及目录meta共5。4324基线PNG字节保持；同期地图、魔血石、拾取和祖玛素材保留，不认证其完整功能。未操作真实浏览器、真实存档或实体手机；关闭所有卡片后的裸场景变窗未纳入本卡片验收。
+
+核验：python -X utf8 tools/npc-modal-reference-card.py verify / compiled / http_verify。三个旧公共模板工具只读核验转当前，旧写入拒绝。

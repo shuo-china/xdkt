@@ -1,0 +1,55 @@
+{
+  "name": "传统项链",
+  "mode": "built-in image_gen",
+  "generation_count": 1,
+  "source": "E:/game/传奇图鉴/02_装备/名称参考图/传统项链_items_237.png",
+  "source_canvas": [
+    28,
+    23
+  ],
+  "source_alpha_bbox": [
+    0,
+    1,
+    28,
+    23
+  ],
+  "source_subject_size": [
+    28,
+    22
+  ],
+  "fixed_scale": 8,
+  "target_size": [
+    224,
+    176
+  ],
+  "generated_original_size": [
+    1414,
+    1112
+  ],
+  "generated_crop_alpha_gt_1": [
+    43,
+    33,
+    1372,
+    1096
+  ],
+  "export": "export.ps1; tight crop plus HighQualityBicubic resampling to requested exact subject dimensions",
+  "output_size": [
+    224,
+    176
+  ],
+  "output_mode": "RGBA",
+  "output_alpha_bbox": [
+    0,
+    0,
+    224,
+    176
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "center_alpha": 0,
+  "sha256": "24b706ec27760d67a2cf4a70ac7a830a46a3ccc11aae1a18d050770e496ff67a",
+  "prompt": "prompt.txt",
+  "runtime_integration": false
+}

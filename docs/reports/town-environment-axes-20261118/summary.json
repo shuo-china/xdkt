@@ -1,0 +1,86 @@
+{
+  "revision": "town-environment-axes-20261118",
+  "mapSha256": "18e31d73aa43840b4fa69e8f3b6baad3b5714b5d643f15624fb1c541f9c7988d",
+  "activePlayer": "00d2ea235f7b4800",
+  "scope": {
+    "buildings": 6,
+    "staticTextures": 38,
+    "floorTextures": 36,
+    "npcsWithVerifiedAnimations": 7,
+    "placements": 242
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "masters": 9
+  },
+  "projection": {
+    "floorAngleDegrees": 31.444612433640785,
+    "maxFoundationErrorDegrees": 0.021684988162981256,
+    "maxWallErrorDegrees": 0.29298839919793096
+  },
+  "water": {
+    "existing": {
+      "waterIoU": 0.9641,
+      "priorWater": 43349,
+      "newWater": 42211
+    },
+    "south": {
+      "waterIoU": 0.9811,
+      "priorWater": 57154,
+      "newWater": 56351
+    }
+  },
+  "nativeNavigation": {
+    "routes": 40,
+    "movementTicks": 5297,
+    "reachable": 5630,
+    "disconnected": 0
+  },
+  "browser": [
+    {
+      "cssWidth": 390,
+      "url": "http://127.0.0.1:9400/v/00d2ea235f7b4800/?map=mengzhong&weapon=wood-sword-192-width2-20261028",
+      "npcServices": 7,
+      "portalOpened": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "cssWidth": 320,
+      "url": "http://127.0.0.1:9400/v/00d2ea235f7b4800/?map=mengzhong&weapon=wood-sword-192-width2-20261028",
+      "npcServices": 7,
+      "portalOpened": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "cssWidth": 1280,
+      "url": "http://127.0.0.1:9400/v/00d2ea235f7b4800/?map=mengzhong&weapon=wood-sword-192-width2-20261028",
+      "npcServices": 7,
+      "portalOpened": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "tests": [
+    "typecheck",
+    "npm test",
+    "seven NPC animation timelines",
+    "mobile release",
+    "desktop Creator build",
+    "map bundle and portable Chrome 40 routes",
+    "88 texture payloads and scene JSON on both builds and HTTP"
+  ],
+  "notes": [
+    "An earlier portable preview used names instead of file references in its provenance. The corrected final bundle validates with zero warnings. The default browser binary was absent. Installed Chrome ran the portable route check and the three real-game viewport checks.",
+    "Browser checks used isolated Chrome contexts with desktop pointer and emulated touchscreen. Pond water is static."
+  ],
+  "outputs": [
+    "game-details.jpg",
+    "axes-contact.jpg",
+    "map-overview.jpg",
+    "browser.json",
+    "prompts.json",
+    "playable/preview.html"
+  ]
+}

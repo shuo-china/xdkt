@@ -1,0 +1,59 @@
+{
+  "version": "top-hud-coin-yuanbao-20261101",
+  "runtime": "assets/resources/art/top-hud.png",
+  "master": "production-master.png",
+  "sha256": "4a074add44b37cf7da8f773026872c90fbc2748958956256fcdcabf8ed7d84e1",
+  "size": [
+    1944,
+    809
+  ],
+  "source": "approved-design.png",
+  "rects": {
+    "track": [
+      46,
+      67,
+      1862,
+      62
+    ],
+    "fill": [
+      50,
+      597,
+      1844,
+      49
+    ],
+    "coin": [
+      1063,
+      139,
+      438,
+      124
+    ],
+    "yuanbao": [
+      1505,
+      139,
+      404,
+      124
+    ]
+  },
+  "layout": {
+    "width": 720,
+    "height": 104,
+    "barWidth": 688,
+    "barHeight": 18,
+    "topMargin": 14,
+    "counterScale": 0.36,
+    "counterTop": 44
+  },
+  "initialValues": {
+    "experienceProgress": 0,
+    "gold": 0,
+    "yuanbao": 0
+  },
+  "stateScope": "UI values only. No progression curve, kill rewards, drops, economy, or persistence was invented. TopHud.setValues is the update API.",
+  "generation": {
+    "tool": "built-in image_gen",
+    "calls": 1,
+    "transparentBackground": true,
+    "prompt": "production-prompt.txt",
+    "rawOutputCopiedByteForByte": true
+  }
+}

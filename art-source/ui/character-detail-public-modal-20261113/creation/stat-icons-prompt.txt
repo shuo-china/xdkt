@@ -1,0 +1,21 @@
+Use case: precise-object-edit / game UI icon extraction.
+Asset type: transparent RGBA sprite atlas for a live Cocos game, exactly 1024 x 1024 pixels.
+
+The supplied image is ONLY a style/subject reference for its eight statistic icons in the lower four-row table. Recreate JUST those eight glossy painted icons on a genuinely transparent empty canvas. Preserve their warm polished hand-painted 2.5D RPG finish, dark warm outlines, small clean highlights, readable compact silhouette and matching palette. No character, castle, frame, plaque, parchment, UI panel or scenery from the reference.
+
+EXACT GRID:
+2 columns x 4 rows, equal cells 512 wide x 256 high.
+Icon centers MUST be at these positions, measured from upper-left:
+row 1: (256,128), (768,128)
+row 2: (256,384), (768,384)
+row 3: (256,640), (768,640)
+row 4: (256,896), (768,896).
+Each icon's visible nontransparent bounds must be no larger than about 180 x 180 pixels, entirely within its cell. Generous fully transparent margins around each icon. No touching neighboring cells. Align and center exactly; make all eight icons similar optical weight.
+
+CONTENT ORDER:
+row 1 left: glossy plump red heart; row 1 right: same glossy red heart with a small bright green medical plus at lower right.
+row 2 left: silver straight sword with golden hilt, diagonal bottom-left to top-right; row 2 right: glossy blue shield with golden edge.
+row 3 left: orange/yellow critical-hit starburst; row 3 right: silver sword slashing diagonally through an orange/yellow starburst.
+row 4 left: orange/gold curved speed swirl-arrow with swooshing points; row 4 right: glossy blue breastplate/armor equipment icon with small gold trim.
+
+Transparency is essential: every area outside the eight isolated icons must have real zero alpha. No solid fill, white matte, checkerboard drawing, texture, contact-sheet borders, box shadows, cell dividers or UI boxes. No text, labels, numbers, watermarks or extra symbols. In particular no digits or plus values; only the green medical cross is permitted. No sheet title. Output one clean square transparent PNG sprite sheet.

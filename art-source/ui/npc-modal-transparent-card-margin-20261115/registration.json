@@ -1,0 +1,52 @@
+{
+  "revision": "npc-modal-transparent-card-margin-20261115",
+  "request": "白色卡片加点外边距。",
+  "context": "Previous user explicitly rejected a brown surround; maintain that correction.",
+  "inherits": "art-source/ui/npc-modal-reference-20261114/registration.json",
+  "supersedes": "art-source/ui/npc-modal-no-brown-surround-20261115/registration.json",
+  "implementation": "Inset cream card inside original gold frame. Mask original body artwork to retain only its narrow outer border and bottom gold corner ornaments, making the surrounding gap transparent to the shaded game scene. Header, close, card color, fine contour and feature-content geometry retained.",
+  "geometryAt928Width": {
+    "cardLeftRight": 36,
+    "cardBelowHeader": 24,
+    "cardBottom": 40,
+    "retainedFrameSide": 16,
+    "retainedFrameBottom": 21,
+    "clearSideGap": 20,
+    "clearTopGap": 24,
+    "clearBottomGap": 19
+  },
+  "paper": "#efe3d5",
+  "margin": "transparent",
+  "ownChanged": {
+    "assets/scripts/ModalTemplate.ts": "d8199d5af87b3c2f204131aee0ce70ea2c9adac84042a28f54a1c4625edbdba0"
+  },
+  "ownAdded": [],
+  "ownDeleted": [],
+  "pngChanges": [],
+  "generationCalls": 0,
+  "concurrentChangesPreserved": {
+    "assets/scripts/BloodstoneUpgradePanel.ts": "5d190a1b3ae225f373492ee8f33f1c567aeb7719b0c1640463738dab22db34b6",
+    "assets/scripts/MengzhongWorldMap.ts": "a31dd8a4a3bca9239529c9f94d4ea3702bf3603b99b3d97ed33b3430b22b1171",
+    "assets/scripts/PopupManager.ts": "42494cc070502db5dadb6e284d2681e86928a6842e3fe44ecc05e3e51e586cd4",
+    "assets/scripts/PopupSkin.ts": "6fcaffe97801606b7b81bffc8a253bb683cecba76b61d50011009d39d91ed972",
+    "assets/scripts/WorldMapTravelModal.ts": "836c92063a2707f17c710abad48de4fc0228402d28d3d8a79f8a0d49843409c2"
+  },
+  "concurrentAddedPreserved": {
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115.meta": "41a462922245fb9cb88523500a177ec5e0729c99c79abcbea32a5c52e744c002",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/divider-diamond.png": "548a1850e9e153c210b8bb7ad5d1026d18f8918c848d7759fc123c0d712a4397",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/divider-diamond.png.meta": "51abee1aaf9ecbc2e30ff6e1e91f04e4e80875deab7b243f4f083ac8121ab1e2",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/progress-arrow.png": "5f7f8cb9bd8601eb65eaebf6221a1e8eed3beb13a30eb7d8c68ad0ba004e36b9",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/progress-arrow.png.meta": "14af3ca834b6338523fbdc1b6c293ce964e53fc6fb028aa770224b8305acc9aa"
+  },
+  "concurrentDeletedObserved": [],
+  "concurrentScopeNotCertified": true,
+  "validation": {
+    "typecheck": "pass",
+    "npmTest": "pass",
+    "creator": "36 + finish-build; pass",
+    "compiledHttp": "reports/npc-modal-transparent-card-margin-20261115/compiled-http.json",
+    "browser": "reports/npc-modal-transparent-card-margin-20261115/browser-final.json",
+    "transparentMargins": "112 exact magenta reveal samples across 28 popups; pass"
+  },
+  "limitations": "Isolated installed Chrome; no physical phone/native touch test; no user browser or real save access. Original gold corner mask follows traced geometry, not a newly generated source image. Concurrent map/bloodstone changes preserved without certifying their whole flow."
+}

@@ -1,0 +1,185 @@
+{
+  "provenance": "New articulated mesh rig reconstructed from Lets Go Legends monster5008 sprite anatomy; not native extracted bones.",
+  "parents": {
+    "root": null,
+    "body": "root",
+    "pelvis": "body",
+    "head": "body",
+    "nearUpper": "body",
+    "nearLower": "nearUpper",
+    "nearWrist": "nearLower",
+    "farUpper": "body",
+    "farLower": "farUpper",
+    "farWrist": "farLower",
+    "nearThigh": "pelvis",
+    "nearShin": "nearThigh",
+    "nearFoot": "nearShin",
+    "farThigh": "pelvis",
+    "farShin": "farThigh",
+    "farFoot": "farShin",
+    "nearWing": "body",
+    "nearWingFold": "nearWing",
+    "nearWingTip": "nearWingFold",
+    "farWing": "body",
+    "farWingFold": "farWing",
+    "farWingTip": "farWingFold",
+    "tailRoot": "pelvis",
+    "tailMid": "tailRoot",
+    "tailTip": "tailMid",
+    "fx": "root"
+  },
+  "setup": {
+    "root": {
+      "x": 0,
+      "y": 0,
+      "r": 0
+    },
+    "body": {
+      "x": 0,
+      "y": 250,
+      "r": 0
+    },
+    "pelvis": {
+      "x": 5,
+      "y": 164,
+      "r": 0
+    },
+    "head": {
+      "x": 20,
+      "y": 305,
+      "r": 0
+    },
+    "nearUpper": {
+      "x": -100,
+      "y": 312,
+      "r": -107.98733465
+    },
+    "nearLower": {
+      "x": -125,
+      "y": 235,
+      "r": -98.24632081
+    },
+    "nearWrist": {
+      "x": -135,
+      "y": 166,
+      "r": 0
+    },
+    "farUpper": {
+      "x": 100,
+      "y": 309,
+      "r": -70.14478563
+    },
+    "farLower": {
+      "x": 126,
+      "y": 237,
+      "r": -75.76271953
+    },
+    "farWrist": {
+      "x": 143,
+      "y": 170,
+      "r": 0
+    },
+    "nearThigh": {
+      "x": -54,
+      "y": 170,
+      "r": -100.57352342
+    },
+    "nearShin": {
+      "x": -68,
+      "y": 95,
+      "r": -95.71059314
+    },
+    "nearFoot": {
+      "x": -75,
+      "y": 25,
+      "r": 0
+    },
+    "farThigh": {
+      "x": 58,
+      "y": 168,
+      "r": -77.06194368
+    },
+    "farShin": {
+      "x": 75,
+      "y": 94,
+      "r": -78.53046967
+    },
+    "farFoot": {
+      "x": 89,
+      "y": 25,
+      "r": 0
+    },
+    "nearWing": {
+      "x": -40,
+      "y": 290,
+      "r": 0
+    },
+    "nearWingFold": {
+      "x": -88,
+      "y": 402,
+      "r": 0
+    },
+    "nearWingTip": {
+      "x": -95,
+      "y": 507,
+      "r": 0
+    },
+    "farWing": {
+      "x": 40,
+      "y": 290,
+      "r": 0
+    },
+    "farWingFold": {
+      "x": 88,
+      "y": 402,
+      "r": 0
+    },
+    "farWingTip": {
+      "x": 95,
+      "y": 507,
+      "r": 0
+    },
+    "tailRoot": {
+      "x": -20,
+      "y": 170,
+      "r": 0
+    },
+    "tailMid": {
+      "x": -105,
+      "y": 60,
+      "r": 0
+    },
+    "tailTip": {
+      "x": -155,
+      "y": 85,
+      "r": 0
+    },
+    "fx": {
+      "x": 0,
+      "y": 0,
+      "r": 0
+    }
+  },
+  "actions": {
+    "idle": 1.6,
+    "move": 1,
+    "attack": 1,
+    "hurt": 0.4,
+    "die": 1.4
+  },
+  "drawOrder": [
+    "far_wing",
+    "near_wing",
+    "tail",
+    "far_arm",
+    "lower_body",
+    "torso",
+    "near_arm",
+    "head",
+    "swipe",
+    "dust"
+  ],
+  "jointPolicy": "Continuous arm meshes and one unified pelvis/both-legs skin. Hip roots share the same mesh surface; smooth weights blend pelvis, thighs, shins and feet. Independent wrist and ankle. Two wing folds and three tail controls.",
+  "master": "master-moderate-generated.png",
+  "pixelBaseline": 320
+}

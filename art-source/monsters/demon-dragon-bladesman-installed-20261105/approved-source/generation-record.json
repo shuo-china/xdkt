@@ -1,0 +1,74 @@
+{
+  "mode": "built-in image_gen.imagegen",
+  "successfulCalls": 5,
+  "separatelyBilledAIApiCalls": 0,
+  "selectedMaster": "master.png",
+  "partsBaseline": "master.png only for appearance and proportions; SRBB only for anatomy/rig/animation organization",
+  "records": [
+    {
+      "savedImage": "master-a1.png",
+      "originalToolPath": "D:\\Codex\\Home\\generated_images\\01a1a9a0-b4a3-7171-8b51-c867a50aa351\\exec-6f3caefc-4d46-4e5e-81f0-3e528ab39957.png",
+      "sha256": "ddcf469e44bb0046ec5136b647a06fb6abe45c2ba7e3927b49a4da8d313ab5ca",
+      "imageSize": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "promptFile": "prompt-master.txt",
+      "actualPrompt": "Use case: style-transfer.\nAsset type: a complete transparent 2D hand-painted game monster, Demon Dragon Bladesman / 魔龙刀兵.\nInput image 1 is the original Top Heroes SRBB assembled monster: use its clean hand-painted mobile-game rendering, broad shapes, short sturdy biped anatomy, coherent shoulder/elbow/hip joints, three-quarter view facing screen right, natural one-handed weapon grip. Do not copy its green orc identity.\nInput image 2 is the original Mir monster action sheet: this is the identity and equipment reference. Render ONE complete monster, not a sheet.\nPreserve the target's dark olive-brown beast face with strong snout and small tusks, swept brown mane, bulky orange-copper asymmetric shoulder armor with ivory horn spikes, heavy silver belly and segmented waist armor, red hanging loin tab, thick short clawed feet, one long slightly curved steel single-edged sword. Other arm has its characteristic dark metal spiked forearm armor, NOT a separate round shield. Preserve both shoulder horn silhouettes.\nPose: same relaxed battle-ready three-quarter pose as SRBB. Blade held by the character's near weapon hand, hand on the actual wrapped hilt; blade extends forward and downward enough to expose the face and belly. Free armored hand held at the other side. Feet planted, shoulder and hip overlaps natural.\nProportion: body including shoulder spikes and feet, EXCLUDING sword, width/height = 478/437 approximately 1.094. Broad squat armored body, not tall human proportions and not a huge round chibi skull. Head moderate-sized, thick arms, short sturdy legs. Entire creature and entire long blade visible with comfortable transparent margin. Use a large square canvas and draw cleanly for later cutout rigging. This body ratio matters more than filling the frame.\nStyle: clean expressive hand-painted Top Heroes game monster, restrained two-to-three-value shading, readable curved dark outlines, large simple metal plates, warm copper and cool silver balance. No photoreal microtexture, dithering, scratches everywhere, excessive ornament.\nOutput ONE full-body character only, genuinely transparent RGBA background, no ground shadow, no floor, no text, no labels, no border.\n",
+      "note": "initial whole body, proportions too tall"
+    },
+    {
+      "savedImage": "master-a2.png",
+      "originalToolPath": "D:\\Codex\\Home\\generated_images\\01a1a9a0-b4a3-7171-8b51-c867a50aa351\\exec-7e5b6db4-58af-4b24-a95f-3fa86845481d.png",
+      "sha256": "7b0ad5ea20f7f6caeeeb361e3bbd099c6283f7723408dfd3090d68dab147d291",
+      "imageSize": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "promptFile": "prompt-master-a2.txt",
+      "actualPrompt": "Edit the supplied full-body Demon Dragon Bladesman. Preserve exactly its identity, brown mane, olive-brown beast face, copper spiked shoulder armor, silver breast/waist armor, red loin tab, claw feet, long curved blade, art style, shading and natural same-handed grip. Correct proportions: the BODY silhouette excluding the sword must be about 1.094 times as WIDE as it is TALL, a broad squat warrior. Redraw naturally, do not stretch the bitmap. Widen shoulder span and torso and slightly spread both arms; shorten the vertical chest/neck stack and legs a little. Reduce the top-heavy mane. Remove the isolated tall ivory horn emerging above the middle of the hair; keep the major ivory horns clearly attached to the shoulder armor. Keep a moderate head, clear beast face, sturdy articulated limbs, blade completely visible. Use the same three-quarter right-facing stance. Body should read as a broad low rectangle under the mane, not a tall triangle. Preserve transparent RGBA with no cast shadow, no floor, no text. One complete figure.\n",
+      "note": "proportion revision, too wide"
+    },
+    {
+      "savedImage": "master-a3.png",
+      "originalToolPath": "D:\\Codex\\Home\\generated_images\\01a1a9a0-b4a3-7171-8b51-c867a50aa351\\exec-bc00f712-9f36-4b91-864e-005c422916a6.png",
+      "sha256": "6e81b159f783b9f2a9a8ceebd39203ac0df2a22d7417ead99507ff6eae6ad8b6",
+      "imageSize": [
+        1310,
+        1201
+      ],
+      "mode": "RGBA",
+      "promptFile": "prompt-master-a3.txt",
+      "actualPrompt": "Revise Image 1, the ORIGINAL taller character, into the final full-body design. Image 2 is an over-wide rejected variation; its shoulders are TOO FAR APART and must NOT be copied. Keep Image 1's shoulder width and arm separation. Remove only its isolated high central horn above the hair, keep shoulder horns; slightly lower/simplify the top mane; shorten the torso vertical length by about 7 percent. Do NOT spread the arms or enlarge the shoulders. Aim for a compact body whose width is 1.09 times its height EXCLUDING sword. Between the two references, stay much closer to Image 1, just somewhat less tall. Preserve same face, asymmetrical copper shoulder armor, silver chest and skirt plates, red loincloth, brown mane, clawed feet, long curved steel blade, closed one-handed grip and three-quarter RIGHT view. Clean handpainted Top Heroes style. All anatomy naturally redrawn, no pixel stretching. Full character and long sword within transparent RGBA frame. No background, text, floor or shadow.\n",
+      "note": "selected whole-body design, also preserved as master.png"
+    },
+    {
+      "savedImage": "parts-generated.png",
+      "originalToolPath": "D:\\Codex\\Home\\generated_images\\01a1a9a0-b4a3-7171-8b51-c867a50aa351\\exec-41d96034-3b90-4b14-8b94-1fc53e0b4b88.png",
+      "sha256": "81a937b65f3c3576f5694c6369f1711cebad9862bff9f89f74392380e9519aa6",
+      "imageSize": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "promptFile": "prompt-parts.txt",
+      "actualPrompt": "Use case: precise-object-edit. Convert the supplied approved full-body Demon Dragon Bladesman into a TRANSPARENT CUTOUT RIG KIT. Preserve this exact character's shapes, brown mane, dark olive-brown skin, copper and silver armor, red cloth, cream claws, thick clean painted outlines, material shading, right-facing three-quarter view. This full-body image is the ONLY appearance and relative-proportion baseline.\nOutput nine clearly separated COMPLETE parts in a 3 by 3 layout, on true transparent RGBA with generous empty gutters and NO lines, labels, text, borders, floor or shadow. Scale each piece to comfortably fit its cell; it will be restored to its full-body relative size during assembly. Do not crop any edge.\nRow 1 left: complete head with brown swept mane, ears, beast face, both tusks, no neck armor and NO horn attached to the head; small hidden neck overlap.\nRow 1 center: complete torso silver breast and belly armor, belt, silver skirt panels and hanging red loincloth as one piece, no head, no arms, no shoulder pauldrons, no legs; natural hidden side/neck/hip overlap, no separate spherical sockets.\nRow 1 right: NEAR continuous arm, on LEFT in master, from rounded hidden shoulder root through brown upper arm, copper forearm bracer to closed sword-gripping fist. No large shoulder pauldron, no weapon. The fist is fully painted, wrist joins naturally, no cut line at elbow. Match master's hand orientation.\nRow 2 left: FAR continuous arm on RIGHT in master, hidden shoulder root through brown upper arm, dark-silver spiked forearm guard, curled free fist. No large shoulder pauldron, no weapon. Complete continuous elbow and wrist.\nRow 2 center: NEAR leg on LEFT in master, short thick brown thigh to sturdy ankle and three cream-clawed foot. Include a generous plain hidden thigh under skirt. Match exact foot perspective, not mirrored.\nRow 2 right: FAR leg on RIGHT in master, short thigh to smaller foreshortened clawed foot. Same consistent view and light; generous hidden root.\nRow 3 left: NEAR large copper shoulder pauldron on LEFT in master, with its giant ivory horn, smaller outer horn, round rivet and silver lower rim. No arm or flesh.\nRow 3 center: FAR smaller copper shoulder pauldron on RIGHT in master with its ivory horns, silver rim; no arm, no flesh.\nRow 3 right: the entire long curved steel sword, gold guard and pommel, red wrapped handle and small tassel, fully visible, no hand. Orient diagonal bottom-left hilt to upper-right blade if necessary to fit cell, maintaining the exact sword design.\nAll parts are anatomy-based re-renderings of the same master. Natural flowing limb contours with NO joint balls, NO circular caps, NO heavy outlines through joint interiors, NO duplicated shoulder pads or thighs. Fill occluded surfaces coherently for moving joints. Match the complete master rather than inventing details.\n",
+      "note": "nine-part transparent source sheet based on master.png"
+    },
+    {
+      "savedImage": "torso-generated.png",
+      "originalToolPath": "D:\\Codex\\Home\\generated_images\\01a1a9a0-b4a3-7171-8b51-c867a50aa351\\exec-ea48656d-f94d-42df-bee7-92751e60b824.png",
+      "sha256": "7130d331c699c691c93ced9153a479479bc6f54e3e9cd21ef405323f7af2eb19",
+      "imageSize": [
+        1484,
+        1060
+      ],
+      "mode": "RGBA",
+      "promptFile": "prompt-torso.txt",
+      "actualPrompt": "Create ONLY the isolated TORSO ARMOR cutout from this approved full-body monster, preserving the exact same paint style and design: silver chest and belly, gold-edged belt, broad flared silver skirt panels and center red cloth. NO head, hair, shoulder pauldrons, arms, hands, weapon, legs or feet. Keep the torso SHORT AND BROAD like the full-body reference: outer torso plus skirt width / total torso height approximately 1.4. The chest from neck opening to belt is compact and wide, skirt flares to either side. Maintain the master's entire torso internal proportions; do not draw a long narrow chest. Include natural hidden side overlap, no socket circles or exposed joint caps. Copper shoulder armor is excluded. One isolated torso, centered with empty margins, true RGBA transparency, no shadow or labels.\n",
+      "note": "torso revision, wider and shorter, used in final assembly"
+    }
+  ]
+}

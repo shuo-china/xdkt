@@ -1,0 +1,802 @@
+{
+  "art_source": "existing",
+  "route": "original-game-png-composition",
+  "image_generation_calls": 0,
+  "api_calls": 0,
+  "assets": {
+    "grass-top-b": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\grass2.asset(523e3a6c917219f089ca596582dee700)_024bdc6c57f7\\grass2_6925578328448782638.png",
+      "file": "sources\\grass-top-b.png",
+      "sha256": "c7156c523428dc374345ef968067fe120e31b419643e03352d3400c19eea309a",
+      "size": [
+        304,
+        266
+      ]
+    },
+    "smith-workshop": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Building_00@@7.spriteatlas(789f2a00984fb4e1fd9d56fc80670d00)_2c1064ed3ea1\\tiejiangpu_903123227638754904.png",
+      "file": "sources\\smith-workshop.png",
+      "sha256": "892a867099ceef13d7738c5c7ecdf4ece42ddc1b827e37796877bf8c1e06c349",
+      "size": [
+        392,
+        360
+      ]
+    },
+    "merchant-house": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Building2.spriteatlas(d1c542b6147b1f5626911ae8ce272fcc)_93a726d19045\\shangdui_-2633502312143372504.png",
+      "file": "sources\\merchant-house.png",
+      "sha256": "20d210da36d8e5df5086546715fcffd4ddc258c985084aecb6d6937c6966f5e1",
+      "size": [
+        256,
+        197
+      ]
+    },
+    "portal-crystal": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Building@@23.spriteatlas(859cf7e2a9eb597a250240b61457da02)_1e2946fd3cba\\mijing_zishuijing_-1086784808101562609.png",
+      "file": "sources\\portal-crystal.png",
+      "sha256": "4a5b14da7c67f448d717cd18738f292597565a01cea81a75789fff16f999d6de",
+      "size": [
+        424,
+        512
+      ]
+    },
+    "red-crystal-mine": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Building_02@@22.spriteatlas(a55bd24c32c6fde296432fb0e37165ba_85e59c6f286a\\shuijingkuang_5477568156154898598.png",
+      "file": "sources\\red-crystal-mine.png",
+      "sha256": "d79b3fda6645dc16ed78b917aca8bd0afbeafc4bed05cd9ab5609f294a0d1d7d",
+      "size": [
+        256,
+        171
+      ]
+    },
+    "iron-npc": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\CharFrame_Ironsmith.prefab(b745f9aeabe7343966300065806aaae1)_0dea35446290\\idle_0_6284871920727716664.png",
+      "file": "sources\\iron-npc.png",
+      "sha256": "c7b5b223c70a89ee5d054d1240ec5cd2077d3fd2ff623f53477ec17f31957f84",
+      "size": [
+        149,
+        125
+      ]
+    },
+    "recycle-npc": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\CharFrame_Trade.prefab(4850a9a7bdd4694bddfbd7c5a38533b3)_febb83c084ef\\idle_0_3558212227973777414.png",
+      "file": "sources\\recycle-npc.png",
+      "sha256": "0c344aef725d1442246846ff9d19a1ba9232b269c68dc61b2cc5cb5a7e8e7330",
+      "size": [
+        115,
+        91
+      ]
+    },
+    "vip-npc": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\CharFrame_Knight.prefab(5a2950d96cf7f7e27408c4076f7f185b)_f1557122b54d\\idle_0_-2547391391702249597.png",
+      "file": "sources\\vip-npc.png",
+      "sha256": "9f23aa2a556f45fcde49fc1ac8e647172d699c02afaf4912c7d6d0017e086d3b",
+      "size": [
+        97,
+        117
+      ]
+    },
+    "bloodstone-npc": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\CharFrame_Old_mage.prefab(9f71719814ab509861fce5ac9854df21)_83be0741ff76\\idle_0_8835892289633748042.png",
+      "file": "sources\\bloodstone-npc.png",
+      "sha256": "694757bf713120ace4a3e955465cf02abe6e8da2da6b4c9447e7420687d2790c",
+      "size": [
+        86,
+        86
+      ]
+    },
+    "npc-shadow": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\@HeroBodyParts.spriteatlas(af03c087107a206bc6406f1a00e32e44)_32ac6a1cf2b2\\Shadow_-8785270270702539892.png",
+      "file": "sources\\npc-shadow.png",
+      "sha256": "c29dcd6a680ef2ab2401a139fa7d550d40424e0c8a9f6285089fda283f14bdd3",
+      "size": [
+        195,
+        52
+      ]
+    },
+    "dirt-road-12": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_12_-6928095641201227816.png",
+      "file": "sources\\dirt-road-12.png",
+      "sha256": "914f4ae8276ca908679da800b76383c60145931b25ec1c0eb6a16a11a30d4738",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "dirt-road-13": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_13_-1074522531849279388.png",
+      "file": "sources\\dirt-road-13.png",
+      "sha256": "caf018c89e1c13c101f61fd560fadbcc4b18786c5c2543561a78ebc7e35eb20e",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "dirt-road-14": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_14_8308076376518050785.png",
+      "file": "sources\\dirt-road-14.png",
+      "sha256": "af958d9a49ed3cbb4e7a570e040cdfd9bc7089b3290e9a1760afde88bba72093",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "dirt-road-15": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_15_-2957595739399270494.png",
+      "file": "sources\\dirt-road-15.png",
+      "sha256": "1a67e5e68cad266209d3ba2851d21892923fe0a4f1098ea2ef131cad63bafba7",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "dirt-road-16": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_16_1445413035659256900.png",
+      "file": "sources\\dirt-road-16.png",
+      "sha256": "abf682cb2c94927a41ba16be4d2d85bba0e93eb01fd78ac506deedacb77ccf34",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "dirt-road-17": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_17_-6630403830811945981.png",
+      "file": "sources\\dirt-road-17.png",
+      "sha256": "f434c2ad4881bf2db3c1b2e56f80e0cd33f9989ec44f06fe93814f14c8d197e9",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "original-road-rounded-corner": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Road_1_2_-50256375337361477.png",
+      "file": "sources\\original-road-rounded-corner.png",
+      "sha256": "b97c1c0fc6427347dde95947c6f70eb4c10c40f924cbe6388afc61b8a8f0c262",
+      "size": [
+        200,
+        120
+      ]
+    },
+    "native-wall-a": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\area2_1.prefab(197069437296bfd437acbdfd9f6a20d8)_6419c3494c58\\chengqiang_1_-2398768664827454545.png",
+      "file": "sources\\native-wall-a.png",
+      "sha256": "3ae906552518982fdf1438f27d25b6105555958337685a926baffda16786074b",
+      "size": [
+        1024,
+        732
+      ]
+    },
+    "native-blue-tower-source": {
+      "art_source": "existing",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Building_00@@14.spriteatlas(b42003447f61aed8731350021ee334d9_c8e436a02248\\city_wall_3_3_-6797342404062946308.png",
+      "file": "sources\\native-blue-tower-source.png",
+      "sha256": "76fef9cc0626b3b19dce71acf28a3b91a05bfbd85220000e07af55b1d9c46d3d",
+      "size": [
+        475,
+        512
+      ]
+    }
+  },
+  "parts": {
+    "grass-top-b": {
+      "source": "grass-top-b",
+      "file": "parts\\grass-top-b.png",
+      "size": [
+        302,
+        263
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          0,
+          2,
+          302,
+          265
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "5c952511f34d773e478348d5a6043efd0dd90eaa3a961bda628b28a45be68bc7",
+      "art_source": "existing"
+    },
+    "smith-workshop": {
+      "source": "smith-workshop",
+      "file": "parts\\smith-workshop.png",
+      "size": [
+        389,
+        359
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          1,
+          1,
+          390,
+          360
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "70cc9afe474873a39914eeecbb31b964e358492ddd0718fea7ba681e817593a9",
+      "art_source": "existing"
+    },
+    "merchant-house": {
+      "source": "merchant-house",
+      "file": "parts\\merchant-house.png",
+      "size": [
+        256,
+        196
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          0,
+          0,
+          256,
+          196
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "927ae483392fa84650107db8453cd35033052fd0e1db96bf4d8842de7ddf60f7",
+      "art_source": "existing"
+    },
+    "portal-crystal": {
+      "source": "portal-crystal",
+      "file": "parts\\portal-crystal.png",
+      "size": [
+        423,
+        460
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          1,
+          52,
+          424,
+          512
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "a94c650f5bf6a9206986d998c3d75f2fe654a5759499bc883038ea344e9a310c",
+      "art_source": "existing"
+    },
+    "red-crystal-mine": {
+      "source": "red-crystal-mine",
+      "file": "parts\\red-crystal-mine.png",
+      "size": [
+        256,
+        169
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          0,
+          0,
+          256,
+          169
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "dca769bb8ed8fead869f3da888afa724c95d8b66ec04a4e8fd15919e2c3f209f",
+      "art_source": "existing"
+    },
+    "iron-npc": {
+      "source": "iron-npc",
+      "file": "parts\\iron-npc.png",
+      "size": [
+        146,
+        123
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          2,
+          2,
+          148,
+          125
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "acd6dd9ac944a9dafa70ca2ecc33c1d7e76eae54760d04d5217711dec8f8d976",
+      "art_source": "existing"
+    },
+    "recycle-npc": {
+      "source": "recycle-npc",
+      "file": "parts\\recycle-npc.png",
+      "size": [
+        112,
+        87
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          0,
+          3,
+          112,
+          90
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "139c2d0ee1ea83a9c0c9f39faa31ddbd0537dd4b845d085a3fa4cc2f9405c320",
+      "art_source": "existing"
+    },
+    "vip-npc": {
+      "source": "vip-npc",
+      "file": "parts\\vip-npc.png",
+      "size": [
+        95,
+        115
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          2,
+          0,
+          97,
+          115
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "38747117988a039f542ccb07a1311d978125e587514bfcfc11c4716f85e66f11",
+      "art_source": "existing"
+    },
+    "bloodstone-npc": {
+      "source": "bloodstone-npc",
+      "file": "parts\\bloodstone-npc.png",
+      "size": [
+        80,
+        86
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          3,
+          0,
+          83,
+          86
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "3080ffcc2a5c62a69fe129a4d8007278b92c0786632f3395e644398779ebda7d",
+      "art_source": "existing"
+    },
+    "npc-shadow": {
+      "source": "npc-shadow",
+      "file": "parts\\npc-shadow.png",
+      "size": [
+        184,
+        48
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          3,
+          4,
+          187,
+          52
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "e9dedf958386637f0143a8920f8705fa8257f9d7c0c28b7da1ea67d1c7431804",
+      "art_source": "existing"
+    },
+    "dirt-road-12": {
+      "source": "dirt-road-12",
+      "file": "parts\\dirt-road-12.png",
+      "size": [
+        164,
+        104
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          18,
+          8,
+          182,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "7bcaddeb2069be68e5eeb48f84ef8f2d90ce19c2fff1c59c7f4cb3e770afa886",
+      "art_source": "existing"
+    },
+    "dirt-road-13": {
+      "source": "dirt-road-13",
+      "file": "parts\\dirt-road-13.png",
+      "size": [
+        166,
+        106
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          18,
+          6,
+          184,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "9e5c761cba75bd4548c1884393cb12f94e8c2800638aa30f356188a02957ba4d",
+      "art_source": "existing"
+    },
+    "dirt-road-14": {
+      "source": "dirt-road-14",
+      "file": "parts\\dirt-road-14.png",
+      "size": [
+        166,
+        103
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          17,
+          9,
+          183,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "eae6b3b2338d080ca4d9eadb15f051df34a21e2cc1831d2814fae4ae05bea8a1",
+      "art_source": "existing"
+    },
+    "dirt-road-15": {
+      "source": "dirt-road-15",
+      "file": "parts\\dirt-road-15.png",
+      "size": [
+        164,
+        103
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          18,
+          9,
+          182,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "0c83995663b6ce38c6a6ffc929d2796e2102bafe7f7137e27fb432c4139e1ba1",
+      "art_source": "existing"
+    },
+    "dirt-road-16": {
+      "source": "dirt-road-16",
+      "file": "parts\\dirt-road-16.png",
+      "size": [
+        164,
+        103
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          18,
+          9,
+          182,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "83b32b7ca66edf40627c023260d56c13cb957d32f9f943b26bfb92377b2719b9",
+      "art_source": "existing"
+    },
+    "dirt-road-17": {
+      "source": "dirt-road-17",
+      "file": "parts\\dirt-road-17.png",
+      "size": [
+        167,
+        104
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          16,
+          8,
+          183,
+          112
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "98eb2590cb7f0f46266084fed0fe1ddafd6b8a3d8d9961a1171a96cc2590ecf4",
+      "art_source": "existing"
+    },
+    "original-road-rounded-corner": {
+      "source": "original-road-rounded-corner",
+      "file": "parts\\original-road-rounded-corner.png",
+      "size": [
+        120,
+        76
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          16,
+          34,
+          136,
+          110
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "d08d2524091a0d5c901a85b685e7cdda30b50635ae7be00bf4b641bcf6211e32",
+      "art_source": "existing"
+    },
+    "native-wall-a": {
+      "source": "native-wall-a",
+      "file": "parts\\native-wall-a.png",
+      "size": [
+        1018,
+        732
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          6,
+          0,
+          1024,
+          732
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "646222db2723b4cac5e33765320f607c429d8a11af20d1fadbf72724ef8ea77c",
+      "art_source": "existing"
+    },
+    "native-blue-tower-source": {
+      "source": "native-blue-tower-source",
+      "file": "parts\\native-blue-tower-source.png",
+      "size": [
+        475,
+        493
+      ],
+      "recipe": {
+        "operation": "alpha-tight-crop",
+        "source_box": [
+          0,
+          16,
+          475,
+          509
+        ],
+        "clear_alpha_lte": 3
+      },
+      "sha256": "f9e7074cfef86e851ba9dc193198fb6187ba5bdbf7b25721fbbdfacd7b9edc1a",
+      "art_source": "existing"
+    },
+    "blue-watchtower": {
+      "source": "native-blue-tower-source",
+      "file": "parts\\blue-watchtower.png",
+      "size": [
+        146,
+        317
+      ],
+      "recipe": {
+        "operation": "polygon-crop-native-blue-watchtower",
+        "polygon": [
+          [
+            278,
+            188
+          ],
+          [
+            304,
+            153
+          ],
+          [
+            319,
+            138
+          ],
+          [
+            334,
+            164
+          ],
+          [
+            362,
+            219
+          ],
+          [
+            364,
+            233
+          ],
+          [
+            388,
+            241
+          ],
+          [
+            391,
+            278
+          ],
+          [
+            369,
+            296
+          ],
+          [
+            369,
+            438
+          ],
+          [
+            343,
+            463
+          ],
+          [
+            262,
+            424
+          ],
+          [
+            259,
+            292
+          ],
+          [
+            246,
+            276
+          ],
+          [
+            247,
+            240
+          ],
+          [
+            274,
+            232
+          ]
+        ],
+        "alpha_crop": [
+          246,
+          147,
+          392,
+          464
+        ]
+      },
+      "sha256": "c7aeef53021a387d3fad6413e1f71e60cdbbc48bb2cfd630c88f9006aec2fb58",
+      "art_source": "existing"
+    },
+    "altar-base": {
+      "source": "portal-crystal",
+      "file": "parts\\altar-base.png",
+      "size": [
+        423,
+        190
+      ],
+      "recipe": {
+        "operation": "original-stone-pedestal-crop",
+        "source_box": [
+          0,
+          322,
+          424,
+          512
+        ],
+        "alpha_crop": [
+          1,
+          0,
+          424,
+          190
+        ]
+      },
+      "sha256": "728af966432ce34cbf19ee6f8ab29d911578da6ac185752433e113e994799b89",
+      "art_source": "existing"
+    },
+    "blood-crystals": {
+      "source": "red-crystal-mine",
+      "file": "parts\\blood-crystals.png",
+      "size": [
+        154,
+        131
+      ],
+      "recipe": {
+        "operation": "polygon-crop-original-crystals",
+        "polygon": [
+          [
+            102,
+            3
+          ],
+          [
+            123,
+            14
+          ],
+          [
+            141,
+            0
+          ],
+          [
+            164,
+            15
+          ],
+          [
+            180,
+            10
+          ],
+          [
+            195,
+            29
+          ],
+          [
+            217,
+            48
+          ],
+          [
+            218,
+            104
+          ],
+          [
+            199,
+            126
+          ],
+          [
+            103,
+            131
+          ],
+          [
+            69,
+            113
+          ],
+          [
+            65,
+            77
+          ],
+          [
+            77,
+            41
+          ]
+        ],
+        "alpha_crop": [
+          65,
+          1,
+          219,
+          132
+        ]
+      },
+      "sha256": "ecdaf569a528c06f12b8397ef76d1cc31d5d18054e625e3c28d4fad0eb74d0b7",
+      "art_source": "existing"
+    },
+    "native-convex-road-corner-cap": {
+      "source": "original-road-rounded-corner",
+      "file": "parts\\native-convex-road-corner-cap.png",
+      "size": [
+        200,
+        120
+      ],
+      "sha256": "d31582d7b7d20fff3136b874e7740b995fa6d04477bf4dca5137d0f9933d316e",
+      "art_source": "existing",
+      "recipe": {
+        "operation": "native-alpha-convex-tip-complement",
+        "ideal_tip": [
+          147.83778281683044,
+          67.83315696649028
+        ],
+        "upper_edge_fit": [
+          1.7714285714285734,
+          27.67619047619037
+        ],
+        "lower_edge_fit": [
+          -1.6035714285714284,
+          256.6130952380952
+        ],
+        "polygon": [
+          [
+            110,
+            46.4731182795699
+          ],
+          [
+            147.83778281683044,
+            67.83315696649028
+          ],
+          [
+            110,
+            91.42910170749812
+          ]
+        ]
+      }
+    }
+  }
+}

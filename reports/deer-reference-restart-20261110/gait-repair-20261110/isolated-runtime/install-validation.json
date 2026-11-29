@@ -1,0 +1,128 @@
+{
+  "status": "Installed in isolated QA only, not rebuilt or live",
+  "isolatedProject": "E:\\game\\Project-DeerQA-20261110",
+  "changed": [
+    "assets\\resources\\spine\\deer-frames\\DeerFrames.png",
+    "build\\web-desktop\\assets\\resources\\native\\ad\\adb3c2ab-87dd-5273-bb16-e2b582b521ed.png"
+  ],
+  "added": [],
+  "removed": [],
+  "beforeHash": "022cc5366cb3d6db986c213462e6e9dfc57ce779bbb5fbe3407d9ea8dac1761f",
+  "afterHash": "5102e22f40a7482703d3484748a21c7b57c6cc627642d1da7993636f60f14013",
+  "compiledMatchesSource": true,
+  "nonMoveAtlasPixelsIdentical": true,
+  "atlasFileAndSkeletonBytesUnchanged": true,
+  "liveDeerUnchanged": true,
+  "timing": [
+    {
+      "time": 0.0,
+      "name": "move_00"
+    },
+    {
+      "time": 0.1,
+      "name": "move_01"
+    },
+    {
+      "time": 0.2,
+      "name": "move_02"
+    },
+    {
+      "time": 0.3,
+      "name": "move_03"
+    },
+    {
+      "time": 0.4,
+      "name": "move_04"
+    },
+    {
+      "time": 0.5,
+      "name": "move_05"
+    },
+    {
+      "time": 0.6,
+      "name": "move_00"
+    }
+  ],
+  "entries": [
+    {
+      "name": "move_00",
+      "xy": [
+        2578,
+        2
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_00.png",
+      "sha256": "5863009b621a6a3b49d2621072d6a7949c119b74a4be623629bc1a62ad2ec675"
+    },
+    {
+      "name": "move_01",
+      "xy": [
+        3222,
+        2
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_01.png",
+      "sha256": "894a65a59082ade6a0fcc13cf5bdc2b452e7b6de398ee1f3a7cb154c7d0124d1"
+    },
+    {
+      "name": "move_02",
+      "xy": [
+        2,
+        390
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_02.png",
+      "sha256": "33de770d4f93e21ac62cb2bab739aaa27fa98a730f3099afd7c8c3b42483b966"
+    },
+    {
+      "name": "move_03",
+      "xy": [
+        646,
+        390
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_03.png",
+      "sha256": "6714a081dc50a9985958ad613f15abb4113b26859f2bf227ef100f4ab62d889a"
+    },
+    {
+      "name": "move_04",
+      "xy": [
+        1290,
+        390
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_04.png",
+      "sha256": "708ab46d23af1d6d9430a67ff543c6118478769274184d8188ccaa5567d2f89b"
+    },
+    {
+      "name": "move_05",
+      "xy": [
+        1934,
+        390
+      ],
+      "size": [
+        640,
+        384
+      ],
+      "source": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\candidate-v4\\frames\\move_05.png",
+      "sha256": "edb2e24b3125e0125790dd8ebe214640f248568de117f1b1a1fa0f9b9b1a8f55"
+    }
+  ],
+  "guard": "Acceptance guard intentionally unchanged: this remains an unapproved candidate and must not pass a later full build until reviewed and registered.",
+  "backup": "E:\\game\\Project\\reports\\deer-reference-restart-20261110\\gait-repair-20261110\\isolated-runtime\\before"
+}

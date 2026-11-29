@@ -1,0 +1,15 @@
+{
+  "revision": "equipment-popup-taller-20261113",
+  "runtime": "assets/scripts/ReferencePopup.ts",
+  "master": "art-source/ui/equipment-popup-taller-20261113/runtime/assets/scripts/ReferencePopup.ts",
+  "sha256": "b5c627e62c48c56403e19bb39fbd8c85eebec7f16abc41d0011610dadfbdcb4a",
+  "previousPreview": {
+    "revision": "equipment-fluid-width-20261113",
+    "source": "art-source/ui/equipment-fluid-width-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-compact-double-grid-20261113/registration.json",
+    "equipmentIconLayoutSource": "art-source/ui/inventory-worn-padding-20pct-20261113/registration.json"
+  },
+  "heightMultiplier": 1.5,
+  "browserResults": "reports/equipment-popup-taller-20261113/browser-validation.json",
+  "policy": "Equipment popup 50% taller, top/bottom art preserved by vertical nine-slicing; extra height goes to scrolling list. All other pages retain their original shell height. Equipment frame size, five columns, spacing and artwork unchanged."
+}

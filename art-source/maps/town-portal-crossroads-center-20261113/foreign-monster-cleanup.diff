@@ -1,0 +1,65 @@
+--- validated town build
++++ current concurrent monster cleanup
+@@ -240,7 +240,7 @@
+             this.monsterCatalogOptions=monsterCatalog.json.monsters||[];
+             this.monsters=(monsterCatalog.json.monsters||[]).filter(m=>m.id==='mixed'||APPROVED_DISPLAY_MONSTERS.includes(m.id)||(m.id==='zumaStatue'&&new URLSearchParams(window.location.search).get('monster')==='zumaStatue')||(m.id==='orc'&&new URLSearchParams(window.location.search).get('monster')==='orc')||(m.id==='evilCentipede'&&new URLSearchParams(window.location.search).get('monster')==='evilCentipede')||(m.id==='demonDragonBladesman'&&new URLSearchParams(window.location.search).get('monster')==='demonDragonBladesman')||(m.id==='womaWarlord'&&new URLSearchParams(window.location.search).get('monster')==='womaWarlord')||(m.id==='whiteBoar'&&new URLSearchParams(window.location.search).get('monster')==='whiteBoar')||(m.id==='womaGuard'&&new URLSearchParams(window.location.search).get('monster')==='womaGuard'));
+ 
+-            (this as any).monsterPreviewOptions=(monsterCatalog.json.monsters||[]).filter(m=>m.skeleton&&(this.monsters.some(existing=>existing.id===m.id)||['whiteBoar','womaGuard','womaWarlord','demonDragonBladesman','bloodZombie','sheep','steelFangSpider','steelFangSpiderNew'].includes(m.id))&&!['scarecrow','centipede','zumaLeader'].includes(m.id));
++            (this as any).monsterPreviewOptions=(monsterCatalog.json.monsters||[]).filter(m=>m.skeleton&&(this.monsters.some(existing=>existing.id===m.id)||['whiteBoar','womaGuard','womaWarlord','demonDragonBladesman','bloodZombie','sheep','steelFangSpiderNew'].includes(m.id))&&!['scarecrow','centipede','zumaLeader'].includes(m.id));
+             this.monsterPixels=monsterPixels.json.monsters;
+ 
+ 
+@@ -499,7 +499,7 @@
+ 
+         const root=this.makeNode(u.kind+'-'+u.id,this.objects,u.x*P,u.y*P);
+ 
+-        const generated=u.kind==='womaWarlord'||u.kind==='womaGuard'||u.kind==='huangquanLeader'||u.kind==='scorpion'||u.kind==='fireDragonGod'||u.kind==='demonDragonBladesman'||u.kind==='womaLeader'||u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='centipede'||u.kind==='sheep'||u.kind==='giantWorm'||u.kind==='flowerKissSpider'||u.kind==='evilCentipede'||(u.kind==='steelFangSpider'||u.kind==='steelFangSpiderNew')||u.kind==='niumoKing'||u.kind==='redSnake'||u.kind==='chicken'||u.kind==='deer'||u.kind==='zumaStatue'||u.kind==='orc'||u.kind==='womaWarrior'||u.kind==='scarecrow'||u.kind==='hongmoPigGuard'||u.kind==='hongmoLeader'||u.kind==='bloodZombie'||u.kind==='demonDragonBruiser'||u.kind==='wolf'||u.kind==='redBoar'||u.kind==='zumaGuardian'||u.kind==='whiteBoar'||u.kind==='blackBoar'||u.kind==='scorpionSnake'||u.kind==='hookCat';
++        const generated=u.kind==='womaWarlord'||u.kind==='womaGuard'||u.kind==='huangquanLeader'||u.kind==='scorpion'||u.kind==='fireDragonGod'||u.kind==='demonDragonBladesman'||u.kind==='womaLeader'||u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='centipede'||u.kind==='sheep'||u.kind==='giantWorm'||u.kind==='flowerKissSpider'||u.kind==='evilCentipede'||u.kind==='steelFangSpiderNew'||u.kind==='niumoKing'||u.kind==='redSnake'||u.kind==='chicken'||u.kind==='deer'||u.kind==='zumaStatue'||u.kind==='orc'||u.kind==='womaWarrior'||u.kind==='scarecrow'||u.kind==='hongmoPigGuard'||u.kind==='hongmoLeader'||u.kind==='bloodZombie'||u.kind==='demonDragonBruiser'||u.kind==='wolf'||u.kind==='redBoar'||u.kind==='zumaGuardian'||u.kind==='whiteBoar'||u.kind==='blackBoar'||u.kind==='scorpionSnake'||u.kind==='hookCat';
+ 
+         const pixels=this.monsterPixels[u.kind],displayScale=this.actorDisplayScale(),ratio=sceneEffectDensity(displayScale),shadowWidth=pixels?pixels.shadowWidth*displayScale:55*ratio;
+ 
+@@ -533,7 +533,7 @@
+ 
+         bar.type=Sprite.Type.SLICED;bar.node.getComponent(UITransform).anchorX=0;
+ 
+-        const label=this.text('Name',root,u.kind==='womaWarlord'?'沃玛战将':u.kind==='womaGuard'?'沃玛卫士':u.kind==='huangquanLeader'?'黄泉教主':u.kind==='fireDragonGod'?'火龙神':u.kind==='demonDragonBladesman'?'魔龙刀兵':u.kind==='womaLeader'?'沃玛教主':u.kind==='magicDragonLord'?'魔龙教主':u.kind==='zumaLeader'?'祖玛教主':u.kind==='blackMaggot'?'黑色恶蛆':u.kind==='centipede'?'蜈蚣':u.kind==='sheep'?'羊':u.kind==='giantWorm'?'巨型蠕虫':u.kind==='flowerKissSpider'?'花吻蜘蛛':u.kind==='evilCentipede'?'邪恶钳虫':u.kind==='steelFangSpiderNew'?'新钢牙蜘蛛':u.kind==='steelFangSpider'?'钢牙蜘蛛':u.kind==='niumoKing'?'牛魔王':u.kind==='redSnake'?'红蛇':u.kind==='chicken'?'鸡':u.kind==='deer'?'鹿':u.kind==='hero'?'战士':u.kind==='zumaStatue'?'祖玛雕像':u.kind==='orc'?'半兽人':u.kind==='womaWarrior'?'沃玛战士':u.kind==='scarecrow'?'稻草人':u.kind==='hongmoPigGuard'?'虹魔猪卫':u.kind==='hongmoLeader'?'虹魔教主':u.kind==='bloodZombie'?'血僵尸':u.kind==='demonDragonBruiser'?'魔龙力士':u.kind==='hookCat'?'多钩猫':u.kind==='scorpion'?'蝎子':u.kind==='scorpionSnake'?'蝎蛇':u.kind==='redBoar'?'红野猪':u.kind==='zumaGuardian'?'祖玛卫士':u.kind==='whiteBoar'?'白野猪':u.kind==='blackBoar'?'黑野猪':'狼',0,barY+18,13,u.kind==='hero'?new Color(240,233,180):new Color(247,213,166),100);
++        const label=this.text('Name',root,u.kind==='womaWarlord'?'沃玛战将':u.kind==='womaGuard'?'沃玛卫士':u.kind==='huangquanLeader'?'黄泉教主':u.kind==='fireDragonGod'?'火龙神':u.kind==='demonDragonBladesman'?'魔龙刀兵':u.kind==='womaLeader'?'沃玛教主':u.kind==='magicDragonLord'?'魔龙教主':u.kind==='zumaLeader'?'祖玛教主':u.kind==='blackMaggot'?'黑色恶蛆':u.kind==='centipede'?'蜈蚣':u.kind==='sheep'?'羊':u.kind==='giantWorm'?'巨型蠕虫':u.kind==='flowerKissSpider'?'花吻蜘蛛':u.kind==='evilCentipede'?'邪恶钳虫':u.kind==='steelFangSpiderNew'?'新钢牙蜘蛛':u.kind==='niumoKing'?'牛魔王':u.kind==='redSnake'?'红蛇':u.kind==='chicken'?'鸡':u.kind==='deer'?'鹿':u.kind==='hero'?'战士':u.kind==='zumaStatue'?'祖玛雕像':u.kind==='orc'?'半兽人':u.kind==='womaWarrior'?'沃玛战士':u.kind==='scarecrow'?'稻草人':u.kind==='hongmoPigGuard'?'虹魔猪卫':u.kind==='hongmoLeader'?'虹魔教主':u.kind==='bloodZombie'?'血僵尸':u.kind==='demonDragonBruiser'?'魔龙力士':u.kind==='hookCat'?'多钩猫':u.kind==='scorpion'?'蝎子':u.kind==='scorpionSnake'?'蝎蛇':u.kind==='redBoar'?'红野猪':u.kind==='zumaGuardian'?'祖玛卫士':u.kind==='whiteBoar'?'白野猪':u.kind==='blackBoar'?'黑野猪':'狼',0,barY+18,13,u.kind==='hero'?new Color(240,233,180):new Color(247,213,166),100);
+ 
+         label.node.active=u.kind!=='hero';
+ 
+@@ -782,7 +782,7 @@
+ 
+     private face(u:Unit,v:ActorView){
+ 
+-        const forward=(u.kind==='deer'||u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||(u.kind==='steelFangSpider'||u.kind==='steelFangSpiderNew')||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;
++        const forward=(u.kind==='deer'||u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='steelFangSpiderNew'||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;
+ 
+         const displayScale=this.actorDisplayScale();
+ 
+@@ -867,7 +867,7 @@
+ 
+         }
+ 
+-        if(u.kind==='demonDragonBladesman'&&name==='attack'){entry.timeScale=1;v.skeleton.addAnimation(0,'idle',true,entry.animation.duration); }if((u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='redSnake'||(u.kind==='steelFangSpider'||u.kind==='steelFangSpiderNew')||u.kind==='flowerKissSpider'||u.kind==='giantWorm'||u.kind==='sheep')&&name==='attack'){v.skeleton.addAnimation(0,'idle',true,0);}
++        if(u.kind==='demonDragonBladesman'&&name==='attack'){entry.timeScale=1;v.skeleton.addAnimation(0,'idle',true,entry.animation.duration); }if((u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='redSnake'||u.kind==='steelFangSpiderNew'||u.kind==='flowerKissSpider'||u.kind==='giantWorm'||u.kind==='sheep')&&name==='attack'){v.skeleton.addAnimation(0,'idle',true,0);}
+ 
+         // Authored fire impact .8s / 2 = existing 400ms damage event.
+         if(u.kind==='fireDragonGod'&&name==='attack'){entry.timeScale=2;v.skeleton.addAnimation(0,'idle',true,0);}
+@@ -947,7 +947,7 @@
+ 
+     private floatingDamage(u:Unit,amount:number,crit:boolean){
+ 
+-        const label=this.text('Damage',this.overlay,String(amount),u.x*P+(Math.random()-.5)*20,u.y*P+(u.kind==='fireDragonGod'?1119:u.kind==='demonDragonBladesman'?500:u.kind==='womaLeader'?518:u.kind==='magicDragonLord'?754:u.kind==='zumaLeader'?500:u.kind==='blackMaggot'?100:u.kind==='centipede'?250:u.kind==='scorpionSnake'?200:u.kind==='sheep'?100:u.kind==='giantWorm'?145:u.kind==='flowerKissSpider'?245:u.kind==='evilCentipede'?460:(u.kind==='steelFangSpider'||u.kind==='steelFangSpiderNew')?190:u.kind==='deer'?140:u.kind==='zumaStatue'?325:u.kind==='womaWarlord'?472:u.kind==='womaGuard'?520:u.kind==='womaWarrior'?310:u.kind==='hongmoPigGuard'?160:u.kind==='hongmoLeader'?345:u.kind==='bloodZombie'?170:u.kind==='redBoar'?98:u.kind==='zumaGuardian'?115:u.kind==='whiteBoar'?113:u.kind==='blackBoar'?113:70)*sceneEffectDensity(),crit?34:27,
++        const label=this.text('Damage',this.overlay,String(amount),u.x*P+(Math.random()-.5)*20,u.y*P+(u.kind==='fireDragonGod'?1119:u.kind==='demonDragonBladesman'?500:u.kind==='womaLeader'?518:u.kind==='magicDragonLord'?754:u.kind==='zumaLeader'?500:u.kind==='blackMaggot'?100:u.kind==='centipede'?250:u.kind==='scorpionSnake'?200:u.kind==='sheep'?100:u.kind==='giantWorm'?145:u.kind==='flowerKissSpider'?245:u.kind==='evilCentipede'?460:u.kind==='steelFangSpiderNew'?190:u.kind==='deer'?140:u.kind==='zumaStatue'?325:u.kind==='womaWarlord'?472:u.kind==='womaGuard'?520:u.kind==='womaWarrior'?310:u.kind==='hongmoPigGuard'?160:u.kind==='hongmoLeader'?345:u.kind==='bloodZombie'?170:u.kind==='redBoar'?98:u.kind==='zumaGuardian'?115:u.kind==='whiteBoar'?113:u.kind==='blackBoar'?113:70)*sceneEffectDensity(),crit?34:27,
+ 
+             u.kind==='hero'?new Color(255,121,86):new Color(255,241,187),120);
+ 
+@@ -959,7 +959,7 @@
+ 
+         const frame=this.sprites.hit.clone();frame.rect=new Rect(0,0,128,128);frame.originalSize=new Size(128,128);
+ 
+-        const n=this.makeNode('Impact',this.overlay,u.x*P,u.y*P+(u.kind==='fireDragonGod'?500:u.kind==='demonDragonBladesman'?240:u.kind==='womaLeader'?245:u.kind==='magicDragonLord'?350:u.kind==='zumaLeader'?240:u.kind==='blackMaggot'?45:u.kind==='centipede'?120:u.kind==='scorpionSnake'?95:u.kind==='giantWorm'?65:u.kind==='flowerKissSpider'?110:u.kind==='evilCentipede'?210:(u.kind==='steelFangSpider'||u.kind==='steelFangSpiderNew')?90:u.kind==='deer'?65:u.kind==='zumaStatue'?155:u.kind==='womaWarlord'?230:u.kind==='womaGuard'?250:u.kind==='womaWarrior'?150:u.kind==='hongmoPigGuard'?75:u.kind==='hongmoLeader'?170:u.kind==='bloodZombie'?85:u.kind==='redBoar'?42:u.kind==='zumaGuardian'?50:u.kind==='whiteBoar'?50:u.kind==='blackBoar'?50:26)*sceneEffectDensity(),70,70);const s=n.addComponent(Sprite);s.spriteFrame=frame;s.sizeMode=Sprite.SizeMode.CUSTOM;n.getComponent(UITransform).setContentSize(70,70);
++        const n=this.makeNode('Impact',this.overlay,u.x*P,u.y*P+(u.kind==='fireDragonGod'?500:u.kind==='demonDragonBladesman'?240:u.kind==='womaLeader'?245:u.kind==='magicDragonLord'?350:u.kind==='zumaLeader'?240:u.kind==='blackMaggot'?45:u.kind==='centipede'?120:u.kind==='scorpionSnake'?95:u.kind==='giantWorm'?65:u.kind==='flowerKissSpider'?110:u.kind==='evilCentipede'?210:u.kind==='steelFangSpiderNew'?90:u.kind==='deer'?65:u.kind==='zumaStatue'?155:u.kind==='womaWarlord'?230:u.kind==='womaGuard'?250:u.kind==='womaWarrior'?150:u.kind==='hongmoPigGuard'?75:u.kind==='hongmoLeader'?170:u.kind==='bloodZombie'?85:u.kind==='redBoar'?42:u.kind==='zumaGuardian'?50:u.kind==='whiteBoar'?50:u.kind==='blackBoar'?50:26)*sceneEffectDensity(),70,70);const s=n.addComponent(Sprite);s.spriteFrame=frame;s.sizeMode=Sprite.SizeMode.CUSTOM;n.getComponent(UITransform).setContentSize(70,70);
+ 
+         const factor=sceneEffectDensity();n.setScale(factor,factor,1);
+ 

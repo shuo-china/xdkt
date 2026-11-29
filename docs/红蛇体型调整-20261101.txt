@@ -1,0 +1,19 @@
+Project 红蛇体型调整 red-snake-slender-20261101
+
+用户要求：蛇头和身体太大，收细，与鹿和鸡更协调。
+已调整 Project 的红蛇原生蒙皮形状：头部以颈部连接点为中心等比缩至 70%，躯干局部横截面取 72%。
+用户指出后颈连接凸出后，颈端改为与头部共用 70% 等比变换，按身体纹理纵坐标 0.22..0.46 平滑过渡到躯干收细；对每个顶点的所有骨骼影响统一处理，避免仅缩 she11 导致 she10 负责的后颈仍然凸出。修正前工具和两份骨骼保存在 before-neck-fix/。
+这两个数值是模型编辑参数，不是运行时显示倍率，也不表示整张图宽高各缩小相同百分比。
+沿用现有 PNG 配色与纹理，不重画；没有逐帧运行时比例补偿。
+稳定 ID、骨骼层级、蒙皮权重、三角形/UV、全部六段动画字节、怪物属性与战斗代码保持。
+本轮原运行文件仅 RedSnake.skel / RedSnakePixels.skel 两份变化；鹿、鸡及 Demo 保持。
+
+原受击页现在采用三只共同的像素比例与纵向取景，不再分别铺满每张卡片。
+http://127.0.0.1:9400/monster-hurt-preview.html
+红蛇“修改前·原比例”使用体型调整前的真实 hurt 骨骼采样，方便比较。
+
+权威编辑：tools/red-snake-slender.cjs 的 transform。
+公共受击导出 monster-hurt-build.cjs 已调用本编辑，重复导出保持新版形体。
+验证：red-snake-slender-check.cjs 对两个文件、六段动画、六动作五阶段进行检查；test:hurt 覆盖三怪物受击实际调度。
+Creator 3.8.8 构建、typecheck、npm test、verify:resources 通过。
+保存：art-source/monsters/red-snake-slender-20261101/（本轮前快照与哈希）；reports/red-snake-slender-20261101/（姿态图与验证）。

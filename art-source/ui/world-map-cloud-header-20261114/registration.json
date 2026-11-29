@@ -1,0 +1,40 @@
+{
+  "revision": "world-map-cloud-header-20261114",
+  "previousSource": {
+    "revision": "world-map-cloud-idle-20261113",
+    "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+    "tool": "tools/world-map-cloud-idle.py",
+    "previousSource": {
+      "revision": "world-map-ordered-fit-20261113",
+      "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+      "tool": "tools/world-map-ordered.py",
+      "previousSource": {
+        "revision": "world-map-portrait-continent-20261113",
+        "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+        "selectedConcept": 1,
+        "previousCatalogRevision": "world-map-single-line-clean-20261105",
+        "tool": "tools/world-map-portrait.py"
+      }
+    }
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "69fad53fa5f83fda94aadf6032187575d7e74f645feedef11a53b9e819682e3b",
+    "assets/resources/data/mengzhong-world-map.json": "d75a5660f3b07967ad8cd893b8c3d31ced4c7f8d41056262513e8b6d83da936a",
+    "assets/resources/art/world-map-cloud-header-20261114.meta": "1334cf5ac96713bc1e2397df7cbad0f8ea597cd3ef124f60c6933a1606adc572",
+    "assets/resources/art/world-map-cloud-header-20261114/ornaments.png": "c1496d3664992d948e46a7bc6f385190c3a7179c37d661ddd93906a30e96cbc3",
+    "assets/resources/art/world-map-cloud-header-20261114/ornaments.png.meta": "f49de64a9ef2f9ecc2fc4c197b72f67691899d4edc32dd24ee9839dbc9c73ce7"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [
+    "assets/resources/art/world-map-cloud-header-20261114.meta",
+    "assets/resources/art/world-map-cloud-header-20261114/ornaments.png",
+    "assets/resources/art/world-map-cloud-header-20261114/ornaments.png.meta"
+  ],
+  "generationCalls": 1,
+  "generationRoute": "built-in image_gen",
+  "pixelProcessing": "none; original RGBA PNG; native Cocos sprites only",
+  "scope": "Replace brown header with original cloud-title ornament and round back button, remove hint image and all hint space. Preserve existing empty-selection, lower clouds, region geometry/order, disabled travel and gameplay."
+}

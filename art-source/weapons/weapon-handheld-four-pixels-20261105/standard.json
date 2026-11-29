@@ -1,0 +1,29 @@
+{
+  "version": "weapon-handheld-four-pixels-20261105",
+  "pixelsPerReferencePixel": 4,
+  "lengthFormula": "round(nativeAxisLength * pixelsPerReferencePixel)",
+  "bodyWidthFormula": "round(nativeBodyWidth * bodyWidthMultiplier * pixelsPerReferencePixel)",
+  "referenceCanvas": [
+    294,
+    157.5
+  ],
+  "referenceGrip": [
+    57.75,
+    94.5
+  ],
+  "rotationCCW": -78,
+  "display": {
+    "method": "Preserve the existing weighted Spine mesh and normalized UV coordinates.",
+    "formula": "uv = referencePoint / referenceCanvas; worldPoint = existingMesh(uv, pose)",
+    "runtimeCompensationMultiplier": null,
+    "meshAttachment": "archer24"
+  },
+  "wood": {
+    "nativeAxisLength": 63,
+    "nativeBodyWidth": 3,
+    "bodyWidthMultiplier": 2
+  },
+  "preprocessing": "Mirror the original reference once; rotate the rigid axis upright, head up. Keep a common native pixel scale; exclude padding and hand pixels from weapon measurements.",
+  "legacyArtworkPolicy": "Preserve approved length/width, shortened handles, removed cords and accepted raster deviations. Import existing artwork into calibrated reference coordinates once; do not restore nominal historical silhouettes.",
+  "scope": "Project hand-held weapons only. Backpack/drop images remain at their current independent 8x reference scale. Demo unchanged."
+}

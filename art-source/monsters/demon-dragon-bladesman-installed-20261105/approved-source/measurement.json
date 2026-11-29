@@ -1,0 +1,41 @@
+{
+  "reference": {
+    "trainer": "appr-72 / mon8",
+    "target": "appr-213 / mon22",
+    "trainerBodyHeightPx": 71,
+    "targetBodyWidthPx": 106,
+    "targetBodyHeightPx": 97,
+    "baselineTrainerHeightPx": 320
+  },
+  "ratios": {
+    "h": 1.3661971830985915,
+    "w": 1.4929577464788732
+  },
+  "targetBodyPx": {
+    "width": 478,
+    "height": 437
+  },
+  "finalRigIdleBodyPx": {
+    "width": 475,
+    "height": 437
+  },
+  "relativeError": {
+    "width": -0.006276150627615107,
+    "height": 0.0
+  },
+  "bodyBoundingBox": [
+    279,
+    192,
+    754,
+    629
+  ],
+  "method": "Render final idle t=0 at 1 world unit per output pixel; disable weapon slot archer24; threshold alpha >32; include shoulder horns, armour, mane and claws. No shadow in final PNG. Do not use full canvas dimensions as body measurements.",
+  "nativeRootUniformScale": 2.4010174636,
+  "fullBodyPngWithBladePx": [
+    649,
+    473
+  ],
+  "originalMaster": "master.png preserved unchanged at imagegen resolution; final full-body.png rendered from bound parts.",
+  "allowedRelativeError": 0.03,
+  "passed": true
+}

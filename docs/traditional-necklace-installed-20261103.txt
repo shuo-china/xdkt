@@ -1,0 +1,29 @@
+传统项链接入 Project — traditional-necklace-installed-20261103
+
+采用本聊天确认 PNG：outputs/traditional-necklace-8x-20261103/传统项链.png。
+运行 ID：necklace-traditional-necklace-8x-20261103。
+原图：传奇图鉴/02_装备/名称参考图/传统项链_items_237.png。
+原图非透明主体28×22，固定8倍，成品224×176，四周紧裁透明。
+接入期间不重新生图，不重新编码 PNG。
+确认/源/运行 PNG SHA256：24b706ec27760d67a2cf4a70ac7a830a46a3ccc11aae1a18d050770e496ff67a。
+
+沿用现有项链分类、槽位、详情、穿戴卸下、刷新恢复、调试同步和五类掉落。
+公共400基准、0°、y=-2、非武器掉落密度0.38、总2.2秒时序保持。
+品质未指定，沿用普通框，无品质光柱。
+攻击0–0来自已归档OpenMir2传统项链JSON，looks=237，min_attack=0/max_attack=0。
+classic-accessories表攻击列为空、准确+1；OpenMir2另有防御0–1。
+上述额外属性及来源差异仅留档，不增加现有攻击系统以外机制。
+rank仅为分类显示顺序，不是等级或品质。
+
+源、原始生成图、完整Prompt、尺寸导出脚本、原items与风格参考、数值快照：
+Project/art-source/accessories/traditional-necklace-installed-20261103/。
+权威登记：Project/art-source/accessories/necklaces-active.json的sources，保留所有已登记项链。
+工具：python -X utf8 tools/traditional-necklace.py prepare/install/verify/compiled/scope。
+prepare只在首次接入前执行；install幂等且不覆盖后续不同修订。
+本任务仅追加目录记录和PNG/meta，不修改运行TS，不向Demo写入。
+
+验证结果：见Project/reports/traditional-necklace-installed-20261103/summary.json、scope.json、browser-validation.json。
+入口：http://127.0.0.1:9400/?rev=traditional-necklace-installed-20261103
+底栏装备 → 项链 → 传统项链。
+
+验证完成：Creator36及finish-build、typecheck、完整npm、840资源、11项链编译PNG字节一致通过。Chrome/Edge各1280×900、390×844、320×568六组原生点击/浏览器模拟触屏、详情、穿戴卸下、刷新恢复、调试、掉落通过；全部63件共378生命周期检查、12次真实击杀重生、页面错误0。主9400另过Chrome390全流程及HTTP PNG校验。未测物理手机。Demo四目录26341文件哈希保持。固定编译副本1161文件用于隔离同期重建。

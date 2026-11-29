@@ -1,0 +1,38 @@
+会员升级第一版复刻 — membership-first-faithful-20261115
+
+采用本聊天实际显示的第1张设计图。按用户两项修改，删除“永久生效 · 升级成功率 100%”
+整行及该行饰线，并删除“消耗 / 持有”小字。消耗资源标题、币种图标和真实数量保留。
+一次内置image_gen局部编辑，无备用API/CLI；原选图、删改后原PNG及完整提示词/收据保留。
+
+运行直接使用删改后原PNG，原字节不改，SpriteFrame按原852×1846参考坐标选取会员弹窗
+[18,234,817,1231]及独立关闭按钮。皇冠、飘带、纸框、标题、属性名称、图标、蓝按钮
+沿用该图原像素，无代码绘画替代。主体/关闭之外的旧城镇画面没有作为运行底图接入。
+只在此会员实例隐藏公共模板自身表面和标题，继续使用公共关闭节点/返回生命周期，
+公共ModalTemplate.ts、纸面PNG与其他弹窗保持；导航入口下方原商店面板不再露出。
+
+所有等级、四项加成、费用及持有量读现有EconomyStore。值恰好等于设计稿时使用原稿字形，
+变化时由原纸面小裁片和原生动态文字替换对应字段；样例不写入存档或配置。
+实际升级、扣费、失败回滚、满级与原保存键保持。新增消耗提示行未恢复。
+原生字体栅格及GPU缩小有轻微差异，不宣称绝对像素相同；符合用户允许少许误差的约束。
+
+自身3既有TS：MembershipUpgradePanel.ts、PopupSkin.ts、PopupManager.ts；
+1原字节PNG及其meta/目录meta共3运行新增，0运行删除、0旧PNG改、0自身运行JSON改。
+同步世界地图、血石、拾取提示等变化完整保留，scope单列，不认证其完整制作流程。
+
+验证：typecheck、完整npm、Creator36+finish；78完整TS/31完整JSON与构建核对通过。
+12974文件固定构建冻结，主9400三完整TS及PNG HTTP身份通过。独立Chrome四尺寸
+390×844、320×568、320×844、1280×900：两处文字不存在、正常0级参考字形一致、
+原比例、按钮与关闭>=44CSS触区、NPC和商店两入口、商店底层隐藏、逐层返回、真实升级、
+资源不足/满级原子不扣费、跨尺寸/刷新全存储保持通过，error/warn均0；10级完整升级
+逐级对照真实配表与扣费通过。IAB隔离9606以实际390×844手动打开商店→会员升级实拍，
+临时视口已还原，预览保留。未访问正式浏览器或真实存档，未测实体手机及原生触摸。
+
+before及原选图/生成图不覆盖。早期加载/并发/Map降级/导航底层/窄屏半像素提示均保留
+qa-history-notices.json。正常GPU/原图滤波及动态文字微差见design-qa.md。
+权威art-source/ui/membership-upgrade-active.json指同名registration；旧两套核验跟随当前，
+旧prepare/register等写入拒绝回退。
+
+复核：python -X utf8 tools/membership-first-faithful.py verify / compiled / frozen / http_own
+浏览器：MEMBERSHIP_QA_URL=http://127.0.0.1:9606 node tools/membership-first-faithful-test.cjs
+实拍：reports/membership-first-faithful-20261115/iab-final-390.png
+对照：comparison-390.png，原图和完整提示词位于同名art-source/ui目录。

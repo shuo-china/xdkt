@@ -1,0 +1,50 @@
+{
+  "revision": "zuma-square-lava-rhythm-concept-20261115",
+  "status": "design only; awaiting visual feedback",
+  "userDirection": "Keep the original square outline, change only internal arrangement; use imagegen and show design first. Previous dense forest and irregular room-outline drafts rejected.",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "imageGenerationCalls": 1,
+  "successful": 1,
+  "failed": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "original": "D:\\Codex\\Home\\generated_images\\01a1d51f-fbf4-7ca0-9ef0-eb555b8fc1cb\\exec-9446e9af-764e-43f5-a6f7-261758296258.png",
+  "image": "square-design.png",
+  "sha256": "d231b40e3d94395571cd2b57ef641c680f57e8e28115e7586cd4f23f439862cb",
+  "size": [
+    1254,
+    1254
+  ],
+  "prompt": "prompt.txt",
+  "promptSHA256": "6d9452c4e1e70e5a76e7d25562398bf1fbd849207fe257d4ab37258cd1e3b7b7",
+  "references": [
+    {
+      "file": "E:\\game\\outputs\\zuma-native-tile-scale-20261114\\gpu-full-map.png",
+      "sha256": "11a69e28a3020607cf20eaccff9fdb3d18c9290faf47ae225718b9377e67cd95"
+    },
+    {
+      "file": "E:\\game\\outputs\\woma-temple-topheroes-redesign-20261112\\references\\original-map-5.jpg",
+      "sha256": "741324618559764c5cbc95ab247576c59224031df6c08bc698d2155a1b9b950f"
+    }
+  ],
+  "runtimeInstalled": false,
+  "runtimeMapId": "womaTemple",
+  "runtimeMapRevision": "zuma-native-tile-scale-20261114",
+  "runtimeMapMatchesBeforeThisDesignTask": true,
+  "runtimeScopeChanges": 0,
+  "newIndependentRuntimeTiles": 0,
+  "visualReview": {
+    "squareOuterBoundary": true,
+    "threePools": true,
+    "largestDeityDirectlyOnEarth": true,
+    "rearColumn": true,
+    "altarGuardianSpace": true,
+    "southwestApproachOpen": true,
+    "sparseTreesAndOpenGround": true
+  },
+  "notProven": [
+    "Concept pixel dimensions are not game-world dimensions; generated object scale and spacing require native-tile calibration if subsequently installed.",
+    "No new collision, spawn, navigation or engine QA performed; this is an image design."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "revision": "woma-temple-expanded-150pct-20261113",
+  "status": "needs-visual-review; concept only",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "source": "D:\\Codex\\Home\\generated_images\\01a1d4f5-2707-7a40-a3b1-580fe003e589\\exec-915e158a-064c-47af-ac5d-1e04221784cc.png",
+  "output": "E:\\game\\outputs\\woma-temple-expanded-150pct-20261113\\woma-expanded-150pct.png",
+  "sha256": "a6cd228a3c02dd4bcf4d26957b7df6f787e25b1a13bbe01f91921e55ef842447",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "nativeGeneratedBytesPreserved": true,
+  "generationCalls": 1,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "model": null,
+  "estimateUsd": null,
+  "modelAndCost": "Not reported by the tool; not inferred.",
+  "prompt": "prompt.txt",
+  "promptSHA256": "c44d6da31346dc3fe3047c270bf84df05874cdc4f336501973147b13d7be036c",
+  "input": "edit-reference.jpg",
+  "inputSHA256": "873acf1ed22954fc457448809104a799a067d4e5f41be52866a66b56b34312dc",
+  "requestedGeographicExtentRatio": [
+    1.5,
+    1.5
+  ],
+  "requestedAreaRatio": 2.25,
+  "measuredWorldSize": null,
+  "originalConceptAndProtectedRuntimePreserved": {
+    "E:\\game\\Project\\assets\\resources\\data\\map-catalog.json": true,
+    "E:\\game\\Project\\assets\\resources\\data\\maps\\woma-temple.json": true,
+    "E:\\game\\Project\\assets\\resources\\data\\mengzhong-world-map.json": true,
+    "E:\\game\\outputs\\woma-temple-concept-zuma-rename-20261113\\new-woma-temple-concept.png": true
+  },
+  "runtimeChanges": [],
+  "visualReview": {
+    "threeOriginalRuinsRetained": true,
+    "twoOriginalPondsRetained": true,
+    "oldInteriorInCentralTwoThirdsApproximately": true,
+    "addedTerrainOnAllFourSides": true,
+    "newOuterTreeLine": true,
+    "openRoutesFromCenterToExtension": true,
+    "samePaletteCameraAndStyle": true
+  },
+  "limitations": "Relative geographic expansion concept; image pixel count is not world size, no playable collision or navigation validation.",
+  "visualScaleReview": "reports/woma-temple-expanded-150pct-20261113/visual-scale-review.json",
+  "observedVisualExtentRatio": 1.450553470234145,
+  "scaleNote": "Requested 1.5 per edge; generated concept matches approximately (SIFT estimate 1.4506). No absolute game-world size is claimed."
+}

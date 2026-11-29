@@ -1,0 +1,48 @@
+{
+  "version": "sheep-installed-20261103",
+  "id": "sheep",
+  "catalogId": "appr-43",
+  "M": "Lets-Go-Legends 1038 frame sprites",
+  "body": [
+    218,
+    200
+  ],
+  "target": [
+    212,
+    203
+  ],
+  "item": {
+    "id": "sheep",
+    "name": "羊",
+    "skeleton": "spine/sheep/Sheep",
+    "spawnKey": "sheepSpawns"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/sheep/SheepPixels.json",
+      "master": "art-source/monsters/sheep-installed-20261103/SheepPixels.json",
+      "sha256": "4b11ff75cdbbe2bfcc267814524d371390cc015cb7171647c8ec04922dfe2c46"
+    },
+    {
+      "runtime": "assets/resources/spine/sheep/SheepPixels.atlas",
+      "master": "art-source/monsters/sheep-installed-20261103/SheepPixels.atlas",
+      "sha256": "254aeea07f3f282e2831c5be6b16cb53f2bf7ad3c0ce0c15fb04f99d93f5f178"
+    },
+    {
+      "runtime": "assets/resources/spine/sheep/Sheep.png",
+      "master": "art-source/monsters/sheep-installed-20261103/Sheep.png",
+      "sha256": "e630f870a57bd719f900ec1eb9f8cbdd49bc801d5db20b9e8844cdf885ea5572"
+    }
+  ],
+  "animations": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt",
+    "die"
+  ],
+  "animationMethod": "Approved continuous wool torso/neck and four continuously skinned limbs sampled at 30fps into Spine 3.8 deform tracks; 17 joint-marker bones, open/closed head attachments. M has no native bones; death adapted.",
+  "combat": "Existing creature baseline with independent unit/skill 610043 and projectile 61004301; HP150/attack8/speed1.55; 400ms contact/800ms cycle. Default mixed roster unchanged.",
+  "sourceOutput": "E:/game/outputs/sheep-lgl-20261103",
+  "newImageGenerationsDuringIntegration": 0
+}

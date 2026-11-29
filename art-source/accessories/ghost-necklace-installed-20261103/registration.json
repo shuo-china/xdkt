@@ -1,0 +1,49 @@
+{
+  "version": "ghost-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-ghost-necklace-8x-20261103",
+    "name": "幽灵项链",
+    "kind": "necklace",
+    "equipId": "ghost-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-ghost-necklace-8x-20261103",
+    "width": 240,
+    "height": 224,
+    "displayRotation": 0,
+    "rank": 1,
+    "tier": "进阶",
+    "attack": [
+      0,
+      5
+    ]
+  },
+  "newImageGenerations": 0,
+  "approvedForRuntime": true,
+  "originalItems": "传奇图鉴/02_装备/名称参考图/幽灵项链_items_219.png",
+  "sourceSubject": [
+    30,
+    28
+  ],
+  "scale": 8,
+  "outputSize": [
+    240,
+    224
+  ],
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt",
+    "attack": [
+      0,
+      5
+    ],
+    "description": "Local archived classic accessory table; level 24 row. No extrapolated attack values."
+  },
+  "tier": "进阶",
+  "tierPolicy": "Project presentation grade requested by user; follows existing ring/bracelet progression. Not a claim of original-game rarity. Attack and all other item fields unchanged.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-ghost-necklace-8x-20261103.png",
+      "master": "art-source/accessories/ghost-necklace-installed-20261103/幽灵项链-8倍-240x224.png",
+      "sha256": "e19934be36d45ab55ca0f040eb2ada81b3dcee6c56c7655bd6e36da02d9d1e9c"
+    }
+  ],
+  "tierSource": "art-source/accessories/necklace-tiers-20261103/source.json"
+}

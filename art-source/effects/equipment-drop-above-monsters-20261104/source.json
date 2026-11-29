@@ -1,0 +1,11 @@
+{
+  "revision": "equipment-drop-above-monsters-20261104",
+  "runtime": "assets/scripts/EquipmentDropEffects.ts",
+  "worldOrder": [
+    "Ground",
+    "DepthSorted",
+    "EquipmentDrops",
+    "WorldEffects"
+  ],
+  "policy": "Equipment icons and pillar effects render above all depth-sorted monsters; nameplates and HUD retain their existing higher layers. Geometry, timing and assets unchanged."
+}

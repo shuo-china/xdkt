@@ -1,0 +1,1017 @@
+{
+  "version": "equipment-drop-derived-scale-20261102",
+  "weaponSourceExtent": 100,
+  "weaponDisplayExtent": 46,
+  "otherSourceExtent": 100,
+  "otherDisplayExtent": 38,
+  "weaponIncreasePercent": 21.052631578947366,
+  "sceneDensity": 0.39384615384615385,
+  "effectDensity": 0.82,
+  "pillarDisplaySize": 444.4,
+  "fxSameAsDemo": true,
+  "fxSources": [
+    {
+      "path": "assets/resources/art/equipment-drop-selected-pillar.png",
+      "sha256": "d321f80cacb8640dc9629184b85bf4c6ed59480d488ab5e17cde90e356a59811"
+    },
+    {
+      "path": "assets/resources/art/equipment-drop-pillar-topheroes.png",
+      "sha256": "82adcfa457982e6a57ddc547ff4f4b17a16e3d01279a4d2d46a0841f3bce6898"
+    },
+    {
+      "path": "assets/resources/art/equipment-drop-flow.effect",
+      "sha256": "75a0171314e5715ad5332ac2f106d122fc4673bad075a909204fe7b04aa3d314"
+    }
+  ],
+  "rows": [
+    {
+      "id": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "kind": "weapon",
+      "demoVisible": [
+        113.20000000164674,
+        112.63115578053295
+      ],
+      "projectBefore": [
+        74.86,
+        74.86
+      ],
+      "projectAfter": [
+        90.62,
+        90.62
+      ],
+      "afterToDemoLongest": 0.8005300353240437,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "kind": "weapon",
+      "demoVisible": [
+        113.20000000076776,
+        113.20000000076776
+      ],
+      "projectBefore": [
+        68.4,
+        68.4
+      ],
+      "projectAfter": [
+        82.8,
+        82.8
+      ],
+      "afterToDemoLongest": 0.7314487632459225,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "kind": "weapon",
+      "demoVisible": [
+        113.20000000015308,
+        113.20000000015308
+      ],
+      "projectBefore": [
+        94.24,
+        93.86
+      ],
+      "projectAfter": [
+        114.08,
+        113.62
+      ],
+      "afterToDemoLongest": 1.007773851588743,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "kind": "weapon",
+      "demoVisible": [
+        113.20000000477498,
+        86.95640138775101
+      ],
+      "projectBefore": [
+        110.2,
+        84.74
+      ],
+      "projectAfter": [
+        133.4,
+        102.58
+      ],
+      "afterToDemoLongest": 1.1784452296322698,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "kind": "weapon",
+      "demoVisible": [
+        89.24049079859061,
+        113.20000000132507
+      ],
+      "projectBefore": [
+        73.72,
+        92.72
+      ],
+      "projectAfter": [
+        89.24000000000001,
+        112.24000000000001
+      ],
+      "afterToDemoLongest": 0.9915194346173691,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "kind": "weapon",
+      "demoVisible": [
+        112.86607669656065,
+        113.20000000039663
+      ],
+      "projectBefore": [
+        88.92,
+        89.68
+      ],
+      "projectAfter": [
+        107.64,
+        108.56
+      ],
+      "afterToDemoLongest": 0.9590106007033536,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "kind": "weapon",
+      "demoVisible": [
+        97.46096256410803,
+        113.19999999682112
+      ],
+      "projectBefore": [
+        79.04,
+        91.96000000000001
+      ],
+      "projectAfter": [
+        95.68,
+        111.32000000000001
+      ],
+      "afterToDemoLongest": 0.9833922261760255,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "kind": "weapon",
+      "demoVisible": [
+        113.19999999661097,
+        106.49968847033182
+      ],
+      "projectBefore": [
+        103.74,
+        97.28
+      ],
+      "projectAfter": [
+        125.58000000000001,
+        117.76
+      ],
+      "afterToDemoLongest": 1.109363957630386,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "kind": "weapon",
+      "demoVisible": [
+        113.19999999836634,
+        113.19999999836634
+      ],
+      "projectBefore": [
+        90.06,
+        90.06
+      ],
+      "projectAfter": [
+        109.02000000000001,
+        109.02000000000001
+      ],
+      "afterToDemoLongest": 0.9630742049608954,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "kind": "weapon",
+      "demoVisible": [
+        112.83949044677033,
+        113.20000000091336
+      ],
+      "projectBefore": [
+        101.46000000000001,
+        101.84
+      ],
+      "projectAfter": [
+        122.82000000000001,
+        123.28
+      ],
+      "afterToDemoLongest": 1.0890459363869727,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "kind": "weapon",
+      "demoVisible": [
+        113.19999999545321,
+        112.92657004377337
+      ],
+      "projectBefore": [
+        91.96000000000001,
+        92.34
+      ],
+      "projectAfter": [
+        111.32000000000001,
+        111.78
+      ],
+      "afterToDemoLongest": 0.9874558304283547,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "kind": "weapon",
+      "demoVisible": [
+        96.54463840563493,
+        113.20000000192867
+      ],
+      "projectBefore": [
+        76.76,
+        89.68
+      ],
+      "projectAfter": [
+        92.92,
+        108.56
+      ],
+      "afterToDemoLongest": 0.9590106006903745,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "kind": "weapon",
+      "demoVisible": [
+        113.20000000227976,
+        106.05003855804628
+      ],
+      "projectBefore": [
+        71.44,
+        95.76
+      ],
+      "projectAfter": [
+        86.48,
+        115.92
+      ],
+      "afterToDemoLongest": 1.0240282685306137,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "kind": "weapon",
+      "demoVisible": [
+        112.00842105542263,
+        113.20000000282072
+      ],
+      "projectBefore": [
+        98.04,
+        98.8
+      ],
+      "projectAfter": [
+        118.68,
+        119.60000000000001
+      ],
+      "afterToDemoLongest": 1.0565371024471715,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "kind": "weapon",
+      "demoVisible": [
+        113.2000000009992,
+        99.01590361533182
+      ],
+      "projectBefore": [
+        93.48,
+        82.08
+      ],
+      "projectAfter": [
+        113.16000000000001,
+        99.36
+      ],
+      "afterToDemoLongest": 0.999646643100717,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "kind": "weapon",
+      "demoVisible": [
+        103.23431150874096,
+        113.1999999959709
+      ],
+      "projectBefore": [
+        88.92,
+        97.28
+      ],
+      "projectAfter": [
+        107.64,
+        117.76
+      ],
+      "afterToDemoLongest": 1.040282685549394,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "kind": "weapon",
+      "demoVisible": [
+        113.19999999650918,
+        113.19999999650918
+      ],
+      "projectBefore": [
+        92.72,
+        92.72
+      ],
+      "projectAfter": [
+        112.24000000000001,
+        112.24000000000001
+      ],
+      "afterToDemoLongest": 0.9915194346595515,
+      "density": 0.46
+    },
+    {
+      "id": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "kind": "weapon",
+      "demoVisible": [
+        112.92983293981646,
+        113.20000000426579
+      ],
+      "projectBefore": [
+        91.58,
+        91.96000000000001
+      ],
+      "projectAfter": [
+        110.86,
+        111.32000000000001
+      ],
+      "afterToDemoLongest": 0.9833922261113521,
+      "density": 0.46
+    },
+    {
+      "id": "outfit-cloth-male-items-8x-20261030",
+      "name": "布衣",
+      "kind": "outfit",
+      "demoVisible": [
+        97.67999999999999,
+        76.96
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        79.04
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        79.04
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-light-armor-male-items-8x-20261030",
+      "name": "轻型盔甲",
+      "kind": "outfit",
+      "demoVisible": [
+        97.67999999999999,
+        74.0
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        76.0
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        76.0
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-war-god-armor-male-8x-20261030",
+      "name": "战神盔甲",
+      "kind": "outfit",
+      "demoVisible": [
+        100.64,
+        68.08
+      ],
+      "projectBefore": [
+        103.36,
+        69.92
+      ],
+      "projectAfter": [
+        103.36,
+        69.92
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-tianmo-armor-male-8x-20261030",
+      "name": "天魔神甲",
+      "kind": "outfit",
+      "demoVisible": [
+        100.64,
+        82.88
+      ],
+      "projectBefore": [
+        103.36,
+        85.12
+      ],
+      "projectAfter": [
+        103.36,
+        85.12
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-thunder-armor-male-8x-20261030",
+      "name": "雷霆战甲",
+      "kind": "outfit",
+      "demoVisible": [
+        100.64,
+        88.8
+      ],
+      "projectBefore": [
+        103.36,
+        91.2
+      ],
+      "projectAfter": [
+        103.36,
+        91.2
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-fengtian-armor-male-8x-20261030",
+      "name": "凤天魔甲",
+      "kind": "outfit",
+      "demoVisible": [
+        100.64,
+        90.28
+      ],
+      "projectBefore": [
+        103.36,
+        92.72
+      ],
+      "projectAfter": [
+        103.36,
+        92.72
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-wangzhe-armor-male-8x-20261030",
+      "name": "王者战甲",
+      "kind": "outfit",
+      "demoVisible": [
+        97.67999999999999,
+        91.02
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        93.48
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        93.48
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "outfit-tianlong-holy-robe-male-8x-20261030",
+      "name": "天龙圣衣",
+      "kind": "outfit",
+      "demoVisible": [
+        97.67999999999999,
+        88.8
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        91.2
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        91.2
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-iron-bracelet-8x-20261030",
+      "name": "铁手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        56.24,
+        56.24
+      ],
+      "projectBefore": [
+        57.76,
+        57.76
+      ],
+      "projectAfter": [
+        57.76,
+        57.76
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-large-bracelet-20261030",
+      "name": "大手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        50.32,
+        45.51
+      ],
+      "projectBefore": [
+        51.68,
+        46.74
+      ],
+      "projectAfter": [
+        51.68,
+        46.74
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-gold-bracelet-8x-20261030",
+      "name": "金手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        82.88,
+        65.12
+      ],
+      "projectBefore": [
+        85.12,
+        66.88
+      ],
+      "projectAfter": [
+        85.12,
+        66.88
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-death-glove-8x-20261030",
+      "name": "死神手套",
+      "kind": "bracelet",
+      "demoVisible": [
+        94.72,
+        100.64
+      ],
+      "projectBefore": [
+        97.28,
+        103.36
+      ],
+      "projectAfter": [
+        97.28,
+        103.36
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-ghost-glove-8x-20261030",
+      "name": "幽灵手套",
+      "kind": "bracelet",
+      "demoVisible": [
+        79.92,
+        79.92
+      ],
+      "projectBefore": [
+        82.08,
+        82.08
+      ],
+      "projectAfter": [
+        82.08,
+        82.08
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-knight-bracelet-8x-20261030",
+      "name": "骑士手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        82.88,
+        88.8
+      ],
+      "projectBefore": [
+        85.12,
+        91.2
+      ],
+      "projectAfter": [
+        85.12,
+        91.2
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-yanluo-glove-8x-20261030",
+      "name": "阎罗手套",
+      "kind": "bracelet",
+      "demoVisible": [
+        68.08,
+        74.0
+      ],
+      "projectBefore": [
+        69.92,
+        76.0
+      ],
+      "projectAfter": [
+        69.92,
+        76.0
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-shengzhan-bracelet-8x-20261030",
+      "name": "圣战手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        71.03999999999999,
+        62.16
+      ],
+      "projectBefore": [
+        72.96000000000001,
+        63.84
+      ],
+      "projectAfter": [
+        72.96000000000001,
+        63.84
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "kind": "bracelet",
+      "demoVisible": [
+        76.96,
+        59.2
+      ],
+      "projectBefore": [
+        79.04,
+        60.8
+      ],
+      "projectAfter": [
+        79.04,
+        60.8
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "kind": "bracelet",
+      "demoVisible": [
+        82.88,
+        71.03999999999999
+      ],
+      "projectBefore": [
+        85.12,
+        72.96000000000001
+      ],
+      "projectAfter": [
+        85.12,
+        72.96000000000001
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-war-god-bracelet-8x-20261030",
+      "name": "战神手镯",
+      "kind": "bracelet",
+      "demoVisible": [
+        88.8,
+        74.0
+      ],
+      "projectBefore": [
+        91.2,
+        76.0
+      ],
+      "projectAfter": [
+        91.2,
+        76.0
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-wangzhe-wristguard-20261030",
+      "name": "王者护腕",
+      "kind": "bracelet",
+      "demoVisible": [
+        88.8,
+        88.8
+      ],
+      "projectBefore": [
+        91.2,
+        91.2
+      ],
+      "projectAfter": [
+        91.2,
+        91.2
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "bracelet-tianlong-bracer-8x-20261030",
+      "name": "天龙护腕",
+      "kind": "bracelet",
+      "demoVisible": [
+        97.67999999999999,
+        88.8
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        91.2
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        91.2
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-bronze-ring-8x-20261030",
+      "name": "古铜戒指",
+      "kind": "ring",
+      "demoVisible": [
+        44.4,
+        35.519999999999996
+      ],
+      "projectBefore": [
+        45.6,
+        36.480000000000004
+      ],
+      "projectAfter": [
+        45.6,
+        36.480000000000004
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-black-crystal-ring-8x-20261030",
+      "name": "黑色水晶戒指",
+      "kind": "ring",
+      "demoVisible": [
+        52.54,
+        59.2
+      ],
+      "projectBefore": [
+        53.96,
+        60.8
+      ],
+      "projectAfter": [
+        53.96,
+        60.8
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-gold-ring-8x-20261030",
+      "name": "金戒指",
+      "kind": "ring",
+      "demoVisible": [
+        47.36,
+        56.24
+      ],
+      "projectBefore": [
+        48.64,
+        57.76
+      ],
+      "projectAfter": [
+        48.64,
+        57.76
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-skull-ring-8x-20261030",
+      "name": "骷髅戒指",
+      "kind": "ring",
+      "demoVisible": [
+        65.12,
+        74.0
+      ],
+      "projectBefore": [
+        66.88,
+        76.0
+      ],
+      "projectAfter": [
+        66.88,
+        76.0
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-coral-ring-8x-20261030",
+      "name": "珊瑚戒指",
+      "kind": "ring",
+      "demoVisible": [
+        47.36,
+        59.2
+      ],
+      "projectBefore": [
+        48.64,
+        60.8
+      ],
+      "projectAfter": [
+        48.64,
+        60.8
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-dragon-ring-8x-20261030",
+      "name": "龙之戒指",
+      "kind": "ring",
+      "demoVisible": [
+        62.16,
+        82.88
+      ],
+      "projectBefore": [
+        63.84,
+        85.12
+      ],
+      "projectAfter": [
+        63.84,
+        85.12
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-power-ring-8x-20261030",
+      "name": "力量戒指",
+      "kind": "ring",
+      "demoVisible": [
+        62.16,
+        82.88
+      ],
+      "projectBefore": [
+        63.84,
+        85.12
+      ],
+      "projectAfter": [
+        63.84,
+        85.12
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-shengzhan-ring-8x-20261030",
+      "name": "圣战戒指",
+      "kind": "ring",
+      "demoVisible": [
+        44.4,
+        50.32
+      ],
+      "projectBefore": [
+        45.6,
+        51.68
+      ],
+      "projectAfter": [
+        45.6,
+        51.68
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-thunder-war-ring-8x-20261030",
+      "name": "雷霆战戒",
+      "kind": "ring",
+      "demoVisible": [
+        65.12,
+        59.2
+      ],
+      "projectBefore": [
+        66.88,
+        60.8
+      ],
+      "projectAfter": [
+        66.88,
+        60.8
+      ],
+      "afterToDemoLongest": 1.027027027027027,
+      "density": 0.38
+    },
+    {
+      "id": "ring-strengthened-thunder-war-ring-8x-20261030",
+      "name": "强化雷霆战戒",
+      "kind": "ring",
+      "demoVisible": [
+        71.03999999999999,
+        71.03999999999999
+      ],
+      "projectBefore": [
+        72.96000000000001,
+        72.96000000000001
+      ],
+      "projectAfter": [
+        72.96000000000001,
+        72.96000000000001
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-war-god-ring-8x-20261030",
+      "name": "战神戒指",
+      "kind": "ring",
+      "demoVisible": [
+        82.88,
+        76.96
+      ],
+      "projectBefore": [
+        85.12,
+        79.04
+      ],
+      "projectAfter": [
+        85.12,
+        79.04
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-wangzhe-war-ring-approved-20261030",
+      "name": "王者战戒",
+      "kind": "ring",
+      "demoVisible": [
+        72.89,
+        76.96
+      ],
+      "projectBefore": [
+        74.86,
+        79.04
+      ],
+      "projectAfter": [
+        74.86,
+        79.04
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    },
+    {
+      "id": "ring-tianlong-war-ring-8x-20261030",
+      "name": "天龙战戒",
+      "kind": "ring",
+      "demoVisible": [
+        97.67999999999999,
+        88.8
+      ],
+      "projectBefore": [
+        100.32000000000001,
+        91.2
+      ],
+      "projectAfter": [
+        100.32000000000001,
+        91.2
+      ],
+      "afterToDemoLongest": 1.0270270270270272,
+      "density": 0.38
+    }
+  ],
+  "notes": "Offline comparison of exact visible rotated alpha bounds at equal scene density; retain authored weapon size differences, do not normalize all weapons to Demo."
+}

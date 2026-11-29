@@ -1,0 +1,43 @@
+{
+  "revision": "fire-dragon-god-installed-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGod.png",
+      "master": "art-source/monsters/fire-dragon-god-installed-20261105/masters/FireDragonGod.png",
+      "sha256": "1b96ce4ab87d9f926a3df5941e4336836c8e033bcaf6d5a69bdd8a1e46d1cea4"
+    },
+    {
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas",
+      "master": "art-source/monsters/fire-dragon-god-installed-20261105/masters/FireDragonGodPixels.atlas",
+      "sha256": "0b311779a1309b10e916a9ddff534cf8ec7600c14b1fb22dca191c2f36b9f142"
+    },
+    {
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "master": "art-source/monsters/fire-dragon-god-installed-20261105/masters/FireDragonGodPixels.json",
+      "sha256": "6763c22438548f24ba8a7b7f82ed362289f6ac1ce981961d838075a43f6a7d03"
+    }
+  ],
+  "source": "E:\\game\\outputs\\fire-dragon-god-20261105",
+  "body": [
+    995,
+    1119
+  ],
+  "trainerHeight": 320,
+  "parts": 6,
+  "flameFrames": 4,
+  "bones": 9,
+  "slots": 9,
+  "conversion": "Original Canvas geometry sampled at40fps into Spine3.8 unweighted deform meshes; eight hierarchical anatomical markers, not native M bones. Original source RGBA retained.",
+  "map": "scorchingCanyon",
+  "spawns": [
+    {
+      "x": -118.25,
+      "y": 6.25
+    }
+  ],
+  "attackPlayback": 2,
+  "death": "2s authored pose, hold until2.3s then fade to3s",
+  "economy": "Current scorchingCanyon normal reward/respawn plan; no boss economy binding added. Common combat HP150/attack8/speed1.55/400ms contact.",
+  "newImageGeneration": 0,
+  "paidApiCalls": 0
+}

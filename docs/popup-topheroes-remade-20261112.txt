@@ -1,0 +1,17 @@
+Project 共享弹窗与底栏：Top Heroes 全新素材接入
+
+采用本聊天最终确认的暖米色、陶棕边框版，并按用户后续“素材全部重做”的要求，重新生成共享弹窗20项和底栏12项素材。两张透明RGBA原图原字节入库，保留旧素材与UUID；没有复用旧版人物/背包导航图标。
+
+共享弹窗中央为真正的纯色 #F0E5D3，上下边框分别切片，按原底部滑入与停靠规则布局。五个实际入口仍为人物、技能、装备、背包、商店；当前页面的格子显示圆形红色关闭按钮。主页面真实内容、装备/技能/背包/经济与存档规则保留。图示的世界锁定项没有替换现有背包功能。
+
+运行差异：两个PNG、两个Creator自动更新的PNG.meta、一个切片JSON、三个TS文件，共8项；5097项assets基线中5089项字节不变，无新增或删除运行文件。三份现有meta的UUID均保留。原图、旧文件、切片、生成说明和前后SHA在 art-source/ui/popup-topheroes-remade-20261112/。
+
+验证：typecheck、完整npm test、Creator退出36与finish-build通过。三个TS编译源码映射、两张PNG源/编译/主9400实际HTTP SHA一致。独立无界面Chrome的1280×900、390×844、320×568三组五页面实拍、图标比例、底部停靠、加载中取消、拖动取消、详情逐层返回、关闭重开与刷新通过；每组error/warn均为0，切页战斗暂停、全部localStorage不变。三组实拍中央区域各340136、258312、135520像素均严格只有一个RGB值[240,229,211]。
+
+初轮320测试误把随相机扩展的底栏root宽度固定断言为720，实际721.1267605633803；已按既有屏幕锚定规则对照实际HUD宽度，无运行修订，补测通过，历史留qa-history.json。
+
+通用全资源校验仍在既有monster-pixels.json与旧frame-runtime-master登记不一致处失败；该资源与本轮前基线SHA相同，本轮没有修改它。没有宣称全资源来源核对通过。Creator原有两条构建配置提示保留。未测实体手机、原生手机触摸或完整实机经济。未操作用户正式浏览器，也未修改正式存档。
+
+当前来源：art-source/ui/shared-popup-active.json、bottom-navigation-active.json均指本轮registration.json，并保留previousSource。旧popup-art.py拒绝覆盖本主题，通用资源校验跟随当前主题。
+
+复核：python -X utf8 tools/popup-topheroes-approved.py verify / compiled；node tools/popup-topheroes-browser.cjs。prepare与install拒重复。真实游戏入口 http://127.0.0.1:9400/ ，用户自行刷新加载。报告及实拍：reports/popup-topheroes-remade-20261112/，game-preview.png包含空壳、技能页、装备页实拍。

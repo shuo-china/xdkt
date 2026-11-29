@@ -1,0 +1,42 @@
+{
+  "revision": "membership-upgrade-panel-20261105",
+  "mode": "ui-only",
+  "approvedDesign": "art-source/ui/membership-upgrade-panel-20261105/approved-design.png",
+  "approvedDesignSha256": "621d646c67ba4fc12052e04e9c7aa7a6d1917c122713b0a9c70b7f469ad718b3",
+  "selectedOption": "First displayed image in the latest spacious revision set",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/membership-upgrade-panel/skin.png",
+      "master": "art-source/ui/membership-upgrade-panel-20261105/generated/skin.png",
+      "sha256": "b89a25e8e745b3abf1bc9aef433fed5e8c84a2b9ee5fb70ec333934bdce36800"
+    }
+  ],
+  "entry": "Bottom navigation > 商店 > 会员升级",
+  "rules": {
+    "configured": false,
+    "membershipLevel": null,
+    "nextLevel": null,
+    "bonuses": null,
+    "probability": null,
+    "yuanbaoCost": null,
+    "currencySource": "existing TopHud.values.yuanbao, read only",
+    "writesEquipment": false,
+    "writesCurrency": false,
+    "writesProgression": false,
+    "writesStorage": false
+  },
+  "dismiss": [
+    "outside shade",
+    "Escape"
+  ],
+  "topRightClose": false,
+  "runtimeFiles": [
+    "assets/scripts/PopupManager.ts",
+    "assets/scripts/PopupSkin.ts",
+    "assets/scripts/MembershipUpgradePanel.ts",
+    "assets/scripts/MembershipUpgradePanel.ts.meta",
+    "assets/resources/art/membership-upgrade-panel.meta",
+    "assets/resources/art/membership-upgrade-panel/skin.png",
+    "assets/resources/art/membership-upgrade-panel/skin.png.meta"
+  ]
+}

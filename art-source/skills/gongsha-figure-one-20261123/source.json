@@ -1,0 +1,85 @@
+{
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "generationSha256": "8e737a4637cb8ad3932671fe832ccaac04b81be4ced256847c965de29b9f1030",
+  "previousGongshaSha256": "59843487d28c2194ec41b9cda8dcfafe5a382ce5bba60264e596bf7d24286e7c",
+  "receipts": [
+    {
+      "master": "art-source/skills/gongsha-figure-one-20261123/figure-one.png",
+      "runtime": "assets/resources/art/cisha-extension.png",
+      "sha256": "1147259107c53c0d9123ae8c154ad6e891d7866aa40fc55a50b0fc958edb4e8d"
+    },
+    {
+      "master": "art-source/skills/gongsha-figure-one-20261123/gongsha.png",
+      "runtime": "assets/resources/art/gongsha-frames.png",
+      "sha256": "0c63264148313412ad223d8f164345d7b0dcb203d0a945888235f6dcae519579"
+    },
+    {
+      "master": "art-source/skills/gongsha-figure-one-20261123/cisha-frame.meta",
+      "runtime": "assets/resources/art/cisha-extension.png.meta",
+      "sha256": "258d40cde15fb24b2f074c7864c58263c4ae5a5a5a2b9eb0e073df2a88dcb38d"
+    }
+  ],
+  "centers": [
+    {
+      "before": [
+        314.8523842588912,
+        218.87593771372525
+      ],
+      "after": [
+        314.56226551694084,
+        218.4480209007574
+      ]
+    },
+    {
+      "before": [
+        213.02566479282225,
+        152.68421111355835
+      ],
+      "after": [
+        212.74407956994983,
+        152.39199562702478
+      ]
+    },
+    {
+      "before": [
+        258.83569147275267,
+        158.752055576119
+      ],
+      "after": [
+        258.6116727452919,
+        158.46797280691288
+      ]
+    },
+    {
+      "before": [
+        355.1522317980776,
+        193.39423756361086
+      ],
+      "after": [
+        355.05625671576024,
+        193.25048183649486
+      ]
+    },
+    {
+      "before": [
+        426.3975838945918,
+        230.25604680496082
+      ],
+      "after": [
+        426.1474109888172,
+        229.99079709229568
+      ]
+    },
+    {
+      "before": [
+        391.7220734181573,
+        256.669911541323
+      ],
+      "after": [
+        391.10643687282777,
+        256.35213003683975
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "installed": true,
+  "revision": "blood-zombie-video-install-20261113",
+  "choices": {
+    "idle": {
+      "indices": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        54,
+        63,
+        72,
+        81,
+        90,
+        100
+      ],
+      "times": [
+        0.0,
+        0.37152777777777773,
+        0.7430555555555555,
+        1.1145833333333333,
+        1.486111111111111,
+        1.857638888888889,
+        2.2291666666666665,
+        2.600694444444444,
+        2.972222222222222,
+        3.34375,
+        3.715277777777778,
+        4.086805555555555
+      ],
+      "duration": 4.458333333333333
+    },
+    "move": {
+      "indices": [
+        0,
+        2,
+        5,
+        7,
+        9,
+        12,
+        14,
+        16,
+        19,
+        21,
+        23,
+        26
+      ],
+      "times": [
+        0.0,
+        0.09375,
+        0.1875,
+        0.28125,
+        0.375,
+        0.46875,
+        0.5625,
+        0.65625,
+        0.75,
+        0.84375,
+        0.9375,
+        1.03125
+      ],
+      "duration": 1.125
+    },
+    "attack": {
+      "indices": [
+        0,
+        42,
+        46,
+        49,
+        53,
+        75,
+        77,
+        79,
+        84,
+        89,
+        93,
+        106
+      ],
+      "times": [
+        0,
+        0.07,
+        0.13,
+        0.2,
+        0.26,
+        0.32,
+        0.36,
+        0.4,
+        0.46,
+        0.56,
+        0.69,
+        0.79
+      ],
+      "duration": 0.8
+    }
+  },
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "calibration": {
+    "legendBodyHeight": 144,
+    "textureBodyHeight": 288,
+    "textureToWorld": 2,
+    "deathPixelsGeometryTimingPreserved": true
+  },
+  "deathPreserved": true,
+  "attackHitTime": 0.4,
+  "attackDuration": 0.8,
+  "runtimeFacing": "left (mirrored video, preserves existing renderer mapping)",
+  "changed": [
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png",
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas",
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts",
+    "assets/resources/data/monster-pixels.json"
+  ],
+  "hashes": {
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "21ef57597d2cc4058d4d87f472dc53104703634bb80ce43660a7193d271a9aa0",
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "878e8428c6ee2946ec885c8284c2655abb6701eea7ab95ab5fb9b064c52f3f49",
+    "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "58b7d45833dc300810ccd88bcbd6d621f36ec9b5a5095d3b355d191542a3978d"
+  },
+  "sourceVideos": {
+    "idle": "fd51b324cf3de01bdd5cb0911cc67934052ee628eaa9e7ee0f021601f2a0dd90",
+    "move": "4bb3826e7a3c161fc94c19030a13830aac163495f67a4a1cf9b8bfdc5e0c24c2",
+    "attack": "86ac55e4659e475fbf8ef17850896ffdc9e1851faad2dad3d36789626b2be67a"
+  },
+  "sourceLibraries": {
+    "idle": "libfile_fde3_f-f8c5da1e9d80819194920a8357cfbfa4_c3eb1d9e49c081918eb6e6fe9b0f4f91",
+    "move": "libfile_fde3_f-b5f5b0d2ae9c8191bf196fbc5e8d8df4_c3eb1d9e49c081918eb6e6fe9b0f4f91",
+    "attack": "libfile_fde3_f-39084f4e48008191a4ced2f06ecb3d80_c3eb1d9e49c081918eb6e6fe9b0f4f91"
+  },
+  "moveSelectionReason": "Only initial full left/right foot cycle 0..26; exclude later side-turning sections.",
+  "rosterChanged": false,
+  "previewBounds": [
+    -496.0110497237569,
+    -20.0,
+    281.9889502762431,
+    876.0
+  ]
+}

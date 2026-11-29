@@ -1,0 +1,1184 @@
+{
+  "version": "weapon-inventory-derived-20261102",
+  "generationCount": 0,
+  "recipe": "recipe.json",
+  "recipeSha256": "6abb29640edf34680fae953c47fed4fa8bda8a1c76e38711c10bd59eb59bb151",
+  "referencePixels": 8,
+  "geometry": "Exact uniform affine; supersampled premultiplied alpha; transparent padding; no sharpening or repaint.",
+  "weapons": [
+    {
+      "id": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "master": "assets/resources/art/backpack/icons/weapon-wood-sword-192-width2-20261028.png",
+      "reference": "02_装备/名称参考图/木剑_items_30.png",
+      "atlasId": "e001",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "9c8ab8a28d9a93f195c31e84ec04cfa2b42978da7c45e565b00c484aa23beccb",
+      "referenceSha256": "9edd0bd470533a20de847f269f45c6e46c450088dccf969d09802cb94982ada2",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        33,
+        24
+      ],
+      "referenceTarget": [
+        264,
+        192
+      ],
+      "exportTarget": [
+        264.0,
+        192.0
+      ],
+      "sourceSize": [
+        21,
+        192
+      ],
+      "rotatedSourceBounds": [
+        -71.77133829043458,
+        -71.06423150924803,
+        68.94291116568839,
+        68.9429111656884
+      ],
+      "uniformScale": 1.3713586059375464,
+      "geometricBodySize": [
+        192.96969696969694,
+        192.0
+      ],
+      "size": [
+        201,
+        200
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        199,
+        199
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.5
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "b1023931caca6848227bcf450057e4043f7a5e77025700f3947e86fc06c78be2",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-wood-sword-192-width2-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-wood-sword-192-width2-20261028.png"
+    },
+    {
+      "id": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "master": "assets/resources/art/backpack/icons/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "reference": "02_装备/名称参考图/青铜剑_items_31.png",
+      "atlasId": "e003",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "03d3fa7955b45a58b85d4b94c620cc6838fae14435feba264c3eba62d55a7801",
+      "referenceSha256": "1a21806a74e8deff9677db79aea361740070ffb1bf32931ad31e6db5694dc7e7",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        32,
+        22
+      ],
+      "referenceTarget": [
+        256,
+        176
+      ],
+      "exportTarget": [
+        256.0,
+        176.0
+      ],
+      "sourceSize": [
+        46,
+        222
+      ],
+      "rotatedSourceBounds": [
+        -81.31727983645297,
+        -80.61017305526643,
+        79.19595949289334,
+        79.90306627407988
+      ],
+      "uniformScale": 1.0964827620161441,
+      "geometricBodySize": [
+        176.0,
+        176.0
+      ],
+      "size": [
+        184,
+        184
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        182,
+        182
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "8e641005295b01a3eccc3fae2be2e4369fa66aab6bf67d025d4d8f807f77ae42",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-bronze-sword-192-width16-smooth-20261028.png"
+    },
+    {
+      "id": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "master": "assets/resources/art/backpack/icons/weapon-iron-sword-238-width14-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000036.png",
+      "atlasId": "e002",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "a046a0514911f2b515672c7ce434fd5f3df0f8834143354b567ce578b3f9be9a",
+      "referenceSha256": "fae126682b82ee7fe4326b7c13800978c6f84d92444e53ba6e761b01167b8167",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        34,
+        31
+      ],
+      "referenceTarget": [
+        272,
+        248
+      ],
+      "exportTarget": [
+        272.0,
+        248.0
+      ],
+      "sourceSize": [
+        46,
+        238
+      ],
+      "rotatedSourceBounds": [
+        -89.095454429505,
+        -89.095454429505,
+        86.97413408594535,
+        86.97413408594535
+      ],
+      "uniformScale": 1.4085339898334441,
+      "geometricBodySize": [
+        248.0,
+        248.0
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        4,
+        5,
+        252,
+        252
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.5
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "ca88d41e1ae1c1afc2145e60fc98a8e0415454ef744d3852f4ae7994c6858210",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-iron-sword-238-width14-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-iron-sword-238-width14-20261028.png"
+    },
+    {
+      "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "master": "assets/resources/art/backpack/icons/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "reference": "02_装备/名称参考图/青铜斧_items_32.png",
+      "atlasId": "e007",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 90,
+      "masterSha256": "1f888c095f03b57e8612b3a0af6693873a9c938fbf89f4c5b9ff7306f7ba1cb1",
+      "referenceSha256": "bd5cad1c4900b371c6266d266a37f7a63121b4ea06abbdd1a5c93a78738adc0d",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        40,
+        32
+      ],
+      "referenceTarget": [
+        320,
+        256
+      ],
+      "exportTarget": [
+        288.0,
+        230.4
+      ],
+      "sourceSize": [
+        119,
+        210
+      ],
+      "rotatedSourceBounds": [
+        -97.2271824131503,
+        -57.629202666703634,
+        107.12667734976196,
+        99.34850275670993
+      ],
+      "uniformScale": 1.4093200898389318,
+      "geometricBodySize": [
+        288.0,
+        221.23183391003457
+      ],
+      "size": [
+        296,
+        230
+      ],
+      "alphaBounds": [
+        2,
+        5,
+        292,
+        228
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        1.0,
+        1.5
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "7431a12258e2d10a3a343e511ebe4ba14ed0babd9d0399d5acb050bf072796a0",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-bronze-axe-210-width16-broad-root-20261029.png"
+    },
+    {
+      "id": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "master": "assets/resources/art/backpack/icons/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "reference": "02_装备/名称参考图/八荒_items_44.png",
+      "atlasId": "e017",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "1344f42b79fa69ecdcf87ebb9b2a6d955b071c91c1860fdc6f2fb2f9917293ef",
+      "referenceSha256": "5e71271f80d5dfc4f5d5e156c0e0ef9588d60eb34ca19980a93cc102fe36c7e9",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        37,
+        30
+      ],
+      "referenceTarget": [
+        296,
+        240
+      ],
+      "exportTarget": [
+        296.0,
+        240.0
+      ],
+      "sourceSize": [
+        63,
+        283
+      ],
+      "rotatedSourceBounds": [
+        -94.75230867899738,
+        -108.18733752154178,
+        86.97413408594535,
+        122.32947314527274
+      ],
+      "uniformScale": 1.0411388189249777,
+      "geometricBodySize": [
+        189.20245398773005,
+        240.0
+      ],
+      "size": [
+        198,
+        248
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        196,
+        246
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "1f7585523e213c6925f188b34b0a7e50328a829da669d8151d55601eba46cc54",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-bahuang-283-width125-coaxial-20261028.png"
+    },
+    {
+      "id": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "master": "assets/resources/art/backpack/icons/weapon-lingfeng-332-width14-20261028.png",
+      "reference": "02_装备/名称参考图/凌风_items_34.png",
+      "atlasId": "e013",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "da78830a9a7ea12ae79ae974ceae1740559b2f2c97c9356a164ae67531360cfc",
+      "referenceSha256": "d2e81668b5d7bba27a4e5f55ef85d21409e6b2e67c15f29e2eee53ebc5961a0c",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        33,
+        29
+      ],
+      "referenceTarget": [
+        264,
+        232
+      ],
+      "exportTarget": [
+        264.0,
+        232.0
+      ],
+      "sourceSize": [
+        36,
+        332
+      ],
+      "rotatedSourceBounds": [
+        -119.50104602052653,
+        -120.20815280171308,
+        119.50104602052654,
+        119.50104602052654
+      ],
+      "uniformScale": 0.9678393701196403,
+      "geometricBodySize": [
+        231.3156342182891,
+        232.0
+      ],
+      "size": [
+        240,
+        240
+      ],
+      "alphaBounds": [
+        3,
+        2,
+        237,
+        238
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "1be5559c2def2ee241d9117ce8f1bcc1b43c9e628a3be94658fe64caac52fbfa",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-lingfeng-332-width14-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-lingfeng-332-width14-20261028.png"
+    },
+    {
+      "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "master": "assets/resources/art/backpack/icons/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "reference": "02_装备/名称参考图/斩马刀_items_37.png",
+      "atlasId": "e015",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "4b9d649bd0b510364133f853619dc9973d1200f1ca31165f32b014c4778b9bf1",
+      "referenceSha256": "0a194614766220999126cc37815eeb8b5c12b8d05c58f536b6319b0ca23bcc50",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        38,
+        30
+      ],
+      "referenceTarget": [
+        304,
+        240
+      ],
+      "exportTarget": [
+        304.0,
+        240.0
+      ],
+      "sourceSize": [
+        65,
+        329
+      ],
+      "rotatedSourceBounds": [
+        -118.79393923933999,
+        -125.86500705120547,
+        108.89444430272833,
+        138.59292911256333
+      ],
+      "uniformScale": 0.907516724517494,
+      "geometricBodySize": [
+        206.63101604278074,
+        240.0
+      ],
+      "size": [
+        215,
+        248
+      ],
+      "alphaBounds": [
+        4,
+        3,
+        212,
+        245
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        -0.5,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "4b81705ac1e4b649883cd9de57a4ac01720f4730c816ca3135cce4021847de4d",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png"
+    },
+    {
+      "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "master": "assets/resources/art/backpack/icons/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "reference": "02_装备/名称参考图/修罗_items_40.png",
+      "atlasId": "e011",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "5c3b7bf8af68de7512ba7070d8058770058db28ec21d930dda94e86ba139d507",
+      "referenceSha256": "fe28b6215636cd45d97c9758405dde9f6a8fb2047e69efa35b5d9ccce4548157",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        36,
+        32
+      ],
+      "referenceTarget": [
+        288,
+        256
+      ],
+      "exportTarget": [
+        288.0,
+        256.0
+      ],
+      "sourceSize": [
+        164,
+        262
+      ],
+      "rotatedSourceBounds": [
+        -101.82337649086286,
+        -92.63098833543773,
+        125.15790027001893,
+        120.91525958289964
+      ],
+      "uniformScale": 1.198803549561299,
+      "geometricBodySize": [
+        272.10596026490066,
+        256.0
+      ],
+      "size": [
+        281,
+        264
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        277,
+        260
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "18f11afce2a0423af7aa326ca0c08c9416de55a53b6bb679fa257f5571c06596",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-shura-262-width14-wide-socket-grip12-20261029.png"
+    },
+    {
+      "id": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "master": "assets/resources/art/backpack/icons/weapon-frost-sword-305-width128-20261028.png",
+      "reference": "02_装备/名称参考图/凝霜_items_45.png",
+      "atlasId": "e005",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "ed83486286b7342125058e6ea9d00cb522992a911555c5806cdb1e05e5ac484f",
+      "referenceSha256": "bd5231386fc1c21cd4d69989bd154d4aea6f09a3a112f186f493ebe32c8373ea",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "referenceTarget": [
+        256,
+        232
+      ],
+      "exportTarget": [
+        256.0,
+        232.0
+      ],
+      "sourceSize": [
+        73,
+        305
+      ],
+      "rotatedSourceBounds": [
+        -111.01576464628798,
+        -111.01576464628798,
+        108.89444430272833,
+        108.89444430272833
+      ],
+      "uniformScale": 1.0549760336673892,
+      "geometricBodySize": [
+        232.00000000000003,
+        232.00000000000003
+      ],
+      "size": [
+        241,
+        241
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        239,
+        239
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "2d17dec6d95e6678680b9c581274c81f2c8a76d7b4a8a7e3a12f059dd47689dc",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-frost-sword-305-width128-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-frost-sword-305-width128-20261028.png"
+    },
+    {
+      "id": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "master": "assets/resources/art/backpack/icons/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "reference": "02_装备/名称参考图/炼狱_items_41.png",
+      "atlasId": "e012",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 90,
+      "masterSha256": "0fa7f70ac2cf683d5498c87a764ee51fa89800a9eb71cc901257169a65305138",
+      "referenceSha256": "eba04b10cb40f3ab5e37473ddbc86c7a9860499ea09dac4da839bef190a1ae4a",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        37,
+        39
+      ],
+      "referenceTarget": [
+        296,
+        312
+      ],
+      "exportTarget": [
+        266.40000000000003,
+        280.8
+      ],
+      "sourceSize": [
+        145,
+        270
+      ],
+      "rotatedSourceBounds": [
+        -101.46982310026958,
+        -102.17692988145613,
+        119.85459941111982,
+        119.85459941111982
+      ],
+      "uniformScale": 1.2036629169846407,
+      "geometricBodySize": [
+        266.40000000000003,
+        267.25111821086267
+      ],
+      "size": [
+        275,
+        276
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        271,
+        272
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "83223e446f2d13cdea90efb03d1126ddb07ebc82db67a3634f3bd7fc887cc500",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-lianyu-270-width12-shorttail-20261029.png"
+    },
+    {
+      "id": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "master": "assets/resources/art/backpack/icons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000066.png",
+      "atlasId": "e027",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "5530f24b7de119c8054f6c6c9688806befec8c9ec2c47413debb8236eb11d538",
+      "referenceSha256": "56fa2364ce50cfd3935019c979c1be72c33285ee6743dbc877e1ef7c27b5fc69",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        30,
+        30
+      ],
+      "referenceTarget": [
+        240,
+        240
+      ],
+      "exportTarget": [
+        240.0,
+        240.0
+      ],
+      "sourceSize": [
+        91,
+        385
+      ],
+      "rotatedSourceBounds": [
+        -139.30003589374988,
+        -139.30003589374988,
+        137.17871555019025,
+        137.8858223313768
+      ],
+      "uniformScale": 0.8658450381876089,
+      "geometricBodySize": [
+        239.3877551020408,
+        240.0
+      ],
+      "size": [
+        248,
+        248
+      ],
+      "alphaBounds": [
+        4,
+        2,
+        246,
+        245
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        -1.0,
+        -0.5
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "37d072ed284ca107ef5c7ee7570123b6d715db78a94642b8e9d96ef03aaf97eb",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-crimson-magic-sword-405-width15-20261028.png"
+    },
+    {
+      "id": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "master": "assets/resources/art/backpack/icons/weapon-fate-blade-360-width13-revised-20261028.png",
+      "reference": "02_装备/名称参考图/命运之刃_items_65.png",
+      "atlasId": "e023",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "0fe144753a78567f3db95fca89ae08ae0c55a2e8d06093b6dd3939795bba6ebf",
+      "referenceSha256": "3b2a0983abcbcd4ed8b4b2cc0b98be8f67c917b74f877ef6d6874aa2ba48ddfa",
+      "referenceAlphaBounds": [
+        0,
+        1,
+        26,
+        30
+      ],
+      "referenceTarget": [
+        208,
+        232
+      ],
+      "exportTarget": [
+        208.0,
+        232.0
+      ],
+      "sourceSize": [
+        59,
+        360
+      ],
+      "rotatedSourceBounds": [
+        -129.7540943477315,
+        -135.41094859722386,
+        112.07642481806779,
+        148.1388706585817
+      ],
+      "uniformScale": 0.8181983702507681,
+      "geometricBodySize": [
+        197.86533665835412,
+        232.0
+      ],
+      "size": [
+        206,
+        240
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        204,
+        238
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "177b0e48faa0b7424a0f114405eaad2a51dfdacb7e79de46583c5b92af05148e",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-fate-blade-360-width13-revised-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-fate-blade-360-width13-revised-20261028.png"
+    },
+    {
+      "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "master": "assets/resources/art/backpack/icons/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "reference": "02_装备/名称参考图/井中月_items_48.png",
+      "atlasId": "e010",
+      "angle": -51,
+      "opticalNudge": [
+        -19.0298183261,
+        4.3118170221
+      ],
+      "masterSha256": "cc86e7117f180e3b32a3af5649f91b4d60c6c4895bc5802eb56eade8ffd8d07c",
+      "referenceSha256": "caf1d38158b12ac63275914dea7e52bc6782b6f0aa66d78d001c98f161ab9a68",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        34,
+        31
+      ],
+      "referenceTarget": [
+        272,
+        248
+      ],
+      "exportTarget": [
+        272.0,
+        248.0
+      ],
+      "sourceSize": [
+        110,
+        308
+      ],
+      "rotatedSourceBounds": [
+        -102.05950711497806,
+        -128.14900425036095,
+        96.39987046280761,
+        135.77263829452352
+      ],
+      "uniformScale": 0.9396728423203236,
+      "geometricBodySize": [
+        186.48688741364018,
+        248.0
+      ],
+      "size": [
+        195,
+        256
+      ],
+      "alphaBounds": [
+        3,
+        2,
+        191,
+        254
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        -17.381803475325768,
+        4.05169735672186
+      ],
+      "displayOffsetAdjustment": [
+        -17.881803475325768,
+        4.05169735672186
+      ],
+      "sha256": "73b9fced92314d30f6b3597fe22bddab9ce84e90c79059547488f702ad40cfed",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png"
+    },
+    {
+      "id": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "master": "assets/resources/art/backpack/icons/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "reference": "02_装备/名称参考图/裁决之杖_items_55.png",
+      "atlasId": "e020",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "812ded2385f72d46562b28c5c000af625169299bd121e0e65b8f05262edf9c29",
+      "referenceSha256": "80470ea150218014dd53ec8809548f64eb1a24b646078da5483f39ad85f18126",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        33,
+        32
+      ],
+      "referenceTarget": [
+        264,
+        256
+      ],
+      "exportTarget": [
+        264.0,
+        256.0
+      ],
+      "sourceSize": [
+        70,
+        354
+      ],
+      "rotatedSourceBounds": [
+        -128.69343417595167,
+        -129.40054095713822,
+        137.17871555019025,
+        139.30003589374988
+      ],
+      "uniformScale": 0.9527333472829271,
+      "geometricBodySize": [
+        253.30526315789476,
+        256.0
+      ],
+      "size": [
+        262,
+        264
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        260,
+        262
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "dbb0c23a77ac78e1833756621ba146c8d8a34c91b12bcc479a6c3b0d4bc8f809",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-judgement-rod-192-width13-nocord-20261028.png"
+    },
+    {
+      "id": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "master": "assets/resources/art/backpack/icons/weapon-dragon-slayer-378-width12-20261029.png",
+      "reference": "02_装备/名称参考图/屠龙_items_57.png",
+      "atlasId": "e024",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 105,
+      "masterSha256": "d3af86b302b510be446d213328c51c905111e3b8017eddb16869c5462ce8c727",
+      "referenceSha256": "2c39d3c18b49b772697e1ddf27d02852a1768d857a34bdc1ac28366c8023572d",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        29,
+        28
+      ],
+      "referenceTarget": [
+        232,
+        224
+      ],
+      "exportTarget": [
+        243.60000000000002,
+        235.20000000000002
+      ],
+      "sourceSize": [
+        116,
+        378
+      ],
+      "rotatedSourceBounds": [
+        -138.59292911256333,
+        -137.17871555019022,
+        154.85638507985394,
+        119.50104602052654
+      ],
+      "uniformScale": 0.8301263223953878,
+      "geometricBodySize": [
+        243.6,
+        213.0766265060241
+      ],
+      "size": [
+        252,
+        222
+      ],
+      "alphaBounds": [
+        2,
+        3,
+        248,
+        219
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        1.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "103e594ba13e056bfae90eb6b2c3454ffa756f9f08008235aeb5ea868c019bbe",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-dragon-slayer-378-width12-20261029.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-dragon-slayer-378-width12-20261029.png"
+    },
+    {
+      "id": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "master": "assets/resources/art/backpack/icons/weapon-kaitian-423-width125-edge-20261029.png",
+      "reference": "06_共享与待确认素材/items/frames/000072.png",
+      "atlasId": "e033",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 105,
+      "masterSha256": "33e87f2f4edcbff49792a8bde2b9da2e0ce036bc8a07ca18902364ddc2ca559f",
+      "referenceSha256": "84a729873c608bf86ac7e7deafbd75db7289a6e0eb0908fec124dee58856ae47",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        33,
+        30
+      ],
+      "referenceTarget": [
+        264,
+        240
+      ],
+      "exportTarget": [
+        277.2,
+        252.0
+      ],
+      "sourceSize": [
+        151,
+        402
+      ],
+      "rotatedSourceBounds": [
+        -145.31044353383555,
+        -144.603336752649,
+        140.3606960655297,
+        168.64496731299158
+      ],
+      "uniformScale": 0.804473629160316,
+      "geometricBodySize": [
+        229.8148984198646,
+        252.00000000000003
+      ],
+      "size": [
+        238,
+        261
+      ],
+      "alphaBounds": [
+        2,
+        3,
+        236,
+        259
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.5
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "da688f9b680cb4e29f7f16e3356799ecc225b131e658e90fa9564877332ce877",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-kaitian-423-width125-edge-20261029.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-kaitian-423-width125-edge-20261029.png"
+    },
+    {
+      "id": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "master": "assets/resources/art/backpack/icons/weapon-king-blade-381-width12-v2-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/001420.png",
+      "atlasId": "e042",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "88193dac1ebf3888528364dc127be3da75f112a5850d5dceee5c137e8ca4e1ac",
+      "referenceSha256": "135c14e04c041860024a620b4b5e7a2546ef61ed3fedb24ca62fd4f458a7b859",
+      "referenceAlphaBounds": [
+        2,
+        0,
+        32,
+        30
+      ],
+      "referenceTarget": [
+        240,
+        240
+      ],
+      "exportTarget": [
+        240.0,
+        240.0
+      ],
+      "sourceSize": [
+        149,
+        390
+      ],
+      "rotatedSourceBounds": [
+        -138.9464825031566,
+        -138.9464825031566,
+        160.15968593875303,
+        160.15968593875303
+      ],
+      "uniformScale": 0.8023906736868623,
+      "geometricBodySize": [
+        240.0,
+        240.0
+      ],
+      "size": [
+        248,
+        248
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        246,
+        246
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        0.0,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "b291855fc36e7796e4221e3e88c60955b620d5622d22610b08cbc05c4c56bb4a",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-king-blade-381-width12-v2-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-king-blade-381-width12-v2-20261028.png"
+    },
+    {
+      "id": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "master": "assets/resources/art/backpack/icons/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000828.png",
+      "atlasId": "e041",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "masterSha256": "a5d57122a489290edd9e0713f066b2488e0a2e3a5c8cef2e7ecadfa4ba3563fc",
+      "referenceSha256": "78944afb0994fd20db7da90b88400d492cee4f2f4ede7d1f02d9a114ddbc703b",
+      "referenceAlphaBounds": [
+        0,
+        0,
+        32,
+        30
+      ],
+      "referenceTarget": [
+        256,
+        240
+      ],
+      "exportTarget": [
+        256.0,
+        240.0
+      ],
+      "sourceSize": [
+        164,
+        411
+      ],
+      "rotatedSourceBounds": [
+        -148.1388706585817,
+        -148.1388706585817,
+        147.43176387739516,
+        148.1388706585817
+      ],
+      "uniformScale": 0.8100507278509375,
+      "geometricBodySize": [
+        239.4272076372315,
+        240.0
+      ],
+      "size": [
+        248,
+        248
+      ],
+      "alphaBounds": [
+        4,
+        3,
+        245,
+        245
+      ],
+      "displayRotation": 0,
+      "displayOffset": [
+        -0.5,
+        0.0
+      ],
+      "displayOffsetAdjustment": [
+        0.0,
+        0.0
+      ],
+      "sha256": "dd8fe5949b005ae9c8920869565ceb0c073c2664ef10c741a157c6bec383e750",
+      "runtime": "assets/resources/art/backpack/derived-weapons/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "output": "art-source/weapons/weapon-inventory-derived-20261102/generated/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png"
+    }
+  ]
+}

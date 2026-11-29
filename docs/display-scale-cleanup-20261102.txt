@@ -1,0 +1,24 @@
+Project 显示倍率整理 — display-scale-cleanup-20261102
+
+用户授权：只改 Project，保持当前显示大小和位置不变；可调倍率最多一位小数；清理旧基准和无用代码，Demo 不动。
+
+唯一可调入口：assets/scripts/DisplaySettings.ts → DISPLAY_MULTIPLIERS。
+actors：场景人物、怪物及跟随的场景特效。手持装备随人物骨骼，不再添加额外手持倍率。
+equipmentIcons：背包、穿戴槽、详情图标统一倍率。
+characterPreview：装备页展示人物及其手持武器、衣服。
+dropEquipment：掉落装备及对应源像素居中偏移。
+dropEffects：掉落光柱、星点和拾取闪光。
+以上默认均为 1.0；允许 0.9、1.1 等正数，最多一位小数。改源码后重新构建；未新增游戏内调节界面或存档。校验会拒绝 1.05、零、负数、非有限值。
+
+固定几何与可调倍率分开保存。DISPLAY_GEOMETRY 记录已认可的精确源/显示跨度：人物 3250→768，场景特效 325→128，展示人物 100→58，掉落装备 100→38，掉落特效 100→82。它们是密度换算的整数分数记录，运行时不截断小数，不能视为五个可调倍率。
+光柱独立显示基准为444.4，除以固定特效密度取得节点大小；与可调dropEffects分开，因此调整特效倍率不会被除法抵消。原旧0.6和Demo背包121.2不再参与Project运行公式；推导只留在registration.json的历史说明中。
+背包400基准、112/124/210框、角度、居中-2保持。掉落最新统一视觉中心(1.5104895104895104,5.387755102040816)、源像素displayOffset、10/31偏移保持；不恢复早期下移2。人物展示位置(-14,-430)、骨骼、握点、PNG、Shader、战斗和全部地图保持。拾取动画的0.6、战斗射程/碰撞等同值常量含义不同，未改。
+
+清理：未启用BackpackPanel及meta、旧actor-scale-profiles及meta、目录历史layout、无效缩放模式/URL与存储读取/字段按钮、未使用displayScale类型字段；Project DemoGame不再调用始终为0的技能图层高度函数，共享技能源码仍保持原字节。
+
+校准来源：art-source/display/display-scale-cleanup-20261102/registration.json。
+报告：reports/display-scale-cleanup-20261102/。before含本任务开始时实时源码；before/after按Chrome、Edge和1280x900/390x844/320x568记录52件图标/掉落、144换装组合、技能、阴影和提示几何。
+测试入口：npm run test:display-scale（含默认等价、调节隔离、一位小数校验与编译前后实机数据对比）；另运行typecheck、npm test、verify:resources及相关浏览器回归。最终结果见同目录validation/检查日志。
+
+最终验收：Creator exit36/finish-build、typecheck、完整npm test、600资源验证通过。Chrome/Edge各1280x900、390x844、320x568前后对比共179520数值，最大差异0；每组含7人物怪物、52图标与详情、144换装组合、52掉落的7时点、60技能姿态。装备鼠标/触屏事件交互312格/136详情/136穿戴、52装备/4阵容/暂停存储移动回归、20技能路线、80释放检查通过；180刺杀亮芯测量最大横偏2.842170943040401e-14。双浏览器桌面与390各52掉落生命周期、真实攻击两次击杀/同ID重生通过，页面及console错误0。已目视检查手机装备页和金色掉落实拍图。未使用物理手机，未宣称真实移动设备验收。
+运行资产667份中657保持、6修改、删除4、新增2，现665份；所有PNG/骨骼/Atlas/Shader/Battle原字节保持。Demo的assets/tools/docs/art-source共24586文件完整哈希保持。详见preservation.json和validation.json。

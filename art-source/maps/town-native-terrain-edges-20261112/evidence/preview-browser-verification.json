@@ -1,0 +1,569 @@
+{
+  "status": "pass",
+  "browserChannel": "chrome",
+  "result": {
+    "browser": "157.0.8103.50",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "requests": [],
+    "error": null,
+    "assets": {
+      "total": 46,
+      "loaded": 46,
+      "failed": []
+    },
+    "keyboard": [
+      {
+        "key": "ArrowRight",
+        "free": true,
+        "moved": 99.84000000000196
+      },
+      {
+        "key": "ArrowLeft",
+        "free": true,
+        "moved": 99.84000000000196
+      },
+      {
+        "key": "ArrowDown",
+        "free": true,
+        "moved": 99.84000000000196
+      },
+      {
+        "key": "ArrowUp",
+        "free": true,
+        "moved": 66.56000000000131
+      }
+    ],
+    "routes": {
+      "ok": true,
+      "speed": 499.20000000000005,
+      "budget": 8.32,
+      "tickHz": 60,
+      "cell": 21,
+      "spawns": [
+        {
+          "id": "arrival",
+          "valid": true,
+          "reachableCells": 14710
+        }
+      ],
+      "results": [
+        {
+          "target": "strengthen",
+          "kind": "interaction",
+          "from": "arrival",
+          "ok": true,
+          "reachable": true,
+          "reason": null,
+          "ticks": 45,
+          "distance": 369.487,
+          "maxStep": 8.32,
+          "zeroMotionTicks": 0,
+          "blocked": false,
+          "firedEnRoute": [],
+          "end": [
+            2698.5,
+            3349.5
+          ]
+        },
+        {
+          "target": "bloodstone",
+          "kind": "interaction",
+          "from": "arrival",
+          "ok": true,
+          "reachable": true,
+          "reason": null,
+          "ticks": 81,
+          "distance": 670.443,
+          "maxStep": 8.32,
+          "zeroMotionTicks": 0,
+          "blocked": false,
+          "firedEnRoute": [],
+          "end": [
+            3244.5,
+            2845.5
+          ]
+        },
+        {
+          "target": "membership",
+          "kind": "interaction",
+          "from": "arrival",
+          "ok": true,
+          "reachable": true,
+          "reason": null,
+          "ticks": 64,
+          "distance": 531.678,
+          "maxStep": 8.32,
+          "zeroMotionTicks": 0,
+          "blocked": false,
+          "firedEnRoute": [],
+          "end": [
+            2992.5,
+            3013.5
+          ]
+        },
+        {
+          "target": "recycle",
+          "kind": "interaction",
+          "from": "arrival",
+          "ok": true,
+          "reachable": true,
+          "reason": null,
+          "ticks": 54,
+          "distance": 442.447,
+          "maxStep": 8.32,
+          "zeroMotionTicks": 0,
+          "blocked": false,
+          "firedEnRoute": [],
+          "end": [
+            2761.5,
+            3706.5
+          ]
+        },
+        {
+          "target": "portal",
+          "kind": "interaction",
+          "from": "arrival",
+          "ok": true,
+          "reachable": true,
+          "reason": null,
+          "ticks": 8,
+          "distance": 63.329,
+          "maxStep": 8.32,
+          "zeroMotionTicks": 0,
+          "blocked": false,
+          "firedEnRoute": [],
+          "end": [
+            3013.5,
+            3370.5
+          ]
+        }
+      ],
+      "portals": []
+    },
+    "ysort": {
+      "status": "pass",
+      "object": "prop-017",
+      "pixel": [
+        3258,
+        2112,
+        2114
+      ],
+      "behind": {
+        "withActor": [
+          61,
+          104,
+          36,
+          255
+        ],
+        "withoutActor": [
+          61,
+          104,
+          36,
+          255
+        ]
+      },
+      "front": {
+        "withActor": [
+          242,
+          245,
+          234,
+          255
+        ],
+        "withoutActor": [
+          62,
+          105,
+          36,
+          255
+        ]
+      }
+    },
+    "snapshot": {
+      "schema": "generate2dmap.scene_snapshot.v1",
+      "runtime": {
+        "name": "map-runtime",
+        "version": "1.1.2"
+      },
+      "world": {
+        "width": 6144,
+        "height": 6144,
+        "actorRadius": 41.6,
+        "ySquash": 1,
+        "cell": 21,
+        "tickHz": 60,
+        "solids": 386,
+        "portals": 0,
+        "oneWay": false
+      },
+      "actor": {
+        "x": 3063,
+        "y": 3410,
+        "valid": true,
+        "facing": [
+          0,
+          -1
+        ],
+        "latched": [],
+        "travelled": 366.08,
+        "pathLength": 0
+      },
+      "ready": true,
+      "error": null,
+      "tick": 156,
+      "title": "Town with repaired native terrain edges",
+      "source": {
+        "file": "map-bundle.json",
+        "sha256": "b9c8e10cadc89ef8cbb92a62233567235e8ffa3ef2cc767ee3588019b8cf1f23",
+        "schema": "generate2dmap.map_bundle.v2"
+      },
+      "start": "arrival",
+      "speed": 499.20000000000005,
+      "zoom": 1,
+      "debug": false,
+      "assets": {
+        "total": 46,
+        "loaded": 46,
+        "failed": []
+      },
+      "drawOrder": [
+        "prop-160",
+        "prop-166",
+        "prop-161",
+        "prop-162",
+        "prop-158",
+        "prop-159",
+        "prop-163",
+        "prop-164",
+        "prop-165",
+        "prop-167",
+        "prop-124",
+        "prop-154",
+        "prop-151",
+        "prop-142",
+        "prop-079",
+        "prop-012",
+        "prop-138",
+        "prop-149",
+        "prop-070",
+        "prop-122",
+        "prop-146",
+        "prop-065",
+        "prop-009",
+        "prop-017",
+        "prop-091",
+        "prop-008",
+        "prop-018",
+        "prop-148",
+        "prop-050",
+        "prop-016",
+        "prop-007",
+        "prop-015",
+        "prop-051",
+        "prop-076",
+        "prop-068",
+        "prop-094",
+        "prop-143",
+        "prop-083",
+        "prop-011",
+        "prop-010",
+        "prop-129",
+        "prop-014",
+        "prop-078",
+        "prop-120",
+        "prop-013",
+        "prop-075",
+        "prop-147",
+        "prop-140",
+        "prop-005",
+        "prop-095",
+        "prop-080",
+        "prop-131",
+        "prop-001",
+        "prop-100",
+        "prop-031",
+        "prop-132",
+        "prop-032",
+        "prop-067",
+        "prop-052",
+        "prop-121",
+        "prop-152",
+        "prop-111",
+        "prop-135",
+        "prop-062",
+        "prop-156",
+        "prop-024",
+        "prop-023",
+        "prop-101",
+        "prop-115",
+        "prop-099",
+        "prop-134",
+        "prop-153",
+        "prop-108",
+        "prop-073",
+        "prop-089",
+        "prop-057",
+        "prop-029",
+        "prop-030",
+        "prop-043",
+        "prop-044",
+        "prop-074",
+        "prop-119",
+        "prop-107",
+        "prop-155",
+        "prop-021",
+        "prop-020",
+        "prop-022",
+        "prop-006",
+        "prop-041",
+        "prop-061",
+        "prop-042",
+        "prop-000",
+        "prop-002",
+        "prop-110",
+        "prop-141",
+        "prop-130",
+        "prop-127",
+        "prop-086",
+        "prop-084",
+        "prop-136",
+        "prop-069",
+        "prop-045",
+        "prop-144",
+        "prop-128",
+        "prop-046",
+        "prop-025",
+        "prop-026",
+        "prop-106",
+        "prop-019",
+        "prop-053",
+        "prop-063",
+        "prop-066",
+        "prop-117",
+        "prop-028",
+        "prop-027",
+        "prop-105",
+        "prop-082",
+        "prop-088",
+        "prop-059",
+        "prop-060",
+        "prop-102",
+        "prop-058",
+        "prop-072",
+        "prop-004",
+        "prop-092",
+        "prop-109",
+        "prop-003",
+        "prop-087",
+        "prop-123",
+        "prop-048",
+        "prop-049",
+        "prop-047",
+        "prop-085",
+        "prop-103",
+        "prop-104",
+        "prop-090",
+        "prop-116",
+        "prop-126",
+        "prop-096",
+        "prop-056",
+        "prop-118",
+        "prop-157",
+        "prop-093",
+        "prop-137",
+        "prop-112",
+        "prop-033",
+        "prop-133",
+        "prop-098",
+        "prop-071",
+        "prop-081",
+        "prop-034",
+        "prop-054",
+        "prop-035",
+        "prop-055",
+        "prop-114",
+        "prop-150",
+        "prop-038",
+        "prop-037",
+        "prop-097",
+        "prop-040",
+        "prop-039",
+        "prop-036",
+        "prop-145",
+        "prop-139",
+        "prop-077",
+        "prop-064",
+        "prop-125",
+        "prop-113",
+        "prop-168",
+        "prop-170",
+        "prop-171",
+        "prop-174",
+        "prop-175",
+        "prop-176",
+        "prop-177",
+        "prop-172",
+        "prop-173",
+        "prop-169"
+      ],
+      "exitsFired": [],
+      "interactionsReached": [
+        "portal"
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 1,
+          "type": "reach",
+          "id": "portal"
+        },
+        {
+          "tick": 8,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 20,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 32,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 44,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 56,
+          "type": "arrive",
+          "id": "arrival"
+        },
+        {
+          "tick": 56,
+          "type": "routes",
+          "ok": true,
+          "failing": 0
+        },
+        {
+          "tick": 58,
+          "type": "arrive",
+          "id": "arrival"
+        }
+      ],
+      "routes": {
+        "ok": true,
+        "speed": 499.20000000000005,
+        "budget": 8.32,
+        "tickHz": 60,
+        "cell": 21,
+        "spawns": [
+          {
+            "id": "arrival",
+            "valid": true,
+            "reachableCells": 14710
+          }
+        ],
+        "results": [
+          {
+            "target": "strengthen",
+            "kind": "interaction",
+            "from": "arrival",
+            "ok": true,
+            "reachable": true,
+            "reason": null,
+            "ticks": 45,
+            "distance": 369.487,
+            "maxStep": 8.32,
+            "zeroMotionTicks": 0,
+            "blocked": false,
+            "firedEnRoute": [],
+            "end": [
+              2698.5,
+              3349.5
+            ]
+          },
+          {
+            "target": "bloodstone",
+            "kind": "interaction",
+            "from": "arrival",
+            "ok": true,
+            "reachable": true,
+            "reason": null,
+            "ticks": 81,
+            "distance": 670.443,
+            "maxStep": 8.32,
+            "zeroMotionTicks": 0,
+            "blocked": false,
+            "firedEnRoute": [],
+            "end": [
+              3244.5,
+              2845.5
+            ]
+          },
+          {
+            "target": "membership",
+            "kind": "interaction",
+            "from": "arrival",
+            "ok": true,
+            "reachable": true,
+            "reason": null,
+            "ticks": 64,
+            "distance": 531.678,
+            "maxStep": 8.32,
+            "zeroMotionTicks": 0,
+            "blocked": false,
+            "firedEnRoute": [],
+            "end": [
+              2992.5,
+              3013.5
+            ]
+          },
+          {
+            "target": "recycle",
+            "kind": "interaction",
+            "from": "arrival",
+            "ok": true,
+            "reachable": true,
+            "reason": null,
+            "ticks": 54,
+            "distance": 442.447,
+            "maxStep": 8.32,
+            "zeroMotionTicks": 0,
+            "blocked": false,
+            "firedEnRoute": [],
+            "end": [
+              2761.5,
+              3706.5
+            ]
+          },
+          {
+            "target": "portal",
+            "kind": "interaction",
+            "from": "arrival",
+            "ok": true,
+            "reachable": true,
+            "reason": null,
+            "ticks": 8,
+            "distance": 63.329,
+            "maxStep": 8.32,
+            "zeroMotionTicks": 0,
+            "blocked": false,
+            "firedEnRoute": [],
+            "end": [
+              3013.5,
+              3370.5
+            ]
+          }
+        ],
+        "portals": []
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Use case: precise-object-edit
+Asset type: a production-ready transparent RGBA background plate for a native Cocos equipment-detail popup.
+Input image: the supplied equipment detail popup is the EXACT EDIT TARGET, not a loose style reference. Its source canvas is 1122 by 1402 pixels.
+Primary request: Remove all dynamic equipment-specific contents and the top-right close button while preserving the existing UI artwork and static Chinese titles as closely as possible. The result is a clean reusable popup background onto which the native game will render real equipment icons, names and stats.
+
+PRESERVE EXACTLY:
+- The 1122x1402 canvas and the source popup's placement and proportions. Do not zoom, recenter, crop, stretch or redesign.
+- The orange-brown painted wooden outer frame, its curved top crest, rounded lower corners, inner cream and tan border rings, highlight strokes, material textures and all corner details.
+- The centered cream title “装备详情” at its existing position, size, styling and outline, with its surrounding wooden title bar.
+- The entire pale ivory parchment interior, including its existing gentle shading and warm hue.
+- The tan rounded section strip around y=543..631 and its static dark-brown text “装备属性” at its exact existing left-aligned position.
+- The large uninterrupted parchment body and its lower rounded inner border.
+
+REMOVE COMPLETELY:
+1. The entire purple square equipment icon and frame, the axe illustration, and every trace of their shadow, approximately x=102..336 and y=276..511. Reconstruct the matching clean parchment underneath.
+2. The equipment name “玄铁战斧”, blue “+3”, subtype “武器 · 战士”, and green “极品” badge, approximately x=370..824 and y=307..478. Reconstruct continuous parchment, not a new box.
+3. Every attribute label and every number below the “装备属性” strip: “攻击”, “防御”, “生命值”, “暴击率”, “攻击速度”, “装备爆率”, and all associated brown digits, green parenthetical bonuses and plus signs. Completely erase all six rows throughout the existing body, approximately x=126..1045 and y=659..1174. Fill with the exact matching plain cream parchment background. The “装备属性” strip and heading above them remain.
+4. The round beige X close button and its shadow at the upper-right of the wooden title bar, approximately x=941..1034 and y=150..242. Replace that button's footprint with seamless orange-brown wooden title-bar texture. Keep the corner ornament above and to the right intact. A separate information icon will be overlaid there later, so do not draw any new button, circle, X, i, hole or recess.
+
+TRANSPARENCY:
+Make the ENTIRE area outside the complete outer wooden popup genuinely transparent RGBA, replacing the original plain dark-brown backdrop. Preserve clean antialiased outer edges. Keep the wooden frame and parchment completely opaque. Do not make the cream paper translucent. Do not paint a checkerboard, white rectangle, colored matte, or new shadow/background outside the popup. Preserve the complete outer silhouette at its original placement.
+
+Constraints:
+This is a precise cleanup for a 1:1 game UI implementation, not a new concept image. Do not alter frame width, section positions, corners, title typography, color palette, material style or layout geometry. Do not add any item art, text, label, button, line, icon, watermark, border or decorative detail. The ONLY visible text in the resulting plate must be the two existing static titles “装备详情” and “装备属性”. All former data regions must be clean continuous parchment. No explanatory notes or design annotations.

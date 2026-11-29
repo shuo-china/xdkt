@@ -1,0 +1,10 @@
+from pathlib import Path
+A=Path('E:/game/Project/art-source/characters/face-animation-20261110')
+p=A/'verify-installed.cjs';s=p.read_text(encoding='utf-8-sig').replace("for(const receipt of read(A+'/registration.json').receipts){","for(const receipt of read(A+'/registration.json').receipts.filter(x=>!x.runtime.endsWith('.atlas'))){")
+s=s.replace("await p.evaluate(()=>window.__project.game.paused=true);","await p.evaluate(()=>window.__project.game.paused=true);\nassert(await p.evaluate(()=>window.__project.game.actors.get(0).skeleton.getCurrent(2)?.animation.name==='face_blink'),'Independent blink track missing');\nassert.equal(await p.evaluate(()=>window.__project.game.actors.get(0).skeleton.skeletonData.atlasText),fs.readFileSync(A+'/candidate/human.atlas','utf8'),'Compiled atlas differs');")
+p.write_text(s,encoding='utf-8')
+h=(A.parent/'head-only-20261110/character-remake-preview.html').read_text(encoding='utf-8').replace('只换头，原身体保留','独立眨眼、嘴型及领口修正').replace('当前整头绑定暂不含独立眨眼和嘴型。','眼睛使用独立动画轨道，攻击时切换嘴型。身体、衣服、手套和鞋保持原样。')
+h=h.replace("s.setAnimation(0,name,name!=='die');","s.setAnimation(0,name,name!=='die');s.setAnimation(2,'face_blink',true);")
+h=h.replace('<button id="face">','<button id="blink">眨眼</button><button id="face">')
+h=h.replace("document.querySelectorAll('[data-a]')","document.getElementById('blink').onclick=()=>{if(ready)s.getCurrent(2).trackTime=2.65};document.querySelectorAll('[data-a]')")
+(A/'character-remake-preview.html').write_text(h,encoding='utf-8')

@@ -1,0 +1,35 @@
+{
+  "version": "giant-worm-installed-20261103",
+  "id": "giantWorm",
+  "catalogId": "appr-82",
+  "M": "Lets-Go-Legends 1007",
+  "body": [
+    436,
+    250
+  ],
+  "target": [
+    438,
+    250
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "master": "art-source/monsters/giant-worm-installed-20261103/GiantWormPixels.json",
+      "sha256": "1326cf944552cb92c65c6d263b17fc20e27fd83278e970f1e2cdd3a8b3f76e42"
+    },
+    {
+      "runtime": "assets/resources/spine/giant-worm/GiantWormPixels.atlas",
+      "master": "art-source/monsters/giant-worm-installed-20261103/GiantWormPixels.atlas",
+      "sha256": "6c42cbc002494ed654b42f4433a52b4e7796af99ea4108bfa8373446bce9b310"
+    },
+    {
+      "runtime": "assets/resources/spine/giant-worm/GiantWorm.png",
+      "master": "art-source/monsters/giant-worm-installed-20261103/GiantWorm.png",
+      "sha256": "4141ffe8a15241a4cdaa82c1ee070251187a91a99cc0e3532927d39beda6e939"
+    }
+  ],
+  "animationMethod": "Approved continuous body mesh and eight prolegs sampled at 30fps into Spine 3.8 deform timelines; 27 root/joint marker bones. M has sprites, no native bones. Death authored.",
+  "combat": "Existing creature baseline with independent unit/skill 610082 and projectile 61008201; 400ms hit; 800ms attack cycle; mixed roster unchanged.",
+  "sourceOutput": "E:/game/outputs/giant-worm-20261103",
+  "newImageGenerationsDuringIntegration": 0
+}

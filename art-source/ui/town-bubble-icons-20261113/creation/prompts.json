@@ -1,0 +1,27 @@
+{
+  "route": "builtin-imagegen only",
+  "jobs": [
+    {
+      "key": "armor",
+      "prompt": "Use case: stylized-concept. ONE original fantasy game service pictogram, polished hand-painted 2D mobile RPG icon matching the warm copper/gold and cream/red/green palette of the supplied service-icon style reference. Single compact centered symbol, square canvas, bold readable chunky shapes with a fine dark-brown outline, soft upper-left light, restrained material shading, no cast glow or shadow outside the symbol. True transparent alpha with generous clear edge padding. Readable when reduced to 48 pixels. No bubble, button, frame, floor, label, lettering, words, numbers, logo or extra scenery. This is a small UI pictogram, not a scene or building. Subject: a short cream-colored medieval tunic/shirt with green shoulder trim, a brown laced collar and a tiny copper clasp. Friendly simple symmetrical shirt silhouette with two short sleeves, clearly recognizable as CLOTHING. Front view. No person, mannequin, hanger, helmet, weapon or necklace. Keep the tunic broad, not a narrow full-length robe.",
+      "references": [
+        "E:\\game\\Project\\art-source\\ui\\town-bubble-icons-20261113\\references\\strengthen.png"
+      ]
+    },
+    {
+      "key": "accessory",
+      "prompt": "Use case: stylized-concept. ONE original fantasy game service pictogram, polished hand-painted 2D mobile RPG icon matching the warm copper/gold and cream/red/green palette of the supplied service-icon style reference. Single compact centered symbol, square canvas, bold readable chunky shapes with a fine dark-brown outline, soft upper-left light, restrained material shading, no cast glow or shadow outside the symbol. True transparent alpha with generous clear edge padding. Readable when reduced to 48 pixels. No bubble, button, frame, floor, label, lettering, words, numbers, logo or extra scenery. This is a small UI pictogram, not a scene or building. Subject: ONE complete broad U-shaped golden necklace with a clear purple teardrop gemstone in a warm gold setting at the bottom center. The chain loop and jewel form one compact symbol for JEWELRY. Frontal clean view, rounded gold links, simple precious shapes. No neck, person, chest, jewelry box, ring, shirt or weapon.",
+      "references": [
+        "E:\\game\\Project\\art-source\\ui\\town-bubble-icons-20261113\\references\\membership.png"
+      ]
+    },
+    {
+      "key": "weapon",
+      "prompt": "Use case: stylized-concept. ONE original fantasy game service pictogram, polished hand-painted 2D mobile RPG icon matching the warm copper/gold and cream/red/green palette of the supplied service-icon style reference. Single compact centered symbol, square canvas, bold readable chunky shapes with a fine dark-brown outline, soft upper-left light, restrained material shading, no cast glow or shadow outside the symbol. True transparent alpha with generous clear edge padding. Readable when reduced to 48 pixels. No bubble, button, frame, floor, label, lettering, words, numbers, logo or extra scenery. This is a small UI pictogram, not a scene or building. Subject: TWO short steel swords crossed diagonally into a balanced X, silver blades with a restrained cool highlight, warm golden guards and short brown wrapped grips. Clear simple weapon-shop symbol. Blades point upward, grips downward; complete tips and pommels inside the canvas. No shield, anvil, hammer, fire, person, banner or extra equipment.",
+      "references": [
+        "E:\\game\\Project\\art-source\\ui\\town-bubble-icons-20261113\\references\\strengthen.png"
+      ]
+    }
+  ],
+  "scope": "Replace merchant text with pictograms; remove teleport caption; existing four service icons and portal pictogram retained"
+}

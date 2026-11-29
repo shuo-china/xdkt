@@ -1,0 +1,1088 @@
+{
+  "status": "按开源服务端公式计算，未确认当前官服采用相同常数；不含装备或增益",
+  "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/internal/world/ability.go",
+  "rounding_source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/internal/world/skill_cast.go#L24",
+  "rounding": "最近整数，恰好.5取偶数，与来源referenceRound一致",
+  "rows": [
+    {
+      "level": 1,
+      "profession": "战士",
+      "max_hp": 19,
+      "max_mp": 15
+    },
+    {
+      "level": 1,
+      "profession": "法师",
+      "max_hp": 16,
+      "max_mp": 18
+    },
+    {
+      "level": 1,
+      "profession": "道士",
+      "max_hp": 17,
+      "max_mp": 13
+    },
+    {
+      "level": 2,
+      "profession": "战士",
+      "max_hp": 24,
+      "max_mp": 18
+    },
+    {
+      "level": 2,
+      "profession": "法师",
+      "max_hp": 18,
+      "max_mp": 24
+    },
+    {
+      "level": 2,
+      "profession": "道士",
+      "max_hp": 20,
+      "max_mp": 14
+    },
+    {
+      "level": 3,
+      "profession": "战士",
+      "max_hp": 30,
+      "max_mp": 21
+    },
+    {
+      "level": 3,
+      "profession": "法师",
+      "max_hp": 20,
+      "max_mp": 30
+    },
+    {
+      "level": 3,
+      "profession": "道士",
+      "max_hp": 23,
+      "max_mp": 15
+    },
+    {
+      "level": 4,
+      "profession": "战士",
+      "max_hp": 37,
+      "max_mp": 25
+    },
+    {
+      "level": 4,
+      "profession": "法师",
+      "max_hp": 22,
+      "max_mp": 38
+    },
+    {
+      "level": 4,
+      "profession": "道士",
+      "max_hp": 27,
+      "max_mp": 17
+    },
+    {
+      "level": 5,
+      "profession": "战士",
+      "max_hp": 44,
+      "max_mp": 29
+    },
+    {
+      "level": 5,
+      "profession": "法师",
+      "max_hp": 25,
+      "max_mp": 46
+    },
+    {
+      "level": 5,
+      "profession": "道士",
+      "max_hp": 31,
+      "max_mp": 20
+    },
+    {
+      "level": 6,
+      "profession": "战士",
+      "max_hp": 52,
+      "max_mp": 32
+    },
+    {
+      "level": 6,
+      "profession": "法师",
+      "max_hp": 27,
+      "max_mp": 55
+    },
+    {
+      "level": 6,
+      "profession": "道士",
+      "max_hp": 35,
+      "max_mp": 23
+    },
+    {
+      "level": 7,
+      "profession": "战士",
+      "max_hp": 60,
+      "max_mp": 35
+    },
+    {
+      "level": 7,
+      "profession": "法师",
+      "max_hp": 30,
+      "max_mp": 65
+    },
+    {
+      "level": 7,
+      "profession": "道士",
+      "max_hp": 40,
+      "max_mp": 26
+    },
+    {
+      "level": 8,
+      "profession": "战士",
+      "max_hp": 69,
+      "max_mp": 39
+    },
+    {
+      "level": 8,
+      "profession": "法师",
+      "max_hp": 33,
+      "max_mp": 76
+    },
+    {
+      "level": 8,
+      "profession": "道士",
+      "max_hp": 45,
+      "max_mp": 31
+    },
+    {
+      "level": 9,
+      "profession": "战士",
+      "max_hp": 79,
+      "max_mp": 43
+    },
+    {
+      "level": 9,
+      "profession": "法师",
+      "max_hp": 36,
+      "max_mp": 88
+    },
+    {
+      "level": 9,
+      "profession": "道士",
+      "max_hp": 50,
+      "max_mp": 35
+    },
+    {
+      "level": 10,
+      "profession": "战士",
+      "max_hp": 89,
+      "max_mp": 46
+    },
+    {
+      "level": 10,
+      "profession": "法师",
+      "max_hp": 39,
+      "max_mp": 101
+    },
+    {
+      "level": 10,
+      "profession": "道士",
+      "max_hp": 56,
+      "max_mp": 41
+    },
+    {
+      "level": 11,
+      "profession": "战士",
+      "max_hp": 100,
+      "max_mp": 49
+    },
+    {
+      "level": 11,
+      "profession": "法师",
+      "max_hp": 42,
+      "max_mp": 115
+    },
+    {
+      "level": 11,
+      "profession": "道士",
+      "max_hp": 62,
+      "max_mp": 46
+    },
+    {
+      "level": 12,
+      "profession": "战士",
+      "max_hp": 111,
+      "max_mp": 53
+    },
+    {
+      "level": 12,
+      "profession": "法师",
+      "max_hp": 45,
+      "max_mp": 129
+    },
+    {
+      "level": 12,
+      "profession": "道士",
+      "max_hp": 68,
+      "max_mp": 53
+    },
+    {
+      "level": 13,
+      "profession": "战士",
+      "max_hp": 123,
+      "max_mp": 57
+    },
+    {
+      "level": 13,
+      "profession": "法师",
+      "max_hp": 49,
+      "max_mp": 145
+    },
+    {
+      "level": 13,
+      "profession": "道士",
+      "max_hp": 75,
+      "max_mp": 59
+    },
+    {
+      "level": 14,
+      "profession": "战士",
+      "max_hp": 136,
+      "max_mp": 60
+    },
+    {
+      "level": 14,
+      "profession": "法师",
+      "max_hp": 52,
+      "max_mp": 161
+    },
+    {
+      "level": 14,
+      "profession": "道士",
+      "max_hp": 82,
+      "max_mp": 67
+    },
+    {
+      "level": 15,
+      "profession": "战士",
+      "max_hp": 149,
+      "max_mp": 63
+    },
+    {
+      "level": 15,
+      "profession": "法师",
+      "max_hp": 56,
+      "max_mp": 178
+    },
+    {
+      "level": 15,
+      "profession": "道士",
+      "max_hp": 89,
+      "max_mp": 75
+    },
+    {
+      "level": 16,
+      "profession": "战士",
+      "max_hp": 163,
+      "max_mp": 67
+    },
+    {
+      "level": 16,
+      "profession": "法师",
+      "max_hp": 60,
+      "max_mp": 196
+    },
+    {
+      "level": 16,
+      "profession": "道士",
+      "max_hp": 97,
+      "max_mp": 83
+    },
+    {
+      "level": 17,
+      "profession": "战士",
+      "max_hp": 177,
+      "max_mp": 71
+    },
+    {
+      "level": 17,
+      "profession": "法师",
+      "max_hp": 64,
+      "max_mp": 215
+    },
+    {
+      "level": 17,
+      "profession": "道士",
+      "max_hp": 105,
+      "max_mp": 92
+    },
+    {
+      "level": 18,
+      "profession": "战士",
+      "max_hp": 192,
+      "max_mp": 74
+    },
+    {
+      "level": 18,
+      "profession": "法师",
+      "max_hp": 68,
+      "max_mp": 235
+    },
+    {
+      "level": 18,
+      "profession": "道士",
+      "max_hp": 113,
+      "max_mp": 102
+    },
+    {
+      "level": 19,
+      "profession": "战士",
+      "max_hp": 208,
+      "max_mp": 77
+    },
+    {
+      "level": 19,
+      "profession": "法师",
+      "max_hp": 72,
+      "max_mp": 255
+    },
+    {
+      "level": 19,
+      "profession": "道士",
+      "max_hp": 122,
+      "max_mp": 112
+    },
+    {
+      "level": 20,
+      "profession": "战士",
+      "max_hp": 224,
+      "max_mp": 81
+    },
+    {
+      "level": 20,
+      "profession": "法师",
+      "max_hp": 77,
+      "max_mp": 277
+    },
+    {
+      "level": 20,
+      "profession": "道士",
+      "max_hp": 131,
+      "max_mp": 123
+    },
+    {
+      "level": 21,
+      "profession": "战士",
+      "max_hp": 241,
+      "max_mp": 85
+    },
+    {
+      "level": 21,
+      "profession": "法师",
+      "max_hp": 81,
+      "max_mp": 299
+    },
+    {
+      "level": 21,
+      "profession": "道士",
+      "max_hp": 140,
+      "max_mp": 134
+    },
+    {
+      "level": 22,
+      "profession": "战士",
+      "max_hp": 258,
+      "max_mp": 88
+    },
+    {
+      "level": 22,
+      "profession": "法师",
+      "max_hp": 86,
+      "max_mp": 323
+    },
+    {
+      "level": 22,
+      "profession": "道士",
+      "max_hp": 150,
+      "max_mp": 146
+    },
+    {
+      "level": 23,
+      "profession": "战士",
+      "max_hp": 276,
+      "max_mp": 91
+    },
+    {
+      "level": 23,
+      "profession": "法师",
+      "max_hp": 91,
+      "max_mp": 347
+    },
+    {
+      "level": 23,
+      "profession": "道士",
+      "max_hp": 160,
+      "max_mp": 158
+    },
+    {
+      "level": 24,
+      "profession": "战士",
+      "max_hp": 295,
+      "max_mp": 95
+    },
+    {
+      "level": 24,
+      "profession": "法师",
+      "max_hp": 96,
+      "max_mp": 372
+    },
+    {
+      "level": 24,
+      "profession": "道士",
+      "max_hp": 170,
+      "max_mp": 171
+    },
+    {
+      "level": 25,
+      "profession": "战士",
+      "max_hp": 314,
+      "max_mp": 99
+    },
+    {
+      "level": 25,
+      "profession": "法师",
+      "max_hp": 101,
+      "max_mp": 398
+    },
+    {
+      "level": 25,
+      "profession": "道士",
+      "max_hp": 181,
+      "max_mp": 185
+    },
+    {
+      "level": 26,
+      "profession": "战士",
+      "max_hp": 334,
+      "max_mp": 102
+    },
+    {
+      "level": 26,
+      "profession": "法师",
+      "max_hp": 106,
+      "max_mp": 425
+    },
+    {
+      "level": 26,
+      "profession": "道士",
+      "max_hp": 192,
+      "max_mp": 199
+    },
+    {
+      "level": 27,
+      "profession": "战士",
+      "max_hp": 354,
+      "max_mp": 105
+    },
+    {
+      "level": 27,
+      "profession": "法师",
+      "max_hp": 111,
+      "max_mp": 453
+    },
+    {
+      "level": 27,
+      "profession": "道士",
+      "max_hp": 203,
+      "max_mp": 213
+    },
+    {
+      "level": 28,
+      "profession": "战士",
+      "max_hp": 375,
+      "max_mp": 109
+    },
+    {
+      "level": 28,
+      "profession": "法师",
+      "max_hp": 117,
+      "max_mp": 481
+    },
+    {
+      "level": 28,
+      "profession": "道士",
+      "max_hp": 215,
+      "max_mp": 229
+    },
+    {
+      "level": 29,
+      "profession": "战士",
+      "max_hp": 397,
+      "max_mp": 113
+    },
+    {
+      "level": 29,
+      "profession": "法师",
+      "max_hp": 122,
+      "max_mp": 511
+    },
+    {
+      "level": 29,
+      "profession": "道士",
+      "max_hp": 227,
+      "max_mp": 244
+    },
+    {
+      "level": 30,
+      "profession": "战士",
+      "max_hp": 419,
+      "max_mp": 116
+    },
+    {
+      "level": 30,
+      "profession": "法师",
+      "max_hp": 128,
+      "max_mp": 541
+    },
+    {
+      "level": 30,
+      "profession": "道士",
+      "max_hp": 239,
+      "max_mp": 261
+    },
+    {
+      "level": 31,
+      "profession": "战士",
+      "max_hp": 442,
+      "max_mp": 119
+    },
+    {
+      "level": 31,
+      "profession": "法师",
+      "max_hp": 134,
+      "max_mp": 572
+    },
+    {
+      "level": 31,
+      "profession": "道士",
+      "max_hp": 252,
+      "max_mp": 277
+    },
+    {
+      "level": 32,
+      "profession": "战士",
+      "max_hp": 465,
+      "max_mp": 123
+    },
+    {
+      "level": 32,
+      "profession": "法师",
+      "max_hp": 140,
+      "max_mp": 604
+    },
+    {
+      "level": 32,
+      "profession": "道士",
+      "max_hp": 265,
+      "max_mp": 295
+    },
+    {
+      "level": 33,
+      "profession": "战士",
+      "max_hp": 489,
+      "max_mp": 127
+    },
+    {
+      "level": 33,
+      "profession": "法师",
+      "max_hp": 146,
+      "max_mp": 637
+    },
+    {
+      "level": 33,
+      "profession": "道士",
+      "max_hp": 278,
+      "max_mp": 312
+    },
+    {
+      "level": 34,
+      "profession": "战士",
+      "max_hp": 514,
+      "max_mp": 130
+    },
+    {
+      "level": 34,
+      "profession": "法师",
+      "max_hp": 152,
+      "max_mp": 671
+    },
+    {
+      "level": 34,
+      "profession": "道士",
+      "max_hp": 292,
+      "max_mp": 331
+    },
+    {
+      "level": 35,
+      "profession": "战士",
+      "max_hp": 539,
+      "max_mp": 133
+    },
+    {
+      "level": 35,
+      "profession": "法师",
+      "max_hp": 159,
+      "max_mp": 706
+    },
+    {
+      "level": 35,
+      "profession": "道士",
+      "max_hp": 306,
+      "max_mp": 350
+    },
+    {
+      "level": 36,
+      "profession": "战士",
+      "max_hp": 565,
+      "max_mp": 137
+    },
+    {
+      "level": 36,
+      "profession": "法师",
+      "max_hp": 165,
+      "max_mp": 742
+    },
+    {
+      "level": 36,
+      "profession": "道士",
+      "max_hp": 320,
+      "max_mp": 369
+    },
+    {
+      "level": 37,
+      "profession": "战士",
+      "max_hp": 591,
+      "max_mp": 141
+    },
+    {
+      "level": 37,
+      "profession": "法师",
+      "max_hp": 172,
+      "max_mp": 778
+    },
+    {
+      "level": 37,
+      "profession": "道士",
+      "max_hp": 335,
+      "max_mp": 389
+    },
+    {
+      "level": 38,
+      "profession": "战士",
+      "max_hp": 618,
+      "max_mp": 144
+    },
+    {
+      "level": 38,
+      "profession": "法师",
+      "max_hp": 179,
+      "max_mp": 816
+    },
+    {
+      "level": 38,
+      "profession": "道士",
+      "max_hp": 350,
+      "max_mp": 410
+    },
+    {
+      "level": 39,
+      "profession": "战士",
+      "max_hp": 646,
+      "max_mp": 147
+    },
+    {
+      "level": 39,
+      "profession": "法师",
+      "max_hp": 186,
+      "max_mp": 854
+    },
+    {
+      "level": 39,
+      "profession": "道士",
+      "max_hp": 365,
+      "max_mp": 431
+    },
+    {
+      "level": 40,
+      "profession": "战士",
+      "max_hp": 674,
+      "max_mp": 151
+    },
+    {
+      "level": 40,
+      "profession": "法师",
+      "max_hp": 193,
+      "max_mp": 893
+    },
+    {
+      "level": 40,
+      "profession": "道士",
+      "max_hp": 381,
+      "max_mp": 453
+    },
+    {
+      "level": 41,
+      "profession": "战士",
+      "max_hp": 703,
+      "max_mp": 155
+    },
+    {
+      "level": 41,
+      "profession": "法师",
+      "max_hp": 200,
+      "max_mp": 933
+    },
+    {
+      "level": 41,
+      "profession": "道士",
+      "max_hp": 397,
+      "max_mp": 475
+    },
+    {
+      "level": 42,
+      "profession": "战士",
+      "max_hp": 732,
+      "max_mp": 158
+    },
+    {
+      "level": 42,
+      "profession": "法师",
+      "max_hp": 207,
+      "max_mp": 974
+    },
+    {
+      "level": 42,
+      "profession": "道士",
+      "max_hp": 413,
+      "max_mp": 498
+    },
+    {
+      "level": 43,
+      "profession": "战士",
+      "max_hp": 762,
+      "max_mp": 161
+    },
+    {
+      "level": 43,
+      "profession": "法师",
+      "max_hp": 215,
+      "max_mp": 1016
+    },
+    {
+      "level": 43,
+      "profession": "道士",
+      "max_hp": 430,
+      "max_mp": 521
+    },
+    {
+      "level": 44,
+      "profession": "战士",
+      "max_hp": 793,
+      "max_mp": 165
+    },
+    {
+      "level": 44,
+      "profession": "法师",
+      "max_hp": 222,
+      "max_mp": 1058
+    },
+    {
+      "level": 44,
+      "profession": "道士",
+      "max_hp": 447,
+      "max_mp": 545
+    },
+    {
+      "level": 45,
+      "profession": "战士",
+      "max_hp": 824,
+      "max_mp": 169
+    },
+    {
+      "level": 45,
+      "profession": "法师",
+      "max_hp": 230,
+      "max_mp": 1102
+    },
+    {
+      "level": 45,
+      "profession": "道士",
+      "max_hp": 464,
+      "max_mp": 570
+    },
+    {
+      "level": 46,
+      "profession": "战士",
+      "max_hp": 856,
+      "max_mp": 172
+    },
+    {
+      "level": 46,
+      "profession": "法师",
+      "max_hp": 238,
+      "max_mp": 1146
+    },
+    {
+      "level": 46,
+      "profession": "道士",
+      "max_hp": 482,
+      "max_mp": 595
+    },
+    {
+      "level": 47,
+      "profession": "战士",
+      "max_hp": 888,
+      "max_mp": 175
+    },
+    {
+      "level": 47,
+      "profession": "法师",
+      "max_hp": 246,
+      "max_mp": 1192
+    },
+    {
+      "level": 47,
+      "profession": "道士",
+      "max_hp": 500,
+      "max_mp": 620
+    },
+    {
+      "level": 48,
+      "profession": "战士",
+      "max_hp": 921,
+      "max_mp": 179
+    },
+    {
+      "level": 48,
+      "profession": "法师",
+      "max_hp": 254,
+      "max_mp": 1238
+    },
+    {
+      "level": 48,
+      "profession": "道士",
+      "max_hp": 518,
+      "max_mp": 647
+    },
+    {
+      "level": 49,
+      "profession": "战士",
+      "max_hp": 955,
+      "max_mp": 183
+    },
+    {
+      "level": 49,
+      "profession": "法师",
+      "max_hp": 262,
+      "max_mp": 1285
+    },
+    {
+      "level": 49,
+      "profession": "道士",
+      "max_hp": 537,
+      "max_mp": 673
+    },
+    {
+      "level": 50,
+      "profession": "战士",
+      "max_hp": 989,
+      "max_mp": 186
+    },
+    {
+      "level": 50,
+      "profession": "法师",
+      "max_hp": 271,
+      "max_mp": 1333
+    },
+    {
+      "level": 50,
+      "profession": "道士",
+      "max_hp": 556,
+      "max_mp": 701
+    },
+    {
+      "level": 51,
+      "profession": "战士",
+      "max_hp": 1024,
+      "max_mp": 189
+    },
+    {
+      "level": 51,
+      "profession": "法师",
+      "max_hp": 279,
+      "max_mp": 1382
+    },
+    {
+      "level": 51,
+      "profession": "道士",
+      "max_hp": 575,
+      "max_mp": 728
+    },
+    {
+      "level": 52,
+      "profession": "战士",
+      "max_hp": 1059,
+      "max_mp": 193
+    },
+    {
+      "level": 52,
+      "profession": "法师",
+      "max_hp": 288,
+      "max_mp": 1432
+    },
+    {
+      "level": 52,
+      "profession": "道士",
+      "max_hp": 595,
+      "max_mp": 757
+    },
+    {
+      "level": 53,
+      "profession": "战士",
+      "max_hp": 1095,
+      "max_mp": 197
+    },
+    {
+      "level": 53,
+      "profession": "法师",
+      "max_hp": 297,
+      "max_mp": 1482
+    },
+    {
+      "level": 53,
+      "profession": "道士",
+      "max_hp": 615,
+      "max_mp": 785
+    },
+    {
+      "level": 54,
+      "profession": "战士",
+      "max_hp": 1132,
+      "max_mp": 200
+    },
+    {
+      "level": 54,
+      "profession": "法师",
+      "max_hp": 306,
+      "max_mp": 1534
+    },
+    {
+      "level": 54,
+      "profession": "道士",
+      "max_hp": 635,
+      "max_mp": 815
+    },
+    {
+      "level": 55,
+      "profession": "战士",
+      "max_hp": 1169,
+      "max_mp": 203
+    },
+    {
+      "level": 55,
+      "profession": "法师",
+      "max_hp": 315,
+      "max_mp": 1586
+    },
+    {
+      "level": 55,
+      "profession": "道士",
+      "max_hp": 656,
+      "max_mp": 845
+    },
+    {
+      "level": 56,
+      "profession": "战士",
+      "max_hp": 1207,
+      "max_mp": 207
+    },
+    {
+      "level": 56,
+      "profession": "法师",
+      "max_hp": 324,
+      "max_mp": 1639
+    },
+    {
+      "level": 56,
+      "profession": "道士",
+      "max_hp": 677,
+      "max_mp": 875
+    },
+    {
+      "level": 57,
+      "profession": "战士",
+      "max_hp": 1245,
+      "max_mp": 211
+    },
+    {
+      "level": 57,
+      "profession": "法师",
+      "max_hp": 333,
+      "max_mp": 1693
+    },
+    {
+      "level": 57,
+      "profession": "道士",
+      "max_hp": 698,
+      "max_mp": 906
+    },
+    {
+      "level": 58,
+      "profession": "战士",
+      "max_hp": 1284,
+      "max_mp": 214
+    },
+    {
+      "level": 58,
+      "profession": "法师",
+      "max_hp": 343,
+      "max_mp": 1748
+    },
+    {
+      "level": 58,
+      "profession": "道士",
+      "max_hp": 720,
+      "max_mp": 938
+    },
+    {
+      "level": 59,
+      "profession": "战士",
+      "max_hp": 1324,
+      "max_mp": 217
+    },
+    {
+      "level": 59,
+      "profession": "法师",
+      "max_hp": 352,
+      "max_mp": 1804
+    },
+    {
+      "level": 59,
+      "profession": "道士",
+      "max_hp": 742,
+      "max_mp": 970
+    },
+    {
+      "level": 60,
+      "profession": "战士",
+      "max_hp": 1364,
+      "max_mp": 221
+    },
+    {
+      "level": 60,
+      "profession": "法师",
+      "max_hp": 362,
+      "max_mp": 1861
+    },
+    {
+      "level": 60,
+      "profession": "道士",
+      "max_hp": 764,
+      "max_mp": 1003
+    }
+  ]
+}

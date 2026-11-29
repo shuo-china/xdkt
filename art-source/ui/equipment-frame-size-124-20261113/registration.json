@@ -1,0 +1,257 @@
+{
+  "revision": "equipment-frame-size-124-20261113",
+  "receipts": [
+    {
+      "runtime": "assets/scripts/BackpackIconLayout.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/BackpackIconLayout.ts",
+      "sha256": "7c85114f4c4aec491246e7440edb82b6ef9b718022c532564200a81fc205ad96"
+    },
+    {
+      "runtime": "assets/scripts/BackpackPanel.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/BackpackPanel.ts",
+      "sha256": "5fa5bde2a0cfcb5b4822ed0cd695e0f381627297be6e2eea7affe41454374e15"
+    },
+    {
+      "runtime": "assets/scripts/PopupSkin.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/PopupSkin.ts",
+      "sha256": "d4d859d98bafc9946de647d0bebe61788b13d32ef31b1bf0e76e5133823355d6"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentReplacementPanel.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/EquipmentReplacementPanel.ts",
+      "sha256": "6da48baea6187d52c45ec9072129edf8b728049f70b3b6d8d51343d7cf398afb"
+    },
+    {
+      "runtime": "assets/scripts/PopupManager.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/PopupManager.ts",
+      "sha256": "9a3e595291418cc22e9922857f10dc6336f458295ca81c2520641cf4ce5ba3fa"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentEnhancementAssets.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/EquipmentEnhancementAssets.ts",
+      "sha256": "df422bdcc4ce098dab3db149c39428331c488ea949f31581867c8367d0b4ff35"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentEnhancementPanel.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/EquipmentEnhancementPanel.ts",
+      "sha256": "b60b755eb5032adf31f4962248d1d8a29557200f368046c065b811f8ff164ef7"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentRecyclePanel.ts",
+      "master": "art-source/ui/equipment-frame-size-124-20261113/runtime/assets/scripts/EquipmentRecyclePanel.ts",
+      "sha256": "622e5b1a1f4782f934085fdd4776eea648270d14ad4b1aab1f8bd65eb57f8324"
+    }
+  ],
+  "previousPreview": {
+    "revision": "equipment-category-align-20261113",
+    "source": "art-source/ui/equipment-category-align-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-popup-taller-20261113/registration.json",
+    "equipmentIconLayoutSource": "art-source/ui/inventory-worn-padding-20pct-20261113/registration.json",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-fluid-width-20261113/registration.json",
+    "popupHeightSource": "art-source/ui/equipment-popup-taller-20261113/registration.json"
+  },
+  "previewBeforeFinalize": {
+    "revision": "equipment-category-align-20261113",
+    "source": "art-source/ui/equipment-category-align-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-popup-taller-20261113/registration.json",
+    "equipmentIconLayoutSource": "art-source/ui/inventory-worn-padding-20pct-20261113/registration.json",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-fluid-width-20261113/registration.json",
+    "popupHeightSource": "art-source/ui/equipment-popup-taller-20261113/registration.json"
+  },
+  "scope": {
+    "revision": "equipment-frame-size-124-20261113",
+    "changed": [
+      "assets/scripts/BackpackIconLayout.ts",
+      "assets/scripts/BackpackPanel.ts",
+      "assets/scripts/EquipmentEnhancementAssets.ts",
+      "assets/scripts/EquipmentEnhancementPanel.ts",
+      "assets/scripts/EquipmentRecyclePanel.ts",
+      "assets/scripts/EquipmentReplacementPanel.ts",
+      "assets/scripts/PopupManager.ts",
+      "assets/scripts/PopupSkin.ts"
+    ],
+    "additionalUnreviewedConcurrentPaths": [
+      "assets/resources/data/maps/mengzhong.json",
+      "assets/resources/data/monster-pixels.json",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json",
+      "assets/resources/spine/sheep-frames/SheepFrames.png",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.json",
+      "assets/scripts/DemoGame.ts"
+    ],
+    "preservedConcurrentFiles": {
+      "assets/resources/data/maps/mengzhong.json": {
+        "sha256": "7cf314e71efc0ee1ff38151999306ccd96aef4f28df33eb66788c621e17b7a5c",
+        "baselineSha256": "72ea819c48c0a2d71d9241358066315a54841702fc01116dfbc2b6be8c4c0417",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/data/maps/mengzhong.json"
+      },
+      "assets/resources/data/monster-pixels.json": {
+        "sha256": "56ad83a98e187eaf9f8cae6fd422af1a9ff75ad4548dff5471830681db83d9f6",
+        "baselineSha256": "72541d065e9cfc2c0b1fe642082092ac7f79d65a7f9596b4893df7a722ee7739",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/data/monster-pixels.json"
+      },
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": {
+        "sha256": "d65bcf48bef52f36394d9c11fd88d86774fa5331e8752380e77bba934ed162d1",
+        "baselineSha256": "bb36b5636766ab164ad64307bb1fccae6cdd2c497043a915f2a1bc35d3ec3278",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png"
+      },
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": {
+        "sha256": "b176bb6730132eb806465c3fb0175abed3bd4016935d519da63d18745e5358da",
+        "baselineSha256": "d2c8a66923be8b19f535ebc1776e1e4edf6739037889ff821a9ea29a3e6eaf3e",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas"
+      },
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": {
+        "sha256": "c0cfc04af46a334b50ba6f94daaa913140e1b845bc56e829773301a15771a0e0",
+        "baselineSha256": "11563e780f65fb2f0b3394dc5b11ae8b75c038aa3cc3de524f3bc4221a6bdd01",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json"
+      },
+      "assets/resources/spine/sheep-frames/SheepFrames.png": {
+        "sha256": "2f6d8138b7cdb15a73aa3150c9cf91c5d0d08763fd0027282b123148f2ace5d8",
+        "baselineSha256": "ca6c80f36503a03513068a21f849ed291a5d359513cc41a510d7cf8453bba5c3",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/sheep-frames/SheepFrames.png"
+      },
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": {
+        "sha256": "73382f45f0c8a64e880d9da7a04f01064d1b5740a320f7f7e30152071a3335d7",
+        "baselineSha256": "1beeedd08fa267d173f8f56b35a70a96e8242597615df5417a29b2518410191b",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/sheep-frames/SheepFramesPixels.atlas"
+      },
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.json": {
+        "sha256": "c4875deeccca270a9ed07586708182185cace99501bcee13dc630f19a84963b2",
+        "baselineSha256": "733859bdac03ed5b901682744c043c700fa03ec7f82873964e8776b8c9d00db7",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/resources/spine/sheep-frames/SheepFramesPixels.json"
+      },
+      "assets/scripts/DemoGame.ts": {
+        "sha256": "3d11e606c6362bc296b3b50071ce20c813381ba3efe406c032a1bf78337f9363",
+        "baselineSha256": "8478d5e8ef0645953d9fec8a42d82231ee013b3adc6f6101c7dcae7f57f68678",
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/assets/scripts/DemoGame.ts"
+      },
+      "resource-manifest.json": {
+        "sha256": "948df5f1a027cdfef910e9f04ec4515d208185d0543ef774243252dc136109ac",
+        "baselineSha256": null,
+        "snapshot": "art-source/ui/equipment-frame-size-124-20261113/concurrent/26c086ce23f1/resource-manifest.json"
+      }
+    },
+    "unreviewedConcurrentCurrentSha256": {
+      "assets/resources/data/maps/mengzhong.json": "7cf314e71efc0ee1ff38151999306ccd96aef4f28df33eb66788c621e17b7a5c",
+      "assets/resources/data/monster-pixels.json": "d1c510b2ddaec62cb298228acfd982630a6615db7ea852e950a13493430d41cc",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "d65bcf48bef52f36394d9c11fd88d86774fa5331e8752380e77bba934ed162d1",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "b176bb6730132eb806465c3fb0175abed3bd4016935d519da63d18745e5358da",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "c0cfc04af46a334b50ba6f94daaa913140e1b845bc56e829773301a15771a0e0",
+      "assets/resources/spine/sheep-frames/SheepFrames.png": "0864fc59e37b08814a450d98b5a4594758f8c4759ce7580df70835b09d20fb69",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": "6843cbe0c73354917bde91917fbe9c169ef51df46f4295c6f0b9856c647e33fd",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.json": "f78bcf7d44c4eb18499dd4c746bcd014900616c3cc1d561e8a9cdb98e6f803bf",
+      "assets/scripts/DemoGame.ts": "3d11e606c6362bc296b3b50071ce20c813381ba3efe406c032a1bf78337f9363",
+      "resource-manifest.json": "b2cc68fa0bf25a8a988bbf5cd0805645ba749f3429f47b38920ccce11d4a5bdb"
+    },
+    "concurrentChangedSinceSnapshot": [
+      "assets/resources/data/monster-pixels.json",
+      "assets/resources/spine/sheep-frames/SheepFrames.png",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas",
+      "assets/resources/spine/sheep-frames/SheepFramesPixels.json",
+      "resource-manifest.json"
+    ],
+    "added": [],
+    "removed": [],
+    "unchangedAssets": 5529,
+    "referenceFrameSize": 124,
+    "previousFrameSize": 112,
+    "increaseRatio": 1.1071428571428572,
+    "columns": 5,
+    "step": 138,
+    "frameGap": 14,
+    "subjectRatio": 0.6,
+    "equipmentArtworkUnchanged": true,
+    "ownArtworkChanges": [],
+    "tallerPopupAndAlignedCategoriesPreserved": true,
+    "sourceMappings": [
+      "BackpackIconLayout.ts",
+      "BackpackPanel.ts",
+      "PopupSkin.ts",
+      "EquipmentReplacementPanel.ts",
+      "PopupManager.ts",
+      "EquipmentEnhancementAssets.ts",
+      "EquipmentEnhancementPanel.ts",
+      "EquipmentRecyclePanel.ts",
+      "ReferencePopup.ts",
+      "EquipmentViews.ts",
+      "EquipmentDetailFaithful.ts"
+    ],
+    "compiledPngs": [
+      "weapon-wood-sword-192-width2-20261028",
+      "weapon-bronze-sword-192-width16-smooth-20261028",
+      "weapon-iron-sword-238-width14-20261028",
+      "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "weapon-bahuang-283-width125-coaxial-20261028",
+      "weapon-lingfeng-332-width14-20261028",
+      "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "weapon-frost-sword-305-width128-20261028",
+      "weapon-lianyu-270-width12-shorttail-20261029",
+      "weapon-crimson-magic-sword-405-width15-20261028",
+      "weapon-fate-blade-360-width13-revised-20261028",
+      "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "weapon-judgement-rod-192-width13-nocord-20261028",
+      "weapon-dragon-slayer-378-width12-20261029",
+      "weapon-kaitian-423-width125-edge-20261029",
+      "weapon-king-blade-381-width12-v2-20261028",
+      "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "outfit-cloth-male-items-8x-20261030",
+      "outfit-light-armor-male-items-8x-20261030",
+      "outfit-war-god-armor-male-8x-20261030",
+      "outfit-tianmo-armor-male-8x-20261030",
+      "outfit-thunder-armor-male-8x-20261030",
+      "outfit-fengtian-armor-male-8x-20261030",
+      "outfit-wangzhe-armor-male-8x-20261030",
+      "outfit-tianlong-holy-robe-male-8x-20261030",
+      "bracelet-iron-bracelet-8x-20261030",
+      "bracelet-large-bracelet-20261030",
+      "bracelet-gold-bracelet-8x-20261030",
+      "bracelet-death-glove-8x-20261030",
+      "bracelet-ghost-glove-8x-20261030",
+      "bracelet-knight-bracelet-8x-20261030",
+      "bracelet-yanluo-glove-8x-20261030",
+      "bracelet-shengzhan-bracelet-8x-20261030",
+      "bracelet-thunder-wristguard-8x-20261030",
+      "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "bracelet-war-god-bracelet-8x-20261030",
+      "bracelet-wangzhe-wristguard-20261030",
+      "bracelet-tianlong-bracer-8x-20261030",
+      "ring-bronze-ring-8x-20261030",
+      "ring-black-crystal-ring-8x-20261030",
+      "ring-gold-ring-8x-20261030",
+      "ring-skull-ring-8x-20261030",
+      "ring-coral-ring-8x-20261030",
+      "ring-dragon-ring-8x-20261030",
+      "ring-power-ring-8x-20261030",
+      "ring-shengzhan-ring-8x-20261030",
+      "ring-thunder-war-ring-8x-20261030",
+      "ring-strengthened-thunder-war-ring-8x-20261030",
+      "ring-war-god-ring-8x-20261030",
+      "ring-wangzhe-war-ring-approved-20261030",
+      "ring-tianlong-war-ring-8x-20261030",
+      "necklace-ghost-necklace-8x-20261103",
+      "necklace-green-necklace-8x-20261103",
+      "necklace-tianlong-necklace-8x-20261103",
+      "necklace-gold-necklace-8x-20261103",
+      "necklace-war-god-necklace-8x-20261103",
+      "necklace-shengzhan-necklace-8x-20261103",
+      "necklace-thunder-necklace-8x-20261103",
+      "necklace-enhanced-thunder-necklace-8x-20261103",
+      "necklace-blue-jade-necklace-8x-20261103",
+      "necklace-traditional-necklace-8x-20261103",
+      "necklace-devil-necklace-8x-20261103",
+      "recovery-stone-tier-01-20261104",
+      "recovery-stone-tier-02-20261104",
+      "recovery-stone-tier-03-20261104",
+      "recovery-stone-tier-04-20261104",
+      "recovery-stone-tier-05-20261104",
+      "recovery-stone-tier-06-20261104",
+      "recovery-stone-tier-07-20261104",
+      "recovery-stone-tier-08-20261104"
+    ]
+  },
+  "browserResults": "reports/equipment-frame-size-124-20261113/browser-validation.json",
+  "policy": "User corrected the request to enlarge equipment frames themselves. All equipment frames share 124px reference (+10.7%), five columns, 14px gaps, 60% subject fit. Preserve aligned categories, taller popup, original art, item/ownership/economy/drop rules."
+}

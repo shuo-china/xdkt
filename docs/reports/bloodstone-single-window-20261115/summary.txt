@@ -1,0 +1,19 @@
+魔血石重复弹窗修复：bloodstone-single-window-20261115
+
+原因：NPC路由先创建装备页和装备详情，再显示升级页；原返回逻辑逐层退出。底栏装备入口还会在升级页显示期间继续激活后面的装备页和详情。
+结果：NPC直接显示升级页，不创建详情层；关闭、Escape、遮罩点击一次退出并释放暂停。装备详情入口仍保留升级→详情的正常返回。所有入口在升级期间隐藏后面的装备页和详情。
+
+自身运行修改仅assets/scripts/PopupManager.ts，0运行新增/删除，0 PNG修改/生成/API/CLI。保留已选第2版双晶石、公共透明间距弹窗、全部经济规则和存档key。4282张基线PNG字节保持。
+同期PickupFeed.ts、centipede-cave.json、map-catalog.json、BloodstoneUpgradePanel.ts会员尺寸修订和85新增资源文件单独记录并保留，不回退；这些并非本任务制作，不认证其完整玩法流程。
+
+最新typecheck、完整npm test、Creator预期退出36及finish-build通过。78完整TS、31完整JSON、12相关原PNG编译一致；46项9400 HTTP SHA一致。
+隔离Chrome 390×844 DPR2、320×568 DPR3、390×1000 DPR1、1280×900 DPR1均通过。NPC气泡及人物真实点按、公共关闭/Escape/遮罩、重复打开、底栏装备真实入口和详情返回、scene来源详情生产方法入口与真实升级点击、开窗变尺寸、刷新全存储保持通过。390另核对冷载入取消与失败重试。最终页面/console error及warn均0。
+测试浏览器为独立headless Chrome上下文；未操作用户正式浏览器或真实存档，未测试实体手机及原生设备触摸。正常测试不消费升级，经济规则由完整npm现有测试覆盖。
+
+before及原设计归档保留。bloodstone-upgrade-active保留已选第2版appearance/source，仅新增navigationRevision/navigationSource。旧bloodstone-selected-second.py只读核验转本修复，拒绝旧写入覆盖。
+复核：python -X utf8 tools/bloodstone-single-window.py verify / compiled / http_verify；node tools/bloodstone-single-window-browser.cjs。
+before-reproduction.json、after-390x844.png、equipment-upgrade-390x844.png、browser.json、scope.json、compiled.json、http.json可查。
+
+较后BloodstoneUpgradePanel.ts会员尺寸布局和map-catalog.json改动已原样保留。同期主构建完成后，本任务再次核对78完整TS/31完整JSON/12相关PNG/46HTTP SHA均与当前源一致（较后差异0），并以该构建再跑四尺寸全部通过；只认证本任务弹窗路由及关闭流程，不认证其他地图或新尺寸美术还原程度。compiled-full-match-at-acceptance.json留此前一致构建的历史证据，compiled.json与browser.json为最终核对。
+
+最后再次核对：魔血石PopupManager及当前升级面板/公共模板/经济依赖与已测试构建一致，46 HTTP身份通过。期间PickupFeed.ts所有者继续更新源码，最终compiled.json单列这1处较后TS差异（JSON差异0），未用已测试旧拾取源码覆盖当前工作，不认证其较后完整流程。

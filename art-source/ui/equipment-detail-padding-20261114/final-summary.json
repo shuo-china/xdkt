@@ -1,0 +1,763 @@
+{
+  "status": "pass",
+  "revision": "equipment-detail-padding-20261114",
+  "paddingDesignUnits": 20,
+  "canvasWidthRatio": 0.72,
+  "outerWidth": 581,
+  "contentWidth": 541,
+  "paddingCssAt390": 9.666092943201377,
+  "ownChanged": [
+    "assets/scripts/EquipmentDetailFaithful.ts",
+    "assets/scripts/EquipmentDetailLayout.ts"
+  ],
+  "ownAdded": [],
+  "ownDeleted": [],
+  "existingPngsUnchanged": true,
+  "generationCalls": 0,
+  "browser": {
+    "status": "pass",
+    "matrix": [
+      {
+        "viewport": [
+          320,
+          568
+        ],
+        "empty": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "EquipAction-weapon",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": false,
+              "contentWidth": 541,
+              "height": 551,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 551,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8936510630045332,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 218.50327022375217,
+            "w": 230.0399999999999,
+            "x": 44.98,
+            "y": 127.93530655545204
+          },
+          "close": {
+            "h": 44.06885758998433,
+            "w": 43.999999999999986,
+            "x": 138,
+            "y": 353.57661464495294
+          },
+          "action": {
+            "h": 44.06885758998433,
+            "w": 110.86265060240964,
+            "x": 104.37070567986233,
+            "y": 287.92084333705196
+          }
+        },
+        "full": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "ReferenceWearPreview",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": true,
+              "contentWidth": 541,
+              "height": 794,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 794,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8936510630045332,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "+5"
+                },
+                {
+                  "key": "criticalRateBps",
+                  "label": "准确",
+                  "value": "+2"
+                },
+                {
+                  "key": "dropRateBonusBps",
+                  "label": "幸运",
+                  "value": "+1"
+                }
+              ],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 314.8667814113598,
+            "w": 230.0399999999999,
+            "x": 44.98,
+            "y": 79.75355096164822
+          },
+          "close": {
+            "h": 44.06885758998435,
+            "w": 43.999999999999986,
+            "x": 138,
+            "y": 401.7583702387567
+          }
+        }
+      },
+      {
+        "viewport": [
+          1280,
+          900
+        ],
+        "empty": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "EquipAction-weapon",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": false,
+              "contentWidth": 541,
+              "height": 551,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 551,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8922547332185886,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 345.50829604130814,
+            "w": 364.50000000000006,
+            "x": 457.75,
+            "y": 211.6514440228899
+          },
+          "close": {
+            "h": 52.82639999999998,
+            "w": 52.852500000000006,
+            "x": 613.57375,
+            "y": 568.4467624394133
+          },
+          "action": {
+            "h": 60.1974526678141,
+            "w": 175.66265060240963,
+            "x": 551.8549913941481,
+            "y": 469.371788256969
+          }
+        },
+        "full": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "ReferenceWearPreview",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": true,
+              "contentWidth": 541,
+              "height": 794,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 794,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8922547332185886,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "+5"
+                },
+                {
+                  "key": "criticalRateBps",
+                  "label": "准确",
+                  "value": "+2"
+                },
+                {
+                  "key": "dropRateBonusBps",
+                  "label": "幸运",
+                  "value": "+1"
+                }
+              ],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 497.88309810671257,
+            "w": 364.50000000000006,
+            "x": 457.75,
+            "y": 135.46404299018775
+          },
+          "close": {
+            "h": 52.82639999999998,
+            "w": 52.852500000000006,
+            "x": 613.57375,
+            "y": 644.6341634721155
+          }
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "empty": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "EquipAction-weapon",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": false,
+              "contentWidth": 541,
+              "height": 551,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 551,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8922547332185886,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 266.3008605851978,
+            "w": 280.8,
+            "x": 54.60000000000001,
+            "y": 236.65061495835403
+          },
+          "close": {
+            "h": 44.00000000000006,
+            "w": 44,
+            "x": 173,
+            "y": 511.6509591924331
+          },
+          "action": {
+            "h": 46.3972461273666,
+            "w": 135.32530120481923,
+            "x": 127.09569707401032,
+            "y": 435.28882494114225
+          }
+        },
+        "full": {
+          "snapshot": {
+            "actions": [
+              {
+                "id": "ReferenceWearPreview",
+                "label": "穿戴",
+                "variant": "blue"
+              }
+            ],
+            "design": {
+              "additionalVisible": true,
+              "contentWidth": 541,
+              "height": 794,
+              "maxCanvasWidth": 0.72,
+              "naturalHeight": 794,
+              "padding": {
+                "bottom": 20,
+                "left": 20,
+                "right": 20,
+                "top": 20
+              },
+              "referenceOrigin": [
+                0,
+                0
+              ],
+              "scale": 0.8922547332185886,
+              "width": 581
+            },
+            "enhancementLevel": 0,
+            "hero": {
+              "height": 190,
+              "visibleExtent": 166,
+              "width": 192
+            },
+            "informationAvailable": false,
+            "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+            "name": "天龙圣剑",
+            "requiredLevel": 60,
+            "revision": "equipment-detail-padding-20261114",
+            "rows": [
+              {
+                "base": [
+                  8,
+                  60
+                ],
+                "exceptionalCurrent": [
+                  0,
+                  0
+                ],
+                "key": "attack",
+                "label": "攻击",
+                "natural": [
+                  0,
+                  0
+                ],
+                "parts": [
+                  {
+                    "exceptional": false,
+                    "text": "8"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "-"
+                  },
+                  {
+                    "exceptional": false,
+                    "text": "60"
+                  }
+                ],
+                "reinforcement": [
+                  0,
+                  0
+                ],
+                "total": [
+                  8,
+                  60
+                ],
+                "value": "8-60"
+              }
+            ],
+            "scroll": 0,
+            "sections": {
+              "additional": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "+5"
+                },
+                {
+                  "key": "criticalRateBps",
+                  "label": "准确",
+                  "value": "+2"
+                },
+                {
+                  "key": "dropRateBonusBps",
+                  "label": "幸运",
+                  "value": "+1"
+                }
+              ],
+              "basic": [
+                {
+                  "key": "attack",
+                  "label": "攻击",
+                  "value": "8-60"
+                }
+              ],
+              "requiredLevel": 60
+            },
+            "type": "部位：武器"
+          },
+          "surface": {
+            "h": 383.74388984509466,
+            "w": 280.8,
+            "x": 54.60000000000001,
+            "y": 177.92910032840564
+          },
+          "close": {
+            "h": 44,
+            "w": 44,
+            "x": 173,
+            "y": 570.3724738223815
+          }
+        }
+      }
+    ],
+    "publicReturn": true,
+    "storageUnchanged": true,
+    "logs": []
+  },
+  "typecheck": "pass",
+  "npmTest": "pass",
+  "creatorExit": 36,
+  "finishBuild": "pass",
+  "httpIdentities": 160,
+  "build": {
+    "port": 9539,
+    "path": "E:/game/outputs/equipment-detail-padding-20261114/creator-final/web-desktop"
+  },
+  "publication": "Staged full build was retained because concurrent world-map TS/JSON advanced; a newer existing main build already contained all nine exact related UI sources and all checked resources. Adopted after 160 HTTP identities, without promoting stale world-map files.",
+  "userRealBrowserOrSavesOperated": false,
+  "physicalPhoneTested": false
+}

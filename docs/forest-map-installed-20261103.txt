@@ -1,0 +1,46 @@
+Project 森林地图接入 · forest-map-installed-20261103
+
+入口：http://127.0.0.1:9400/?map=noviceCamp&monster=mixed
+游戏左侧“地图 · 当前名称”打开统一地图列表，可切换新手森林、盟重省与战斗测试场。
+未指定 map 时仍进入原战斗测试场；未知 ID 回退到目录指定的默认地图。
+切换地图重新进入目标地图的出生点并开始该地图战斗；装备、技能设置继续使用 Project 已有本地保存。
+
+地图来源与内容
+直接复制 Demo 已确认 forest-approved-v4-20261103 布局及 forest-shore-native-transition-20261103 湖岸过渡。
+192×192 世界、256 地表分块、3329 深度物件、271 张独立 PNG，PNG 原字节、脚点、渲染尺寸和完整碰撞网格保持。
+中央贯通通路、上方扩展空地、湖岸纹理过渡均沿用当前确认版。没有生成新图，没有改动 Demo。
+人物尺寸、怪物数值、战斗和掉落沿用 Project；当前森林配置鸡、鹿、红蛇各 2，只适配固定出生点。
+森林的数量输入只读，调试阵容替换仍保留六个固定出生点；测试场继续支持自由设置数量。
+盟重省保持安全地图、原布局与 21 个预留位置；未绑定或开放主城传送台。
+
+后续新增地图
+统一目录：assets/resources/data/map-catalog.json。
+新增独立地图 JSON 和对应素材后，在 maps 数组注册：
+{"id":"newMap","name":"地图名称","resource":"data/maps/new-map","mode":"field","description":"地图介绍"}
+id 唯一，resource 不带 .json；地图沿用 MapConfig 与 SharedMapScene 的 scene / collisionGrid / heroSpawn / 各种 Spawns 格式。
+field 使用地图固定出生点；safe 为安全地图；arena 使用已有数量生成器。默认入口由 defaultId 指定。
+菜单和调试地图链接自动读取目录，不需要在 DemoGame 添加地图分支。
+仅加载当前选中地图的 JSON 与场景素材，不会预加载整个目录的所有地图。
+本轮已用测试中的第四张虚拟地图验证注册即可加载与显示名称，无须更改加载器。
+常规地图须配置 Project 已支持的怪物类型；新增怪物或新玩法仍需其相应资源和代码。
+增加目录/JSON/PNG 后按正常 Cocos 流程导入并构建。
+
+维护与验证
+python -X utf8 tools/forest-map.py install
+python -X utf8 tools/forest-map.py verify
+python -X utf8 tools/forest-map.py compiled
+node tools/map-catalog-test.cjs
+node tools/map-browser-test.cjs
+npm run typecheck
+npm test
+npm run build
+
+install 首次冻结 Demo 地图快照与素材校验值；重复执行保留目录中其他地图注册项，源素材改变会报错要求复核。
+Project/art-source/maps/forest-map-active.json 为森林来源入口；运行目录 map-catalog.json 为地图注册入口。
+reports/forest-map-installed-20261103 保存来源、范围、编译、逻辑和浏览器验证。
+湖面仍为静态材质，沿用 Demo 当前呈现；切换地图未保存每张地图的现场战斗状态。
+
+验证结果：Creator 退出36、finish-build、类型检查、完整 npm 测试、1404资源检查、271编译PNG字节一致、1481运行文件重复导入幂等通过。
+16区半径.65连通59173格；Project 45秒战斗34杀与重生通过；盟重省安全地图和21预留位置回归通过。
+Chrome/Edge × 桌面/390 共56视图，移动、模拟触屏、暂停返回、三地图切换、装备技能保存、出生保持、300/5600ms同ID击杀掉落拾取重生、刷新均通过，0页面错误；未测物理手机。
+本任务新增552运行文件、只改两份既有地图接入TS；同时进行的项链图标改动（EquipmentViews、PopupSkin、PNG/meta）完整保留并在scope报告另列。Demo3411运行文件全部保持。

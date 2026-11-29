@@ -1,0 +1,52 @@
+{
+  "item": "金项链",
+  "catalog_entry": "E:/game/传奇图鉴.html",
+  "catalog_record": "E:/game/传奇图鉴/AI索引/图鉴项链.json",
+  "catalog_id": "necklaces-0027",
+  "source": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\000222.png",
+  "source_image_type": "items",
+  "source_canvas": [
+    24,
+    21
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    24,
+    21
+  ],
+  "source_body_size": [
+    24,
+    21
+  ],
+  "scale": 8,
+  "final_canvas": [
+    192,
+    168
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    192,
+    168
+  ],
+  "references": [
+    "E:/game/outputs/mir-accessory-prompt-20261030/references/王室戒指.png",
+    "E:/game/outputs/mir-accessory-prompt-20261030/references/兽牙项链.png"
+  ],
+  "generation": "built-in image_gen, transparent_background=true",
+  "generated_canvas": [
+    1340,
+    1174
+  ],
+  "generated_alpha_bbox": [
+    0,
+    6,
+    1340,
+    1150
+  ],
+  "postprocessing": "Trim generated alpha bounds; resize to exact requested body dimensions with premultiplied-alpha Lanczos; no padding.",
+  "prompt": "prompt.txt",
+  "final": "E:\\game\\outputs\\gold-necklace-8x-20261103\\金项链.png",
+  "sha256": "2799a3b72f4275991bc860ded79b0f8669a7facb6a32718c537b3508023c7cef"
+}

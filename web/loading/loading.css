@@ -1,0 +1,151 @@
+body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-footer {visibility:hidden;}
+.cloud-role-shade {
+    position: fixed; inset: 0; z-index: 10010; display: grid; place-items: center;
+    padding: max(12px,env(safe-area-inset-top)) 8px max(64px,calc(env(safe-area-inset-bottom) + 64px));
+    box-sizing: border-box; background: #20180e70; color: #603416;
+    font-family: "Microsoft YaHei","PingFang SC",sans-serif;
+}
+.cloud-role-panel, .game-loading[data-save-failure="yes"] .loading-footer {
+    border: solid transparent; border-width: 53px 15px 19px;
+    border-image: url("./receipt-frame.webp") 83 20 35 fill / 53px 15px 19px stretch;
+    box-sizing: border-box; color: #603416; text-align: center;
+}
+.cloud-role-panel {
+    position: relative; width: min(94vw, 460px, 62vh); max-height: calc(100dvh - 86px);
+    display: flex; flex-direction: column; padding: 7px 7px 10px; outline: none;
+}
+.cloud-role-panel h2, .save-failure-title {
+    position: absolute; top: -52px; left: 0; right: 0; margin: 0; line-height: 44px;
+    font-size: clamp(18px,5vw,23px); color: #643011;
+}
+.receipt-body {min-height: 0; overflow: auto; overscroll-behavior: contain;}
+.receipt-body p {margin: 10px 0; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere;}
+.receipt-compare {overflow-x:auto; overscroll-behavior-x:contain;}
+.receipt-compare table {width:100%;border-collapse:collapse;table-layout:auto;font-size:clamp(13px,3.8vw,16px);}
+.receipt-compare th,.receipt-compare td {padding:7px 4px;border:1px solid #d5ae7e;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;}
+.receipt-compare thead th {border:0;min-width:72px;}
+.receipt-compare thead th:first-child {min-width:35px;width:16%;}
+.receipt-compare tbody th {font-size:.89em;white-space:nowrap;}
+.receipt-compare label {display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;cursor:pointer;}
+.receipt-compare input {accent-color:#167bbc;width:18px;height:18px;flex:none;}
+.receipt-compare label small {display:block;font:650 13px/1.1 "Microsoft YaHei",sans-serif;color:#754921;}
+.receipt-compare td {min-width:59px;}
+.receipt-actions .receipt-primary,.receipt-actions .receipt-secondary {
+    border:solid transparent;border-width:7px 16px 8px;padding:2px 5px;
+    border-image:url("./receipt-primary.webp") 7 20 8 fill / 7px 16px 8px stretch;
+    background:none;box-shadow:none;
+}
+.receipt-actions .receipt-secondary {border-image-source:url("./receipt-secondary.webp");border-image-slice:7 18 8 fill;}
+.receipt-actions .receipt-primary:disabled {filter:grayscale(1);opacity:.75;}
+.receipt-difference td {font-weight:750;color:#78411b;}
+.receipt-actions {display:grid;gap:7px;justify-items:center;padding-top:5px;}
+.receipt-actions button,.game-loading[data-save-failure="yes"] .loading-actions button {
+    min-height:44px;min-width:min(86%,250px);padding:7px 12px;margin:0;
+    border:1.5px solid #156399;border-radius:8px;box-shadow:inset 0 2px #ffffff55,0 2px #744d2a;
+    background:#368fd7;color:#fff8de;font:700 17px/1.3 "Microsoft YaHei",sans-serif;cursor:pointer;
+}
+.receipt-actions .receipt-secondary,.game-loading[data-save-failure="yes"] .loading-actions .loading-save-export {
+    background:#f7dfb9;color:#683c20;border-color:#ac8154;
+}
+.receipt-actions button:disabled {color:#f7f1e6;background:#8e8578;border-color:#7b7163;cursor:default;}
+.cloud-role-panel .receipt-close {position:absolute;left:50%;bottom:-78px;transform:translateX(-50%);width:48px;height:48px;padding:0;border:0;background:transparent url("./receipt-close.webp") center/contain no-repeat;cursor:pointer;}
+.cloud-role-panel :focus-visible {outline:3px solid #24729d;outline-offset:1px;}
+.save-failure-title {display:none;}
+.game-loading[data-save-failure="yes"] .save-failure-title {display:block;}
+.game-loading[data-save-failure="yes"] .loading-footer {
+    inset-inline:5%;bottom:max(5%,env(safe-area-inset-bottom));padding:5px 8px 10px;text-shadow:none;
+}
+.game-loading[data-save-failure="yes"] .loading-percent,.game-loading[data-save-failure="yes"] progress {display:none;}
+.game-loading[data-save-failure="yes"] .loading-caption {display:block;color:#603416;text-align:center;line-height:1.5;font-size:16px;}
+.game-loading[data-save-failure="yes"] .loading-actions {display:grid;justify-items:center;gap:8px;margin-top:10px;}
+.game-loading {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 40%, #453239, #17121b 66%, #100e13);
+    color: #fff6dd;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    text-align: center;
+    isolation: isolate;
+}
+.game-loading[hidden], .game-loading [hidden] { display: none; }
+.loading-poster {
+    position: relative;
+    width: min(100%, 62vh);
+    height: 100%;
+    isolation: isolate;
+    background: #44303c;
+    box-shadow: 0 0 70px #09080bb3;
+}
+.loading-art, .loading-poster::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.loading-art { z-index: -2; object-fit: cover; object-position: 50% 50%; }
+.loading-poster::after {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(0deg, #17101bea 0%, #21142449 15%, transparent 32%);
+}
+.loading-travel, .loading-destination { display: none; }
+[data-phase="travel"] .loading-travel, [data-phase="travel"] .loading-destination { display: block; }
+[data-phase="travel"] .loading-home, [data-phase="travel"] .loading-title { display: none; }
+.loading-title {
+    position: absolute;
+    top: max(6.5%, env(safe-area-inset-top));
+    inset-inline: 0;
+    margin: 0;
+    color: #ffd25c;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    font-weight: 1000;
+    font-size: clamp(34px, min(14vw, 8vh), 84px);
+    line-height: 1.18;
+    letter-spacing: .025em;
+    -webkit-text-stroke: .10em #60301b;
+    paint-order: stroke fill;
+    text-shadow: 0 .09em #853513, 0 .13em #fff0ae, 0 .18em .12em #3d231665;
+    transform: skew(-6deg) rotate(-3deg);
+}
+.loading-footer {
+    position: absolute;
+    inset-inline: 11%;
+    bottom: max(5.7%, calc(env(safe-area-inset-bottom) + 14px));
+    text-shadow: 0 1px 4px #1c111b, 0 0 9px #261524;
+}
+.loading-destination { margin: 0 0 .6em; font-size: clamp(22px, 3.6vh, 34px); font-weight: 800; letter-spacing: .09em; }
+.loading-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.loading-status, .loading-percent { font-size: clamp(13px, 2vh, 18px); font-weight: 650; }
+.loading-percent { font-variant-numeric: tabular-nums; color: #ffe49c; }
+.loading-progress {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: clamp(9px, 1.45vh, 14px);
+    margin: 6px 0 0;
+    appearance: none;
+    -webkit-appearance: none;
+    overflow: hidden;
+    border: 1px solid #edbe79;
+    border-radius: 100px;
+    background: #2d2028;
+    box-shadow: 0 0 0 2px #412c25, 0 2px 6px #150d16;
+}
+.loading-progress::-webkit-progress-bar { background: #30232a; box-shadow: inset 0 2px 4px #140e15; }
+.loading-progress::-webkit-progress-value { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
+.loading-progress::-moz-progress-bar { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
+.loading-actions button {
+    margin: 10px 4px 0;
+    min-height: 44px;
+    padding: 0 17px;
+    border: 1px solid #dcb178;
+    border-radius: 8px;
+    color: #ffedca;
+    background: #2c2234ed;
+    font: 600 14px "Microsoft YaHei", "PingFang SC", sans-serif;
+}

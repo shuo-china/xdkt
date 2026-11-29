@@ -1,0 +1,24 @@
+{
+  "revision": "equipment-enhancement-five-tabs-direct-close-20261105",
+  "runtimeSha256": {
+    "assets/scripts/EquipmentEnhancementModel.ts": "135d431a9b25fcd51ca5e89a99835a3425ffc028d5a114d05743f88b0e0ff52c",
+    "assets/scripts/EquipmentEnhancementPanel.ts": "49133e24e63dcbbf115181a19b7a6a18ec5f904bc5ec866ae14667cc6d8eeef3",
+    "assets/scripts/PopupManager.ts": "1fa948e094df8e5d38d961b358404f686a7bf233f183e63e5291799bf1fd4a55"
+  },
+  "categories": [
+    "weapon",
+    "outfit",
+    "bracelet",
+    "ring",
+    "necklace"
+  ],
+  "defaultCategory": "weapon",
+  "closeTarget": "scene",
+  "removedEquipmentEntries": [
+    "strengthen",
+    "recycle"
+  ],
+  "pngChanges": 0,
+  "imageGeneration": 0,
+  "paidApiCalls": 0
+}

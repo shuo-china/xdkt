@@ -1,0 +1,35 @@
+{
+  "version": "crimson-short-redraw-20261102",
+  "weaponId": "crimson-magic-sword-405-width15-20261028",
+  "target": "Project",
+  "generator": "built-in image_gen",
+  "generationCount": 1,
+  "prompt": "prompt.txt",
+  "reference": "original.png",
+  "referenceSha256": "84bf77a230859b8f00b166182eeaf0160dcabb35d629a48bfbcec495243cd1fa",
+  "generated": "generated-a1.png",
+  "measurement": "measurement.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/weapons/crimson-magic-sword-405-width15-20261028.png",
+      "master": "art-source/weapons/crimson-short-redraw-20261102/packed.png",
+      "sha256": "33ab06f465f9130170b085aeb6c1839bdc275552eb94486bbaa06215930ee6f3",
+      "before": "2be60616b48652a47d16ba9e548f8ef7731d3b93a3d6c7d462214af53e64c74b"
+    },
+    {
+      "runtime": "assets/resources/art/backpack/icons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "master": "art-source/weapons/crimson-short-redraw-20261102/crimson-short.png",
+      "sha256": "5530f24b7de119c8054f6c6c9688806befec8c9ec2c47413debb8236eb11d538",
+      "before": "84bf77a230859b8f00b166182eeaf0160dcabb35d629a48bfbcec495243cd1fa"
+    },
+    {
+      "runtime": "assets/scripts/WeaponVfxTips.ts",
+      "master": "art-source/weapons/crimson-short-redraw-20261102/WeaponVfxTips.ts",
+      "sha256": "f59b21a3f67c3b49ed9d2676b6e25769073b644d8cf0f836a6b43b580336ae16",
+      "before": "42ad794752368e0a966b152e84e0e08618c867add412957b28c7301e6aa35352"
+    }
+  ],
+  "notes": "New generated blade, one uniform export. Original lower guard/grip/pommel translated intact; existing ID, attributes, shared canvas and density retained. Demo unchanged. Full prompt is prompt.txt. Uniform sampling scale is identical on both axes; the original hilt replaces the generated lower section.",
+  "promptSha256": "cbebd239b0eebdac84934798ffd5a36ce8086de9724456d3e638f7198c4ae00f",
+  "generatedSha256": "819c9bc8cdd817f5351130edee9e2ce1e41ac6b1a81b750cb4559331cf5b9196"
+}

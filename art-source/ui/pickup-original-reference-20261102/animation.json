@@ -1,0 +1,1049 @@
+[
+  {
+    "object_id": 3583361293962470158,
+    "type": "AnimatorController",
+    "data": {
+      "m_Name": "ItemDropSlot_anim",
+      "m_ControllerSize": 912,
+      "m_Controller": {
+        "m_LayerArray": [
+          {
+            "data": {
+              "m_StateMachineIndex": 0,
+              "m_StateMachineSynchronizedLayerIndex": 0,
+              "m_BodyMask": {
+                "word0": 4294967295,
+                "word1": 4294967295,
+                "word2": 524287
+              },
+              "m_SkeletonMask": {
+                "data": {
+                  "m_Data": []
+                }
+              },
+              "m_Binding": 756556552,
+              "(int&)m_LayerBlendingMode": 0,
+              "m_DefaultWeight": 0.0,
+              "m_IKPass": false,
+              "m_SyncedLayerAffectsTiming": false
+            }
+          }
+        ],
+        "m_StateMachineArray": [
+          {
+            "data": {
+              "m_StateConstantArray": [
+                {
+                  "data": {
+                    "m_TransitionConstantArray": [],
+                    "m_BlendTreeConstantIndexArray": [
+                      0
+                    ],
+                    "m_BlendTreeConstantArray": [
+                      {
+                        "data": {
+                          "m_NodeArray": [
+                            {
+                              "data": {
+                                "m_BlendType": 0,
+                                "m_BlendEventID": 4294967295,
+                                "m_BlendEventYID": 4294967295,
+                                "m_ChildIndices": [],
+                                "m_Blend1dData": {
+                                  "data": {
+                                    "m_ChildThresholdArray": []
+                                  }
+                                },
+                                "m_Blend2dData": {
+                                  "data": {
+                                    "m_ChildPositionArray": [],
+                                    "m_ChildMagnitudeArray": [],
+                                    "m_ChildPairVectorArray": [],
+                                    "m_ChildPairAvgMagInvArray": [],
+                                    "m_ChildNeighborListArray": []
+                                  }
+                                },
+                                "m_BlendDirectData": {
+                                  "data": {
+                                    "m_ChildBlendEventIDArray": [],
+                                    "m_NormalizedBlendValues": false
+                                  }
+                                },
+                                "m_ClipID": 0,
+                                "m_Duration": 1.0,
+                                "m_CycleOffset": 0.0,
+                                "m_Mirror": false
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "m_NameID": 957277077,
+                    "m_PathID": 1476812269,
+                    "m_FullPathID": 1476812269,
+                    "m_TagID": 0,
+                    "m_SpeedParamID": 0,
+                    "m_MirrorParamID": 0,
+                    "m_CycleOffsetParamID": 0,
+                    "m_TimeParamID": 0,
+                    "m_Speed": 1.0,
+                    "m_CycleOffset": 0.0,
+                    "m_IKOnFeet": false,
+                    "m_WriteDefaultValues": true,
+                    "m_Loop": true,
+                    "m_Mirror": false
+                  }
+                }
+              ],
+              "m_AnyStateTransitionConstantArray": [],
+              "m_SelectorStateConstantArray": [
+                {
+                  "data": {
+                    "m_TransitionConstantArray": [
+                      {
+                        "data": {
+                          "m_Destination": 0,
+                          "m_ConditionConstantArray": []
+                        }
+                      }
+                    ],
+                    "m_FullPathID": 756556552,
+                    "m_IsEntry": true
+                  }
+                },
+                {
+                  "data": {
+                    "m_TransitionConstantArray": [
+                      {
+                        "data": {
+                          "m_Destination": 30000,
+                          "m_ConditionConstantArray": []
+                        }
+                      }
+                    ],
+                    "m_FullPathID": 756556552,
+                    "m_IsEntry": false
+                  }
+                }
+              ],
+              "m_DefaultState": 0,
+              "m_SynchronizedLayerCount": 1
+            }
+          }
+        ],
+        "m_Values": {
+          "data": {
+            "m_ValueArray": []
+          }
+        },
+        "m_DefaultValues": {
+          "data": {
+            "m_PositionValues": [],
+            "m_QuaternionValues": [],
+            "m_ScaleValues": [],
+            "m_FloatValues": [],
+            "m_IntValues": [],
+            "m_BoolValues": [],
+            "m_EntityIdValues": []
+          }
+        }
+      },
+      "m_TOS": [
+        [
+          2105523844,
+          "GravityWeight"
+        ],
+        [
+          756556552,
+          "Base Layer"
+        ],
+        [
+          0,
+          ""
+        ],
+        [
+          1476812269,
+          "Base Layer.ItemDropSlotFalse"
+        ],
+        [
+          957277077,
+          "ItemDropSlotFalse"
+        ]
+      ],
+      "m_AnimationClips": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 5616901012459126786
+        }
+      ],
+      "m_StateMachineBehaviourVectorDescription": {
+        "m_StateMachineBehaviourRanges": [],
+        "m_StateMachineBehaviourIndices": []
+      },
+      "m_StateMachineBehaviours": [],
+      "m_MultiThreadedStateMachine": true
+    }
+  },
+  {
+    "object_id": 5616901012459126786,
+    "type": "AnimationClip",
+    "data": {
+      "m_Name": "ItemDropSlotFalse_clip",
+      "m_Legacy": false,
+      "m_Compressed": false,
+      "m_UseHighQualityCurve": true,
+      "m_RotationCurves": [],
+      "m_CompressedRotationCurves": [],
+      "m_EulerCurves": [],
+      "m_PositionCurves": [],
+      "m_ScaleCurves": [],
+      "m_FloatCurves": [],
+      "m_PPtrCurves": [],
+      "m_SampleRate": 60.0,
+      "m_WrapMode": 0,
+      "m_Bounds": {
+        "m_Center": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "m_MuscleClipSize": 2752,
+      "m_MuscleClip": {
+        "m_DeltaPose": {
+          "m_RootX": {
+            "t": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "q": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "s": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "m_LookAtPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_LookAtWeight": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "m_GoalArray": [
+            {
+              "m_X": {
+                "t": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "q": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0,
+                  "w": 1.0
+                },
+                "s": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                }
+              },
+              "m_WeightT": 0.0,
+              "m_WeightR": 0.0,
+              "m_HintT": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "m_HintWeightT": 0.0
+            },
+            {
+              "m_X": {
+                "t": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "q": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0,
+                  "w": 1.0
+                },
+                "s": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                }
+              },
+              "m_WeightT": 0.0,
+              "m_WeightR": 0.0,
+              "m_HintT": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "m_HintWeightT": 0.0
+            },
+            {
+              "m_X": {
+                "t": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "q": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0,
+                  "w": 1.0
+                },
+                "s": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                }
+              },
+              "m_WeightT": 0.0,
+              "m_WeightR": 0.0,
+              "m_HintT": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "m_HintWeightT": 0.0
+            },
+            {
+              "m_X": {
+                "t": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "q": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0,
+                  "w": 1.0
+                },
+                "s": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                }
+              },
+              "m_WeightT": 0.0,
+              "m_WeightR": 0.0,
+              "m_HintT": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "m_HintWeightT": 0.0
+            }
+          ],
+          "m_LeftHandPose": {
+            "m_GrabX": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_DoFArray": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "m_Override": 0.0,
+            "m_CloseOpen": 0.0,
+            "m_InOut": 0.0,
+            "m_Grab": 0.0
+          },
+          "m_RightHandPose": {
+            "m_GrabX": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_DoFArray": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "m_Override": 0.0,
+            "m_CloseOpen": 0.0,
+            "m_InOut": 0.0,
+            "m_Grab": 0.0
+          },
+          "m_DoFArray": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_TDoFArray": [
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        },
+        "m_StartX": {
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "q": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "m_StopX": {
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "q": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "m_LeftFootStartX": {
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "q": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "m_RightFootStartX": {
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "q": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "m_AverageSpeed": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_Clip": {
+          "data": {
+            "m_StreamedClip": {
+              "data": [
+                4286578687,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                3379191808,
+                1200398336,
+                0,
+                0,
+                1,
+                3329884160,
+                1150681088,
+                0,
+                0,
+                1028443341,
+                2,
+                0,
+                0,
+                0,
+                0,
+                1114636288,
+                1,
+                0,
+                0,
+                0,
+                1065353216,
+                1062836634,
+                1,
+                1,
+                1121120259,
+                3257450498,
+                0,
+                1065353216,
+                1066331887,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                2139095040,
+                0
+              ],
+              "curveCount": 2,
+              "discreteCurveCount": 0
+            },
+            "m_DenseClip": {
+              "m_FrameCount": 77,
+              "m_CurveCount": 0,
+              "m_SampleRate": 60.0,
+              "m_BeginTime": 0.0,
+              "m_SampleArray": []
+            },
+            "m_ConstantClip": {
+              "data": []
+            }
+          }
+        },
+        "m_StartTime": 0.0,
+        "m_StopTime": 1.25,
+        "m_OrientationOffsetY": 0.0,
+        "m_Level": 0.0,
+        "m_CycleOffset": 0.0,
+        "m_AverageAngularSpeed": 0.0,
+        "m_IndexArray": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "m_ValueArrayDelta": [
+          {
+            "m_Start": 0.0,
+            "m_Stop": 60.0
+          },
+          {
+            "m_Start": 0.0,
+            "m_Stop": 0.0
+          }
+        ],
+        "m_ValueArrayReferencePose": [],
+        "m_Mirror": false,
+        "m_LoopTime": true,
+        "m_LoopBlend": false,
+        "m_LoopBlendOrientation": false,
+        "m_LoopBlendPositionY": false,
+        "m_LoopBlendPositionXZ": false,
+        "m_StartAtOrigin": true,
+        "m_KeepOriginalOrientation": false,
+        "m_KeepOriginalPositionY": true,
+        "m_KeepOriginalPositionXZ": false,
+        "m_HeightFromFeet": false
+      },
+      "m_ClipBindingConstant": {
+        "genericBindings": [
+          {
+            "path": 0,
+            "attribute": 38095219,
+            "script": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "typeID": 224,
+            "customType": 28,
+            "isPPtrCurve": 0,
+            "isIntCurve": 0,
+            "isSerializeReferenceCurve": 0
+          },
+          {
+            "path": 3207170592,
+            "attribute": 1574349066,
+            "script": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "typeID": 225,
+            "customType": 0,
+            "isPPtrCurve": 0,
+            "isIntCurve": 0,
+            "isSerializeReferenceCurve": 0
+          }
+        ],
+        "pptrCurveMapping": []
+      },
+      "m_HasGenericRootTransform": false,
+      "m_HasMotionFloatCurves": false,
+      "m_Events": [
+        {
+          "time": 1.25,
+          "functionName": "ActiveOff",
+          "data": "",
+          "objectReferenceParameter": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "floatParameter": 0.0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    }
+  }
+]

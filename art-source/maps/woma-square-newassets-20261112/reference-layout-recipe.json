@@ -1,0 +1,519 @@
+{
+  "revision": "woma-temple-open-passages-20261112",
+  "seed": 261112681,
+  "scene_mode": "baked_scene_mode",
+  "stage_status": "needs-visual-review",
+  "art_source": "existing",
+  "source_route": "original Top Heroes PNG composition",
+  "canvas": [
+    6144,
+    6144
+  ],
+  "world_extent": [
+    96,
+    96
+  ],
+  "pixels_per_world_unit": 64,
+  "camera": "original isometric sprites, square plate",
+  "selected_courts": {
+    "north-inner-hall": [
+      59.5,
+      6.0,
+      82.0,
+      26.0
+    ],
+    "western-forecourt": [
+      8.5,
+      70.5,
+      36.5,
+      90.5
+    ]
+  },
+  "paths": [],
+  "paved_connections": [],
+  "exits": [],
+  "landscape_bands": [
+    {
+      "id": "northwest-crescent",
+      "points": [
+        [
+          4,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          36,
+          16
+        ],
+        [
+          40,
+          23
+        ],
+        [
+          38,
+          32
+        ],
+        [
+          33,
+          38
+        ],
+        [
+          23,
+          41
+        ],
+        [
+          14,
+          39
+        ],
+        [
+          6,
+          33
+        ]
+      ],
+      "width": 5.1,
+      "pine": 0.22,
+      "placed_props": 539,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "temple-ridge",
+      "points": [
+        [
+          36,
+          3
+        ],
+        [
+          44,
+          7
+        ],
+        [
+          49,
+          14
+        ],
+        [
+          51,
+          23
+        ],
+        [
+          56,
+          29
+        ],
+        [
+          65,
+          32
+        ],
+        [
+          72,
+          31
+        ]
+      ],
+      "width": 4.4,
+      "pine": 0.14,
+      "placed_props": 280,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "east-river-grove",
+      "points": [
+        [
+          91,
+          24
+        ],
+        [
+          87,
+          31
+        ],
+        [
+          88,
+          38
+        ],
+        [
+          91,
+          43
+        ],
+        [
+          89,
+          50
+        ],
+        [
+          84,
+          56
+        ],
+        [
+          85,
+          64
+        ],
+        [
+          91,
+          70
+        ]
+      ],
+      "width": 5.0,
+      "pine": 0.24,
+      "placed_props": 330,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "southern-bow",
+      "points": [
+        [
+          31,
+          61
+        ],
+        [
+          39,
+          64
+        ],
+        [
+          46,
+          66
+        ],
+        [
+          52,
+          70
+        ],
+        [
+          57,
+          74
+        ],
+        [
+          62,
+          76
+        ],
+        [
+          67,
+          75
+        ]
+      ],
+      "width": 5.1,
+      "pine": 0.12,
+      "placed_props": 252,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "southeast-cove",
+      "points": [
+        [
+          69,
+          86
+        ],
+        [
+          75,
+          89
+        ],
+        [
+          84,
+          88
+        ],
+        [
+          90,
+          83
+        ],
+        [
+          91,
+          76
+        ]
+      ],
+      "width": 5.5,
+      "pine": 0.26,
+      "placed_props": 192,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "western-grove",
+      "points": [
+        [
+          3,
+          47
+        ],
+        [
+          9,
+          46
+        ],
+        [
+          14,
+          50
+        ],
+        [
+          16,
+          56
+        ],
+        [
+          14,
+          62
+        ],
+        [
+          9,
+          66
+        ],
+        [
+          3,
+          66
+        ]
+      ],
+      "width": 4.8,
+      "pine": 0.1,
+      "placed_props": 236,
+      "guide_only_no_rendered_path": true
+    },
+    {
+      "id": "northern-hollow",
+      "points": [
+        [
+          8,
+          3
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          28,
+          3
+        ]
+      ],
+      "width": 3.3,
+      "pine": 0.1,
+      "placed_props": 99,
+      "guide_only_no_rendered_path": true
+    }
+  ],
+  "native_ponds": [
+    {
+      "id": "northwest-crescent-lake",
+      "source_pond": 1,
+      "at": [
+        23,
+        25
+      ],
+      "radii": [
+        13,
+        7
+      ],
+      "angle": 0.18,
+      "phase": 0.2,
+      "native_cells": 25,
+      "native_unique_cells": 25,
+      "relative_native_layout_preserved_before_terrain_remap": true,
+      "terrain_uv_remap": "radial native-shore-to-authored-rounded-shore"
+    },
+    {
+      "id": "eastern-lake",
+      "source_pond": 1,
+      "at": [
+        78,
+        46
+      ],
+      "radii": [
+        8.2,
+        4.7
+      ],
+      "angle": -0.2,
+      "phase": 1.9,
+      "native_cells": 25,
+      "native_unique_cells": 25,
+      "relative_native_layout_preserved_before_terrain_remap": true,
+      "terrain_uv_remap": "radial native-shore-to-authored-rounded-shore"
+    },
+    {
+      "id": "southern-lake",
+      "source_pond": 1,
+      "at": [
+        76,
+        77
+      ],
+      "radii": [
+        7.2,
+        4.3
+      ],
+      "angle": 0.1,
+      "phase": 3.2,
+      "native_cells": 25,
+      "native_unique_cells": 25,
+      "relative_native_layout_preserved_before_terrain_remap": true,
+      "terrain_uv_remap": "radial native-shore-to-authored-rounded-shore"
+    }
+  ],
+  "centre": "solid opaque dry open land",
+  "closed_bottom": "exact previous overlapping boulder border",
+  "intended_use": "static map design review; not runtime collision or navigation data",
+  "image_model_calls": 0,
+  "paid_api_calls": 0,
+  "clearance_guides": [
+    {
+      "id": "southwest-main-opening",
+      "points": [
+        [
+          40,
+          58
+        ],
+        [
+          37,
+          64
+        ],
+        [
+          33,
+          70
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "southern-secondary-opening",
+      "points": [
+        [
+          58,
+          67
+        ],
+        [
+          57,
+          73
+        ],
+        [
+          57,
+          80
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "northwest-south-opening",
+      "points": [
+        [
+          38,
+          36
+        ],
+        [
+          33,
+          40
+        ],
+        [
+          28,
+          43
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "northwest-north-opening",
+      "points": [
+        [
+          37,
+          10
+        ],
+        [
+          34,
+          15
+        ],
+        [
+          31,
+          18
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "inner-hall-approach",
+      "points": [
+        [
+          53,
+          31
+        ],
+        [
+          57,
+          29
+        ],
+        [
+          61,
+          27
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "eastern-north-opening",
+      "points": [
+        [
+          84,
+          30
+        ],
+        [
+          88,
+          33
+        ],
+        [
+          91,
+          36
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "eastern-south-opening",
+      "points": [
+        [
+          83,
+          57
+        ],
+        [
+          87,
+          61
+        ],
+        [
+          91,
+          64
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "western-grove-opening",
+      "points": [
+        [
+          13,
+          54
+        ],
+        [
+          17,
+          58
+        ],
+        [
+          20,
+          62
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "southeast-cove-opening",
+      "points": [
+        [
+          84,
+          83
+        ],
+        [
+          84,
+          87
+        ],
+        [
+          83,
+          91
+        ]
+      ],
+      "width": 7
+    }
+  ],
+  "landscape_edit": "Remove complete native sprites to break continuous walls into smaller clusters; leave wide unpaved openings.",
+  "reference_recipe": "E:\\game\\outputs\\woma-temple-two-courts-designed-20261112\\layout-recipe.json"
+}

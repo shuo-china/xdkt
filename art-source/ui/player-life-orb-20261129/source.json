@@ -1,0 +1,50 @@
+{
+  "revision": "player-life-orb-20261129",
+  "selectedDesign": "../outputs/player-hp-designs-20261129/03-life-orb.png",
+  "selectedDesignSha256": "86334400d9d8a661ac23647dba1f596a218ebf9ccbbc2e207353874fb21842a9",
+  "selectedDetailCropXYWH": [
+    15,
+    1585,
+    124,
+    144
+  ],
+  "selectedDetail": "selected-detail.png",
+  "extraction": "pack-orb.cjs",
+  "atlasSize": [
+    192,
+    144
+  ],
+  "rects": {
+    "globe": [
+      4,
+      4,
+      97,
+      93
+    ],
+    "liquid": [
+      108,
+      4,
+      76,
+      74
+    ],
+    "plate": [
+      4,
+      104,
+      105,
+      36
+    ],
+    "surface": [
+      115,
+      107,
+      64,
+      6
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/player-life-orb.png",
+      "master": "art-source/ui/player-life-orb-20261129/orb-atlas.png",
+      "sha256": "462373fa26c0f76644e178c2ffd8367a10ef2df99588d2aebfb14dfa79d9ddf0"
+    }
+  ]
+}

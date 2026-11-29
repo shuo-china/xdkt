@@ -1,0 +1,56 @@
+{
+  "item": "绿色项链",
+  "tool": "built-in image_gen",
+  "generation_calls": 1,
+  "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\绿色项链_items_240.png",
+  "source_sha256": "7fa8e97cd2b71804a16bdae2cb570b4f47daa8a7b5083a53c3491f9df8c8fd25",
+  "source_canvas": [
+    28,
+    29
+  ],
+  "source_alpha_bbox_xyxy_exclusive": [
+    1,
+    1,
+    28,
+    29
+  ],
+  "source_subject_size": [
+    27,
+    28
+  ],
+  "scale": 8,
+  "target_size": [
+    216,
+    224
+  ],
+  "style_references": [
+    {
+      "path": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\王室戒指.png",
+      "sha256": "c718d84b49dd51630a28dbae1a5974084d8ee723da1491a3d98353c64ba8a59b"
+    },
+    {
+      "path": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\兽牙项链.png",
+      "sha256": "9bd7517f2b9cccf43fc5c71429667fe64449cdaf52a041b0becd92860dd72a43"
+    }
+  ],
+  "generated_source": "D:\\Codex\\Home\\generated_images\\01a1a1ba-b361-7f00-b7ad-48feeb2e9358\\exec-e363be90-0a1e-4f94-ace4-a756e1a318ee.png",
+  "generated_size": [
+    1176,
+    1338
+  ],
+  "generated_alpha_bbox": [
+    0,
+    0,
+    1176,
+    1338
+  ],
+  "postprocessing": "Crop to alpha>0 bounds, resize to exact requested width and height with premultiplied-alpha Lanczos; preserve transparency.",
+  "final": "E:\\game\\outputs\\green-necklace-20261103\\绿色项链.png",
+  "final_alpha_bbox": [
+    0,
+    0,
+    216,
+    224
+  ],
+  "final_sha256": "08a45073caebef6ca4f2cc02f241735bf5c1b1b14c3b86ded63f33c52e46ac4d"
+}

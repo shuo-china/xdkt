@@ -1,0 +1,15 @@
+城镇道路地面细节：town-road-ground-dressing-20261115
+
+按用户要求研究本地Top Heroes的Tile_Road_12/17、Dec_Stone_5、Dec_Grass_4和少量路边草形态，并查阅原装饰按坐标独立渲染的代码与官方主城画面。道路仍保持开阔，增加低矮磨损散点、小碎石、落叶及短草，不增加新障碍。
+内置image_gen 4次/4成功，3份采用的原稿（磨损色修版/小石/落叶）及未用初稿、实际提示词和SHA收据完整保留；0 API/CLI。原版素材只作研究，没有直接安装原版RGB。另复用自有已生成短草和浅土灰。
+最终170处平面印花：104个分拆磨损形、30组小石、16组落叶、12组短草、8处浅土色变化。仅道路内部121876像素（原道路约8.3921%）发生变化，22源px柔化路肩与中央传送石静区保持。完整6144²坐标合成后切回8张既有1024²地表PNG，原meta/UUID/比例保持。原242摆放、17用户主体、建筑/NPC/树花石/告示牌/双池/城墙、全部碰撞与出生、人物镜头、经济存档逐字段保持。未恢复路灯、家具或闲逛NPC。
+
+仅地图JSON+8既有地表PNG共9运行改；0运行增删/自身TS改，4529个其他旧PNG字节保持。typecheck、完整npm、七NPC时序、Creator36+finish；主与冻结构建78完整当前TS/31完整JSON及88城镇PNG一致，两来源各92实际HTTP身份通过。
+原生.54身体5630站位全连通、40路线/5297tick；标准bundle/nav/安装Chrome便携walker40/40通过、warnings0。独立1280/390/320各242节点/原比例/12区/遮挡/键盘和CDP模拟触控/暂停刷新全存储/野外回城通过。主9400普通390/1280独立补验通过，console/page error/warn0。普通390同镜头修改前后各五路段核对；旧数据只在隔离上下文临时拦截加载，未写回旧PNG/地图或用户存档。
+前轮灰色磨损色修、重复大斑草稿、异步合成未结束时误启动导航/预览的ENOENT和Creator旧配置提示均保存在qa-history-notices。最终采用小散点版本，未把初轮草稿当最终通过。未测实体手机或原生设备触摸，未操作用户正式浏览器或真实存档；植物水静态，不冒称原版逐像素复刻。其他同期地图/UI保留、不认证完整流程。
+
+入口：http://127.0.0.1:9400/?map=mengzhong&rev=town-road-ground-dressing-20261115
+效果：E:/game/outputs/town-road-ground-dressing-20261115/game-road-before-after.jpg；road-detail-comparison.jpg与map-overview.png。
+原稿与提示词：Project/art-source/maps/town-road-ground-dressing-20261115/creation/；outputs/town-road-ground-dressing-20261115/originals、generation-receipts.json、prompts.json与scuff-refinement.json。
+核验：python -X utf8 tools/town-road-dressing.py verify/compiled/http_verify；node tools/town-road-dressing-navigation.cjs；node tools/town-road-dressing-browser.cjs；node tools/town-road-dressing-visual.cjs。
+继承greenery全部来源链；17旧生产地图Python工具只读转当前、旧写入拒覆盖。before不可覆盖。保持细小不规则磨损与通行空隙，勿恢复过大的重复成组斑块、纯净平板路面或移动用户主体。

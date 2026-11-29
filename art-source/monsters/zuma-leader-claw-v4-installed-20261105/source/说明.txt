@@ -1,0 +1,37 @@
+祖玛教主 · 爪脚与肩部重制 v4 · 2026-11-05
+
+本轮按用户两张局部图修正：重新生成带爪脚部，修正肩甲上方的轮廓凹口以及举臂时腋下的尖折。
+脚部为完整重画的短块腿与一体爪脚，三个趾根与弯曲骨色爪相连；不再是在旧圆柱脚底贴三枚小三角。
+肩部上缘补成连续外轮廓，腋下尖锐暗线重新绘制。原有短粗四肢、祖玛双角兽面、尖刺与腰布继续沿用。
+
+攻击处理
+上一版的单张连续皮肤在大幅举臂时出现压扁和折叠。本版沿原版 M 的八个攻击关键姿态，逐姿态修绘上身，再与对应头部、腿脚关节位置组合；攻击按照八帧节奏播放，不再插值拉伸该处皮肤。
+待机、移动、受击继续采用调整过肩部影响范围的连续网格。原版资源是序列帧，本关节是参考重建，不是原生提取骨骼；攻击图内关节标记为参考位置，不代表逐像素轮廓或原版动画完全一致。
+
+生成与来源
+本轮内置 imagegen 3 次，无单独计费 API。
+shoulders-generated.png：肩膀外轮廓和腋下重新绘制。
+feet-generated.png：整对带爪腿脚重生成。
+attack-corrections-generated.png：2列4行共8个攻击上身姿态修绘图。
+prompt-shoulders.txt、prompt-feet.txt、prompt-attack-corrections.txt：完整实际提示词。
+reference/shoulders-before.png、feet-before-v3.png、attack-body-sheet-input.png：实际编辑输入。
+parts/ 为头、连续上身、左右爪脚4张透明纹理；attack-corrections/ 为8张姿态修绘纹理。
+原始 RGBA 全部保留，仅按透明边界裁切；常规部件裁切参考 alpha>8，攻击姿态裁切参考 alpha>32，裁后内部 RGBA 不重绘。
+rig.json、attack-corrections.json 保存尺寸、参考关节、网格、修绘坐标；draw.inc.js / viewer.js / gpu.js 为实际渲染。
+
+输出
+index.html：原版 M 与祖玛四动作对照，包含放大的本轮问题部位前后对照。
+requested-details.jpg：肩外轮廓、举臂连接、脚部三个局部前后对照。
+attack-eight-poses.jpg：最终攻击8帧完整角色检查图。
+all-actions.gif、animations/、spritesheets/：四动作总览、单动作 GIF 与 PNG 图集。
+frames/：44张透明帧，待机20、移动15、攻击8、受击1；攻击每帧100毫秒，总时长0.8秒。
+zuma-leader.png：464 × 500，目标455 × 500，宽差约1.98%，高度一致。
+
+验证
+Chrome 与 Edge 各检查200姿态，包含双向与全部四组动作，无越界、空帧、非有限姿态或页面异常；390宽无横向溢出；暂停、重播、转向、关节、速度、进度已操作。
+已查看全部8个攻击关键姿态及三个问题部位的放大对照。数值及浏览器检查不代替用户的美术判断。
+没有改 Project、Demo、图鉴或用户存档；没有实体手机测试。旧版素材包与图片保留，入口备份后指向本版。
+
+重建
+python prepare.py → python prepare-corrections.py → python build.py → python revise.py → node export-check.cjs → python package.py → python detail-qa.py → python finalize.py。
+需要 Pillow 及 E:/game/Demo/node_modules/playwright；独立预览无需构建，需支持 WebGL 的浏览器。

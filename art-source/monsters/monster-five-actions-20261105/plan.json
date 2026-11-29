@@ -1,0 +1,568 @@
+{
+  "revision": "monster-five-actions-20261105",
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "die",
+    "hurt"
+  ],
+  "items": [
+    {
+      "id": "deer",
+      "name": "鹿",
+      "skeleton": "spine/deer/Deer",
+      "spawnKey": "deerSpawns",
+      "base": "assets/resources/spine/deer/DeerPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/deer/DeerPixels.skel",
+      "movement": "walk",
+      "beforeActions": [
+        "attack",
+        "birth_summon",
+        "die",
+        "idle",
+        "run",
+        "hurt",
+        "walk"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "e9afd6678c1865e300116d5ee183846c462db933e13478f7ea5207d41adedb38"
+    },
+    {
+      "id": "chicken",
+      "name": "鸡",
+      "skeleton": "spine/chicken/Chicken",
+      "spawnKey": "chickenSpawns",
+      "base": "assets/resources/spine/chicken/ChickenPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/chicken/ChickenPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "run",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "c62e736924025b694e2ea4938fcc1c1f6c6cb3f349565c55664f51feec976536"
+    },
+    {
+      "id": "redSnake",
+      "name": "红蛇",
+      "skeleton": "spine/red-snake-flat-face/RedSnake",
+      "spawnKey": "redSnakeSpawns",
+      "base": "assets/resources/spine/red-snake-flat-face/RedSnakePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "movement": "walk",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "walk",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "d1214ce520a4748c6642fd25c4763f377130b0824e76d321998f56cc3bec0739"
+    },
+    {
+      "id": "steelFangSpider",
+      "name": "钢牙蜘蛛",
+      "skeleton": "spine/steel-fang-spider-sideview/SteelFangSpider",
+      "spawnKey": "steelFangSpiderSpawns",
+      "base": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "movement": "move",
+      "beforeActions": [
+        "idle",
+        "move",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "38db57659381a7a9bc76072e459dc26e5c7bb8387f14e24b3ba468a10e14c4c9"
+    },
+    {
+      "id": "evilCentipede",
+      "name": "邪恶钳虫",
+      "skeleton": "spine/evil-centipede-sideview/EvilCentipede",
+      "spawnKey": "evilCentipedeSpawns",
+      "base": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "movement": "move",
+      "beforeActions": [
+        "idle",
+        "move",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "a76c8160f45d06c0c0f5dc519fa0637d9dc86714d5d8100cbcbaa0db38094376"
+    },
+    {
+      "id": "flowerKissSpider",
+      "name": "花吻蜘蛛",
+      "skeleton": "spine/flower-kiss-spider-sideview/FlowerKissSpider",
+      "spawnKey": "flowerKissSpiderSpawns",
+      "base": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "movement": "move",
+      "beforeActions": [
+        "idle",
+        "move",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "878dceaf22500a76950be2e6309987c292171c18b4e63b56682aa9f00e55ff37"
+    },
+    {
+      "id": "giantWorm",
+      "name": "巨型蠕虫",
+      "skeleton": "spine/giant-worm/GiantWorm",
+      "spawnKey": "giantWormSpawns",
+      "base": "assets/resources/spine/giant-worm/GiantWormPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "1beea371b7c6db94dadf90c40e43abcb39f5d6bd505b00ae2a9da88424d29789"
+    },
+    {
+      "id": "sheep",
+      "name": "羊",
+      "skeleton": "spine/sheep/Sheep",
+      "spawnKey": "sheepSpawns",
+      "base": "assets/resources/spine/sheep/SheepPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/sheep/SheepPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "755b35112d440eb732552e577102ad343d35d3792a1dd4ae62f193955fe20321"
+    },
+    {
+      "id": "scorpionSnake",
+      "name": "蝎蛇",
+      "skeleton": "spine/scorpion-snake/ScorpionSnake",
+      "spawnKey": "scorpionSnakeSpawns",
+      "base": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "e825956d8730117d9beb34003a40fa17be5eeebd71ec93d8581352628a6e453e"
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "skeleton": "spine/red-boar/RedBoar",
+      "spawnKey": "redBoarSpawns",
+      "base": "assets/resources/spine/red-boar/RedBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "e2542622ad244c42be4119d8575b38af50b955687650ab132093b020523f96cd"
+    },
+    {
+      "id": "blackBoar",
+      "name": "黑野猪",
+      "skeleton": "spine/black-boar/BlackBoar",
+      "spawnKey": "blackBoarSpawns",
+      "base": "assets/resources/spine/black-boar/BlackBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "3cf9b80ecd0cedf9729c585547a339af4f55034c47849859c8fbc639b195ed80"
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "skeleton": "spine/white-boar/WhiteBoar",
+      "spawnKey": "whiteBoarSpawns",
+      "base": "assets/resources/spine/white-boar/WhiteBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "85bc0bc5cfa0de9b58ef53a8f7207e76b30cb00284fd8342a70f1dab7ac3fe19"
+    },
+    {
+      "id": "zumaLeader",
+      "name": "祖玛教主",
+      "skeleton": "spine/zuma-leader/ZumaLeader",
+      "spawnKey": "zumaLeaderSpawns",
+      "base": "assets/resources/spine/zuma-leader/ZumaLeaderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "371f250fa7b8d7ba63abea7a6437ce195085ed609ae1f22a9456e883013930c3"
+    },
+    {
+      "id": "magicDragonLord",
+      "name": "魔龙教主",
+      "skeleton": "spine/magic-dragon-lord/MagicDragonLord",
+      "spawnKey": "magicDragonLordSpawns",
+      "base": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "attack",
+        "special",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "d8034f635d7c1537a3052550d695b5e790471025dd0b706df97b7fd0fa7ffe3e"
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "skeleton": "spine/woma-leader/WomaLeader",
+      "spawnKey": "womaLeaderSpawns",
+      "base": "assets/resources/spine/woma-leader/WomaLeaderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "movement": "move",
+      "beforeActions": [
+        "idle",
+        "move",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "8820f10b97e8ee2d6762f834839a1c1b2f49085348cd6d4ba92a39927497697b"
+    },
+    {
+      "id": "demonDragonBladesman",
+      "name": "魔龙刀兵",
+      "skeleton": "spine/demon-dragon-bladesman/DemonDragonBladesman",
+      "spawnKey": "demonDragonBladesmanSpawns",
+      "base": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "skill0",
+        "stun",
+        "walk"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "4a46c946f803a1a6255e51714550f3d8b006071406cae117e4d956f715dd57fb"
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "skeleton": "spine/zuma-guardian/ZumaGuardian",
+      "spawnKey": "zumaGuardianSpawns",
+      "base": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1",
+        "skill2"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "74c1b458c72bd716456969af6feb31d0f9bc41714c02ad1b672230af63a9407f"
+    },
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "skeleton": "spine/zuma-statue-forward/ZumaStatue",
+      "spawnKey": "zumaStatueSpawns",
+      "base": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "movement": "move",
+      "beforeActions": [
+        "idle",
+        "move",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "20956095d25a382ba098c74dc1aa1ac33b8c2ad3b1c1c065844b001458069a2f"
+    },
+    {
+      "id": "fireDragonGod",
+      "name": "火龙神",
+      "skeleton": "spine/fire-dragon-god/FireDragonGod",
+      "spawnKey": "fireDragonGodSpawns",
+      "base": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "movement": "walk",
+      "beforeActions": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "die"
+      ],
+      "addedHurt": false,
+      "beforeSha256": "8ca613890bac46b7453fc2cb94fb94edddbd9ce2741db225361a3243169b5d8f"
+    },
+    {
+      "id": "wolf",
+      "name": "狼",
+      "skeleton": "spine/mir-wolf/MirWolf",
+      "spawnKey": "wolfSpawns",
+      "base": "assets/resources/spine/mir-wolf/MirWolfPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "walk"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "8ac7eb6b97eb7563a0f093fd73d5dad0d76d1943dff03a1410e8746248404559"
+    },
+    {
+      "id": "hookCat",
+      "name": "多钩猫",
+      "skeleton": "spine/hook-cat/HookCat",
+      "spawnKey": "hookCatSpawns",
+      "base": "assets/resources/spine/hook-cat/HookCatPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "4c3010fd8f06ed6db1346984530e83798afcf2ffadbf8a7912281354bc1c5204"
+    },
+    {
+      "id": "orc",
+      "name": "半兽人",
+      "skeleton": "spine/orc/Orc",
+      "spawnKey": "orcSpawns",
+      "base": "assets/resources/spine/orc/OrcPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/orc/OrcPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "755d1c09ca115531c4707a4370cdd0a61f384b0588cac74147019244c933d5ba"
+    },
+    {
+      "id": "scarecrow",
+      "name": "稻草人",
+      "skeleton": "spine/scarecrow/Scarecrow",
+      "spawnKey": "scarecrowSpawns",
+      "base": "assets/resources/spine/scarecrow/ScarecrowPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run",
+        "skill0"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "d5dba9428da3ad22a755155473e8b477e40c591f1b19d1b12298d077e49dca88"
+    },
+    {
+      "id": "womaWarrior",
+      "name": "沃玛战士",
+      "skeleton": "spine/woma-warrior/WomaWarrior",
+      "spawnKey": "womaWarriorSpawns",
+      "base": "assets/resources/spine/woma-warrior/WomaWarriorPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "3b6398b4c712ab424e8ed0de13034781cdaf537bf150c7f3ffd983ef1c1695ce"
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "skeleton": "spine/niumo-king/NiumoKing",
+      "spawnKey": "niumoKingSpawns",
+      "base": "assets/resources/spine/niumo-king/NiumoKingPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1",
+        "skill2"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "2f5aea8e64e7f738e21b1d7b44f2adc32f9a6cd8e9601ebf72837a85e86642cc"
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "skeleton": "spine/blood-zombie/BloodZombie",
+      "spawnKey": "bloodZombieSpawns",
+      "base": "assets/resources/spine/blood-zombie/BloodZombiePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "run"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "5cf55586319ef17778c8ea0e7f41e9928cb3d62aaa9a6f4405c4dd496453c83d"
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "skeleton": "spine/demon-dragon-bruiser/DemonDragonBruiser",
+      "spawnKey": "demonDragonBruiserSpawns",
+      "base": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "224da8486c5882b57915280c142e43d381e3500070b4c50678039f09da020018"
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "skeleton": "spine/hongmo-pig-guard/HongmoPigGuard",
+      "spawnKey": "hongmoPigGuardSpawns",
+      "base": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "movement": "run",
+      "beforeActions": [
+        "attack",
+        "die",
+        "idle",
+        "loop",
+        "run",
+        "skill0",
+        "skill1"
+      ],
+      "addedHurt": true,
+      "beforeSha256": "2768a1109b37df87a371e987f5ef3ed387b9deabbfe1a6142d29d8941b41d09f"
+    }
+  ]
+}

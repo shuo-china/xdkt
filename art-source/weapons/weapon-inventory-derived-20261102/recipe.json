@@ -1,0 +1,230 @@
+{
+  "version": "weapon-inventory-derived-20261102",
+  "referencePixels": 8,
+  "padding": 4,
+  "supersample": 4,
+  "policy": "Uniform fit inside reference alpha bounds x8; preserve master shape and authored angle.",
+  "opticalNudgeUnits": "original master pixels, in rotated x/right y/up axes",
+  "weapons": [
+    {
+      "id": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "master": "assets/resources/art/backpack/icons/weapon-wood-sword-192-width2-20261028.png",
+      "reference": "02_装备/名称参考图/木剑_items_30.png",
+      "atlasId": "e001",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "master": "assets/resources/art/backpack/icons/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "reference": "02_装备/名称参考图/青铜剑_items_31.png",
+      "atlasId": "e003",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "master": "assets/resources/art/backpack/icons/weapon-iron-sword-238-width14-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000036.png",
+      "atlasId": "e002",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "master": "assets/resources/art/backpack/icons/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "reference": "02_装备/名称参考图/青铜斧_items_32.png",
+      "atlasId": "e007",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 90
+    },
+    {
+      "id": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "master": "assets/resources/art/backpack/icons/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "reference": "02_装备/名称参考图/八荒_items_44.png",
+      "atlasId": "e017",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "master": "assets/resources/art/backpack/icons/weapon-lingfeng-332-width14-20261028.png",
+      "reference": "02_装备/名称参考图/凌风_items_34.png",
+      "atlasId": "e013",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "master": "assets/resources/art/backpack/icons/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "reference": "02_装备/名称参考图/斩马刀_items_37.png",
+      "atlasId": "e015",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "master": "assets/resources/art/backpack/icons/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "reference": "02_装备/名称参考图/修罗_items_40.png",
+      "atlasId": "e011",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "master": "assets/resources/art/backpack/icons/weapon-frost-sword-305-width128-20261028.png",
+      "reference": "02_装备/名称参考图/凝霜_items_45.png",
+      "atlasId": "e005",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "master": "assets/resources/art/backpack/icons/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "reference": "02_装备/名称参考图/炼狱_items_41.png",
+      "atlasId": "e012",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 90
+    },
+    {
+      "id": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "master": "assets/resources/art/backpack/icons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000066.png",
+      "atlasId": "e027",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "master": "assets/resources/art/backpack/icons/weapon-fate-blade-360-width13-revised-20261028.png",
+      "reference": "02_装备/名称参考图/命运之刃_items_65.png",
+      "atlasId": "e023",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "master": "assets/resources/art/backpack/icons/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "reference": "02_装备/名称参考图/井中月_items_48.png",
+      "atlasId": "e010",
+      "angle": -51,
+      "opticalNudge": [
+        -19.0298183261,
+        4.3118170221
+      ]
+    },
+    {
+      "id": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "master": "assets/resources/art/backpack/icons/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "reference": "02_装备/名称参考图/裁决之杖_items_55.png",
+      "atlasId": "e020",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "master": "assets/resources/art/backpack/icons/weapon-dragon-slayer-378-width12-20261029.png",
+      "reference": "02_装备/名称参考图/屠龙_items_57.png",
+      "atlasId": "e024",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 105
+    },
+    {
+      "id": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "master": "assets/resources/art/backpack/icons/weapon-kaitian-423-width125-edge-20261029.png",
+      "reference": "06_共享与待确认素材/items/frames/000072.png",
+      "atlasId": "e033",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ],
+      "sizePercent": 105
+    },
+    {
+      "id": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "master": "assets/resources/art/backpack/icons/weapon-king-blade-381-width12-v2-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/001420.png",
+      "atlasId": "e042",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "master": "assets/resources/art/backpack/icons/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "reference": "06_共享与待确认素材/items/frames/000828.png",
+      "atlasId": "e041",
+      "angle": -45,
+      "opticalNudge": [
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "id": "steelFangSpider",
+  "name": "SteelFangSpiderFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 256,
+  "groundY": 224,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-114",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Bronze crest armor, ivory fangs, alternating bent/extended walking legs, fang lunge, roll-to-back death. Small inter-frame contour and stance drift remains."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            66
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            62
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            28,
+            63
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            28,
+            70
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            64
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            37,
+            63
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            64
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            64
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            63
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            64
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            29,
+            83
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            66
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            33,
+            50
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            28,
+            71
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            21,
+            78
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            32,
+            66
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            52
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            29,
+            62
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            33,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            33,
+            70
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            85
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            27,
+            78
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            72
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            32,
+            85
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            40,
+            103
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            39,
+            112
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\steelFangSpider\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            40,
+            121
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "right",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "Walking legs already share floor. Small fixed attack/death row correction; raised front legs and roll-to-back remain.",
+    "offsets": {
+      "idle": 0,
+      "move": 0,
+      "attack": 4,
+      "hurt": 0,
+      "die": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

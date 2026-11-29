@@ -1,0 +1,906 @@
+{
+  "revision": "character-panel-faithful-20261104",
+  "referenceSize": [
+    853,
+    1844
+  ],
+  "origin": [
+    426.5,
+    181
+  ],
+  "frames": {
+    "panel-body": {
+      "rect": [
+        4,
+        4,
+        828,
+        1527
+      ],
+      "referenceRect": [
+        13,
+        181,
+        828,
+        1527
+      ]
+    },
+    "portrait-background": {
+      "rect": [
+        836,
+        4,
+        782,
+        649
+      ],
+      "referenceRect": [
+        35,
+        237,
+        782,
+        649
+      ]
+    },
+    "header": {
+      "rect": [
+        4,
+        1535,
+        828,
+        145
+      ],
+      "referenceRect": [
+        13,
+        110,
+        828,
+        145
+      ]
+    },
+    "navigation-bar": {
+      "rect": [
+        836,
+        1535,
+        853,
+        128
+      ],
+      "referenceRect": [
+        0,
+        1716,
+        853,
+        128
+      ]
+    },
+    "vertical-2": {
+      "rect": [
+        1693,
+        1535,
+        10,
+        86
+      ],
+      "referenceRect": [
+        421,
+        1291,
+        10,
+        86
+      ]
+    },
+    "vertical-0": {
+      "rect": [
+        1707,
+        1535,
+        10,
+        85
+      ],
+      "referenceRect": [
+        421,
+        1090,
+        10,
+        85
+      ]
+    },
+    "vertical-1": {
+      "rect": [
+        1721,
+        1535,
+        10,
+        77
+      ],
+      "referenceRect": [
+        421,
+        1196,
+        10,
+        77
+      ]
+    },
+    "defense": {
+      "rect": [
+        1735,
+        1535,
+        70,
+        73
+      ],
+      "referenceRect": [
+        453,
+        1105,
+        70,
+        73
+      ]
+    },
+    "heart": {
+      "rect": [
+        1809,
+        1535,
+        80,
+        72
+      ],
+      "referenceRect": [
+        83,
+        990,
+        80,
+        72
+      ]
+    },
+    "attack-speed": {
+      "rect": [
+        1893,
+        1535,
+        72,
+        72
+      ],
+      "referenceRect": [
+        72,
+        1304,
+        72,
+        72
+      ]
+    },
+    "move-speed": {
+      "rect": [
+        4,
+        1684,
+        77,
+        72
+      ],
+      "referenceRect": [
+        452,
+        1304,
+        77,
+        72
+      ]
+    },
+    "attack": {
+      "rect": [
+        85,
+        1684,
+        70,
+        71
+      ],
+      "referenceRect": [
+        73,
+        1107,
+        70,
+        71
+      ]
+    },
+    "critical": {
+      "rect": [
+        159,
+        1684,
+        70,
+        70
+      ],
+      "referenceRect": [
+        73,
+        1202,
+        70,
+        70
+      ]
+    },
+    "critical-damage": {
+      "rect": [
+        233,
+        1684,
+        72,
+        70
+      ],
+      "referenceRect": [
+        452,
+        1202,
+        72,
+        70
+      ]
+    },
+    "experience-track": {
+      "rect": [
+        309,
+        1684,
+        650,
+        54
+      ],
+      "referenceRect": [
+        102,
+        795,
+        650,
+        54
+      ]
+    },
+    "attributes-title": {
+      "rect": [
+        963,
+        1684,
+        181,
+        49
+      ],
+      "referenceRect": [
+        336,
+        909,
+        181,
+        49
+      ]
+    },
+    "attack-speed-label": {
+      "rect": [
+        1148,
+        1684,
+        127,
+        49
+      ],
+      "referenceRect": [
+        147,
+        1313,
+        127,
+        49
+      ]
+    },
+    "move-speed-label": {
+      "rect": [
+        1279,
+        1684,
+        159,
+        49
+      ],
+      "referenceRect": [
+        531,
+        1313,
+        159,
+        49
+      ]
+    },
+    "max-hp-label": {
+      "rect": [
+        1442,
+        1684,
+        195,
+        48
+      ],
+      "referenceRect": [
+        174,
+        997,
+        195,
+        48
+      ]
+    },
+    "attack-label": {
+      "rect": [
+        1641,
+        1684,
+        76,
+        48
+      ],
+      "referenceRect": [
+        148,
+        1118,
+        76,
+        48
+      ]
+    },
+    "defense-label": {
+      "rect": [
+        1721,
+        1684,
+        80,
+        48
+      ],
+      "referenceRect": [
+        531,
+        1118,
+        80,
+        48
+      ]
+    },
+    "critical-label": {
+      "rect": [
+        1805,
+        1684,
+        122,
+        48
+      ],
+      "referenceRect": [
+        148,
+        1215,
+        122,
+        48
+      ]
+    },
+    "critical-damage-label": {
+      "rect": [
+        4,
+        1760,
+        157,
+        48
+      ],
+      "referenceRect": [
+        531,
+        1215,
+        157,
+        48
+      ]
+    },
+    "identity-left": {
+      "rect": [
+        165,
+        1760,
+        56,
+        20
+      ],
+      "referenceRect": [
+        271,
+        322,
+        56,
+        20
+      ]
+    },
+    "identity-right": {
+      "rect": [
+        225,
+        1760,
+        58,
+        20
+      ],
+      "referenceRect": [
+        527,
+        322,
+        58,
+        20
+      ]
+    },
+    "attributes-left": {
+      "rect": [
+        287,
+        1760,
+        168,
+        19
+      ],
+      "referenceRect": [
+        109,
+        925,
+        168,
+        19
+      ]
+    },
+    "attributes-right": {
+      "rect": [
+        459,
+        1760,
+        160,
+        19
+      ],
+      "referenceRect": [
+        581,
+        925,
+        160,
+        19
+      ]
+    },
+    "divider-0": {
+      "rect": [
+        623,
+        1760,
+        715,
+        10
+      ],
+      "referenceRect": [
+        70,
+        1078,
+        715,
+        10
+      ]
+    },
+    "divider-1": {
+      "rect": [
+        4,
+        1812,
+        715,
+        10
+      ],
+      "referenceRect": [
+        70,
+        1184,
+        715,
+        10
+      ]
+    },
+    "divider-2": {
+      "rect": [
+        723,
+        1812,
+        715,
+        10
+      ],
+      "referenceRect": [
+        70,
+        1279,
+        715,
+        10
+      ]
+    },
+    "divider-3": {
+      "rect": [
+        4,
+        1826,
+        715,
+        10
+      ],
+      "referenceRect": [
+        70,
+        1382,
+        715,
+        10
+      ]
+    },
+    "experience-fill": {
+      "rect": [
+        1800,
+        1000,
+        132,
+        36
+      ]
+    }
+  },
+  "values": {
+    "identity": {
+      "center": [
+        426.5,
+        333
+      ],
+      "width": 210,
+      "size": 34,
+      "align": "center"
+    },
+    "experience": {
+      "center": [
+        427,
+        821
+      ],
+      "width": 560,
+      "size": 35,
+      "align": "center"
+    },
+    "maxHp": {
+      "center": [
+        685,
+        1018.5
+      ],
+      "width": 160,
+      "size": 43
+    },
+    "attack": {
+      "center": [
+        324,
+        1139
+      ],
+      "width": 142,
+      "size": 36
+    },
+    "defense": {
+      "center": [
+        723,
+        1139
+      ],
+      "width": 104,
+      "size": 36
+    },
+    "critical": {
+      "center": [
+        340,
+        1236
+      ],
+      "width": 124,
+      "size": 36
+    },
+    "criticalDamage": {
+      "center": [
+        729,
+        1236
+      ],
+      "width": 110,
+      "size": 36
+    },
+    "attackSpeed": {
+      "center": [
+        337,
+        1334
+      ],
+      "width": 138,
+      "size": 32
+    },
+    "moveSpeed": {
+      "center": [
+        729.5,
+        1333
+      ],
+      "width": 109,
+      "size": 36
+    }
+  },
+  "parts": {
+    "panel-body": {
+      "referenceRect": [
+        13,
+        181,
+        828,
+        1527
+      ],
+      "width": 828,
+      "height": 1527,
+      "sourcePixels": false,
+      "sha256": "2cd4bff8e3c2300581779065faa4be482803b9d99fabeecd8d6d2ec6bf4d0c08"
+    },
+    "portrait-background": {
+      "referenceRect": [
+        35,
+        237,
+        782,
+        649
+      ],
+      "width": 782,
+      "height": 649,
+      "sourcePixels": false,
+      "sha256": "15e304904bc24b3f3366c56625ea4bcb40d3dd1e5d7259d422ab7be276127c73"
+    },
+    "header": {
+      "referenceRect": [
+        13,
+        110,
+        828,
+        145
+      ],
+      "width": 828,
+      "height": 145,
+      "sourcePixels": true,
+      "sha256": "1a48fd8320971537ff940b1bc479549b2abe82a2f3b4a2bd156855d75f6deb3c"
+    },
+    "navigation-bar": {
+      "referenceRect": [
+        0,
+        1716,
+        853,
+        128
+      ],
+      "width": 853,
+      "height": 128,
+      "sourcePixels": true,
+      "sha256": "77ef7849e4edf88b9b5820bedf9713f9cdebe6c064f04d7ac08374e50d0f7991"
+    },
+    "experience-track": {
+      "referenceRect": [
+        102,
+        795,
+        650,
+        54
+      ],
+      "width": 650,
+      "height": 54,
+      "sourcePixels": false,
+      "sha256": "d41416a43c3bb39494206146eb80202f00e919bc2ca679d822a9d4e004ae4d62"
+    },
+    "identity-left": {
+      "referenceRect": [
+        271,
+        322,
+        56,
+        20
+      ],
+      "width": 56,
+      "height": 20,
+      "sourcePixels": true,
+      "sha256": "480606d871e2b529cbae68e3d4142341e236d6abce6e63cc38ee6a1bc1972177"
+    },
+    "identity-right": {
+      "referenceRect": [
+        527,
+        322,
+        58,
+        20
+      ],
+      "width": 58,
+      "height": 20,
+      "sourcePixels": true,
+      "sha256": "5c1a18a2d14eda86600615599a36188cf1063a072620482770c05fd8e0d70b7b"
+    },
+    "attributes-title": {
+      "referenceRect": [
+        336,
+        909,
+        181,
+        49
+      ],
+      "width": 181,
+      "height": 49,
+      "sourcePixels": true,
+      "sha256": "5d8d22e88fd59f1d2a053458884e0e4ec1a3a832de322a33da91a6efda452ca7"
+    },
+    "attributes-left": {
+      "referenceRect": [
+        109,
+        925,
+        168,
+        19
+      ],
+      "width": 168,
+      "height": 19,
+      "sourcePixels": true,
+      "sha256": "3ec47c00e4b4d7bd00503bd42bfd4ae03e6d539df9f919ce46e282e3381e95ed"
+    },
+    "attributes-right": {
+      "referenceRect": [
+        581,
+        925,
+        160,
+        19
+      ],
+      "width": 160,
+      "height": 19,
+      "sourcePixels": true,
+      "sha256": "10c7b238f5e8e0e11283cccd6761ba8fc55805662769cf6125a58d2f5cd6fce1"
+    },
+    "heart": {
+      "referenceRect": [
+        83,
+        990,
+        80,
+        72
+      ],
+      "width": 80,
+      "height": 72,
+      "sourcePixels": true,
+      "sha256": "4fcc8986a308eabc8fac91d22791d15ec6cd2abed709ddaeeecc9bc9c2bb9242"
+    },
+    "max-hp-label": {
+      "referenceRect": [
+        174,
+        997,
+        195,
+        48
+      ],
+      "width": 195,
+      "height": 48,
+      "sourcePixels": true,
+      "sha256": "80c113a163e6e059460daaa161fac614059ad00aa905851aa12641f3d82a4aa3"
+    },
+    "attack": {
+      "referenceRect": [
+        73,
+        1107,
+        70,
+        71
+      ],
+      "width": 70,
+      "height": 71,
+      "sourcePixels": true,
+      "sha256": "1c9280bd748962697435ce8dead72d87c97d20b3aa3aa721f26168b72173bee4"
+    },
+    "attack-label": {
+      "referenceRect": [
+        148,
+        1118,
+        76,
+        48
+      ],
+      "width": 76,
+      "height": 48,
+      "sourcePixels": true,
+      "sha256": "5c66432338794aaab8e891bf2d63d0352bbb2c6718a9607df673d9a65232716a"
+    },
+    "defense": {
+      "referenceRect": [
+        453,
+        1105,
+        70,
+        73
+      ],
+      "width": 70,
+      "height": 73,
+      "sourcePixels": true,
+      "sha256": "041171ef68678ad13a8a70a05a8edfc3de17f37a1440645fc6e3ded3eee27e11"
+    },
+    "defense-label": {
+      "referenceRect": [
+        531,
+        1118,
+        80,
+        48
+      ],
+      "width": 80,
+      "height": 48,
+      "sourcePixels": true,
+      "sha256": "80959d1aca03336ec6c025ae85c0539521f77fa54d8e4dff6e2bb8abc6de2840"
+    },
+    "critical": {
+      "referenceRect": [
+        73,
+        1202,
+        70,
+        70
+      ],
+      "width": 70,
+      "height": 70,
+      "sourcePixels": true,
+      "sha256": "199108868f840e4255594ba3821ec79b48cbd5be277f623094e636d938ca445e"
+    },
+    "critical-label": {
+      "referenceRect": [
+        148,
+        1215,
+        122,
+        48
+      ],
+      "width": 122,
+      "height": 48,
+      "sourcePixels": true,
+      "sha256": "e4f984eb61add668888107efbacee7d61c67422087e14a4325cf041d46335f52"
+    },
+    "critical-damage": {
+      "referenceRect": [
+        452,
+        1202,
+        72,
+        70
+      ],
+      "width": 72,
+      "height": 70,
+      "sourcePixels": true,
+      "sha256": "7606e92085d54dd3fb8863a32d0299b9c1faf3c60ce563d59b68da94201b0664"
+    },
+    "critical-damage-label": {
+      "referenceRect": [
+        531,
+        1215,
+        157,
+        48
+      ],
+      "width": 157,
+      "height": 48,
+      "sourcePixels": true,
+      "sha256": "228f6129ca90cbc8a55f18069b8db460f3e5101c7f292ad978a5fdd5d9fd1b57"
+    },
+    "attack-speed": {
+      "referenceRect": [
+        72,
+        1304,
+        72,
+        72
+      ],
+      "width": 72,
+      "height": 72,
+      "sourcePixels": true,
+      "sha256": "4d98c164291be5bfe18cc7f59abe43696ac0802e7867a58c7b733c8cede47085"
+    },
+    "attack-speed-label": {
+      "referenceRect": [
+        147,
+        1313,
+        127,
+        49
+      ],
+      "width": 127,
+      "height": 49,
+      "sourcePixels": true,
+      "sha256": "5c12ab658d1be8563e002ec5812320d4d0ec914d3054029ddf7baab5845a5ffc"
+    },
+    "move-speed": {
+      "referenceRect": [
+        452,
+        1304,
+        77,
+        72
+      ],
+      "width": 77,
+      "height": 72,
+      "sourcePixels": true,
+      "sha256": "671e6be47bee2b720216a64ee853184300b691d473110ff93e8a70f6523243f9"
+    },
+    "move-speed-label": {
+      "referenceRect": [
+        531,
+        1313,
+        159,
+        49
+      ],
+      "width": 159,
+      "height": 49,
+      "sourcePixels": true,
+      "sha256": "a8e3a160305ece469f4427579530d94c4fab6e25540dffca0409ef830f95e0bb"
+    },
+    "divider-0": {
+      "referenceRect": [
+        70,
+        1078,
+        715,
+        10
+      ],
+      "width": 715,
+      "height": 10,
+      "sourcePixels": true,
+      "sha256": "2c6d6b01dac4f74c7bd4114064418def63638b086d03cae19acd33a68f30542e"
+    },
+    "divider-1": {
+      "referenceRect": [
+        70,
+        1184,
+        715,
+        10
+      ],
+      "width": 715,
+      "height": 10,
+      "sourcePixels": true,
+      "sha256": "ce1790c7e6e1f7e880b458bd2842ffb31ce08c330c4aa659e21ef33541ec3fdb"
+    },
+    "divider-2": {
+      "referenceRect": [
+        70,
+        1279,
+        715,
+        10
+      ],
+      "width": 715,
+      "height": 10,
+      "sourcePixels": true,
+      "sha256": "86512aab535e936d27b6e912cde1f5cf9c44da1d18fd70b4a0c027fd0b837772"
+    },
+    "divider-3": {
+      "referenceRect": [
+        70,
+        1382,
+        715,
+        10
+      ],
+      "width": 715,
+      "height": 10,
+      "sourcePixels": true,
+      "sha256": "6b2a4d110bafe032433c7878ba6e839c6d30cc497d3bc9af135d2631d4c6b560"
+    },
+    "vertical-0": {
+      "referenceRect": [
+        421,
+        1090,
+        10,
+        85
+      ],
+      "width": 10,
+      "height": 85,
+      "sourcePixels": true,
+      "sha256": "7bde56a0eb0f7dd76438bb1a5d66d393a855f3a01b1801d00c0af816992de14e"
+    },
+    "vertical-1": {
+      "referenceRect": [
+        421,
+        1196,
+        10,
+        77
+      ],
+      "width": 10,
+      "height": 77,
+      "sourcePixels": true,
+      "sha256": "d8791ba08819992e5d70781e3e7b5f3db92336afd712fce67a3eb94b4730e69b"
+    },
+    "vertical-2": {
+      "referenceRect": [
+        421,
+        1291,
+        10,
+        86
+      ],
+      "width": 10,
+      "height": 86,
+      "sourcePixels": true,
+      "sha256": "e42c31c9ef3c047cbce0129c51b97c3f23c803a1f98d9c667281fcd659250f66"
+    }
+  },
+  "sourcePixelContract": "Static labels/icons/dividers/footer are original image crops; shell and scene preserve original pixels outside the recorded functional repair mask."
+}

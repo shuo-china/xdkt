@@ -1,0 +1,47 @@
+{
+  "basis": "D6 standing first frame; alpha>0 and RGB max>24 removes near-black baked shadow",
+  "trainer": {
+    "id": "appr-72",
+    "library": "mon8",
+    "frame": 780,
+    "bodyHeight": 73
+  },
+  "target": {
+    "id": "appr-36",
+    "library": "mon4",
+    "frame": 2220,
+    "bodyWidth": 88,
+    "bodyHeight": 44
+  },
+  "h": 0.6027397260273972,
+  "w": 1.2054794520547945,
+  "trainerGeneratedHeight": 320,
+  "targetSize": [
+    386,
+    193
+  ],
+  "masterSize": [
+    404,
+    184
+  ],
+  "masterSourceBounds": [
+    123,
+    62,
+    1695,
+    778
+  ],
+  "assembledIdleBounds": [
+    96,
+    100,
+    486,
+    288
+  ],
+  "assembledIdleSize": [
+    390,
+    188
+  ],
+  "assembledErrorPercent": [
+    1.0362694300518172,
+    -2.590673575129532
+  ]
+}

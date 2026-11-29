@@ -1,0 +1,3042 @@
+{
+  "schema": "top-heroes-town-editor.v1",
+  "title": "城镇整格编辑器",
+  "width": 6144,
+  "height": 6144,
+  "background": "assets/town-editor-reference-axis-20261113/ground.png",
+  "projection": {
+    "top": [
+      3072,
+      1520
+    ],
+    "uAxis": [
+      2700,
+      1650.974025974026
+    ],
+    "vAxis": [
+      -2700,
+      1650.974025974026
+    ]
+  },
+  "entities": [
+    {
+      "id": "tavern",
+      "label": "酒馆",
+      "kind": "building",
+      "group": "tavern",
+      "x": 3072.0,
+      "y": 2336.7976760082024,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/tavern-u.png",
+          "width": 354,
+          "height": 360,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          -30.5,
+          -1.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "cottage-west",
+      "label": "西侧小屋",
+      "kind": "building",
+      "group": "cottages",
+      "x": 2427.4585152838426,
+      "y": 2375.030758714969,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/cottage-u.png",
+          "width": 170,
+          "height": 200,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          33.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "cottage-east",
+      "label": "东侧小屋",
+      "kind": "building",
+      "group": "cottages",
+      "x": 3716.5414847161574,
+      "y": 2375.0307587149696,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/cottage-u.png",
+          "width": 170,
+          "height": 200,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          33.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "tailor-building",
+      "label": "服装店",
+      "kind": "building",
+      "group": "tailor",
+      "x": 1869.3799126637557,
+      "y": 3097.983595352017,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/tailor-u.png",
+          "width": 267,
+          "height": 300,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          -48.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "smith-building",
+      "label": "铁匠铺",
+      "kind": "building",
+      "group": "smith",
+      "x": 4286.410480349345,
+      "y": 3097.983595352017,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/forge-u.png",
+          "width": 309,
+          "height": 323,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          -15.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "gemshop-building",
+      "label": "宝石店",
+      "kind": "building",
+      "group": "gemshop",
+      "x": 1704.3144104803496,
+      "y": 3657.576896787423,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/gemshop-u.png",
+          "width": 235,
+          "height": 280,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          3.0,
+          -1.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "merchant-building",
+      "label": "商人小屋",
+      "kind": "building",
+      "group": "merchant",
+      "x": 4644.052401746724,
+      "y": 3403.848257006152,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/merchant-u.png",
+          "width": 205,
+          "height": 235,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          -19.5,
+          -1.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "portal",
+      "label": "传送水晶",
+      "kind": "landmark",
+      "group": "portal",
+      "x": 3072.0,
+      "y": 3282.1975393028024,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/portal.png",
+          "width": 300,
+          "height": 300,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "bloodstone-building",
+      "label": "血石祭台",
+      "kind": "landmark",
+      "group": "bloodstone",
+      "x": 3072.0000000000005,
+      "y": 3702.7614490772385,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/bloodstone.png",
+          "width": 231,
+          "height": 235,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 2,
+        "depth": 2,
+        "groundAnchor": [
+          1.5,
+          -1.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "smith-npc",
+      "label": "铁匠",
+      "kind": "npc",
+      "group": "smith",
+      "x": 3861.9563318777296,
+      "y": 3264.818865345181,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/blacksmith-u.png",
+          "width": 76,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -10.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      },
+      "functionId": "strengthen"
+    },
+    {
+      "id": "vip-npc",
+      "label": "VIP使者",
+      "kind": "npc",
+      "group": "vip",
+      "x": 3327.4585152838426,
+      "y": 2799.07040328093,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/wizard-u.png",
+          "width": 69,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -6.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      },
+      "functionId": "membership"
+    },
+    {
+      "id": "bloodstone-npc",
+      "label": "血石升级师",
+      "kind": "npc",
+      "group": "bloodstone",
+      "x": 3288.1572052401743,
+      "y": 3758.3732057416264,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/cleric-u.png",
+          "width": 62,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          1.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      },
+      "functionId": "bloodstone"
+    },
+    {
+      "id": "recycle-npc",
+      "label": "回收商人",
+      "kind": "npc",
+      "group": "recycle",
+      "x": 3622.218340611354,
+      "y": 3963.4415584415583,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/merchant-npc-u.png",
+          "width": 64,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -4.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      },
+      "functionId": "recycle"
+    },
+    {
+      "id": "gemshop-npc",
+      "label": "宝石商人",
+      "kind": "npc",
+      "group": "gemshop",
+      "x": 2030.5152838427944,
+      "y": 3716.664388243336,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/jewel-npc-u.png",
+          "width": 57,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          0.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "tailor-visitor",
+      "label": "服装店访客",
+      "kind": "npc",
+      "group": "tailor",
+      "x": 2211.3013100436683,
+      "y": 3202.2556390977443,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/explorer-u.png",
+          "width": 74,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -4.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "tavern-woman",
+      "label": "酒馆访客",
+      "kind": "npc",
+      "group": "tavern",
+      "x": 2380.296943231441,
+      "y": 2566.196172248804,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/woman-u.png",
+          "width": 61,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -3.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "north-guard",
+      "label": "北侧巡逻者",
+      "kind": "npc",
+      "group": "guard",
+      "x": 3747.982532751092,
+      "y": 2573.1476418318525,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/guard-u.png",
+          "width": 61,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -6.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "adventurer",
+      "label": "冒险者示意",
+      "kind": "npc",
+      "group": "visitor",
+      "x": 2914.7947598253277,
+      "y": 2882.488038277512,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/adventurer-u.png",
+          "width": 62,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -4.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "market-visitor",
+      "label": "市集访客",
+      "kind": "npc",
+      "group": "market",
+      "x": 3751.912663755459,
+      "y": 3946.062884483937,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/explorer-u.png",
+          "width": 74,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -4.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "south-woman",
+      "label": "南侧居民",
+      "kind": "npc",
+      "group": "resident",
+      "x": 3622.218340611353,
+      "y": 4210.218728639782,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/woman-u.png",
+          "width": 61,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -3.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "west-woman",
+      "label": "西侧居民",
+      "kind": "npc",
+      "group": "resident",
+      "x": 2065.8864628820966,
+      "y": 3827.8879015721122,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/woman-u.png",
+          "width": 61,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -3.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "south-explorer",
+      "label": "南侧访客",
+      "kind": "npc",
+      "group": "visitor",
+      "x": 2612.1746724890822,
+      "y": 4300.587833219412,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/explorer-u.png",
+          "width": 74,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -4.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "pond-visitor",
+      "label": "水边访客",
+      "kind": "npc",
+      "group": "visitor",
+      "x": 3614.3580786026205,
+      "y": 3476.838687628161,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/guard-u.png",
+          "width": 61,
+          "height": 110,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "cell-center",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -6.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "table-west",
+      "label": "酒馆桌椅一",
+      "kind": "prop",
+      "group": "tavern",
+      "x": 2899.07423580786,
+      "y": 2534.9145591250854,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/picnic-table.png",
+          "width": 131,
+          "height": 95,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          25.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "table-east",
+      "label": "酒馆桌椅二",
+      "kind": "prop",
+      "group": "tavern",
+      "x": 3296.0174672489084,
+      "y": 2541.866028708134,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/picnic-table.png",
+          "width": 131,
+          "height": 95,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          25.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "clothing-rack",
+      "label": "独立衣架",
+      "kind": "prop",
+      "group": "tailor",
+      "x": 2160.2096069868994,
+      "y": 3056.274777853725,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/clothing-rack.png",
+          "width": 105,
+          "height": 105,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -39.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "weapon-rack",
+      "label": "独立武器架",
+      "kind": "prop",
+      "group": "smith",
+      "x": 4070.25327510917,
+      "y": 3118.8380041011624,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/weapon-rack.png",
+          "width": 95,
+          "height": 100,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -23.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "forge-workbench",
+      "label": "独立锻造台",
+      "kind": "prop",
+      "group": "smith",
+      "x": 4223.528384279476,
+      "y": 3310.0034176349973,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/smith-workbench.png",
+          "width": 73,
+          "height": 65,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          7.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "forge-anvil",
+      "label": "独立铁砧",
+      "kind": "prop",
+      "group": "smith",
+      "x": 4027.0218340611355,
+      "y": 3313.4791524265206,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/anvil.png",
+          "width": 48,
+          "height": 55,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          1.5,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "market-table",
+      "label": "独立回收柜台",
+      "kind": "prop",
+      "group": "market",
+      "x": 3425.711790393013,
+      "y": 4039.9077238550926,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/low-market-table.png",
+          "width": 109,
+          "height": 70,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -26.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "cargo-wagon",
+      "label": "货车",
+      "kind": "prop",
+      "group": "market",
+      "x": 4023.091703056769,
+      "y": 4057.2863978127134,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/wagon.png",
+          "width": 98,
+          "height": 100,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          0.0,
+          -1.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "bench-west",
+      "label": "水边长椅一",
+      "kind": "prop",
+      "group": "water",
+      "x": 4274.620087336244,
+      "y": 3595.013670539987,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/bench.png",
+          "width": 56,
+          "height": 55,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -7.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    },
+    {
+      "id": "bench-east",
+      "label": "水边长椅二",
+      "kind": "prop",
+      "group": "water",
+      "x": 4706.934497816594,
+      "y": 3751.421736158578,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/town-editor-reference-axis-20261113/bench.png",
+          "width": 56,
+          "height": 55,
+          "dx": 0,
+          "dy": 0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ],
+      "placement": {
+        "mode": "front-corner",
+        "width": 1,
+        "depth": 1,
+        "groundAnchor": [
+          -7.0,
+          -0.5
+        ]
+      },
+      "facing": {
+        "base": "u+",
+        "flipped": "v+",
+        "rotation": 0
+      }
+    }
+  ],
+  "slots": [],
+  "roads": {
+    "kind": "single-straight-cross",
+    "widthUV": 0.085,
+    "material": "original-game-dirt-road",
+    "minorPaths": false
+  },
+  "artSource": "Original game dirt roads and walls; separate generated axis-facing sprites",
+  "sourceLayout": "User reference 2026-11-13; initial placements are editable",
+  "grid": {
+    "id": "top-heroes-ground-0425-reference-axis-v1",
+    "version": 1,
+    "origin": [
+      3072.0,
+      3170.974025974026
+    ],
+    "u": [
+      114.75000000000001,
+      70.16639610389612
+    ],
+    "v": [
+      -114.75000000000001,
+      70.16639610389612
+    ],
+    "min": -11,
+    "max": 11,
+    "tileStep": 0.0425,
+    "blockedCells": [
+      {
+        "col": -11,
+        "row": -2,
+        "reason": "树干"
+      },
+      {
+        "col": -11,
+        "row": 5,
+        "reason": "树干"
+      },
+      {
+        "col": -11,
+        "row": 9,
+        "reason": "岩石"
+      },
+      {
+        "col": -10,
+        "row": -10,
+        "reason": "树干"
+      },
+      {
+        "col": -10,
+        "row": -9,
+        "reason": "树干"
+      },
+      {
+        "col": -10,
+        "row": -7,
+        "reason": "树干"
+      },
+      {
+        "col": -10,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": -9,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": -9,
+        "row": 9,
+        "reason": "树干"
+      },
+      {
+        "col": -8,
+        "row": -11,
+        "reason": "树干"
+      },
+      {
+        "col": -8,
+        "row": -10,
+        "reason": "树干"
+      },
+      {
+        "col": -7,
+        "row": -11,
+        "reason": "树干"
+      },
+      {
+        "col": -7,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": -6,
+        "row": 10,
+        "reason": "树干"
+      },
+      {
+        "col": -5,
+        "row": -9,
+        "reason": "岩石"
+      },
+      {
+        "col": -2,
+        "row": -10,
+        "reason": "树干"
+      },
+      {
+        "col": 3,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": 4,
+        "row": 6,
+        "reason": "树干"
+      },
+      {
+        "col": 5,
+        "row": -12,
+        "reason": "树干"
+      },
+      {
+        "col": 5,
+        "row": 7,
+        "reason": "岩石"
+      },
+      {
+        "col": 7,
+        "row": -1,
+        "reason": "岩石"
+      },
+      {
+        "col": 7,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": 8,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": 8,
+        "row": 9,
+        "reason": "岩石"
+      },
+      {
+        "col": 9,
+        "row": -9,
+        "reason": "树干"
+      },
+      {
+        "col": 9,
+        "row": -5,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -4,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -3,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -2,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": 8,
+        "reason": "树干"
+      },
+      {
+        "col": 10,
+        "row": -7,
+        "reason": "树干"
+      },
+      {
+        "col": 10,
+        "row": -5,
+        "reason": "水面"
+      },
+      {
+        "col": 10,
+        "row": -4,
+        "reason": "水面"
+      },
+      {
+        "col": 10,
+        "row": -3,
+        "reason": "水面"
+      },
+      {
+        "col": 11,
+        "row": -4,
+        "reason": "岩石"
+      }
+    ]
+  },
+  "fixedProps": [
+    {
+      "assetId": "rear-wall-2-1",
+      "x": 2091.0,
+      "y": 1268.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-2-1.png",
+      "width": 981,
+      "height": 780
+    },
+    {
+      "assetId": "rear-wall-3-1",
+      "x": 3072.0,
+      "y": 1268.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-3-1.png",
+      "width": 981,
+      "height": 780
+    },
+    {
+      "assetId": "rear-wall-0-2",
+      "x": 337.0,
+      "y": 2645.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-0-2.png",
+      "width": 687,
+      "height": 427
+    },
+    {
+      "assetId": "rear-wall-1-2",
+      "x": 1024.0,
+      "y": 2060.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-1-2.png",
+      "width": 1024,
+      "height": 738
+    },
+    {
+      "assetId": "rear-wall-2-2",
+      "x": 2048.0,
+      "y": 2048.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-2-2.png",
+      "width": 196,
+      "height": 114
+    },
+    {
+      "assetId": "rear-wall-3-2",
+      "x": 3900.0,
+      "y": 2048.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-3-2.png",
+      "width": 196,
+      "height": 114
+    },
+    {
+      "assetId": "rear-wall-4-2",
+      "x": 4096.0,
+      "y": 2060.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-4-2.png",
+      "width": 1024,
+      "height": 738
+    },
+    {
+      "assetId": "rear-wall-5-2",
+      "x": 5120.0,
+      "y": 2645.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-5-2.png",
+      "width": 687,
+      "height": 427
+    },
+    {
+      "assetId": "rear-wall-0-3",
+      "x": 337.0,
+      "y": 3072.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-0-3.png",
+      "width": 241,
+      "height": 118
+    },
+    {
+      "assetId": "rear-wall-5-3",
+      "x": 5566.0,
+      "y": 3072.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "rear",
+      "depth": 0.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/rear-wall-5-3.png",
+      "width": 241,
+      "height": 118
+    },
+    {
+      "assetId": "front-wall-0-2",
+      "x": 314.0,
+      "y": 2919.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-0-2.png",
+      "width": 116,
+      "height": 153
+    },
+    {
+      "assetId": "front-wall-5-2",
+      "x": 5714.0,
+      "y": 2919.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-5-2.png",
+      "width": 116,
+      "height": 153
+    },
+    {
+      "assetId": "front-wall-0-3",
+      "x": 323.0,
+      "y": 3072.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-0-3.png",
+      "width": 701,
+      "height": 529
+    },
+    {
+      "assetId": "front-wall-1-3",
+      "x": 1024.0,
+      "y": 3455.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-1-3.png",
+      "width": 997,
+      "height": 641
+    },
+    {
+      "assetId": "front-wall-4-3",
+      "x": 4123.0,
+      "y": 3455.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-4-3.png",
+      "width": 997,
+      "height": 641
+    },
+    {
+      "assetId": "front-wall-5-3",
+      "x": 5120.0,
+      "y": 3072.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-5-3.png",
+      "width": 695,
+      "height": 529
+    },
+    {
+      "assetId": "front-wall-1-4",
+      "x": 1853.0,
+      "y": 4096.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-1-4.png",
+      "width": 195,
+      "height": 121
+    },
+    {
+      "assetId": "front-wall-2-4",
+      "x": 2048.0,
+      "y": 4124.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-2-4.png",
+      "width": 1024,
+      "height": 717
+    },
+    {
+      "assetId": "front-wall-3-4",
+      "x": 3072.0,
+      "y": 4124.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-3-4.png",
+      "width": 1024,
+      "height": 717
+    },
+    {
+      "assetId": "front-wall-4-4",
+      "x": 4096.0,
+      "y": 4096.0,
+      "scale": 1.0,
+      "pivot": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "layer": "objects",
+      "depth": 6000.0,
+      "role": "city-wall",
+      "src": "assets/town-editor-reference-axis-20261113/front-wall-4-4.png",
+      "width": 195,
+      "height": 121
+    },
+    {
+      "assetId": "tree-tall",
+      "src": "assets/town-editor-reference-axis-20261113/tree-tall.png",
+      "width": 291,
+      "height": 322,
+      "x": 2686.8471615720523,
+      "y": 2023.9815447710184,
+      "scale": 0.6185567010309279,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2023.9815447710184,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 2899.0742358078605,
+      "y": 1902.3308270676691,
+      "scale": 0.7415730337078652,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 1902.3308270676691,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 3146.672489082969,
+      "y": 1860.622009569378,
+      "scale": 0.8089887640449438,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 1860.622009569378,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 3331.3886462882097,
+      "y": 1950.991114149009,
+      "scale": 0.6741573033707865,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 1950.991114149009,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-tall",
+      "src": "assets/town-editor-reference-axis-20261113/tree-tall.png",
+      "width": 291,
+      "height": 322,
+      "x": 3504.314410480349,
+      "y": 2017.03007518797,
+      "scale": 0.6804123711340206,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2017.03007518797,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 2101.2576419213974,
+      "y": 2333.321941216678,
+      "scale": 0.8089887640449438,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2333.321941216678,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 4027.021834061135,
+      "y": 2381.982228298018,
+      "scale": 0.6741573033707865,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2381.982228298018,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 1240.5589519650657,
+      "y": 2833.8277511961724,
+      "scale": 0.7415730337078652,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2833.8277511961724,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-tall",
+      "src": "assets/town-editor-reference-axis-20261113/tree-tall.png",
+      "width": 291,
+      "height": 322,
+      "x": 796.454148471616,
+      "y": 3136.2166780587836,
+      "scale": 0.7422680412371134,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3136.2166780587836,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 1028.3318777292575,
+      "y": 3282.1975393028024,
+      "scale": 0.6741573033707865,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3282.1975393028024,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 1177.6768558951967,
+      "y": 3490.741626794258,
+      "scale": 0.7415730337078652,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3490.741626794258,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 1393.8340611353706,
+      "y": 3316.9548872180453,
+      "scale": 0.8089887640449438,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3316.9548872180453,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-tall",
+      "src": "assets/town-editor-reference-axis-20261113/tree-tall.png",
+      "width": 291,
+      "height": 322,
+      "x": 5013.484716157205,
+      "y": 2812.973342447027,
+      "scale": 0.6185567010309279,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2812.973342447027,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 5131.388646288209,
+      "y": 3191.8284347231715,
+      "scale": 0.7415730337078652,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3191.8284347231715,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 4993.8340611353715,
+      "y": 3483.79015721121,
+      "scale": 0.8089887640449438,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3483.79015721121,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 2757.589519650655,
+      "y": 3935.6356801093643,
+      "scale": 0.6741573033707865,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3935.6356801093643,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-tall",
+      "src": "assets/town-editor-reference-axis-20261113/tree-tall.png",
+      "width": 291,
+      "height": 322,
+      "x": 2509.991266375546,
+      "y": 4036.431989063568,
+      "scale": 0.6804123711340206,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4036.431989063568,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 2906.934497816594,
+      "y": 4293.636363636363,
+      "scale": 0.8089887640449438,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4293.636363636363,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 3095.5807860262007,
+      "y": 4349.248120300752,
+      "scale": 0.6741573033707865,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4349.248120300752,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-round",
+      "src": "assets/town-editor-reference-axis-20261113/tree-round.png",
+      "width": 267,
+      "height": 304,
+      "x": 3217.414847161572,
+      "y": 4436.1414900888585,
+      "scale": 0.7415730337078652,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4436.1414900888585,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-pine",
+      "src": "assets/town-editor-reference-axis-20261113/tree-pine.png",
+      "width": 242,
+      "height": 331,
+      "x": 989.0305676855896,
+      "y": 3080.604921394395,
+      "scale": 0.7024793388429752,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3080.604921394395,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-pine",
+      "src": "assets/town-editor-reference-axis-20261113/tree-pine.png",
+      "width": 242,
+      "height": 331,
+      "x": 1185.5371179039303,
+      "y": 3181.401230348599,
+      "scale": 0.7024793388429752,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3181.401230348599,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "tree-pine",
+      "src": "assets/town-editor-reference-axis-20261113/tree-pine.png",
+      "width": 242,
+      "height": 331,
+      "x": 3315.668122270742,
+      "y": 1912.7580314422419,
+      "scale": 0.7024793388429752,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 1912.7580314422419,
+      "role": "tree",
+      "layer": "objects"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 1397.764192139738,
+      "y": 2573.1476418318525,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2573.1476418318525,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 1590.340611353712,
+      "y": 2753.8858509911142,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2753.8858509911142,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 1672.8733624454153,
+      "y": 3226.5857826384145,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3226.5857826384145,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 1554.9694323144104,
+      "y": 3661.0526315789475,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3661.0526315789475,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 1602.1310043668118,
+      "y": 3893.9268626110734,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3893.9268626110734,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 2392.087336244542,
+      "y": 3758.3732057416264,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3758.3732057416264,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 2765.4497816593894,
+      "y": 3657.5768967874233,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3657.5768967874233,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 3480.7336244541484,
+      "y": 3702.761449077239,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3702.761449077239,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 4337.5021834061135,
+      "y": 3834.8393711551607,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3834.8393711551607,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 4824.838427947599,
+      "y": 3661.0526315789475,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3661.0526315789475,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 4816.978165938865,
+      "y": 3396.896787423103,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3396.896787423103,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 4832.698689956332,
+      "y": 2875.5365686944633,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2875.5365686944633,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 4624.4017467248905,
+      "y": 2979.8086124401916,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2979.8086124401916,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 3547.545851528384,
+      "y": 2343.7491455912514,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2343.7491455912514,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 3571.126637554585,
+      "y": 2569.671907040328,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2569.671907040328,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 2855.842794759825,
+      "y": 2656.5652768284344,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2656.5652768284344,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 2156.279475982533,
+      "y": 2576.6233766233768,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2576.6233766233768,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 2183.7903930131006,
+      "y": 2295.088858509911,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2295.088858509911,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 3673.3100436681225,
+      "y": 2121.302118933698,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2121.302118933698,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 3370.689956331877,
+      "y": 4227.597402597403,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4227.597402597403,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 2973.7467248908297,
+      "y": 4519.559125085441,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4519.559125085441,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 2502.1310043668127,
+      "y": 4321.442241968558,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4321.442241968558,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-yellow",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-yellow.png",
+      "width": 298,
+      "height": 179,
+      "x": 2419.5982532751086,
+      "y": 4039.9077238550926,
+      "scale": 0.40268456375838924,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4039.9077238550926,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-white",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-white.png",
+      "width": 315,
+      "height": 189,
+      "x": 2659.3362445414846,
+      "y": 3866.1209842788794,
+      "scale": 0.4126984126984127,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3866.1209842788794,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "flowers-pink",
+      "src": "assets/town-editor-reference-axis-20261113/flowers-pink.png",
+      "width": 306,
+      "height": 187,
+      "x": 2623.9650655021833,
+      "y": 4251.927546138073,
+      "scale": 0.35947712418300654,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4251.927546138073,
+      "role": "flowers",
+      "layer": "rear"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 2785.1004366812226,
+      "y": 4098.995215311004,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4098.995215311004,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 2973.7467248908306,
+      "y": 4474.374572795626,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 4474.374572795626,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 3928.768558951964,
+      "y": 3633.246753246753,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3633.246753246753,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 4868.0698689956325,
+      "y": 3744.4702665755294,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3744.4702665755294,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 733.572052401747,
+      "y": 3066.701982228298,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3066.701982228298,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "rocks",
+      "src": "assets/town-editor-reference-axis-20261113/rocks.png",
+      "width": 288,
+      "height": 182,
+      "x": 3453.2227074235807,
+      "y": 2267.282980177717,
+      "scale": 0.3993055555555556,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2267.282980177717,
+      "role": "boulder",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 1837.938864628821,
+      "y": 2409.788106630212,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2409.788106630212,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 4274.620087336244,
+      "y": 2402.836637047163,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2402.836637047163,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 2219.161572052402,
+      "y": 3528.9747095010257,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3528.9747095010257,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 3924.8384279475986,
+      "y": 3598.4894053315106,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3598.4894053315106,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 4321.781659388646,
+      "y": 3953.0143540669856,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3953.0143540669856,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 1806.4978165938865,
+      "y": 3956.49008885851,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3956.49008885851,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 2545.362445414847,
+      "y": 2997.187286397813,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2997.187286397813,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "lamp",
+      "src": "assets/town-editor-reference-axis-20261113/lamp.png",
+      "width": 168,
+      "height": 338,
+      "x": 3586.8471615720523,
+      "y": 3014.565960355434,
+      "scale": 0.44642857142857145,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3014.565960355434,
+      "role": "lamp",
+      "layer": "objects"
+    },
+    {
+      "assetId": "bunting",
+      "src": "assets/town-editor-reference-axis-20261113/bunting.png",
+      "width": 354,
+      "height": 318,
+      "x": 1692.5240174672492,
+      "y": 2381.9822282980176,
+      "scale": 0.692090395480226,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2381.9822282980176,
+      "role": "bunting",
+      "layer": "objects"
+    },
+    {
+      "assetId": "bunting",
+      "src": "assets/town-editor-reference-axis-20261113/bunting.png",
+      "width": 354,
+      "height": 318,
+      "x": 4420.034934497817,
+      "y": 2381.9822282980176,
+      "scale": 0.692090395480226,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 2381.9822282980176,
+      "role": "bunting",
+      "layer": "objects"
+    },
+    {
+      "assetId": "bunting",
+      "src": "assets/town-editor-reference-axis-20261113/bunting.png",
+      "width": 354,
+      "height": 318,
+      "x": 3409.991266375546,
+      "y": 3991.247436773753,
+      "scale": 0.692090395480226,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "rotation": 0,
+      "depth": 3991.247436773753,
+      "role": "bunting",
+      "layer": "objects"
+    }
+  ],
+  "sourceRevision": "town-editor-reference-axis-20261113",
+  "layoutNamespace": "town-editor-reference-axis-20261113",
+  "directionPolicy": {
+    "id": "orthogonal-ground-axes-v1",
+    "buildingAndNpcSameRule": true,
+    "baseFacing": "u+",
+    "mirroredFacing": "v+",
+    "screenAxisSlope": 0.6114718614718615,
+    "freeRotation": false
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "partCount": 9,
+  "boneCount": 25,
+  "bodyMeasurement": {
+    "trainer": {
+      "canvas": [
+        68,
+        85
+      ],
+      "bodyBox": [
+        0,
+        0,
+        36,
+        71
+      ],
+      "width": 36,
+      "height": 71
+    },
+    "mir-target": {
+      "canvas": [
+        236,
+        169
+      ],
+      "bodyBox": [
+        0,
+        0,
+        207,
+        168
+      ],
+      "width": 207,
+      "height": 168
+    },
+    "trainerBase": 320,
+    "h": 2.3661971830985915,
+    "w": 2.915492957746479,
+    "targetWidth": 933,
+    "targetHeight": 757,
+    "tolerance": 0.05,
+    "method": "Original source alpha > 8 and maximum RGB >=20 exclude near-black baked shadow. Generated artwork alpha > 8; body includes wings, horns, claws and armor, excludes protruding weapon and effects.",
+    "masterSource": "source/master-generated.png",
+    "masterCrop": [
+      143,
+      139,
+      1364,
+      984
+    ],
+    "masterBodyBox": [
+      143,
+      139,
+      1191,
+      984
+    ],
+    "masterUniformScale": 0.8958579881656805,
+    "masterBodySize": [
+      939,
+      757
+    ],
+    "masterCanvas": [
+      1094,
+      757
+    ],
+    "manualBodyBoxNote": "Right bat-wing contour ends at x1191; halberd projection outside this envelope excluded. Native source preserved.",
+    "assembledBodyBox": [
+      493,
+      385,
+      1441,
+      1139
+    ],
+    "assembledBodySize": [
+      948,
+      754
+    ],
+    "assembledBodyWidthError": 0.016077170418006492,
+    "assembledBodyHeightError": -0.003963011889035695,
+    "assembledOverallBox": [
+      493,
+      385,
+      1679,
+      1139
+    ],
+    "bodyMeasurementExcludesOnly": "halberd; no shadows/effects are drawn",
+    "passed": true
+  },
+  "parts": [
+    {
+      "id": "wing-free",
+      "file": "parts/wing-free.png",
+      "size": [
+        494,
+        525
+      ],
+      "sha256": "3cdbe4759b36e2c2c64e688c59d01a30173f7a9830f84f2574ffc8d40cb294f3",
+      "nativeCropExact": true
+    },
+    {
+      "id": "wing-weapon",
+      "file": "parts/wing-weapon.png",
+      "size": [
+        489,
+        519
+      ],
+      "sha256": "62d642a00f88309cc79438a0b7835a40a9bf7e33925ac09ab6a6dfa65ec9ac31",
+      "nativeCropExact": true
+    },
+    {
+      "id": "body-core",
+      "file": "parts/body-core.png",
+      "size": [
+        675,
+        1302
+      ],
+      "sha256": "212d385a54bb4a378e785f219460da63ba90b9804fce95dc30ef50bc9f38b098",
+      "nativeCropExact": true
+    },
+    {
+      "id": "loincloth",
+      "file": "parts/loincloth.png",
+      "size": [
+        269,
+        496
+      ],
+      "sha256": "370fe09bc938d54ee18445e9a35c2e1c68a716dc49d379d2a86b19b5f88a71e3",
+      "nativeCropExact": true
+    },
+    {
+      "id": "arm-free",
+      "file": "parts/arm-free.png",
+      "size": [
+        373,
+        686
+      ],
+      "sha256": "090a30072510bb8169b4e4accbb0adfa8f691c58bbcde9354d92f7b735d6f74c",
+      "nativeCropExact": true
+    },
+    {
+      "id": "arm-weapon",
+      "file": "parts/arm-weapon.png",
+      "size": [
+        431,
+        457
+      ],
+      "sha256": "285d3efbf7e866e9ccefbe1f7057d6ace3e2cede00f51474e4a3d2d09ef233a5",
+      "nativeCropExact": true
+    },
+    {
+      "id": "leg-near",
+      "file": "parts/leg-near.png",
+      "size": [
+        325,
+        600
+      ],
+      "sha256": "b2d9e2e65257d369db81482013f846f5822b7af04e19b83d283acd287a6421e4",
+      "nativeCropExact": true
+    },
+    {
+      "id": "leg-far",
+      "file": "parts/leg-far.png",
+      "size": [
+        375,
+        559
+      ],
+      "sha256": "76a63964d79a9e5a89f7a8b1c9a637cae6531a80d7f3b2de5fad6c32ff4cfac8",
+      "nativeCropExact": true
+    },
+    {
+      "id": "halberd",
+      "file": "parts/halberd.png",
+      "size": [
+        342,
+        1467
+      ],
+      "sha256": "4c806fa4b1106c6a225310805f724a1656215b2c3ae28ccd88454f78b675e745",
+      "nativeCropExact": true
+    }
+  ],
+  "gifDurationsMs": {
+    "idle": 1600,
+    "move": 800,
+    "attack": 800,
+    "special": 1600,
+    "hit": 350,
+    "die": 2100
+  },
+  "frameCount": 201
+}

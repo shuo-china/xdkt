@@ -1,0 +1,67 @@
+{
+  "generator": "built-in image_gen",
+  "source": "raw-sheet.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "reference": "D:/Codex/Temp/codex-clipboard-c89e33eb-4c57-4e5e-a4a7-026e9e49d368.png",
+  "frames": {
+    "gongsha": {
+      "rect": [
+        64,
+        38,
+        436,
+        436
+      ]
+    },
+    "cisha": {
+      "rect": [
+        552,
+        38,
+        436,
+        436
+      ]
+    },
+    "liehuo": {
+      "rect": [
+        1038,
+        38,
+        436,
+        436
+      ]
+    },
+    "kaitian": {
+      "rect": [
+        64,
+        532,
+        436,
+        436
+      ]
+    },
+    "zhuri": {
+      "rect": [
+        552,
+        532,
+        436,
+        436
+      ]
+    }
+  },
+  "alpha": {
+    "preserved": true,
+    "minimum": 0,
+    "maximum": 254,
+    "zeroPixels": 696057,
+    "notes": "Original generated RGBA preserved byte-for-byte. All 5 icon frames are full color. Equal square SpriteFrame rectangles include the complete visible frame (alpha > 2); negligible isolated alpha 1-2 speckles outside the square crop are excluded by SpriteFrame only, without editing original pixels."
+  },
+  "qa": {
+    "icons": 5,
+    "fullColor": true,
+    "ordered": "top: gongsha, cisha, liehuo; bottom: kaitian, zhuri",
+    "outsideCornersTransparent": true,
+    "labels": false,
+    "generatedCalls": 1
+  }
+}

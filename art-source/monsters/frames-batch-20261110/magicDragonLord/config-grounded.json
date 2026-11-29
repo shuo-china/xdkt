@@ -1,0 +1,554 @@
+{
+  "id": "magicDragonLord",
+  "name": "MagicDragonLordFrames",
+  "revision": "frames-batch-grounded-20261110",
+  "cellSize": 384,
+  "groundY": 230,
+  "columns": 8,
+  "alphaFloor": 8,
+  "contactFrameIndex": 3,
+  "referenceEvidence": {
+    "appearance": "appr-218",
+    "visualVerified": "Original GIF5actions reviewed; armored bat-winged spear demon, down-left stab, ember glow then rubble death;20 death frames",
+    "timing": "Reference template only",
+    "rowGrounding": {
+      "sourceRowSupportY": [
+        156,
+        156,
+        149,
+        144,
+        136,
+        116,
+        85
+      ],
+      "method": "Manual planted feet and final rubble base; fixed sheet-row translations; no per-frame grounding; source canvas uniform x+12 to preserve spear"
+    }
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            0,
+            212,
+            176
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            0,
+            425,
+            176
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            0,
+            637,
+            176
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            0,
+            849,
+            176
+          ],
+          "position": [
+            86,
+            74
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            176,
+            212,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            176,
+            425,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            176,
+            637,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            176,
+            849,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            849,
+            176,
+            1062,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1062,
+            176,
+            1274,
+            353
+          ],
+          "position": [
+            86,
+            74
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            353,
+            212,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            353,
+            425,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            353,
+            637,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            353,
+            849,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            849,
+            353,
+            1062,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1062,
+            353,
+            1274,
+            529
+          ],
+          "position": [
+            86,
+            81
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            529,
+            212,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            529,
+            425,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 20,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            529,
+            637,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            529,
+            849,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            849,
+            529,
+            1062,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1062,
+            529,
+            1274,
+            705
+          ],
+          "position": [
+            86,
+            86
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            705,
+            212,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            705,
+            425,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            705,
+            637,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            705,
+            849,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            849,
+            705,
+            1062,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1062,
+            705,
+            1274,
+            881
+          ],
+          "position": [
+            86,
+            94
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            881,
+            212,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            881,
+            425,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            881,
+            637,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            881,
+            849,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            849,
+            881,
+            1062,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1062,
+            881,
+            1274,
+            1058
+          ],
+          "position": [
+            86,
+            114
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            1058,
+            212,
+            1234
+          ],
+          "position": [
+            86,
+            145
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            212,
+            1058,
+            425,
+            1234
+          ],
+          "position": [
+            86,
+            145
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            425,
+            1058,
+            637,
+            1234
+          ],
+          "position": [
+            86,
+            145
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            637,
+            1058,
+            849,
+            1234
+          ],
+          "position": [
+            86,
+            145
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

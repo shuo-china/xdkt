@@ -1,0 +1,38 @@
+Project 仅保留森林，并加入羊
+
+入口：http://127.0.0.1:9400/
+默认地图及当前唯一注册地图均为 noviceCamp（新手森林）。
+旧 map=arena、map=mengzhong 或未知 ID 自动回到森林并规范 URL。
+地图目录和统一加载器保留，后续添加独立地图数据后可继续注册。
+
+用户确认：加入羊，保留鸡、鹿、蛇。
+原鸡2、鹿2、红蛇2及原六个出生点完整保持，新增羊2：(-74.75,11.75)、(-71.75,13.75)。
+羊沿用现有独立ID610043、Spine素材、五动作、数值和400ms命中时机；沿用2.2秒掉落拾取、5秒重生。
+地图全部原字段保持，只增加 sheepSpawns。192×192、3329物件、271PNG、湖岸过渡和碰撞均不修改。
+普通无 monster 参数入口使用地图配置阵容，旧本地调试阵容不会覆盖羊；显式 monster 参数及调试阵容切换仍可使用。
+
+移除内容
+运行 assets 中删除盟重省、旧测试场 JSON、盟重专用Hub脚本，以及8个未再引用的地图素材目录和meta，共352文件。
+仅保留 maps/forest-approved-v4 和 maps/forest-native 中271张森林图片及meta。
+测试用小型空地数据移至 tools/fixtures/combat-arena.json，仅供逻辑测试，不是游戏地图，不进入运行包。
+finish-build 不再生成盟重总览，旧地图生成工具有目录注册保护，旧测试入口转发当前地图检查。
+删除的源文件保留于 reports/forest-only-sheep-20261103/before/removed，历史美术稿不参与构建。
+旧构建目录以移动方式归档到 before/previous-build，随后全新构建；编译目录没有旧地图资源UUID与盟重总览。
+
+后续维护
+地图注册：assets/resources/data/map-catalog.json。
+地图数据：assets/resources/data/maps/novice-camp.json。
+来源入口：art-source/maps/forest-map-active.json。
+出生配置：art-source/maps/forest-only-sheep-20261103/spawn-offsets.json，相对英雄出生点的世界坐标偏移。
+python -X utf8 tools/forest-map.py install / verify / compiled / scope
+node tools/map-catalog-test.cjs
+node tools/map-browser-test.cjs
+node tools/sheep-combat-test.cjs
+install 不会重建其他地图，保留以后新增的地图注册记录。
+
+验证
+Creator36、finish-build、typecheck、完整npm测试、羊400ms命中、16区半径.65连通、45秒35杀通过。
+1054资源检查通过，271森林PNG编译原字节保持；1129运行文件重复安装幂等。
+Chrome/Edge桌面与390共52视图：仅一个地图选项、默认四类怪物、两只羊、原出生保持、键盘、CDP模拟触屏、旧入口回退、刷新、设置装备保存通过。
+四组羊真实同ID300ms/5600ms两次击杀、掉落、拾取及重生通过；页面错误0，未测物理手机。
+本任务不写Demo；Demo272森林源文件保持，另有同期石墓任务修改stone-tomb.json并新增528个stone-tomb-forest资源，全部保留并在scope报告单列。同期红蛇骨骼和monster-pixels两文件调整完整保留，归入scope报告的otherChangesPreserved，非地图任务修改。

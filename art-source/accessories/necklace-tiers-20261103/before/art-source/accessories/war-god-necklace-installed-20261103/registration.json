@@ -1,0 +1,48 @@
+{
+  "version": "war-god-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-war-god-necklace-8x-20261103",
+    "name": "战神项链",
+    "kind": "necklace",
+    "equipId": "war-god-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-war-god-necklace-8x-20261103",
+    "width": 240,
+    "height": 240,
+    "displayRotation": 0,
+    "rank": 3,
+    "tier": "",
+    "attack": [
+      3,
+      8
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/06_共享与待确认素材/items/frames/000682.png",
+  "sourceSubject": [
+    30,
+    30
+  ],
+  "scale": 8,
+  "outputSize": [
+    240,
+    240
+  ],
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt",
+    "attack": [
+      3,
+      8
+    ],
+    "description": "Archived classic accessory table; War God Necklace row."
+  },
+  "tier": null,
+  "tierPolicy": "Unspecified; existing plain fallback, no quality effect.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-war-god-necklace-8x-20261103.png",
+      "master": "art-source/accessories/war-god-necklace-installed-20261103/战神项链.png",
+      "sha256": "bd7d6229aa6a085a60365ab84fa92622cacc6051ef2622e38bf8572eaf25f401"
+    }
+  ]
+}

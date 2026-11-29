@@ -1,0 +1,7 @@
+Design v3: imagegen edited the popup frame and bottom-center close button from v2, using the user screenshot as placement reference.
+Final file: equipment-layout-concept-v3.png
+Raw imagegen output preserved separately: equipment-layout-generated-v3.png
+The global tabbar in the final image directly reuses Project/assets/resources/art/bottom-navigation.png rather than imagegen's redrawn approximation, as requested by the user.
+Renderer parameters match Project/assets/scripts/BottomNavigation.ts: 720 design width, 96 base height; original source 1942x809; crop y474 for 335 rows; 5 rounded source intervals; every tile uniformly scaled and centered in its equal-width fifth; background is source column x750 width30.
+Final canvas 841x1870; actual navigation base height 112.13333px. The lower blank panel/frame/close-button section is translated down 65.86667px as one unchanged section so its bottom edge adjoins the compact real-game navigation. Equipment and inventory cards are not moved or resized.
+This is a design artifact only; runtime code and resources were not changed.

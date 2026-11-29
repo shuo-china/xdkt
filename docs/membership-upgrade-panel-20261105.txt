@@ -1,0 +1,23 @@
+会员升级界面接入记录（2026-11-05）
+
+用户选择的是“页面有点挤”之后最新一组的第1张宽松版。
+批准原稿：art-source/ui/membership-upgrade-panel-20261105/approved-design.png。
+当前登记：art-source/ui/membership-upgrade-active.json。
+
+入口为底部商店→会员升级。保留橙棕外框、米色内页、皇冠等级行、四行深棕属性对照、元宝和蓝色升级会员按钮；不设置右上角X。点击外部遮罩或Esc先回商店，再关闭商店恢复游戏。会员层打开时底层游戏维持暂停。
+
+当前仅接界面。攻击加成、防御加成、打怪经验、装备爆率为展示项；等级、下一阶加成、升级概率和元宝消耗尚未配置。原稿中的5→6级、百分比、100%、5,000/1,000均不视为确认规则。余额只读取现有TopHud元宝值；升级按钮提示“会员升级暂未开放”，不写元宝、装备、成长、存档或战斗属性。
+
+运行变更：PopupManager.ts、PopupSkin.ts两份既有TS局部接线，新增MembershipUpgradePanel.ts及meta，新增会员skin.png及两份资源meta，共5个新增运行文件。所有其他并行变更由scope.json单列；共享PopupManager最终快照同时包含同期背包回收等工作，不将整文件差异全部归因于本任务。
+
+素材：内置image_gen编辑批准稿去除动态文字，2次调用、0次单独计费API。使用第一次1091×1442原始RGBA，第二次尺寸漂移稿仅留档。原PNG字节直接接入，不裁切、不重绘alpha。生成外缘少量低alpha残留已在实际游戏底图上目视检查，无可见彩色边。完整提示词、原图、拒用稿、生成登记位于generated目录。
+
+验证：Creator退出36及finish-build完成；最终typecheck、完整npm test通过；会员PNG编译字节与3份当前TS源码映射一致。IAB主9400实际点击商店和会员入口、升级提示、Esc和遮罩逐层返回、暂停和恢复、刷新重开通过。正常651×622、390×844、320×568实拍均无裁切和重叠；320短屏升级命中区152.88×45.30 CSS像素。点击升级前后元宝、装备、生命、位置、战斗时间、动画时间及Project存档快照相同。最终页面错误日志为空，已解除测试视口并保留会员弹窗打开。
+
+视觉核对：comparison-full.png、comparison-attributes.png、comparison-action.png均按相同显示尺寸对照批准稿与实拍。文字使用运行时字体，示例数值改为待配置，其余构图和层级跟随第1版；原图与实拍不是逐像素复制。原有魔血石clean-labels版本没有被本任务恢复旧标题。
+
+限制：未测试实体手机、触摸注入或独立Chrome/Edge全套。全局资源核验早期遇到同期equipment-detail-faithful/information.png登记缺失；收尾时变为另一并行资源assets/resources/art/backpack-navigation-20261105.png不存在，故不宣称全局资源核验通过。共享构建期间的临时404及加载等待不计为通过；稳定加载后的主9400结果见iab-final.json。
+
+复核命令：python tools/membership-panel.py verify / compiled / scope。prepare只允许初次执行，不能覆盖基线。register仅用于有意更新当前版本的登记与源码快照。
+
+证据目录：reports/membership-upgrade-panel-20261105。

@@ -1,0 +1,42 @@
+{
+  "version": "pickup-feed-topheroes-size-20261115",
+  "request": "Match the experience/gold/yuanbao pickup display size to Top Heroes, confirmed by user.",
+  "previousSource": "art-source/ui/pickup-feed-equal-height-20261105/source.json",
+  "reference": "reference.json",
+  "referenceBasis": "Top Heroes UI/Common/Component/ItemIconTemplate 50x50 on 750x1334 canvas; map base visible height to 720-wide Project UI and compensate newest row 0.9. Existing 1.5 pickup-flight animation peak is not copied to passive feed.",
+  "resourceIconHeightBeforeRowScale": 53.33333333333333,
+  "newestHeightIn720DesignUnits": 48,
+  "relativeIncrease": 0.15942028985507228,
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/experience.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/experience.png",
+      "sha256": "f5709f3c77d5ab5c014398656e4e0d8a5c3e25b960aa76b894827182bad68551"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/gold.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/gold.png",
+      "sha256": "9182877fdfa704bebdf06e3cad5c3f1786a913066cd7d20f43ceb833bf42bdd0"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/yuanbao.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/yuanbao.png",
+      "sha256": "f8611a257ddec8c2121b4fd772918a9dcb21df0e81ff817f8cd451c2de849e05"
+    }
+  ],
+  "runtimeSha256": {
+    "assets/scripts/PickupFeed.ts": "cf7760328b0be488eccda737cacad5fb5dc73d9588e82f006b0e7f565b16630b"
+  },
+  "runtimeFiles": [
+    "assets/scripts/PickupFeed.ts"
+  ],
+  "preserved": "Existing icon art/alpha trims/aspect ratios, equal visible heights, shared amount column with >=14 gap and width146, font sizes, equipment rows, shrinking sequence, lifetime, settlement and storage.",
+  "imageGenerationCalls": 0,
+  "runtimeAdded": 0,
+  "runtimeDeleted": 0,
+  "limitations": [
+    "Uses locally extracted Top Heroes base UI size; no claim of live-client frame-for-frame or pixel-identical animation.",
+    "No physical phone test.",
+    "Concurrent changes and build activity are preserved and not fully certified by this task."
+  ]
+}

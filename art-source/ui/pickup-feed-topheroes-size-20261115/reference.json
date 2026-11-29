@@ -1,0 +1,39 @@
+{
+  "game": "Top Heroes com.greenmushroom.boomblitz.gp 1.126.6 local extraction",
+  "sources": [
+    {
+      "path": "E:\\game\\Top-Heroes-Original\\resources\\structures\\ItemIconTemplate.prefab(88309c343bc59ff872e60d1c3dc36b25)_d267f44d3580\\objects.json",
+      "sha256": "0cdc6bcc3646ddd2263946f952676e65fea02350d243fa8be9b66799ec64c601"
+    },
+    {
+      "path": "E:\\game\\Top-Heroes-Original\\resources\\structures\\level0_dc1be380a7d5\\objects.json",
+      "sha256": "c88c1397f9d3fbe29a769a7cab31c1e4b6f53fdaacc38b93a3c3d730f84c1c14"
+    },
+    {
+      "path": "E:\\game\\Top-Heroes-Original\\code\\csharp\\ScriptProj\\PickUpRewardAnimation.cs",
+      "sha256": "d6a45dff83b57c07867f452321f9d8dbd1e8e232c62224a0c2acaead0f73d7fb"
+    },
+    {
+      "path": "E:\\game\\Top-Heroes-Original\\code\\csharp\\ScriptProj\\CollectResourceParticleAnimation.cs",
+      "sha256": "09d65437ccb70fd62e015c3a7abc058dfb061def99077cdf26421a125f233002"
+    }
+  ],
+  "iconTemplateSize": [
+    50,
+    50
+  ],
+  "referenceCanvas": [
+    750,
+    1334
+  ],
+  "projectCanvas": [
+    720,
+    1280
+  ],
+  "scope": "UI resource pickup icon base size; no direct frame-for-frame client reproduction; existing Project assets and shrinking feed retained",
+  "newestRowScale": 0.9,
+  "heightBeforeRowScale": 53.33333333333333,
+  "newestHeightIn720Units": 48,
+  "animatedPickupPeakScale": 1.5,
+  "peakScaleApplied": false
+}

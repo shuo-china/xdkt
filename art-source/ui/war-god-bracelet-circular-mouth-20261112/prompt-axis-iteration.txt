@@ -1,0 +1,16 @@
+Built-in image_gen edit. Geometry drawing is a supporting reference only; raster artwork edited by image_gen.
+
+Use case: precise-object-edit.
+Image 1 is the CLEAN EDIT TARGET: the rounded hand-painted green bracer with gold rings and one red-and-gold central ornament.
+Image 2 is the user's ANNOTATED ALIGNMENT GUIDE. The RED STRAIGHT LINE in this screenshot defines the required top-to-bottom central axis of the ornament. Its checkerboard, white margins and bottom caption are not part of the asset.
+
+用户纠正：“护腕中间的装饰品，应该以我标红的为中轴线的角度对齐，歪了。”
+仅修正中央整块红金装饰的角度和轴线，使它顺着红线端正贴合在护腕上。不要旋转护腕本体。
+
+Important geometry correction: the ornament currently sits too upright and skewed relative to the bracer. Reorient the WHOLE central ornament, including the red panel and its gold flame-shaped frame, so its intrinsic TOP-TO-BOTTOM symmetry/center axis lies exactly along the RED LINE in Image 2. This line runs from UPPER LEFT to LOWER RIGHT, tilted about 20 degrees to the RIGHT of image vertical when read from top to bottom. Thus the ornament's top center must be to the LEFT of its bottom center. Correct the ornament counterclockwise relative to its current too-upright placement, and position its center on the indicated line. Its left/right paired curls, red central lobe, top middle and bottom middle must balance about that slanted axis in the existing cylindrical perspective. Use the red line as an alignment constraint, NOT as a decorative mark. The decorative plate should look deliberately aligned with the tube's cross-sectional direction rather than independently twisted.
+
+Preserve the same ornament identity and similar size: red flame-like panel, gold flowing paired curls and rounded gold base, no new symbols or extra ornaments. Keep the rounded bevels and broad smooth hand-painted shading of Image 1; do not reintroduce the hard angular facets that the user just rejected. Adjust only the ornament, its local contact shadow, and the tiny adjoining green surface needed to seat it naturally.
+
+ABSOLUTE CAMERA AND BODY LOCK: same overall silhouette, exact shallow left-to-right tube direction, tall LEFT-facing elliptical opening, foreshortening, end-ring position and smooth concentric elliptical shapes, body dimensions, green color, gold palette, framing and perspective as Image 1. Do not rotate, tilt, resize or redraw the whole cylinder to fake the ornament alignment. Keep everything outside the ornament area unchanged as much as possible.
+
+Output ONE full isolated bracer on genuine transparent alpha, clean complete silhouette, no cropping, NO RED GUIDE LINE, no checkerboard baked into artwork, no caption, no white margins, no text, no watermark, no extra objects, no ground shadow.

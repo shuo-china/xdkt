@@ -1,0 +1,2513 @@
+{
+  "revision": "plague-approved-full-rebuild-20261105",
+  "baseRevision": "plague-water-scenery-remix-20261105",
+  "approvedConceptSha256": "ecfb260f3d434c5c5f47f4df5d42b3b891659c18c841e9840fcee336173ab810",
+  "worldSize": [
+    192,
+    144
+  ],
+  "props": 6986,
+  "groundChunks": 123,
+  "assets": {
+    "plague-n5724975634776235697": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5724975634776235697",
+      "width": 474,
+      "height": 486,
+      "sha256": "2a136e0f7c2e8eafbf0d857b63f086d26460ef0fd26811dcbd925e5095cc2984"
+    },
+    "plague-n2070246506156221888": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2070246506156221888",
+      "width": 474,
+      "height": 486,
+      "sha256": "998327fa62e5e0d92bfdd72e66f95f3e8311ace8df21a0f39ee5a1ad31a1ef7d"
+    },
+    "plague-8011154707375769064": {
+      "texture": "maps/plague-zuma-style-skin/plague-8011154707375769064",
+      "width": 400,
+      "height": 240,
+      "sha256": "e36966941eaf5ee61b24f287f538ed66919e998f56dad9acd59e0cc2b81be4af"
+    },
+    "plague-n6630006412661226184": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6630006412661226184",
+      "width": 474,
+      "height": 486,
+      "sha256": "89e1de084eeb94e0add4a5b9aaeaa35fc31213b6c8fb852a84de2a03dae141e6"
+    },
+    "plague-346680323266507675": {
+      "texture": "maps/plague-zuma-style-skin/plague-346680323266507675",
+      "width": 360,
+      "height": 512,
+      "sha256": "419bf898af1c786c17287c5d2b07809633084980b80ad06367907bd59ee3f6e5"
+    },
+    "plague-1399156723027637412": {
+      "texture": "maps/plague-zuma-style-skin/plague-1399156723027637412",
+      "width": 474,
+      "height": 486,
+      "sha256": "7331787ed6e2f562b27a982ebf75ee79835f55964eea8ba37c0726010b4a0603"
+    },
+    "plague-3038490101213207212": {
+      "texture": "maps/plague-zuma-style-skin/plague-3038490101213207212",
+      "width": 400,
+      "height": 240,
+      "sha256": "6095581396bcddd48c56d84f2b29a9c781f93d69f3e34777946e866be7372f4a"
+    },
+    "plague-n3969933155191264809": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3969933155191264809",
+      "width": 474,
+      "height": 486,
+      "sha256": "5c606dc4276c4ac6f73789b603f28c0971abe45a2824179ba88409a18d3799cb"
+    },
+    "plague-n4625291541520370864": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4625291541520370864",
+      "width": 474,
+      "height": 486,
+      "sha256": "52599764b4fb0af76f3f8c2864a59d398bbe0f99d45a8b67b3687a8c21934206"
+    },
+    "plague-n5429619351852800985": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5429619351852800985",
+      "width": 400,
+      "height": 240,
+      "sha256": "2f7ed05dd7c53035e7250ef31eff7a284c6535ac3103f2286bbfa0dfcbc4a076"
+    },
+    "plague-n6438895276245782459": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6438895276245782459",
+      "width": 474,
+      "height": 486,
+      "sha256": "f9891d5fc0218b30223b9eb393bffc63ca9ed50a364e0aef43ab71c80c567348"
+    },
+    "plague-n1760771925542892650": {
+      "texture": "maps/plague-zuma-style-skin/plague-n1760771925542892650",
+      "width": 474,
+      "height": 486,
+      "sha256": "5be8142c66f473d9719fe9dcbfb6983ff9820142d6ee5d0046a64eb7a1dfb80a"
+    },
+    "plague-6389240552191934123": {
+      "texture": "maps/plague-zuma-style-skin/plague-6389240552191934123",
+      "width": 474,
+      "height": 600,
+      "sha256": "bdaee3ac3b853e0b2701c99f3dbbbe9c6aeadc4331441f80d618b2966badbf81"
+    },
+    "plague-2097415226476202232": {
+      "texture": "maps/plague-zuma-style-skin/plague-2097415226476202232",
+      "width": 474,
+      "height": 600,
+      "sha256": "617772d9a0859969410f7ce3534877ac06ae6f7e6e19c4548e2eecc11e37f6d6"
+    },
+    "plague-n8133144165194353614": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8133144165194353614",
+      "width": 474,
+      "height": 366,
+      "sha256": "aa3c4bbc643f662cf77954a0f154bf585a82bce0a9986eb661010776d380caf0"
+    },
+    "plague-ruin-hint-fragment": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-fragment",
+      "width": 474,
+      "height": 486,
+      "sha256": "da9861e1a293736744d9c4e9ba2cb5c67ba8e026d6e8cc98cc5f8aa290b333e6"
+    },
+    "plague-n2209334785343348110": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2209334785343348110",
+      "width": 474,
+      "height": 486,
+      "sha256": "4b974a2e63a60d47cd4528afee8deeafd018255b17a93158f56e0c97be38fd71"
+    },
+    "plague-n6335630797892706799": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6335630797892706799",
+      "width": 474,
+      "height": 486,
+      "sha256": "4f4a8f19cf652f5170049653dac3089df7651ea54822e26c57f852ca13ddf7c7"
+    },
+    "plague-n3319341292468473658": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3319341292468473658",
+      "width": 474,
+      "height": 486,
+      "sha256": "70082eaab57a91adacccb97009b50eaae64372923a99f29d315729054dde8516"
+    },
+    "plague-6972893168120586220": {
+      "texture": "maps/plague-zuma-style-skin/plague-6972893168120586220",
+      "width": 474,
+      "height": 486,
+      "sha256": "ae3778635a3d15031378b7898373ca8faecfab6a6a974c124dce9003f3a927d3"
+    },
+    "plague-4593339494295564075": {
+      "texture": "maps/plague-zuma-style-skin/plague-4593339494295564075",
+      "width": 474,
+      "height": 486,
+      "sha256": "f3000f3806746d4fd46b206f78a883d288622d69ab5622f57a7c091b3a057e95"
+    },
+    "plague-3822148459063614802": {
+      "texture": "maps/plague-zuma-style-skin/plague-3822148459063614802",
+      "width": 400,
+      "height": 358,
+      "sha256": "190e119fa611049306119e5076f4438c38994e1aab5f31bb058a8dffb509f08b"
+    },
+    "plague-2831595027674202589": {
+      "texture": "maps/plague-zuma-style-skin/plague-2831595027674202589",
+      "width": 474,
+      "height": 486,
+      "sha256": "26202f7fbf0f39262be592b69d26028bc7db2d59648076a932d001bcf3ae6b46"
+    },
+    "plague-n3438645838106182220": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3438645838106182220",
+      "width": 474,
+      "height": 486,
+      "sha256": "ed0fbc30150e129906ba632b430df314e9d6c528986f16f347a1ccaffdeb38cc"
+    },
+    "plague-n8766224650554790622": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8766224650554790622",
+      "width": 474,
+      "height": 486,
+      "sha256": "fec96cad2fd4276be7d0de76690a85eb7e676103d085b73a0a958f13776b817a"
+    },
+    "plague-2053988099805310588": {
+      "texture": "maps/plague-zuma-style-skin/plague-2053988099805310588",
+      "width": 474,
+      "height": 486,
+      "sha256": "91f490783d8ca2e502ef81d05b14da984bdc1bf4c7b4bc7d86cfd8463e37216a"
+    },
+    "plague-5083197756326610646": {
+      "texture": "maps/plague-zuma-style-skin/plague-5083197756326610646",
+      "width": 400,
+      "height": 240,
+      "sha256": "eb290d545e711b179456f68bc71a8b63298e03931e67274f9519a4b143e2e711"
+    },
+    "plague-n7023671380333852406": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7023671380333852406",
+      "width": 232,
+      "height": 168,
+      "sha256": "06078dfcbba1b10c3e0f7b5d3c55bd8bcd6b54aea35be086333c3f9005de7662"
+    },
+    "plague-n3714426221944569073": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3714426221944569073",
+      "width": 474,
+      "height": 486,
+      "sha256": "70041e6d6cd34069889660cf37927500814241feb683501789a49e659eda7c43"
+    },
+    "plague-3897644451005450712": {
+      "texture": "maps/plague-zuma-style-skin/plague-3897644451005450712",
+      "width": 474,
+      "height": 486,
+      "sha256": "0499bbb6e2614338f0228fe5a03b442e422b5446234a02aab6401b4b7aa20f07"
+    },
+    "plague-1801623157755694691": {
+      "texture": "maps/plague-zuma-style-skin/plague-1801623157755694691",
+      "width": 474,
+      "height": 486,
+      "sha256": "9bcd52f47e71b5cc0eed34c2a10b84ec365ed1244c070549d4cf1a9cb0f8a3a8"
+    },
+    "plague-n8727369633917162048": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8727369633917162048",
+      "width": 608,
+      "height": 606,
+      "sha256": "65d1d771753a3b3130a124ad8a8c1af24b7ee5708d8714f6bed6ee35e7f18808"
+    },
+    "plague-n2787751823296126788": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2787751823296126788",
+      "width": 608,
+      "height": 606,
+      "sha256": "f11a75a93db368b612b3170bc4804c810b16bbe20f70cd091f69f0cdc83ae398"
+    },
+    "plague-n4112671270499247410": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4112671270499247410",
+      "width": 712,
+      "height": 514,
+      "sha256": "4f39e816a493e5d4f053a416855b195fd8c1696fa6498e68e9beb6d18758a05c"
+    },
+    "plague-3217224152690749754": {
+      "texture": "maps/plague-zuma-style-skin/plague-3217224152690749754",
+      "width": 474,
+      "height": 486,
+      "sha256": "98faed1c82002c8b9082d4114e1ad787db7ad9ed809603b10205424b8af2afea"
+    },
+    "plague-6202171336787814477": {
+      "texture": "maps/plague-zuma-style-skin/plague-6202171336787814477",
+      "width": 474,
+      "height": 486,
+      "sha256": "4cec50c09ef405d42ebd467c5262f355772fba4144039e68c5d7bbaa44a475ee"
+    },
+    "plague-n1118971576829957695": {
+      "texture": "maps/plague-zuma-style-skin/plague-n1118971576829957695",
+      "width": 474,
+      "height": 500,
+      "sha256": "d897c2f40294dae7c4662841c2af2496194cddbcd02ac3a450a3f7051d90a407"
+    },
+    "plague-1776869279782097855": {
+      "texture": "maps/plague-zuma-style-skin/plague-1776869279782097855",
+      "width": 474,
+      "height": 500,
+      "sha256": "fe9d2ee8856bd6fbb9fa829d7a2b60cfb44e7914153f5ae7a2e93c881000895b"
+    },
+    "plague-5924624731677575173": {
+      "texture": "maps/plague-zuma-style-skin/plague-5924624731677575173",
+      "width": 474,
+      "height": 500,
+      "sha256": "933d9c26e0953dd9fc3940a8d4e1bb14608407eb170c1c7ad7a8c28d3648dc98"
+    },
+    "plague-n8344819748383767980": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8344819748383767980",
+      "width": 474,
+      "height": 500,
+      "sha256": "7430deadfd0ca9797e01eb345f6405f05882de5abb7dafd5c06f885c6822a34a"
+    },
+    "plague-n4102130117230289004": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4102130117230289004",
+      "width": 546,
+      "height": 486,
+      "sha256": "2f43c6cdc8711451fa2a8300060e66459190f6b28edc195fd482cd3b15a64014"
+    },
+    "plague-4710600790559111953": {
+      "texture": "maps/plague-zuma-style-skin/plague-4710600790559111953",
+      "width": 244,
+      "height": 374,
+      "sha256": "996701ed1a0efef69731e86b2927d885f02fe967f2dfbe2a9a8c1c9bd7cf77bd"
+    },
+    "plague-ruin-hint-altar": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-altar",
+      "width": 474,
+      "height": 500,
+      "sha256": "f4efc35079cb30d3e29fb6475dd3c93ba010bb6d50d5e849ac23ba95c21ecbc4"
+    },
+    "plague-ruin-hint-stele": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-stele",
+      "width": 474,
+      "height": 500,
+      "sha256": "fff8f6c79cc0c2fa9ad17321c4f1e3c19412182062b1d5f4c3295e44e5f347f6"
+    },
+    "plague-ruin-hint-wall": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-wall",
+      "width": 608,
+      "height": 606,
+      "sha256": "0c71880c3257fa205380a2e7e0e85a33f0c401b4d97ea97a33ba8bfba80cdd23"
+    },
+    "plague-4559642156432548720": {
+      "texture": "maps/plague-zuma-style-skin/plague-4559642156432548720",
+      "width": 400,
+      "height": 240,
+      "sha256": "14efc56743b84839d65ed6809a2236f2298772dab1894252df01dbfc30fb9df0"
+    },
+    "plague-n2650880980723422086": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2650880980723422086",
+      "width": 400,
+      "height": 240,
+      "sha256": "814024219c7f62f65d0e63e0cae4cbf437c080c0a4bb102b6b3e3716622ba755"
+    },
+    "plague-n1229155448772464529": {
+      "texture": "maps/plague-zuma-style-skin/plague-n1229155448772464529",
+      "width": 400,
+      "height": 240,
+      "sha256": "bc1bae8c79ad8816e0c98b98532b153e834c34eb6ba9e728f7f633ce4c1b7629"
+    },
+    "plague-6936347393587906013": {
+      "texture": "maps/plague-zuma-style-skin/plague-6936347393587906013",
+      "width": 400,
+      "height": 240,
+      "sha256": "d75fac268671ba773fd4b3743a902fb7cff7c1efa7dbe15c0cfd1c7290535bd8"
+    },
+    "plague-n7721189526153654531": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7721189526153654531",
+      "width": 400,
+      "height": 240,
+      "sha256": "cdf4fb7ac54096d773a16adaa0a5ca93dd6a585fa356287a49c82ebd0dc59afb"
+    },
+    "plague-5946458340523517580": {
+      "texture": "maps/plague-zuma-style-skin/plague-5946458340523517580",
+      "width": 400,
+      "height": 240,
+      "sha256": "71969a274c9862b546775a5b2f1d9e267afe40307082f3c4b8a8bb66bd076d3c"
+    },
+    "plague-n3563198480630287330": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3563198480630287330",
+      "width": 400,
+      "height": 240,
+      "sha256": "c749938dcd44927d974bca2c2461f6b4a485ebf0e0e17ce37889efb4554c8e14"
+    },
+    "plague-n2348549744849412425": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2348549744849412425",
+      "width": 400,
+      "height": 240,
+      "sha256": "2541e9b128079866706b3423a7394ecbcd06e4532d482281810069456048fbe8"
+    },
+    "plague-n3461355627651621407": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3461355627651621407",
+      "width": 400,
+      "height": 240,
+      "sha256": "c667d9c63b62d88caee757dfa49b7d3bb286efa3aa2202287fdb5324c5189a96"
+    },
+    "plague-6352341659017293981": {
+      "texture": "maps/plague-zuma-style-skin/plague-6352341659017293981",
+      "width": 400,
+      "height": 240,
+      "sha256": "3174094e1cabd58720224d34e4c7167d0ca03a12a70ba0e14e6ef2b4127916c5"
+    },
+    "plague-n4477898106356672789": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4477898106356672789",
+      "width": 400,
+      "height": 240,
+      "sha256": "6590babbf4574d764bc6f9cb90781f9e5978a2f710f6e2348cb7ea875e80248d"
+    },
+    "plague-n495190273296408010": {
+      "texture": "maps/plague-zuma-style-skin/plague-n495190273296408010",
+      "width": 400,
+      "height": 240,
+      "sha256": "8bcc0cdcba7ca3e0788a412ed61ff8d87112d0c1013127bf51df693065a475db"
+    },
+    "plague-n5829047160415500803": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5829047160415500803",
+      "width": 400,
+      "height": 240,
+      "sha256": "0619609185bdf6abf4b018f9359176c1d7d333ab5edd486e42a2e33551f34a3b"
+    },
+    "plague-n4104760993203240237": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4104760993203240237",
+      "width": 400,
+      "height": 240,
+      "sha256": "85a5fe658238172595eee7c0c66d3cc69ee9465bb95730b2d723f174dd81886f"
+    },
+    "plague-n6098823774471325710": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6098823774471325710",
+      "width": 400,
+      "height": 240,
+      "sha256": "4beba96ac23c8c56972ba79c15872e5b8a8096933358b2370d922da139fcda2d"
+    },
+    "plague-n7596849542205583086": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7596849542205583086",
+      "width": 400,
+      "height": 240,
+      "sha256": "729af830bf7f73acbaf7378b38917a514c9493767806597851a7f6d7b4f70cb4"
+    },
+    "plague-n2876471345166513080": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2876471345166513080",
+      "width": 400,
+      "height": 240,
+      "sha256": "23b3a9d074c047cdbe4a5739b2cbec4f56d31b21872993c1bc9740643a754dad"
+    },
+    "plague-1389635431456689948": {
+      "texture": "maps/plague-zuma-style-skin/plague-1389635431456689948",
+      "width": 400,
+      "height": 240,
+      "sha256": "e62e6e1b99997958b90306ad6c7480a841832255983791ddd336490d7912ff08"
+    },
+    "plague-n3806726060460077749": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3806726060460077749",
+      "width": 400,
+      "height": 240,
+      "sha256": "ff5f2d0249101129fce78df7e8a0b57d7a3d947798843b3c9878d6eeb3a4a184"
+    },
+    "plague-n2707592541325487692": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2707592541325487692",
+      "width": 400,
+      "height": 240,
+      "sha256": "52a4b929fec598256606f764de3ff9163fef509a3d0f866581d807886cdcbf9f"
+    },
+    "plague-n4909318718377525717": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4909318718377525717",
+      "width": 400,
+      "height": 240,
+      "sha256": "a8c1f463a21606570fc400f29166a87a0784b94d0be72993c7c9c9702e3d7f88"
+    },
+    "plague-n5329694017273028984": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5329694017273028984",
+      "width": 400,
+      "height": 240,
+      "sha256": "a0afe8af1f41cf20d09f3d832faca42dfc3e6d7387efd82c0e75d99e3cbcdb98"
+    },
+    "plague-n7297423275204636280": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7297423275204636280",
+      "width": 400,
+      "height": 240,
+      "sha256": "17c09f6f9bca758e418fc16b42c42072dacf472d3d94dc4013906e40626657f5"
+    },
+    "plague-n7754107803584240070": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7754107803584240070",
+      "width": 400,
+      "height": 240,
+      "sha256": "c8edaf74102fa1327e558a390b706a0ec4eeb44f35063a1b46494386c2a2ac9d"
+    },
+    "plague-4623402316171941859": {
+      "texture": "maps/plague-zuma-style-skin/plague-4623402316171941859",
+      "width": 400,
+      "height": 240,
+      "sha256": "31e75fd60d7e51fc3231b37ef81879300550a7a4f74a4860c06674d5583a450c"
+    },
+    "plague-n893735177916892299": {
+      "texture": "maps/plague-zuma-style-skin/plague-n893735177916892299",
+      "width": 400,
+      "height": 240,
+      "sha256": "4366b047260a2ee2ebe42d9aa6bc86581731767adf7d953f42084c008dbf9206"
+    },
+    "plague-4725430499424250236": {
+      "texture": "maps/plague-zuma-style-skin/plague-4725430499424250236",
+      "width": 400,
+      "height": 240,
+      "sha256": "65a89cb93fe0bfcf90cda145a4d1b83d51520338513d24727ee376d1d3f947d0"
+    },
+    "plague-n409810650149447302": {
+      "texture": "maps/plague-zuma-style-skin/plague-n409810650149447302",
+      "width": 400,
+      "height": 240,
+      "sha256": "d0db090df0bb6547d0f691dd6937b0b8613753838751ed17965ba4693b68c132"
+    },
+    "plague-n6928095641201227816": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6928095641201227816",
+      "width": 400,
+      "height": 240,
+      "sha256": "4d090c1d245f4fe6ff1108f093e373a820628dd2c0e171d7eff469f3b0a17e32"
+    },
+    "plague-n6630403830811945981": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6630403830811945981",
+      "width": 400,
+      "height": 240,
+      "sha256": "d63f1e8fb6d40d117e6e2f418cdee4752022a5ae6e9b2981db5a2c1ecb1a4ee1"
+    },
+    "plague-4210577471362205254": {
+      "texture": "maps/plague-zuma-style-skin/plague-4210577471362205254",
+      "width": 488,
+      "height": 512,
+      "sha256": "e41be5548f242ad6014c0e1aa7c4a816b39c232af93f2ff27e1dc5f233a2e211"
+    },
+    "plague-7194543082543542964": {
+      "texture": "maps/plague-zuma-style-skin/plague-7194543082543542964",
+      "width": 488,
+      "height": 512,
+      "sha256": "e41be5548f242ad6014c0e1aa7c4a816b39c232af93f2ff27e1dc5f233a2e211"
+    },
+    "plague-n8424045789084898264": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8424045789084898264",
+      "width": 488,
+      "height": 512,
+      "sha256": "e41be5548f242ad6014c0e1aa7c4a816b39c232af93f2ff27e1dc5f233a2e211"
+    },
+    "plague-n7159207832842902445": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7159207832842902445",
+      "width": 488,
+      "height": 512,
+      "sha256": "e41be5548f242ad6014c0e1aa7c4a816b39c232af93f2ff27e1dc5f233a2e211"
+    },
+    "plague-9166387656049773829": {
+      "texture": "maps/plague-zuma-style-skin/plague-9166387656049773829",
+      "width": 400,
+      "height": 240,
+      "sha256": "b858b20d8be6fceebe5962d8b902ced7b35cfdaf65078a9b57f1738b1dd0dbd2"
+    },
+    "plague-n8426732896525875000": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8426732896525875000",
+      "width": 400,
+      "height": 240,
+      "sha256": "81aff35521e54511d2c4fa1f004451a2576efeb583d6c62f5013d1b4dcc3fa4d"
+    },
+    "plague-4570556889267821538": {
+      "texture": "maps/plague-zuma-style-skin/plague-4570556889267821538",
+      "width": 400,
+      "height": 240,
+      "sha256": "84a75cbdd56275059785eab9006e7e1f83ec552b1c775278ebe65aa155b510bb"
+    },
+    "plague-n6281912428876943785": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6281912428876943785",
+      "width": 400,
+      "height": 240,
+      "sha256": "4937530925dde4dba2c2d287bb60008ffbc01ffa1642aeae609b813093abe42a"
+    },
+    "plague-n7813463978340554810": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7813463978340554810",
+      "width": 400,
+      "height": 240,
+      "sha256": "0a8d05a04694040707bef947d5fc5dc9a9aa745649cfd92d3971e151039bce70"
+    },
+    "plague-n245713870609635880": {
+      "texture": "maps/plague-zuma-style-skin/plague-n245713870609635880",
+      "width": 400,
+      "height": 240,
+      "sha256": "6859fb5c8892e344e1eaeed041e170bb20d44509931819b0fa22a49b8ea63c87"
+    },
+    "plague-66855357627238127": {
+      "texture": "maps/plague-zuma-style-skin/plague-66855357627238127",
+      "width": 400,
+      "height": 240,
+      "sha256": "eaad57d4188997f098249516fef4814598b8ebce8fe170b534167e9e139002f6"
+    },
+    "plague-n5314866283654691849": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5314866283654691849",
+      "width": 400,
+      "height": 240,
+      "sha256": "b1a30630e42a9d01cf10fc99eb707df4ac37f76fca0207fafc3c17e4c2424ddc"
+    },
+    "plague-n3375446360418426646": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3375446360418426646",
+      "width": 400,
+      "height": 240,
+      "sha256": "f9482fbae58a68776b08fb03d00bf11c611009852d2203dd400c4484536a8f59"
+    },
+    "plague-n5793530003723455909": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5793530003723455909",
+      "width": 400,
+      "height": 240,
+      "sha256": "e606f3c3b69479e640b6650e410fa7723a0e3be2f11bc855ded24d0256afeb8f"
+    },
+    "plague-n71682504885057464": {
+      "texture": "maps/plague-zuma-style-skin/plague-n71682504885057464",
+      "width": 400,
+      "height": 240,
+      "sha256": "316c2a3a059c72169c317c894f6d32e9dada1d58b3a1f57f29d3e2f64262e90c"
+    },
+    "plague-n8445126512411244406": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8445126512411244406",
+      "width": 400,
+      "height": 240,
+      "sha256": "cbb9da65f5dab0f6feb182ee2c20b3f12dc007e16dad9301e3cce4ae53cadba2"
+    },
+    "plague-n7179450512591170818": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7179450512591170818",
+      "width": 400,
+      "height": 240,
+      "sha256": "58cc8f36693c0e70f9a69bc25180723aa22210ab3be69e6a4e4b1cae694bf588"
+    },
+    "plague-n2957595739399270494": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2957595739399270494",
+      "width": 400,
+      "height": 240,
+      "sha256": "851d60ab2c2e1b8695e083f6e1c72c5a9d9e8136a1b181d05c5e08985321b399"
+    },
+    "plague-1651940671827043110": {
+      "texture": "maps/plague-zuma-style-skin/plague-1651940671827043110",
+      "width": 400,
+      "height": 240,
+      "sha256": "ef07064854c815aeae63ab0c8da1582e973956a291f94637505d3f87e817cbee"
+    },
+    "plague-n50256375337361477": {
+      "texture": "maps/plague-zuma-style-skin/plague-n50256375337361477",
+      "width": 400,
+      "height": 240,
+      "sha256": "6c0f4b91c52813fa111cbcfc9c0db7e16c505e9c18358c8c494b2b1aa427b893"
+    },
+    "plague-n6323391917147386323": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6323391917147386323",
+      "width": 400,
+      "height": 240,
+      "sha256": "3e95e11941f9e8b17182292661acc308560fb6b9a87942245cc1c3235e0571fc"
+    },
+    "plague-7539139025065462712": {
+      "texture": "maps/plague-zuma-style-skin/plague-7539139025065462712",
+      "width": 400,
+      "height": 240,
+      "sha256": "a2025d77336578676c68d8a37237f2a2bf77dcfe3e5ca09ce375e50e4c3c709d"
+    },
+    "plague-2852192645135202005": {
+      "texture": "maps/plague-zuma-style-skin/plague-2852192645135202005",
+      "width": 400,
+      "height": 240,
+      "sha256": "06afd1152f52e13aec41dfec1436f8bb02dc064b13ba05774414e6fb99f857a6"
+    },
+    "plague-8659015382298875095": {
+      "texture": "maps/plague-zuma-style-skin/plague-8659015382298875095",
+      "width": 400,
+      "height": 240,
+      "sha256": "d1b2deec3cd523d900f8e3e6c830079cf5d8feb10ab5631faac8ba472c885f40"
+    },
+    "plague-n1074522531849279388": {
+      "texture": "maps/plague-zuma-style-skin/plague-n1074522531849279388",
+      "width": 400,
+      "height": 240,
+      "sha256": "dca94d4a9b5eef42fa904ca3f867f3348aaf7606a61a63c710021b63c314de76"
+    },
+    "plague-8308076376518050785": {
+      "texture": "maps/plague-zuma-style-skin/plague-8308076376518050785",
+      "width": 400,
+      "height": 240,
+      "sha256": "e27bd04eff638db0913727d1476f7541ddf99f1c69f691d5a38037f9eb6b45ea"
+    },
+    "plague-1445413035659256900": {
+      "texture": "maps/plague-zuma-style-skin/plague-1445413035659256900",
+      "width": 400,
+      "height": 240,
+      "sha256": "57cb0599f807541bf55007a03175e3b8a8577d0fa0c383d2287d08502723350b"
+    },
+    "plague-n16675723222857469": {
+      "texture": "maps/plague-zuma-style-skin/plague-n16675723222857469",
+      "width": 400,
+      "height": 240,
+      "sha256": "fa7e2ff77c20a82b6055e85256d3d8e378b10acd4898f76eba42f78f659b4627"
+    },
+    "plague-n5952802472575179675": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5952802472575179675",
+      "width": 400,
+      "height": 240,
+      "sha256": "7e251c87ac53ecead7d2281971448e27130456c4ed5a107efb1024279b828db1"
+    },
+    "plague-8033088271666700743": {
+      "texture": "maps/plague-zuma-style-skin/plague-8033088271666700743",
+      "width": 400,
+      "height": 240,
+      "sha256": "bc9ae6921521f797926aa04d4ba6ec0766fcf84df99b561e56f52445a0b83e5d"
+    },
+    "plague-7559514671421766745": {
+      "texture": "maps/plague-zuma-style-skin/plague-7559514671421766745",
+      "width": 400,
+      "height": 240,
+      "sha256": "e09a527eb87636a4fc0b56a8b8c812e14c860dcf4593045292747be383832719"
+    }
+  },
+  "landmarks": [
+    {
+      "name": "entry",
+      "label": "入口遗迹",
+      "concept": [
+        195,
+        800
+      ],
+      "world": {
+        "x": -66.25,
+        "y": -31.25
+      },
+      "displacement": 0.125
+    },
+    {
+      "name": "west-grove",
+      "label": "西侧枯林",
+      "concept": [
+        225,
+        529
+      ],
+      "world": {
+        "x": -62.25,
+        "y": 2.75
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "west-pool",
+      "label": "西侧短支池岸",
+      "concept": [
+        373,
+        638
+      ],
+      "world": {
+        "x": -43.75,
+        "y": -11.25
+      },
+      "displacement": 0.2795084971874737
+    },
+    {
+      "name": "northwest-spur",
+      "label": "西北支厅",
+      "concept": [
+        389,
+        185
+      ],
+      "world": {
+        "x": -41.75,
+        "y": 45.75
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "north-river",
+      "label": "北侧溪岸",
+      "concept": [
+        611,
+        246
+      ],
+      "world": {
+        "x": -13.25,
+        "y": 37.25
+      },
+      "displacement": 1.1524430571616109
+    },
+    {
+      "name": "north-ruins",
+      "label": "北部遗迹大厅",
+      "concept": [
+        788,
+        280
+      ],
+      "world": {
+        "x": 7.75,
+        "y": 33.75
+      },
+      "displacement": 0.25
+    },
+    {
+      "name": "north-east",
+      "label": "北厅紫树空地",
+      "concept": [
+        969,
+        249
+      ],
+      "world": {
+        "x": 30.75,
+        "y": 37.75
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "central",
+      "label": "中央分岔大厅",
+      "concept": [
+        771,
+        546
+      ],
+      "world": {
+        "x": 5.75,
+        "y": 0.75
+      },
+      "displacement": 0.2795084971874737
+    },
+    {
+      "name": "central-west",
+      "label": "西侧连接甬道",
+      "concept": [
+        495,
+        574
+      ],
+      "world": {
+        "x": -28.75,
+        "y": -3.25
+      },
+      "displacement": 0.2795084971874737
+    },
+    {
+      "name": "east-caves",
+      "label": "东侧洞口大厅",
+      "concept": [
+        1174,
+        462
+      ],
+      "world": {
+        "x": 56.25,
+        "y": 10.75
+      },
+      "displacement": 0.25
+    },
+    {
+      "name": "east-spur",
+      "label": "东侧短支厅",
+      "concept": [
+        1376,
+        466
+      ],
+      "world": {
+        "x": 80.75,
+        "y": 10.25
+      },
+      "displacement": 0.7905694150420949
+    },
+    {
+      "name": "east-link",
+      "label": "东部折返甬道",
+      "concept": [
+        1215,
+        642
+      ],
+      "world": {
+        "x": 61.75,
+        "y": -11.25
+      },
+      "displacement": 0.45069390943299864
+    },
+    {
+      "name": "south-east",
+      "label": "东南池岸大厅",
+      "concept": [
+        1103,
+        743
+      ],
+      "world": {
+        "x": 47.25,
+        "y": -24.25
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "south-bank",
+      "label": "东南水池下岸",
+      "concept": [
+        1115,
+        881
+      ],
+      "world": {
+        "x": 48.75,
+        "y": -41.25
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "south-bones",
+      "label": "南侧骨骸大厅",
+      "concept": [
+        660,
+        940
+      ],
+      "world": {
+        "x": -8.25,
+        "y": -48.75
+      },
+      "displacement": 0.25
+    },
+    {
+      "name": "south-well",
+      "label": "南侧枯井遗迹",
+      "concept": [
+        536,
+        821
+      ],
+      "world": {
+        "x": -23.75,
+        "y": -33.25
+      },
+      "displacement": 0.673145600891813
+    },
+    {
+      "name": "south-link",
+      "label": "下方连接甬道",
+      "concept": [
+        573,
+        729
+      ],
+      "world": {
+        "x": -18.75,
+        "y": -22.25
+      },
+      "displacement": 0.1767766952966369
+    },
+    {
+      "name": "north-link",
+      "label": "上方连接甬道",
+      "concept": [
+        386,
+        326
+      ],
+      "world": {
+        "x": -42.25,
+        "y": 28.25
+      },
+      "displacement": 0.25
+    }
+  ],
+  "outlineConcept": [
+    [
+      799,
+      51
+    ],
+    [
+      819,
+      65
+    ],
+    [
+      815,
+      107
+    ],
+    [
+      848,
+      122
+    ],
+    [
+      852,
+      137
+    ],
+    [
+      877,
+      150
+    ],
+    [
+      907,
+      150
+    ],
+    [
+      936,
+      131
+    ],
+    [
+      981,
+      126
+    ],
+    [
+      992,
+      148
+    ],
+    [
+      1009,
+      158
+    ],
+    [
+      1007,
+      197
+    ],
+    [
+      1078,
+      239
+    ],
+    [
+      1078,
+      254
+    ],
+    [
+      1044,
+      266
+    ],
+    [
+      1037,
+      280
+    ],
+    [
+      1037,
+      310
+    ],
+    [
+      1068,
+      329
+    ],
+    [
+      1057,
+      343
+    ],
+    [
+      1057,
+      372
+    ],
+    [
+      1098,
+      378
+    ],
+    [
+      1100,
+      368
+    ],
+    [
+      1139,
+      344
+    ],
+    [
+      1180,
+      348
+    ],
+    [
+      1198,
+      335
+    ],
+    [
+      1216,
+      344
+    ],
+    [
+      1241,
+      344
+    ],
+    [
+      1287,
+      373
+    ],
+    [
+      1289,
+      405
+    ],
+    [
+      1268,
+      426
+    ],
+    [
+      1268,
+      457
+    ],
+    [
+      1274,
+      461
+    ],
+    [
+      1320,
+      468
+    ],
+    [
+      1371,
+      433
+    ],
+    [
+      1418,
+      457
+    ],
+    [
+      1419,
+      496
+    ],
+    [
+      1413,
+      501
+    ],
+    [
+      1380,
+      520
+    ],
+    [
+      1352,
+      506
+    ],
+    [
+      1323,
+      506
+    ],
+    [
+      1321,
+      537
+    ],
+    [
+      1257,
+      564
+    ],
+    [
+      1257,
+      593
+    ],
+    [
+      1285,
+      609
+    ],
+    [
+      1287,
+      637
+    ],
+    [
+      1301,
+      645
+    ],
+    [
+      1300,
+      661
+    ],
+    [
+      1270,
+      678
+    ],
+    [
+      1270,
+      708
+    ],
+    [
+      1297,
+      723
+    ],
+    [
+      1299,
+      751
+    ],
+    [
+      1333,
+      771
+    ],
+    [
+      1333,
+      787
+    ],
+    [
+      1310,
+      799
+    ],
+    [
+      1292,
+      822
+    ],
+    [
+      1229,
+      855
+    ],
+    [
+      1222,
+      882
+    ],
+    [
+      1180,
+      906
+    ],
+    [
+      1141,
+      901
+    ],
+    [
+      1126,
+      907
+    ],
+    [
+      1073,
+      943
+    ],
+    [
+      1062,
+      936
+    ],
+    [
+      1015,
+      937
+    ],
+    [
+      985,
+      953
+    ],
+    [
+      936,
+      925
+    ],
+    [
+      937,
+      890
+    ],
+    [
+      895,
+      871
+    ],
+    [
+      865,
+      871
+    ],
+    [
+      807,
+      900
+    ],
+    [
+      806,
+      907
+    ],
+    [
+      773,
+      918
+    ],
+    [
+      773,
+      949
+    ],
+    [
+      789,
+      969
+    ],
+    [
+      779,
+      982
+    ],
+    [
+      698,
+      1030
+    ],
+    [
+      671,
+      1016
+    ],
+    [
+      639,
+      1016
+    ],
+    [
+      603,
+      1036
+    ],
+    [
+      603,
+      1050
+    ],
+    [
+      587,
+      1061
+    ],
+    [
+      520,
+      1018
+    ],
+    [
+      519,
+      989
+    ],
+    [
+      486,
+      989
+    ],
+    [
+      467,
+      1001
+    ],
+    [
+      386,
+      957
+    ],
+    [
+      389,
+      913
+    ],
+    [
+      349,
+      891
+    ],
+    [
+      346,
+      872
+    ],
+    [
+      316,
+      872
+    ],
+    [
+      292,
+      884
+    ],
+    [
+      291,
+      917
+    ],
+    [
+      246,
+      946
+    ],
+    [
+      212,
+      926
+    ],
+    [
+      181,
+      926
+    ],
+    [
+      155,
+      938
+    ],
+    [
+      101,
+      909
+    ],
+    [
+      98,
+      880
+    ],
+    [
+      63,
+      862
+    ],
+    [
+      63,
+      850
+    ],
+    [
+      85,
+      839
+    ],
+    [
+      85,
+      810
+    ],
+    [
+      76,
+      804
+    ],
+    [
+      76,
+      791
+    ],
+    [
+      121,
+      763
+    ],
+    [
+      142,
+      763
+    ],
+    [
+      165,
+      743
+    ],
+    [
+      165,
+      714
+    ],
+    [
+      152,
+      706
+    ],
+    [
+      161,
+      694
+    ],
+    [
+      161,
+      665
+    ],
+    [
+      137,
+      649
+    ],
+    [
+      102,
+      648
+    ],
+    [
+      90,
+      656
+    ],
+    [
+      63,
+      640
+    ],
+    [
+      60,
+      613
+    ],
+    [
+      29,
+      600
+    ],
+    [
+      29,
+      571
+    ],
+    [
+      75,
+      543
+    ],
+    [
+      75,
+      514
+    ],
+    [
+      96,
+      502
+    ],
+    [
+      97,
+      478
+    ],
+    [
+      154,
+      446
+    ],
+    [
+      163,
+      426
+    ],
+    [
+      255,
+      373
+    ],
+    [
+      272,
+      383
+    ],
+    [
+      304,
+      383
+    ],
+    [
+      320,
+      371
+    ],
+    [
+      320,
+      330
+    ],
+    [
+      414,
+      279
+    ],
+    [
+      414,
+      249
+    ],
+    [
+      402,
+      240
+    ],
+    [
+      378,
+      227
+    ],
+    [
+      339,
+      228
+    ],
+    [
+      312,
+      212
+    ],
+    [
+      312,
+      177
+    ],
+    [
+      386,
+      136
+    ],
+    [
+      458,
+      180
+    ],
+    [
+      458,
+      190
+    ],
+    [
+      435,
+      203
+    ],
+    [
+      436,
+      234
+    ],
+    [
+      467,
+      244
+    ],
+    [
+      499,
+      244
+    ],
+    [
+      562,
+      207
+    ],
+    [
+      563,
+      177
+    ],
+    [
+      660,
+      127
+    ],
+    [
+      661,
+      100
+    ],
+    [
+      679,
+      86
+    ],
+    [
+      710,
+      70
+    ],
+    [
+      759,
+      78
+    ]
+  ],
+  "voidsConcept": [
+    [
+      "northwest-rift",
+      [
+        [
+          434,
+          311
+        ],
+        [
+          475,
+          311
+        ],
+        [
+          528,
+          345
+        ],
+        [
+          555,
+          349
+        ],
+        [
+          577,
+          364
+        ],
+        [
+          609,
+          345
+        ],
+        [
+          708,
+          351
+        ],
+        [
+          787,
+          394
+        ],
+        [
+          788,
+          438
+        ],
+        [
+          754,
+          444
+        ],
+        [
+          733,
+          457
+        ],
+        [
+          699,
+          457
+        ],
+        [
+          684,
+          467
+        ],
+        [
+          681,
+          495
+        ],
+        [
+          617,
+          537
+        ],
+        [
+          616,
+          561
+        ],
+        [
+          597,
+          572
+        ],
+        [
+          505,
+          568
+        ],
+        [
+          461,
+          544
+        ],
+        [
+          466,
+          496
+        ],
+        [
+          418,
+          467
+        ],
+        [
+          376,
+          464
+        ],
+        [
+          344,
+          444
+        ],
+        [
+          344,
+          403
+        ],
+        [
+          385,
+          382
+        ],
+        [
+          385,
+          339
+        ]
+      ]
+    ],
+    [
+      "south-rift",
+      [
+        [
+          779,
+          656
+        ],
+        [
+          872,
+          660
+        ],
+        [
+          901,
+          678
+        ],
+        [
+          901,
+          720
+        ],
+        [
+          872,
+          738
+        ],
+        [
+          871,
+          771
+        ],
+        [
+          848,
+          786
+        ],
+        [
+          849,
+          828
+        ],
+        [
+          815,
+          848
+        ],
+        [
+          812,
+          873
+        ],
+        [
+          793,
+          883
+        ],
+        [
+          757,
+          884
+        ],
+        [
+          723,
+          904
+        ],
+        [
+          682,
+          904
+        ],
+        [
+          665,
+          894
+        ],
+        [
+          664,
+          845
+        ],
+        [
+          631,
+          828
+        ],
+        [
+          628,
+          814
+        ],
+        [
+          596,
+          796
+        ],
+        [
+          597,
+          751
+        ],
+        [
+          621,
+          742
+        ],
+        [
+          621,
+          718
+        ],
+        [
+          629,
+          712
+        ],
+        [
+          654,
+          700
+        ],
+        [
+          675,
+          700
+        ],
+        [
+          723,
+          670
+        ],
+        [
+          761,
+          668
+        ]
+      ]
+    ],
+    [
+      "east-rift",
+      [
+        [
+          1061,
+          487
+        ],
+        [
+          1113,
+          493
+        ],
+        [
+          1114,
+          527
+        ],
+        [
+          1172,
+          554
+        ],
+        [
+          1172,
+          611
+        ],
+        [
+          1208,
+          630
+        ],
+        [
+          1206,
+          674
+        ],
+        [
+          1179,
+          678
+        ],
+        [
+          1118,
+          718
+        ],
+        [
+          1076,
+          718
+        ],
+        [
+          1031,
+          689
+        ],
+        [
+          971,
+          690
+        ],
+        [
+          880,
+          634
+        ],
+        [
+          881,
+          592
+        ],
+        [
+          936,
+          579
+        ],
+        [
+          979,
+          549
+        ],
+        [
+          980,
+          518
+        ],
+        [
+          1024,
+          503
+        ],
+        [
+          1049,
+          503
+        ]
+      ]
+    ],
+    [
+      "west-pocket",
+      [
+        [
+          390,
+          550
+        ],
+        [
+          432,
+          550
+        ],
+        [
+          464,
+          571
+        ],
+        [
+          467,
+          595
+        ],
+        [
+          500,
+          612
+        ],
+        [
+          523,
+          598
+        ],
+        [
+          564,
+          598
+        ],
+        [
+          579,
+          608
+        ],
+        [
+          596,
+          599
+        ],
+        [
+          639,
+          599
+        ],
+        [
+          659,
+          612
+        ],
+        [
+          659,
+          675
+        ],
+        [
+          609,
+          699
+        ],
+        [
+          563,
+          700
+        ],
+        [
+          535,
+          717
+        ],
+        [
+          535,
+          745
+        ],
+        [
+          526,
+          754
+        ],
+        [
+          467,
+          752
+        ],
+        [
+          364,
+          814
+        ],
+        [
+          320,
+          814
+        ],
+        [
+          275,
+          787
+        ],
+        [
+          255,
+          787
+        ],
+        [
+          216,
+          758
+        ],
+        [
+          218,
+          709
+        ],
+        [
+          286,
+          667
+        ],
+        [
+          315,
+          667
+        ],
+        [
+          315,
+          700
+        ],
+        [
+          371,
+          727
+        ],
+        [
+          387,
+          718
+        ],
+        [
+          420,
+          718
+        ],
+        [
+          447,
+          692
+        ],
+        [
+          442,
+          650
+        ],
+        [
+          402,
+          628
+        ],
+        [
+          347,
+          634
+        ],
+        [
+          338,
+          627
+        ],
+        [
+          342,
+          579
+        ]
+      ]
+    ],
+    [
+      "northeast-rift",
+      [
+        [
+          964,
+          268
+        ],
+        [
+          1007,
+          268
+        ],
+        [
+          1080,
+          310
+        ],
+        [
+          1081,
+          352
+        ],
+        [
+          1043,
+          376
+        ],
+        [
+          1042,
+          399
+        ],
+        [
+          1017,
+          414
+        ],
+        [
+          1023,
+          470
+        ],
+        [
+          992,
+          489
+        ],
+        [
+          901,
+          497
+        ],
+        [
+          894,
+          492
+        ],
+        [
+          894,
+          464
+        ],
+        [
+          834,
+          427
+        ],
+        [
+          834,
+          384
+        ],
+        [
+          867,
+          364
+        ],
+        [
+          913,
+          366
+        ],
+        [
+          923,
+          360
+        ],
+        [
+          924,
+          350
+        ],
+        [
+          907,
+          341
+        ],
+        [
+          907,
+          300
+        ]
+      ]
+    ]
+  ],
+  "waterConcept": [
+    [
+      "north-stream",
+      [
+        [
+          500,
+          276
+        ],
+        [
+          533,
+          256
+        ],
+        [
+          533,
+          240
+        ],
+        [
+          568,
+          220
+        ],
+        [
+          586,
+          230
+        ],
+        [
+          624,
+          207
+        ],
+        [
+          624,
+          190
+        ],
+        [
+          647,
+          176
+        ],
+        [
+          677,
+          160
+        ],
+        [
+          700,
+          170
+        ],
+        [
+          674,
+          187
+        ],
+        [
+          661,
+          181
+        ],
+        [
+          645,
+          194
+        ],
+        [
+          645,
+          211
+        ],
+        [
+          614,
+          230
+        ],
+        [
+          614,
+          245
+        ],
+        [
+          579,
+          265
+        ],
+        [
+          560,
+          255
+        ],
+        [
+          527,
+          275
+        ],
+        [
+          527,
+          289
+        ]
+      ]
+    ],
+    [
+      "west-pool",
+      [
+        [
+          354,
+          663
+        ],
+        [
+          382,
+          647
+        ],
+        [
+          427,
+          672
+        ],
+        [
+          400,
+          688
+        ],
+        [
+          384,
+          678
+        ],
+        [
+          368,
+          688
+        ],
+        [
+          344,
+          675
+        ]
+      ]
+    ],
+    [
+      "southeast-pool",
+      [
+        [
+          1050,
+          786
+        ],
+        [
+          1101,
+          757
+        ],
+        [
+          1132,
+          774
+        ],
+        [
+          1121,
+          787
+        ],
+        [
+          1160,
+          810
+        ],
+        [
+          1193,
+          831
+        ],
+        [
+          1167,
+          845
+        ],
+        [
+          1167,
+          858
+        ],
+        [
+          1135,
+          877
+        ],
+        [
+          1116,
+          866
+        ],
+        [
+          1097,
+          876
+        ],
+        [
+          1068,
+          860
+        ],
+        [
+          1090,
+          847
+        ],
+        [
+          1090,
+          831
+        ],
+        [
+          1060,
+          815
+        ]
+      ]
+    ]
+  ],
+  "pathsConcept": [
+    [
+      [
+        195,
+        800
+      ],
+      [
+        202,
+        728
+      ],
+      [
+        213,
+        665
+      ],
+      [
+        225,
+        529
+      ],
+      [
+        307,
+        447
+      ],
+      [
+        351,
+        376
+      ],
+      [
+        386,
+        326
+      ],
+      [
+        459,
+        283
+      ],
+      [
+        530,
+        321
+      ],
+      [
+        654,
+        363
+      ],
+      [
+        788,
+        280
+      ],
+      [
+        828,
+        375
+      ],
+      [
+        794,
+        429
+      ],
+      [
+        771,
+        546
+      ],
+      [
+        681,
+        554
+      ],
+      [
+        607,
+        604
+      ],
+      [
+        495,
+        574
+      ],
+      [
+        429,
+        539
+      ],
+      [
+        348,
+        593
+      ],
+      [
+        273,
+        638
+      ],
+      [
+        213,
+        665
+      ]
+    ],
+    [
+      [
+        195,
+        800
+      ],
+      [
+        310,
+        788
+      ],
+      [
+        417,
+        844
+      ],
+      [
+        536,
+        821
+      ],
+      [
+        587,
+        864
+      ],
+      [
+        660,
+        940
+      ],
+      [
+        774,
+        976
+      ],
+      [
+        813,
+        900
+      ],
+      [
+        859,
+        857
+      ],
+      [
+        900,
+        783
+      ],
+      [
+        981,
+        773
+      ],
+      [
+        1103,
+        743
+      ],
+      [
+        1194,
+        711
+      ],
+      [
+        1215,
+        642
+      ],
+      [
+        1248,
+        584
+      ],
+      [
+        1221,
+        548
+      ],
+      [
+        1174,
+        462
+      ],
+      [
+        1087,
+        471
+      ],
+      [
+        1006,
+        522
+      ],
+      [
+        937,
+        545
+      ],
+      [
+        848,
+        578
+      ],
+      [
+        771,
+        546
+      ]
+    ],
+    [
+      [
+        536,
+        821
+      ],
+      [
+        540,
+        778
+      ],
+      [
+        573,
+        729
+      ],
+      [
+        646,
+        692
+      ],
+      [
+        729,
+        646
+      ],
+      [
+        771,
+        546
+      ]
+    ],
+    [
+      [
+        386,
+        326
+      ],
+      [
+        440,
+        293
+      ],
+      [
+        410,
+        253
+      ],
+      [
+        389,
+        185
+      ]
+    ],
+    [
+      [
+        1174,
+        462
+      ],
+      [
+        1288,
+        473
+      ],
+      [
+        1337,
+        491
+      ],
+      [
+        1376,
+        466
+      ]
+    ],
+    [
+      [
+        225,
+        529
+      ],
+      [
+        281,
+        595
+      ],
+      [
+        373,
+        638
+      ]
+    ]
+  ],
+  "conceptTransform": {
+    "center": [
+      724,
+      550
+    ],
+    "pixelsPerWorld": 8
+  },
+  "largestRadiusComponentCells": 25532,
+  "allBodySafeCells": 25532,
+  "counts": {
+    "rock-cliff": 6688,
+    "dead-tree": 26,
+    "Dec_Plant_4": 19,
+    "Dec_Build_3": 7,
+    "Dec_Well_1": 1,
+    "ground-hole": 4,
+    "Dec_Tomb_2": 3,
+    "Dec_Tomb_1": 2,
+    "bones": 19,
+    "Dec_Build_2": 24,
+    "Dec_Build_1": 6,
+    "Dec_Stone_1": 55,
+    "Dec_Grass_2": 19,
+    "Dec_Grass_3": 19,
+    "Dec_Plant_1": 19,
+    "Dec_Plant_2": 19,
+    "Dec_Plant_3": 19,
+    "Dec_Stone_2": 18,
+    "Dec_Candle_1": 18,
+    "chuansong": 1
+  },
+  "audit": {
+    "props": 6986,
+    "cliffs": 6688,
+    "majorTracePlacements": 147,
+    "maxLocalPropAdjustment": 3.48209706929603,
+    "landmarkCount": 18,
+    "largestRadiusComponentCells": 25532,
+    "allBodySafeCells": 25532,
+    "boundarySegments": 277,
+    "sceneryScaleRelativeToOld": 2.0,
+    "cliffScaleRelativeToOld": 1.4,
+    "cliffBandWorldWidth": 2.65,
+    "nativeCragLatticeStep": 0.65,
+    "treeScaleRelativeToOld": 2.8,
+    "pillarScaleRelativeToOld": 2.4,
+    "largeRibsScaleRelativeToOld": 3.2,
+    "slabScaleRelativeToOld": 3.4
+  },
+  "generationCalls": 0,
+  "separatelyBilledApiCalls": 0,
+  "layoutPolicy": "User-approved full map reconstruction; local placement adjustment only for actual movement clearance. Former terrain/placement freeze superseded."
+}

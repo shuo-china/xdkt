@@ -1,0 +1,212 @@
+{
+  "units": "pixels at trainer body height 320",
+  "source": "Original 1014 frame animation; reconstructed rig, not extracted bones",
+  "view": "elevated front; L/R are IMAGE sides, whole rig mirrored only",
+  "body": {
+    "abdomen": {
+      "x": -121.25999999999999,
+      "y": 0,
+      "scale": 0.94,
+      "pivot": [
+        129.0,
+        359.09999999999997
+      ]
+    },
+    "fang-L": {
+      "x": -109.88,
+      "y": 412.8,
+      "scale": 0.44,
+      "pivot": [
+        152,
+        55
+      ]
+    },
+    "fang-R": {
+      "x": 27.6,
+      "y": 412.8,
+      "scale": 0.44,
+      "pivot": [
+        35,
+        55
+      ]
+    }
+  },
+  "legs": [
+    {
+      "id": "leg-L0",
+      "root": [
+        283,
+        135
+      ],
+      "knee": [
+        172,
+        45
+      ],
+      "toe": [
+        6,
+        284
+      ],
+      "anchor": [
+        -58,
+        297
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 0.0
+    },
+    {
+      "id": "leg-L1",
+      "root": [
+        290,
+        91
+      ],
+      "knee": [
+        157,
+        39
+      ],
+      "toe": [
+        6,
+        231
+      ],
+      "anchor": [
+        -65,
+        367
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-L2",
+      "root": [
+        275,
+        48
+      ],
+      "knee": [
+        152,
+        41
+      ],
+      "toe": [
+        5,
+        195
+      ],
+      "anchor": [
+        -63,
+        430
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 0.0
+    },
+    {
+      "id": "leg-R0",
+      "root": [
+        22,
+        129
+      ],
+      "knee": [
+        130,
+        47
+      ],
+      "toe": [
+        307,
+        280
+      ],
+      "anchor": [
+        58,
+        297
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-R1",
+      "root": [
+        23,
+        95
+      ],
+      "knee": [
+        140,
+        40
+      ],
+      "toe": [
+        303,
+        225
+      ],
+      "anchor": [
+        65,
+        367
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 1.0
+    },
+    {
+      "id": "leg-R2",
+      "root": [
+        26,
+        49
+      ],
+      "knee": [
+        157,
+        45
+      ],
+      "toe": [
+        294,
+        190
+      ],
+      "anchor": [
+        63,
+        430
+      ],
+      "scale": 0.65,
+      "rotation": 0,
+      "phase": 0.5
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6,
+      "basis": "M Idle, planted feet"
+    },
+    {
+      "id": "walk",
+      "label": "行走",
+      "duration": 0.8,
+      "basis": "M Move, adapted alternating tripod support"
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "duration": 0.8,
+      "basis": "M Attack anticipation and front thrust, adapted mandible pinch"
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.55,
+      "basis": "M Hit pose with authored recoil and recovery"
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4,
+      "basis": "Authored collapse; M DeathMotion false"
+    }
+  ],
+  "jointCoverage": "continuous whole-limb mesh with two-bone blending, roots hidden beneath torso",
+  "hierarchy": {
+    "root": [
+      "thorax"
+    ],
+    "thorax": [
+      "mandibles",
+      "six hips"
+    ],
+    "hip": "knee",
+    "knee": "toe"
+  }
+}

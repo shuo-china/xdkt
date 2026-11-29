@@ -1,0 +1,12 @@
+world-map-individual-previews-20261115
+
+User request: independently make all the images above the region names.
+Eight built-in image_gen requests, eight successful standalone original PNGs. No API/CLI calls and no source PNG pixel edits. The approved world map was used only as a style/landmark reference; each preview is a separately generated scene. All original outputs, exact prompts, reference and source/PNG SHA receipts remain in the matching art-source directory.
+
+Coverage: all eight currently visible/clickable regions. Hidden birth village remains hidden. Preview images contain no region labels or UI; native interface names remain dynamic. Full images fit proportionally within 804x330 design units, panel stays 928x1120, title 78, compact panel limits and 52px independent close/14px gap retained.
+
+Visual review: all eight original images and their 390-wide gameplay renders; narrow 320, landscape and desktop screenshots. No unwanted text, neighboring region content, stretched images or title/resource overlap observed.
+
+Validation: typecheck, complete npm test, Creator exit-36 gate and finish-build passed. Exact complete source TS/catalog/PNG and HTTP checks passed. Nine viewport/DPR cases with 72 real region clicks, plus primary 390/1280 with 16 real region clicks, verified each native image UUID, full-image rectangle, aspect ratio and cached-frame validity. Confirm spends nothing, close/Escape/drag/zoom/resize/reopen/reload and full storage preservation passed. Console/page errors and warnings zero. See qa-history-notices.json for initial QA/server failures and concurrent-work limits.
+
+Final concurrency limits: primary matches 78 current TS and 31 current JSON. Frozen candidate matches both full own TS, its complete own catalog, 78 current TS and 30 current JSON; the concurrently changed unrelated centipede-cave map JSON is listed separately. All 16 scoped PNGs and 20 HTTP identities per origin pass. Original images are 1942x809, copied without pixel edits.

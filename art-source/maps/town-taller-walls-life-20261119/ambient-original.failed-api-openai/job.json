@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1536x1024",
+    "background": "transparent"
+  },
+  "promptSha256": "be1c2e86ee35af643c0ebf6a71e43dbe143b038507f9afb2fab1219c44d080a7",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\art-source\\maps\\town-taller-walls-life-20261119\\npc-style.png",
+      "sha256": "97aeae928119abe14049e2f7b9bce516bc480aa75ee752ec7725ce5ff63c4098",
+      "size": [
+        768,
+        350
+      ],
+      "mime": "image/png",
+      "bytes": 257899
+    },
+    {
+      "path": "E:\\game\\outputs\\town-environment-axes-20261118\\game-390-pond.png",
+      "sha256": "f66a18424cb3a36bbc6d7510fa2fd3b744aac935d1f25d384617e4c6cb5e5ddd",
+      "size": [
+        780,
+        1688
+      ],
+      "mime": "image/png",
+      "bytes": 1212745
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\maps\\town-taller-walls-life-20261119\\ambient-original",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1536x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "1110e2ebddfc50778c5fa1602e5351cf82f808078ceea126a511259cdf919e34",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1536x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "92f0d5a307b74eef8b325b8aa654c9bd",
+  "receipt": {
+    "startedAt": "2026-11-18T17:16:22.405Z",
+    "submittedAt": "2026-11-18T17:16:22.406Z",
+    "completedAt": "2026-11-18T17:16:58.578Z",
+    "wallMs": 36174,
+    "providerMs": 36172,
+    "attempt": 1,
+    "purpose": "Four decoration-only town sprites",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "E:\\game\\Project",
+    "reservationId": "e40c41c3015b404e8460a9eaa3d57337",
+    "status": "failed"
+  },
+  "providerRequestId": "req_555fc31be2844df5beb5185ac59ed7e0",
+  "error": {
+    "httpStatus": 429,
+    "code": "credit_balance_exhausted",
+    "type": "insufficient_quota",
+    "message": "You have no credits remaining. Add credits to continue using the API at [url]",
+    "requestId": "req_555fc31be2844df5beb5185ac59ed7e0"
+  },
+  "errorType": "MediaError"
+}

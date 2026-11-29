@@ -1,0 +1,205 @@
+{
+  "enabled": true,
+  "outfitId": "light-armor-male-20261028",
+  "name": "轻型盔甲·男",
+  "tool": "image_gen built-in",
+  "master": "art-source/outfits/light-armor-male-20261028/master-initial.png",
+  "prompt": "art-source/outfits/light-armor-male-20261028/prompt.txt",
+  "alphaFloor": 4,
+  "atlasPixelFormat": "premultiplied-rgba",
+  "packedRotation": 90,
+  "patches": [
+    {
+      "region": "archer23",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer23.png",
+      "rect": [
+        943,
+        89,
+        188,
+        102
+      ],
+      "rotated": false,
+      "sheetRect": [
+        8,
+        8,
+        188,
+        102
+      ]
+    },
+    {
+      "region": "archer18",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer18.png",
+      "rect": [
+        1592,
+        66,
+        91,
+        125
+      ],
+      "rotated": true,
+      "sheetRect": [
+        212,
+        8,
+        125,
+        91
+      ]
+    },
+    {
+      "region": "archer15",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer15.png",
+      "rect": [
+        1548,
+        14,
+        129,
+        51
+      ],
+      "rotated": false,
+      "sheetRect": [
+        353,
+        8,
+        129,
+        51
+      ]
+    },
+    {
+      "region": "archer19",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer19.png",
+      "rect": [
+        1321,
+        99,
+        100,
+        92
+      ],
+      "rotated": true,
+      "sheetRect": [
+        8,
+        126,
+        92,
+        100
+      ]
+    },
+    {
+      "region": "archer20",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer20.png",
+      "rect": [
+        1321,
+        14,
+        96,
+        84
+      ],
+      "rotated": true,
+      "sheetRect": [
+        116,
+        126,
+        84,
+        96
+      ]
+    },
+    {
+      "region": "zuojiao",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/zuojiao.png",
+      "rect": [
+        446,
+        15,
+        78,
+        49
+      ],
+      "rotated": false,
+      "sheetRect": [
+        216,
+        126,
+        78,
+        49
+      ]
+    },
+    {
+      "region": "archer21",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer21.png",
+      "rect": [
+        605,
+        2,
+        68,
+        65
+      ],
+      "rotated": true,
+      "sheetRect": [
+        310,
+        126,
+        65,
+        68
+      ]
+    },
+    {
+      "region": "archer16",
+      "sprite": "art-source/outfits/light-armor-male-20261028/parts/archer16.png",
+      "rect": [
+        800,
+        2,
+        69,
+        68
+      ],
+      "rotated": true,
+      "sheetRect": [
+        397,
+        126,
+        68,
+        69
+      ]
+    }
+  ],
+  "backAccessory": null,
+  "extraSources": [
+    "art-source/outfits/light-armor-male-20261028/structure-fix.png",
+    "art-source/outfits/light-armor-male-20261028/proportion-fix.png",
+    "art-source/outfits/light-armor-male-20261028/structure-fix-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/proportion-fix-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/generation.json",
+    "art-source/outfits/light-armor-male-20261028/selections.json",
+    "art-source/outfits/light-armor-male-20261028/packing.json",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/master.png",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/packing.json",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/reference-layout.json",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/generation.json",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/feet-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-master.png",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-fit.png",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-fit-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-final.png",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-inner-wall-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-inner-wall-guide.png",
+    "art-source/outfits/light-armor-male-20261028/feet-collar-v2-20261028/collar-inner-wall-input-wearing.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/master.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/generated-a1.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/fill-prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/packing.json",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/generation.json",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/user-neck-gap.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-fit-v3-20261028/filled-padding-structure-guide.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/master.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/prompt.txt",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/packing.json",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/generation.json",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/original-archer15.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/original-shape-reference.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/original-coverage-reference.png",
+    "art-source/outfits/light-armor-male-20261028/scarf-original-wrap-v4-20261028/reference-source.json"
+  ],
+  "detailsRevision": {
+    "id": "feet-collar-v2-20261028",
+    "parts": [
+      "archer19",
+      "archer20",
+      "zuojiao",
+      "archer15"
+    ],
+    "policy": "Original native foot geometry and low fitted collar."
+  },
+  "scarfRevision": {
+    "id": "scarf-original-wrap-v4-20261028",
+    "region": "archer15",
+    "purpose": "Original scarf solid diagonal foreground wrapping below the jaw and around the side of the neck.",
+    "tool": "tools/light_armor_original_wrap.py"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "revision": "death-recovery-actions-20261129",
+  "generator": "built-in image_gen",
+  "original": "generated.png",
+  "originalSha256": "6939da3083148731d819d74f64f697a1942d05ca5959e81ff8a12fff618fae5d",
+  "prompt": "prompt.txt",
+  "reference": "outputs/shop-map-footer-fit-20261125/popup-flows/death-390.png",
+  "cropXYWH": [
+    15,
+    142,
+    2140,
+    442
+  ],
+  "exportSize": [
+    856,
+    177
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/revival-button.png",
+      "master": "art-source/ui/death-recovery-actions-20261129/revival-button.png",
+      "sha256": "53242e5ccaf864c19ed03e365a6b42e0795733558fda1e3d3b7211d69801fa7c"
+    },
+    {
+      "runtime": "assets/resources/art/revival-button.png.meta",
+      "master": "art-source/ui/death-recovery-actions-20261129/revival-button.png.meta",
+      "sha256": "7e04704cefdacbd12e9e0127c616e75a476ccd2ef547b67647bee844ddb453e5"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "revision": "equipment-frames-flat-first-20261113",
+  "previousSharedPopup": {
+    "revision": "popup-light-terracotta-20261113",
+    "source": "art-source/ui/popup-light-terracotta-20261113/registration.json",
+    "previousSource": "art-source/ui/popup-ivory-field-20261113/registration.json"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/popup-skin.png",
+      "master": "art-source/ui/equipment-frames-flat-first-20261113/popup-skin.png",
+      "sha256": "b9612928dc75c6a282259060265e80dd7b30540cf1fcedaa74ea8f4b865fad34",
+      "previousReceipt": {
+        "runtime": "assets/resources/art/popup-skin.png",
+        "master": "art-source/ui/popup-topheroes-remade-20261112/production-popup-atlas.png",
+        "sha256": "6459fdf5d8e031a0a13b36fced750cc90820e5721ba29c5f19f63b4e96be6cec"
+      }
+    },
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/data/popup-skin.json",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/popup-skin.json",
+      "sha256": "14fa6d3db2d4755c57770bb37657947e2a7bec9daf7b21dff7a5d0037b1991f2"
+    },
+    {
+      "runtime": "assets/resources/art/popup-shell-reference.png",
+      "master": "art-source/ui/popup-shell-reference-20261112/reference.png",
+      "sha256": "aa00e723dc42acfb0e43c497f6a554087dbc09383d5fd7f11bd82a908a42bbf5"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-copper-strip.png",
+      "master": "art-source/ui/persistent-navigation-20261112/navigation-copper-strip.png",
+      "sha256": "50a312841eb81b8f354ba6756be2fc0b21e06d0675a73dcccbfe02ab96c1a579",
+      "sourceRows": [
+        1096,
+        1303
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/popup-parchment-panel.png",
+      "master": "art-source/ui/popup-light-terracotta-20261113/popup-parchment-panel.png",
+      "sha256": "51d2351168b64128128d20bec703c991760d60e475556a52a4cbe2a2915fe08c",
+      "previousReceipt": {
+        "runtime": "assets/resources/art/popup-parchment-panel.png",
+        "master": "art-source/ui/popup-ivory-field-20261113/popup-parchment-panel.png",
+        "sha256": "b3db41c4d4d2c74262b97d9eba19022e53863e40aa9b2da6161b41a979433f7c",
+        "previousReceipt": {
+          "runtime": "assets/resources/art/popup-parchment-panel.png",
+          "master": "art-source/ui/popup-slim-copper-rod-20261113/popup-parchment-panel.png",
+          "sha256": "062612acda64e3faa4e83e01a51c6a25d14c31017082fcb848541bd9208d593b",
+          "previousReceipt": {
+            "runtime": "assets/resources/art/popup-parchment-panel.png",
+            "master": "art-source/ui/popup-warm-copper-rod-20261113/popup-parchment-panel.png",
+            "sha256": "97d60b03bb17dd946c6a143ef61925750bf49fdd42fcb7ad04fe4536ccb745fb",
+            "previousReceipt": {
+              "runtime": "assets/resources/art/popup-parchment-panel.png",
+              "master": "art-source/ui/popup-single-rod-20261113/popup-parchment-panel.png",
+              "sha256": "61571c56f0fd726829cbcd810f06bb3e391121b73f031257e88edb64291ce91f",
+              "previousReceipt": {
+                "runtime": "assets/resources/art/popup-parchment-panel.png",
+                "master": "art-source/ui/popup-flat-copper-base-20261112/popup-parchment-panel.png",
+                "sha256": "47205625dd7258215a2e5f71ad5506088faf9aae39da239b6610d68521d3034d",
+                "previousReceipt": {
+                  "runtime": "assets/resources/art/popup-parchment-panel.png",
+                  "master": "art-source/ui/persistent-navigation-20261112/popup-parchment-panel.png",
+                  "sha256": "1cc46fd1fa33c23e9ae0e2e3482331c3ee34e07d3168e193ea4ac62860532d00",
+                  "sourceRows": [
+                    0,
+                    1096
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "navigationSource": "art-source/ui/navigation-complete-edges-20261113/registration.json",
+  "popupComponent": "assets/scripts/ReferencePopup.ts",
+  "presentation": "assets/scripts/PopupPresentation.ts",
+  "anchors": [
+    "top",
+    "center",
+    "bottom"
+  ],
+  "entries": [
+    "none"
+  ],
+  "borderEnds": {
+    "top": "Full-width flush square ends of the shaded rod",
+    "bottom": {
+      "rows": [
+        1076,
+        1096
+      ],
+      "width": 24,
+      "source": "art-source/ui/popup-flat-copper-base-20261112/popup-parchment-panel.png"
+    }
+  },
+  "test": "npm run test:navigation",
+  "verification": "reports/popup-light-terracotta-20261113/results.json",
+  "edit": {
+    "fieldColor": "#E2C2AC",
+    "size": [
+      1207,
+      1096
+    ],
+    "fieldRows": [
+      20,
+      1076
+    ],
+    "preservedRows": [
+      [
+        0,
+        20
+      ],
+      [
+        1076,
+        1096
+      ]
+    ],
+    "source": "art-source/ui/popup-ivory-field-20261113/popup-parchment-panel.png",
+    "palette": {
+      "base": "#B6653C",
+      "baseSample": {
+        "row": 1085,
+        "columns": [
+          32,
+          1175
+        ],
+        "method": "median"
+      },
+      "warmNeutral": "#F7EEE1",
+      "baseWeight": 0.32,
+      "colorSpace": "sRGB"
+    }
+  },
+  "popupBackgroundSource": "art-source/ui/popup-light-terracotta-20261113/registration.json",
+  "approvedDesign": "art-source/ui/equipment-frames-flat-first-20261113/approved-design.png",
+  "packaging": {
+    "frames": {
+      "brown": {
+        "sourceRect": [
+          111,
+          71,
+          342,
+          328
+        ],
+        "targetRect": [
+          240,
+          149,
+          210,
+          211
+        ],
+        "size": [
+          206,
+          198
+        ],
+        "fill": [
+          156,
+          114,
+          88
+        ],
+        "sha256": "57f6a65e44059b391a481956a9b067f41dcf01bcf79cb3e10a2c8e0b8c5634e3"
+      },
+      "green": {
+        "sourceRect": [
+          571,
+          71,
+          342,
+          328
+        ],
+        "targetRect": [
+          464,
+          149,
+          211,
+          211
+        ],
+        "size": [
+          207,
+          199
+        ],
+        "fill": [
+          57,
+          173,
+          64
+        ],
+        "sha256": "195e268b59f3dabc8fbb5cf68feb1d09dc4cda4c27ba98a7f1dfe9b77b0e0118"
+      },
+      "blue": {
+        "sourceRect": [
+          111,
+          435,
+          342,
+          328
+        ],
+        "targetRect": [
+          690,
+          149,
+          211,
+          211
+        ],
+        "size": [
+          207,
+          199
+        ],
+        "fill": [
+          54,
+          124,
+          197
+        ],
+        "sha256": "f0ed3172ab35269859e99b2650bce359b8676d1c93afe1cc4381ba11bd41ee0e"
+      },
+      "purple": {
+        "sourceRect": [
+          571,
+          435,
+          342,
+          328
+        ],
+        "targetRect": [
+          12,
+          450,
+          214,
+          213
+        ],
+        "size": [
+          210,
+          201
+        ],
+        "fill": [
+          151,
+          58,
+          229
+        ],
+        "sha256": "7b2363b030151e1ea5dae4c7751c4593babe8020dacab8dc50922e7edac9720b"
+      },
+      "gold": {
+        "sourceRect": [
+          111,
+          798,
+          341,
+          328
+        ],
+        "targetRect": [
+          240,
+          451,
+          211,
+          212
+        ],
+        "size": [
+          207,
+          199
+        ],
+        "fill": [
+          217,
+          156,
+          37
+        ],
+        "sha256": "c7f0c03981e94c34a125b7520feea5bf47706b1b7efe8d2a208093cdcf94397c"
+      },
+      "empty": {
+        "sourceRect": [
+          571,
+          798,
+          342,
+          328
+        ],
+        "targetRect": [
+          464,
+          451,
+          212,
+          212
+        ],
+        "size": [
+          208,
+          199
+        ],
+        "fill": [
+          143,
+          129,
+          120
+        ],
+        "sha256": "446182272fcc6a9d553a20c5bce85b20ca5ee518b569159a5b8b8c1e0fdb3dda"
+      },
+      "selection": {
+        "sourceRect": [
+          111,
+          1162,
+          341,
+          327
+        ],
+        "targetRect": [
+          12,
+          1316,
+          214,
+          217
+        ],
+        "size": [
+          210,
+          201
+        ],
+        "fill": null,
+        "sha256": "c435bba19e26d96ff0eb20d650fec6eb243072d79e8bdc74f38315d203e23eaa"
+      }
+    },
+    "size": [
+      916,
+      1717
+    ],
+    "method": "Built-in generated rims, alpha<=3 dust cleanup, closed face color normalization, premultiplied uniform scaling, existing atlas rectangles only"
+  },
+  "scope": {
+    "revision": "equipment-frames-flat-first-20261113",
+    "changed": [
+      "assets/resources/art/popup-skin.png"
+    ],
+    "concurrentChangesPreserved": {
+      "assets/scripts/PopupManager.ts": {
+        "baselineSha256": "a390f881abcadb553c0fb9d7ac308149b1261bbc03e0fe78bff140d3133487e5",
+        "sha256": "99a29bd2850f142f76afd497294d0618e6f1b5f771607f3dc8e2f36983d3e684",
+        "snapshot": "art-source/ui/equipment-frames-flat-first-20261113/preserved-concurrent/v2/assets/scripts/PopupManager.ts",
+        "note": "Preserved concurrent equipment grouping update and final slot-column adjustment verbatim; frame task did not write this file.",
+        "history": [
+          {
+            "sha256": "51cf26c60348f0297c81d4cc7838e4f5f6b69946538946606fe9c28909593c1c",
+            "snapshot": "art-source/ui/equipment-frames-flat-first-20261113/preserved-concurrent/assets/scripts/PopupManager.ts"
+          }
+        ]
+      }
+    },
+    "added": [],
+    "removed": [],
+    "unchangedAssets": 5419,
+    "outsideFramePixelDifference": 0,
+    "frames": {
+      "brown": {
+        "rect": [
+          240,
+          149,
+          210,
+          211
+        ],
+        "solidFill": [
+          156,
+          114,
+          88
+        ],
+        "transparentProtection": 2
+      },
+      "green": {
+        "rect": [
+          464,
+          149,
+          211,
+          211
+        ],
+        "solidFill": [
+          57,
+          173,
+          64
+        ],
+        "transparentProtection": 2
+      },
+      "blue": {
+        "rect": [
+          690,
+          149,
+          211,
+          211
+        ],
+        "solidFill": [
+          54,
+          124,
+          197
+        ],
+        "transparentProtection": 2
+      },
+      "purple": {
+        "rect": [
+          12,
+          450,
+          214,
+          213
+        ],
+        "solidFill": [
+          151,
+          58,
+          229
+        ],
+        "transparentProtection": 2
+      },
+      "gold": {
+        "rect": [
+          240,
+          451,
+          211,
+          212
+        ],
+        "solidFill": [
+          217,
+          156,
+          37
+        ],
+        "transparentProtection": 2
+      },
+      "empty": {
+        "rect": [
+          464,
+          451,
+          212,
+          212
+        ],
+        "solidFill": [
+          143,
+          129,
+          120
+        ],
+        "transparentProtection": 2
+      },
+      "selection": {
+        "rect": [
+          12,
+          1316,
+          214,
+          217
+        ],
+        "solidFill": null,
+        "transparentProtection": 2
+      }
+    },
+    "compiled": true
+  },
+  "notes": "Approved first double-rim design; strict solid faces, no grade labels. Equipment icons, UI layouts, live avatar, popup field, copper rods, independent navigation and all rules retain their existing files."
+}

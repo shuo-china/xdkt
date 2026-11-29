@@ -1,0 +1,14 @@
+左侧拾取图标按 Let's Go Legends 尺寸修订
+版本：pickup-feed-lets-go-legends-size-20261115
+
+用户纠正参考游戏为Let's Go Legends并要求继续；本版替代此前Top Heroes尺寸登记，前版原稿、来源、before和报告保持不覆盖。
+直接读取本地com.gear2.letsgolegends1.20.5的AlarmDropItem/iconDropItem61×61和Canvas1080×1920。按本游戏720参考宽换算，绘制高度40.666667；两游戏最新行都使用0.9，不再反向补偿缩放。390屏最新一行19.825CSSpx，比上一版26CSSpx缩小23.75%。旧行缩放依次0.85/0.8/0.75/0.7沿用。
+
+经验/金币/元宝仍使用当前原PNG、精确alpha裁框、原比例及相同可见高度；数量146列宽和至少14设计单位间距继续自动对齐。装备行/字体/背景/位置/时长、奖励结算和存档key保持。仅PickupFeed.ts一个既有运行文件改，无运行新增/删除/PNG改/生图。4280既有运行PNG全部字节保持；同期地图/UI均保留，未认证其完整流程。
+
+验证：typecheck、完整npm、独立Creator退出36与finish-build通过。390×844/DPR1、320×568、320×844、1280×900、390×844/DPR2共五组实际GPU检查三资源各自最新行、原比例/数字间距/不越屏、原版预览同尺寸、播放/定格/重播/返回及全部存储保持、暂停/隐藏恢复/消失通过，原版参考最大差0.025377CSSpx。固定候选和9400分别实际击杀红野猪，真实经验和金币出现，page/console error/warn均0。
+发布前78完整TS/31完整JSON/4280PNG与当前源一致；13103文件发布前后源SHA保持且复制身份相同，无删除。主和独立HTTP的HTML/JS、两完整TS及三原PNG通过。原版预览/模型全文也包含于78TS核对。
+
+首次9400本地服务未运行与320原版对照把world单位误当CSS单位的QA断言保留qa-history-notices；不计为通过。未操作正式浏览器/真实存档，未测实体手机/原生触摸。不声称当前自有图案与原Unity客户端逐像素相同；匹配其图标高度与行缩放。
+
+权威art-source/ui/pickup-feed-active.json指向本source.json；旧Top Heroes只读核验转当前。工具tools/pickup-feed-lets-go-legends-size.py verify/compiled/http_verify/scope；before、来源SHA、精确patch、QA与编译冻结留存。输出preview-390.png、preview-320.png、primary-real-kill-390.png可查。

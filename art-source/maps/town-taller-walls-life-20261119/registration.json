@@ -1,0 +1,24 @@
+{
+  "status": "installed and verified",
+  "revision": "town-taller-walls-life-20261119",
+  "beforeSha256": "c5df6e2809b8278e9e5362c82931c8078ba14c0614a54829e2e50f19cf74eb74",
+  "mapSha256": "b78ca331d567359b2f02173b8938e039613e528481f2446e5048ece8e5c1332f",
+  "npcConfigurationSha256": "0f536469d368a7fe009bfc977af9a1bf551de1d7bba128e162d0894d4bf6599c",
+  "beforeSource": "art-source/maps/town-ranking-board-relocated-20261118/layout.json",
+  "assetCount": 28,
+  "wallSourceSha256": "ec06db111e1a1074bec5c9cdbac05563785d34b0ec25bfe1cfbe790152a0575a",
+  "ambience": {
+    "art_source": "host_image",
+    "route": "built-in image_gen",
+    "estimateUsd": null,
+    "original": "ambient-original.png",
+    "sha256": "1dd4890c94d28f6dc911243f5a6cd17fb275fa0c8b12f69f1f6cb7922500b875",
+    "prompt": "ambient-prompt.txt",
+    "references": {
+      "npc-style.png": "97aeae928119abe14049e2f7b9bce516bc480aa75ee752ec7725ce5ff63c4098",
+      "game-390-pond.png": "f66a18424cb3a36bbc6d7510fa2fd3b744aac935d1f25d384617e4c6cb5e5ddd"
+    }
+  },
+  "release": "34ded70c78f649f2",
+  "qa": "E:/game/outputs/town-taller-walls-life-20261119/summary.json"
+}

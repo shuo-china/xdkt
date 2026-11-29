@@ -1,0 +1,39 @@
+{
+  "revision": "auto-battle-20261129",
+  "approvedSheet": "approved-states.png",
+  "approvedSheetSha256": "33b201801ea916e9f4e68b734e50a26a535f245ca58a4a82e74e8650b459566a",
+  "design": "E:/game/outputs/auto-battle-button-design-20261129/auto-battle-design.png",
+  "sourceSize": [
+    1774,
+    887
+  ],
+  "exportSize": [
+    128,
+    128
+  ],
+  "resampling": "Lanczos",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/auto-battle-idle.png",
+      "master": "art-source/ui/auto-battle-20261129/idle.png",
+      "cropXYWH": [
+        105,
+        93,
+        704,
+        704
+      ],
+      "sha256": "33f1b485b825683595f182f9e7b0f142c06a10780c594131b985726abf3868e9"
+    },
+    {
+      "runtime": "assets/resources/art/auto-battle-active.png",
+      "master": "art-source/ui/auto-battle-20261129/active.png",
+      "cropXYWH": [
+        931,
+        93,
+        704,
+        704
+      ],
+      "sha256": "0a0a0a20962c32f30eaae906cac59eb5499ee3724b654252425ca7a1360b960d"
+    }
+  ]
+}

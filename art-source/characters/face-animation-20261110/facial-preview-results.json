@@ -1,0 +1,98 @@
+{
+  "candidateOnly": true,
+  "facialLayers": true,
+  "poses": [
+    {
+      "label": "eyes-open",
+      "facing": 1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "eyes-open-1.png"
+    },
+    {
+      "label": "eyes-closed",
+      "facing": 1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "eyes-closed-1.png"
+    },
+    {
+      "label": "run-eyes-closed",
+      "facing": 1,
+      "time": 0.3,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-eyes-closed-1.png"
+    },
+    {
+      "label": "mouth-open",
+      "facing": 1,
+      "time": 0.3,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "mouth-open-1.png"
+    },
+    {
+      "label": "mouth-closed",
+      "facing": 1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "mouth-closed-1.png"
+    },
+    {
+      "label": "eyes-open",
+      "facing": -1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "eyes-open--1.png"
+    },
+    {
+      "label": "eyes-closed",
+      "facing": -1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "eyes-closed--1.png"
+    },
+    {
+      "label": "run-eyes-closed",
+      "facing": -1,
+      "time": 0.3,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-eyes-closed--1.png"
+    },
+    {
+      "label": "mouth-open",
+      "facing": -1,
+      "time": 0.3,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "mouth-open--1.png"
+    },
+    {
+      "label": "mouth-closed",
+      "facing": -1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "mouth-closed--1.png"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

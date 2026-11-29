@@ -1,0 +1,3608 @@
+{
+  "grass": {
+    "id": "grass",
+    "file": "individual/grass.png",
+    "width": 1536,
+    "height": 1024,
+    "anchor": [
+      768.0,
+      1019.0
+    ],
+    "axis": null,
+    "kind": "texture",
+    "selectedMaster": "grass-muted",
+    "sourceCrop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "masterSHA256": "cacc0a3bc96158b8e181494c232126c3d82e4bdedeb2024a586e0e1da30bf514",
+    "sha256": "ebb4a10c270b4c630ce44515f5edbf5a634915cf4c07a4e02d2c4166dafa5ffa",
+    "art_source": "host_image",
+    "opaqueArea": 1572864
+  },
+  "earth": {
+    "id": "earth",
+    "file": "individual/earth.png",
+    "width": 1254,
+    "height": 1254,
+    "anchor": [
+      627.0,
+      1249.0
+    ],
+    "axis": null,
+    "kind": "texture",
+    "selectedMaster": "earth",
+    "sourceCrop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "masterSHA256": "c6866703d93db135b0cbefe3e38c7b0f0a4056cab9215a057df19db2d62c5b76",
+    "sha256": "296df5976a8e9bd1460dc945a1103b72b451f9e701b87916014f60bf61b43b2e",
+    "art_source": "host_image",
+    "opaqueArea": 1572516
+  },
+  "water": {
+    "id": "water",
+    "file": "individual/water.png",
+    "width": 1254,
+    "height": 1254,
+    "anchor": [
+      627.0,
+      1249.0
+    ],
+    "axis": null,
+    "kind": "texture",
+    "selectedMaster": "water",
+    "sourceCrop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "masterSHA256": "3b45068725c05b435568e4899c8ccbd1b62d8fde2297d8b9f517469b7dbe1466",
+    "sha256": "faa25c209debd10be9c754874521e1f60550c8dc9202cd8b8ef30335673d1136",
+    "art_source": "host_image",
+    "opaqueArea": 1572516
+  },
+  "shore": {
+    "id": "shore",
+    "file": "individual/shore.png",
+    "width": 1254,
+    "height": 1254,
+    "anchor": [
+      627.0,
+      1249.0
+    ],
+    "axis": null,
+    "kind": "texture",
+    "selectedMaster": "shore",
+    "sourceCrop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "masterSHA256": "9d3d8ba54f0dc8bc8da81251100db3d43b1d164c11df5ebaee8a963538494e0b",
+    "sha256": "7f5b88e16b39ca3b27f105399d14e412de37311a10e9fe989bbaf078aaa7f03e",
+    "art_source": "host_image",
+    "opaqueArea": 1572516
+  },
+  "tree-a": {
+    "id": "tree-a",
+    "file": "individual/tree-a.png",
+    "width": 1021,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "cf2f48507d75013af8d5dbe3cedfc3fd5e8ecbfb93b3104406e4a7bbedb16b63",
+    "art_source": "host_image",
+    "opaqueArea": 625315
+  },
+  "tree-b": {
+    "id": "tree-b",
+    "file": "individual/tree-b.png",
+    "width": 1021,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "cf2f48507d75013af8d5dbe3cedfc3fd5e8ecbfb93b3104406e4a7bbedb16b63",
+    "art_source": "host_image",
+    "opaqueArea": 625315
+  },
+  "sapling": {
+    "id": "sapling",
+    "file": "individual/sapling.png",
+    "width": 817,
+    "height": 1131,
+    "anchor": [
+      408.5,
+      1126.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "12ca8dcc93001a4432ada378993de51180daff975277aeb68e82b504e42177f5",
+    "art_source": "host_image",
+    "opaqueArea": 425604
+  },
+  "rock-large": {
+    "id": "rock-large",
+    "file": "individual/rock-large.png",
+    "width": 1179,
+    "height": 1146,
+    "anchor": [
+      589.5,
+      1065.78
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "rock-large",
+    "sourceCrop": [
+      37,
+      62,
+      1216,
+      1208
+    ],
+    "masterSHA256": "e69468b1cc91e8b7626cd28ff93af1101615c6b0c1292883791b108f8fa6f405",
+    "sha256": "b1acf4e1b37d10963a12bd652bcb4acd0ff51f85878cd44a3526bd0b655e4994",
+    "art_source": "host_image",
+    "opaqueArea": 1011345
+  },
+  "rock-small": {
+    "id": "rock-small",
+    "file": "individual/rock-small.png",
+    "width": 1084,
+    "height": 978,
+    "anchor": [
+      542.0,
+      909.5400000000001
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "rock-small",
+    "sourceCrop": [
+      82,
+      139,
+      1166,
+      1117
+    ],
+    "masterSHA256": "f1fae49dfd2f5aad1255ee822c8825fa1413c9495e18e9daad55feb013bc8c46",
+    "sha256": "12c3f5d21e9cfa1d9ff7346f40adc38ae1b5aefb0d63c5c9ad5cd05e573eada6",
+    "art_source": "host_image",
+    "opaqueArea": 731577
+  },
+  "wall-up": {
+    "id": "wall-up",
+    "file": "individual/wall-up.png",
+    "width": 1116,
+    "height": 874,
+    "anchor": [
+      558.0,
+      634.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 939.911816452926,
+      "angle": -28.66558904214991,
+      "x0": 66.96,
+      "x1": 1049.04,
+      "length": 1119.2631349882774
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "fccc429b905c4a8a933f3fdc6e9e1966ddd4607f65d4570a202b3d6093b1a721",
+    "art_source": "host_image",
+    "opaqueArea": 378940
+  },
+  "wall-down": {
+    "id": "wall-down",
+    "file": "individual/wall-down.png",
+    "width": 1157,
+    "height": 929,
+    "anchor": [
+      578.5,
+      652.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 307.541215543413,
+      "angle": 30.800880537333136,
+      "x0": 69.42,
+      "x1": 1087.58,
+      "length": 1185.3514134299614
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "03b8899af96d9dd7c2c5052f5530c3df9e94f17b1418814239a4c79857b886dd",
+    "art_source": "host_image",
+    "opaqueArea": 371126
+  },
+  "wall-curve": {
+    "id": "wall-curve",
+    "file": "individual/wall-curve.png",
+    "width": 952,
+    "height": 1198,
+    "anchor": [
+      504.56,
+      1054.24
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "wall-curve",
+    "sourceCrop": [
+      131,
+      27,
+      1083,
+      1225
+    ],
+    "masterSHA256": "bba694e137cca3be1b7d0d62734392159d99b54c19d880ac0cf4ec8d59a47277",
+    "sha256": "c9ed48196bc87d749f8521d1725a1b7eb1b796b3938a3cae15ad96509cf60066",
+    "art_source": "host_image",
+    "opaqueArea": 365762
+  },
+  "pillar": {
+    "id": "pillar",
+    "file": "individual/pillar.png",
+    "width": 363,
+    "height": 1186,
+    "anchor": [
+      181.5,
+      1181.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "pillar",
+    "sourceCrop": [
+      443,
+      35,
+      806,
+      1221
+    ],
+    "masterSHA256": "76238159db46b2ac3d7f218a3b269dbc5c571fc4e676569b3416143cb75a0dc6",
+    "sha256": "0139b5d35efc69ea73f86093fc18a77cda1f0d59a0856053a8271caacb2110d2",
+    "art_source": "host_image",
+    "opaqueArea": 299657
+  },
+  "pillar-broken": {
+    "id": "pillar-broken",
+    "file": "individual/pillar-broken.png",
+    "width": 627,
+    "height": 1079,
+    "anchor": [
+      313.5,
+      1074.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "pillar-broken",
+    "sourceCrop": [
+      299,
+      80,
+      926,
+      1159
+    ],
+    "masterSHA256": "0f471a3a4b6831edf0057db189079464ee23490e784632194157692f668ed351",
+    "sha256": "9da4b9f450b355a5b9e2897a896d2dce05fb31575bcf03216885b5bc9ab7b796",
+    "art_source": "host_image",
+    "opaqueArea": 488907
+  },
+  "paving": {
+    "id": "paving",
+    "file": "individual/paving.png",
+    "width": 1106,
+    "height": 710,
+    "anchor": [
+      553.0,
+      355.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "paving",
+    "sourceCrop": [
+      74,
+      286,
+      1180,
+      996
+    ],
+    "masterSHA256": "c179313c31aa52f3d5a29ba0fcb294d043441f3a828a5032d1ab332ba4848b47",
+    "sha256": "1193018ab4d38e497b48ff71cbbda6da193022bccafca7032435fc0c0ee96cfe",
+    "art_source": "host_image",
+    "opaqueArea": 403958
+  },
+  "fern": {
+    "id": "fern",
+    "file": "individual/fern.png",
+    "width": 1203,
+    "height": 914,
+    "anchor": [
+      601.5,
+      909.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "fern",
+    "sourceCrop": [
+      26,
+      131,
+      1229,
+      1045
+    ],
+    "masterSHA256": "061e57177244b68aefaf18869cb84a2506c865bb891c6e205d5e026e5b3af93a",
+    "sha256": "cc27b5a0789da8186c45bb598de4579db018ba80086f2e7c455c23dbc63037f4",
+    "art_source": "host_image",
+    "opaqueArea": 454786
+  },
+  "edge-000": {
+    "id": "edge-000",
+    "file": "individual/edge-000.png",
+    "width": 945,
+    "height": 1107,
+    "anchor": [
+      434.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6d2f16dbe04d15b04aed1020811f6faa1019ae8b4273a4f3391ac7e513491805",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      76,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-001": {
+    "id": "edge-001",
+    "file": "individual/edge-001.png",
+    "width": 1021,
+    "height": 1002,
+    "anchor": [
+      510.5,
+      997.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "a4c24bb20d1dc02c446a0bbd99ebe40942e709a2bd34cff1e8cf8c115762c32e",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      105,
+      1021,
+      1107
+    ]
+  },
+  "edge-002": {
+    "id": "edge-002",
+    "file": "individual/edge-002.png",
+    "width": 1021,
+    "height": 1079,
+    "anchor": [
+      510.5,
+      1074.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "126ddfe0bcfdd39e325c6a1e634a561bdeda6c1e2279772a602ac32a2ffb9a62",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      28,
+      1021,
+      1107
+    ]
+  },
+  "edge-003": {
+    "id": "edge-003",
+    "file": "individual/edge-003.png",
+    "width": 1021,
+    "height": 1049,
+    "anchor": [
+      510.5,
+      1044.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "b8cd15b2500b534dd823d741924624e0c787c6f30d352f112b76728160ccde66",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      58,
+      1021,
+      1107
+    ]
+  },
+  "edge-004": {
+    "id": "edge-004",
+    "file": "individual/edge-004.png",
+    "width": 1021,
+    "height": 959,
+    "anchor": [
+      510.5,
+      954.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "4e88ab8a6af5e9c8676d343b53a2bf43d29c8fb328fdd1d0da4952a49f29d0df",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      148,
+      1021,
+      1107
+    ]
+  },
+  "edge-005": {
+    "id": "edge-005",
+    "file": "individual/edge-005.png",
+    "width": 1021,
+    "height": 1049,
+    "anchor": [
+      510.5,
+      1044.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "b8cd15b2500b534dd823d741924624e0c787c6f30d352f112b76728160ccde66",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      58,
+      1021,
+      1107
+    ]
+  },
+  "edge-006": {
+    "id": "edge-006",
+    "file": "individual/edge-006.png",
+    "width": 817,
+    "height": 1078,
+    "anchor": [
+      408.5,
+      1073.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "449de6b3e86a305c6914848208e80d504f4ca16d29bbc29d6a8d2af965b26626",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      53,
+      817,
+      1131
+    ]
+  },
+  "edge-007": {
+    "id": "edge-007",
+    "file": "individual/edge-007.png",
+    "width": 1021,
+    "height": 1035,
+    "anchor": [
+      510.5,
+      1030.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "b5e6b8204b7328e86733f657f2cd1661dcf9b5e84a22a690ea70f3b90f577b54",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      72,
+      1021,
+      1107
+    ]
+  },
+  "edge-008": {
+    "id": "edge-008",
+    "file": "individual/edge-008.png",
+    "width": 1021,
+    "height": 1017,
+    "anchor": [
+      510.5,
+      1012.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "36a1cf8d59b1930316d35a1dcc9bf35760583a86128f6fd6b0b6a67787f1eb9a",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      90,
+      1021,
+      1107
+    ]
+  },
+  "edge-009": {
+    "id": "edge-009",
+    "file": "individual/edge-009.png",
+    "width": 1021,
+    "height": 988,
+    "anchor": [
+      510.5,
+      983.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "54027d4db907bb567d222d6b56884b7bb1f5e712d56d3274792a3481ed77a985",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      119,
+      1021,
+      1107
+    ]
+  },
+  "edge-010": {
+    "id": "edge-010",
+    "file": "individual/edge-010.png",
+    "width": 948,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "c841d983a49d615b831c7780c720c6c0c345f1a542fd4589d1042a6715e11ad3",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      948,
+      1107
+    ]
+  },
+  "edge-011": {
+    "id": "edge-011",
+    "file": "individual/edge-011.png",
+    "width": 952,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "591554fa6bc53efb019130d3bf9cc5c80740e878b31710667d3f8e27485d5e2b",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      952,
+      1107
+    ]
+  },
+  "edge-012": {
+    "id": "edge-012",
+    "file": "individual/edge-012.png",
+    "width": 810,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "3274e0ee72d4f8753133e4d5c5bf1b2017e1af1311d75dfe2b2a786e2d836972",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      810,
+      1107
+    ]
+  },
+  "edge-013": {
+    "id": "edge-013",
+    "file": "individual/edge-013.png",
+    "width": 622,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "9a4cfffada75173a8ff4d2742e09f0b6da65a873d3d82d621290c84e59adba7b",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      622,
+      1107
+    ]
+  },
+  "edge-014": {
+    "id": "edge-014",
+    "file": "individual/edge-014.png",
+    "width": 686,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "c76e847309795ae6292b96751aefd9fd320f0abe861857b78a0be08886c06213",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      686,
+      1107
+    ]
+  },
+  "edge-015": {
+    "id": "edge-015",
+    "file": "individual/edge-015.png",
+    "width": 823,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "0c7b1e8d0d15e55e3d68f509c643aac62afe28e6d84ada01bdfd087dd51c52e7",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      823,
+      1107
+    ]
+  },
+  "edge-016": {
+    "id": "edge-016",
+    "file": "individual/edge-016.png",
+    "width": 977,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "7f581e5af6676b2af48bc8ecb9e3905cb9a87f11b102c166c9258a9a2d3b2791",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      977,
+      1107
+    ]
+  },
+  "edge-017": {
+    "id": "edge-017",
+    "file": "individual/edge-017.png",
+    "width": 930,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "adba2a613eaab18b299d2c54bef27b8c710be6f3f28a0e908c50a085c9948c9d",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      930,
+      1107
+    ]
+  },
+  "edge-018": {
+    "id": "edge-018",
+    "file": "individual/edge-018.png",
+    "width": 773,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "b4091127b00f2702cdd3777ed07ca260ce23024805883834321c118ffa8a0165",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      773,
+      1107
+    ]
+  },
+  "edge-019": {
+    "id": "edge-019",
+    "file": "individual/edge-019.png",
+    "width": 960,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "ea441c64e5211371a0a6e20c89b07c5f48a8d4709ce10985df7cd870dd5e09f0",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      960,
+      1107
+    ]
+  },
+  "edge-020": {
+    "id": "edge-020",
+    "file": "individual/edge-020.png",
+    "width": 803,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "088406bf30efa112c930b73512cb8eeaac56383ef68b7878adba797e5f4ec0cb",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      803,
+      1107
+    ]
+  },
+  "edge-021": {
+    "id": "edge-021",
+    "file": "individual/edge-021.png",
+    "width": 677,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "31629bd0017277ef064e0f6060a6e1eb8e3948e0e79f88dcfb1ae4a18678546c",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      677,
+      1107
+    ]
+  },
+  "edge-022": {
+    "id": "edge-022",
+    "file": "individual/edge-022.png",
+    "width": 639,
+    "height": 1131,
+    "anchor": [
+      408.5,
+      1126.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "6bf2d8ac0e3a418223f54fa1a030740c5050b6e143616eeb444670daabedffe7",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      639,
+      1131
+    ]
+  },
+  "edge-023": {
+    "id": "edge-023",
+    "file": "individual/edge-023.png",
+    "width": 898,
+    "height": 1107,
+    "anchor": [
+      387.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "156a8dd5fc67aa0765fb480297c0c30be523f1f8e0a9fcce2249b3eda298528b",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      123,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-024": {
+    "id": "edge-024",
+    "file": "individual/edge-024.png",
+    "width": 879,
+    "height": 1107,
+    "anchor": [
+      368.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "e4bfa651b972c52652f84543ab9baa631ce8e33521a03c7dfabe97065a0b277a",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      142,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-025": {
+    "id": "edge-025",
+    "file": "individual/edge-025.png",
+    "width": 800,
+    "height": 1131,
+    "anchor": [
+      391.5,
+      1126.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "6ccaace01d4e3d9dffd8596356da932fe696cb4d3cb4f896b789c77e7b986b28",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      17,
+      0,
+      817,
+      1131
+    ]
+  },
+  "edge-026": {
+    "id": "edge-026",
+    "file": "individual/edge-026.png",
+    "width": 832,
+    "height": 1107,
+    "anchor": [
+      321.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "630bc9790c2b567302a7c36456005a226df4459b3c21e51bdf0db20045422e02",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      189,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-027": {
+    "id": "edge-027",
+    "file": "individual/edge-027.png",
+    "width": 750,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "940827ee69cbe4138f50554a4ff7d1f235cfa72c5b4eb849a8ff9e1bc024f20c",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      750,
+      1107
+    ]
+  },
+  "edge-028": {
+    "id": "edge-028",
+    "file": "individual/edge-028.png",
+    "width": 844,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "a061d79498c4db81dbb3f58e817ce589d18337baae64a1e6dcc86ec084249c2a",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      844,
+      1107
+    ]
+  },
+  "edge-029": {
+    "id": "edge-029",
+    "file": "individual/edge-029.png",
+    "width": 786,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "7173170180a992ddf0cf1d1d9770b27edeb0b1ebaf92ee73869d1e1f5e911e4e",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      786,
+      1107
+    ]
+  },
+  "edge-030": {
+    "id": "edge-030",
+    "file": "individual/edge-030.png",
+    "width": 762,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "8507a7a193106741545b5bd1777264ac5eded1ee9a49f884414ba34b9b448cd9",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      762,
+      1107
+    ]
+  },
+  "edge-031": {
+    "id": "edge-031",
+    "file": "individual/edge-031.png",
+    "width": 811,
+    "height": 1131,
+    "anchor": [
+      402.5,
+      1126.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "bb6845d274b8490722d9345bff2c3f639d8fbb44ece1eda1d208e31e4d045f53",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      6,
+      0,
+      817,
+      1131
+    ]
+  },
+  "edge-032": {
+    "id": "edge-032",
+    "file": "individual/edge-032.png",
+    "width": 759,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "a41c06ff00fc6b8b21f1f2e77cefdb36780f1727a73bd9953d71f3bc9ad2ccc3",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      759,
+      1107
+    ]
+  },
+  "edge-033": {
+    "id": "edge-033",
+    "file": "individual/edge-033.png",
+    "width": 720,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "8f572538751bc57589f093d27c20324bbfb01fc54c8a704bf27b91ad88bfa764",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      720,
+      1107
+    ]
+  },
+  "edge-034": {
+    "id": "edge-034",
+    "file": "individual/edge-034.png",
+    "width": 875,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "67d3cb6e04adef3873cd63adc9ce0a8f57ee733b51b1d01df92a0f01ab92922e",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      875,
+      1107
+    ]
+  },
+  "edge-035": {
+    "id": "edge-035",
+    "file": "individual/edge-035.png",
+    "width": 979,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "b3cbe94b4d1bc4d6160413ae770b21bd48531498f0905c68d6dd46f4ce6661d0",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      979,
+      1107
+    ]
+  },
+  "edge-036": {
+    "id": "edge-036",
+    "file": "individual/edge-036.png",
+    "width": 927,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "df01c081f8f079ba14124542197c4089dab6c779e65ec5f978610615e8ab0c2a",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      927,
+      1107
+    ]
+  },
+  "edge-037": {
+    "id": "edge-037",
+    "file": "individual/edge-037.png",
+    "width": 980,
+    "height": 1107,
+    "anchor": [
+      469.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "db1dee9624f4d2f78679465c5070404e997d039296e5d6731437065cbca925a3",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      41,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-038": {
+    "id": "edge-038",
+    "file": "individual/edge-038.png",
+    "width": 953,
+    "height": 1107,
+    "anchor": [
+      442.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "e4cfb6a4d664cd0f8214ab12e722bf91fd630fc309611f6a26f281731ad08267",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      68,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-039": {
+    "id": "edge-039",
+    "file": "individual/edge-039.png",
+    "width": 806,
+    "height": 1107,
+    "anchor": [
+      295.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "c9a1b23867391daa4f730e23b510b2002ad386ba4f4f9e4dfa559301a89064e8",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      215,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-040": {
+    "id": "edge-040",
+    "file": "individual/edge-040.png",
+    "width": 883,
+    "height": 1107,
+    "anchor": [
+      372.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "e3d0ad52374d7d1855ae25753c170632d4ae180c71764b8890bcc91cf3e54a54",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      138,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-041": {
+    "id": "edge-041",
+    "file": "individual/edge-041.png",
+    "width": 734,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "e61dab308891c89c489df91843e1da18ce48c08239ecbb3b27948ac4bc4497e5",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      734,
+      1107
+    ]
+  },
+  "edge-042": {
+    "id": "edge-042",
+    "file": "individual/edge-042.png",
+    "width": 856,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "1b0c51b84cea5f57bde38f021ffe5c46d62797929f5e1f942cd2c62793aec6c1",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      856,
+      1107
+    ]
+  },
+  "edge-043": {
+    "id": "edge-043",
+    "file": "individual/edge-043.png",
+    "width": 709,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "ca457c2f32d69b07fff2191c56b21ef03fbccd5e5f48a82153f05b56272e7ffd",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      709,
+      1107
+    ]
+  },
+  "edge-044": {
+    "id": "edge-044",
+    "file": "individual/edge-044.png",
+    "width": 828,
+    "height": 1107,
+    "anchor": [
+      510.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "a0a2b573380b735793dcc4cadfa8d17c4b78f6510cde7aaffd125790a261a4f8",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      828,
+      1107
+    ]
+  },
+  "edge-045": {
+    "id": "edge-045",
+    "file": "individual/edge-045.png",
+    "width": 1021,
+    "height": 1056,
+    "anchor": [
+      510.5,
+      1056
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "d487e627ceb5d40aaf068b18c727ba79a6d32f17eb7ca07be33b7c05dd094e59",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1056
+    ]
+  },
+  "edge-046": {
+    "id": "edge-046",
+    "file": "individual/edge-046.png",
+    "width": 1021,
+    "height": 976,
+    "anchor": [
+      510.5,
+      976
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "dccf89598075f7331e17b0c6c9ab034be74a36851cf100d1824d222549a59919",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      976
+    ]
+  },
+  "edge-047": {
+    "id": "edge-047",
+    "file": "individual/edge-047.png",
+    "width": 817,
+    "height": 855,
+    "anchor": [
+      408.5,
+      855
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "4721817fb62675b2d8603de581686001f2a09cb7289c4ce8f6041b6847fef3bb",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      855
+    ]
+  },
+  "edge-048": {
+    "id": "edge-048",
+    "file": "individual/edge-048.png",
+    "width": 1021,
+    "height": 990,
+    "anchor": [
+      510.5,
+      990
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "2a75be5e7c7904b42b06ec2e3650fe10717cb2bb987c7846a4ae322676e1840f",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      990
+    ]
+  },
+  "edge-049": {
+    "id": "edge-049",
+    "file": "individual/edge-049.png",
+    "width": 1021,
+    "height": 797,
+    "anchor": [
+      510.5,
+      797
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "fbb4b19a178acaab4ebae165230d2c45fadeedcd36520f0069f5e03329f50ea4",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      797
+    ]
+  },
+  "edge-050": {
+    "id": "edge-050",
+    "file": "individual/edge-050.png",
+    "width": 785,
+    "height": 1107,
+    "anchor": [
+      274.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "40b80cdfbc07c658e775eee4e9fec1a019ce8622434b862c44e6270482bcb27e",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      236,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-051": {
+    "id": "edge-051",
+    "file": "individual/edge-051.png",
+    "width": 1012,
+    "height": 1107,
+    "anchor": [
+      501.5,
+      1102.0
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "82c58c49d9f03e5ca3b8e1f4f588282e81b3531bcc103bff2bf1c98319fb6ac3",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      9,
+      0,
+      1021,
+      1107
+    ]
+  },
+  "edge-052": {
+    "id": "edge-052",
+    "file": "individual/edge-052.png",
+    "width": 1021,
+    "height": 1049,
+    "anchor": [
+      510.5,
+      1049
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6c3f5985761fb7a2da41141c222ee9aa947067a7d0a459741c5880120f9c6574",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1049
+    ]
+  },
+  "edge-053": {
+    "id": "edge-053",
+    "file": "individual/edge-053.png",
+    "width": 1021,
+    "height": 847,
+    "anchor": [
+      510.5,
+      847
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "babd530f2b3d5b631e6120d1ec744ac42d9578be47d37ec2b49c84e4308afb38",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      847
+    ]
+  },
+  "edge-054": {
+    "id": "edge-054",
+    "file": "individual/edge-054.png",
+    "width": 1021,
+    "height": 935,
+    "anchor": [
+      510.5,
+      935
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "74643685b98a403fa253c781f41ed691eb0a446a7fe3822503d977fbbc3cc7fc",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      935
+    ]
+  },
+  "edge-055": {
+    "id": "edge-055",
+    "file": "individual/edge-055.png",
+    "width": 1021,
+    "height": 793,
+    "anchor": [
+      510.5,
+      793
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "bedfc6e5d06a9eac0afc2f48826c55ba2b21dd1721a1618ac39e3fa957251752",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      793
+    ]
+  },
+  "edge-056": {
+    "id": "edge-056",
+    "file": "individual/edge-056.png",
+    "width": 817,
+    "height": 946,
+    "anchor": [
+      408.5,
+      946
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "431b234645328775d8df3de933eb804a85948980ae9d16988ae601f335d0c2e3",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      946
+    ]
+  },
+  "edge-057": {
+    "id": "edge-057",
+    "file": "individual/edge-057.png",
+    "width": 1021,
+    "height": 950,
+    "anchor": [
+      510.5,
+      950
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "fc4e7f441ae9b1fe8e7c146c9497bcca3fc490fc20f178bf9d09792ed28d269d",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      950
+    ]
+  },
+  "edge-058": {
+    "id": "edge-058",
+    "file": "individual/edge-058.png",
+    "width": 817,
+    "height": 1009,
+    "anchor": [
+      408.5,
+      1009
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "8f949f9d8b4ff2ea4ccb5447497cb4bc505e7cd7e67b97f4cdaefbae98b5b656",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      1009
+    ]
+  },
+  "edge-059": {
+    "id": "edge-059",
+    "file": "individual/edge-059.png",
+    "width": 1021,
+    "height": 1049,
+    "anchor": [
+      510.5,
+      1049
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6c3f5985761fb7a2da41141c222ee9aa947067a7d0a459741c5880120f9c6574",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1049
+    ]
+  },
+  "edge-060": {
+    "id": "edge-060",
+    "file": "individual/edge-060.png",
+    "width": 817,
+    "height": 694,
+    "anchor": [
+      408.5,
+      694
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "bb253ccb3a6f4e154773d8e4429936ea536505377eb45f1cd7e6af483b7c5e9c",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      694
+    ]
+  },
+  "edge-061": {
+    "id": "edge-061",
+    "file": "individual/edge-061.png",
+    "width": 1021,
+    "height": 969,
+    "anchor": [
+      510.5,
+      969
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6937726fce9694bc2dfff087160b28238274f0983f23d765552774a98daab723",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      969
+    ]
+  },
+  "edge-062": {
+    "id": "edge-062",
+    "file": "individual/edge-062.png",
+    "width": 1021,
+    "height": 1039,
+    "anchor": [
+      510.5,
+      1039
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "1bb20a7bd26221f8eb936cce59fec740f12daed9576e9ba852ce95ccdea44531",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1039
+    ]
+  },
+  "edge-063": {
+    "id": "edge-063",
+    "file": "individual/edge-063.png",
+    "width": 1021,
+    "height": 1085,
+    "anchor": [
+      510.5,
+      1085
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6f5ad4176667c59c8d4fd4dfec3913c38394c8fe6eb8bcdc50d049d1d045b0fe",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1085
+    ]
+  },
+  "edge-064": {
+    "id": "edge-064",
+    "file": "individual/edge-064.png",
+    "width": 817,
+    "height": 934,
+    "anchor": [
+      408.5,
+      934
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "198c2965c8ad8a449b48e9eb322580f29ceaa4592f1a662454db720a9e58724f",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      934
+    ]
+  },
+  "edge-065": {
+    "id": "edge-065",
+    "file": "individual/edge-065.png",
+    "width": 1021,
+    "height": 1036,
+    "anchor": [
+      510.5,
+      1036
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "34df04d9a459fa8318ba3ae95d80b1436b1f5a89fc9219d16f207ddaf666192c",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-b",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1036
+    ]
+  },
+  "edge-066": {
+    "id": "edge-066",
+    "file": "individual/edge-066.png",
+    "width": 817,
+    "height": 789,
+    "anchor": [
+      408.5,
+      789
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "9f4ae69aefcf44687207c9a3be013b3c5ae8d146f9ce8b26049e11c9fdc818fb",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      789
+    ]
+  },
+  "edge-067": {
+    "id": "edge-067",
+    "file": "individual/edge-067.png",
+    "width": 817,
+    "height": 820,
+    "anchor": [
+      408.5,
+      820
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "143614ee52b7f3a0f44193d1210fb9b9ef20a117caad2b7c75b5859e9c8950b9",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      820
+    ]
+  },
+  "edge-068": {
+    "id": "edge-068",
+    "file": "individual/edge-068.png",
+    "width": 1021,
+    "height": 1004,
+    "anchor": [
+      510.5,
+      1004
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "104780897cc938ba4af262e367e37425c81b2dd1e5177d907fc141a88aa91cd4",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      1004
+    ]
+  },
+  "edge-069": {
+    "id": "edge-069",
+    "file": "individual/edge-069.png",
+    "width": 1021,
+    "height": 809,
+    "anchor": [
+      510.5,
+      809
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "tree-cloud",
+    "sourceCrop": [
+      76,
+      58,
+      1097,
+      1165
+    ],
+    "masterSHA256": "b0d7f899ff3beaf98d4ebbdf87252aaa5be85a626d1033d5636dcb124ea4c561",
+    "sha256": "6967b41537e2d2e6acb27905966e7e4299e24cbbac77eb39a1b38d359dc79219",
+    "art_source": "host_image",
+    "opaqueArea": 625315,
+    "derivedFrom": "tree-a",
+    "edgeCrop": [
+      0,
+      0,
+      1021,
+      809
+    ]
+  },
+  "edge-070": {
+    "id": "edge-070",
+    "file": "individual/edge-070.png",
+    "width": 817,
+    "height": 846,
+    "anchor": [
+      408.5,
+      846
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "82bc454d314b9217a0173fbc691f79d3559b82d1c4fdc2e8c1377d64b3b809b0",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      846
+    ]
+  },
+  "edge-071": {
+    "id": "edge-071",
+    "file": "individual/edge-071.png",
+    "width": 817,
+    "height": 752,
+    "anchor": [
+      408.5,
+      752
+    ],
+    "axis": null,
+    "kind": "object",
+    "selectedMaster": "sapling-clean",
+    "sourceCrop": [
+      201,
+      46,
+      1018,
+      1177
+    ],
+    "masterSHA256": "60fcb129d3787168a915fa19dd1c1105efb7a76760978bf5ee791fe4dbc27af6",
+    "sha256": "b74eb2183236e0c10c224f3c90b5d70c9d3e2be460c8ebd8644b22305fb81029",
+    "art_source": "host_image",
+    "opaqueArea": 425604,
+    "derivedFrom": "sapling",
+    "edgeCrop": [
+      0,
+      0,
+      817,
+      752
+    ]
+  },
+  "masonry-00-0-0": {
+    "id": "masonry-00-0-0",
+    "file": "individual/masonry-00-0-0.png",
+    "width": 844,
+    "height": 863,
+    "anchor": [
+      422.0,
+      624.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 855.5601184632151,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 844,
+      "length": 961.8952487883942
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "1287992470bfc5e06df30d80753c81f3cac382d588230eaecdffecbb4b7f18da",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      136,
+      10,
+      980,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-00-0-1": {
+    "id": "masonry-00-0-1",
+    "file": "individual/masonry-00-0-1.png",
+    "width": 844,
+    "height": 863,
+    "anchor": [
+      422.0,
+      624.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 855.5601184632151,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 844,
+      "length": 961.8952487883942
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "1287992470bfc5e06df30d80753c81f3cac382d588230eaecdffecbb4b7f18da",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      136,
+      10,
+      980,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-01-0-0": {
+    "id": "masonry-01-0-0",
+    "file": "individual/masonry-01-0-0.png",
+    "width": 526,
+    "height": 921,
+    "anchor": [
+      263.0,
+      647.7065477365765
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 490.9216040978856,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 526,
+      "length": 612.3741292764986
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "ae50f181cc2b7dbae17d3da384719c59dd53a2d2c6b42c727ca15d4b9867049f",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      316,
+      5,
+      842,
+      926
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-02-0-0": {
+    "id": "masonry-02-0-0",
+    "file": "individual/masonry-02-0-0.png",
+    "width": 763,
+    "height": 923,
+    "anchor": [
+      381.5,
+      647.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 419.9808881549038,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 763,
+      "length": 888.2917502622973
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "de9df90cbdd32acabb43706b450d8fe38fb159e55ae5c73c08be593a5b23c640",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      197,
+      5,
+      960,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-02-0-1": {
+    "id": "masonry-02-0-1",
+    "file": "individual/masonry-02-0-1.png",
+    "width": 763,
+    "height": 923,
+    "anchor": [
+      381.5,
+      647.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 419.9808881549038,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 763,
+      "length": 888.2917502622973
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "de9df90cbdd32acabb43706b450d8fe38fb159e55ae5c73c08be593a5b23c640",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      197,
+      5,
+      960,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-03-0-0": {
+    "id": "masonry-03-0-0",
+    "file": "individual/masonry-03-0-0.png",
+    "width": 716,
+    "height": 861,
+    "anchor": [
+      358.0,
+      622.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 818.5710841151158,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 716,
+      "length": 816.0154006309126
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "caa0f60a48ec127c4025237337862839e570b6cda0d7510947b5cdf991c8fd53",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      200,
+      12,
+      916,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-03-1-0": {
+    "id": "masonry-03-1-0",
+    "file": "individual/masonry-03-1-0.png",
+    "width": 700,
+    "height": 861,
+    "anchor": [
+      350.0,
+      622.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 814.1974548216034,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 700,
+      "length": 797.7804196112273
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "ab2310852d38d059d2997d885d1ac3473b8732a7fdfb0e9aab340ed7c04cd51c",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      208,
+      12,
+      908,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-03-1-1": {
+    "id": "masonry-03-1-1",
+    "file": "individual/masonry-03-1-1.png",
+    "width": 700,
+    "height": 861,
+    "anchor": [
+      350.0,
+      622.8511732304355
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 814.1974548216034,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 700,
+      "length": 797.7804196112273
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "ab2310852d38d059d2997d885d1ac3473b8732a7fdfb0e9aab340ed7c04cd51c",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      208,
+      12,
+      908,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-04-0-0": {
+    "id": "masonry-04-0-0",
+    "file": "individual/masonry-04-0-0.png",
+    "width": 961,
+    "height": 874,
+    "anchor": [
+      480.5,
+      634.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 897.26893084118,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 961,
+      "length": 1095.2385474948421
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "ec8c7aaf1ecf09b67ec5ca598d83169dded93c0bb1e79d7fed26349500f28b02",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      78,
+      0,
+      1039,
+      874
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-04-0-1": {
+    "id": "masonry-04-0-1",
+    "file": "individual/masonry-04-0-1.png",
+    "width": 961,
+    "height": 874,
+    "anchor": [
+      480.5,
+      634.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 897.26893084118,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 961,
+      "length": 1095.2385474948421
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "ec8c7aaf1ecf09b67ec5ca598d83169dded93c0bb1e79d7fed26349500f28b02",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      78,
+      0,
+      1039,
+      874
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-04-1-0": {
+    "id": "masonry-04-1-0",
+    "file": "individual/masonry-04-1-0.png",
+    "width": 523,
+    "height": 817,
+    "anchor": [
+      261.5,
+      589.12452506128
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 732.0875325929669,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 523,
+      "length": 596.0559420809599
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "c101754f95caef9788d509882d3e0c6ede9d0e0fa16b1bf173c1e0ca8ecedf92",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      296,
+      46,
+      819,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-05-0-0": {
+    "id": "masonry-05-0-0",
+    "file": "individual/masonry-05-0-0.png",
+    "width": 911,
+    "height": 929,
+    "anchor": [
+      455.5,
+      652.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 380.86649336683115,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 911,
+      "length": 1060.5947372070154
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "f4df55d2b0d36ca8a10bb0cbd9c0d3722886fc9d54632ab17113f69994087a9e",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      123,
+      0,
+      1034,
+      929
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-06-0-0": {
+    "id": "masonry-06-0-0",
+    "file": "individual/masonry-06-0-0.png",
+    "width": 541,
+    "height": 817,
+    "anchor": [
+      270.5,
+      588.577821399591
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 736.4611618864793,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 541,
+      "length": 616.5702957281057
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "409d35646eb57322258642754dc5aca79b49a17c09c8a3fc184ec4d9a92b1552",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      288,
+      46,
+      829,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-06-0-1": {
+    "id": "masonry-06-0-1",
+    "file": "individual/masonry-06-0-1.png",
+    "width": 541,
+    "height": 817,
+    "anchor": [
+      270.5,
+      588.577821399591
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 736.4611618864793,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 541,
+      "length": 616.5702957281057
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "409d35646eb57322258642754dc5aca79b49a17c09c8a3fc184ec4d9a92b1552",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      288,
+      46,
+      829,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-07-0-0": {
+    "id": "masonry-07-0-0",
+    "file": "individual/masonry-07-0-0.png",
+    "width": 578,
+    "height": 851,
+    "anchor": [
+      289.0,
+      622.8511732304354
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 780.8485314585712,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 578,
+      "length": 658.7386893361278
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "48a7743ab4fa877740b63c632127c1efe1f0d94f89e14cdcf00d7b614937386b",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      269,
+      12,
+      847,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-07-1-0": {
+    "id": "masonry-07-1-0",
+    "file": "individual/masonry-07-1-0.png",
+    "width": 591,
+    "height": 923,
+    "anchor": [
+      295.5,
+      647.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 471.24896858428565,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 591,
+      "length": 688.0477384076248
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      283,
+      5,
+      874,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-08-0-0": {
+    "id": "masonry-08-0-0",
+    "file": "individual/masonry-08-0-0.png",
+    "width": 1015,
+    "height": 929,
+    "anchor": [
+      507.5,
+      652.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 349.8671889211584,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 1015,
+      "length": 1181.6725118168176
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "3cf39338605ccbd8aae191a2b36151817cb7a5714a97299d759ac01cbe7ae48c",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      71,
+      0,
+      1086,
+      929
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-09-0-0": {
+    "id": "masonry-09-0-0",
+    "file": "individual/masonry-09-0-0.png",
+    "width": 519,
+    "height": 817,
+    "anchor": [
+      259.5,
+      588.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 730.4474216078997,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 519,
+      "length": 591.4971968260386
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "1b66cba176f712d66b809a52782666e3e449eccf1b99f086613f3ca31ee11e8b",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      299,
+      46,
+      818,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-09-0-1": {
+    "id": "masonry-09-0-1",
+    "file": "individual/masonry-09-0-1.png",
+    "width": 519,
+    "height": 817,
+    "anchor": [
+      259.5,
+      588.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 730.4474216078997,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 519,
+      "length": 591.4971968260386
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "1b66cba176f712d66b809a52782666e3e449eccf1b99f086613f3ca31ee11e8b",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      299,
+      46,
+      818,
+      863
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-10-0-0": {
+    "id": "masonry-10-0-0",
+    "file": "individual/masonry-10-0-0.png",
+    "width": 871,
+    "height": 928,
+    "anchor": [
+      435.5,
+      652.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 392.7893027690129,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 871,
+      "length": 1014.0263623570917
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "783b12733337e11f4b6c420d163ea268d0796bd1d183ce816c9554dcfaf565cb",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      143,
+      0,
+      1014,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-11-0-0": {
+    "id": "masonry-11-0-0",
+    "file": "individual/masonry-11-0-0.png",
+    "width": 737,
+    "height": 861,
+    "anchor": [
+      368.5,
+      622.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 824.0381207320063,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 737,
+      "length": 839.9488132192494
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "a90f3d6828774e1ed3a234ff636207957c2261eeac6186d638e17b9fc80691e3",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      190,
+      12,
+      927,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-12-0-0": {
+    "id": "masonry-12-0-0",
+    "file": "individual/masonry-12-0-0.png",
+    "width": 591,
+    "height": 923,
+    "anchor": [
+      295.5,
+      647.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 471.24896858428565,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 591,
+      "length": 688.0477384076248
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      283,
+      5,
+      874,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-12-0-1": {
+    "id": "masonry-12-0-1",
+    "file": "individual/masonry-12-0-1.png",
+    "width": 591,
+    "height": 923,
+    "anchor": [
+      295.5,
+      647.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 471.24896858428565,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 591,
+      "length": 688.0477384076248
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "2f180bf36f75fd376aec0559ab815173922ec32df14255f418fa9a993fe3e450",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      283,
+      5,
+      874,
+      928
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-13-0-0": {
+    "id": "masonry-13-0-0",
+    "file": "individual/masonry-13-0-0.png",
+    "width": 845,
+    "height": 863,
+    "anchor": [
+      422.5,
+      624.5778213995909
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 855.5601184632151,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 845,
+      "length": 963.0349351021245
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "c80b38a8d6f488572523cbdeb431afe9d6f87580fb7f9ac87b5915d415ebb112",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      136,
+      10,
+      981,
+      873
+    ],
+    "cropMaster": "wall-up"
+  },
+  "masonry-14-0-0": {
+    "id": "masonry-14-0-0",
+    "file": "individual/masonry-14-0-0.png",
+    "width": 1005,
+    "height": 929,
+    "anchor": [
+      502.5,
+      652.4084775015219
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 352.8478912717039,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 1005,
+      "length": 1170.0304181043366
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "1b221e5b597ca179742365be2af4ad5f2c57e46fb104648f8109e961a9762c68",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      76,
+      0,
+      1081,
+      929
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-15-0-0": {
+    "id": "masonry-15-0-0",
+    "file": "individual/masonry-15-0-0.png",
+    "width": 494,
+    "height": 921,
+    "anchor": [
+      247.0,
+      647.7065477365765
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 500.4598516196311,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 494,
+      "length": 575.1194293965594
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "12097a0934d287510cb07a2a016ab05d5cc09c7d57db41f88d1545f3a8ce0b0d",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      332,
+      5,
+      826,
+      926
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-18-0-0": {
+    "id": "masonry-18-0-0",
+    "file": "individual/masonry-18-0-0.png",
+    "width": 514,
+    "height": 921,
+    "anchor": [
+      257.0,
+      647.7065477365765
+    ],
+    "axis": {
+      "slope": 0.5961404701090907,
+      "intercept": 494.49844691854014,
+      "angle": 30.800880537333136,
+      "x0": 0,
+      "x1": 514,
+      "length": 598.4036168215214
+    },
+    "kind": "object",
+    "selectedMaster": "wall-down",
+    "sourceCrop": [
+      31,
+      144,
+      1188,
+      1073
+    ],
+    "masterSHA256": "a34cea0addf1c203385a4f2a6f3d112dd458a86f5d1a9bcde78d24cc95c614fe",
+    "sha256": "32856eb52fa302297692b734f11ce0e8512978333bd15e15ac4c604daad6b436",
+    "art_source": "host_image",
+    "opaqueArea": 371126,
+    "segmentAxis": true,
+    "nativeStrip": [
+      322,
+      5,
+      836,
+      926
+    ],
+    "cropMaster": "wall-down"
+  },
+  "masonry-19-0-0": {
+    "id": "masonry-19-0-0",
+    "file": "individual/masonry-19-0-0.png",
+    "width": 781,
+    "height": 863,
+    "anchor": [
+      390.5,
+      625.1245250612799
+    ],
+    "axis": {
+      "slope": -0.5467036616890512,
+      "intercept": 838.6123049508544,
+      "angle": -28.66558904214991,
+      "x0": 0,
+      "x1": 781,
+      "length": 890.0950110233837
+    },
+    "kind": "object",
+    "selectedMaster": "wall-up",
+    "sourceCrop": [
+      71,
+      193,
+      1187,
+      1067
+    ],
+    "masterSHA256": "534cd15819a229fbc108df4a80024e4186787cbf14a698705e2826e6fbc12be7",
+    "sha256": "69916e05fefb92dd559cf26238ae2d771a01cd832d602dfb7d6ef9242aeda396",
+    "art_source": "host_image",
+    "opaqueArea": 378940,
+    "segmentAxis": true,
+    "nativeStrip": [
+      167,
+      10,
+      948,
+      873
+    ],
+    "cropMaster": "wall-up"
+  }
+}

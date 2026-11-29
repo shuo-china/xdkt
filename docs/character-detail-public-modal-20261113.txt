@@ -1,0 +1,6 @@
+Project 人物详情当前：character-detail-public-modal-20261113；几何：character-detail-public-narrow-auto-20261113。
+用户选本聊天实际第1版，随后要求放入公共弹窗、去掉人物与战士仅留LV、内部整体缩小；再要求收窄和内容自适应高度，并最后允许稍宽。最终最大宽76%（84→72→76），高度按实际内容+上下边距计算，只有屏幕放不下时滚动；公共模板/关闭钮原字节与代码不改。
+人物用原生实际外观/武器/衣服/背饰；等级经验与八项属性来自当前游戏，不把图上的示例写进规则或存档。原五页底栏/其他页面保持。
+整个请求自身3既有TS改、2PNG+2JSON及meta/目录10资源增、0删；本公共修订相对上一轮3TS改、1透明PNG+1JSON及meta/目录5增。PNG原字节、共有资源与UUID保持。三概念原图、首版清理、公共修订稿/图标提示词和收据均留存；本公共修订内置imagegen2次（稿/透明图标），0 CLI/API。
+验证：typecheck/完整npm/Creator36+finish；14完整TS源码映射、75PNG、5完整JSON及160 HTTP SHA。独立IAB五尺寸390x844/320x568/320x844/1280x900/320x460，公共壳/无标题战士/真实LV、实际八属性、76%宽度/内容高度、原生滚动与公共>=44px返回/底栏五页/暂停/存储重载，真实35级经验/+1000天龙换装/背饰、重试/异步关闭/Escape/尺寸变化通过。最小字体14.0557 CSSpx，最终error/warn0。全部测试存储恢复；主9400独立IAB原有存储逐字节保持。未操作用户正式Chrome或真实Chrome存档，未测实体手机/原生触摸。同期地图/怪物/装备详情变更只留证保留，不回退或认证。
+权威character-panel-active保留warrior规则source，仅更新appearanceSource/geometry；tools/character-detail-public.py verify/compiled/http_verify，旧人物核验转当前，旧安装拒覆盖。before与72%中间版不可覆盖。主实拍main-after-390.png；design-qa.md为最终passed。

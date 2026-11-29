@@ -1,0 +1,118 @@
+{
+  "ownChanged": {
+    "assets/resources/data/maps/mengzhong.json": {
+      "before": "76e3bece4a580162031c74803e6dc1e1ca8e573a7e91c2d549ed20a0a7502a4b",
+      "after": "559871ce8648beb387d2b32a6d39d83708a788c8f528e90cee9dea472913467d"
+    }
+  },
+  "ownAdded": [
+    "assets/resources/maps/town-ranking-board-20261113.meta",
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png",
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png.meta"
+  ],
+  "foreignChanged": {
+    "assets/resources/data/mengzhong-world-map.json": {
+      "before": "7dff7eb3e87219234ee4b0380d05d7a10f6cf5ac237f173940df45ef999050e4",
+      "after": "65eedd53ef7b2bfc771dff6946a1e2ae00a9e6006629b21006801922e1a8eb1b"
+    },
+    "assets/resources/data/monster-catalog.json": {
+      "before": "25c5bbccc596d316e8db8f83ab42a91b183adee31431f95257e1739839bfc4ee",
+      "after": "59d093da9c7b917e672d90c6d5c53440c88c6f1e19ad17ecc6677a48bb390539"
+    },
+    "assets/resources/data/monster-pixels.json": {
+      "before": "d8e840a558cd6485432c537f29ae14399dea7931be18c6c11a0eac2fe1c38b6c",
+      "after": "d3e9743ef92b0132286517aaf125e3624ed1f93171fd1423836092211c3233f3"
+    },
+    "assets/scripts/BackpackPanel.ts": {
+      "before": "5fa5bde2a0cfcb5b4822ed0cd695e0f381627297be6e2eea7affe41454374e15",
+      "after": "5e15eaf4a23fa27838b95e4964600476fa02ee69b5f351526252241aa8476a2d"
+    },
+    "assets/scripts/Battle.ts": {
+      "before": "527e6dfdbac98c478d05b045bd4a47151d6ebacb338e15c26ffe52866199bb2f",
+      "after": "48b7cb2d3f713a2a8ab91e58f6d91de3b6c17bca9a14eaa1e0061687337478bc"
+    },
+    "assets/scripts/BloodstoneUpgradePanel.ts": {
+      "before": "94b07ee32be0a58074db97dd274431c2ba99590f6b5b26b6985ac8dfa5dd2728",
+      "after": "d6e87d132d5309915761a5e2264a35cba8b2e13cd29f167b2ccb1a760ac5282e"
+    },
+    "assets/scripts/DemoGame.ts": {
+      "before": "f62cc9f124c7c030a6614175c27aa073e433c75fdcc9b47c36ea9b61b654f698",
+      "after": "32cb8512d39133af29a750d0b9a3ad4d55ca8c8bdaa9717bbbb3dedc980a714d"
+    },
+    "assets/scripts/EquipmentDetailFaithful.ts": {
+      "before": "5afdbdc0c1f578a166e7a03f103a07eda1b2e87744f0336d445f1a0cd01e57c5",
+      "after": "e644fb04079fab3622dbd424f4bab293e88f7de111622a747394a76c0f05c213"
+    },
+    "assets/scripts/EquipmentEnhancementPanel.ts": {
+      "before": "b60b755eb5032adf31f4962248d1d8a29557200f368046c065b811f8ff164ef7",
+      "after": "337faa5c2c6991c32f63c0d62dec3c0e63e58da71ba5838915b9a9318f3f9602"
+    },
+    "assets/scripts/EquipmentRecyclePanel.ts": {
+      "before": "622e5b1a1f4782f934085fdd4776eea648270d14ad4b1aab1f8bd65eb57f8324",
+      "after": "ab6b512885d9417ac03d11ef0733954dcc9db9ae54e15e8166c6a13c0bf8fe74"
+    },
+    "assets/scripts/EquipmentReplacementPanel.ts": {
+      "before": "6da48baea6187d52c45ec9072129edf8b728049f70b3b6d8d51343d7cf398afb",
+      "after": "3e095360914cda1c9fd45b177c6ca56ff4d447a2d4b6bacb4b58e984061764cb"
+    },
+    "assets/scripts/MapSelection.ts": {
+      "before": "c0a5862c983c0197f4750c01b3567b101fb25b2fe71dcdc20e6d1c499e3e7488",
+      "after": "237fb266d7b00e66bf552792886f6e30cb33330c84f66f6d74d817f4486e5bc0"
+    },
+    "assets/scripts/MembershipUpgradePanel.ts": {
+      "before": "69526b53380b71b67b22c8d5dd398b4afd09da1d36729fc4a118ba162dcbcdbb",
+      "after": "fab581aaf32f856e95556496cd7180ab856f8bd2951ab7d9548e70dc9798fe25"
+    },
+    "assets/scripts/MengzhongNpcDialogue.ts": {
+      "before": "fcabe47ecde8424df8cf85f90e37452f17d386f6bcefa3810008fb0c3fe9415b",
+      "after": "6f7fee8ef8b8ed804ab680baaa44c08ffd0c17e99dd4b3e9d0238d28cd53f014"
+    },
+    "assets/scripts/MengzhongWorldMap.ts": {
+      "before": "97f9bac7f90bf6e51a26e7016e89275643c5711ed912163f08a300ab2aef150f",
+      "after": "67e56c41476756fbda3d0d091492eb1d218a62bf116fc30ccf280ff802f4c24f"
+    },
+    "assets/scripts/MonsterConfig.ts": {
+      "before": "99267f0e72bf204f4d1b18f1d7d0f7805c6c5b9b3d0009f84fd6987825f4ec9a",
+      "after": "a462b5e281e4c954c36dafb2fbb09600390b302b00b3e23ee29dea027463dfb0"
+    },
+    "assets/scripts/PopupManager.ts": {
+      "before": "9a3e595291418cc22e9922857f10dc6336f458295ca81c2520641cf4ce5ba3fa",
+      "after": "c89391d6a7cedb220807dfcf5efa944980a2f65633ff0e2ab1e7d12dacc0a527"
+    },
+    "assets/scripts/PopupPresentation.ts": {
+      "before": "ffd3f559f5e78365160a966dd56f470ad5548994dab45ebec8936d8b11c6a1c9",
+      "after": "b7e6bc795cb669e913bbb247a0b471f293550bf0f00790d608993dff13959e4e"
+    },
+    "assets/scripts/ReferencePopup.ts": {
+      "before": "b5c627e62c48c56403e19bb39fbd8c85eebec7f16abc41d0011610dadfbdcb4a",
+      "after": "14054808bd8a30284bd781595db76fa18ba5e3b03a496bfe01b23be412df251f"
+    },
+    "assets/scripts/TownFunctionPopup.ts": {
+      "before": "b6706fc9c5ce27b9fba27b1f4213163667729579b5ae44a98bd916b230901f80",
+      "after": "817e964965e120645d5e0901cb24cff34e2df552f3d0ab2cfcf8c927194717ff"
+    }
+  },
+  "foreignAdded": [
+    "assets/resources/art/scene-modal-template-topheroes-20261113.meta",
+    "assets/resources/art/world-map-ordered-fit-20261113.meta",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/close.png",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/close.png.meta",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png.meta",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png.meta",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png.meta",
+    "assets/resources/spine/corpse-king-frames.meta",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFrames.png",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFrames.png.meta",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.atlas",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.atlas.meta",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.json",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.json.meta",
+    "assets/scripts/ModalTemplate.ts",
+    "assets/scripts/ModalTemplate.ts.meta"
+  ],
+  "foreignRemoved": [],
+  "unchangedExistingAssets": 5681
+}

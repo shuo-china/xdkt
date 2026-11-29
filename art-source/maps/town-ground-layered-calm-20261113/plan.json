@@ -1,0 +1,32 @@
+{
+  "sceneMode": "scene_mode",
+  "viewportWidths": [
+    1280,
+    390,
+    320
+  ],
+  "world": [
+    96,
+    96
+  ],
+  "sourceResolution": [
+    6144,
+    6144
+  ],
+  "pixelsPerWorldUnit": 64,
+  "actorRadius": 0.54,
+  "cameraAndZoom": "existing unchanged",
+  "origin": "existing source-pixel origin; crossroads [3072,3170.974025974]",
+  "propsAndDrawOrder": "all 93 placement records unchanged",
+  "terrainLayers": [
+    "quiet generated grass material",
+    "broad low-contrast meadow variations",
+    "sparse clustered ground tufts and clover",
+    "small worn-earth patches near existing ground contacts",
+    "existing straight-cross road core and pond pixels retained"
+  ],
+  "densityPolicy": "broad grass remains dominant; small details grouped near road edges/trees/pond, open central lawns left clear",
+  "collision": "existing native grid exactly retained; all new details are flat floor paint",
+  "artRoute": "builtin imagegen only, no API/CLI",
+  "protected": "wall line, outside, portal grounding, houses/fences/NPCs, <=6 frames, icon-only bubbles, road centre and main axes, pond/shore"
+}

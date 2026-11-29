@@ -1,0 +1,91 @@
+{
+  "version": "war-god-ring-local-point-installed-20261112",
+  "itemId": "ring-war-god-ring-8x-20261030",
+  "name": "战神戒指",
+  "generation": "Previously approved built-in image_gen output; zero new generation during installation",
+  "approvedOriginal": {
+    "path": "art-source/ui/war-god-ring-local-point-installed-20261112/approved-original.png",
+    "sha256": "56dc9fca640e983e0cc0d50eceddcf027216b09c8dff12bb00c1390979c802fa"
+  },
+  "previousReceipt": {
+    "id": "ring-war-god-ring-8x-20261030",
+    "name": "战神戒指",
+    "kind": "ring",
+    "source": "art-source/ui/inventory-redesign-20261110/ring-war-god-ring-8x-20261030-source.png",
+    "sourceSha256": "9c8fb49336fd0569cbb2499c23dc66b410b0200343d8ae3878ac11e417728288",
+    "master": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+    "output": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/ring-war-god-ring-8x-20261030.png",
+    "sha256": "ebe2e15823c3363c02ab5fc2dafa721cfabb470c62e01fe2d02dfc65605cd7db",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      67,
+      46,
+      445,
+      466
+    ],
+    "dropIconScale": 0.5333333333333333,
+    "legacyVisibleExtent": 224.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/ring-war-god-ring-8x-20261030.png",
+    "previousSha256": "aea3247375c031e7033712ced2f1c02f06b8e7523849ad5d5c38590d917975c6"
+  },
+  "receipts": [
+    {
+      "id": "ring-war-god-ring-8x-20261030",
+      "name": "战神戒指",
+      "kind": "ring",
+      "source": "art-source/ui/war-god-ring-local-point-installed-20261112/approved-original.png",
+      "sourceSha256": "56dc9fca640e983e0cc0d50eceddcf027216b09c8dff12bb00c1390979c802fa",
+      "master": "art-source/ui/war-god-ring-local-point-installed-20261112/war-god-ring-512.png",
+      "output": "art-source/ui/war-god-ring-local-point-installed-20261112/war-god-ring-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-war-god-ring-8x-20261030.png",
+      "sha256": "eafb6dec355341f8d6661d8bfaf7ee550090baf6817bbb11a85bd32d01a29e05",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        60,
+        46,
+        451,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-war-god-ring-8x-20261030.png",
+      "previousSha256": "aea3247375c031e7033712ced2f1c02f06b8e7523849ad5d5c38590d917975c6",
+      "normalization": "approved-ring-longest420",
+      "revisionSource": "art-source/ui/war-god-ring-local-point-installed-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "ring-war-god-ring-8x-20261030",
+        "name": "战神戒指",
+        "kind": "ring",
+        "source": "art-source/ui/inventory-redesign-20261110/ring-war-god-ring-8x-20261030-source.png",
+        "sourceSha256": "9c8fb49336fd0569cbb2499c23dc66b410b0200343d8ae3878ac11e417728288",
+        "master": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/ring-war-god-ring-8x-20261030.png",
+        "sha256": "ebe2e15823c3363c02ab5fc2dafa721cfabb470c62e01fe2d02dfc65605cd7db",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          67,
+          46,
+          445,
+          466
+        ],
+        "dropIconScale": 0.5333333333333333,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/ring-war-god-ring-8x-20261030.png",
+        "previousSha256": "aea3247375c031e7033712ced2f1c02f06b8e7523849ad5d5c38590d917975c6"
+      }
+    }
+  ],
+  "normalization": "Approved attachment alpha<=5 dust cutoff; alpha-tight uniform premultiplied LANCZOS to longest420, centered512 RGBA; post-resize alpha<=3 cutoff; no repainting or rotation",
+  "preserved": "Catalog bytes, item identity/stats, display dimensions, dropIconScale, original PNG meta UUID, other equipment, scripts, maps and save formats"
+}

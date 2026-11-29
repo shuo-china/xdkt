@@ -1,0 +1,99 @@
+{
+  "revision": "centipede-cave-five-monsters-20261105",
+  "userApprovedRoster": "Five named creatures, one each, at existing cave points",
+  "placements": {
+    "giantWormSpawns": [
+      {
+        "x": -0.75,
+        "y": -30.75
+      }
+    ],
+    "evilCentipedeSpawns": [
+      {
+        "x": 13.25,
+        "y": 70.75
+      }
+    ],
+    "blackMaggotSpawns": [
+      {
+        "x": -49.75,
+        "y": -7.25
+      }
+    ],
+    "centipedeSpawns": [
+      {
+        "x": -5.75,
+        "y": 18.25
+      }
+    ],
+    "scorpionSnakeSpawns": [
+      {
+        "x": 67.25,
+        "y": -32.75
+      }
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/black-maggot/BlackMaggotPixels.atlas",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/black-maggot/BlackMaggotPixels.atlas",
+      "source": "E:/game/outputs/black-maggot-20261103/native-spine/BlackMaggot.atlas",
+      "sha256": "aa58169308b7acf59995a678f888d7b4b19bbb43cade554182f5fb51287b7f84"
+    },
+    {
+      "runtime": "assets/resources/spine/black-maggot/BlackMaggot.png",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/black-maggot/BlackMaggot.png",
+      "source": "E:/game/outputs/black-maggot-20261103/native-spine/BlackMaggot.png",
+      "sha256": "1626791d69fb7db121ce0b83caf9fd0d7fcbbabd16b12a87d7ffbab44201191e"
+    },
+    {
+      "runtime": "assets/resources/spine/black-maggot/BlackMaggotPixels.json",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/black-maggot/BlackMaggotPixels.json",
+      "source": "E:/game/outputs/black-maggot-20261103/native-spine/BlackMaggot.json",
+      "sha256": "eb3fc70b5d054095898c668db167d8253b016fd9738caa229663e63ae2c58eb4"
+    },
+    {
+      "runtime": "assets/resources/spine/centipede/CentipedePixels.atlas",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/centipede/CentipedePixels.atlas",
+      "source": "E:/game/Project/art-source/monsters/centipede-cave-five-monsters-20261105/centipede/CentipedePixels.atlas",
+      "sha256": "7f4cd95e35f28e9a2a57280c53ab79c05dbfefb7ff09a474cfb25ffb8b98cd97"
+    },
+    {
+      "runtime": "assets/resources/spine/centipede/Centipede.png",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/centipede/Centipede.png",
+      "source": "E:/game/Project/art-source/monsters/centipede-cave-five-monsters-20261105/centipede/Centipede.png",
+      "sha256": "613ec0c5d091f992c08d2555c23e3ec596be2c6523d40265ea613e1dc892a705"
+    },
+    {
+      "runtime": "assets/resources/spine/centipede/CentipedePixels.json",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/centipede/CentipedePixels.json",
+      "source": "E:/game/Project/art-source/monsters/centipede-cave-five-monsters-20261105/centipede/CentipedePixels.json",
+      "sha256": "52f7edb2272982eeba99bda30eae751f565e06ee0bd56d3befb436b2fd2d8a7e"
+    },
+    {
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.atlas",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/scorpion-snake/ScorpionSnakePixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/scorpion-snake/ScorpionSnakePixels.atlas",
+      "sha256": "0ef773227ad045a11dde6b7cff740d12b98c1080c056cba369672ef8a6187b24"
+    },
+    {
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnake.png",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/scorpion-snake/ScorpionSnake.png",
+      "source": "E:/game/Demo/assets/resources/spine/scorpion-snake/ScorpionSnake.png",
+      "sha256": "7107c5f3ba6ec415198ab19c29808a1c2c613b60385035c563b45064bbb009c3"
+    },
+    {
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "master": "art-source/monsters/centipede-cave-five-monsters-20261105/masters/scorpion-snake/ScorpionSnakePixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "sha256": "f910a2e04c8f3ed4371e8c5dcb332054ec4baef14acf9f5f15ece6015e910d3a"
+    }
+  ],
+  "existingPreserved": [
+    "giantWorm",
+    "evilCentipede"
+  ],
+  "newImageGenerations": 0,
+  "combat": "Existing cave baseline: HP150/attack8/speed1.55/400ms contact, independent unit/skill/bullet IDs. Existing loot and respawn rules.",
+  "sourceNote": "Black maggot and centipede are prior standalone outputs, not installed Demo runtime creatures; scorpion snake copied from current Demo upright-body-v4."
+}

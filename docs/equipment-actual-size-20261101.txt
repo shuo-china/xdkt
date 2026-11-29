@@ -1,0 +1,17 @@
+已被 equipment-independent-scale-20261102 取代：当前独立400×400基准框，目标框边长/400换算；旧倍率与偏移单位为历史。详见 equipment-independent-scale-20261102.txt。
+
+Project 背包装备实际尺寸 — equipment-actual-size-20261101
+
+最终要求：武器、衣服、手镯、戒指全部按原 PNG 尺寸共用倍率；不逐件撑满格子。武器角度、偏移逐件检查后仅调整需要的部分。
+
+实现：沿用 Demo 背包目录 layout.nonWeaponScale=0.37 与 iconSize=121.2；在 Project 中将该历史字段作为所有装备的共同像素密度。实际倍率 = 0.37 × (当前格子尺寸 × 0.76 / 121.2)。格子112、穿戴槽124、详情210使用同一规则，详情放大保留相对尺寸差异。Sprite.trim=false，宽高同倍率，PNG与人物手持贴图不变。
+
+武器：取消18把武器逐件适配格子的 displayScale。全部18把逐件核查完整 alpha 轮廓，当前角度均适用，17把保留-45°、井中月保留-62°。按公共0.37倍率重新计算18组 displayOffset，使旋转后的完整可见轮廓居中；偏移不改变大小。最大轮廓仍在0.76倍图标区内。木剑原图高192、天龙圣剑411，保留约2.14倍长度差异。权威校准工具 tools/equipment-icon-layout.py install/verify；已包含每把武器的尺寸/角度/偏移/PNG SHA记录。
+
+运行文件本任务仅改 EquipmentViews.ts、PopupSkin.ts、backpack-catalog.json。全部装备名称/顺序/属性/穿戴ID、所有PNG、Battle/人物动作/技能、Demo保持。1740个Project+Demo既有assets文件核验，另发现同期外部DemoGame.ts变化，未编辑或恢复，该变化已单独记录前后SHA。
+
+验证：Creator正常exit36与finish-build；typecheck、npm test、596资源核验通过。Chrome/Edge各1280×900、390×844、320×568，所有52件每尺寸检查实际格子变换、统一像素倍率、原宽高比、完整轮廓边界；每浏览器桌面52件详情/52穿戴槽，手机每尺寸8件详情/8穿戴槽；合计312格子+136详情+136穿戴检查，无页面异常。真实鼠标/触屏点选、返回、穿戴与暂停状态通过。
+
+入口：http://127.0.0.1:9400/
+复验：npm run test:equipment-size
+报告：reports/equipment-actual-size-20261101/，before含修改前两脚本和原目录；before-chrome-*为旧编译版实机截图；chrome/msedge-*-weapon/ring/outfit/bracelet与detail为新实机截图；weapon-angle-review.png为逐把角度检查图；size-validation.json/weapon-layout-validation.json/scope-validation.json为完整测量。

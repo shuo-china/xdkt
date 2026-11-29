@@ -1,0 +1,388 @@
+{
+  "schema": "generate2dmap.scene_snapshot.v1",
+  "runtime": {
+    "name": "map-runtime",
+    "version": "1.1.2"
+  },
+  "world": {
+    "width": 6144,
+    "height": 6144,
+    "actorRadius": 41.6,
+    "ySquash": 1,
+    "cell": 21,
+    "tickHz": 60,
+    "solids": 557,
+    "portals": 0,
+    "oneWay": false
+  },
+  "actor": {
+    "x": 2781.17,
+    "y": 3417.751,
+    "valid": true,
+    "facing": [
+      0,
+      -1
+    ],
+    "latched": [],
+    "travelled": 407.68,
+    "pathLength": 0
+  },
+  "ready": true,
+  "error": null,
+  "tick": 201,
+  "title": "Reference town interior — native walls preserved",
+  "source": {
+    "file": "map-bundle.json",
+    "sha256": "53927fd1995efde8ac925b9aa42d4502fe866ed9b3f782f9d7e8d3b06b07d598",
+    "schema": "generate2dmap.map_bundle.v2"
+  },
+  "start": "arrival",
+  "speed": 499.20000000000005,
+  "zoom": 1,
+  "debug": false,
+  "assets": {
+    "total": 35,
+    "loaded": 35,
+    "failed": []
+  },
+  "drawOrder": [
+    "prop-096",
+    "prop-074",
+    "prop-075",
+    "prop-073",
+    "prop-128",
+    "prop-076",
+    "prop-072",
+    "prop-127",
+    "prop-040",
+    "prop-020",
+    "prop-041",
+    "prop-021",
+    "prop-058",
+    "prop-022",
+    "prop-052",
+    "prop-029",
+    "prop-130",
+    "prop-049",
+    "prop-129",
+    "prop-050",
+    "prop-083",
+    "prop-030",
+    "prop-082",
+    "prop-063",
+    "prop-068",
+    "prop-053",
+    "prop-061",
+    "prop-033",
+    "prop-043",
+    "prop-054",
+    "prop-031",
+    "prop-081",
+    "prop-055",
+    "prop-046",
+    "prop-078",
+    "prop-084",
+    "prop-094",
+    "prop-023",
+    "prop-048",
+    "prop-141",
+    "prop-077",
+    "prop-131",
+    "prop-024",
+    "prop-095",
+    "prop-085",
+    "prop-047",
+    "prop-034",
+    "prop-026",
+    "prop-027",
+    "prop-035",
+    "prop-059",
+    "prop-064",
+    "prop-079",
+    "prop-080",
+    "prop-037",
+    "prop-086",
+    "prop-136",
+    "prop-065",
+    "prop-140",
+    "prop-143",
+    "prop-032",
+    "prop-145",
+    "prop-087",
+    "prop-036",
+    "prop-056",
+    "prop-088",
+    "prop-137",
+    "prop-144",
+    "prop-066",
+    "prop-135",
+    "prop-025",
+    "prop-142",
+    "prop-028",
+    "prop-060",
+    "prop-057",
+    "prop-045",
+    "prop-042",
+    "prop-062",
+    "prop-067",
+    "prop-039",
+    "prop-071",
+    "prop-044",
+    "prop-051",
+    "prop-090",
+    "prop-038",
+    "prop-138",
+    "prop-132",
+    "prop-089",
+    "prop-133",
+    "prop-069",
+    "prop-134",
+    "prop-092",
+    "prop-091",
+    "prop-070",
+    "prop-093",
+    "prop-139"
+  ],
+  "exitsFired": [],
+  "interactionsReached": [],
+  "events": [
+    {
+      "tick": 0,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 9,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 21,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 33,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 46,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 58,
+      "type": "arrive",
+      "id": "arrival"
+    },
+    {
+      "tick": 58,
+      "type": "routes",
+      "ok": true,
+      "failing": 0
+    },
+    {
+      "tick": 60,
+      "type": "arrive",
+      "id": "arrival"
+    }
+  ],
+  "routes": {
+    "ok": true,
+    "speed": 499.20000000000005,
+    "budget": 8.32,
+    "tickHz": 60,
+    "cell": 21,
+    "spawns": [
+      {
+        "id": "arrival",
+        "valid": true,
+        "reachableCells": 10842
+      }
+    ],
+    "results": [
+      {
+        "target": "strengthen",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 171,
+        "distance": 1417.36,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          4189.5,
+          3538.5
+        ]
+      },
+      {
+        "target": "bloodstone",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 85,
+        "distance": 700.817,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          3223.5,
+          3790.5
+        ]
+      },
+      {
+        "target": "membership",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 89,
+        "distance": 737.988,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          3244.5,
+          2908.5
+        ]
+      },
+      {
+        "target": "recycle",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 130,
+        "distance": 1077.389,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          3643.5,
+          3874.5
+        ]
+      },
+      {
+        "target": "portal",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 26,
+        "distance": 212.954,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          2992.5,
+          3391.5
+        ]
+      },
+      {
+        "target": "tavern",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 127,
+        "distance": 1050.365,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          3055.5,
+          2509.5
+        ]
+      },
+      {
+        "target": "tailor",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 121,
+        "distance": 1001.209,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          1858.5,
+          3265.5
+        ]
+      },
+      {
+        "target": "gemshop",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 120,
+        "distance": 991.109,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          1963.5,
+          3853.5
+        ]
+      },
+      {
+        "target": "market",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 166,
+        "distance": 1375.61,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          3664.5,
+          4147.5
+        ]
+      },
+      {
+        "target": "pond-rest",
+        "kind": "interaction",
+        "from": "arrival",
+        "ok": true,
+        "reachable": true,
+        "reason": null,
+        "ticks": 156,
+        "distance": 1291.36,
+        "maxStep": 8.32,
+        "zeroMotionTicks": 0,
+        "blocked": false,
+        "firedEnRoute": [],
+        "end": [
+          4063.5,
+          3538.5
+        ]
+      }
+    ],
+    "portals": []
+  }
+}

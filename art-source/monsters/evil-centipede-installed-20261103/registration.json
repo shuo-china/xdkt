@@ -1,0 +1,34 @@
+{
+  "version": "evil-centipede-installed-20261103",
+  "id": "evilCentipede",
+  "catalogId": "appr-121",
+  "M": "Lets-Go-Legends 1014",
+  "body": [
+    500,
+    528
+  ],
+  "target": [
+    491,
+    532
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/evil-centipede/EvilCentipedePixels.json",
+      "master": "art-source/monsters/evil-centipede-installed-20261103/EvilCentipedePixels.json",
+      "sha256": "c6abf9ddcb8d8703a9383bf72c7106cc8e53e45edce03b1593692e674147dedd"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede/EvilCentipedePixels.atlas",
+      "master": "art-source/monsters/evil-centipede-installed-20261103/EvilCentipedePixels.atlas",
+      "sha256": "ea113cffc20a8b8776245ecffd10e7f01abec21efc01fce3cb6e60c7cd835844"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede/EvilCentipede.png",
+      "master": "art-source/monsters/evil-centipede-installed-20261103/EvilCentipede.png",
+      "sha256": "30bda294a6d6a4a74354408cdabc6819d442a4cd21d1ec43950bea9385c1a4ae"
+    }
+  ],
+  "animationMethod": "Approved custom continuous mesh sampled at 30 fps into Spine 3.8 deform timelines; joint marker bones accompany the mesh. M has sprites, no source skeleton. Death is authored.",
+  "combat": "Existing deer baseline, separate IDs, bite at 400ms; default mixed roster unchanged.",
+  "sourceOutput": "E:/game/outputs/evil-centipede-20261102"
+}

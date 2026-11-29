@@ -1,0 +1,24 @@
+{
+  "status": "not-generated",
+  "revision": "world-map-boar-tomb-20261103",
+  "input": "../world-map-forest-trial-20261103/world-map-base.png",
+  "requirements": [
+    "Enlarge stone tomb region and entrance, extending southwest into part of current forest footprint.",
+    "Reduce forest trial region while retaining its independent stream/tree boundary.",
+    "Use a clearly recognizable stone boar-themed tomb gate with snout, ears and tusks.",
+    "Preserve restored southwest village and other regions."
+  ],
+  "attempts": [
+    {
+      "mode": "built-in image_gen",
+      "prompt": "局部修改这张游戏大陆地图：中央偏右下的石墓区域明显扩大，占地面积约增加一半，向左下扩展，扩大沙岩陵墓地块、墓门和门前石阶空地。中央下方的绿色森林试炼场相应缩小约三分之一，保留自然树带、溪沟、岩壁围合的独立小地图轮廓和草地打怪空地。石墓门口改成醒目的野猪主题：大门整体为沙岩雕成的野猪头形状，清楚的宽大猪鼻、两只耳朵、两侧向上弯的獠牙，黑暗入口嵌在猪头下方；门前两侧用矮壮野猪石像替换原守墓兽。必须一眼看出是猪，不要骷髅头、龙头或狮子头。仍然是古老石墓，不画成活猪或滑稽游乐场。保留石棺、暖色火盆和地下入口特征。最左下的小村庄以及盟重城、蜈蚣洞、沃玛、祖玛、魔龙、火龙等其他区域保持原有位置和形象。保持Top Heroes式圆润精美手绘风格、光照和3:2画幅，不添加文字或UI。",
+      "result": "network error: error sending request"
+    },
+    {
+      "mode": "built-in image_gen",
+      "prompt": "修改这张地图：中央偏右下的石墓地块和墓门扩大约50%，向左下扩展；中下方森林试炼场缩小约三分之一，保留独立的溪流和树带边界。石墓大门改成沙岩野猪头造型，有明显的猪鼻、耳朵、两根獠牙，门洞在猪头下方，两边放野猪石像，不要骷髅或狮子。保留最左下角的村庄及所有其他地图区域。保持原卡通手绘风格和画幅，不加文字。",
+      "result": "network error: error sending request"
+    }
+  ],
+  "output": null
+}

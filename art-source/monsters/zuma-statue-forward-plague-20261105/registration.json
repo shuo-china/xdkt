@@ -1,0 +1,155 @@
+{
+  "revision": "zuma-statue-forward-plague-20261105",
+  "sourceRevision": "forward-stride-v3-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatue.png",
+      "master": "art-source/monsters/zuma-statue-forward-plague-20261105/masters/ZumaStatue.png",
+      "source": "E:/game/outputs/zuma-statue-letsgo-20261105/ZumaStatue.png",
+      "sha256": "f234633dc50db1acb9db49b48f0cdf5b89babf49d94c28126cc015af10043efb"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.atlas",
+      "master": "art-source/monsters/zuma-statue-forward-plague-20261105/masters/ZumaStatuePixels.atlas",
+      "source": "E:/game/outputs/zuma-statue-letsgo-20261105/ZumaStatue.atlas",
+      "sha256": "75d1a962ed2f7e4c6f663f5cef2c46e0522c2052d2b58aa47dda8a0b29545a98"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "master": "art-source/monsters/zuma-statue-forward-plague-20261105/masters/ZumaStatuePixels.json",
+      "source": "E:/game/outputs/zuma-statue-letsgo-20261105/ZumaStatue.json",
+      "sha256": "d2472f50877b4ced38ba38e80fa73784481ba2940e7c94cbb7d84a9e1f426a2e"
+    }
+  ],
+  "map": "plagueLand",
+  "spawns": [
+    {
+      "x": -13.25,
+      "y": 37.25
+    }
+  ],
+  "guardianSpawns": [
+    {
+      "x": -62.25,
+      "y": 2.75
+    }
+  ],
+  "bodyTarget": [
+    270,
+    325
+  ],
+  "bodyActual": [
+    272,
+    324
+  ],
+  "bones": 16,
+  "meshes": 9,
+  "parts": 8,
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "hurt",
+    "die"
+  ],
+  "nativeValidation": {
+    "runtime": "Cocos Creator 3.8.8 / Spine 3.8 WASM",
+    "frames": 334,
+    "verticesChecked": 975280,
+    "maxVertexErrorPixels": 9.1552734375e-05,
+    "bones": 16,
+    "slots": 9,
+    "actions": [
+      {
+        "clip": "idle",
+        "duration": 1.600000023841858,
+        "frames": 97
+      },
+      {
+        "clip": "move",
+        "duration": 1.0800000429153442,
+        "frames": 66
+      },
+      {
+        "clip": "attack",
+        "duration": 1,
+        "frames": 61
+      },
+      {
+        "clip": "hurt",
+        "duration": 0.44999998807907104,
+        "frames": 28
+      },
+      {
+        "clip": "die",
+        "duration": 1.350000023841858,
+        "frames": 82
+      }
+    ]
+  },
+  "gaitValidation": {
+    "revision": "forward-stride-v3",
+    "samples": 1080,
+    "bothFeetAirborneSamples": 0,
+    "maxShinLengthErrorPixels": 2.842170943040401e-14,
+    "maxSupportReferenceDriftPixels": 2.5875135367670055e-14,
+    "maxLateralAxisErrorPixels": 7.549516567451064e-15,
+    "maxLoopError": 0,
+    "screenFacingVector": [
+      1,
+      -0.35
+    ],
+    "rootForwardSpeedForContactTest": 52.9100529100529,
+    "footLaneCenters": {
+      "near": [
+        -38,
+        26
+      ],
+      "far": [
+        30,
+        47
+      ]
+    },
+    "hips": {
+      "near": [
+        -44,
+        94
+      ],
+      "far": [
+        27,
+        117
+      ]
+    },
+    "unchanged": [
+      "4 non-walk animations",
+      "bind skeleton",
+      "all skins and source parts",
+      "lowered grip"
+    ],
+    "note": "Contact test checks reference ankle trajectory with matching root translation, not an assertion that every painted sole pixel is fixed."
+  },
+  "attackPlayback": 1.35,
+  "contactSeconds": 0.4,
+  "death": "1.35s full animation; hold until1.5s; fade by2.2s",
+  "combatAndEconomy": "Existing monster configuration, map rewards, respawn and drops unchanged.",
+  "newImageCalls": 0,
+  "paidApiCalls": 0,
+  "currentEconomyRespawnMs": 15000,
+  "fallbackWithoutEconomyRespawnMs": 5000,
+  "runtimeValidation": "reports/zuma-statue-forward-plague-20261105/iab-runtime-validation.json",
+  "persistentStorageUnchanged": true,
+  "validation": {
+    "source": "reports/zuma-statue-forward-plague-20261105/iab-runtime-validation.json",
+    "currentEconomyRespawnMs": 15000,
+    "poses": 14,
+    "rewardReceipts": 2,
+    "itemDropsObserved": 0
+  },
+  "validatedRuntimeRoster": [
+    "zumaGuardian",
+    "zumaStatue",
+    "niumoKing",
+    "bloodZombie"
+  ],
+  "lateConcurrentBuild": "Other tasks subsequently changed map catalogs/rosters and rewrote the shared build output. This task retains its completed build and IAB validation evidence; later global changes are not claimed validated."
+}

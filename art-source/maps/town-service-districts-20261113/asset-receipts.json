@@ -1,0 +1,129 @@
+{
+  "blacksmith-working-u": {
+    "source": "E:\\game\\Project\\art-source\\maps\\town-service-districts-20261113\\creation\\blacksmith-working-u.png",
+    "sourceSha256": "698ec23531551908386129b59c009bf325e4d0b963769cf34db90b3b7fe0b6f6",
+    "src": "assets/town-service-districts-20261113/blacksmith-working-u.png",
+    "sha256": "c64542446115f652e5d34975ff4c2d29e6bfcaf4ab16418a3b2077e1541cdd41",
+    "route": "builtin-imagegen",
+    "alpha": "native",
+    "crop": [
+      175,
+      54,
+      930,
+      1278
+    ],
+    "sourcePropEdgeAngles": [
+      28.200801970918768,
+      -26.435436186169543
+    ],
+    "cameraMatrix": [
+      1,
+      -0.023099312480572842,
+      0,
+      1.183430463235108
+    ],
+    "targetSlope": 0.6114718614718615,
+    "verticalsPreserved": true,
+    "manualHumanReferencePoints": [
+      [
+        510,
+        54
+      ],
+      [
+        310,
+        1122
+      ]
+    ],
+    "humanDisplayHeight": 110.0,
+    "fullSpriteSize": [
+      65.38309589276231,
+      125.1297180016658
+    ],
+    "uniformScale": 0.08671498129013569,
+    "centerPx": [
+      389.0902654867258,
+      731.1038961038961
+    ],
+    "uvSpan": [
+      11.93272022673376,
+      10.46417953612123
+    ],
+    "removedDetachedFaintPixels": 503
+  },
+  "weapon-seller-counter-u": {
+    "source": "E:\\game\\Project\\art-source\\maps\\town-service-districts-20261113\\creation\\weapon-seller-counter-u.png",
+    "sourceSha256": "cb3e7d9cc6792ffb52a71a59edd4465d4f01d1d91124d1e3a5d6957de47e7260",
+    "src": "assets/town-service-districts-20261113/weapon-seller-counter-u.png",
+    "sha256": "30c21b8b9560382b21bed60d5cf8ac2cb2de9f1d2261f99a673027182249df84",
+    "route": "builtin-imagegen",
+    "alpha": "native",
+    "crop": [
+      258,
+      65,
+      986,
+      1255
+    ],
+    "sourcePropEdgeAngles": [
+      36.03023786425313,
+      -20.75523119946668
+    ],
+    "cameraMatrix": [
+      1,
+      -0.19255170385528597,
+      0,
+      1.105416216348431
+    ],
+    "targetSlope": 0.6114718614718615,
+    "verticalsPreserved": true,
+    "manualHumanReferencePoints": [
+      [
+        590,
+        63
+      ],
+      [
+        340,
+        1175
+      ]
+    ],
+    "humanDisplayHeight": 110.0,
+    "fullSpriteSize": [
+      62.605649551344534,
+      114.96360681024065
+    ],
+    "uniformScale": 0.08611506128107914,
+    "centerPx": [
+      280.1464601769913,
+      689.972132034632
+    ],
+    "uvSpan": [
+      9.629768446218211,
+      10.712453004800736
+    ],
+    "removedDetachedFaintPixels": 603
+  },
+  "courtyard-fence": {
+    "source": "E:\\game\\outputs\\town-reference-interior-20261112\\assets\\fence.png",
+    "sourceSha256": "ed4a69fc212fbbcc9e2bea36a660c10de16486ce03335ecd7402dfe1de22de5d",
+    "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+    "sha256": "29bdad746c77b143c36762f4ca5897b24557b4abb61766fd449b7f18f8a0941c",
+    "route": "existing-generated-art",
+    "nativeTopHeroesUse": "reference only",
+    "cameraMatrix": [
+      1,
+      0,
+      0,
+      1.2860320896035182
+    ],
+    "sourceEndpointCenters": [
+      [
+        23,
+        274
+      ],
+      [
+        288,
+        148
+      ]
+    ],
+    "transparentOriginalPreserved": true
+  }
+}

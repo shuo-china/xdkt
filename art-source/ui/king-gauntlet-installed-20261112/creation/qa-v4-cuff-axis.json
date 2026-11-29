@@ -1,0 +1,45 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "mode": "RGBA",
+  "alphaBoundsByThreshold": {
+    "0": [
+      10,
+      0,
+      502,
+      512
+    ],
+    "3": [
+      10,
+      0,
+      502,
+      512
+    ],
+    "16": [
+      10,
+      0,
+      502,
+      512
+    ],
+    "32": [
+      11,
+      0,
+      502,
+      512
+    ],
+    "128": [
+      11,
+      0,
+      501,
+      512
+    ]
+  },
+  "sha256": "149a917cdda0a0b77ec337511e5a5ec58b75fd445adbc2756418b34e7fd22581",
+  "edit": "Align central cuff crest with the two existing gold stars around the magenta gem",
+  "prompt": "prompt-v4-cuff-axis.txt",
+  "source": "generated-v4-cuff-axis.png",
+  "tool": "built-in image_gen",
+  "installedToGame": false
+}

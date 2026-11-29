@@ -1,0 +1,53 @@
+{
+  "revision": "lost-desert-compact-redesign-20261113",
+  "status": "design only; not installed",
+  "userRequest": "现在游戏中的沙漠地图太大了，重新设计，保留基本元素，什么还都有，只做缩小版。",
+  "userChoices": {
+    "worldSize": [
+      160,
+      160
+    ],
+    "scope": "先看完整设计图"
+  },
+  "currentWorld": [
+    256,
+    256
+  ],
+  "edgeRatio": 0.625,
+  "areaRatio": 0.390625,
+  "worldUnitPolicy": "160x160 is the proposed playable world, independent of generated image pixel dimensions. Keep existing actor, prop and camera scale when later implementing; compress empty travel space and redesign the layout.",
+  "camera": "Match current near-overhead orthographic 2.5D desert, visible prop fronts, one consistent parallel camera. North at top. Square world.",
+  "landmarksToRetain": [
+    "三座金字塔组成的东北主遗迹",
+    "两座狮身像与周边立柱",
+    "西北与西南两处主要绿洲水岸",
+    "东侧小绿洲/水洼",
+    "中东石门断墙遗迹",
+    "东南矮石屋与营地",
+    "东南方尖碑阵",
+    "中央沙地及贯穿步道",
+    "外围石壁与内部岩群",
+    "沙纹/仙人掌/圆刺球/树木/枯草/小碎石/大型及零散骨骸/小火盆"
+  ],
+  "layoutIntent": "Short connected central loop with four short branches; landmark pockets moved closer, reduced repeated empty sand. Water and rock belts have open bypasses. Keep room around landmarks and character-sized routes.",
+  "runtimeWrites": [],
+  "runtimeMapSHA256": "1538821ac3e4284950258a7db394f6bdcd96f9aaaa8fee74040d11be541b45a2",
+  "currentRosterPolicy": "Preserve current latest runtime roster and economy; old no-monster notes are superseded in current data. No gameplay data edited for this concept.",
+  "art_source": "existing",
+  "route": "Project-native scene layout rendered from existing PNG assets",
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "sourceReference": "references/current-desert-overview.jpg",
+  "scopeLimits": [
+    "Concept image only, no collision/navigation/runtime integration claimed.",
+    "Stone-tomb connection remains a previous design requirement; no portal enabled.",
+    "Other maps, town, UI, save data and new-Woma 224 design are untouched."
+  ],
+  "generationAttempts": 3,
+  "successfulGenerations": 0,
+  "failedGenerations": 3,
+  "finalArtifact": "desert-compact-design.png",
+  "actualLayout": "Retain landmark regions, original prop scale and 1046 original-adapted placements. Compress distances to 62.5%, thin repeated details, separate small pyramids for readability. A new AI central-loop painting was attempted but not produced.",
+  "layoutIntentStatus": "Earlier central-loop brief remains an unproduced alternative. Delivered preview is the existing-art compact spacing design.",
+  "draftScene": "existing-art-spacing-study.json"
+}

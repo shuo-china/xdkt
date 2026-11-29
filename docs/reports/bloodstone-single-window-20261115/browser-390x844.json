@@ -1,0 +1,111 @@
+{
+  "width": 390,
+  "height": 844,
+  "dpr": 2,
+  "touch": true,
+  "rows": [
+    {
+      "entry": "NpcFunctionBubble-west",
+      "exit": "ModalClose",
+      "opened": {
+        "page": "equipment",
+        "detail": null,
+        "depth": 1,
+        "upgrade": true,
+        "panels": [
+          "BloodstoneUpgradePanel"
+        ],
+        "paused": true
+      },
+      "closed": {
+        "page": null,
+        "detail": null,
+        "depth": 0,
+        "upgrade": false,
+        "panels": [],
+        "paused": false
+      },
+      "close": {
+        "x": 195,
+        "y": 709.8049837486457,
+        "width": 52,
+        "height": 52.00000000000001
+      }
+    },
+    {
+      "entry": "NpcTap-west",
+      "exit": "Escape",
+      "opened": {
+        "page": "equipment",
+        "detail": null,
+        "depth": 1,
+        "upgrade": true,
+        "panels": [
+          "BloodstoneUpgradePanel"
+        ],
+        "paused": true
+      },
+      "closed": {
+        "page": null,
+        "detail": null,
+        "depth": 0,
+        "upgrade": false,
+        "panels": [],
+        "paused": false
+      },
+      "close": {
+        "x": 195,
+        "y": 709.8049837486457,
+        "width": 52,
+        "height": 52.00000000000001
+      }
+    },
+    {
+      "entry": "NpcFunctionBubble-west",
+      "exit": "shade",
+      "opened": {
+        "page": "equipment",
+        "detail": null,
+        "depth": 1,
+        "upgrade": true,
+        "panels": [
+          "BloodstoneUpgradePanel"
+        ],
+        "paused": true
+      },
+      "closed": {
+        "page": null,
+        "detail": null,
+        "depth": 0,
+        "upgrade": false,
+        "panels": [],
+        "paused": false
+      },
+      "close": {
+        "x": 195,
+        "y": 709.8049837486457,
+        "width": 52,
+        "height": 52.00000000000001
+      }
+    },
+    {
+      "entry": "equipment-detail",
+      "opened": {
+        "page": "equipment",
+        "detail": {
+          "itemId": "recovery-stone-tier-01-20261104",
+          "slot": "bloodstone"
+        },
+        "depth": 3,
+        "upgrade": true,
+        "panels": [
+          "BloodstoneUpgradePanel"
+        ],
+        "paused": true
+      }
+    }
+  ],
+  "allStoragePreserved": true,
+  "errors": [],
+  "warnings": []
+}

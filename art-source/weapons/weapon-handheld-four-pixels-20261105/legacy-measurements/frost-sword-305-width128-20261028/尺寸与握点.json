@@ -1,0 +1,326 @@
+{
+  "name": "凝霜",
+  "body_multiplier": 1.28,
+  "generator": "built-in image_gen",
+  "selected_generation": 3,
+  "status": "完成：透明PNG；总长305px，剑身中段35px，实际握段11×31.31px。",
+  "coordinate_system": "左上角为原点，x向右、y向下；裁后握点=裁前握点-裁切偏移；缩放逐轴相乘；归一化=(x/图宽,y/图高)。",
+  "source_binding": "原有参考绑定；开源参考图号，需以本客户端画面核对，不代表服务器属性。",
+  "preprocessing_file": "预处理.json",
+  "measurements_file": "测量.json",
+  "targets": {
+    "weapon": "凝霜",
+    "body_multiplier": 1.28,
+    "wood_reference_length_px": 63,
+    "target_reference_length_px": 100,
+    "r": 1.5873015873015872,
+    "generated_length_px": 305,
+    "body_measurement_region_y": [
+      20,
+      50
+    ],
+    "body_reference_width_px": 9.0,
+    "body_reference_max_width_px": 10,
+    "generated_body_width_exact_px": 35.136,
+    "generated_body_width_round_px": 35,
+    "generated_body_max_width_exact_px": 39.04,
+    "grip_width_px": 11,
+    "grip_usable_length_px": 31.25885558583107,
+    "grip_basis": "现有木剑192px成品实际接触段；护手、柄尾不参与统一",
+    "source_binding": "原有参考绑定；开源图号不代表本机服务器属性",
+    "measurement_uncertainty": "原型低分辨率，宽度存在约1参考像素误差；主体宽采用剑身中段行宽中位数，最大宽另记。"
+  },
+  "generated_images": [
+    {
+      "file": "生成原图-1.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        512.5,
+        1263.5
+      ],
+      "grip_normalized": [
+        0.50048828125,
+        0.8225911458333334
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "contact_region_y": [
+        1190,
+        1337
+      ],
+      "contact_length_px": 147,
+      "grip_width": {
+        "median_px": 63,
+        "min_px": 63,
+        "max_px": 63,
+        "center_x": 512.5,
+        "sample_y": [
+          1200,
+          1325
+        ],
+        "alpha_threshold": 128
+      },
+      "sha256": "23209c99036a92459e20f0edb7a009435c7b08e4a140a5637efcce05f6cf710c",
+      "measurement_note": "逐图测量棕色直握段；上下金色箍、护手、柄尾不计入。边界人工定位误差约±2原稿像素。"
+    },
+    {
+      "file": "生成原图-2.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        512.5,
+        1261
+      ],
+      "grip_normalized": [
+        0.50048828125,
+        0.8209635416666666
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "contact_region_y": [
+        1186,
+        1336
+      ],
+      "contact_length_px": 150,
+      "grip_width": {
+        "median_px": 63,
+        "min_px": 62,
+        "max_px": 63,
+        "center_x": 512.5,
+        "sample_y": [
+          1200,
+          1325
+        ],
+        "alpha_threshold": 128
+      },
+      "sha256": "b308307cda8ac47e2837e0d0835bc70d1ae1535431bcd6089bd3a8a6a73aebf8",
+      "measurement_note": "逐图测量棕色直握段；上下金色箍、护手、柄尾不计入。边界人工定位误差约±2原稿像素。"
+    },
+    {
+      "file": "生成原图-3.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        512.0,
+        1261
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8209635416666666
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "contact_region_y": [
+        1186,
+        1336
+      ],
+      "contact_length_px": 150,
+      "grip_width": {
+        "median_px": 52,
+        "min_px": 52,
+        "max_px": 53,
+        "center_x": 512.0,
+        "sample_y": [
+          1200,
+          1325
+        ],
+        "alpha_threshold": 128
+      },
+      "sha256": "9373ab10ceb51a348cd0da0f878b8227c8a0f899e708a93a59341b8b8bebd9db",
+      "measurement_note": "逐图测量棕色直握段；上下金色箍、护手、柄尾不计入。边界人工定位误差约±2原稿像素。"
+    }
+  ],
+  "highres_crop": {
+    "file": "凝霜-高清裁切.png",
+    "size_px": [
+      336,
+      1461
+    ],
+    "grip_center_px": [
+      168.0,
+      1224
+    ],
+    "grip_normalized": [
+      0.5,
+      0.837782340862423
+    ],
+    "crop_offset": [
+      344,
+      37
+    ],
+    "source": "生成原图-3.png",
+    "crop_box": [
+      344,
+      37,
+      680,
+      1498
+    ],
+    "grip_before_crop": [
+      512.0,
+      1261
+    ]
+  },
+  "output": {
+    "file": "凝霜.png",
+    "size_px": [
+      73,
+      305
+    ],
+    "grip_center_px": [
+      36.5,
+      255.52361396303903
+    ],
+    "grip_normalized": [
+      0.5,
+      0.837782340862423
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "source": "凝霜-高清裁切.png",
+    "grip_before_crop": [
+      36.5,
+      255.52361396303903
+    ],
+    "scale_xy": [
+      0.21726190476190477,
+      0.20876112251882273
+    ],
+    "length_px": 305,
+    "body_width": {
+      "median_px": 35.0,
+      "min_px": 31,
+      "max_px": 41,
+      "center_x": 36.5,
+      "sample_y": [
+        61,
+        153
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "median_px": 11.0,
+      "min_px": 11,
+      "max_px": 11,
+      "center_x": 36.5,
+      "sample_y": [
+        243,
+        269
+      ],
+      "alpha_threshold": 128
+    },
+    "contact_region_y": [
+      239.86652977412732,
+      271.1806981519507
+    ],
+    "contact_length_px": 31.314168377823393,
+    "alpha_bbox": [
+      0,
+      0,
+      73,
+      305
+    ],
+    "sha256": "ed83486286b7342125058e6ea9d00cb522992a911555c5806cdb1e05e5ac484f"
+  },
+  "preview": {
+    "file": "凝霜-3倍预览.png",
+    "size_px": [
+      219,
+      915
+    ],
+    "grip_center_px": [
+      109.5,
+      766.5708418891171
+    ],
+    "grip_normalized": [
+      0.5,
+      0.8377823408624231
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "source": "凝霜.png",
+    "display_scale": 3
+  },
+  "comparison_board": {
+    "file": "同尺度校验.png",
+    "size_px": [
+      700,
+      820
+    ],
+    "items": [
+      {
+        "label": "木剑 192px",
+        "paste_offset": [
+          159,
+          287
+        ],
+        "display_scale": 2,
+        "grip_center_px": [
+          179.7375,
+          619.5994550408719
+        ],
+        "grip_normalized": [
+          0.25676785714285716,
+          0.7556090915132585
+        ]
+      },
+      {
+        "label": "凝霜 305px",
+        "paste_offset": [
+          417,
+          109
+        ],
+        "display_scale": 2,
+        "grip_center_px": [
+          490.0,
+          620.047227926078
+        ],
+        "grip_normalized": [
+          0.7,
+          0.7561551560074122
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "length_target": 305,
+    "length_actual": 305,
+    "body_width_target_exact": 35.136,
+    "body_width_target_raster": 35,
+    "body_width_actual": 35.0,
+    "grip_width_target": 11,
+    "grip_width_actual": 11.0,
+    "grip_length_target": 31.25885558583107,
+    "grip_length_actual": 31.314168377823393,
+    "grip_length_error": 0.05531279199232131
+  },
+  "export_method": "按用户长度及主体宽度分别校准输出：高清裁切336×1461→73×305，整图横向倍率0.2172619、纵向0.2087611；相对等比缩小横向增加约4.07%。没有局部拉伸、拼接或运行时缩放。输出宽度含护手，剑身中段用alpha>=128行跨度测量。原稿仅清理alpha<8透明噪点，缩小后清理alpha<16采样振铃，保留原始生成文件。",
+  "visual_notes": [
+    "已水平镜像原型一次并旋转至主轴竖直；两张参考图保持相同原生像素尺度。",
+    "银蓝剑身、右侧浅色刃面、金色护手与柄尾；棕色窄握段。",
+    "原图手部忽略；外轮廓平滑连续，不复刻像素阶梯。",
+    "描边成品约2px；剑尖与收窄转折处随曲面变化。",
+    "金属下端的结构性外展保留；主体宽度指中段，不指护手或根部结构最宽处。"
+  ],
+  "prompt_files": [
+    "生成提示词.txt",
+    "修订提示词-比例.txt",
+    "修订提示词-握段.txt"
+  ]
+}

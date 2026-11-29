@@ -1,0 +1,18 @@
+{
+  "id": "orc",
+  "contactFrameIndex": 3,
+  "hitSeconds": 0.4,
+  "existingAttackTimeScale": 1.3333333333333333,
+  "sourceContactTime": 0.5333333333333333,
+  "attackDuration": 0.7999979853630066,
+  "otherDurations": {
+    "idle": 0.800000011920929,
+    "move": 0.9599999785423279,
+    "attack": 0.7999979853630066,
+    "hurt": 0.20000000298023224,
+    "die": 1.399999976158142
+  },
+  "skeletonSha256": "eb38ed860d94375080be0afb75873f952ac92924b8cf56ad665db2862726f4a3",
+  "method": "Reviewed contact frame maps to unchanged combat event; other clip durations preserved; no gameplay changes",
+  "moveCadenceRevision": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\orc.json"
+}

@@ -1,0 +1,30 @@
+{
+  "version": "deer-walk-20261101",
+  "clip": "walk",
+  "duration": 1.6,
+  "source": "new four-beat walk authored from idle pose; not retimed run",
+  "files": [
+    {
+      "path": "assets/resources/spine/deer/Deer.skel",
+      "before": "44a877ac65a91a8cdb490918c8b9bca90a56dec100ea41dd55d0605a85da94b1",
+      "after": "b325fd0ddab55f3c296f67dc7ba0d8a5074b317b62a956c89f9c4195f7b402d6"
+    },
+    {
+      "path": "assets/resources/spine/deer/DeerPixels.skel",
+      "before": "44a877ac65a91a8cdb490918c8b9bca90a56dec100ea41dd55d0605a85da94b1",
+      "after": "b325fd0ddab55f3c296f67dc7ba0d8a5074b317b62a956c89f9c4195f7b402d6"
+    },
+    {
+      "path": "assets/scripts/MonsterConfig.ts",
+      "before": "29ea65fa80aa4ef0af44858a6f6127fefa1aa5ca3f8f6bd9d1838c6a160088ca",
+      "after": "407e52820fafe510d10f810b11802311106dd1e7216f6ebb69fca05eeff3609b"
+    }
+  ],
+  "revision": "inner-hind-reduction",
+  "farHind": {
+    "bone": "shep8",
+    "stride": 17.6,
+    "lift": 4.8,
+    "hoofRotationAmplitude": 2.5
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "version": "navigation-no-equipment-arrow-20261115",
+  "previousNavigation": {
+    "version": "navigation-complete-edges-20261113",
+    "source": "art-source/ui/navigation-complete-edges-20261113/registration.json",
+    "previousSource": "art-source/ui/navigation-icon-spacing-20261113/registration.json"
+  },
+  "runtime": "assets/resources/art/navigation-tab-art.png",
+  "master": "art-source/ui/navigation-complete-edges-20261113/navigation-tab-art.png",
+  "sha256": "efe91d3bfa3a5bacaa8cb4d15b5b10f56667aaf546c617defba58ca82d3888b0",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-copper-strip.png",
+      "master": "art-source/ui/persistent-navigation-20261112/navigation-copper-strip.png",
+      "sha256": "50a312841eb81b8f354ba6756be2fc0b21e06d0675a73dcccbfe02ab96c1a579",
+      "sourceRows": [
+        1096,
+        1303
+      ]
+    },
+    {
+      "runtime": "assets/resources/art/navigation-tab-art.png",
+      "master": "art-source/ui/navigation-complete-edges-20261113/navigation-tab-art.png",
+      "sha256": "efe91d3bfa3a5bacaa8cb4d15b5b10f56667aaf546c617defba58ca82d3888b0",
+      "previousReceipt": {
+        "runtime": "assets/resources/art/navigation-tab-art.png",
+        "master": "art-source/ui/navigation-icon-spacing-20261113/navigation-tab-art.png",
+        "sha256": "ee5d016902428547a2a4bc1daee603c78f09febf778827783bae7d1e32194e76"
+      }
+    },
+    {
+      "runtime": "assets/resources/art/navigation-tab-art.png.meta",
+      "master": "art-source/ui/navigation-icon-spacing-20261113/navigation-tab-art.png.meta",
+      "sha256": "f8973da37991faf0eb494215a156f85f1dc6c8f8b2d0e1f0df942728c18b36c7"
+    }
+  ],
+  "runtimeEntry": "assets/scripts/BottomNavigation.ts",
+  "runtimeScriptSha256": "bf07ba7ad0aacac6082276c29001da815f771810dcb17f7cd004dc45e1654da0",
+  "sourceStripSize": [
+    1207,
+    207
+  ],
+  "designSize": [
+    1207,
+    160
+  ],
+  "artScale": 0.8,
+  "woodSample": [
+    692,
+    15,
+    61,
+    192
+  ],
+  "slots": [
+    "角色",
+    "技能",
+    "装备",
+    "背包",
+    "商店"
+  ],
+  "test": "npm run typecheck && npm test",
+  "verification": "reports/navigation-no-equipment-arrow-20261115/browser-results.json",
+  "rimSample": [
+    692,
+    0,
+    61,
+    15
+  ],
+  "rimDesignHeight": 12,
+  "layout": {
+    "iconHeight": 82.4,
+    "iconBottom": 61.6,
+    "paintedCaptionScale": 0.8,
+    "uiCaptionFontSize": 41,
+    "uiCaptionScale": 0.8,
+    "notifications": {
+      "character": false,
+      "shop": false,
+      "equipmentUpgradeArrow": false
+    },
+    "printedArtSource": "assets/resources/art/navigation-copper-strip.png",
+    "skillsAndBackpackSource": "assets/resources/art/bottom-navigation.png",
+    "extraction": "Separated painted captions and icons at their touching contours. The two former badge footprints use the matching clean edge on the opposite side of the same item. Original navigation strip renders the rail and active close socket."
+  },
+  "edgeRepair": {
+    "tabs": [
+      "character",
+      "equipment",
+      "shop"
+    ],
+    "gutterPixels": 2,
+    "source": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+    "sourceScript": "art-source/ui/navigation-complete-edges-20261113/restore-edges.cjs",
+    "method": "Register the matching complete standalone sprite to each undamaged icon, resample premultiplied color, and replace only its lower contour. Expand the frame to contain the reconstructed tip and transparent padding."
+  },
+  "equipmentIcon": {
+    "runtime": "assets/resources/art/bottom-navigation.png",
+    "source": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+    "rect": [
+      756,
+      397,
+      291,
+      299
+    ],
+    "uniformScale": 0.3315179310344828,
+    "offsetFromPreviousFrameCenter": [
+      5.273,
+      -1.604
+    ],
+    "method": "Use the existing complete standalone clean helmet. No PNG pixels edited; preserve registered helmet height and position with a uniform scale. The unused old atlas frame retains the historical green arrow.",
+    "transparentGutterMaxAlpha": 1
+  },
+  "runtimeEntries": [
+    {
+      "path": "assets/scripts/BottomNavigation.ts",
+      "sha256": "bf07ba7ad0aacac6082276c29001da815f771810dcb17f7cd004dc45e1654da0"
+    },
+    {
+      "path": "assets/scripts/DemoGame.ts",
+      "sha256": "54172a3fc32e3050b4e480f3f54cd045b0c355161d478f0038249bf045d588bc"
+    }
+  ],
+  "scope": {
+    "existingRuntimeModified": 2,
+    "runtimeAdded": 0,
+    "runtimeDeleted": 0,
+    "pngModified": 0,
+    "imageGenerationCalls": 0
+  },
+  "compiledPrimary": "reports/navigation-no-equipment-arrow-20261115/compiled-primary-final.json",
+  "legacyNavigationTestNotice": "reports/navigation-no-equipment-arrow-20261115/qa-history-notices.json"
+}

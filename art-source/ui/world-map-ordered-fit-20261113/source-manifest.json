@@ -1,0 +1,35 @@
+{
+  "revision": "world-map-ordered-fit-20261113",
+  "previousSource": {
+    "revision": "world-map-portrait-continent-20261113",
+    "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+    "selectedConcept": 1,
+    "previousCatalogRevision": "world-map-single-line-clean-20261105",
+    "tool": "tools/world-map-portrait.py"
+  },
+  "userRequest": "references/user-screen.png and brief.json",
+  "runtime": "registration.json and runtime/",
+  "generation": "Two built-in image_gen calls, raw outputs and receipts under creation/",
+  "order": [
+    "centipede-cave",
+    "stone-tomb",
+    "woma",
+    "zuma",
+    "demon-dragon",
+    "fire-dragon"
+  ],
+  "pixelProcessing": "No code pixel edits of game art; native source-frame slices and scale9; PIL only for screenshot QA",
+  "validation": [
+    "layout.json",
+    "compiled.json",
+    "compiled-primary.json",
+    "http.json",
+    "browser.json",
+    "browser-final.json",
+    "interactions.json"
+  ],
+  "immutableBefore": "before/ and before-assets.json",
+  "concurrentWork": "final-assets-delta.json; externally registered town ranking-board changes and monster/shared-code work preserved, not certified here",
+  "userBrowserOrSaveAccessed": false,
+  "nativeTouchOrPhysicalPhoneTested": false
+}

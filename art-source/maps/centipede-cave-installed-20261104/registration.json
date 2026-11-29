@@ -1,0 +1,77 @@
+{
+  "revision": "centipede-cave-installed-20261104",
+  "sourceRevision": "centipede-cave-approved-20261104",
+  "source": "Demo/assets/resources/data/maps/centipede-cave.json",
+  "frozenSource": "demo-source-map.json",
+  "sourceMapSha256": "77a6298b676aa585fb85f57df95694eb1cca08c73412808a970c2e35cd899412",
+  "runtimeMap": "assets/resources/data/maps/centipede-cave.json",
+  "worldSize": [
+    192,
+    192
+  ],
+  "sourcePixelsPerWorldUnit": 64,
+  "groundChunks": 256,
+  "props": 1740,
+  "pngCount": 264,
+  "spawnPlacements": [
+    {
+      "kind": "giantWorm",
+      "spawnKey": "giantWormSpawns",
+      "sourceKey": "wolfSpawns",
+      "sourceIndex": 0,
+      "position": {
+        "x": -0.75,
+        "y": -30.75
+      }
+    },
+    {
+      "kind": "giantWorm",
+      "spawnKey": "giantWormSpawns",
+      "sourceKey": "whiteBoarSpawns",
+      "sourceIndex": 0,
+      "position": {
+        "x": -49.75,
+        "y": -7.25
+      }
+    },
+    {
+      "kind": "steelFangSpider",
+      "spawnKey": "steelFangSpiderSpawns",
+      "sourceKey": "wolfSpawns",
+      "sourceIndex": 1,
+      "position": {
+        "x": -5.75,
+        "y": 18.25
+      }
+    },
+    {
+      "kind": "flowerKissSpider",
+      "spawnKey": "flowerKissSpiderSpawns",
+      "sourceKey": "redBoarSpawns",
+      "sourceIndex": 0,
+      "position": {
+        "x": 67.25,
+        "y": -32.75
+      }
+    },
+    {
+      "kind": "evilCentipede",
+      "spawnKey": "evilCentipedeSpawns",
+      "sourceKey": "wolfSpawns",
+      "sourceIndex": 2,
+      "position": {
+        "x": 13.25,
+        "y": 70.75
+      }
+    }
+  ],
+  "heroSpawn": {
+    "x": 4.25,
+    "y": -76.25
+  },
+  "newImageGeneration": 0,
+  "separatelyBilledAICalls": 0,
+  "runtimeTSChanges": 0,
+  "defaultMapUnchanged": "noviceCamp",
+  "limitations": "Native modular cave copied from approved Demo, static water/fire; no cross-map portals. Physical phone not tested."
+}

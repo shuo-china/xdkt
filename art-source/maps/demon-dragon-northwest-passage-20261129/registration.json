@@ -1,0 +1,130 @@
+{
+  "revision": "demon-dragon-northwest-passage-20261129",
+  "runtime": "assets/resources/data/maps/demon-dragon-wasteland.json",
+  "baseMapRevision": "demon-dragon-edge-thickness-20261105",
+  "beforeMapSha256": "82e43c1f157da4d7d08055c6db7a514b4fca9d8a7004b87efd04a299aa0b523b",
+  "mapSha256": "fbd4dba2e10f4fd9fb2cf2bc1597079c390e6f781f9ac2d8867a07a7baa3eab7",
+  "art_source": "existing",
+  "removedRockFeet": [
+    [
+      -73,
+      2.4
+    ],
+    [
+      -72,
+      3.0
+    ],
+    [
+      -71,
+      3.6
+    ]
+  ],
+  "openedRows": {
+    "210": [
+      189
+    ],
+    "211": [
+      188,
+      189
+    ],
+    "212": [
+      187,
+      188,
+      189
+    ],
+    "213": [
+      186,
+      187,
+      188
+    ],
+    "214": [
+      184,
+      185,
+      186,
+      189,
+      190,
+      191
+    ],
+    "215": [
+      182,
+      183,
+      184,
+      185,
+      189,
+      190
+    ],
+    "216": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      188,
+      189
+    ],
+    "217": [
+      177,
+      178,
+      179,
+      180,
+      181
+    ],
+    "218": [
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "219": [
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "220": [
+      174,
+      175,
+      176
+    ]
+  },
+  "passageWorldPoints": [
+    [
+      -81.25,
+      0.65
+    ],
+    [
+      -78.25,
+      2.15
+    ],
+    [
+      -76.7,
+      2.8
+    ],
+    [
+      -74.7,
+      4.2
+    ],
+    [
+      -71.5,
+      6.65
+    ],
+    [
+      -69.25,
+      8.35
+    ]
+  ],
+  "minimapChangedBoxPixels": [
+    572,
+    643,
+    598,
+    664
+  ],
+  "beforeMinimapSha256": "e57fdee6eb14e55710bc49c9da0dfaaa3e9e1e69a547516817c947f5db20ecd4",
+  "minimapSha256": "b24dfd9d3398619248859d57aafb1ce4ce37ffe7061f30020a8530d7760144de",
+  "retainedAreaSpawnPositions": 121
+}

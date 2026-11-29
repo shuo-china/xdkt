@@ -1,0 +1,9 @@
+18件武器背包图片接入记录
+已安装批准的512透明PNG原字节。井中月采用B版握点对齐图，屠龙采用柄位置固定、刀尖朝右上角修订图。
+只修改18个武器背包PNG与backpack-catalog中对应dropIconScale。已有80%图标画布比例提供10%单侧UI安全边距，未改展示TS、装备属性、手持素材或其他45装备图。
+按每张新图alpha有效包围盒重新计算dropIconScale，以保留原世界掉落可见最大尺寸。
+发布采用现有UUID的18个native PNG和单个compiled JsonAsset定向替换，没有运行全量Creator构建。完整source/compiled哈希快照和目标原文件见art-source/ui/weapon-approved-hd-20261110/before。
+注意：六怪未审源仍存在。后续普通全量构建仍可能引入旧的未审怪物变化，不能声称问题已根治。本次所有其他compiled文件字节未改。
+校验：python -X utf8 art-source/ui/weapon-approved-hd-20261110/install.py verify；python -X utf8 tools/inventory-redesign.py compiled；node tools/weapon-approved-hd-browser-test.cjs。
+回退：在用户明确要求回退时运行python -X utf8 art-source/ui/weapon-approved-hd-20261110/rollback.py。脚本先检查安装后哈希，若文件后来改变会停止，避免覆盖后续工作。来源档案和测试报告保留。
+部分清晰度说明：青铜斧、炼狱、开天、王者之刃为高清主体和历史低清柄，其他14件使用高清源/高清组件恢复；并非全部件高清，也不宣称与旧小图逐像素一致。

@@ -1,0 +1,17 @@
+{
+  "route": "built-in image_gen",
+  "calls": [
+    {
+      "kind": "panel",
+      "prompt": "Use case: ui-mockup. Asset type: production reusable game modal frame, genuinely transparent PNG outside the frame. Input image 1 is a STRUCTURE and COLOR reference only. Redraw its empty golden rounded rectangle panel in polished Top Heroes mobile fantasy UI style. Preserve the reference's simple silhouette: wide plain warm light golden bevel frame, softly rounded four corners, thin dark brown outer outline, a large inset muted medium warm brown content surface, narrow golden lip around the content. Light from upper left, softly painted 3D beveled edges, clean broad surfaces, restrained soft gradients and almost no texture. This must remain a simple unobtrusive frame for readable live UI. The top golden header band is taller than the side rails, the bottom golden band is modest; sides have uniform thickness. Straight orthographic front view, no perspective, perfectly symmetric geometry. The entire panel is one centered portrait rectangle approximately 2:3 width:height, with at least 24 transparent pixels around all sides. No objects, no characters, no symbols, no text, no letters, no logo, no decorative flourishes, no corner plates. IMPORTANT: OMIT the bottom red X button entirely; it will be generated separately and mounted in code. Fill the brown inner surface opaque. The outside including rounded corners must be real transparent alpha, not black or checkerboard. This is a nine-slice-ready blank panel: straight parallel sides, clear fixed corners, quiet even brown center, no cast shadow bleeding across the transparent padding. Match the reference golden yellow rather than orange or copper.",
+      "result": "D:/Codex/Home/generated_images/01a1d402-026a-7121-acca-d51e64a161fb/exec-c1c0bc64-52b5-474e-8302-5e5f09438119.png",
+      "saved": "creation/panel-generated.png"
+    },
+    {
+      "kind": "close",
+      "prompt": "Use case: ui-mockup. Asset type: one production transparent game UI close button, no surrounding panel. Input image 1 is a structure/color reference: recreate ONLY its detached bottom red round close button. A single centered circular red button with a bold chunky ivory-white X, dark warm brown outline around the X, a warm dark brown circular outer outline, softer salmon red beveled rim, rich red inner face, one modest highlight on the upper left. Polished Top Heroes mobile fantasy hand-painted 3D UI styling; confident simple shapes, no extra decorations. Straight frontal orthographic circle, perfectly round, symmetry, no perspective. Button fills approximately 82 percent of a square canvas with generous genuinely transparent alpha padding on all sides. The ivory X must be immediately legible and balanced. No text, no words, no logos, no other objects, no frame/panel, no base/stand, no cast shadow beyond the circular outline. Outside the round button must be real transparent alpha, not a colored matte, not black or checkerboard. One button only.",
+      "result": "D:/Codex/Home/generated_images/01a1d402-026a-7121-acca-d51e64a161fb/exec-8b4986dc-9239-404a-b45f-2903f7300dc2.png",
+      "saved": "creation/close-generated.png"
+    }
+  ]
+}

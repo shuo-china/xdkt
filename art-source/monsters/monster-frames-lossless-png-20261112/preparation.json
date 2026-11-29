@@ -1,0 +1,254 @@
+{
+  "version": "monster-frames-lossless-png-20261112",
+  "ids": [
+    "deer",
+    "evilCentipede",
+    "redBoar",
+    "whiteBoar",
+    "magicDragonLord",
+    "womaLeader",
+    "demonDragonBladesman",
+    "zumaGuardian",
+    "niumoKing",
+    "scorpion",
+    "huangquanLeader",
+    "womaGuard",
+    "womaWarlord"
+  ],
+  "rows": [
+    {
+      "id": "deer",
+      "name": "鹿",
+      "skeleton": "spine/deer-frames/DeerFrames",
+      "atlas": "assets/resources/spine/deer-frames/DeerFramesPixels.atlas",
+      "json": "assets/resources/spine/deer-frames/DeerFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "evilCentipede",
+      "name": "邪恶钳虫",
+      "skeleton": "spine/evil-centipede-frames/EvilCentipedeFrames",
+      "atlas": "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas",
+      "json": "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png",
+        "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p001.png"
+      ]
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "skeleton": "spine/red-boar-frames/RedBoarFrames",
+      "atlas": "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas",
+      "json": "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "skeleton": "spine/white-boar-frames/WhiteBoarFrames",
+      "atlas": "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas",
+      "json": "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "magicDragonLord",
+      "name": "魔龙教主",
+      "skeleton": "spine/magic-dragon-lord-frames/MagicDragonLordFrames",
+      "atlas": "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.atlas",
+      "json": "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p000.png",
+        "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p001.png",
+        "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p002.png"
+      ]
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "skeleton": "spine/woma-leader-frames/WomaLeaderFrames",
+      "atlas": "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.atlas",
+      "json": "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/woma-leader-frames/WomaLeaderFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "demonDragonBladesman",
+      "name": "魔龙刀兵",
+      "skeleton": "spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFrames",
+      "atlas": "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.atlas",
+      "json": "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "skeleton": "spine/zuma-guardian-frames/ZumaGuardianFrames",
+      "atlas": "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.atlas",
+      "json": "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "skeleton": "spine/niumo-king-frames/NiumoKingFrames",
+      "atlas": "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.atlas",
+      "json": "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png",
+        "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p001.png",
+        "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p002.png"
+      ]
+    },
+    {
+      "id": "scorpion",
+      "name": "蝎子",
+      "skeleton": "spine/scorpion-frames/ScorpionFrames",
+      "atlas": "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas",
+      "json": "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "huangquanLeader",
+      "name": "黄泉教主",
+      "skeleton": "spine/huangquan-leader-frames/HuangquanLeaderFrames",
+      "atlas": "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.atlas",
+      "json": "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "womaGuard",
+      "name": "沃玛卫士",
+      "skeleton": "spine/woma-guard-frames/WomaGuardFrames",
+      "atlas": "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas",
+      "json": "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png"
+      ]
+    },
+    {
+      "id": "womaWarlord",
+      "name": "沃玛战将",
+      "skeleton": "spine/woma-warlord-frames/WomaWarlordFrames",
+      "atlas": "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.atlas",
+      "json": "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.json",
+      "pngs": [
+        "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png"
+      ]
+    }
+  ],
+  "guarded": {
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "d6c1fce80bf65cc716f7874bc925528db244a35e98c448e047057e0187051a50",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.atlas.meta": "da983ba910fcda2618b167d9f595b4614536b4148a3eabacc495e25f0b1f9ea9",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.json": "0ddc39ea37ab154d7f4be0d29eedb87bda9e0bf45a5587e3c3cfcbc823986c14",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png": "caf69699d70bc4cf7a315a0b59510ec2f671d7dcbe6a0e057ad08f1a455b3b2f",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas": "ef6cf5a778f599fe35eee0981ca276049b26e55683a321c0fcf4d29ad870148b",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json.meta": "a65b156a005916bb3a489db649c6700921a77a01916445ad78dd6da6726141f5",
+    "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png.meta": "c850d04c9cce51d0e7f34b6f4859e24147604c04642aec20e131f1e2b131098b",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "a8eee92cfabe810b053fbccb30322e2c75e08b4329a328e66ceecd4b5b132b48",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.json.meta": "4ffd46928cec3e1f670c3c9ce8a6270c7dc0705957fc418861a9a5c4bfb9a900",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json.meta": "0a73a1bd927cdddd3b570fb3cd13f0d6d949387d13fe10decbc070c89b981ec0",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png.meta": "af08fecea87da0a8cad86e9ccda4c2cef3e4c3dd9225df373cd73f63020df295",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.json.meta": "3f0294c964f733dfa38e9134f1316881338a79c878737aa2f68719222821ece5",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png.meta": "bcfad34000bb349db012fd9db5145534e3e5e8efd99a2eb9d2ea7509f81a437d",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": "8d3bdfd58babacb1004e980ce2354697f8bba48549c3dc6b92ef1a75ca4f08c6",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.atlas": "e285905792a80a29531db2b6852cb62d18d20d615c90df18720452e429391190",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "b308ec258fd4acad2649e088873c7cc8168bfb04a4edb15ca2c3361d0ca4c927",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.atlas.meta": "6cde6fe332b744cc239696227d64c26001fafa5e4599ab0ba9b9519f43540549",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png.meta": "2bfd9062cf456dceddf3ab967c9e3250405b602a5e607106749b8a9e451864db",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas.meta": "740b73e788648043d72f69b51ec279d75b0d338d879708a8405ad7824aa269df",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "b4d05bce5631b9f221854d3450e1e614b8ab79d59cbbd8fc68b196f6668ca908",
+    "assets/resources/data/monster-catalog.json": "9f59ab330a038b2379055a9140dd1fa1210aeea79bfd2ff587e397a9dd8f8d16",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.json": "b53fa793a9868723d2c7b66339c6ede34ac6ffd35cb7390083560d1b13ee8fac",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.json": "9bf2d7d34592e5efca6634aafe6b6e78c9f12054f7ff3bca7128d4d856902023",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p001.png": "e6179976430be8afd86d68d5b985421e00d9c674127c4425716a9ad2c8c0f1d7",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.json": "7f43d44f2f92c31613b65eab005c8169744722aae8ecf012d3eadf34f2fb265e",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p002.png": "783f6999e27660933088309353fdeb605bdd865a1988a808665d051854fe86ab",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "1576c8608d4b551da8ee5a3d93f1b0d87a19228215ce1cd7c983df74d88fb169",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas.meta": "3bdcfdbbcbfb98291f78669472f2624df194d5839fb8bfdeff8f281424971f5f",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p000.png.meta": "4209cc761073735eb86d4839df22dd7a6067e5ec8dcb0e73fd5e38e2d5df8d7d",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png.meta": "4254f47194aafba221a10131145af02809fa39808cebaed3005a449b6b36f926",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "4d0287f70aa5d8ec8bfdc23da59e2be1f480b437f647606637b499b76e8d7459",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p001.png": "d68f371ad15d97791c4d2a260b95db323339f6dc55ab987603e9d53f40433140",
+    "art-source/monsters/frame-animation-active.json": "50092d310dc16496dd34153f71566ce9cdd33198c198525e199f81f5d65549a4",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas.meta": "8173ed4a37b706e1fcfabea8db075a95528c4842125a385c81da423899982040",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.json.meta": "a409657cd9b07f0c7f824940b08fd33c7eb835ee6ecc2c72cedf87ae8f86ba82",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.json.meta": "ca2d1f0c23a155d43b746eb3f17470417d07fb74d367878e2a04c24699a2e27c",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFrames-h4-p000.png": "28d823430789ffc378f026e186731ed0927482ba0d185a3a87dfde4b553716be",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.atlas": "c491c9b43ef74144bf752f08e260ff8b97642f0dd59b656f1907647d59f2347e",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p002.png": "b3e0b4e62bd658791bdfe3b8b49414c039d2aa419b5c0e7baaa2564357115b01",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json.meta": "7f5b9be5fd7ad5884285fa9734f1a3f46cff316821f844cb8a6c95a63bde27b2",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p001.png.meta": "34600c579da89a7701520251e953ace43c0a987f71427ba9459ed16aaa0ad043",
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": "d9d4cfcd905e0a9f2289866e4fa18a9eca71ad290f1c2f8d499a177cd1de34fc",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p002.png.meta": "4f1706e755bf6ff261049392df0a903cebdc73145f0f9e7832b65ca0876deea6",
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png.meta": "0b03a817cc5aa520eab2e157c5dedde68959ce07bfa3d2484095da5e98f4bc20",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas": "2d88d16e4c0ec36ea9163d68071b65e8e155736908f1e49bbacbc2f0be93880d",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.atlas.meta": "084d14cc2d21e9fd74673ee3bef9d9ace79c28a3f3c09c0add969dcfc684154d",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png": "670944f22dfffff055d464c4682cfd2d3b483cde9de9e124d52a73c0ceeb907c",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFrames-h4-p000.png.meta": "e2b9aa78f56aa9e68e377658844959a974c470f813ce30a0b3de16a502757c8c",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json": "8957cda8e12749bca433d47da8dd00985dabdccafac1062edc077fb09a7731f1",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p002.png.meta": "1291a19c711997c53dbeeb8f685917891be665695a9d8b02ae1a1c0369663016",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png": "6bde7846e4789185aa8c0d73ba133a95547573d00a6a1e2a39fd9b12086f2999",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.atlas": "9f62a6e5914c42294ae7d6fc28a2ce6a252c2ed499fd47ed9825bee9fb3c0bab",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json.meta": "da110c7a9618117e893c5986b79073e471bd4689beba66f37bdc43c226286843",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.json": "4ed86cc00d9142550fd3d49c9c377ae623f73c7211b1524f29903ad730871679",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFramesPixels.atlas.meta": "b0088428e574167034de570a8d7e4a4c3ed3864e361d43ad5885c6e1644f4c15",
+    "assets/scripts/DemoGame.ts": "02e2efd08be6581da0d888693caef3e42991939c3a70ebbec37875bcb21a360e",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.atlas": "6639668f26d9b902e630c761e814e923fb023aa2c71fec3949a9884c12cc8b72",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.atlas.meta": "0adccb6bd757e6801469956cbf093fa29ac321919ea8c72847accc904e031e7a",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p001.png": "f86c67a14ad01cd4df878687bac0eaf6da870b033a7ec9e4cc96db8ec574a5a3",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png.meta": "48e14393d8a8e5a090fa8576063f21173e7374b855b49e5ca8bd042cc39c5b13",
+    "assets/resources/spine/demon-dragon-bladesman-frames/DemonDragonBladesmanFrames-h4-p000.png.meta": "b18a4c8920e702823d74b5643483b0a80b1c3e8643006baf7e96a13b00e6d974",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png.meta": "9245cba84c39343ae8b8621a08ab94ca85926c9a492fed85c17870e9396451e0",
+    "assets/resources/data/monster-pixels.json": "9e4e6d48714314731772149da9a9e44e5f68bb03d5d82cfd4eea32bb855e650c",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "a0bd5b3aba9fca9e9f90bcfcfd983247aab767bb1972a024159fd98566ecbc48",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json": "0623cd24678aad9d40335d6c49f455fc037e6c937940f15a29e3b161f42da58b",
+    "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "752c9b283ea0e913480034dcf499fc2966ee33c623cecf492059299d948a4c80",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "69177d284e3909aa2947e67acb9750c61717deaeed35f30dc4058365e8c8e24f",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "a058dd531fdc37e8bad938f5e4d33bc65952eb76533680ba5d7fbf9813018806",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas.meta": "3f5a2e8d4d1807be1b5e8f3cd140e643ed6d68c943dfe151a39b604f37d54253",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json": "f345fb49b32454662aedd79ba6551f8e7f35f4c5d39aab01c59ab3da58abbf0e",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "bd2fe351cfebfa77c664b2547f2e7e50909c61839e74693a41f467bd73e6aa86",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.atlas": "d2fe131f0093a6cb3c6d197ee9a72db3962424283598844dcc4e040ac14373bc",
+    "assets/scripts/MonsterRoster.ts": "ba02a34a1afeff66e247a35c97908811d02ab9a9fdc5287d9c6ac767e597a761",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json.meta": "633c9fd8313f8e85ab6e6da2b96bd2ec7e4c502ba33f9f14e864266df76de2b8",
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png": "7397d83277e0809abbe56aa0e9e32d34b4512f911055fb71ac946cb547ec7c8c",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFramesPixels.atlas": "720ee12643f157b9d40d8cdeb104a65eecad52ea0cb5dc4c011e631356dfd84c",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.json.meta": "d20862ee69bd60f920cd925a82cc63654eac45bcdec819efdc5ff5da76f1447e",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json.meta": "6a839141ba19f21bb8e51aac3e35e53eff49ded4b07d55ae1be5bad6fc11ff43",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json.meta": "be1a26d82d0be054f17d3196aa731cbf751e4ff454af7158486e7420fad8648b",
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png.meta": "c69f911b09557b2c1ede9957079ea8f6ebe78bc6bc92c1a843c48a78d72b463e",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p001.png.meta": "2307216554601fab1fe9cd406509a33623805949f07a096f036a1f6fe4a53b53",
+    "assets/scripts/MonsterTestViewer.ts": "caba8e5d47f08c0ecb29a88b9b357556535537a00c3a8524abf4d07472c2872c",
+    "assets/resources/spine/magic-dragon-lord-frames/MagicDragonLordFrames-h4-p000.png": "d75a6de9fff4df083609afe1c7d7ae1f44ae3b93fa5711abb7f6ecf0817ee8d2",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png.meta": "09fbd29aba1a6de7a78fa968891ef5a19e90c5743cee175139e45264fdc08e3e",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.atlas.meta": "908131435c1884b320a793851953c0bb4f18274c87bc54348994b12fd8419898",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.atlas": "574e74edcea8f36422555ba04890b740abbe4baabdd14c5ff47b75f8a513bb68",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas.meta": "4718bb5f5d1f9744ea6341e8c2b4b9fac8b3b95c6a07ef4aba21de7e7d928725",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.atlas.meta": "da8bbb8248e13cac71bb0a15ffb79f87320d481a7591c4610053eefc0bf05bc4",
+    "resource-manifest.json": "794c4fd89a8d9fdcbfc10db06d9baefd9009da097cfdefd8f708da6e07067dc1",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png": "ccf043855a24a052dfe7ecf9227df02815cb5c4fcefec92f678bbc1189250f7e",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json": "c27f032918a9d3badc8628760789ad2c288614bc551d6aa878d18c1a0e7917bb",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json.meta": "2b68dc1e4e8100904aae9d83fd9d6e5409e187324fde9b82eb9b8abb681246af",
+    "assets/resources/spine/woma-leader-frames/WomaLeaderFrames-h4-p000.png": "055056e01f72342439af554af17b59f8e704466706aabbc9638da2fc14d284b2",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p001.png.meta": "677b931b0e8ebb111fe0f386f5c221096520ef369c38edb88b9919108c5466b8",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas.meta": "f5acd372d2317b7ec8ae4cd44580ac9f3a36cb95f5f07a88a7793a3ee52097f1"
+  },
+  "authorization": "User requested smaller files for these 13 monsters without changing quality or in-game display size.",
+  "invariant": "Exact decoded RGBA bytes including invisible RGB, dimensions and non-IDAT chunks; no resampling, frame removal, repacking, atlas, JSON, metadata, TS or game transform edits."
+}

@@ -1,0 +1,125 @@
+{
+  "weapon": "屠龙刀",
+  "body_width_multiplier": 1.2,
+  "formula": "378/124*21*1.2",
+  "target_body_width_exact": 76.81935483870967,
+  "basis": {
+    "atlas_native_length": 124,
+    "atlas_native_body_width": 21,
+    "wood_native_length": 63,
+    "wood_output_length": 192,
+    "rigid_output_length": 378,
+    "reference": "before-measurement.json",
+    "note": "Fixed original atlas-derived width basis; do not multiply the already thickened 1.1 sprite by 1.2."
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "selected": "generated-r1-a1.png",
+    "selected_sha256": "c35fcf71c342b9153af5acdcc575654c54b2a75dc37969e2f456e1f5d55ea95e",
+    "round": 1,
+    "attempts": 1,
+    "prompt": "prompt-r1-a1.txt",
+    "fixed_start": "fixed-original-first.png"
+  },
+  "natural_export": {
+    "input_size": [
+      724,
+      2171
+    ],
+    "input_alpha_bounds": [
+      43,
+      0,
+      702,
+      2153
+    ],
+    "crop": {
+      "left": 43,
+      "top": 0,
+      "width": 659,
+      "height": 2153
+    },
+    "resized_size": [
+      116,
+      378
+    ],
+    "requested_uniform_scale": 0.1755689735253135,
+    "actual_rounded_scale": [
+      0.17602427921092564,
+      0.1755689735253135
+    ],
+    "no_axis_stretch": true
+  },
+  "output": {
+    "file": "屠龙刀.png",
+    "size": [
+      116,
+      378
+    ],
+    "length_px": 378,
+    "body_width_px": 75,
+    "body_width_range": {
+      "min": 74,
+      "median": 75,
+      "max": 75
+    },
+    "body_width_error_px": -1.8193548387096712,
+    "body_measurement_rows": [
+      145,
+      220
+    ],
+    "alpha_threshold": 128,
+    "grip_center_px": [
+      56.606896551724134,
+      342
+    ],
+    "grip_normalized": [
+      0.48799048751486324,
+      0.9047619047619048
+    ],
+    "grip_width_px": 11,
+    "grip_width_range": {
+      "min": 11,
+      "median": 11,
+      "max": 11
+    },
+    "usable_grip_length_px": 30.929577464788736,
+    "contact_y": [
+      326.53521126760563,
+      357.46478873239437
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "sha256": "c2c9f5991e24a24d03e440d197f1735b07928dd447d94dbec898806168b66a21"
+  },
+  "preservation": {
+    "reference": "before-1.1.png",
+    "reference_sha256": "f0f89382bb852b34cc18a9301e06295a47399aef8b29cac707122c2001e9d4b5",
+    "lower_hilt_pixels_identical": true,
+    "source_rectangle": [
+      0,
+      318,
+      108,
+      378
+    ],
+    "integer_translation": [
+      0,
+      0
+    ],
+    "no_handle_resampling": true,
+    "old_body_width_px": 70,
+    "body_increase_px": 5,
+    "seam_spans": {
+      "generated_last_row": [
+        48,
+        81
+      ],
+      "original_first_row": [
+        47,
+        81
+      ]
+    }
+  },
+  "coordinateSystem": "Top-left origin, +x right, +y down; crop offsets subtracted from the actual grip."
+}

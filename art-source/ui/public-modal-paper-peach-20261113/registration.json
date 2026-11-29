@@ -1,0 +1,22 @@
+{
+  "revision": "public-modal-paper-peach-20261113",
+  "color": "#f7dfce",
+  "rgb": [
+    247,
+    223,
+    206
+  ],
+  "previousTemplate": {
+    "revision": "scene-modal-template-topheroes-20261113",
+    "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "tool": "tools/scene-modal-template.py"
+  },
+  "runtime": {
+    "assets/scripts/ModalTemplate.ts": "06e4dfc58195b9d4018445237088778e0e9ab61e100c4ae37acf79fd3c22bf02",
+    "assets/scripts/MapSelection.ts": "3fa9968ab3119b883b8e5b3d555e42b4c50363fa0fcf67f383de384bb60137c3"
+  },
+  "policy": "Only the public modal paper fill changes. Keep frame and detached close artwork, feature geometry, data, callbacks, and navigation pages. Include the HTML map chooser that uses the same public template.",
+  "generationCalls": 0,
+  "runtimeAdded": [],
+  "runtimeDeleted": []
+}

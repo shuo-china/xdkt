@@ -1,0 +1,57 @@
+{
+  "version": "blue-jade-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-blue-jade-necklace-8x-20261103",
+    "name": "蓝色翡翠项链",
+    "kind": "necklace",
+    "equipId": "blue-jade-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-blue-jade-necklace-8x-20261103",
+    "width": 256,
+    "height": 216,
+    "displayRotation": 0,
+    "rank": 5,
+    "tier": "成长",
+    "attack": [
+      2,
+      2
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/02_装备/名称参考图/蓝翡翠项链_items_246.png",
+  "sourceSubject": [
+    32,
+    27
+  ],
+  "scale": 8,
+  "outputSize": [
+    256,
+    216
+  ],
+  "rankPolicy": "Append order within the existing necklace category; not a level or rarity.",
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt",
+    "attack": [
+      2,
+      2
+    ],
+    "marker": "蓝翡翠项链 |\n23 |\n2-2 |",
+    "description": "Archived classic accessory table; Blue Jade Necklace level-23 row."
+  },
+  "archivedOnly": {
+    "level": 23,
+    "durability": 8,
+    "weight": 1,
+    "note": "Archive reference only; runtime applies attack only, with no new stat mechanics."
+  },
+  "tier": "成长",
+  "tierPolicy": "Project presentation grade requested by user; follows existing ring/bracelet progression. Not a claim of original-game rarity. Attack and all other item fields unchanged.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-blue-jade-necklace-8x-20261103.png",
+      "master": "art-source/accessories/blue-jade-necklace-installed-20261103/蓝色翡翠项链.png",
+      "sha256": "e622032f3d24beeb8acf3cfe654a6c709fb575dcaca96a3f02d516a6213973cd"
+    }
+  ],
+  "tierSource": "art-source/accessories/necklace-tiers-20261103/source.json"
+}

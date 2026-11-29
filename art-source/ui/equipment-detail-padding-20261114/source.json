@@ -1,0 +1,29 @@
+{
+  "revision": "equipment-detail-padding-20261114",
+  "previous": {
+    "revision": "equipment-detail-compact-autoheight-20261113",
+    "appearanceRevision": "equipment-detail-compact-autoheight-20261113",
+    "source": "art-source/ui/equipment-detail-compact-autoheight-20261113/source.json",
+    "tool": "tools/equipment-detail-compact.py",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-frame-size-124-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-detail-pixel-faithful-20261113/source.json",
+    "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json"
+  },
+  "runtime": {
+    "assets/scripts/EquipmentDetailFaithful.ts": "ab6f84e41e96c03dac62c4463a0ac9a0e16b544b41a3ebdf57ea2f435f015239",
+    "assets/scripts/EquipmentDetailLayout.ts": "5a1dd54c40f166f6d657cca576c046933e5f51ed991fae2bbbe5fb409d0941f9"
+  },
+  "padding": {
+    "top": 20,
+    "right": 20,
+    "bottom": 20,
+    "left": 20
+  },
+  "contentWidth": 541,
+  "outerDesignWidth": 581,
+  "maxCanvasWidth": 0.72,
+  "generationCalls": 0,
+  "ownAdded": [],
+  "ownDeleted": []
+}

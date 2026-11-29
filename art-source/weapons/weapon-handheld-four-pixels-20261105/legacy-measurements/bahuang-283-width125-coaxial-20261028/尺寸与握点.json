@@ -1,0 +1,442 @@
+{
+  "weapon": "八荒",
+  "body_width_multiplier": 1.25,
+  "generator": "built-in image_gen",
+  "status": "本次内置生图单次继续尝试成功。共轴偏移在283px输出下约0.70px，保留上段弯尖。主体宽度与握段未完全达到原目标，保存为候选。",
+  "target_file": "目标尺寸.json",
+  "preprocessing_file": "预处理.json",
+  "coordinates": "左上原点，x向右，y向下；裁后握点=裁前握点-裁切偏移；归一化为x/宽,y/高。候选原图未裁切，偏移均为0。",
+  "generated_images": [
+    {
+      "file": "八荒-生成原图-1.png",
+      "source_generated_file": "C:/Users/Administrator/.codex/generated_images/01a18141-c2d9-72d3-8964-418437c965f3/exec-5fe48b6e-b7e5-4909-9e74-5f020e07f6f3.png",
+      "size": [
+        1067,
+        1474
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_before_crop": [
+        567.5,
+        1251.0
+      ],
+      "grip_center_px": [
+        567.5,
+        1251.0
+      ],
+      "grip_normalized": [
+        0.5318650421743205,
+        0.8487109905020352
+      ],
+      "contact_y_estimate": [
+        1182,
+        1320
+      ],
+      "contact_length_px_estimate": 138,
+      "grip_measurement": {
+        "rows_y": [
+          1200,
+          1300
+        ],
+        "alpha_threshold": 128,
+        "width_median": 57.0,
+        "width_min_max": [
+          55,
+          58
+        ],
+        "center_x_median": 567.5
+      },
+      "body_measurement": {
+        "rows_y": [
+          500,
+          900
+        ],
+        "alpha_threshold": 128,
+        "width_median": 85.5,
+        "width_min_max": [
+          82,
+          92
+        ],
+        "center_x_median": 588.5
+      },
+      "body_to_grip_offset_x_px": 21.0,
+      "manual_contact_boundary_uncertainty_px": 3,
+      "status": "生成候选，未定尺、未通过共轴验收"
+    },
+    {
+      "file": "八荒-生成原图-2.png",
+      "source_generated_file": "C:/Users/Administrator/.codex/generated_images/01a18141-c2d9-72d3-8964-418437c965f3/exec-d97af5e7-a05d-4d62-95b9-fe5aaf4afec8.png",
+      "size": [
+        1067,
+        1474
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_before_crop": [
+        567.0,
+        1253.5
+      ],
+      "grip_center_px": [
+        567.0,
+        1253.5
+      ],
+      "grip_normalized": [
+        0.5313964386129335,
+        0.8504070556309362
+      ],
+      "contact_y_estimate": [
+        1184,
+        1323
+      ],
+      "contact_length_px_estimate": 139,
+      "grip_measurement": {
+        "rows_y": [
+          1200,
+          1300
+        ],
+        "alpha_threshold": 128,
+        "width_median": 70.0,
+        "width_min_max": [
+          70,
+          70
+        ],
+        "center_x_median": 567.0
+      },
+      "body_measurement": {
+        "rows_y": [
+          500,
+          900
+        ],
+        "alpha_threshold": 128,
+        "width_median": 128.0,
+        "width_min_max": [
+          122,
+          133
+        ],
+        "center_x_median": 592.0
+      },
+      "body_to_grip_offset_x_px": 25.0,
+      "manual_contact_boundary_uncertainty_px": 3,
+      "status": "生成候选，未定尺、未通过共轴验收"
+    },
+    {
+      "file": "八荒-生成原图-3-共轴.png",
+      "size": [
+        1068,
+        1473
+      ],
+      "grip_center_px": [
+        555.5,
+        1246.5
+      ],
+      "grip_normalized": [
+        0.5201310861423221,
+        0.8462321792260692
+      ],
+      "source_generated_file": "C:/Users/Administrator/.codex/generated_images/01a18141-c2d9-72d3-8964-418437c965f3/exec-b12f8fd8-295b-4e88-ac5d-c2d0ce358e7c.png",
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_before_crop": [
+        555.5,
+        1246.5
+      ],
+      "contact_y_estimate": [
+        1175.0,
+        1318.0
+      ],
+      "contact_length_px_estimate": 143.0,
+      "manual_contact_boundary_uncertainty_px": 3,
+      "body_measurement": {
+        "rows_y": [
+          450,
+          1000
+        ],
+        "alpha_threshold": 128,
+        "width_median": 122.0,
+        "width_min_max": [
+          122,
+          122
+        ],
+        "center_x_median": 559.0,
+        "center_x_min_max": [
+          559.0,
+          559.0
+        ]
+      },
+      "grip_measurement": {
+        "rows_y": [
+          1190,
+          1300
+        ],
+        "alpha_threshold": 128,
+        "width_median": 69.0,
+        "width_min_max": [
+          68,
+          69
+        ],
+        "center_x_median": 555.5,
+        "center_x_min_max": [
+          555.5,
+          556.0
+        ]
+      },
+      "root_measurement": {
+        "rows_y": [
+          1000,
+          1040
+        ],
+        "alpha_threshold": 128,
+        "width_median": 122.0,
+        "width_min_max": [
+          122,
+          125
+        ],
+        "center_x_median": 559.0,
+        "center_x_min_max": [
+          557.5,
+          559.0
+        ]
+      },
+      "body_to_grip_offset_x_px": 3.5,
+      "status": "本次用户要求内置生图再试一次，唯一一次调用成功；新生成共轴候选，尚未达到全部尺寸目标"
+    }
+  ],
+  "final_output": null,
+  "game_integration": {
+    "status": "installed",
+    "weaponId": "bahuang-283-width125-coaxial-20261028",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\bahuang-283-width125-coaxial-20261028\\八荒.png",
+    "sourceSize": [
+      63,
+      283
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "rotationCCW": -78,
+    "sharedCanvas": [
+      896,
+      480
+    ],
+    "sharedGrip": [
+      176,
+      288
+    ],
+    "sourceGrip": [
+      41.43690851735016,
+      243.60118632240057
+    ],
+    "preservedDefaultId": "judgement-rod-192-width13-nocord-20261028",
+    "gameURL": "http://127.0.0.1:9317/?weapon=bahuang-283-width125-coaxial-20261028",
+    "report": "E:\\game\\Demo\\art-source\\weapons\\bahuang-283-width125-coaxial-20261028\\integration.json"
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "修订提示词-宽度与净边.txt",
+    "修订提示词-刀身刀柄共轴.txt"
+  ],
+  "blocked_revision": {
+    "prompt_file": "修订提示词-刀身刀柄共轴.txt",
+    "error": "moderation_blocked",
+    "category": "violence",
+    "stage": "input",
+    "request_id": "14359d1d-15b8-4f9d-8b3c-69cce156fabe",
+    "output_file": null
+  },
+  "issues": [
+    "本次共轴稿下半段刀身保持直线，输出尺度的中线偏移约0.70px。",
+    "刀身主体与握段尺寸仍有偏差，未通过全部数值目标验收。",
+    "前两稿及历史拦截记录保留，不将旧图冒充新生成结果。"
+  ],
+  "continued_generation_attempt": {
+    "prompt_file": "修订提示词-刀身刀柄共轴.txt",
+    "error": "moderation_blocked",
+    "category": "violence",
+    "stage": "input",
+    "request_id": "71d748ba-c7d2-4153-90f0-7182b9e3dd28",
+    "output_file": null,
+    "note": "用户要求继续生成后，使用相同提示词与同一候选原图再次尝试，仍在输入阶段被拦截。"
+  },
+  "highres_crop": {
+    "file": "八荒-共轴稿-高清裁切.png",
+    "size": [
+      317,
+      1433
+    ],
+    "grip_center_px": [
+      208.5,
+      1233.5
+    ],
+    "grip_normalized": [
+      0.6577287066246057,
+      0.860781577110956
+    ],
+    "source": "八荒-生成原图-3-共轴.png",
+    "grip_before_crop": [
+      555.5,
+      1246.5
+    ],
+    "crop_offset": [
+      347,
+      13
+    ],
+    "crop_box": [
+      347,
+      13,
+      664,
+      1446
+    ],
+    "alpha_cleanup_threshold": 8
+  },
+  "output": {
+    "file": "八荒-283px-共轴候选.png",
+    "size": [
+      63,
+      283
+    ],
+    "grip_center_px": [
+      41.43690851735016,
+      243.60118632240057
+    ],
+    "grip_normalized": [
+      0.6577287066246057,
+      0.860781577110956
+    ],
+    "source": "八荒-共轴稿-高清裁切.png",
+    "grip_before_crop": [
+      41.43690851735016,
+      243.60118632240057
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "crop_box": [
+      0,
+      0,
+      63,
+      283
+    ],
+    "contact_y": [
+      229.48080949057922,
+      257.72156315422194
+    ],
+    "contact_length_px": 28.24075366364272,
+    "grip_measurement": {
+      "rows_y": [
+        232,
+        252
+      ],
+      "alpha_threshold": 128,
+      "width_median": 13.0,
+      "width_min_max": [
+        13,
+        13
+      ],
+      "center_x_median": 41.5,
+      "center_x_min_max": [
+        41.5,
+        41.5
+      ]
+    },
+    "body_measurement": {
+      "rows_y": [
+        90,
+        190
+      ],
+      "alpha_threshold": 128,
+      "width_median": 24.0,
+      "width_min_max": [
+        24,
+        24
+      ],
+      "center_x_median": 42.0,
+      "center_x_min_max": [
+        42.0,
+        42.0
+      ]
+    },
+    "body_to_grip_offset_from_raw_px": 0.695583596214511,
+    "length_px": 283,
+    "alpha_bbox": [
+      0,
+      0,
+      63,
+      283
+    ],
+    "status": "共轴候选；原画只等比缩小并裁透明边，尺寸偏差如实保留"
+  },
+  "preview": {
+    "file": "八荒-共轴候选-3倍预览.png",
+    "size": [
+      189,
+      849
+    ],
+    "grip_center_px": [
+      124.31072555205049,
+      730.8035589672018
+    ],
+    "grip_normalized": [
+      0.6577287066246057,
+      0.8607815771109562
+    ],
+    "source": "八荒-283px-共轴候选.png",
+    "display_scale": 3,
+    "crop_offset": [
+      0,
+      0
+    ]
+  },
+  "export": {
+    "method": "近透明噪点阈值清理、透明边裁切、整图等比缩小；宽度整数取整；未移动局部、未拉直或拉伸刀身、未单独缩放握段、未重绘像素。",
+    "source_alpha_threshold": 8,
+    "output_alpha_threshold": 16,
+    "ideal_uniform_scale": 0.19748778785764132,
+    "actual_scale_x": 0.19873817034700317,
+    "actual_scale_y": 0.19748778785764132,
+    "integer_width_rounding_relative_error": 0.00633144207510794
+  },
+  "latest_candidate": "八荒-283px-共轴候选.png",
+  "latest_attempt": {
+    "tool": "built-in image_gen",
+    "requested_count": 1,
+    "actual_count": 1,
+    "prompt_file": "修订提示词-刀身刀柄共轴.txt",
+    "unique_reference_image": "八荒-生成原图-2.png",
+    "result": "success",
+    "generated_file": "八荒-生成原图-3-共轴.png",
+    "has_additional_generation": false
+  },
+  "verification": {
+    "upper_tip_left_sweep_preserved": true,
+    "lower_blade_straight": true,
+    "axis_deviation_at_283_px": 0.695583596214511,
+    "axis_review_tolerance_px": 1.0,
+    "axis_review_pass": true,
+    "previous_body_to_grip_offset_raw_px": 25.0,
+    "current_body_to_grip_offset_raw_px": 3.5,
+    "target_length_px": 283,
+    "actual_output_length_px": 283,
+    "target_body_width_px": 27,
+    "actual_body_width_px": 24.0,
+    "target_grip_width_px": 11,
+    "actual_grip_width_px": 13.0,
+    "target_grip_length_px": 31.25885558583107,
+    "actual_grip_length_px": 28.24075366364272,
+    "all_size_targets_pass": false,
+    "game_integration": "已按用户要求接入Demo；保留候选实际尺寸，公共尺度1:1，切换验证通过。"
+  },
+  "review_board": {
+    "file": "八荒与木剑-同尺度共轴检查.jpg",
+    "display_scale": 3,
+    "wood_length": 192,
+    "weapon_length": 283
+  }
+}

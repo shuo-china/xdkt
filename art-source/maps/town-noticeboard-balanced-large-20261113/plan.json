@@ -1,0 +1,28 @@
+{
+  "latestRequest": "Moderate illegible writing density, between original sparse and latest dense; larger whole board",
+  "art": "Builtin imagegen edit of ink only; retain current camera/wood/roof/feet geometry",
+  "targetInkRows": 12,
+  "uniformLinearEnlargement": 1.25,
+  "oldVisibleHeight": 180,
+  "newVisibleHeight": 225,
+  "keepVisibleCenter": [
+    2842.5,
+    3732.305194805195
+  ],
+  "gridPolicy": "Whole art centred; expand reservation symmetrically to 4x4, integral footprint origin, no free pixel or half-grid movement",
+  "preserve": "Other93 props/all ground soft roads/double ponds/walls/portal/spawn/services/NPC<=6 frames/pure icon bubbles; no click response",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "actorRadius": 0.54,
+  "viewportWidths": [
+    1280,
+    390,
+    320
+  ]
+}

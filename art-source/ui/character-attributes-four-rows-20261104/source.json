@@ -1,0 +1,31 @@
+{
+  "revision": "character-attributes-four-rows-20261104",
+  "baseRevision": "character-eight-attributes-20261104",
+  "layoutRevision": "character-panel-layout-fixed-20261104",
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterPanelFaithful.ts": "d4978191f3ce137ebff29cd12b870841ee76206d9956063f9f2c98b1fd9f34d2"
+  },
+  "rows": [
+    [
+      "生命值",
+      "生命恢复"
+    ],
+    [
+      "攻击",
+      "防御"
+    ],
+    [
+      "暴击率",
+      "暴击伤害"
+    ],
+    [
+      "攻击速度",
+      "装备爆率加成"
+    ]
+  ],
+  "runtimeChanges": "Only the character layout TS; battle, values and storage unchanged",
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  }
+}

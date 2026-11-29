@@ -1,0 +1,102 @@
+{
+  "revision": "mengzhong-npc-interactions-installed-20261105",
+  "source": "Demo current town NPCs and detached-header world map",
+  "files": {
+    "assets/scripts/TownInteractionUi.ts": "a9f105ef214fa8b5ea227eba821092c4c5a095733a61d2bd51c08e8d12691418",
+    "assets/scripts/TownFunctionPopup.ts": "0d087c86ffab7a96704177cd00cce416c32b83048230782e658340f671473a66",
+    "assets/scripts/MengzhongNpcDialogue.ts": "de5431484ff24e61aabc961162a80aff505c98d8c7fb3979550995f3de069386",
+    "assets/scripts/MengzhongWorldMap.ts": "bfa4ca977a4ebcd91b147d2308cbda38ea14a59bf955f9fbf1e94af7545c2b85",
+    "assets/resources/data/mengzhong-npcs.json": "0b3c6eaced42e9e7f242d79aae67c8a8f64a3aaf8d276a7a80563a7c48ebdf33",
+    "assets/resources/data/mengzhong-world-map.json": "1b6920bc686d53cd21c84e3a1ffcd7426193f3f72ae734e963f8dde56a1790d6",
+    "assets/resources/art/town-interaction-ui/panel.png": "abb63fe7c66e1aac28928834aa2db89d4538b04e3f583ed53ed03de6edcae517",
+    "assets/resources/art/town-interaction-ui/close.png": "def1dc4248fe524de2236fa78e0d1f14774e127aed1ca00d655b5955bc597aba",
+    "assets/resources/art/town-interaction-ui/bubble.png": "097fb76fb2546a6d766474636844422ceb4b0cb71e23ff8d230acb17dfe7f011",
+    "assets/resources/art/town-interaction-ui/portal-frame.png": "006ba41aa50191a4c36e440138ad4da23aa520e648c64b090663aa5927cfaa24",
+    "assets/resources/art/mengzhong-square-icons/strengthen.png": "51d04173c3e8da1b4b664b3eb3aadd058d2b2abca1c535bcf31f6ec638992589",
+    "assets/resources/art/mengzhong-square-icons/bloodstone.png": "a5c5d93a35a4b9f4472526963612ba2fa53b9c60177080f0ec7c756a700f84fd",
+    "assets/resources/art/mengzhong-square-icons/membership.png": "e78f299b375b6135104e3014a178ea7811832570d9e7103efe958defbee2e153",
+    "assets/resources/art/mengzhong-square-icons/berserk.png": "5855934c373e4699d2a110c8b0c1456cc5162ac5dfe5882198f3be86a365cef4",
+    "assets/resources/art/mengzhong-square-icons/portal.png": "10526201af1d092c1764c6df4ee2dac8a4ee0bdea3441f48f525df7fee508c75",
+    "assets/resources/art/mengzhong-world-map/world-map.png": "6cc53e71d806848712cb331311d316bd455b913fec392984e169363e3dd24076",
+    "assets/resources/art/world-map-highlight/ui-atlas.png": "f0a7ae993da35373e596442f24e3995a350c06767c15fb8642eee1c8b5f44bf4",
+    "assets/resources/art/world-map-selected-clean-20261105/plate.png": "eda53d4be5d15635684ae2f6753613f2ce58ff0dc028d5b7dec3267355eb969c"
+  },
+  "imageGeneration": 0,
+  "rules": "Existing Project panels for strengthen/bloodstone/membership; Demo berserk shell and unconfigured world-map travel.",
+  "runtimeSourceHashes": {
+    "assets/scripts/TownInteractionUi.ts": "0be7c9e6ca5f19af0a316519187adf0c5fa9b10b57ae25775770a83b3f06d673",
+    "assets/scripts/TownFunctionPopup.ts": "56002a0d719f5e709455b2b5811e4a91221e0701e129a782ce70279e183806c0",
+    "assets/scripts/MengzhongNpcDialogue.ts": "74bcd6dbf8096d713292bac2bdb23d969b7be989c22eb29e1b650708a943fefd",
+    "assets/scripts/MengzhongWorldMap.ts": "15509ae8cad4c429f164d7faf87a66e05bb683403563ef37e9d2e124dc10c4c7",
+    "assets/scripts/DemoGame.ts": "e4396740289ba3cb33333081a3ae76175bb4aba097552f909df3d74dece63448",
+    "assets/scripts/PopupManager.ts": "3740f2290456de82a940da1f8f99609c5b0b681d0577bf145a3840d769cd7e22",
+    "assets/scripts/Battle.ts": "d132caa874001baebd22ae3edacc9f13601f2986540f17d72f5c468f25dce28e",
+    "assets/scripts/EconomyStore.ts": "53bdd5ccb31973dce3ed5e16f36128cb32fc9653a993e4154dd405764ff6891c",
+    "assets/scripts/EquipmentEnhancementAssets.ts": "7fc3ffdcb28a246a8414fe13c88b44b57cab892a93e3479110bd92c29c3f288e",
+    "assets/scripts/EquipmentEnhancementPanel.ts": "c3a5659590dee5e37d42488199b35059997f40990f26a38ccab0267bfed676d9",
+    "assets/scripts/SkillListPanel.ts": "50b5cf642e05389e50322cccf3376c4a7b662f1fdf6e4edc8d3953760dac3688",
+    "assets/scripts/SkillListPreview.ts": "ee45252a441294d83b7f790a1e3a0df6b9a32591fb75dabd805005a6891ccd42"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/town-interaction-ui/panel.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/town-interaction-ui/panel.png",
+      "sha256": "abb63fe7c66e1aac28928834aa2db89d4538b04e3f583ed53ed03de6edcae517"
+    },
+    {
+      "runtime": "assets/resources/art/town-interaction-ui/close.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/town-interaction-ui/close.png",
+      "sha256": "def1dc4248fe524de2236fa78e0d1f14774e127aed1ca00d655b5955bc597aba"
+    },
+    {
+      "runtime": "assets/resources/art/town-interaction-ui/bubble.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/town-interaction-ui/bubble.png",
+      "sha256": "097fb76fb2546a6d766474636844422ceb4b0cb71e23ff8d230acb17dfe7f011"
+    },
+    {
+      "runtime": "assets/resources/art/town-interaction-ui/portal-frame.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/town-interaction-ui/portal-frame.png",
+      "sha256": "006ba41aa50191a4c36e440138ad4da23aa520e648c64b090663aa5927cfaa24"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-square-icons/strengthen.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-square-icons/strengthen.png",
+      "sha256": "51d04173c3e8da1b4b664b3eb3aadd058d2b2abca1c535bcf31f6ec638992589"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-square-icons/bloodstone.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-square-icons/bloodstone.png",
+      "sha256": "a5c5d93a35a4b9f4472526963612ba2fa53b9c60177080f0ec7c756a700f84fd"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-square-icons/membership.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-square-icons/membership.png",
+      "sha256": "e78f299b375b6135104e3014a178ea7811832570d9e7103efe958defbee2e153"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-square-icons/berserk.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-square-icons/berserk.png",
+      "sha256": "5855934c373e4699d2a110c8b0c1456cc5162ac5dfe5882198f3be86a365cef4"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-square-icons/portal.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-square-icons/portal.png",
+      "sha256": "10526201af1d092c1764c6df4ee2dac8a4ee0bdea3441f48f525df7fee508c75"
+    },
+    {
+      "runtime": "assets/resources/art/mengzhong-world-map/world-map.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/mengzhong-world-map/world-map.png",
+      "sha256": "6cc53e71d806848712cb331311d316bd455b913fec392984e169363e3dd24076"
+    },
+    {
+      "runtime": "assets/resources/art/world-map-highlight/ui-atlas.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/world-map-highlight/ui-atlas.png",
+      "sha256": "f0a7ae993da35373e596442f24e3995a350c06767c15fb8642eee1c8b5f44bf4"
+    },
+    {
+      "runtime": "assets/resources/art/world-map-selected-clean-20261105/plate.png",
+      "master": "art-source/ui/mengzhong-npc-interactions-installed-20261105/demo-source/assets/resources/art/world-map-selected-clean-20261105/plate.png",
+      "sha256": "eda53d4be5d15635684ae2f6753613f2ce58ff0dc028d5b7dec3267355eb969c"
+    }
+  ]
+}

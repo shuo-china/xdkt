@@ -1,0 +1,43 @@
+{
+  "art_source": "existing",
+  "reference": "E:/game/传奇图鉴/07_怪物/原始图像/mon21/frames/001100.png",
+  "referenceSha256": "12d09cbde487f810d55970e46b6b6c3cb520b5a1fc7afbb4b452da94570d0f30",
+  "catalogId": "appr-203",
+  "direction": "D2 right",
+  "bodyTopY": 0,
+  "soleBottomExclusiveY": 83,
+  "sourceFrameRegistration": "D:/art-output/niumo-guard-runtime-20261111/stage/registration.json",
+  "sourceRegistrationSha256": "2420e8680fb844dc9fdab501adbe41c74883a682864f6cc281c3f9d99beee9ce",
+  "sourceFrameCount": 44,
+  "sourceBodyHeight": 440,
+  "scale": 0.3784090909090909,
+  "targetTextureHeight": 166,
+  "measuredTextureHeight": 166,
+  "geometryPerTexturePixel": 2,
+  "scaledFootAnchor": [
+    215.6931818181818,
+    258.4534090909091
+  ],
+  "atlasSize": [
+    992,
+    1356
+  ],
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "metrics": {
+    "height": 332,
+    "width": 318,
+    "shadowX": 0,
+    "shadowWidth": 151,
+    "previewBounds": [
+      -233.38636363636363,
+      -3.093181818181847,
+      264.6136363636364,
+      450.90681818181815
+    ]
+  }
+}

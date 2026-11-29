@@ -1,0 +1,29 @@
+Project 骑士手镯轻修饰 · knight-bracelet-subtle-decoration-20261112
+
+用户针对游戏现用的银色兽头、细金色开口环提出“手镯部分有点单一，简单修饰下”。
+以内置image_gen编辑当前运行PNG1次，在金色环身加入窄边和三处疏朗的浅金色纹饰，保持兽头身份、开口环造型与原视角。
+不是此前另生成的粗镯身兽头稿，也不是旧星星款。本次零单独计费API。
+
+生成原图：art-source/ui/knight-bracelet-subtle-decoration-20261112/generated-original.png
+原图SHA256：46f2b84d2a2055d243aa55e945e9fb486866bbd9d7eaaf3979168214b4dbc520
+完整提示词、编辑底图和替换前PNG/meta/全部登记留在本目录，before不可覆盖。
+按既有图标规范仅做alpha<=3杂点清理、紧裁、预乘透明等比缩放至可见最长420、居中512RGBA；未用程序绘改美术。
+运行SHA256：5a0054737513c97cc8f4e4bab12d71d3469f0a6b16f7fa9a60bf51c3eb09f028
+alphaBounds=[48,46,464,466]。
+
+仅替换assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png。
+其余4995项assets文件、骑士手镯名称/稳定ID/手镯类别/进阶品级/攻击2–2/rank/显示尺寸/dropIconScale/meta UUID及其他62项收据保持。
+inventory-icons-active追加knightBraceletOverrideSource；主inventory收据保留previousApprovedReceipt；资源清单只更新此项。
+发现此项资源清单仍指向已归档的旧星星版，先核实其SHA存在于历史收据且原来源字节匹配，再同步当前新图；首次保护检查失败未改运行文件，证据在qa-history。
+
+验证通过：typecheck；Creator36与finish-build；63张装备源/运行/编译PNG字节一致；不可变生成原稿导出可复现。
+Chrome隔离上下文1280×900、390×844、320×568三组正常背包与详情、装备列表与详情、左手镯穿戴、掉落、关闭和刷新通过。
+实际PNG SHA与本轮贴图一致，error/warn均0；正常背包预览前后存储一致。
+未刷新或修改用户正式浏览器/存档，未测实体手机或完整经济；本次没有运行TS和玩法变化，未重复未改TS单元测试。
+未重复已记录的全资源monster-pixels旧来源登记失败项，本报告不声称全资源校验通过。
+
+复核：python -X utf8 tools/knight-bracelet-subtle-decoration.py verify 或 compiled。
+全部装备：python -X utf8 tools/inventory-redesign.py compiled。
+浏览器：node reports/knight-bracelet-subtle-decoration-20261112/browser-check.cjs。
+实拍：reports/knight-bracelet-subtle-decoration-20261112/chrome-390-detail.png等。
+游戏入口：http://127.0.0.1:9400/；刷新后金色环身显示本轮新增修饰。

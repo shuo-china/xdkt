@@ -1,0 +1,20 @@
+Project 红蛇拼接修复 · red-snake-join-fix-20261104
+
+用户指出蛇旁边有碎片。已复现：新贴图透明轮廓与旧加权网格不一致，待机/移动/攻击/受击/死亡均可能露出细条，头颈隐藏根部覆盖也不完整。此前仅检查整体尺寸和有无绘制，没有检查独立碎片，这是遗漏。
+本版保留新颜色、菱纹和脸部RGB，重新注册到旧atlas的真实alpha轮廓；越出旧网格的涂色不参与绘制，隐藏根部用最近有效新绘制RGB延伸覆盖，保持旧结构自带的连续鳞脊和尾端轮廓。
+透明轮廓与网格重新对应后，头/身体覆盖连续。没有靠截图遮盖、运行特效或视口裁切隐藏碎片。
+本次0生图、0单独计费AI API。没有改动画、权重、网格拓扑或战斗；仅骨骼root的Y平移+2原生像素，修正恢复完整底边后脚点，动画字节全部保留。
+可见主体180×191，原191中有2像素底边此前被错误alpha裁掉，当前脚点落在0；公共显示密度保持。
+
+运行变更：当前atlas PNG、同一路径skel的root Y、monster-pixels尺寸/预览范围；atlas布局/UV、19骨骼局部关系和全部动画保留。无运行TS修改。本任务范围详见scope.json；其他同期修订不回退。
+当前权威red-snake-active.json更新到本版，sources保持旧来源并将本版放末尾覆盖当前资产。旧生成/接入器已加最新拼接版保护。
+
+五动作×61进度×两个方向：Chrome/Edge各610姿态，共1220姿态，alpha>32四邻域连通检查，修前最多123个脱离像素，修后所有姿态均0脱离像素且仅1个身体连通块。
+Cocos原生275姿态可见头/身体网格对参考实现误差最大0.0000762939px。Creator退出36/finish-build/typecheck/完整npm/1079资源验证通过；3资源源/运行/编译一致。
+Chrome/Edge各1280×900、390×844、320×568共六组五动作/方向/刷新/受击恢复/掉落及12次同ID击杀重生通过，页面错误0。未测物理手机。
+主9400另检查新资源哈希、1秒移动/0.55秒受击、180×191、五动作入口和截图通过。
+
+入口：http://127.0.0.1:9400/red-snake-appearance-compare.html?rev=red-snake-join-fix-20261104
+游戏：http://127.0.0.1:9400/?monster=redSnake&map=noviceCamp&rev=red-snake-join-fix-20261104
+工具：tools/red-snake-join-fix.cjs生成重新注册的候选，tools/red-snake-join-install.py安装归档好的原生文件；python -X utf8 tools/red-snake-verify.py转发当前拼接核验。
+报告：reports/red-snake-join-fix-20261104/{summary.json,fragment-validation.json,browser-validation.json,native-validation.json,compiled-validation.json,scope.json,main-smoke.json,final-idle.png}。

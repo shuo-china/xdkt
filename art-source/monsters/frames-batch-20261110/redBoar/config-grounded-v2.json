@@ -1,0 +1,466 @@
+{
+  "id": "redBoar",
+  "name": "RedBoarFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 228,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-110",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Russet upright tusked boar, studded iron club, alternating hoof steps, overhead smash, backward supine death. Slight body/weapon contour drift remains."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            58
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            55
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            50,
+            62
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            55
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            49
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            57,
+            44
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            50,
+            54
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            53
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            48,
+            57
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            46,
+            78
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            61,
+            44
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            75,
+            23
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            52,
+            38
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            92
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            47,
+            74
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            50,
+            56
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            45,
+            58
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            54,
+            63
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            50,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            48,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            77
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            72
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            47,
+            85
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            81
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            47,
+            106
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            30,
+            114
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\redBoar\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            31,
+            117
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "left",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "Attack feet below floor while club contact tip lies lower still. Body-only correction -13 excludes club. Move -6 retains airborne stride frame2. Corpse fixed -3.",
+    "offsets": {
+      "idle": 0,
+      "move": -6,
+      "attack": -13,
+      "hurt": -1,
+      "die": [
+        0,
+        0,
+        0,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

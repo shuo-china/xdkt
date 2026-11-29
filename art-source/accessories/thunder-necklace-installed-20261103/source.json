@@ -1,0 +1,48 @@
+{
+  "name": "雷霆项链",
+  "mode": "built-in image_gen",
+  "source": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\000781.png",
+  "source_canvas": [
+    36,
+    30
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    31,
+    30
+  ],
+  "source_body": [
+    31,
+    30
+  ],
+  "scale": 8,
+  "target_body": [
+    248,
+    240
+  ],
+  "output": "E:\\game\\outputs\\mir-accessory-leiting-necklace-20261103\\雷霆项链.png",
+  "output_alpha_bbox": [
+    0,
+    0,
+    248,
+    240
+  ],
+  "transparent_background": true,
+  "postprocess": "Crop to generated alpha bounds, then premultiplied-alpha Lanczos resize to required 248x240. No exterior padding.",
+  "generated_canvas": [
+    1275,
+    1234
+  ],
+  "generated_alpha_bbox": [
+    0,
+    0,
+    1275,
+    1216
+  ],
+  "references": [
+    "E:/game/outputs/mir-accessory-prompt-20261030/references/王室戒指.png",
+    "E:/game/outputs/mir-accessory-prompt-20261030/references/兽牙项链.png"
+  ],
+  "sha256": "493a74951c2fea49a20b8d12cfcbeac7401b2b02a6df4fc281399521468ea74c"
+}

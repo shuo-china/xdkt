@@ -1,0 +1,105 @@
+{
+  "revision": "equipment-detail-pixel-faithful-20261113",
+  "parent": {
+    "revision": "equipment-detail-third-installed-20261113",
+    "appearanceRevision": "equipment-detail-third-installed-20261113",
+    "source": "art-source/ui/equipment-detail-third-installed-20261113/source.json",
+    "tool": "tools/equipment-detail-third.py",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-frame-size-124-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-detail-actions-20261105/source.json",
+    "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json"
+  },
+  "selectedImage": "selected/displayed-3.png",
+  "selectedImageSha256": "7c2d8a1911c29565886673734b8d3611617bc8fb05c351e2bedaf52fdcfecfb5",
+  "requestedOverrides": [
+    "Remove selected-design title/header and top-right X",
+    "Mount content in the existing public modal",
+    "Keep the public modal return control",
+    "Reproduce the interior in reference-pixel coordinates",
+    "Center the detail shell at 84 percent of canvas width rather than stretching it edge to edge",
+    "Detail hero illustration follows the selected reference rather than the shared inventory-cell size"
+  ],
+  "generation": {
+    "builtInCalls": 0,
+    "apiCalls": 0,
+    "cliCalls": 0,
+    "purpose": "Exact original reference SpriteFrame slices; no regenerated replacements"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/layout-reference.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/reference/accepted-layout.png",
+      "sha256": "54a56016e93981525f9ade19553ff1acf30603aaa73e1114983f8afc13f27394",
+      "size": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/panel.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/panel-raw.png",
+      "sha256": "0f4ce4936f419416a22f51d1cb9086f9c06a6d80dbf9402de0fd69bd12ea0281",
+      "size": [
+        1072,
+        1467
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/information.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/info-button-raw.png",
+      "sha256": "263a0b59194a8136b36fddeccd0ca7e98a04b11fa8dfa20f842de4020241cb00",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-blue.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-blue.png",
+      "sha256": "323e1b6cf54e6f17c376527d9a03b97c5a3d448aa684ae82167986fa074e15a8",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-red.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-red.png",
+      "sha256": "86bae78b1fdc86b7e6c34c3f81157568dfed761679a1f76c68c37d21b4fefc8d",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png",
+      "master": "art-source/ui/equipment-detail-third-installed-20261113/creation/detail-elements-generated.png",
+      "sha256": "398ab4dfb7fa05721f665537d57b0ce8913a3773db562b638e726875e493ecf3",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-pixel-faithful-20261113/detail-bold.otf",
+      "master": "art-source/ui/equipment-detail-pixel-faithful-20261113/references/SourceHanSansSC-Bold_7103086810615057063.otf",
+      "sha256": "3baae4d7da5af78133c2db849814e1c0ca962e490f681714922cc499c6aeb355",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-pixel-faithful-20261113/reference-atlas.png",
+      "master": "art-source/ui/equipment-detail-pixel-faithful-20261113/selected/displayed-3.png",
+      "sha256": "7c2d8a1911c29565886673734b8d3611617bc8fb05c351e2bedaf52fdcfecfb5",
+      "originalBytes": true
+    }
+  ],
+  "runtime": {
+    "assets/scripts/EquipmentDetailFaithful.ts": "45a48c506c45bb004350730dfff48aaafc096f0f001c4dcadc18584631baf80c",
+    "assets/resources/data/equipment-detail-faithful.json": "7cf65e3425f51477d99fa84df7f967d281574f97fe479b7f1c0a88cd37da79a9",
+    "assets/resources/art/equipment-detail-pixel-faithful-20261113.meta": "d441b4d8586baf1dd4829bc108ac0e2437904d63b4ae4a196c9beeb33c6c9ac9",
+    "assets/resources/art/equipment-detail-pixel-faithful-20261113/reference-atlas.png": "7c2d8a1911c29565886673734b8d3611617bc8fb05c351e2bedaf52fdcfecfb5",
+    "assets/resources/art/equipment-detail-pixel-faithful-20261113/reference-atlas.png.meta": "48bbce56a07f6c35702dc29b8fbd34faa9e51856c3d0689c6f565868bd15b65b",
+    "assets/resources/art/equipment-detail-pixel-faithful-20261113/detail-bold.otf": "3baae4d7da5af78133c2db849814e1c0ca962e490f681714922cc499c6aeb355",
+    "assets/resources/art/equipment-detail-pixel-faithful-20261113/detail-bold.otf.meta": "2b0d87360491284b3ea16d49448472fa10174378af57415f0621f8bcd79fadbb"
+  },
+  "rules": "Render authoritative current attributes; split only validated exceptional receipts; requiredLevel is display-only and missing values stay unconfigured. No catalog, combat or economy change.",
+  "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+  "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json"
+}

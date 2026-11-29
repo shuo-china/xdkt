@@ -1,0 +1,117 @@
+{
+  "revision": "remove-plague-novice-maps-20261113",
+  "request": "游戏中 瘟疫之地和新手森林去掉",
+  "removedMapIds": [
+    "noviceCamp",
+    "plagueLand"
+  ],
+  "defaultId": "mengzhong",
+  "previousDefaultId": "noviceCamp",
+  "runtimeChanges": [
+    "assets/resources/data/map-catalog.json"
+  ],
+  "remainingMaps": [
+    {
+      "id": "squareForest",
+      "name": "方形森林",
+      "resource": "data/maps/square-forest",
+      "mode": "safe",
+      "description": "林间小径贯穿开阔草甸，西北与东南各有一处池塘，可自由探索。",
+      "background": [
+        51,
+        65,
+        28
+      ]
+    },
+    {
+      "id": "centipedeCave",
+      "name": "蜈蚣洞",
+      "resource": "data/maps/centipede-cave",
+      "mode": "field",
+      "description": "石笋洞壁与地下积水之间，栖息着巨型蠕虫、邪恶钳虫和蝎蛇。"
+    },
+    {
+      "id": "lostDesert",
+      "name": "迷失沙漠",
+      "resource": "data/maps/lost-desert",
+      "mode": "field",
+      "description": "沙地、水岸、岩群与古老遗迹之间，栖息着红野猪、黑野猪、白野猪、狼、多钩猫和半兽人。"
+    },
+    {
+      "id": "scorchingCanyon",
+      "name": "火龙峡谷",
+      "resource": "data/maps/scorching-canyon",
+      "mode": "field",
+      "description": "熔岩尖岩环绕暗红峡谷，火龙神盘踞其中。"
+    },
+    {
+      "id": "mengzhong",
+      "name": "盟重土城",
+      "resource": "data/maps/mengzhong",
+      "mode": "safe",
+      "description": "盟重安全主城，可自由探索；回城目的地。"
+    },
+    {
+      "id": "demonDragonWasteland",
+      "name": "魔龙荒原",
+      "resource": "data/maps/demon-dragon-wasteland",
+      "mode": "field",
+      "description": "厚岩带围住两片荒地，魔龙刀兵、魔龙力士与虹魔猪卫巡守，魔龙教主盘踞其中。",
+      "background": [
+        34,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "womaTemple",
+      "name": "沃玛寺庙",
+      "resource": "data/maps/woma-temple",
+      "mode": "field",
+      "description": "方形遗迹中的两处石砖庭院与三片水池，空地开阔；沃玛战士、两种蜘蛛与沃玛教主驻守。",
+      "background": [
+        67,
+        64,
+        70
+      ]
+    },
+    {
+      "id": "monsterShowcase",
+      "name": "六怪动作查看",
+      "resource": "data/maps/novice-camp",
+      "mode": "arena",
+      "description": "黄泉、牛魔王、祖玛卫士、魔龙、当前沃玛、鹿各一只；仅此地图人物无敌。"
+    }
+  ],
+  "retainedSourceAssets": true,
+  "legacyUrlFallback": "Existing resolveMap and DemoGame history.replaceState resolve removed IDs to mengzhong without loading removed maps.",
+  "economyAndPlayerSaveUnchanged": true,
+  "sourceSha256": "81266f33cdce0779489c0ad611ec1771279039301d275b133bd0cbed85d78681",
+  "validation": {
+    "typecheck": "passed",
+    "npmTest": "passed",
+    "creatorBuild": "passed (exit 36 plus finish-build)",
+    "browserReport": "reports/remove-plague-novice-maps-20261113/validation.json",
+    "scopeReport": "reports/remove-plague-novice-maps-20261113/runtime-scope.json",
+    "viewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "userBrowserOperated": false,
+    "physicalDeviceTested": false,
+    "existingCreatorNotices": [
+      "web-desktop plugin config has no version",
+      "mainBundleCompressionType fallback merge_dep"
+    ]
+  }
+}

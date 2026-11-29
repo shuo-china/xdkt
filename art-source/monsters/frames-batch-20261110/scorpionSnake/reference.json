@@ -1,0 +1,175 @@
+{
+  "id": "appr-130",
+  "name": "蝎蛇",
+  "library": "mon14",
+  "basis": "经典名称按参考库外观编号与本地图像对照；同一外观可能用于多个怪物。动作按参考模板生成。",
+  "available_frames": 224,
+  "actions": [
+    {
+      "key": "Stand",
+      "label": "站立",
+      "start": 0,
+      "count": 4,
+      "direction_stride": 10,
+      "interval_ms": 200
+    },
+    {
+      "key": "Walk",
+      "label": "行走",
+      "start": 80,
+      "count": 6,
+      "direction_stride": 10,
+      "interval_ms": 160
+    },
+    {
+      "key": "Attack",
+      "label": "攻击",
+      "start": 160,
+      "count": 6,
+      "direction_stride": 10,
+      "interval_ms": 100
+    },
+    {
+      "key": "Struck",
+      "label": "受击",
+      "start": 240,
+      "count": 2,
+      "direction_stride": 2,
+      "interval_ms": 100
+    },
+    {
+      "key": "Die",
+      "label": "死亡",
+      "start": 260,
+      "count": 10,
+      "direction_stride": 10,
+      "interval_ms": 140
+    }
+  ],
+  "folder": "E:\\game\\传奇图鉴\\07_怪物\\怪物形象\\appr-130",
+  "previews": [
+    {
+      "label": "站立",
+      "file": "07_怪物/怪物形象/appr-130/Stand.gif",
+      "first_frame": 40,
+      "frames": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "direction": 4,
+      "frame_count": 4,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 4,
+        "size": [
+          116,
+          119
+        ]
+      },
+      "sha256": "df91f1b3c47db5595b0c02f0d95c93539eaaf8b5814b0fb1bf245931d5a92962"
+    },
+    {
+      "label": "行走",
+      "file": "07_怪物/怪物形象/appr-130/Walk.gif",
+      "first_frame": 120,
+      "frames": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "direction": 4,
+      "frame_count": 6,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 6,
+        "size": [
+          168,
+          120
+        ]
+      },
+      "sha256": "8378d5019477b26bd3219c296815b25d3cd4d2142b168fd9b9057d007a0da05d"
+    },
+    {
+      "label": "攻击",
+      "file": "07_怪物/怪物形象/appr-130/Attack.gif",
+      "first_frame": 200,
+      "frames": [
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "direction": 4,
+      "frame_count": 6,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 6,
+        "size": [
+          153,
+          140
+        ]
+      },
+      "sha256": "09cef1b7853b8dc030733c2832c6086e9667059c11291cce95276c5f5424b800"
+    },
+    {
+      "label": "受击",
+      "file": "07_怪物/怪物形象/appr-130/Struck.gif",
+      "first_frame": 248,
+      "frames": [
+        248,
+        249
+      ],
+      "direction": 4,
+      "frame_count": 2,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 2,
+        "size": [
+          148,
+          105
+        ]
+      },
+      "sha256": "20d3ac1d05dfb2afeab060f5c696fb5e661c5506bd1a2958ef091feed2fd6a75"
+    },
+    {
+      "label": "死亡",
+      "file": "07_怪物/怪物形象/appr-130/Die.gif",
+      "first_frame": 300,
+      "frames": [
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309
+      ],
+      "direction": 4,
+      "frame_count": 10,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 10,
+        "size": [
+          148,
+          148
+        ]
+      },
+      "sha256": "9d9855854e06c1f0592260f07d2902d6e9c3c860e25430313bc78f48cfdb9b2e"
+    }
+  ]
+}

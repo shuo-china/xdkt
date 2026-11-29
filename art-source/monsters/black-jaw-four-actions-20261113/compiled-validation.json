@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "compiled": [
+    {
+      "source": "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png",
+      "compiled": "build\\web-desktop\\assets\\resources\\native\\91\\91d67b6b-0a1e-5d02-8e48-b0455fd9eab6.png",
+      "sha256": "05d0339e51902161e8a0e22847c117a373b8b9b014738154ceaccbb271e38246"
+    },
+    {
+      "source": "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas",
+      "compiled": "build\\web-desktop\\assets\\resources\\native\\ef\\ef0101f7-ba46-5230-95ef-f4cb02f7510e.atlas",
+      "sha256": "017d34ee8e5df47d381e6e84c22acd7b042d9b4d335e512253ea718ac086f913"
+    },
+    {
+      "source": "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json",
+      "compiled": "build\\web-desktop\\assets\\resources\\import\\32\\32d584f6-c460-5e51-924f-09c0e59928fb.json",
+      "sha256": "f57e9034ba03e343b2542d439ff93b80a09535c238343e328a8b1930a325688a"
+    }
+  ],
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "blackJawNotAddedToDefaultRoster": true,
+  "externalRosterChangesSincePreparation": [
+    "assets\\resources\\data\\maps\\centipede-cave.json",
+    "assets\\resources\\data\\maps\\mengzhong.json",
+    "assets\\resources\\data\\maps\\woma-temple.json"
+  ],
+  "runtimeBytes": 1488952
+}

@@ -1,0 +1,39 @@
+{
+  "version": "equipment-drop-pillar-20261102",
+  "runtime": "assets\\resources\\art\\equipment-drop-pillar-topheroes.png",
+  "sha256": "82adcfa457982e6a57ddc547ff4f4b17a16e3d01279a4d2d46a0841f3bce6898",
+  "size": [
+    1536,
+    1024
+  ],
+  "alpha": [
+    0,
+    253
+  ],
+  "policy": "Original generated RGBA copied byte-for-byte. Six frame rectangles; no procedural RGB or alpha reconstruction.",
+  "selectedConcept": "../equipment-drop-designs-20261102/user-selected-pillar.png",
+  "prompt": "actual-prompt.txt",
+  "dynamics": "Approved composition cutout retains the design layout; no UV distortion. Per latest feedback, upper12% smoothly dissolves; broad energy bands flow upward inside the core, ring breathes, glints twinkle. Analytic8/s motes live1.65..2.15s and rise independently, cap18. Gold uses original generated RGB, other qualities tint luminance. Existing .3/.5/.3 timing preserved.",
+  "backpackLayout": "Preserve shared backpack image size/rotation/optical correction; add reference placement offset [10,31], retain .82 effect container scale.",
+  "selectedRuntime": "assets\\resources\\art\\equipment-drop-selected-pillar.png",
+  "selectedSha256": "d321f80cacb8640dc9629184b85bf4c6ed59480d488ab5e17cde90e356a59811",
+  "selectedSize": [
+    1254,
+    1254
+  ],
+  "selectedPrompt": "selected-effect-prompt.txt",
+  "referenceCalibration": {
+    "groundCentre": [
+      613,
+      933
+    ],
+    "weaponSpan": 342,
+    "weaponDisplaySpan": 121.2,
+    "extraIconOffset": [
+      10,
+      31
+    ]
+  },
+  "generationCalls": 2,
+  "referencePolicy": "Generative background/sword extraction; not proven source-pixel-identical. Original output copied byte-for-byte. Fade/motion are explicitly requested adaptations."
+}

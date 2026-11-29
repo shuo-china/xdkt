@@ -1,0 +1,80 @@
+{
+  "trainer": {
+    "canvas": [
+      68,
+      85
+    ],
+    "bodyBox": [
+      0,
+      0,
+      36,
+      71
+    ],
+    "width": 36,
+    "height": 71
+  },
+  "mir-target": {
+    "canvas": [
+      236,
+      169
+    ],
+    "bodyBox": [
+      0,
+      0,
+      207,
+      168
+    ],
+    "width": 207,
+    "height": 168
+  },
+  "trainerBase": 320,
+  "h": 2.3661971830985915,
+  "w": 2.915492957746479,
+  "targetWidth": 933,
+  "targetHeight": 757,
+  "tolerance": 0.05,
+  "method": "Original source alpha > 8 and maximum RGB >=20 exclude near-black baked shadow. Generated artwork alpha > 8; body includes wings, horns, claws and armor, excludes protruding weapon and effects.",
+  "masterSource": "source/master-generated.png",
+  "masterCrop": [
+    143,
+    139,
+    1364,
+    984
+  ],
+  "masterBodyBox": [
+    143,
+    139,
+    1191,
+    984
+  ],
+  "masterUniformScale": 0.8958579881656805,
+  "masterBodySize": [
+    939,
+    757
+  ],
+  "masterCanvas": [
+    1094,
+    757
+  ],
+  "manualBodyBoxNote": "Right bat-wing contour ends at x1191; halberd projection outside this envelope excluded. Native source preserved.",
+  "assembledBodyBox": [
+    493,
+    385,
+    1441,
+    1139
+  ],
+  "assembledBodySize": [
+    948,
+    754
+  ],
+  "assembledBodyWidthError": 0.016077170418006492,
+  "assembledBodyHeightError": -0.003963011889035695,
+  "assembledOverallBox": [
+    493,
+    385,
+    1679,
+    1139
+  ],
+  "bodyMeasurementExcludesOnly": "halberd; no shadows/effects are drawn",
+  "passed": true
+}

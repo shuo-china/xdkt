@@ -1,0 +1,48 @@
+{
+  "version": "centipede-20261103",
+  "catalogId": "appr-73",
+  "name": "蜈蚣",
+  "tool": "built-in image_gen",
+  "successfulGenerations": 5,
+  "prompts": [
+    "prompt-full.txt",
+    "prompt-body.txt",
+    "prompt-legs.txt",
+    "prompt-full-ratio.txt",
+    "prompt-body-ratio.txt"
+  ],
+  "selectedMaster": "full-ratio-generated.png",
+  "selectedBody": "body-ratio-generated.png",
+  "selectedLegs": "legs-generated.png",
+  "supersededCandidates": [
+    "full-generated.png",
+    "body-generated.png"
+  ],
+  "partCount": 9,
+  "walkingLegPairs": 14,
+  "jointMarkers": 100,
+  "renderer": "WebGL continuous shared-edge meshes; two-bone continuous leg skinning; continuous trunk deformation",
+  "M": 1014,
+  "nativeSourceSkeleton": false,
+  "death": "authored",
+  "actions": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "die"
+  ],
+  "fps": 30,
+  "exportedFrames": 172,
+  "targetBody": [
+    252,
+    487
+  ],
+  "assembledBody": [
+    255,
+    487
+  ],
+  "runtimeGameIntegration": false,
+  "scope": "Standalone newly generated monster parts and five animated previews. Project, Demo and original resources unchanged.",
+  "verification": "Chrome and Edge, 210 sampled action/direction/phase poses each; desktop and 390px layout/controls; no clipping or page errors; no physical phone test."
+}

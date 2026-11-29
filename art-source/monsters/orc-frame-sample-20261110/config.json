@@ -1,0 +1,133 @@
+{
+  "id": "orc",
+  "name": "OrcFrames",
+  "revision": "orc-frame-sample-20261110",
+  "cellSize": 320,
+  "groundY": 300,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "appearance": "appr-100",
+    "library": "mon11",
+    "status": "Reference template; verify motion visually, timing is not certified official",
+    "verified": "Visually inspected actual cached 4/6/6/2/10 reference poses. Overhead-downward club attack and backward collapse preserved; generated style is sample awaiting visual review.",
+    "limitation": "AI-authored poses, not pixel-for-pixel reproduction. Generated attack sheet retries with opaque backgrounds rejected; main sheet custom export windows preserve cross-grid club extent. All unmodified sources retained."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "frames/idle_00.png"
+        },
+        {
+          "file": "frames/idle_01.png"
+        },
+        {
+          "file": "frames/idle_02.png"
+        },
+        {
+          "file": "frames/idle_03.png"
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "frames/move_00.png"
+        },
+        {
+          "file": "frames/move_01.png"
+        },
+        {
+          "file": "frames/move_02.png"
+        },
+        {
+          "file": "frames/move_03.png"
+        },
+        {
+          "file": "frames/move_04.png"
+        },
+        {
+          "file": "frames/move_05.png"
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.133333,
+      "frames": [
+        {
+          "file": "frames/attack_00.png"
+        },
+        {
+          "file": "frames/attack_01.png"
+        },
+        {
+          "file": "frames/attack_02.png"
+        },
+        {
+          "file": "frames/attack_03.png"
+        },
+        {
+          "file": "frames/attack_04.png"
+        },
+        {
+          "file": "frames/attack_05.png"
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "frames/hurt_00.png"
+        },
+        {
+          "file": "frames/hurt_01.png"
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "frames/die_00.png"
+        },
+        {
+          "file": "frames/die_01.png"
+        },
+        {
+          "file": "frames/die_02.png"
+        },
+        {
+          "file": "frames/die_03.png"
+        },
+        {
+          "file": "frames/die_04.png"
+        },
+        {
+          "file": "frames/die_05.png"
+        },
+        {
+          "file": "frames/die_06.png"
+        },
+        {
+          "file": "frames/die_07.png"
+        },
+        {
+          "file": "frames/die_08.png"
+        },
+        {
+          "file": "frames/die_09.png"
+        }
+      ]
+    }
+  }
+}

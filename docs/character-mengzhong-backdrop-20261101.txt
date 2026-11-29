@@ -1,0 +1,17 @@
+人物装备展示背景 — character-mengzhong-backdrop-20261101
+
+用户要求人物后面的背景参考传奇经典场景重新设计，并授权自行决定方向。采用盟重土城灵感的荒漠城门、方形石塔、木制城门、暗红旗帜与远山，前景保留明亮石板平台，使用项目既有Top Heroes手绘风格。是场景意象改编，不声称为传奇原地图的同机位复刻。
+参考：本地传奇图鉴/08_地图/地图预览/mir100/3_场景.jpg及原地图索引mir100_3（盟重省/土城）；原空背景与用户实际人物截图用于画风和站位裁切约束。
+
+内置image_gen一次生成1086×1448不透明空背景，未生成或烘焙人物、武器、UI、文字。原始输出字节直接复制，不拉伸、滤镜、重绘或改alpha。源/运行/编译SHA256均6fde18b9e24d7b73ce40f0276ae2ef1629fe3b274e2b37bb857a8683255da37c。
+只替换Project/assets/resources/art/popup-courtyard.png；沿用原UUID、尺寸、meta、加载路径与遮罩。原蓝顶城堡图及meta保存在art-source/ui/character-mengzhong-backdrop-20261101/before/，旧backpack-common-popups生产源不覆盖。没有替换底栏，也没有改地图或战斗背景。
+人物仍实时独立渲染，预览scale=.58、位置(-14,-430)，原服装/武器/骨骼动作与交互保持。装备弹窗的其他区域保持各自最新同期修改，不用本任务快照回退。
+
+新source.json为当前背景权威：art-source/ui/character-mengzhong-backdrop-20261101/source.json。完整实际Prompt、三张输入及其SHA、原始生成路径、生产PNG均在该目录。
+tools/verify-resources.py接入新背景来源；旧tools/popup-art.py重建时优先读取新背景主图，避免恢复蓝顶城堡。
+
+Creator退出36/finish-build、npm test、596资源校验通过；原图与meta保持尺寸/UUID，新PNG与编译图字节一致。Chrome/Edge各1280×900、390×844、320×568装备页载入与人物几何检查通过，0页面异常。
+报告：reports/character-mengzhong-backdrop-20261101/browser-validation.json、asset-validation.json、before-390.png、chrome-*.png与msedge-*.png。
+本轮自身运行资源只有背景PNG变化，0新增运行资源。期间backpack-catalog/EquipmentViews/PopupManager/PopupSkin有同期外部修改，已保留并单列，不认领或还原它们。
+
+游戏：http://127.0.0.1:9400/ ，刷新后打开底部“装备”。

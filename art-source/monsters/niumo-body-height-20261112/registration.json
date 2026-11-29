@@ -1,0 +1,37 @@
+{
+  "monsters": [
+    {
+      "id": "niumoKing",
+      "beforeBytes": 9808212,
+      "pages": [
+        {
+          "name": "NiumoKingFrames-h4-p000.png",
+          "width": 2012,
+          "height": 2044,
+          "bytes": 4183264,
+          "decodedRGBA": 16450112
+        }
+      ],
+      "sourceResolution": 0.5,
+      "displayCoordinates": "corrected body scale 460/760 uniformly for all actions; runtime pixels generated directly from 1:4 master at 230/760",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die"
+      ],
+      "measuredRuntimeHeight": 231
+    }
+  ],
+  "removed": [
+    {
+      "file": "assets\\resources\\spine\\niumo-king-frames\\NiumoKingFrames-h4-p001.png",
+      "bytes": 4661423
+    },
+    {
+      "file": "assets\\resources\\spine\\niumo-king-frames\\NiumoKingFrames-h4-p002.png",
+      "bytes": 2036439
+    }
+  ],
+  "retained": []
+}

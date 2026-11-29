@@ -1,0 +1,122 @@
+{
+  "revision": "woma-idle-fix-20261113",
+  "runtime": "assets/resources/spine/woma-leader-frames/WomaLeaderFramesPixels.json",
+  "before": "639d546ccade8533918d31cca8a27a1c0335b47f96297d897839da7d8a6e337c",
+  "after": "9cb9182c2b3afc10835414460655bef7ff9f9293467c0bbcaa87b23a23caa4d9",
+  "method": "Translate idle region attachments only using the midpoint of two opaque foot components (hands excluded by component area); exclude hanging weapon. No image changes/resampling. Preserve all other attachments and all timelines.",
+  "anchorsTexturePixels": [
+    [
+      436.0,
+      412.5
+    ],
+    [
+      435.5,
+      412.5
+    ],
+    [
+      435.0,
+      412.5
+    ],
+    [
+      436.0,
+      412.5
+    ],
+    [
+      436.0,
+      412.5
+    ],
+    [
+      436.25,
+      412.5
+    ],
+    [
+      435.25,
+      412.5
+    ],
+    [
+      435.25,
+      412.5
+    ],
+    [
+      436.0,
+      413.0
+    ],
+    [
+      435.25,
+      412.5
+    ],
+    [
+      435.75,
+      412.5
+    ],
+    [
+      436.0,
+      412.5
+    ]
+  ],
+  "target": [
+    436.0,
+    412.5
+  ],
+  "offsetSpineUnits": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0006127450980393,
+      0.0
+    ],
+    [
+      2.0012254901960786,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.5003063725490197,
+      0.0
+    ],
+    [
+      1.5009191176470589,
+      0.0
+    ],
+    [
+      1.5009191176470589,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      1.5009191176470589,
+      0.0
+    ],
+    [
+      0.5003063725490197,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "anchorRangeBefore": [
+    1.25,
+    0.5
+  ],
+  "anchorRangeAfter": [
+    0,
+    0
+  ],
+  "frameCount": 12,
+  "duration": 1.333,
+  "nonIdleUnchanged": true
+}

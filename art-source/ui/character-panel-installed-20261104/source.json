@@ -1,0 +1,51 @@
+{
+  "revision": "character-panel-installed-20261104",
+  "approvedReference": "approved-reference.png",
+  "generation": {
+    "mode": "built-in image_gen",
+    "calls": 1,
+    "separatelyBilledApiCalls": 0,
+    "transparentBackground": true
+  },
+  "receipts": [
+    {
+      "master": "art-source/ui/character-panel-installed-20261104/atlas-original.png",
+      "runtime": "assets/resources/art/character-panel/atlas.png",
+      "sha256": "51d6762af7553376f5af4a5a9da2f578b39b76c7b08726f55f78bf72fe82ae10"
+    },
+    {
+      "master": "art-source/ui/character-panel-installed-20261104/parts/character.png",
+      "runtime": "assets/resources/art/character-panel/navigation.png",
+      "sha256": "f30b73c7f0f831954718f8e0dfe9d429ac35dde4c41e266254cd6f75206f98f2"
+    },
+    {
+      "master": "art-source/ui/character-panel-installed-20261104/runtime-manifest.json",
+      "runtime": "assets/resources/data/character-panel.json",
+      "sha256": "cbe170adcd84f2af8fba3ed7531550af058ce38fc84fe4ba211d286e7865d2bb"
+    }
+  ],
+  "runtime": "Cocos native nodes, independently animated preview, live labels and experience fill; no flattened screenshot",
+  "omitted": [
+    "勇者",
+    "更换装备",
+    "属性来源",
+    "基础属性两侧装饰剑",
+    "当前生命/生命条",
+    "设计示例脚注"
+  ],
+  "dataSources": {
+    "level": "battle.data.hero_level[0].level",
+    "maxHealth": "battle.hero.maxHp",
+    "attack": "battle.attackRange (equipment-synchronized; never the last randomized hit)",
+    "defense": "hero.attrs[22]",
+    "critical": "hero.attrs[8]/100 percent",
+    "criticalDamage": "100+hero.attrs[10]/100 percent",
+    "attackSpeed": "1000*(1+attrs[6]/10000)/(skill.delayTime+skill.reloadTime), nominal ordinary attack cycle",
+    "moveSpeed": "hero.speed / configured hero_level attr[5] base speed percent",
+    "experience": "Existing TopHud.values.experienceProgress; no invented progression/XP awards"
+  },
+  "limitations": [
+    "Level and XP progression are still unimplemented; existing configured level and HUD progress only.",
+    "Physical phone not tested."
+  ]
+}

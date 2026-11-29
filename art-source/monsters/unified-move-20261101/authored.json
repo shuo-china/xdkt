@@ -1,0 +1,20 @@
+{
+  "version": "unified-move-20261101",
+  "clips": {
+    "chicken": "walk",
+    "deer": "run",
+    "redSnake": "walk"
+  },
+  "files": [
+    {
+      "path": "assets/scripts/DemoGame.ts",
+      "before": "871a847633c0a70f2f618593eda95c6aa7f37f588c4c0ae2425b0f32dbe2732b",
+      "after": "f180b72921e59c17d4481c47afb3fb18d0bef42aca7c20053eb2850915a4c5fc"
+    },
+    {
+      "path": "assets/scripts/MonsterConfig.ts",
+      "before": "a64e227a0cbd3c72d7e660f9f3a444b7b43ad71488f202fe08bce4551c325777",
+      "after": "29ea65fa80aa4ef0af44858a6f6127fefa1aa5ca3f8f6bd9d1838c6a160088ca"
+    }
+  ]
+}

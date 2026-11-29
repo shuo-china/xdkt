@@ -1,0 +1,41 @@
+{
+  "revision": "npc-modal-card-margin-20261115",
+  "request": "点击NPC出现的公共弹窗，白色卡片的外部区域加点间隙。",
+  "inherits": "art-source/ui/npc-modal-reference-20261114/registration.json",
+  "implementation": "Shared ModalTemplate card recessed from the original outer frame; warm brown surround covers the former card footprint, cream card and fine inner contour move inward. Original frame/header/close artwork retained.",
+  "geometryAt928Width": {
+    "left": 36,
+    "right": 36,
+    "belowHeader": 24,
+    "bottom": 40,
+    "previousLeft": 15,
+    "previousRight": 15,
+    "previousBelowHeader": 0,
+    "previousBottom": 20
+  },
+  "paper": "#efe3d5",
+  "surround": "#a85430",
+  "ownChanged": {
+    "assets/scripts/ModalTemplate.ts": "bfca604aa8a972a463f2c7851b9cd2d7f04b66d45e7d3fd7dc3edccb6089558f"
+  },
+  "ownAdded": [],
+  "ownDeleted": [],
+  "sourcePngModified": [],
+  "generationCalls": 0,
+  "concurrentChangesPreserved": {
+    "assets/resources/data/mengzhong-world-map.json": "275cbe88d586774f1d3b96556b632a87f18e6fa18bbbce72cc0f465c06605922",
+    "assets/scripts/MengzhongWorldMap.ts": "2edf93712953ff8129f79a6eb463de9bf7cbae9a117197e9d50e2d9bb52a8813",
+    "assets/scripts/SkillListPanel.ts": "0cccfc9fb9bdec50302a95fa18b9edfcd1f8e5ace8457666d3bcaa26f0974104",
+    "assets/scripts/WorldMapTravelModal.ts": "1fbe451ba510b0b9c66c51ecfa9280a258be5e73cdd3d0fb7e50f045b5e707af"
+  },
+  "concurrentScopeNotCertified": true,
+  "validation": {
+    "typecheck": "pass",
+    "npmTest": "pass",
+    "creator": "36 + finish-build; pass",
+    "compiledHttp": "reports/npc-modal-card-margin-20261115/compiled-http.json",
+    "browser": "reports/npc-modal-card-margin-20261115/browser-final.json"
+  },
+  "history": "First pass showed a one-pixel remnant of the original card at the surround edge. First-pass screenshots retained; final surround covers the old card silhouette. Existing Creator build configuration notices retained in logs. Continuous-context run completed 21 NPC checks, then timed out at desktop initialization. Fresh-Chrome per-viewport reruns recorded separately; no source adjustment was needed for that timeout.",
+  "limitations": "Isolated installed Chrome contexts only; no physical phone or native touch test; no user browser/save operation."
+}

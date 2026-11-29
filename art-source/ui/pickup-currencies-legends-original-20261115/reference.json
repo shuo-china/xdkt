@@ -1,0 +1,48 @@
+{
+  "game": "Let's Go Legends com.gear2.letsgolegends 1.20.5 local extraction",
+  "sources": [
+    {
+      "path": "E:\\game\\Lets-Go-Legends-Original\\resources\\structures\\local_ui_assets_assets_02_content_local_ui_display_alarmdrop_600faf8ee836\\objects.json",
+      "sha256": "59af3d68a843bfe93ec22284a0e841b836e736d8ac1936877e6bf473c929f07c"
+    },
+    {
+      "path": "E:\\game\\Lets-Go-Legends-Original\\resources\\structures\\1f9313bc795b6f543b8c6a34cbb15703_020c3f381797\\objects.json",
+      "sha256": "4a289f4d9b165a55cefdfcc6e3bea64eba14a1040214a476525e4698de836ea3"
+    },
+    {
+      "path": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Exp_5378858931810703572.png",
+      "sha256": "6e703e6d1350116e49d93d8874f3babfe6cb3f3d94fa216e303b5b479b0f489a"
+    },
+    {
+      "path": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Coin_3478976132497754467.png",
+      "sha256": "79518d3246c2b8db252d55ee5126aedb682435f2a17ef905f156ea1665f8103a"
+    },
+    {
+      "path": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Diamond_2491032426279335289.png",
+      "sha256": "35ea8378b5daba23c5036b72f5eb41c75096ef4816b0192a53bd8d44c3dbde0c"
+    }
+  ],
+  "iconRect": [
+    61,
+    61
+  ],
+  "referenceCanvas": [
+    1080,
+    1920
+  ],
+  "projectCanvas": [
+    720,
+    1280
+  ],
+  "heightBeforeRowScale": 40.666666666666664,
+  "newestRowScale": 0.9,
+  "newestHeightCssAt390": 19.825000000000003,
+  "basis": "Match the native icon box height at each existing row rank; preserve current custom art, aspect and equal visible heights. Both original and Project newest rows use .9, so no inverse compensation.",
+  "currentArt": "Original EXP, Coin, Diamond. Project yuanbao uses original premium-currency diamond art; no currency names/settlement changed.",
+  "badgeAlphaBounds": [
+    0,
+    2,
+    61,
+    60
+  ]
+}

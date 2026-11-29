@@ -1,0 +1,36 @@
+{
+  "source": "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json",
+  "compiled": "build/web-desktop/assets/resources/import/78/78203498-8bf1-55c9-9b58-15760d1ba24e.json",
+  "sourceBeforeSha256": "3154d688b424ada1f3dad4f75b9bf437ac329518f1c0ad69178461b34d3921f3",
+  "sourceAfterSha256": "ddb5d48ed2d14c198e9ef0af25087557ca56e23a58f066311afe01bc960730b8",
+  "compiledBeforeSha256": "9ac4f52b791dbaa31d92a024edb4bec85f9271db0a8b93e7c974271ac8294db3",
+  "expectedX": {
+    "move_01": 40,
+    "move_02": 106,
+    "move_04": 40,
+    "move_05": 106
+  },
+  "changes": [
+    {
+      "path": "/skins/0/attachments/frame/move_01/x",
+      "before": 26.0,
+      "after": 40.0
+    },
+    {
+      "path": "/skins/0/attachments/frame/move_02/x",
+      "before": 26.0,
+      "after": 106.0
+    },
+    {
+      "path": "/skins/0/attachments/frame/move_04/x",
+      "before": 26.0,
+      "after": 40.0
+    },
+    {
+      "path": "/skins/0/attachments/frame/move_05/x",
+      "before": 26.0,
+      "after": 106.0
+    }
+  ],
+  "imagesAtlasTimelinesUnchanged": true
+}

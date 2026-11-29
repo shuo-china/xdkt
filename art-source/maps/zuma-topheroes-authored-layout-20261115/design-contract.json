@@ -1,0 +1,34 @@
+{
+  "revision": "zuma-topheroes-authored-layout-20261115",
+  "world": [
+    256,
+    256
+  ],
+  "ppu": 64,
+  "viewport": [
+    720,
+    1280
+  ],
+  "cameraDisplayWorldUnit": 49.23076923076923,
+  "actorRadius": 0.54,
+  "art_source": "existing",
+  "newImageGeneration": 0,
+  "request": "Same approved woodland/stone/three lakes/horned statues/blue altar/violet shrine elements. Study local Top Heroes layouts and replace isolated scatter and tree matrices with an authored connected sequence of clearings, forested ridges and temple courts.",
+  "designPrinciples": [
+    "continuous asymmetric forest and rock landforms define rooms and sightlines",
+    "main route has approach, reveal, clearing, compression and return loop",
+    "three ponds belong to banks and forest edges rather than separate floating shapes",
+    "northeast deity precinct has a forecourt, paired guardians, altar space and rear marked pillar",
+    "southwest shrine retains clear north entry and north-lake opened passage",
+    "original native-size table, actor/camera and source PNG bytes unchanged"
+  ],
+  "kept": [
+    "all original spawn/economy identities",
+    "three lakes",
+    "main deity on earth, no stairs",
+    "rear pillar",
+    "spacing before altar",
+    "two opened passage zones",
+    "other maps and latest UI"
+  ]
+}

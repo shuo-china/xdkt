@@ -1,0 +1,55 @@
+羊已接入 Project · sheep-installed-20261103
+
+入口：http://127.0.0.1:9400/?monster=sheep&spawn=all&rev=sheep-installed-20261103
+也可右上“调试”→“怪物阵容”→“羊”。刷新恢复选择。
+五动作预览：http://127.0.0.1:9400/monster-actions-preview.html#sheep
+
+按本聊天“把羊接入，也只要这5个动作”，直接复用已完成的8张透明部件，接入0次生图。
+运行 Spine3.8 动画只有 idle / walk / attack / hurt / die。
+不包含run；追击和返回均使用walk。原outputs里的六动作稿只保留为制作历史。
+待机1.6秒，移动1秒，顶撞0.8秒，受击0.4秒，倒伏1.2秒。
+连续躯干/毛颈、四肢网格、头部睁闭眼切换，约30fps，17个关节标记骨骼。
+M=Lets-Go-Legends 1038为逐帧参考，没有可提取原生骨骼；本版关节重建，死亡补制。
+
+尺寸：
+图鉴羊appr-43，mon5第1110帧；练功师appr-72，mon8第750帧；同方向3。
+剔除烘焙阴影，羊主体47×45，练功师主体高71；320基准目标212×203。
+部件组装及原生Spine/WebGL实际主体218×200，允许小幅误差。
+使用Project现有人物公共像素密度，没有增加逐怪物运行倍率。
+近远肢体和毛颈按本次实际部件测量；原始PNG只裁切/图集打包，不逐轴拉伸。
+原生155姿态最大顶点误差0.00001661像素，GPU脚底y=0。
+羊原图面向右，运行朝向使用正向基准，已检查面向行进方向。
+
+战斗：
+独立kind=sheep，单位/技能610043，子弹61004301。
+沿用已有生物基线HP150、攻击8、速度1.55、半径.52、受击半径.56。
+400ms顶撞命中、800ms攻击周期，既有2.2秒装备掉落与死亡5秒重生接通。
+默认混合阵容、地图、数量、其它怪物、现有技能及装备配置保持。
+上述战斗值是Project既有基线，不宣称传奇羊官方数值。
+
+资源与权威登记：
+art-source/monsters/sheep-active.json → sheep-installed-20261103/registration.json。
+源含本聊天整图、原生成部件、全部Prompt、图鉴/M/Top Heroes参考、原配方、原生导出与验证。
+运行新增spine/sheep目录：SheepPixels.json、SheepPixels.atlas、Sheep.png及meta，7份文件。
+本任务修改5份既有运行文件：monster-catalog.json、monster-pixels.json、Battle.ts、MonsterConfig.ts、DemoGame.ts。
+907份基线运行文件保持；同期PickupFeed字体一文件与红蛇接入的7份资源及共享登记/朝向/受击修订单列保留，未恢复旧快照。
+本任务未向Demo写入；Demo同期forest-approved-v4地图修订另列记录，不声称全目录哈希未变。
+
+构建与检查：
+Creator3.8.8返回36、finish-build、typecheck、完整npm test、854资源核验通过。
+编译骨骼结构、PNG和atlas与本任务母版一致；重复安装字节幂等通过。
+Chrome/Edge各1280×900、390×844、320×568，共6组调试选择、五动作、朝向、受击恢复、刷新通过。
+12次真实击杀、6次同ID重生：300ms死亡、5300ms重生、5600ms再次死亡；掉落通过，最终页面错误0。
+两浏览器独立动作预览各210阶段/朝向，共420姿态；放大、翻转、慢放、重播通过。
+完整1171文件构建副本隔离同期构建；主9400另通过390烟测、刷新与HTTP PNG/atlas SHA256核验。
+初次共享构建被同期重建造成短暂404，隔离后全矩阵重跑通过；初次范围检查发现同期改动，已按实时登记单列保留。
+未测物理手机。
+
+工具：
+python tools/sheep.py install / verify / compiled / scope（每次一阶段；install重复幂等）
+node tools/sheep-combat-test.cjs
+node tools/sheep-browser-test.cjs（默认9473完整构建副本；SHEEP_TEST_URL可覆盖）
+node tools/sheep-preview-test.cjs
+node tools/sheep-main-smoke.cjs
+导出：源目录export-spine.cjs → build-native.py → check-native.cjs。
+报告：reports/sheep-installed-20261103/{summary.json,scope.json,native-validation.json,compiled-validation.json,browser-validation.json,preview-validation.json,main-smoke.json}。

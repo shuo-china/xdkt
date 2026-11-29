@@ -1,0 +1,38 @@
+{
+  "version": "evil-centipede-20261102",
+  "tool": "built-in image_gen",
+  "successfulGenerations": 2,
+  "failedNetworkRequests": 2,
+  "generationSequence": [
+    "full-generated.png",
+    "two failed 12-part atlas requests",
+    "parts-generated.png from simplified 9-part prompt"
+  ],
+  "finalPromptFiles": [
+    "prompt-full.txt",
+    "prompt-parts-retry.txt"
+  ],
+  "earlierFailedPrompt": "prompt-parts.txt",
+  "originalGameModified": false,
+  "runtimeGameIntegration": false,
+  "bodyTarget": [
+    491,
+    532
+  ],
+  "finalBody": [
+    500,
+    528
+  ],
+  "M": 1014,
+  "partCount": 9,
+  "actions": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "die"
+  ],
+  "frames": 132,
+  "renderer": "WebGL shared-edge skinned leg meshes + Canvas torso and pivoted mandibles",
+  "verification": "Chrome + Edge: 210 action/direction/phase samples each, no clipping or page errors, 390px viewport and controls checked; no physical phone test"
+}

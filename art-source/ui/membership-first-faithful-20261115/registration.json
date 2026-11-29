@@ -1,0 +1,62 @@
+{
+  "revision": "membership-first-faithful-20261115",
+  "previousSource": {
+    "revision": "membership-redesign-20261115",
+    "source": "art-source/ui/membership-redesign-20261115/registration.json",
+    "previousSource": {
+      "revision": "membership-upgrade-panel-20261105",
+      "source": "art-source/ui/membership-upgrade-panel-20261105/source.json"
+    }
+  },
+  "selectedImageOrder": 1,
+  "selectedOriginal": "selected/displayed-1-original.png",
+  "selectedEdited": "selected/displayed-1-approved-deletions.png",
+  "selectedSha256": "482f6b9d65c7cbc0e915eb3fff62c546de38a0fe3d1ae212d54a26e0cb71ce2e",
+  "requestedDeletions": [
+    "Entire permanent-effect/upgrade-probability line and its flank ornaments",
+    "Cost/owned caption only"
+  ],
+  "generation": {
+    "builtInImageGen": 1,
+    "fallbackApi": 0,
+    "cli": 0,
+    "purpose": "Two localized deletions only; original and edit retained"
+  },
+  "runtime": {
+    "assets/scripts/MembershipUpgradePanel.ts": "0bc076dfc9d24a9dfff4440de963a3602c6ead629809bbf4c760267465d98208",
+    "assets/scripts/PopupSkin.ts": "e8c2efb51dabc14e5c080382d157d021a1f9d3cbce83ed9794f3b2639b5302a2",
+    "assets/scripts/PopupManager.ts": "08c0a00e58382c69513285d89feaef5fdca2487d07bf9c54fa497a9138dcb354",
+    "assets/resources/art/membership-first-faithful-20261115.meta": "98033106775f8375b6be2d51532fb8010833399e9112ca0de007467d88e032eb",
+    "assets/resources/art/membership-first-faithful-20261115/reference-atlas.png": "482f6b9d65c7cbc0e915eb3fff62c546de38a0fe3d1ae212d54a26e0cb71ce2e",
+    "assets/resources/art/membership-first-faithful-20261115/reference-atlas.png.meta": "555cb7d0a09bf5fac5e5a89ca7243add0c3a6aa55479f5052c2fb86e26fe589e"
+  },
+  "ownChanged": [
+    "assets/scripts/MembershipUpgradePanel.ts",
+    "assets/scripts/PopupSkin.ts",
+    "assets/scripts/PopupManager.ts"
+  ],
+  "ownAdded": [
+    "assets/resources/art/membership-first-faithful-20261115.meta",
+    "assets/resources/art/membership-first-faithful-20261115/reference-atlas.png",
+    "assets/resources/art/membership-first-faithful-20261115/reference-atlas.png.meta"
+  ],
+  "ownRemoved": [],
+  "rendering": "Original reference raster in native SpriteFrames. Only membership modal surface/heading replaced locally; public close lifecycle reused. Dynamic values always bind EconomyStore. Exact matching reference glyphs remain raster, changed values receive native text over source-paper slices.",
+  "referenceCanvas": [
+    852,
+    1846
+  ],
+  "panelRect": [
+    18,
+    234,
+    817,
+    1231
+  ],
+  "closeRect": [
+    373,
+    1494,
+    108,
+    108
+  ],
+  "rules": "Existing EconomyStore config, transaction, bonus and save keys untouched. No new sample state written."
+}

@@ -1,0 +1,63 @@
+Project 战士公式试验场
+版本：warrior-formulas-trial-20261104
+日期：2026-11-04
+
+入口：http://127.0.0.1:9400/?map=attributeTrial&rev=warrior-formulas-trial-20261104
+仅属性试验场采用新规则；新手森林、蜈蚣洞继续 legacy，迷失沙漠继续为空安全地图。
+
+本轮根据 E:/game/reports/mir-web-values-20261104/公式统一整理.txt 实装战士成长、
+固定属性合成、幸运为0的抽攻、两次抽取物防、最低0伤害和普通状态攻速门槛。
+这些规则来自文件指定的不同固定开源版本，是 Project 的组合规则，不代表官服。
+三职业中的法师、道士不接入；幸运装备、完整装备属性与正式怪物掉落表继续待定。
+
+基础生命采用 .5 取偶数，生命上限65535，攻击/防御端点上限255。
+40级裸装：生命674，攻击7–8，防御0–5。固定装备加成按上下限分别相加。
+初装1级：19生命、0.2点/秒恢复、3–6攻击、2–2防御、0%暴击、150%暴伤、+0%爆率。
+攻速S为点数，T=1400-min(800,min(370,14L)+60S)。旧“一点=5%”不再用于试验场。
+面板显示1000/T折算的次/秒并保留一位小数；实际普攻等待经过时间严格大于T。
+50ms逻辑帧下，1级S0门槛1386ms、实际稳定间隔1400ms；27级S0为1030/1050ms，
+27级S8为600/650ms。移动、取消攻击、换装不会提前绕过本次攻击门槛。
+一次挥击锁定攻击值与动作速度；多目标独立抽防与暴击。技能冷却不受普攻缩时影响。
+
+经验：E(L)=100L+100*max(0,L-5)^2；50级后继续按公式计算，无新50级硬上限。
+经验溢出自动连续升级，击杀结算独立于掉落、拾取和表现；每条怪物生命仅奖励一次。
+升级时，活着的人物补足新增生命上限差额，例如10/19→15/24；换装不治疗，死亡不复活。
+等级经验保存为 project.attributeTrial.progression.v1，值含version/level/experience。
+首次1级0经验；刷新、死亡重开均保留进度，战斗重开仍按现有规则恢复至当前最大生命。
+损坏或不支持的存档按新档读取，已有装备/技能/武器保存命名空间与正式存档保持分离。
+
+参考羊仅用于试验场：20血、物攻均匀1–3、物防0、3000ms普攻周期、普通倍率100%、
+暴击率0、击杀经验20、5秒重生。保留原位置、外观、移动方式与速度；未移植参考移动算法。
+木剑10%仍是 Project 测试掉落，不是参考羊完整掉落表；装备爆率加成和独立掉落随机流保持。
+默认初装自动战斗五杀升2级；实际时间受操作、装备与既有试验场保存影响。
+
+实现入口：
+assets/scripts/WarriorProgression.ts：纯公式、经验模型与存档归一化。
+assets/scripts/CharacterAttributes.ts：按等级与装备合成属性，物防/暴击结算。
+assets/scripts/Battle.ts：攻击门槛与快照、参考羊、死亡奖励、等级变化与生命差额。
+Equipment/ProjectUIState/CharacterStats/DemoGame：装备重算、保存、HUD、人物页与经验提示。
+人物页继续采用 character-panel-compact-20261104，四行双列/704宽/共用固定底栏/滚动不改。
+
+权威登记：art-source/ui/character-panel-active.json。
+本版来源：art-source/ui/warrior-formulas-trial-20261104/source.json，含原说明与数值参考副本、
+运行代码快照和SHA；appearanceRevision/source继续指向最新紧凑版。
+旧人物验证工具转发本版，旧安装/注册入口拒绝覆盖新规则。
+
+验证命令：
+npm run typecheck
+npm test
+npm run test:character
+npm run test:warrior
+npm run build
+python -X utf8 tools/warrior-formulas.py verify
+python -X utf8 tools/warrior-formulas.py compiled
+python -X utf8 tools/warrior-formulas.py scope
+node tools/character-attributes-browser-test.cjs
+node tools/character-attributes-gameplay-test.cjs
+node tools/warrior-formulas-browser-test.cjs
+浏览器测试支持 PROJECT_TEST_URL、PROJECT_TEST_REPORT；编译检查支持 PROJECT_BUILD_ROOT。
+reports/warrior-formulas-trial-20261104 保留固定构建、变更补丁、范围审计和验收结果。
+
+本轮无美术生成、无付费API、无本任务Demo写入。实体手机与IAB不在本轮验收范围。
+
+最终验收：Creator36/finish-build/typecheck/完整npm/test:character/2294资源通过；1058编译PNG与8份源码映射一致，主构建与固定快照3315文件字节一致。Chrome/Edge三尺寸六组人物页、六组成长与18次正式地图回归、两组掉落回血与死亡重开、主9400两浏览器通过，最终页面错误0。两个浏览器默认初装五杀均为46350ms升2级、剩24生命。三张正式地图各2400 tick新旧代码快照及事件序列完全一致。临时Python预览服务的连接失败已拒收并记录，更换Node后最终测试通过。

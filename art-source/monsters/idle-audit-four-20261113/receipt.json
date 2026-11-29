@@ -1,0 +1,558 @@
+[
+  {
+    "id": "zumaGuardian",
+    "runtime": "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json",
+    "before": "5b229f29200ddc701608bc7396ec296054b1c734446a224306f6adbfb16ab337",
+    "after": "2e39885cb04ec6bd8231b14751d0667b83a4f4656323eff47c00ee8ff3a4213d",
+    "anchorsTexturePixels": [
+      [
+        159.0,
+        268.5
+      ],
+      [
+        158.0,
+        268.5
+      ],
+      [
+        159.0,
+        268.5
+      ],
+      [
+        158.75,
+        268.5
+      ],
+      [
+        158.25,
+        268.5
+      ],
+      [
+        158.0,
+        268.5
+      ],
+      [
+        158.0,
+        268.5
+      ],
+      [
+        159.0,
+        268.5
+      ],
+      [
+        158.75,
+        268.5
+      ],
+      [
+        158.75,
+        268.5
+      ],
+      [
+        158.5,
+        268.5
+      ],
+      [
+        159.0,
+        268.5
+      ]
+    ],
+    "names": [
+      "idle_000",
+      "idle_005",
+      "idle_010",
+      "idle_015",
+      "idle_021",
+      "idle_026",
+      "idle_032",
+      "idle_037",
+      "idle_042",
+      "idle_047",
+      "idle_053",
+      "idle_058"
+    ],
+    "target": [
+      159.0,
+      268.5
+    ],
+    "imageSize": [
+      358,
+      332
+    ],
+    "offsetSpineUnits": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        1.5,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "anchorRangeBefore": [
+      1.0,
+      0.0
+    ],
+    "anchorRangeAfter": [
+      0,
+      0
+    ],
+    "frameCount": 12,
+    "duration": 2.666,
+    "nonIdleUnchanged": true
+  },
+  {
+    "id": "zumaStatue",
+    "runtime": "assets/resources/spine/zuma-statue-frames/ZumaStatueFramesPixels.json",
+    "before": "52292705d22fae16280c9ce870a23d38a0f5acc852e7c9eb1ba336e9a5a0afb4",
+    "after": "7713353ae1c22051e136423a5b5251fd9b1c1b533c030c9c418eea2ee8472767",
+    "anchorsTexturePixels": [
+      [
+        255.25,
+        281.5
+      ],
+      [
+        256.0,
+        281.5
+      ],
+      [
+        256.0,
+        281.5
+      ],
+      [
+        256.0,
+        281.5
+      ],
+      [
+        255.25,
+        281.5
+      ],
+      [
+        255.75,
+        281.5
+      ],
+      [
+        255.5,
+        281.5
+      ],
+      [
+        255.75,
+        281.5
+      ],
+      [
+        255.0,
+        281.0
+      ],
+      [
+        256.0,
+        281.0
+      ],
+      [
+        255.0,
+        281.5
+      ],
+      [
+        256.25,
+        281.5
+      ]
+    ],
+    "names": [
+      "idle_000",
+      "idle_001",
+      "idle_002",
+      "idle_003",
+      "idle_004",
+      "idle_005",
+      "idle_006",
+      "idle_007",
+      "idle_008",
+      "idle_009",
+      "idle_010",
+      "idle_011"
+    ],
+    "target": [
+      255.25,
+      281.5
+    ],
+    "imageSize": [
+      558,
+      319
+    ],
+    "offsetSpineUnits": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.5,
+        0.0
+      ],
+      [
+        -1.5,
+        0.0
+      ],
+      [
+        -1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        -0.5,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.5,
+        -1.0
+      ],
+      [
+        -1.5,
+        -1.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        -2.0,
+        0.0
+      ]
+    ],
+    "anchorRangeBefore": [
+      1.25,
+      0.5
+    ],
+    "anchorRangeAfter": [
+      0,
+      0
+    ],
+    "frameCount": 12,
+    "duration": 1.44,
+    "nonIdleUnchanged": true
+  },
+  {
+    "id": "orc",
+    "runtime": "assets/resources/spine/orc-frames/OrcFramesPixels.json",
+    "before": "732ac18d751ce81e754509cddec492e75d7e349aff69ff8c49782ad2a9bffdc5",
+    "after": "27f98bb32569312372191e1ac54371f35908e7e44024fd389ce8ddbd4efa5a72",
+    "anchorsTexturePixels": [
+      [
+        231.0,
+        257.0
+      ],
+      [
+        230.25,
+        257.0
+      ],
+      [
+        231.0,
+        257.0
+      ],
+      [
+        231.25,
+        256.5
+      ],
+      [
+        231.25,
+        256.5
+      ],
+      [
+        230.25,
+        257.5
+      ],
+      [
+        231.0,
+        257.0
+      ],
+      [
+        230.75,
+        257.0
+      ],
+      [
+        230.5,
+        257.0
+      ],
+      [
+        231.0,
+        257.0
+      ],
+      [
+        230.25,
+        257.0
+      ],
+      [
+        231.0,
+        257.0
+      ]
+    ],
+    "names": [
+      "idle_000",
+      "idle_001",
+      "idle_002",
+      "idle_003",
+      "idle_004",
+      "idle_005",
+      "idle_006",
+      "idle_007",
+      "idle_008",
+      "idle_009",
+      "idle_010",
+      "idle_011"
+    ],
+    "target": [
+      231.0,
+      257.0
+    ],
+    "imageSize": [
+      506,
+      289
+    ],
+    "offsetSpineUnits": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -0.5,
+        -1.0
+      ],
+      [
+        -0.5,
+        -1.0
+      ],
+      [
+        1.5,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "anchorRangeBefore": [
+      1.0,
+      1.0
+    ],
+    "anchorRangeAfter": [
+      0,
+      0
+    ],
+    "frameCount": 12,
+    "duration": 1.44,
+    "nonIdleUnchanged": true
+  },
+  {
+    "id": "demonDragonBruiser",
+    "runtime": "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json",
+    "before": "dada0d7a7a61bac19fef95dbd268bd15700d2cbdd8b841b41146bd9027508d51",
+    "after": "e15df5a20eeb1e9d0aa4c8282b17be0ea089d8ae6b081431a950011f579107f3",
+    "anchorsTexturePixels": [
+      [
+        253.75,
+        318.0
+      ],
+      [
+        254.5,
+        317.0
+      ],
+      [
+        254.0,
+        317.0
+      ],
+      [
+        254.25,
+        317.0
+      ],
+      [
+        254.25,
+        317.0
+      ],
+      [
+        254.0,
+        317.0
+      ],
+      [
+        253.75,
+        318.0
+      ],
+      [
+        253.75,
+        318.5
+      ],
+      [
+        253.75,
+        317.5
+      ],
+      [
+        253.75,
+        318.0
+      ],
+      [
+        253.75,
+        318.0
+      ],
+      [
+        253.75,
+        318.0
+      ]
+    ],
+    "names": [
+      "idle_00",
+      "idle_01",
+      "idle_02",
+      "idle_03",
+      "idle_04",
+      "idle_05",
+      "idle_06",
+      "idle_07",
+      "idle_08",
+      "idle_09",
+      "idle_10",
+      "idle_11"
+    ],
+    "target": [
+      253.75,
+      318.0
+    ],
+    "imageSize": [
+      512,
+      384
+    ],
+    "offsetSpineUnits": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.5,
+        -2.0
+      ],
+      [
+        -0.5,
+        -2.0
+      ],
+      [
+        -1.0,
+        -2.0
+      ],
+      [
+        -1.0,
+        -2.0
+      ],
+      [
+        -0.5,
+        -2.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "anchorRangeBefore": [
+      0.75,
+      1.5
+    ],
+    "anchorRangeAfter": [
+      0,
+      0
+    ],
+    "frameCount": 12,
+    "duration": 4.458333,
+    "nonIdleUnchanged": true
+  }
+]

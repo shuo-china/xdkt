@@ -1,0 +1,91 @@
+{
+  "version": "war-god-bracelet-handpaint-20261112",
+  "itemId": "bracelet-war-god-bracelet-8x-20261030",
+  "name": "战神手镯",
+  "generation": "Previously approved built-in image_gen output; no new generation during installation",
+  "normalization": "Existing inventory standard: alpha<=3 dust removal, tight crop, uniform premultiplied-alpha LANCZOS to longest420, centered512 RGBA; no repaint or rotation",
+  "approvedOriginal": {
+    "path": "art-source/ui/war-god-bracelet-handpaint-20261112/approved-original.png",
+    "sha256": "c4b3ea132abf9c91a0b4fe70ea5912575b242ab2b4adc5f9ac66cdbef3523ed1"
+  },
+  "previousReceipt": {
+    "id": "bracelet-war-god-bracelet-8x-20261030",
+    "name": "战神手镯",
+    "kind": "bracelet",
+    "source": "art-source/ui/inventory-redesign-20261110/bracelet-war-god-bracelet-8x-20261030-source.png",
+    "sourceSha256": "68335df12970c22024a4a3f186e8f5652dd6b9f0323d1e535937dc9d33e69e3c",
+    "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+    "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+    "sha256": "45cb6dea3fc9167681890b0e74ccf47140d8dca1f3e0124b70b344c3921e0930",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      67,
+      46,
+      445,
+      466
+    ],
+    "dropIconScale": 0.5714285714285714,
+    "legacyVisibleExtent": 240.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+    "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12"
+  },
+  "receipts": [
+    {
+      "id": "bracelet-war-god-bracelet-8x-20261030",
+      "name": "战神手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/war-god-bracelet-handpaint-20261112/approved-original.png",
+      "sourceSha256": "c4b3ea132abf9c91a0b4fe70ea5912575b242ab2b4adc5f9ac66cdbef3523ed1",
+      "master": "art-source/ui/war-god-bracelet-handpaint-20261112/war-god-bracelet-512.png",
+      "output": "art-source/ui/war-god-bracelet-handpaint-20261112/war-god-bracelet-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+      "sha256": "306bc1bbefb4f71c7b225992db6bd9f2d6f044bdbe059e3563ae088861f7ea63",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        86,
+        466,
+        425
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+      "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12",
+      "normalization": "approved-handpaint-bracelet-20261112",
+      "revisionSource": "art-source/ui/war-god-bracelet-handpaint-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-war-god-bracelet-8x-20261030",
+        "name": "战神手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-war-god-bracelet-8x-20261030-source.png",
+        "sourceSha256": "68335df12970c22024a4a3f186e8f5652dd6b9f0323d1e535937dc9d33e69e3c",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+        "sha256": "45cb6dea3fc9167681890b0e74ccf47140d8dca1f3e0124b70b344c3921e0930",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          67,
+          46,
+          445,
+          466
+        ],
+        "dropIconScale": 0.5714285714285714,
+        "legacyVisibleExtent": 240.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+        "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12"
+      }
+    }
+  ],
+  "preserved": "Catalog bytes, equipment ID, stats, icon display settings, dropIconScale, PNG meta UUID, other runtime assets"
+}

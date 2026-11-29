@@ -1,0 +1,83 @@
+{
+  "revision": "lost-desert-compact-redesign-20261113",
+  "status": "design preview ready for user review; not installed",
+  "runtimeMapId": "lostDesert",
+  "currentWorld": [
+    256,
+    256
+  ],
+  "proposedWorld": [
+    160,
+    160
+  ],
+  "edgeRatio": 0.625,
+  "areaRatio": 0.390625,
+  "runtimeWrites": [],
+  "activeRegistrationChanged": false,
+  "art_source": "existing",
+  "route": "Original game PNGs composed through scene data; no code-painted art or PNG asset edits.",
+  "generatedImageSuccesses": 0,
+  "imagegenAttempts": 3,
+  "imagegenFailures": [
+    "image generation failed: network error: error sending request",
+    "image generation failed: network error: error sending request",
+    "image generation failed: network error: error sending request"
+  ],
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "finalArtifact": "E:\\game\\outputs\\lost-desert-compact-redesign-20261113\\desert-compact-design.png",
+  "finalArtifactSHA256": "52cffcfaf7373c402df38d862ff2bad15501477120baafde91ddd3376b59ab67",
+  "pixels": [
+    2000,
+    2000
+  ],
+  "retainedEnvironmentTypes": 48,
+  "retainedOriginalAdaptedPlacements": 1046,
+  "draftProps": 2668,
+  "sourcePNGCount": 330,
+  "sourcePNGRecordedSHAAllMatch": true,
+  "prompts": [
+    "prompt.txt",
+    "prompt-used.txt",
+    "prompt-retry.txt",
+    "prompt-no-reference-retry.txt"
+  ],
+  "draft": "existing-art-spacing-study.json",
+  "designReview": "reports/lost-desert-compact-redesign-20261113/design-review.json",
+  "qaHistory": "reports/lost-desert-compact-redesign-20261113/qa-history.json",
+  "concurrentPreserved": {
+    "catalogChangedByOtherWork": [
+      "womaTemple"
+    ],
+    "before": {
+      "womaTemple": {
+        "id": "womaTemple",
+        "name": "祖玛寺庙",
+        "resource": "data/maps/woma-temple",
+        "mode": "field",
+        "description": "灰褐林地中的两处残墙庭院与三片水池，中央空地开阔，可穿行探索古老寺庙遗迹。",
+        "background": [
+          67,
+          64,
+          70
+        ]
+      }
+    },
+    "currentPreserved": {
+      "womaTemple": {
+        "id": "womaTemple",
+        "name": "祖玛寺庙",
+        "resource": "data/maps/woma-temple",
+        "mode": "field",
+        "description": "苔藓林地环绕三处寺庙遗迹，两处水池与宽阔土路连接外圈探索区域。",
+        "background": [
+          94,
+          110,
+          64
+        ]
+      }
+    },
+    "claim": "Preserved only; not modified or validated by compact desert design."
+  },
+  "scopeLimit": "No playable-map/collision/navigation installation, monster/economy/save changes or new portal. Other concurrent work is preserved, not certified."
+}

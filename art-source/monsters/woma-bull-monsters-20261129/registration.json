@@ -1,0 +1,75 @@
+{
+  "revision": "woma-bull-monsters-20261129",
+  "map": "womaForestTemple",
+  "art_source": "existing",
+  "guardCalibration": "art-source/monsters/woma-bull-monsters-20261129/guard-calibration.json",
+  "guardPreviousFiles": {
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png": "59c65b5213c1651a38ea6125a21845847fa717653bf767a6f25ae63b93160c11",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png.meta": "f47ae0ce8dbfa203b70119e5a3f9f631303b16249561af11d249285cbe6f30b1",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.atlas": "e66848df1fb5b618273d88dd2860567201bfc7a4a9570fc1a73d7a6b5388bd81",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.atlas.meta": "790a5f49a1511b2a4d078a31412f2be696a466fa30946f412713494c0e57141e",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.json": "2e7aa0d6ff5b533239e87a5763210e0937e5dd3213dc3a804604087f1781882d",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.json.meta": "5da78a91bc0ec872b1b9d25fc3d3881d6e9758e01b9f7198168d04844a77ba3b",
+    "assets/resources/spine/niumo-guard-frames.meta": "7ab6c87fefe7223ea0801b6c616c8406c1ccf1dcf05842f31ec1f94b6d23d1c0"
+  },
+  "bullCalibration": "art-source/monsters/niutoumo-four-actions-20261116/receipt.json",
+  "monsters": {
+    "niutoumo": {
+      "name": "牛头魔",
+      "geometryHeight": 336,
+      "frames": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      }
+    },
+    "niumoGuard": {
+      "name": "牛魔侍卫",
+      "geometryHeight": 332,
+      "frames": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 8
+      }
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png",
+      "master": "art-source/monsters/frame-runtime-masters/77356d88c452f6a7f43f1b3c0a07899a8c78e011125c86f9d1b1183465c1db66/NiumoGuardFrames.png",
+      "sha256": "77356d88c452f6a7f43f1b3c0a07899a8c78e011125c86f9d1b1183465c1db66"
+    },
+    {
+      "runtime": "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.atlas",
+      "master": "art-source/monsters/frame-runtime-masters/8d4ff8d3f8529d53f73a88f9921676d4d78d66a060368891b9a7a1b1742d759c/NiumoGuardFramesPixels.atlas",
+      "sha256": "8d4ff8d3f8529d53f73a88f9921676d4d78d66a060368891b9a7a1b1742d759c"
+    },
+    {
+      "runtime": "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/36d794e70b0a89b59d96efd716efeadff2a24e3d0a547c95d2803d176af38bc3/NiumoGuardFramesPixels.json",
+      "sha256": "36d794e70b0a89b59d96efd716efeadff2a24e3d0a547c95d2803d176af38bc3"
+    },
+    {
+      "runtime": "assets/resources/data/monster-catalog.json",
+      "master": "art-source/monsters/frame-runtime-masters/65dfaac033722b03d8822ea07ecf7ee84a8e2017944c2414c427fded8c95b9d5/monster-catalog.json",
+      "sha256": "65dfaac033722b03d8822ea07ecf7ee84a8e2017944c2414c427fded8c95b9d5"
+    },
+    {
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/dd0ec0d8a0953b9384229f861d97c9da89f1888eeeb34dc401f82fa08fb407a0/monster-pixels.json",
+      "sha256": "dd0ec0d8a0953b9384229f861d97c9da89f1888eeeb34dc401f82fa08fb407a0"
+    },
+    {
+      "runtime": "assets/resources/data/map-catalog.json",
+      "master": "art-source/monsters/frame-runtime-masters/4664a84f6d2c7181ddeb734896f243e7f5b4960e9dc988c4e49b492c7533a18c/map-catalog.json",
+      "sha256": "4664a84f6d2c7181ddeb734896f243e7f5b4960e9dc988c4e49b492c7533a18c"
+    },
+    {
+      "runtime": "assets/resources/data/maps/woma-forest-temple.json",
+      "master": "art-source/monsters/frame-runtime-masters/bc97f37013d8286c2c9e40929f4c1104dc5e78581d0837ff6da7eb500448d6ab/woma-forest-temple.json",
+      "sha256": "bc97f37013d8286c2c9e40929f4c1104dc5e78581d0837ff6da7eb500448d6ab"
+    }
+  ]
+}

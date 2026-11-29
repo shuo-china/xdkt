@@ -1,0 +1,16 @@
+魔血石消耗资源样式：bloodstone-world-map-resources-20261115
+
+已移除“升级成功率 100%”及其节点，将旧费用标题/上下堆叠金额与独立金色菱形分隔线替换为世界地图地区弹窗的resourceHeading/resourceAmount现有组件：消耗资源胶囊标题、两侧金色分隔纹、原紫色资源框、等比元宝及单行所需/拥有数量。
+真实例子：80/100；一次1→2级升级扣80后立即显示下一次报价与余额200/9920。余额不足为红色，满级为—/拥有数量。长余额按行宽排布，保留图标间距与正文最低14.2 CSS px。
+现有双晶石/名称等级对照/生命恢复、会员尺寸足迹、蓝色升级按钮、公共弹窗和52 CSS px关闭、44.5 CSS px升级触区、NPC一次关闭回场景及装备详情返回均保持。
+
+自身仅BloodstoneUpgradePanel.ts一既有运行TS修改，0运行增删/PNG修改/新生图/生图API或CLI。4325张基线PNG原字节保持。ResourceSummary.ts和WorldMapTravelModal.ts原字节保持，直接复用资源组件；PopupManager/EconomyStore/配置/存档key不改。同期祖玛woma-temple.json、ModalTemplate.ts和211新增资源保留并单列，不回退，不认证其他地图或模板完整流程。
+
+最终typecheck/完整npm test/Creator预期退出36及finish-build通过；主及独立最终候选78完整TS/31完整JSON/15相关PNG一致，两个来源各49 HTTP SHA身份通过。13551文件冻结前后SHA稳定；最终候选有13548个文件与此前只读候选以硬链接共享不变字节，另3文件复制新字节，旧候选不改写。
+独立Chrome390×844 DPR2、320×568 DPR3、390×1000 DPR1、1280×900 DPR1：实际世界地图地区弹窗参照，对比紫框/元宝原图矩形、尺寸比例、标题字体颜色与两侧装饰；不含任何成功率或100%显示；全部非空正文实际字号>=14.19 CSS px、按钮/关闭及排版边界通过。NPC关闭一次退出、装备详情进入及Escape返回、全存储刷新/恢复通过。
+390/320另有实际扣80升级及真实报价余额即时刷新、余额不足/满级不写、最大安全整数余额及开窗变尺寸验证。主9400再做390/1280样式/路由/关闭/全存储刷新复测。最终page/console error和warn均0。
+测试均为独立headless Chrome上下文；未操作用户正式浏览器/真实存档，未测实体手机及原生设备触摸。
+
+bloodstone-upgrade-active保留已选第2版source/previousSource、navigationRevision和sizingRevision，仅追加presentationRevision/presentationSource。旧membership-sizing及经其转发的selected-second/single-window只读核验跟随本版，拒绝旧写入恢复。
+源/Project docs/reports与E:/game/outputs同名；before不可覆盖。final/preview-390x844.png、final/world-map-reference-390.png、final/large-balance-320.png、final/browser.json、primary/browser.json和scope/compiled/http等可查。
+复核：python -X utf8 tools/bloodstone-world-map-resources.py verify / compiled / http_verify；node tools/bloodstone-world-map-resources-browser.cjs。独立候选位置见build-location.json。

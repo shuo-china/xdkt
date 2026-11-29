@@ -1,0 +1,66 @@
+{
+  "revision": "monster-three-walk-strides-20261105",
+  "passed": true,
+  "changedIds": [
+    "zumaStatue",
+    "womaLeader",
+    "niumoKing"
+  ],
+  "runtimeChanged": 3,
+  "runtimeAdded": 0,
+  "runtimeRemoved": 0,
+  "bossStrideMultiplier": 1.65,
+  "bossFootLiftMultiplier": 1.35,
+  "bossCycleSeconds": 1.4,
+  "niumoKingCycleSeconds": 1.5,
+  "otherFourAnimationsAndSetupIdentical": true,
+  "fivePreviousRestorationsByteIdentical": true,
+  "allOtherAssetsByteIdentical": true,
+  "poseSamples": 261,
+  "finiteVertices": 1302458,
+  "maximumFootError": 1.166255147790577e-05,
+  "maximumLegLengthError": 9.54638750272352e-07,
+  "maximumLoopError": 0,
+  "nativePoses": 1150,
+  "nativeVertices": 5607416,
+  "nativeMovementError": 0.026153564453125,
+  "maximumDisplayError": 0.006180288461538462,
+  "nativeRetainedActionError": 0,
+  "compiledResources": 84,
+  "completeSourceMappings": [
+    "DemoGame.ts",
+    "MonsterTestViewer.ts",
+    "MonsterConfig.ts",
+    "Battle.ts",
+    "DisplaySettings.ts"
+  ],
+  "browserStates": 720,
+  "movementExitChecks": 36,
+  "browserGroups": [
+    {
+      "channel": "chrome",
+      "width": 1280,
+      "height": 900,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "chrome",
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "msedge",
+      "width": 320,
+      "height": 568,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "physicalPhone": false,
+  "formalBrowserTouched": false,
+  "imagegenCalls": 0,
+  "paidApiCalls": 0
+}

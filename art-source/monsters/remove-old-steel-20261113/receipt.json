@@ -1,0 +1,53 @@
+{
+  "removed": [
+    "assets/resources/spine/steel-fang-spider/SteelFangSpider.png",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpider.png.meta",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.atlas",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.json",
+    "assets/resources/spine/steel-fang-spider/SteelFangSpiderPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider-frames.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider-sideview.meta"
+  ],
+  "changed": [
+    "assets/resources/data/monster-catalog.json",
+    "assets/resources/data/monster-pixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "assets/resources/data/maps/centipede-cave.json",
+    "assets/resources/data/maps/woma-temple.json",
+    "assets/scripts/Battle.ts",
+    "assets/scripts/DemoGame.ts",
+    "assets/scripts/MonsterConfig.ts",
+    "resource-manifest.json",
+    "art-source/monsters/steel-fang-spider-active.json"
+  ],
+  "maps": [
+    {
+      "path": "E:\\game\\Project\\assets\\resources\\data\\maps\\centipede-cave.json",
+      "migrated": []
+    },
+    {
+      "path": "E:\\game\\Project\\assets\\resources\\data\\maps\\woma-temple.json",
+      "migrated": [
+        {
+          "x": -24.125,
+          "y": 8.875
+        }
+      ]
+    }
+  ],
+  "newAssetsUnchanged": true
+}

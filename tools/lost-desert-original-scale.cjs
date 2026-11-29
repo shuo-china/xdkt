@@ -1,0 +1,20 @@
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),{chromium}=require('playwright');
+const root=path.resolve(__dirname,'..'),rev='lost-desert-individual-installed-20261114',out=path.join(root,'reports',rev),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const old=read(`reports/${rev}/before/assets/resources/data/maps/lost-desert.json`),baseline=read(`reports/${rev}/original-scale-baseline.json`),meta=read('assets/resources/data/maps/lost-desert.json.meta'),uid=meta.uuid;
+const payload=read(`reports/${rev}/build-accepted-complete/assets/resources/import/${uid.slice(0,2)}/${uid}.json`);payload[5][0][2]=old;
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});try{const c=await b.newContext({viewport:{width:390,height:844}}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(String(e)));
+await p.route('**/'+uid+'.json',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify(payload)}));
+await p.goto('http://127.0.0.1:9597/?map=lostDesert');await p.waitForFunction(()=>window.__demoReady&&window.__project?.game,null,{timeout:180000});
+const state=await p.evaluate(()=>{const g=__project.game;g.pauseController.set('old-desert-private-reference',true);return {revision:g.map.revision,width:g.map.width,height:g.map.height,actorScale:g.actorDisplayScale(),displayScale:g.map.scene.displayScale};});assert.equal(state.width,256);assert.equal(state.actorScale,768/3250);
+const measured=[];
+for(const [name,key,h]of [['hut','dec_4',5.8],['pyramid','jinzita',13.05]]){
+ const ref=baseline.measurements[key];const result=await p.evaluate(({ref,h})=>{const g=__project.game,b=g.battle,d=g.map.scene,a=d.assets[ref.sourceId],P=1280/26;
+ const q=d.props.find(q=>q.assetId===ref.sourceId&&Math.abs((ref.alphaBox[3]-ref.alphaBox[1])*q.scale/64-h)<.001);if(!q)throw Error('missing original reference');
+ const x=(q.x-d.sourceWidth/2)/64,y=(d.sourceHeight/2-q.depth)/64;let found;
+ for(const dy of [2,2.5,3,4,5])for(const dx of [0,.5,-.5,1,-1])if(!found&&b.canOccupy(x+dx,y-dy,b.hero.radius))found={x:x+dx,y:y-dy};if(!found)throw Error('no original approach');Object.assign(b.hero,found);g.updateWorld(10);
+ const n=g.objects.children.find(n=>n.sharedMapAssetId===q.assetId&&Math.abs(n.position.x-(q.x-d.sourceWidth/2)*d.displayScale)<.01&&Math.abs(n.position.y-(d.sourceHeight/2-q.y)*d.displayScale)<.01),ui=n.getComponent('cc.UITransform');
+ return {position:found,heightWorld:(ref.alphaBox[3]-ref.alphaBox[1])/a.height*ui.height/P,actorBodyScale:g.actors.get(0).body.scale.x};},{ref,h});
+ assert.ok(Math.abs(result.heightWorld-h)<.00001);assert.ok(Math.abs(result.actorBodyScale-state.actorScale)<1e-7);measured.push({name,...result});
+ await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))));await p.screenshot({path:path.join(out,`original-390-${name}.png`)});
+}assert.deepEqual(errors,[]);fs.writeFileSync(path.join(out,'original-game-scale-comparison.json'),JSON.stringify({passed:true,privateNetworkOverrideOnly:true,oldRuntimeFilesWritten:0,oldState:state,measured,newArchitectureHeights:{hut:5.8,pyramid:13.05},sameActorAndCamera:true,errors},null,2));console.log('PASS original game and new game: same human scale, hut 5.8, pyramid 13.05 world units');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

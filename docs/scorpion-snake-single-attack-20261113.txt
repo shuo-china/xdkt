@@ -1,0 +1,7 @@
+Project 蝎蛇单次攻击修正 scorpion-snake-single-attack-20261113
+用户指出同一攻击动作内重复出击；只保留原片第一次钳合，删掉后续反复开合，再衔接原片回收，不重新生成。
+来源帧 [0, 6, 10, 14, 17, 24, 28, 52, 54, 56, 58, 60]；仍12攻击帧。原动画1秒、1.5倍播放、0.4秒命中保持。
+待机8/移动12/死亡12的32张RGBA与几何逐项完全相同，148像素D2基准/方向/名单/碰撞/经济保持。自身只3既有资源PNG/atlas/JSON改，meta字节及UUID不改，0自身运行增删/0生图或视频API/0运行TS改。
+Creator36+finish-build/3编译资源及HTTP PNG SHA/三窗口264姿态和24GPU截图/命中和死亡淡出重载通过，error warn0。Creator既有两配置提示保留。同期底栏新PNG及meta仅留证保留，不认证。未操作正式浏览器/存档，未测实体手机，未重复未改TS单测。
+权威 frame-animation-active.scorpionSnake.singleAttackSource 指向本次登记，previousApprovedReceipt 和原四动作来源保持，before不覆盖。
+复核 python -X utf8 tools/scorpion-snake-single-attack.py verify/compiled；旧四动作核对和浏览器测试自动跟随当前修正。后续不要恢复原片重复钳合段。

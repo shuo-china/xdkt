@@ -1,0 +1,40 @@
+{
+  "version": "giant-worm-20261103",
+  "tool": "built-in image_gen",
+  "successfulGenerations": 3,
+  "generations": [
+    "full-generated.png",
+    "parts-generated-a1.png",
+    "parts-generated-a2.png"
+  ],
+  "selected": [
+    "full-generated.png",
+    "parts-generated-a2.png"
+  ],
+  "promptFiles": [
+    "prompt-full.txt",
+    "prompt-parts.txt",
+    "prompt-parts-clean.txt"
+  ],
+  "note": "a2 requested cleaner alpha edges; both atlas outputs had real alpha, background RGB must be composited using alpha. Selected a2 is unpainted code-wise; parts are rectangular crops retaining generated RGBA.",
+  "partCount": 9,
+  "legInstances": 8,
+  "M": 1007,
+  "nativeBones": false,
+  "animation": "reconstructed body chain and proleg pivots; M four sprite actions referenced; death authored",
+  "targetSize": [
+    438,
+    250
+  ],
+  "masterSize": [
+    419,
+    250
+  ],
+  "assembledIdleSize": [
+    436,
+    250
+  ],
+  "runtimeGameIntegration": false,
+  "originalGameModified": false,
+  "validation": "Chrome and Edge each 310 sampled poses in both directions; recovery exact; 390px viewport and controls verified; page errors 0; no physical phone test"
+}

@@ -1,0 +1,37 @@
+{
+  "note": "末期另项祖玛卫士/雕像接入修改 Battle、怪物配置与地图目录，首次交接检查因此拒绝旧构建；随后该项完成共享构建，当前12项TS与5项JSON完整编译核验重新通过。本次6项NPC接入TS保持一致，正式页NPC验证来自此前相同交互源码；不声称新加入的怪物/阵容通过了本次浏览器回归。冻结目录为交接时完整编译源，范围与同期新增详scope。",
+  "concurrentModified": [
+    "assets/resources/data/economy-config.json",
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/monster-catalog.json",
+    "assets/resources/data/maps/demon-dragon-wasteland.json",
+    "assets/resources/data/maps/plague-land.json",
+    "assets/resources/data/maps/scorching-canyon.json",
+    "assets/scripts/Battle.ts",
+    "assets/scripts/EconomyStore.ts",
+    "assets/scripts/EquipmentEnhancementAssets.ts",
+    "assets/scripts/EquipmentEnhancementPanel.ts",
+    "assets/scripts/MonsterConfig.ts",
+    "assets/scripts/SkillListPanel.ts",
+    "assets/scripts/SkillListPreview.ts"
+  ],
+  "concurrentAdded": [
+    "assets/resources/spine/zuma-guardian.meta",
+    "assets/resources/spine/zuma-guardian/ZumaGuardian.png",
+    "assets/resources/spine/zuma-guardian/ZumaGuardian.png.meta",
+    "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.atlas",
+    "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.atlas.meta",
+    "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+    "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel.meta",
+    "assets/resources/spine/zuma-statue.meta",
+    "assets/resources/spine/zuma-statue/ZumaStatue.png",
+    "assets/resources/spine/zuma-statue/ZumaStatue.png.meta",
+    "assets/resources/spine/zuma-statue/ZumaStatuePixels.atlas",
+    "assets/resources/spine/zuma-statue/ZumaStatuePixels.atlas.meta",
+    "assets/resources/spine/zuma-statue/ZumaStatuePixels.skel",
+    "assets/resources/spine/zuma-statue/ZumaStatuePixels.skel.meta"
+  ],
+  "finalCompiledCheck": "passed",
+  "npcIntegrationSourcesUnchanged": true,
+  "newMonsterBrowserRegressionClaimed": false
+}

@@ -1,0 +1,148 @@
+{
+  "weapon": "天龙圣剑",
+  "generator": "built-in image_gen",
+  "selected_source": "轮4-步骤1.png",
+  "coordinate_system": "左上原点，x向右y向下；裁后握点=裁前握点-裁切偏移；归一化为x/宽,y/高。",
+  "original": {
+    "file": "轮4-步骤1.png",
+    "size": [
+      1063,
+      1479
+    ],
+    "sha256": "0b3333979a58b9c5e6a9976abe68156a7e1626a5a471a6326e0dadbf2b5892fa",
+    "contact_region_y": [
+      1212,
+      1315
+    ],
+    "grip_width": {
+      "rows": [
+        1220,
+        1307
+      ],
+      "alpha_threshold": 128,
+      "median": 48,
+      "min": 48,
+      "max": 49,
+      "center_x": 532
+    },
+    "grip_center_px": [
+      532,
+      1263.5
+    ],
+    "grip_normalized": [
+      0.5004703668861712,
+      0.8542934415145369
+    ]
+  },
+  "crop": {
+    "file": "天龙圣剑-选用原稿裁切.png",
+    "size": [
+      571,
+      1450
+    ],
+    "crop_offset": [
+      246,
+      15
+    ],
+    "crop_box": [
+      246,
+      15,
+      817,
+      1465
+    ],
+    "grip_center_px": [
+      286,
+      1248.5
+    ],
+    "grip_normalized": [
+      0.500875656742557,
+      0.8610344827586207
+    ]
+  },
+  "output": {
+    "file": "天龙圣剑.png",
+    "size": [
+      162,
+      411
+    ],
+    "length_px": 411,
+    "grip_center_px": [
+      81.14185639229423,
+      353.8851724137931
+    ],
+    "grip_normalized": [
+      0.500875656742557,
+      0.8610344827586207
+    ],
+    "contact_region_y": [
+      339.28758620689655,
+      368.48275862068965
+    ],
+    "contact_length_px": 29.195172413793102,
+    "grip_width": {
+      "rows": [
+        342.28758620689655,
+        365.48275862068965
+      ],
+      "alpha_threshold": 128,
+      "median": 14,
+      "min": 14,
+      "max": 14,
+      "center_x": 81
+    },
+    "body_width": {
+      "rows": [
+        82,
+        164
+      ],
+      "alpha_threshold": 128,
+      "median": 48,
+      "min": 46,
+      "max": 50,
+      "center_x": 81
+    },
+    "scale_x": 0.28371278458844135,
+    "scale_y": 0.28344827586206894,
+    "alpha_bbox": [
+      0,
+      0,
+      162,
+      411
+    ],
+    "sha256": "66ca7dc67c32f496eea44028ecc6994622ffb627e806a8738ac8258e14067e2b"
+  },
+  "preview": {
+    "file": "天龙圣剑-2倍预览.png",
+    "size": [
+      324,
+      822
+    ],
+    "grip_center_px": [
+      162.28371278458846,
+      707.7703448275862
+    ],
+    "grip_normalized": [
+      0.500875656742557,
+      0.8610344827586207
+    ]
+  },
+  "export_method": "仅透明留白裁切、按411px高度整图等比缩小和2倍观察图；宽度取整引入的栅格差如实记录。未采用滤镜、局部拉伸或程序去噪。",
+  "grip_uncertainty": "人工判读红色手掌接触段端点约±2原稿像素；不计金色护圈和柄尾。",
+  "retained_deviations": "按用户最新允许些许误差的要求，以411px长、主体47±2px、握宽11±1px、可握长31.2589±1.5px验收；未用运行时缩放补偿。",
+  "targets": {
+    "length": 411,
+    "body_width": 47,
+    "body_tolerance": 2,
+    "grip_width": 11,
+    "grip_width_tolerance": 1,
+    "grip_length": 31.25885558583107,
+    "grip_length_tolerance": 1.5
+  },
+  "dimension_validation": {
+    "length": true,
+    "body_width": true,
+    "grip_width": false,
+    "grip_length": false
+  },
+  "dimensions_passed": false
+}

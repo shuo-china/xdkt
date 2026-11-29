@@ -1,0 +1,67 @@
+{
+  "version": "bottom-navigation-topheroes-20261101",
+  "approvedDesign": "approved-design.png",
+  "runtime": "assets/resources/art/bottom-navigation.png",
+  "sha256": "21c611ecc0786046a74c7a839eb70fa9c851ec983ec8556a7bd1bfc7e02eee71",
+  "sourceSize": [
+    1942,
+    809
+  ],
+  "spriteRect": [
+    0,
+    474,
+    1942,
+    335
+  ],
+  "designWidth": 720,
+  "designHeight": 96,
+  "method": "Approved original PNG byte-for-byte; SpriteFrame subrects. Five tile regions are uniformly scaled to 96 units tall, centered in equal 144-wide slots. Plain panel column fills the base. No character or combat asset modifications; icons never stretched by axis.",
+  "order": [
+    "?",
+    "技能",
+    "装备",
+    "?",
+    "商店"
+  ],
+  "sourceReferences": {
+    "UIManager.cs": [
+      181,
+      186,
+      223,
+      281,
+      305
+    ],
+    "MainUIMediator.cs": [
+      414,
+      415
+    ],
+    "UIContainer.cs": [
+      7,
+      17,
+      47
+    ],
+    "ScreenAdapter.cs": [
+      12,
+      14,
+      192
+    ]
+  },
+  "project": "Project",
+  "touchHeight": 104,
+  "sizeReductionPercent": 22.70647,
+  "slotEdges": [
+    0,
+    388,
+    777,
+    1165,
+    1554,
+    1942
+  ],
+  "backgroundRect": [
+    750,
+    474,
+    30,
+    335
+  ],
+  "screenAnchor": "HUD dimensions from camera.orthoHeight*2 and camera.aspect, Widget target HUD, measured before draw; unaffected World/camera settings."
+}

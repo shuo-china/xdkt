@@ -1,0 +1,26 @@
+{
+  "revision": "world-map-portrait-continent-20261113",
+  "selectedDisplayedConcept": 1,
+  "selectedReference": "selected-reference.png",
+  "sourceReferenceSha256": "394084cbb87f8c6cfc1ca2da9a2e405c2feee8d6d8afed333cc496e93aa3962c",
+  "generationRoute": "built-in image_gen only",
+  "implementationGenerationCalls": 3,
+  "creation": "creation/; first full UI cleanup used only for UI, second unused, final map-only terrain adopted",
+  "pixelProcessing": "No code-based artwork edits; generated runtime PNG bytes preserved. PIL used only for QA screenshot comparison.",
+  "runtime": "registration.json and runtime/",
+  "immutableBefore": "before/ and before-assets.json",
+  "validation": [
+    "compiled.json",
+    "compiled-primary.json",
+    "http.json",
+    "layout.json",
+    "browser-installed.json",
+    "browser-final.json",
+    "resize-and-input.json",
+    "field-return.json"
+  ],
+  "qa": "reports/world-map-portrait-continent-20261113/design-qa.md",
+  "userBrowserOrSaveAccessed": false,
+  "physicalMobileTested": false,
+  "concurrentWork": "final-assets-delta.json; ground-art and DemoGame changes preserved, not fully certified here"
+}

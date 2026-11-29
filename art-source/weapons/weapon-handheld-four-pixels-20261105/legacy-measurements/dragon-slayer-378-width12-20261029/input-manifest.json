@@ -1,0 +1,33 @@
+{
+  "request": "屠龙刀加宽 改为1.2倍主体宽度",
+  "baseline_formula": "378/124*21*1.2",
+  "target_body_width_px": 76.81935483870967,
+  "body_measurement_rows": [
+    145,
+    220
+  ],
+  "fixed_round_start": "fixed-original-first.png",
+  "round_generation_limit": 3,
+  "references": [
+    {
+      "original": "Demo/art-source/weapons/dragon-slayer-378-first-20261028/屠龙刀-首稿高清裁切.png",
+      "local": "fixed-original-first.png",
+      "sha256": "4ef493e2ee5b54acf6b9f487669dcdaac319d1fddad5eb0343f233e8d473d7ae"
+    },
+    {
+      "original": "Demo/art-source/weapons/dragon-slayer-378-width11-first-20261028/屠龙刀-1.1.png",
+      "local": "before-1.1.png",
+      "sha256": "f0f89382bb852b34cc18a9301e06295a47399aef8b29cac707122c2001e9d4b5"
+    },
+    {
+      "original": "Demo/art-source/weapons/dragon-slayer-378-width11-first-20261028/尺寸与握点.json",
+      "local": "before-measurement.json",
+      "sha256": "128f284af15913a1d4de2650bc2ba36e5070c43a9766fb2c1cd959ee0be98cf9"
+    },
+    {
+      "original": "prompts/references/original-weapon.png",
+      "local": "original-game-style.png",
+      "sha256": "c2d050eb2a7baea7762685211dadb6cdbf62fd56fc6cd6cf68efa1c75b4b2e77"
+    }
+  ]
+}

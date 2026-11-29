@@ -1,0 +1,25 @@
+{
+  "source": "existing imagegen artwork",
+  "original": "../outputs/evil-pincer-boss-label-concept-20261119/boss-badge-source.png",
+  "originalSha256": "f95c587298f57c7928a71c1963a1afb57137781b942e9cb235d6cc1dba427c0a",
+  "prompt": "../outputs/evil-pincer-boss-label-concept-20261119/prompt.txt",
+  "layoutReference": "../outputs/evil-pincer-boss-label-concept-20261119/boss-label-design-closer-badge.png",
+  "alphaThreshold": 3,
+  "crop": [
+    303,
+    176,
+    1792,
+    572
+  ],
+  "size": [
+    228,
+    61
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/boss-overhead-badge.png",
+      "master": "art-source/ui/boss-overhead-badge-20261127/boss-overhead-badge.png",
+      "sha256": "5875176d75d10f60bcd51079d038ddbb8fbb7c46a3b9a783a656fafd2381fd45"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),{chromium}=require('playwright');
+const root=path.resolve(__dirname,'..'),rev='centipede-natural-20261114',out=path.join(root,'reports',rev),base=process.env.CAVE_QA_URL||'http://127.0.0.1:9400/';
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),expected=read('assets/resources/data/maps/centipede-cave.json'),layout=read(`art-source/maps/${rev}/layout.json`);
+(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true}),results=[];try{for(const [width,height,touch] of [[1280,900,false],[390,844,true]]){
+ const ctx=await browser.newContext({viewport:{width,height},isMobile:touch,hasTouch:touch}),p=await ctx.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
+ await ctx.addInitScript(()=>localStorage.setItem('cave-save-sentinel','unchanged'));
+ const ready=()=>p.waitForFunction(()=>window.__demoReady&&window.__project?.game,null,{timeout:180000});
+ await p.goto(base+'?map=centipedeCave&test=1&rev='+rev);await ready();
+ const pause=v=>p.evaluate(v=>{__project.pause.set('cave-qa',v);__project.game.updateWorld(10)},v);await pause(true);
+ const state=await p.evaluate(()=>{const g=__project.game;return {map:g.map,count:g.battle.enemyCount,props:[...g.objects.children,...g.ground.children].filter(n=>n.sharedMapAssetId).length,grounds:g.ground.children.filter(n=>n.name.startsWith('MapFloor-')).length}});
+ assert.deepEqual(state.map,expected);assert.equal(state.props,expected.scene.props.length);assert.equal(state.grounds,expected.scene.floorChunks.length);delete state.map;
+ await p.screenshot({path:path.join(out,width+'-entry.png')});
+ for(const z of layout.landmarks){const ok=await p.evaluate(z=>{const g=__project.game,b=g.battle;let target=z.world;if(!b.canOccupy(target.x,target.y,.65)){target=null;for(let r=.5;r<12&&!target;r+=.5)for(let i=0;i<24;i++){const q={x:z.world.x+Math.cos(i*Math.PI/12)*r,y:z.world.y+Math.sin(i*Math.PI/12)*r};if(b.canOccupy(q.x,q.y,.65)){target=q;break;}}}if(!target)return false;Object.assign(b.hero,target);g.updateWorld(10);return target},z);assert(ok,z.name);await p.waitForTimeout(70);await p.screenshot({path:path.join(out,width+'-'+z.name+'.png')});}
+ await p.evaluate(()=>__project.game.restart());await pause(false);const before=await p.evaluate(()=>({...__project.game.battle.hero}));await p.keyboard.down('d');await p.waitForTimeout(350);await p.keyboard.up('d');const movement=await p.evaluate(()=>({x:__project.game.battle.hero.x,y:__project.game.battle.hero.y}));assert(Math.hypot(movement.x-before.x,movement.y-before.y)>.05);await pause(true);
+ const perf=await p.evaluate(async()=>{const samples=[];let t=performance.now();for(let i=0;i<120;i++){await new Promise(requestAnimationFrame);const n=performance.now();samples.push(n-t);t=n;}samples.sort((a,b)=>a-b);return {median:samples[60],p95:samples[114]}});
+ await p.reload();await ready();await pause(true);assert.equal(await p.evaluate(()=>localStorage.getItem('cave-save-sentinel')),'unchanged');assert.equal(await p.evaluate(()=>__project.game.map.revision),rev);
+ await p.evaluate(()=>__project.game.returnToMengzhong());await ready();await p.waitForFunction(()=>__project.game.map.id==='mengzhong');
+ await p.locator('#project-map-selection button').click();await p.locator('#project-map-dialog a[data-map-id="centipedeCave"]').click();await ready();await p.waitForFunction(()=>__project.game.map.id==='centipedeCave');await pause(true);assert.equal(await p.evaluate(()=>localStorage.getItem('cave-save-sentinel')),'unchanged');assert.deepEqual(errors,[]);
+ results.push({width,height,touch,state,movement,perf,returnAndReload:true,errors});console.log('PASS',width,JSON.stringify(perf));await ctx.close();}
+ fs.writeFileSync(path.join(out,'browser-validation.json'),JSON.stringify({passed:true,base,isolatedHeadless:true,results},null,2));}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

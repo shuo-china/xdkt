@@ -1,0 +1,57 @@
+{
+  "version": "tianlong-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-tianlong-necklace-8x-20261103",
+    "name": "天龙项链",
+    "kind": "necklace",
+    "equipId": "tianlong-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-tianlong-necklace-8x-20261103",
+    "width": 264,
+    "height": 240,
+    "displayRotation": 0,
+    "rank": 3,
+    "tier": "天龙",
+    "attack": [
+      3,
+      9
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/06_共享与待确认素材/items/frames/000823.png",
+  "catalogId": "necklaces-0959",
+  "sourceSubject": [
+    33,
+    30
+  ],
+  "scale": 8,
+  "outputSize": [
+    264,
+    240
+  ],
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/tianlong-accessories.txt",
+    "snapshot": "tianlong-accessories.txt",
+    "row": "天龙项链(战)",
+    "attack": [
+      3,
+      9
+    ],
+    "marker": "天龙项链(战)\n攻击3-9\n幸运+2\n需要等级60"
+  },
+  "archivedOnly": {
+    "luck": 2,
+    "level": 60,
+    "antiDrop": 6,
+    "note": "Runtime currently applies attack only; no new set bonuses or extra stat mechanics."
+  },
+  "tier": "天龙",
+  "rankPolicy": "Third installed necklace; inventory ordering only.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-tianlong-necklace-8x-20261103.png",
+      "master": "art-source/accessories/tianlong-necklace-installed-20261103/天龙项链.png",
+      "sha256": "428a5cac60e17250917b18c11aacc19c8b00b69e59c1daaf41d69c703e8af8ca"
+    }
+  ]
+}

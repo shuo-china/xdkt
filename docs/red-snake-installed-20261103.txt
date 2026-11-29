@@ -1,0 +1,32 @@
+Project 红蛇已接入 · red-snake-installed-20261103
+
+直接使用本聊天已生成的4件透明部件，接入阶段0生图。来源 E:/game/outputs/red-snake-20261103。
+入口：http://127.0.0.1:9400/?monster=redSnake&spawn=all&rev=red-snake-installed-20261103
+调试中也可选择红蛇；当前混合营地的原有红蛇会使用新版本。全部动作：http://127.0.0.1:9400/monster-actions-preview.html#redSnake
+
+沿用现有 redSnake / unit610036 / projectile61003601，无新怪物ID。HP150/攻击8/速度1.55/400ms命中/800ms攻击与原出生配置保持。
+图鉴练功师mon8/780主体高73；红蛇mon4/2220主体88×44；以练功师320换算目标386×193。
+Cocos原生GPU实际主体390×188，使用Project所有角色共用显示密度768/3250。
+M为Lets-Go-Legends 1007绿蛇，原资源为逐帧精灵，无原生骨骼；33点连续蛇身加头/下颚/舌和root共37控制/关节标记骨。
+使用Spine3.8连续网格deform轨道，约30fps。五动作：idle1.6、walk0.9、attack0.8、hurt0.55、die1.4秒；死亡为自制适配。
+原生163姿态与批准预览最大顶点误差0.0000299073像素，直通透明RGBA。
+
+当前资产置于 assets/resources/spine/red-snake-approved-20261103，以catalog现有redSnake记录指向。旧spine/red-snake目录所有资产原字节保留。
+本任务修改3个既有运行文件：monster-catalog.json、monster-pixels.json、DemoGame.ts（面向修正与0.55秒受击保留）。新增7个运行文件：新目录meta和3资产/meta。
+实时基线913运行文件909保持，4修改（另1个PickupFeed为同期独立修订），新增14（另7个为同期羊），无删除。羊记录、属性、资源和同期拾取提示代码均保留。
+主资源校验增加本版权威登记；全部动作构建从活动catalog读取骨骼路径，不再显示旧红蛇。旧受击对照页已明确为历史版本并链接当前动作库。
+没有向Demo写入；Demo assets/tools/docs/art-source原26870文件哈希保持，同期新增森林说明与Prompt2份保留。
+
+Creator3.8.8退出36、finish-build、typecheck、完整npm、854资源校验通过。
+主PNG/atlas和骨骼源/运行/编译一致；主9400 HTTP PNG/atlas SHA256一致。
+Chrome/Edge各1280×900、390×844、320×568六组：鼠标/浏览器模拟触屏、调试选阵容、五动作、左右朝向、刷新恢复、受击完整播放和恢复均通过。
+六组共12次真实同ID击杀，300ms死亡→5300ms重生→5600ms再死亡与掉落检查通过。
+两个浏览器动作预览各210姿态、翻转/慢放/放大/重播通过，页面错误0。未测物理手机。
+测试使用固定编译副本 reports/red-snake-installed-20261103/browser-build 排除并发构建；主9400另做加载、五动作与HTTP字节烟测。
+
+权威：art-source/monsters/red-snake-active.json → 同名目录registration.json。
+源目录含4件部件、完整生成PNG/4份Prompt、图鉴与M原帧、骨链/网格采样、原生文件、验证结果、接入脚本及本次工具与TS快照。
+报告：reports/red-snake-installed-20261103/{summary.json,scope.json,compiled-validation.json,native-validation.json,browser-validation.json,preview-validation.json,main-smoke.json,demo-preservation.json}。
+日常核验：python -X utf8 tools/red-snake-verify.py；node tools/red-snake-combat-test.cjs。
+重新构建：npm run build；浏览器固定副本需在构建后复制更新，再运行 tools/red-snake-browser-test.cjs 与 tools/red-snake-preview-test.cjs。
+原始美术预览包保留为生成阶段档案；当前游戏以本次active登记为准。

@@ -1,0 +1,16 @@
+Revise this Chinese mobile RPG character detail UI according to the user's correction. Produce ONE 390 x 844 logical portrait app screen at the same aspect ratio, high-resolution UI design, no phone bezel, no presentation labels. Current date 2026-11-13; no dates shown.
+
+References: image A detail-final-390.png is the CURRENT SHARED PUBLIC MODAL, authoritative for the outer thin gold frame, rounded corners, uniform pale peach paper #f7dfce, dimmed current game behind, and detached circular red close button BELOW the modal. Reuse this public modal exactly, not the tall custom character paper frame. No nested outer character frame. Image B main-after-390.png is the accepted first design and actual current character/data: retain its small native-looking brown-haired green-armored male warrior holding the curved silver blade and its warm castle training-platform scenery, and the 8 actual values. Redesign ONLY the interior and use the public modal from A.
+
+User corrections: remove BOTH titles "人物" and "战士" completely, with no replacement title/header plaque. Retain only "Lv.1" as a small centered level label near the top inside the public modal. Make ALL interior content feel approximately 20-25% smaller and more airy than image B. Keep the public modal's outer dimensions and visual language. The content should be comfortably inset on every side, especially around the scene and table; no crowding. Body text still legible at ~14 logical px.
+
+Composition: public peach modal roughly x36..354, y110..665 (about318 px wide), isolated red close centered below around y700, existing game bottom navigation stays at y792..844 exactly in its current style/order and position. Small "Lv.1" at top inside. Below it a smaller inset scenic character showcase, around270px wide and185-200px high, rounded clean crop, actual warrior about100px high standing grounded on the platform. The entire scene and character are contained well inside the shared modal; no old tall gold paper border or large title plaque. Experience bar at scene bottom: "经验 0 / 100", small but legible. Then a modest "基础属性" section heading, then compact but readable TWO-COLUMN x FOUR-ROW attributes on the same continuous peach paper. Original painted stat icons but smaller, clean aligned labels and right-aligned values, very subtle pale copper dividers only. Do not introduce a cream table panel or an inner frame.
+
+Actual current data verbatim:
+生命值 200 | 生命恢复 1点/秒
+攻击 37–117 | 防御 0–0
+暴击率 0.0% | 暴击伤害 150%
+攻击速度 1.0次/秒 | 装备爆率加成 +0%
++0% green. No other stats, tabs, currencies, power, ranks, upgrade buttons, equipment slots, fake rules. Long labels can use a second baseline inside their row rather than illegible tiny text.
+
+Important: no "人物" anywhere, no "战士" anywhere. Only live level label "Lv.1", experience, 基础属性 and the eight actual stats. No top-right X or title plaque inside the modal. Public detached close remains. Bottom navigation from the current game remains unchanged (character open means first bay red circular close; next 技能 装备 背包 商店). The result must visibly look like a small, restrained character-and-attributes design INSIDE THE SHARED PUBLIC MODAL, not a standalone fullscreen character page.

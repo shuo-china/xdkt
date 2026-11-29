@@ -1,0 +1,35 @@
+{
+  "basis": "same direction 6 standing pose, raw frames; alpha and RGB max >24 exclude near-black baked shadow",
+  "trainer": {
+    "library": "mon8",
+    "frame": 780,
+    "bodyHeight": 73
+  },
+  "target": {
+    "library": "mon9",
+    "frame": 780,
+    "width": 100,
+    "height": 57
+  },
+  "h": 0.7808219178082192,
+  "w": 1.36986301369863,
+  "trainerGeneratedHeight": 320,
+  "targetSize": [
+    438,
+    250
+  ],
+  "masterSize": [
+    419,
+    250
+  ],
+  "assembledIdleBounds": [
+    67,
+    88,
+    503,
+    338
+  ],
+  "assembledIdleSize": [
+    436,
+    250
+  ]
+}

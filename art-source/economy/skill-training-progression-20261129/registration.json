@@ -1,0 +1,16 @@
+{
+  "revision": "skill-training-progression-20261129",
+  "previousSource": "art-source/economy/skill-learning-character-level-20261105/registration.json",
+  "runtimeConfig": "assets/resources/data/economy-config.json",
+  "levels": {
+    "cisha": 10,
+    "gongsha": 20,
+    "liehuo": 35,
+    "kaitian": 48,
+    "zhuri": 60
+  },
+  "maxSkillLevel": 4,
+  "totalTrainingCost": { "gold": 5250000, "yuanbao": 4250 },
+  "preserveLearnedSkills": true,
+  "preserveBossDifficulty": true
+}

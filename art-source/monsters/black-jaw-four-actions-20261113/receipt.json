@@ -1,0 +1,65 @@
+{
+  "installed": true,
+  "id": "blackJawSpider",
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "changed": [
+    "assets/resources/data/monster-pixels.json",
+    "assets/resources/data/monster-catalog.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts",
+    "assets/scripts/Battle.ts",
+    "assets/scripts/MonsterConfig.ts",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png.meta",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas.meta",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json.meta",
+    "assets/resources/spine/black-jaw-spider-frames.meta"
+  ],
+  "noHurt": true,
+  "defaultRosterChanged": false,
+  "calibration": {
+    "legend": "mon12/002900.png",
+    "legendBodyY": [
+      19,
+      50
+    ],
+    "bodyHeightLegend": 31,
+    "bodyHeightTexture": 62,
+    "sourceBodyY": [
+      260,
+      450
+    ],
+    "sourceAnchor": [
+      620,
+      555
+    ],
+    "factor": 0.3263157894736842,
+    "canvas": [
+      256,
+      192
+    ],
+    "anchor": [
+      110,
+      170
+    ],
+    "textureToWorld": 2,
+    "sameScaleAllFrames": true
+  },
+  "hashes": {
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png": "05d0339e51902161e8a0e22847c117a373b8b9b014738154ceaccbb271e38246",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png.meta": "adc5cd5998374d341b618524f1342690d25a38f5adb08fe7d5b8dc21ce9671dc",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas": "017d34ee8e5df47d381e6e84c22acd7b042d9b4d335e512253ea718ac086f913",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas.meta": "3c11fbc240d7f5d9ea6cb84266b93fdb269c9f8eeba1af1c0668d254135f8094",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json": "f57e9034ba03e343b2542d439ff93b80a09535c238343e328a8b1930a325688a",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json.meta": "ade8480dd269fb3995735ce43e1237a3ad82b459c7cf9144f961a80892d4d8b5",
+    "assets/resources/spine/black-jaw-spider-frames.meta": "6e34c0117ef8c53cd6f59edcefdf419adacc422d8ea27ed7775d6026a8a0bd0a"
+  }
+}

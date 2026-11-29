@@ -1,0 +1,134 @@
+{
+  "revision": "town-building-axis-fix-20261113",
+  "builtInImagegenOnly": true,
+  "fallbackApiOrCli": false,
+  "modelAndPriceReturnedByHost": false,
+  "images": [
+    {
+      "key": "forge",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-fc8020ce-a94e-47d2-a9ba-f65cc5b75f51.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\forge.png",
+      "originalSha256": "d59cd76388e2cd84fbc860b8532624c8797495a7e40b2acae02b730ca7817a7d",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\forge.png",
+      "installedSha256": "35de85a48661ad4594a2c79320cbc3ab87d512cafaa3ae4c97c962353a2fd3f3",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: weapon shop and enhancement forge, matching the top-left old house identity: crossed-swords wooden emblem in front gable, broad red roof, tall stone chimney at rear-left, glowing furnace arch integrated in the left wall, arched customer door on RIGHT facade and one small warm window. The main house is a square-plan box with two EQUALLY visible walls. Keep the furnace within the wall, no outside tools.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    },
+    {
+      "key": "tailor",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-250ef5b6-98f0-42d1-b9cf-a93a1082bf4d.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\tailor.png",
+      "originalSha256": "b368963ebbbc6eefd04ac80f98626083f296370dbb071ce77e466cb59102c504",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\tailor.png",
+      "installedSha256": "52f51ff9fc80d1f0eb35cad80f264b9c9b92b56c8996a5bb57c2c98b8d1032ff",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: clothing boutique, matching top-middle old identity: a carved shirt emblem above the right-facade entrance, green-and-cream striped awning correctly following the right facade axis, arched side window on left wall, folded cloth visible through a RIGHT-FACADE display window, chunky red tile roof with a small chimney. The house has square plan and two equally foreshortened walls.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    },
+    {
+      "key": "jeweller",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-d7701266-4277-47ca-a928-d88cbe572192.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\jeweller.png",
+      "originalSha256": "be8445c8bc1fccd9a99e53f2f0f7168df761afb5e0edf2127df79f1d54d9a598",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\jeweller.png",
+      "installedSha256": "80942fccfafb60b99bbe6101ea537e8731328ab1654e3510934ab71a0e504e5d",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: jewelry boutique, matching top-right old identity: gold diamond-shaped emblem in the right gable, purple awning ON RIGHT FACADE beside the arched customer door, jewelry display window on same RIGHT WALL PLANE. Keep left wall simple with one small window, no long near-horizontal display facade. Square plan with equal projected wall widths.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    },
+    {
+      "key": "membership",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-3f385020-dfb9-4bdd-b8a7-f18423eafb1d.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\membership.png",
+      "originalSha256": "b32e1d28b08eb13f7e14551242aca586db5a2cad46d7c970f4f70b5054e7ca33",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\membership.png",
+      "installedSha256": "624aa65a10ac5208ff811c5bc5374d9f6414a6d4aad3bc20c28a849a000cb23c",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: small membership service cottage, matching bottom-left old identity: blue shield with a gold star on the right gable, a single arched wooden door on RIGHT wall, glowing small arched window on LEFT wall, broad low red roof and tidy chimney. Simple square-plan cottage with equal projected wall widths. No extra camera-facing front extension.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    },
+    {
+      "key": "recycle",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-a1583bf2-9e4d-44df-bc68-1c4551d317b1.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\recycle.png",
+      "originalSha256": "d6a48838028bf1ca7c29fecc0f124ef5d97fea3cd09232855d273c1dcbe19a16",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\recycle.png",
+      "installedSha256": "5fd0a172250d6c4ad812ad9fd9cee4ab14e33df11a1a0fc1821d8c0fc9370053",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: small recycling merchant cottage, matching bottom-middle old identity: simple carved circular-arrow emblem on right gable, wooden entrance on RIGHT wall, small warm window on LEFT wall, broad lower red roof and tiny chimney. Make it squat and square-plan with equal visible sides, not a tall thin tower.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    },
+    {
+      "key": "bloodstone",
+      "art_source": "host_image",
+      "route": "builtin-imagegen",
+      "originalHostPath": "D:\\Codex\\Home\\generated_images\\01a1d036-1dc7-7730-904e-1d4e39af70d1\\exec-7c9d1ca6-c806-4de2-b31e-04ecc0380a8f.png",
+      "archivedOriginal": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\creation\\bloodstone.png",
+      "originalSha256": "a8b709d1aaa7aacdbc71b764104557a870126a62366ac4640b9430e51517cf9a",
+      "installedPng": "E:\\game\\Project\\tools\\town-map-editor\\versions\\town-editor-reference-axis-20261113\\public\\assets\\town-building-axis-fix-20261113\\bloodstone.png",
+      "installedSha256": "bf83124da1623040eaf1bfbc82668e8d960bbec95094bf678d8c20385023d0cb",
+      "prompt": "Use case: stylized-concept. Rebuild ONE standalone game building with CORRECT ORTHOGRAPHIC ISOMETRIC GEOMETRY. Input image 1 is the mandatory structural camera guide: match its two equally foreshortened ground/wall axes, identical +/-31.44 degree ground edges, true parallel projection, equal visibility of left and right wall planes, and vertical posts. Image 2 is a contact sheet of the six OLD buildings: use ONLY its painted materials, colors and subject identity, NOT their incorrect near-frontal camera. Main request: redraw the entire building from the geometry guide. The right-hand visible facade faces DOWN-RIGHT, along U+. Its sill, wall base, door lintel, window lintel and threshold are parallel to the UP-RIGHT / DOWN-LEFT diagonal (-31.44 degrees in screen x/y); the left facade's sill/base/eaves are parallel to the DOWN-RIGHT diagonal (+31.44 degrees). ALL corresponding parallel edges keep those same slopes; neither facade may face straight toward the viewer. No nearly horizontal front-wall baseline. The bottom front corner is a clearly readable V where the two stone wall bases meet. Gabled roof ridge runs down-right, parallel to U; roof details must obey this architecture instead of a fisheye or yawed view. The source guide is a volume guide, NOT an illustration style: render polished Top Heroes-like warm red clay tiles, gold-brown structural timber, cream stone/plaster, chunky tidy stylized mobile game painting, soft light from upper-left, no drawn geometry guides or construction lines. Keep a broad squat ONE-STOREY house; no perspective convergence, uneven yaw, curved walls, lens distortion, front-facing billboard door, horizontally drawn door step, extra appended facade. A short integral stone footing only. No separate yard, grass ground, baseplate or floor diamond: these already exist as independent map layers. No people, furniture, anvil, market counter, fence, lamps, barrels, crates, clutter, grass, shadows outside the building, lettering, numbers or watermark. Complete building on TRUE TRANSPARENT ALPHA, generous clear margin, no cropping. Door and window must be drawn as part of the right wall plane, not a flat camera-facing image. Redesign geometry strongly; don't merely stretch, shear, rotate or mirror the old sprite. Subject: small bloodstone upgrading service cottage, matching bottom-right old identity: a single red hexagonal gem emblem on RIGHT gable above the door, arched wooden door on RIGHT wall, one small warm arched window on LEFT wall, broad red roof and stone chimney. Simple square-plan cottage, equal projected wall widths, no camera-facing front window bay.",
+      "references": [
+        {
+          "path": "E:\\game\\Project\\art-source\\maps\\town-building-axis-fix-20261113\\references\\parallel-camera-guide.png",
+          "sha256": "56a0df7ac994674b4e035a082289e2212b42b03d6e68965c89d10501924f2db9"
+        },
+        {
+          "path": "E:\\game\\Project\\reports\\town-building-axis-fix-20261113\\before-six-houses.jpg",
+          "sha256": "aada369e00b580db1f97133130d658ed9485f761a7e350c97f870730f05f8352"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "revision": "woma-forest-natural-integration-20261114",
+  "reviewedGameplayViews": 108,
+  "pagesReviewed": [
+    "inspection-pages/page-01.jpg",
+    "inspection-pages/page-02.jpg",
+    "inspection-pages/page-03.jpg",
+    "inspection-pages/page-04.jpg",
+    "inspection-pages/page-05.jpg",
+    "inspection-pages/page-06.jpg",
+    "inspection-pages/page-07.jpg",
+    "inspection-pages/page-08.jpg",
+    "inspection-pages/page-09.jpg",
+    "inspection-pages/page-10.jpg",
+    "inspection-pages/page-11.jpg",
+    "inspection-pages/page-12.jpg",
+    "inspection-pages/page-13.jpg",
+    "inspection-pages/page-14.jpg"
+  ],
+  "additionalFinalFrameReviewed": "additional-fenced-00.png",
+  "finalVsReviewedFrameComparison": "render-fence-comparison.json; 107 of 108 frames match reviewed frames within RGB RMSE 1/255; remaining first frame separately viewed",
+  "grid": {
+    "columns": 12,
+    "rows": 9,
+    "worldStep": [
+      12,
+      16
+    ]
+  },
+  "originalScreenshots": "gpu-environment-final",
+  "actorHiddenForEnvironmentOnly": true,
+  "actorMovementAndOcclusionCheckedSeparately": true,
+  "renderFence": "three animation frames after each camera update",
+  "reviewedDetails": [
+    "all 21 straight wall pieces and their complete stone end caps",
+    "whole curved wall, cracks and both ends",
+    "all three ruin courts, seven paving patches and twelve pillars",
+    "tree family, root contacts, foreground/background sorting",
+    "rounded rocks and base contacts",
+    "both complete ponds, shallow shelves, wet lips and grass transitions",
+    "road/grass boundaries and all 81 native floor chunk joins",
+    "outer forest and every region of the 144 by 144 map"
+  ],
+  "resolvedFindings": [
+    "hard sliced wall ends replaced by complete whole-block courses",
+    "unsupported two-course single blocks reduced to one course",
+    "pointed saplings and mature trees replaced by one related crown family",
+    "cubic boulders replaced by rounded stable clusters",
+    "white glow rejected; dark generated ground contact selected",
+    "hard water circles replaced by complete irregular shore art",
+    "rectangular grass/soil holes removed from semantic mask",
+    "repetitive pristine slabs replaced by seven broken paving patches",
+    "single portable objects layer restored; rear paving baked into preview ground only",
+    "isolated sampling teeth at existing bases closed; final standard and native navigation both pass"
+  ],
+  "unresolvedObservedVisualDefects": [],
+  "limit": "Human visual review at desktop and 390/320 browser viewports; subjective preference and untested physical mobile devices are not proven."
+}

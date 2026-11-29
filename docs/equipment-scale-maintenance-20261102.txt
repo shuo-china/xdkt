@@ -1,0 +1,51 @@
+Project 装备倍率整理：equipment-scale-maintenance-20261102
+
+用户要求：按倍率审查建议整理，保持现在大小和位置不变，Demo不动。
+
+实际修改
+1. DisplaySettings.ts：补充五个倍率的影响范围，注明修改后构建/刷新，不提供实时调参承诺。
+   actors同时影响人物和场景随动表现；equipmentIcons/characterPreview独立；dropEquipment/dropEffects相对于公共场景倍率独立。
+2. dropEquipmentPixelDensity 参数改为必填 ItemKind，避免TypeScript调用漏传或类别拼写错误。
+3. PILLAR_SOURCE_SIZE更名PILLAR_LOCAL_SIZE，数值和节点结构保持；明确这是特效父节点内的局部尺寸，不是原PNG尺寸。
+   444.4/0.82是单位换算；乘父层0.82后显示为444.4，再乘可调特效倍率与场景倍率。
+   没有更换光柱/粒子素材、Shader、父节点、锚点或尺寸。
+4. 增加relativeSceneScale(sceneDensity)，返回sceneDensity/(128/325)。
+   lootMotion接收相对尺度，只缩放额外抛物线弧高；已换算的世界起终点不重复缩放。
+   默认相对尺度1，弧高仍38，位置/拾取时序/缩放/地面粒子保持。
+   只有将来主动调整人物/场景倍率时，抛物线高度才随之同比例变化。
+
+明确保留
+五个可调倍率均1.0，正数、最多一位小数。
+背包/穿戴/详情112/400、124/400、210/400。
+人物768/3250、场景128/325、人物预览.58。
+武器掉落.46、衣服饰品掉落.38、辅助特效.82、主光柱444.4。
+背包-2、人物预览(-14,-430)、掉落视觉中心与10/31、全部源像素偏移保持。
+青铜斧/炼狱90%、开天/屠龙105%的派生PNG保持；全部目录、PNG、骨骼、Atlas、Shader、Battle保持。
+不新增实时滑杆，不将精确几何或骨骼参数截断至一位小数。
+
+验证
+- Creator构建返回预期36，finish-build通过。
+- npm run typecheck、npm test通过。
+- npm run verify:resources通过，637项资源。
+- 新增参数测试验证0.5/1/1.1/2相对尺度下整条路径同比缩放，拾取阶段尺度与时序不受影响。
+- 与保存的整理前模型对比：6602组默认轨迹采样严格相等。
+- 整理前实际编译版本采集独立基线，再与整理后编译版本比较。
+  Chrome/Edge各1280×900、390×844、320×568，总179520数值，最大差异0，页面console错误0。
+  每组52件图标/掉落、144套人物换装及手持、60技能姿态，以及演员/光柱/粒子几何。
+- Chrome/Edge各1280与390，四组全52件掉落/品级/持续粒子/拾取/清理/实际击杀与重生检查通过，每组2次真实攻击击杀，页面错误0。
+- Demo assets/tools/docs/art-source共24748文件哈希保持。
+- 未测物理手机。本轮没有操作当前IAB游戏状态（观察到当前使用天龙装备，保留其选择与页面）。
+
+并行工作边界
+本任务只修改3个既有运行TS：DisplaySettings、EquipmentDropEffects、EquipmentDropModel。
+初始702个运行资产中，本任务其余699个保持；没有本任务新增/删除运行资产。
+检查期间，工作区另有PickupFeed.ts/PickupFeedModel.ts新增、DemoGame.ts/ProjectDebug.ts修改，属于独立拾取提示工作，原样保留。
+该独立工作发生在本任务构建之后；上述构建和浏览器结论针对本任务编译快照，不声称验证尚在变化的拾取提示功能。
+逐文件哈希与并行变更见reports/equipment-scale-maintenance-20261102/preservation.json。
+
+来源和报告
+art-source/display/equipment-scale-maintenance-20261102/registration.json。
+equipment-drop-active.json仅更新displayRegistration；图标来源与掉落几何来源保持。
+reports/equipment-scale-maintenance-20261102/geometry保存before/after六组独立基线，motion-validation.json保存轨迹结果，drop-validation.json保存掉落检查。
+tools/display-scale-browser-test.cjs新增可选DISPLAY_SCALE_REPORT与DISPLAY_SCALE_BASELINE环境变量；使用当前独立基线时不再改写旧图标预期。
+默认npm run test:display-scale仍保留既有旧基线兼容检查。

@@ -1,0 +1,82 @@
+{
+  "revision": "bloodstone-upgrade-selected-second-20261115",
+  "selectedDesign": {
+    "path": "selected-displayed-2.png",
+    "sha256": "ecf280a28cb960d9adcaf575082d62afa2dbe94efde84d5aa72d60c4f17c3205",
+    "displayedOrder": 2
+  },
+  "previousSource": {
+    "revision": "bloodstone-upgrade-reference-sizing-20261105",
+    "source": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/source.json"
+  },
+  "runtime": {
+    "assets/scripts/BloodstoneUpgradePanel.ts": "c6b7ccc43ffa5976e9f352aec5711bc808cb157c159be2a0f919cd05d954dd1b",
+    "assets/scripts/PopupSkin.ts": "e8c2efb51dabc14e5c080382d157d021a1f9d3cbce83ed9794f3b2639b5302a2",
+    "assets/scripts/PopupManager.ts": "08c0a00e58382c69513285d89feaef5fdca2487d07bf9c54fa497a9138dcb354",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/divider-diamond.png": "548a1850e9e153c210b8bb7ad5d1026d18f8918c848d7759fc123c0d712a4397",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/divider-diamond.png.meta": "51abee1aaf9ecbc2e30ff6e1e91f04e4e80875deab7b243f4f083ac8121ab1e2",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/progress-arrow.png": "5f7f8cb9bd8601eb65eaebf6221a1e8eed3beb13a30eb7d8c68ad0ba004e36b9",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/progress-arrow.png.meta": "14af3ca834b6338523fbdc1b6c293ce964e53fc6fb028aa770224b8305acc9aa",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/selected-design.png": "ecf280a28cb960d9adcaf575082d62afa2dbe94efde84d5aa72d60c4f17c3205",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115/selected-design.png.meta": "1efcde215890bf00bfeaa0c4f58554ca4f3f054c8ed5870926f47e6041eb6ba1",
+    "assets/resources/art/bloodstone-upgrade-selected-second-20261115.meta": "41a462922245fb9cb88523500a177ec5e0729c99c79abcbea32a5c52e744c002"
+  },
+  "newGenerationCalls": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "assetSources": [
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-selected-second-20261115/progress-arrow.png",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\UI_Common.spriteatlas(7ce1a88a82889087d7c7645267dac9aa)_abc615a986d1\\arrow_big_yellow_3219946375011029562.png",
+      "sourceCopy": "E:\\game\\Project\\art-source\\ui\\bloodstone-upgrade-selected-second-20261115\\references\\arrow_big_yellow_3219946375011029562.png",
+      "sha256": "5f7f8cb9bd8601eb65eaebf6221a1e8eed3beb13a30eb7d8c68ad0ba004e36b9",
+      "size": [
+        35,
+        39
+      ],
+      "processing": "Original PNG bytes copied unchanged as inspected fallback; not rendered in the final design.",
+      "usage": "Original native-source fallback preserved; displayed decorations use the selected design pixels"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-selected-second-20261115/divider-diamond.png",
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\UI_Common.spriteatlas(7ce1a88a82889087d7c7645267dac9aa)_abc615a986d1\\1_1_-7682889264905376844.png",
+      "sourceCopy": "E:\\game\\Project\\art-source\\ui\\bloodstone-upgrade-selected-second-20261115\\references\\1_1_-7682889264905376844.png",
+      "sha256": "548a1850e9e153c210b8bb7ad5d1026d18f8918c848d7759fc123c0d712a4397",
+      "size": [
+        22,
+        33
+      ],
+      "processing": "Original PNG bytes copied unchanged as inspected fallback; not rendered in the final design.",
+      "usage": "Original native-source fallback preserved; displayed decorations use the selected design pixels"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-selected-second-20261115/selected-design.png",
+      "original": "E:\\game\\outputs\\bloodstone-upgrade-three-designs-20261115\\displayed-2.png",
+      "sha256": "ecf280a28cb960d9adcaf575082d62afa2dbe94efde84d5aa72d60c4f17c3205",
+      "size": [
+        853,
+        1844
+      ],
+      "processing": "None: selected generated PNG bytes retained. Native SpriteFrame rectangles and stencil clipping display arrow/diamond/button edge and empty center strips. Live text is separate; the full design is never a runtime background."
+    }
+  ],
+  "scope": "Two live stone icons, tier/name comparison, life recovery comparison, quoted yuanbao cost, original blue action. Existing EconomyStore transactions/configuration/save keys unchanged.",
+  "sharedModal": {
+    "source": {
+      "revision": "scene-modal-template-topheroes-20261113",
+      "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+      "tool": "tools/scene-modal-template.py",
+      "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json",
+      "skinSource": "art-source/ui/npc-modal-reference-20261114/registration.json",
+      "cardMarginSource": "art-source/ui/npc-modal-transparent-card-margin-20261115/registration.json"
+    },
+    "sha256": "d8199d5af87b3c2f204131aee0ce70ea2c9adac84042a28f54a1c4625edbdba0",
+    "unchangedByThisTask": true,
+    "baselineSha256": "a11b537667b59efb98ee7722602751b3084a99fd0f3392392b4cac94d249e19a",
+    "concurrentChangePreserved": true
+  },
+  "knownConstraints": [
+    "Public modal frame/paper/close geometry retained instead of baking the generated full screen",
+    "Current original icons and UI font reused; not a pixel-identical raster of generated text"
+  ]
+}

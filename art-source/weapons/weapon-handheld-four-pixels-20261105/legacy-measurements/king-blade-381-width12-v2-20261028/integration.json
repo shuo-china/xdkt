@@ -1,0 +1,79 @@
+{
+  "weaponId": "king-blade-381-width12-v2-20261028",
+  "name": "王者之刃·1.2",
+  "sourceOutput": "E:/game/outputs/王者之刃-木剑192-主体1.2-20261028-v2",
+  "source": "E:\\game\\Demo\\art-source\\weapons\\king-blade-381-width12-v2-20261028\\王者之刃.png",
+  "sourceSize": [
+    155,
+    381
+  ],
+  "sourceSha256": "dffd6f113763d0c0cec2d2235ab8b435f29d09b9f293defc3b39c858ca3558e4",
+  "sourceGrip": [
+    77.5,
+    322.74583610926
+  ],
+  "sourceGripNormalized": [
+    0.5,
+    0.8471019320453032
+  ],
+  "rotationCCW": -78,
+  "scale": [
+    1,
+    1
+  ],
+  "sharedCanvas": [
+    896,
+    448
+  ],
+  "sharedGrip": [
+    176,
+    256
+  ],
+  "packedSprite": "art-source/weapons/catalog/king-blade-381-width12-v2-20261028.png",
+  "packedSha256": "db512ab4518fb40838f645a8d6cc4ed1c8772738ff23a745f0d4185f2d1c9b7a",
+  "packedAlphaBounds": [
+    119,
+    137,
+    497,
+    320
+  ],
+  "retainedIds": [
+    "wood-sword-192-width2-20261028",
+    "bronze-sword-192-width16-smooth-20261028",
+    "dragon-slayer-378-width11-first-20261028",
+    "judgement-rod-192-width13-nocord-20261028",
+    "lianyu-326-width14-candidate-20261028",
+    "fate-blade-360-width13-20261028",
+    "iron-sword-238-width14-20261028",
+    "shura-262-width15-candidate-20261028",
+    "bronze-axe-210-width2-fullhead-20261028",
+    "blood-warblade-506-width11-v2-20261028",
+    "premium-legendary-sword-515-width11-singlepass-20261028",
+    "jingzhongyue-335-wideface-v4-20261028"
+  ],
+  "preservedDefaultId": "judgement-rod-192-width13-nocord-20261028",
+  "protectedFileCount": 126,
+  "protectedFilesUnchanged": true,
+  "gameURL": "http://127.0.0.1:9317/?weapon=king-blade-381-width12-v2-20261028",
+  "validation": {
+    "passed": true,
+    "typecheck": true,
+    "assetVerification": true,
+    "build": true,
+    "weaponCount": 13,
+    "combinations": 312,
+    "allVisibleAndClickable": true,
+    "desktopAndMobile": true,
+    "keyboardSwitching": true,
+    "outfitRestartReloadPreservesSelection": true,
+    "pixelDensityAndGrip": true,
+    "poseCount": 8,
+    "fiveRestarts": true,
+    "protectedFilesUnchanged": true,
+    "visualReview": "已查看游戏全景、右待机、左跑动和左挥击截图，握段贴合人物手掌，完整轮廓可见。",
+    "reports": {
+      "switch": "E:\\game\\Demo\\reports\\king-blade-381-width12-v2-20261028\\switch\\switch-tests.json",
+      "poses": "E:\\game\\Demo\\reports\\king-blade-381-width12-v2-20261028\\poses\\poses.json"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "weapon": "八荒",
+  "body_width_multiplier": 1.25,
+  "preprocessing_file": "预处理.json",
+  "source_scale": 1,
+  "wood_length_reference_px": 63,
+  "weapon_length_reference_px": 93,
+  "r": 1.4761904761904763,
+  "wood_length_production_px": 192,
+  "weapon_length_production_px": 283,
+  "weapon_body_region_reference_y": [0, 65],
+  "weapon_body_width_sample_reference_y": [22, 43],
+  "weapon_body_width_reference_px": 7,
+  "weapon_body_width_reference_min_max_px": [6, 8],
+  "body_width_formula": "(283 / 93) * 7 * 1.25",
+  "body_width_production_exact_px": 26.626344086021504,
+  "body_width_production_rounded_px": 27,
+  "grip_baseline": "E:/game/Demo/art-source/weapons/wood-sword-192-width2-20261028/尺寸与握点.json#output",
+  "grip_width_production_px": 11,
+  "grip_contact_length_production_px": 31.25885558583107,
+  "reference_axis_endpoints": {
+    "木剑": [[6, 0], [6, 63]],
+    "八荒": [[9.5, 0], [9.5, 93]]
+  },
+  "measurement_uncertainty": "原生低分辨率图的边界约±1像素；保留整数原图像素尺度，与现有木剑192px测量口径一致。八荒最上端弯尖偏离中轴，长度取主轴方向投影。图中的手部仅作遮挡，不进入造型。"
+}

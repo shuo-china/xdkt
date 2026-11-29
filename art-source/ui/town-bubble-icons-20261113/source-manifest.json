@@ -1,0 +1,19 @@
+{
+  "revision": "town-bubble-icons-20261113",
+  "previousSource": {
+    "revision": "mengzhong-npc-interactions-installed-20261105",
+    "source": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json",
+    "tool": "tools/town-interactions.py",
+    "townLayoutOverrideSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+    "originalArtAnimatedNpcSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json"
+  },
+  "route": "builtin-imagegen only",
+  "newGenerationCalls": 3,
+  "prompts": "creation/prompts.json",
+  "originalOutputs": "creation/host-outputs.json and three byte-identical PNGs",
+  "processing": "processing-receipts.json",
+  "runtime": "registration.json and runtime/",
+  "before": "before/ and before-assets.json; never overwritten",
+  "scope": "Remove only teleport caption; all seven NPC bubbles use pictograms, three merchant pictograms newly generated; NPC identity/services/placement and <=6 frame policy unchanged",
+  "userBrowserOperated": false
+}

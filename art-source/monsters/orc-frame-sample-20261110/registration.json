@@ -1,0 +1,918 @@
+{
+  "passed": true,
+  "id": "orc",
+  "revision": "orc-frame-sample-20261110",
+  "renderer": "whole-frame region swap; one fixed root and one fixed slot",
+  "directions": "left/right via existing runtime horizontal mirror; only one raster facing authored",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "uniqueFrameHashes": 28,
+  "nativeScale": 1.7296164772727272,
+  "existingMetrics": {
+    "height": 304.41249999999997,
+    "width": 215.6625,
+    "shadowX": 0,
+    "shadowWidth": 137.5625,
+    "previewBounds": [
+      -349.24254417419434,
+      -35.984207248687746,
+      213.6746576309204,
+      469.12429885864253
+    ]
+  },
+  "existingMetricsFileSha256": "be8de006a65af5d24d5e4a8fbb2f32c148fb078c6d859e3971e25239cae61540",
+  "firstIdleHeight": 304.41249999999997,
+  "suggestedPreviewBounds": [
+    -219.66129261363636,
+    -12.10731534090909,
+    191.9874289772727,
+    364.9490767045454
+  ],
+  "referenceEvidence": {
+    "appearance": "appr-100",
+    "library": "mon11",
+    "status": "Reference template; verify motion visually, timing is not certified official",
+    "verified": "Visually inspected actual cached 4/6/6/2/10 reference poses. Overhead-downward club attack and backward collapse preserved; generated style is sample awaiting visual review.",
+    "limitation": "AI-authored poses, not pixel-for-pixel reproduction. Generated attack sheet retries with opaque backgrounds rejected; main sheet custom export windows preserve cross-grid club extent. All unmodified sources retained."
+  },
+  "limitations": [
+    "Structural validation does not certify art quality, reference identity, action semantics, timing, or game integration.",
+    "No runtime files, catalog, metrics, character or head assets modified.",
+    "Height is preserved from monster-pixels.json; original width is recorded, not forced by stretching new art."
+  ],
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\idle_00.png",
+      "sourceSha256": "8ccbf6f190937ac806bb4331acd369bb999b74aacc5b980a76629d82ce6b888e",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        66,
+        124,
+        237,
+        300
+      ],
+      "rgbaSha256": "39ff7b195ac324a837a366d0d93e52e9ec22d25d5b8b882a532e5d714da7efcb",
+      "packed": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\idle_01.png",
+      "sourceSha256": "276cb0fd67e3695c563e109fec8f23657629b1b35567a8acb67b6f3d83c405fc",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        68,
+        114,
+        235,
+        300
+      ],
+      "rgbaSha256": "40618adc30ef36e526804b6fa6bdbcc673d77be8781c037ecd3a95f12d6bba00",
+      "packed": [
+        320,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\idle_02.png",
+      "sourceSha256": "75c0420ba34e83a2ab3d88571f85aeb028409701f8021aaca49b4322639dd4c8",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        69,
+        111,
+        233,
+        300
+      ],
+      "rgbaSha256": "83f5863ca36b5d0e7a7a82e49148af31607b9f43ce5fa7f72c7f87ab2cf4ee42",
+      "packed": [
+        640,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\idle_03.png",
+      "sourceSha256": "2460c3861922af8d84850a1c36c6a706db0a0a6518904dc1463c2d0bbb2dd2de",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        69,
+        124,
+        240,
+        300
+      ],
+      "rgbaSha256": "21f94c5428a4631800e91894932c79b8acf71636beab0dcb6a3b378760296e20",
+      "packed": [
+        960,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_00.png",
+      "sourceSha256": "62746a788ad3e3374d4d6f836e9d3466481d507da71625d2e5cb840e0378305f",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        64,
+        123,
+        239,
+        302
+      ],
+      "rgbaSha256": "35f3898b165c136536660b402395f66894236cf7051cdebe3f43044b9ef6c426",
+      "packed": [
+        1280,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_01.png",
+      "sourceSha256": "7959c1897bfae1b0e51363f42843e0259ecb9ad0d0d1db1745da2f33fef7a394",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        77,
+        114,
+        224,
+        298
+      ],
+      "rgbaSha256": "d67af2a48727ef63900506687bc6f53de1514f881111f5299dac45f25dbda3c2",
+      "packed": [
+        1600,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_02.png",
+      "sourceSha256": "f2c4b05db5709229551d129d81680c0f95beeff9da1324b79cfd6cf5eb6c5365",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        74,
+        119,
+        228,
+        298
+      ],
+      "rgbaSha256": "ba936ade09cba159c393958eac17144dd10841121d6efcbeddefe39f72ec6724",
+      "packed": [
+        1920,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_03.png",
+      "sourceSha256": "7ce74a3f1b878bfd8ebaa29da47ea488298df96ef809cba1cb9a566a292ee0e2",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        72,
+        119,
+        223,
+        297
+      ],
+      "rgbaSha256": "4e3a2a05bd5685cdc06b9f7746cbaa4a960a4f2821e96ec9288ed9eb1f271163",
+      "packed": [
+        2240,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_04.png",
+      "sourceSha256": "27880c63d277dca047354a32b3a80fd2963df4e8a3fd98c9b4bf919a2f112f96",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        72,
+        126,
+        232,
+        297
+      ],
+      "rgbaSha256": "8e0b2c5acc3fc749d0dc8bec01c18856a6f584cce23cea53ad9893155cb5dc66",
+      "packed": [
+        0,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\move_05.png",
+      "sourceSha256": "0974e181f91b4b0092a0303347836bcc881a98956e660c6d14cb7a1a04c8ccea",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        71,
+        128,
+        222,
+        294
+      ],
+      "rgbaSha256": "469d987baa6549ccef826502208f457c822d92dc812872ae6f0a9e40e8181a8b",
+      "packed": [
+        320,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_00.png",
+      "sourceSha256": "73a5a151453a7a1c3dd3bb0972402fbc7fd12184f476216a41104cdd3f2c8890",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        69,
+        129,
+        236,
+        300
+      ],
+      "rgbaSha256": "400811bd74ce03cf62550102aa8cc3591bf2df1924dd86a45e2c210474bc57e8",
+      "packed": [
+        640,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_01.png",
+      "sourceSha256": "56a429cb7f06f1baa03ba46cd992e82ec41ce079fcbd22de5c46d3a19d5fc64e",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        74,
+        115,
+        235,
+        299
+      ],
+      "rgbaSha256": "bcc51252e18db1b31be8ea4c4514bc17dd1492e5b2048d70ef7b543ccdbb312d",
+      "packed": [
+        960,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_02.png",
+      "sourceSha256": "8f1e6ac78b863c6cb36537b55a1f9720357a8dc63e096c2fd2f487b739fbe105",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        85,
+        89,
+        230,
+        296
+      ],
+      "rgbaSha256": "bdd80f6e1761ad55f75cca1d6165d97f3dfae8ba3985e37399b4d566252c3549",
+      "packed": [
+        1280,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_03.png",
+      "sourceSha256": "c1ef16f31a08fbe948c5be5e30740175363f2cadb0ecba81f93ec5d463b05fe5",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        33,
+        143,
+        258,
+        298
+      ],
+      "rgbaSha256": "130d4d98b7abc1f16b20dfed9c845ac61a3666f8859d6856043383237da86fab",
+      "packed": [
+        1600,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_04.png",
+      "sourceSha256": "3006d1c7ab2985c90dc81bf57e4190cdc684901c716fa806d5ba2a85bf8dc76f",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        43,
+        145,
+        256,
+        299
+      ],
+      "rgbaSha256": "d6073485d1b37ab9ff9add2e126386f08e70cf020aa16f820e1d633233ce9747",
+      "packed": [
+        1920,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\attack_05.png",
+      "sourceSha256": "adfc4bbdc813b80e2cff98c24d0221deb4107030f99b1b1674dbae6e4da46577",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        74,
+        126,
+        235,
+        300
+      ],
+      "rgbaSha256": "f74235260a904ffee4cdb2bc8961812e4762573c0fb0681f50c9ebe083b05398",
+      "packed": [
+        2240,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\hurt_00.png",
+      "sourceSha256": "7566add26f35878a762adb5f4c142d30dafeaaee2f52613cc9e77eb3c509e7ad",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        67,
+        119,
+        241,
+        298
+      ],
+      "rgbaSha256": "91cdd0d695015d2f88c44000b6fb861372e5d9ca0c5a5fcf99de7cf0da549c5d",
+      "packed": [
+        0,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\hurt_01.png",
+      "sourceSha256": "f0b4cc54c521c3dc4ebad82c1c5ff8e4ca3c1f6bf2e416d647f56580c6bba6f4",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        64,
+        114,
+        242,
+        298
+      ],
+      "rgbaSha256": "238820b635ebebd1048bcc3f91f87bb4bc230525c091503eb0cd8e99cc66a47f",
+      "packed": [
+        320,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_00.png",
+      "sourceSha256": "705bf0a85cc8c491b92962da89e6793fb34d31c49d17c3ce73248e86c1f60f85",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        65,
+        120,
+        244,
+        298
+      ],
+      "rgbaSha256": "662e5f9ede24ebd6ce2505d7a640e34a6f9d86e97eb8a8a83b5cb1c14f55f046",
+      "packed": [
+        640,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_01.png",
+      "sourceSha256": "46a6639b1590a7ee49d4a2add6ebccd815cb0982c2a97884d60fc12e8c8cbfed",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        54,
+        136,
+        252,
+        299
+      ],
+      "rgbaSha256": "c767237db5f4f3d3dc7560b1c97c19d83c665b52e8aab0afa940395a89102256",
+      "packed": [
+        960,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_02.png",
+      "sourceSha256": "9b08eede1e84393eb2888bc965b8966ab936a661861bc69171b06707f41e9a6b",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        52,
+        157,
+        258,
+        301
+      ],
+      "rgbaSha256": "63f3146bf6572c013d4344d4f714664968f1ec4ad802363502299d3794d56b27",
+      "packed": [
+        1280,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_03.png",
+      "sourceSha256": "b3e36f61ba2ff578c03e3c0821a8218ec5d8255cde5b76f3f63d4e78dcfca207",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        65,
+        174,
+        258,
+        300
+      ],
+      "rgbaSha256": "8765c55e4f1e4ce57b98354beac4c7fc39df6a6b35798d239583d3c94e860b15",
+      "packed": [
+        1600,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_04.png",
+      "sourceSha256": "ee294566e6c92d9e593ea65578b504865d665d873325aeb466798e17a56b401a",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        68,
+        153,
+        261,
+        289
+      ],
+      "rgbaSha256": "d536ecca79805eef643b96ef385691aae4ae39ce561fba3c75c710cd6eebddb5",
+      "packed": [
+        1920,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_05.png",
+      "sourceSha256": "4d2f6ec687481f936567214f65d0b86c59688282af023282b264862a415a083b",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        66,
+        158,
+        257,
+        293
+      ],
+      "rgbaSha256": "ae48d39ee7d0f9681aa87300acd4c2389643ef0c63c5ccd25dea0fc7743e810d",
+      "packed": [
+        2240,
+        640,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_06.png",
+      "sourceSha256": "d38a763642ea07ee87ebf5fecd57a4bbbf1c6be6651c589197cbe7aa53a70e98",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        56,
+        170,
+        257,
+        297
+      ],
+      "rgbaSha256": "d9b28cd971a4f9561336bbb9c6766f9ba2f426f82dc5baf92a23c9e202855889",
+      "packed": [
+        0,
+        960,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_07.png",
+      "sourceSha256": "cccc77b818736ab6abbcb9a243c26314b54543e376bd5b31cc36f6260e8aca42",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        61,
+        186,
+        264,
+        298
+      ],
+      "rgbaSha256": "64d3f8514fbbd5e402dbc13b05f2ecb2e07376a71ca00bf58492a23c63d72b7b",
+      "packed": [
+        320,
+        960,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_08.png",
+      "sourceSha256": "8814d646d6f16540e98783d598d28130a78a610fc3efce8e2943af1c69bacce8",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        60,
+        202,
+        266,
+        307
+      ],
+      "rgbaSha256": "78b1280a6a447243598fa19df7d1b716d172f56f4b8973f698cae55dda4ec81a",
+      "packed": [
+        640,
+        960,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\orc-sample\\frames\\die_09.png",
+      "sourceSha256": "b8fd72bdbf11f644dd92874a5cf0787633f07d39122219df02a1c02347b8876b",
+      "crop": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        0,
+        0
+      ],
+      "alphaBounds": [
+        51,
+        214,
+        271,
+        306
+      ],
+      "rgbaSha256": "d3a3c501b8cacc99f589e0c88c63981fd7ca0974198208d0c0c3de4eb24dc4dd",
+      "packed": [
+        960,
+        960,
+        320,
+        320
+      ]
+    }
+  ]
+}

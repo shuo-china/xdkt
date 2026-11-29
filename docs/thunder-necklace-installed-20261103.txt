@@ -1,0 +1,33 @@
+雷霆项链已接入 Project：thunder-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=thunder-necklace-installed-20261103
+底栏“装备” → 项链分类 → 雷霆项链，可查看详情、穿戴、卸下；调试掉落预览也可选择。
+
+直接使用本聊天确认的 248×240 RGBA PNG，接入新增生图 0 次、不重编码。
+传奇图鉴 items/frames/000781.png 原画布36×30、alpha主体31×30；固定8倍，成品alpha包围盒(0,0,248,240)，四周无透明外边距。
+认可图/源档/运行/编译PNG SHA256：493a74951c2fea49a20b8d12cfcbeac7401b2b02a6df4fc281399521468ea74c。
+源档：art-source/accessories/thunder-necklace-installed-20261103/。
+包含原items、完整Prompt、生成原图、认可图、两张画风参考、尺寸收据、归档属性表180-armor.txt、registration.json。
+权威项链清单：art-source/accessories/necklaces-active.json 的 sources 数组，保留所有同期新增项链，不根据顶层最近版本忽略旧条目。
+
+运行ID：necklace-thunder-necklace-8x-20261103。
+沿用公共400×400显示基准、0°角度及y=-2，无逐件倍率或偏移。
+背包格69.44×67.2、穿戴槽76.88×74.4、详情130.2×126设计单位。
+场景掉落沿用非武器密度0.38：94.24×91.2，原统一视觉中心和2.2秒时序不变。
+攻击3–7来自已归档180-armor.txt第341–345行，仅采用既有攻击机制；需要攻击45等参考字段未新增为运行机制。
+品质未指定，tier保持空、普通框，不推测品级光柱。
+
+本任务仅追加目录条目、PNG及其meta；未编写或修改运行TS，未向Demo写入。
+同期其他聊天追加的项链、排序修订、未确认攻击支持及Creator导入meta修改均保留，详见reports同名目录scope.json。
+当前60件装备/8件项链，原52件非项链记录逐字段保持。
+
+验证：typecheck、完整npm test、834资源核验通过；复用同期完成的Creator共享构建，全部项链编译PNG与源字节一致。
+共享构建在首轮浏览器测试期间重写文件造成短暂404，首轮不计通过；后续以完成构建的固定副本重跑。
+Chrome/Edge各1280×900、390×844、320×568共6组：真实鼠标/浏览器模拟触屏点击、详情、穿戴卸下、攻击变化、刷新恢复、调试同步和掉落预览通过。
+6组全部60件掉落布局/生命周期共360项及12次同ID真实击杀/重生检查通过，页面错误0。
+已检查390详情截图的图标、名称、攻击与按钮显示。未测物理手机，未另跑完整弹窗或技能姿态矩阵。
+
+工具：python -X utf8 tools/thunder-necklace.py prepare|install|verify|compiled|scope（每次一个操作，prepare仅首次，不覆盖既有基线）。
+浏览器复用tools/ghost-necklace-browser-test.cjs，NECKLACE_VERSION=thunder-necklace-installed-20261103，NECKLACE_ID=necklace-thunder-necklace-8x-20261103。
+并行构建时用PROJECT_TEST_URL指定固定构建副本，测试副本哈希保存在tested-build-hashes.json。
+报告：reports/thunder-necklace-installed-20261103/，含browser-validation.json、scope.json、summary.json、shared-build.log及截图。

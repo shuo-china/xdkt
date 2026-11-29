@@ -1,0 +1,2 @@
+按用户“改回之前”恢复上次缩小前的装备页。上方展示532高、124装备槽、人物原比例、背包起点-632恢复。PopupManager.ts、popup-browser-test.cjs、warrior-formulas.py与修改前快照逐字节相同；2383运行文件与缩小前基线全部一致。紧凑版只保留归档，临时active指针已移出。
+Creator36/finish-build、typecheck、test:character通过；编译PopupManager源映射与恢复源码一致。IAB实际刷新并打开装备页，截图观察恢复原大小，开天/天魔装备选项保持。未重跑完整浏览器套件或测实体手机。证据reports/equipment-showcase-restored-20261104/。

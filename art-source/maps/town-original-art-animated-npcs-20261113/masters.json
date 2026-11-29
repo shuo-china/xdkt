@@ -1,0 +1,268 @@
+{
+  "smith": {
+    "name": "smith",
+    "assetId": "subject-smith-npc",
+    "route": "builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\smith-master.png",
+    "sourceSha256": "5f50927e4f9390bbbb11dce46a6ac67c19727f63dc92b83618983dd9b4f81788",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png",
+    "referenceSha256": "b1a3d7d665efdea0445c3678970c0003aee339bdda6fe695e860949a24b097ad",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.11189029843888476,
+    "oldVisibleHeight": 124.86957305779539,
+    "parentFootOffsetSource": [
+      11.619807492878182,
+      0.2601449438704001
+    ],
+    "normalization": {
+      "crop": [
+        236,
+        100,
+        913,
+        1311
+      ],
+      "uniformScale": 0.9248554913294798,
+      "translation": [
+        85,
+        212
+      ]
+    }
+  },
+  "weapons": {
+    "name": "weapons",
+    "assetId": "weapon-seller-npc",
+    "route": "builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\weapons-master.png",
+    "sourceSha256": "76579ebafaac9ea244b0eb8973bea80ce8ff06d35bbd1cf1a74e1a51a5efeda0",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\weapons\\reference.png",
+    "referenceSha256": "e6b0ed3b41b7ade448663a7f21e92a65777cc9c5d36dda18d6abe99d77f6e947",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.10269047594126895,
+    "oldVisibleHeight": 114.70526162639742,
+    "parentFootOffsetSource": [
+      -10.204634761807878,
+      0.2583451838432355
+    ],
+    "normalization": {
+      "crop": [
+        395,
+        143,
+        943,
+        1136
+      ],
+      "uniformScale": 1.1278952668680766,
+      "translation": [
+        253,
+        212
+      ]
+    }
+  },
+  "membership": {
+    "name": "membership",
+    "assetId": "subject-vip-npc",
+    "route": "existing-approved-builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\membership-previous.png",
+    "sourceSha256": "a87ee946ca36e5173e14b3bf5063955c999fced2fca19a888923a1fe59a8f67e",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\membership\\reference.png",
+    "referenceSha256": "2398cb78dc3a7c635a83d62967fbfdb4bb1aa7fe240727cda9b136885e405d1d",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.09804328449943775,
+    "oldVisibleHeight": 109.51434878587196,
+    "parentFootOffsetSource": [
+      -5.481308411214954,
+      0.3237674760853626
+    ],
+    "normalization": {
+      "crop": [
+        1,
+        2,
+        856,
+        1358
+      ],
+      "uniformScale": 0.8259587020648967,
+      "translation": [
+        215,
+        212
+      ]
+    }
+  },
+  "recycle": {
+    "name": "recycle",
+    "assetId": "subject-recycle-npc",
+    "route": "existing-approved-builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\recycle-previous.png",
+    "sourceSha256": "ed2ece3054a9a439925d0dcde717a329505697a8f5cdf00876cff610913f0f9e",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\recycle\\reference.png",
+    "referenceSha256": "99db3584a5f41f01de035c7dc8bf4f41c42cb6a6e1a3a0c2540b855b2b9f72de",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.09813920050825072,
+    "oldVisibleHeight": 109.7196261682243,
+    "parentFootOffsetSource": [
+      -4.571428571428573,
+      0.28037383177569875
+    ],
+    "normalization": {
+      "crop": [
+        0,
+        0,
+        684,
+        1176
+      ],
+      "uniformScale": 0.9523809523809523,
+      "translation": [
+        232,
+        212
+      ]
+    }
+  },
+  "bloodstone": {
+    "name": "bloodstone",
+    "assetId": "subject-bloodstone-npc",
+    "route": "existing-approved-builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\bloodstone-previous.png",
+    "sourceSha256": "cc0c61803969b124c13deb71c450d43dabc498431fe307eec5491d20d3ef5a0b",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\bloodstone\\reference.png",
+    "referenceSha256": "14aeaf430d0d1fd9ab7e4b9a9949954e7dc95a476266100703333fdb081f433c",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.09822599880739415,
+    "oldVisibleHeight": 109.81666666666666,
+    "parentFootOffsetSource": [
+      2.568047337278106,
+      0.09166666666666878
+    ],
+    "normalization": {
+      "crop": [
+        1,
+        0,
+        675,
+        1200
+      ],
+      "uniformScale": 0.9333333333333333,
+      "translation": [
+        171,
+        211
+      ]
+    }
+  },
+  "tailor": {
+    "name": "tailor",
+    "assetId": "tailor-visitor",
+    "route": "existing-approved-builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\tailor-previous.png",
+    "sourceSha256": "2179544df4d10f4ff5257b511c9bb122769a592d8cb769b3c9caca10a78dd991",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\tailor\\reference.png",
+    "referenceSha256": "89757d57bc2109f74f64e2272ab74054c04a04d0d6070c8be04b55490d0aa9a6",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.09807774890640582,
+    "oldVisibleHeight": 109.5528455284553,
+    "parentFootOffsetSource": [
+      -3.40381791483113,
+      0.35772357723577675
+    ],
+    "normalization": {
+      "crop": [
+        1,
+        0,
+        681,
+        1228
+      ],
+      "uniformScale": 0.9120521172638436,
+      "translation": [
+        237,
+        212
+      ]
+    }
+  },
+  "jeweller": {
+    "name": "jeweller",
+    "assetId": "gemshop-npc",
+    "route": "existing-approved-builtin-imagegen",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\jeweller-previous.png",
+    "sourceSha256": "1c95341fb76ccaab400cb22109033e4e5c87e1b46eeebfe014c946c4742f3bb8",
+    "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\jeweller\\reference.png",
+    "referenceSha256": "aff117cda026594ea01a12f495630c8fcb7129ac499ded22ef71002206921166",
+    "sourceSize": [
+      1024,
+      1536
+    ],
+    "sourceAnchor": [
+      512,
+      1330
+    ],
+    "facing": "u+",
+    "finish": "hd",
+    "scenePixelsPerCanonicalPixel": 0.0982207193858612,
+    "oldVisibleHeight": 109.71254355400697,
+    "parentFootOffsetSource": [
+      0.4274999999999972,
+      0.2874564459930351
+    ],
+    "normalization": {
+      "crop": [
+        0,
+        0,
+        600,
+        1148
+      ],
+      "uniformScale": 0.975609756097561,
+      "translation": [
+        215,
+        213
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "revision": "world-map-region-preview-20261115",
+  "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+  "tool": "tools/world-map-region-preview.py",
+  "previousSource": {
+    "revision": "world-map-proportional-footer-20261115",
+    "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+    "tool": "tools/world-map-proportional-footer.py",
+    "previousSource": {
+      "revision": "world-map-cloud-header-20261114",
+      "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+      "tool": "tools/world-map-cloud-header.py",
+      "previousSource": {
+        "revision": "world-map-cloud-idle-20261113",
+        "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+        "tool": "tools/world-map-cloud-idle.py",
+        "previousSource": {
+          "revision": "world-map-ordered-fit-20261113",
+          "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+          "tool": "tools/world-map-ordered.py",
+          "previousSource": {
+            "revision": "world-map-portrait-continent-20261113",
+            "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+            "selectedConcept": 1,
+            "previousCatalogRevision": "world-map-single-line-clean-20261105",
+            "tool": "tools/world-map-portrait.py"
+          }
+        }
+      }
+    }
+  },
+  "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+}

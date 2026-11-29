@@ -1,0 +1,190 @@
+{
+  "revision": "world-map-individual-previews-20261115",
+  "previousSource": {
+    "revision": "world-map-footer-rim-match-20261115",
+    "source": "art-source/ui/world-map-footer-rim-match-20261115/registration.json",
+    "tool": "tools/world-map-footer-rim-match.py",
+    "previousSource": {
+      "revision": "world-map-region-preview-20261115",
+      "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+      "tool": "tools/world-map-region-preview.py",
+      "previousSource": {
+        "revision": "world-map-proportional-footer-20261115",
+        "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+        "tool": "tools/world-map-proportional-footer.py",
+        "previousSource": {
+          "revision": "world-map-cloud-header-20261114",
+          "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+          "tool": "tools/world-map-cloud-header.py",
+          "previousSource": {
+            "revision": "world-map-cloud-idle-20261113",
+            "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+            "tool": "tools/world-map-cloud-idle.py",
+            "previousSource": {
+              "revision": "world-map-ordered-fit-20261113",
+              "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+              "tool": "tools/world-map-ordered.py",
+              "previousSource": {
+                "revision": "world-map-portrait-continent-20261113",
+                "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+                "selectedConcept": 1,
+                "previousCatalogRevision": "world-map-single-line-clean-20261105",
+                "tool": "tools/world-map-portrait.py"
+              }
+            }
+          }
+        }
+      },
+      "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+    }
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "8898a4d8fa3576cf634465d06a4e23fb29f11dddafaaf3761730bbd47121e80d",
+    "assets/scripts/WorldMapTravelModal.ts": "5ea36fc9c4b833c692b525ded7fa43a6ab20a2e5d93434ee1fca81a25f02e7d9",
+    "assets/resources/data/mengzhong-world-map.json": "0200dec0e1e27ad4e436fdee4ca0ce1fbd0c3182f104788efc9a088bb8200031",
+    "assets/resources/art/world-map-individual-previews-20261115.meta": "7701201c8f92017bec4e1e9a936b1945df3dc784bcb649ac87786604e81b462e",
+    "assets/resources/art/world-map-individual-previews-20261115/mengzhong.png": "f96cf0cdd9ceb635d19e874dc47b5dfeecc66c1c24a3562d3d841abc3df2ed62",
+    "assets/resources/art/world-map-individual-previews-20261115/mengzhong.png.meta": "d3b28843d3683839b71edd411d7898c67528e60a5fb6664262e60539e1d08d0e",
+    "assets/resources/art/world-map-individual-previews-20261115/newborn-forest.png": "56d85f43af6bd55b30f93222672591fce2a482063a0b9578a08739abb6ad30f2",
+    "assets/resources/art/world-map-individual-previews-20261115/newborn-forest.png.meta": "0c364506bf4330552999109b2c4796a78e8bbf09fedd06a15fdb94708b6f6567",
+    "assets/resources/art/world-map-individual-previews-20261115/centipede-cave.png": "20b7482fba8011c3e273773fde41da262c3576d0b500ff8212489eeb301aab5d",
+    "assets/resources/art/world-map-individual-previews-20261115/centipede-cave.png.meta": "111a1802ebda83199489a3c8d0b0475cb767d03f14a8ca14cfce20a0a18d4555",
+    "assets/resources/art/world-map-individual-previews-20261115/stone-tomb.png": "f64aaf25b221d03467e48ac0db62422c7a802d0273056f513c1a65068d13faaf",
+    "assets/resources/art/world-map-individual-previews-20261115/stone-tomb.png.meta": "b58817b84cf8e03684fa071dbd665b6dc26f57d9be4737da31e4fe617b41fdbe",
+    "assets/resources/art/world-map-individual-previews-20261115/woma.png": "ec5b2f9c9fcf9daab735128e122fd6ced214382fd79e694e66d68e5ac57aca2f",
+    "assets/resources/art/world-map-individual-previews-20261115/woma.png.meta": "0f16e438dda31e21dfd9584e92b9011690d60151367d8897588b2a595ac9785d",
+    "assets/resources/art/world-map-individual-previews-20261115/zuma.png": "395c0eb14bb2b47d5271f6018bd98516010e83736b2b12854f907bc37371c789",
+    "assets/resources/art/world-map-individual-previews-20261115/zuma.png.meta": "d8f4d29f6374150061d2449cbdbac438363da9085bcbb267be271c52b237e2e0",
+    "assets/resources/art/world-map-individual-previews-20261115/demon-dragon.png": "d7bd792402e0c08c859c65101843a2ac86dee37769580682884916d8d2bb41bb",
+    "assets/resources/art/world-map-individual-previews-20261115/demon-dragon.png.meta": "59fd0fc9e79e145a68d4bdaecffab4bbd1e506ce25179468ef2593bda42440b7",
+    "assets/resources/art/world-map-individual-previews-20261115/fire-dragon.png": "769c46de30964fb3467a761f584a0315f4dd5db55202313b3ded567990cd98d5",
+    "assets/resources/art/world-map-individual-previews-20261115/fire-dragon.png.meta": "5b28789a6ed9fee53d95ae703457fa51a383ceb1e89b4f9a99988423dbcf025a"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/scripts/WorldMapTravelModal.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [
+    "assets/resources/art/world-map-individual-previews-20261115.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/mengzhong.png",
+    "assets/resources/art/world-map-individual-previews-20261115/mengzhong.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/newborn-forest.png",
+    "assets/resources/art/world-map-individual-previews-20261115/newborn-forest.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/centipede-cave.png",
+    "assets/resources/art/world-map-individual-previews-20261115/centipede-cave.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/stone-tomb.png",
+    "assets/resources/art/world-map-individual-previews-20261115/stone-tomb.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/woma.png",
+    "assets/resources/art/world-map-individual-previews-20261115/woma.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/zuma.png",
+    "assets/resources/art/world-map-individual-previews-20261115/zuma.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/demon-dragon.png",
+    "assets/resources/art/world-map-individual-previews-20261115/demon-dragon.png.meta",
+    "assets/resources/art/world-map-individual-previews-20261115/fire-dragon.png",
+    "assets/resources/art/world-map-individual-previews-20261115/fire-dragon.png.meta"
+  ],
+  "ownRemoved": [],
+  "imageGenerationCalls": 8,
+  "generationRoute": "built-in image_gen only",
+  "pngEdits": 0,
+  "scope": "Eight standalone no-text region illustrations, full native aspect fit. Preserve 78px titles, 928x1120 outer panel, compact limits, attached 52px close, disabled travel/live balances, region geometry/order, map/footer and storage.",
+  "images": [
+    {
+      "id": "mengzhong",
+      "name": "盟重省",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/mengzhong.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/mengzhong.png",
+      "sha256": "f96cf0cdd9ceb635d19e874dc47b5dfeecc66c1c24a3562d3d841abc3df2ed62",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "newborn-forest",
+      "name": "森林试炼场",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/newborn-forest.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/newborn-forest.png",
+      "sha256": "56d85f43af6bd55b30f93222672591fce2a482063a0b9578a08739abb6ad30f2",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "centipede-cave",
+      "name": "蜈蚣洞",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/centipede-cave.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/centipede-cave.png",
+      "sha256": "20b7482fba8011c3e273773fde41da262c3576d0b500ff8212489eeb301aab5d",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "stone-tomb",
+      "name": "石墓",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/stone-tomb.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/stone-tomb.png",
+      "sha256": "f64aaf25b221d03467e48ac0db62422c7a802d0273056f513c1a65068d13faaf",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "woma",
+      "name": "沃玛",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/woma.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/woma.png",
+      "sha256": "ec5b2f9c9fcf9daab735128e122fd6ced214382fd79e694e66d68e5ac57aca2f",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "zuma",
+      "name": "祖玛",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/zuma.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/zuma.png",
+      "sha256": "395c0eb14bb2b47d5271f6018bd98516010e83736b2b12854f907bc37371c789",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "demon-dragon",
+      "name": "魔龙",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/demon-dragon.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/demon-dragon.png",
+      "sha256": "d7bd792402e0c08c859c65101843a2ac86dee37769580682884916d8d2bb41bb",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    },
+    {
+      "id": "fire-dragon",
+      "name": "火龙",
+      "original": "art-source/ui/world-map-individual-previews-20261115/originals/fire-dragon.png",
+      "runtime": "assets/resources/art/world-map-individual-previews-20261115/fire-dragon.png",
+      "sha256": "769c46de30964fb3467a761f584a0315f4dd5db55202313b3ded567990cd98d5",
+      "size": [
+        1942,
+        809
+      ],
+      "route": "built-in image_gen"
+    }
+  ]
+}

@@ -1,0 +1,1621 @@
+{
+  "status": "pass",
+  "base": "http://127.0.0.1:9641/",
+  "phase": "after",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "member": {
+        "snapshot": {
+          "open": true,
+          "revision": "membership-first-faithful-20261115",
+          "configured": true,
+          "level": 0,
+          "nextLevel": 1,
+          "bonuses": [
+            {
+              "id": "attack",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "defense",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "experience",
+              "current": 0,
+              "next": 200
+            },
+            {
+              "id": "equipmentDrop",
+              "current": 0,
+              "next": 0
+            }
+          ],
+          "probability": 1,
+          "yuanbaoCost": 100,
+          "yuanbao": 100,
+          "goldCost": 0,
+          "permanentProbabilityLineVisible": false,
+          "costOwnedCaptionVisible": false,
+          "resourceOrder": "cost/owned",
+          "noticeVisible": false,
+          "topRightClose": false,
+          "values": {
+            "MembershipLevel": {
+              "value": "Lv.0",
+              "sourceGlyphs": true
+            },
+            "MembershipNextLevel": {
+              "value": "Lv.1",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-2": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-2": {
+              "value": "+2%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipGoldValue": {
+              "value": "0/100000",
+              "sourceGlyphs": true
+            },
+            "MembershipYuanbaoValue": {
+              "value": "100/100",
+              "sourceGlyphs": true
+            },
+            "MembershipUpgradeLabel": {
+              "value": "升级会员",
+              "sourceGlyphs": true
+            }
+          }
+        },
+        "panel": {
+          "x": 8.460455037919823,
+          "y": 106.98591549295779,
+          "w": 373.53629469122427,
+          "h": 562.8190682556879
+        },
+        "button": {
+          "x": 85.2708559046587,
+          "y": 600.7670639219936,
+          "w": 220.37269772481048,
+          "h": 47.549295774647874
+        },
+        "buttonArt": null,
+        "close": {
+          "x": 170.76814734561214,
+          "y": 683.0639219934994,
+          "w": 49.37811484290353,
+          "h": 49.37811484290353
+        },
+        "texts": [],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "visual": {
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-membership-sizing-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "panel": {
+          "x": 13.647189117611626,
+          "y": 106.98591549295779,
+          "w": 362.70562176477677,
+          "h": 562.819068255688
+        },
+        "button": {
+          "x": 91.42565757794632,
+          "y": 578.3468851570964,
+          "w": 207.14868484410735,
+          "h": 50.02836162272786
+        },
+        "buttonArt": {
+          "x": 91.42565757794632,
+          "y": 578.3468851570964,
+          "w": 207.14868484410735,
+          "h": 50.02836162272786
+        },
+        "close": {
+          "x": 169,
+          "y": 683.8049837486457,
+          "w": 52,
+          "h": 52.00000000000003
+        },
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 21.036926062357054,
+            "bounds": {
+              "x": 44.91491513181655,
+              "y": 110.50353466955576,
+              "w": 300.170169736367,
+              "h": 33.612805465270185
+            }
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 50.3867671843024,
+              "y": 267.3111806307932,
+              "w": 128.97936980859515,
+              "h": 29.548001083423625
+            }
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 210.63386300710246,
+              "y": 267.3111806307932,
+              "w": 128.97936980859512,
+              "h": 29.548001083423625
+            }
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 17.19724930781269,
+            "bounds": {
+              "x": 46.47830143252679,
+              "y": 290.0584513061274,
+              "w": 136.79630131214637,
+              "h": 30.955048754062773
+            }
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 17.19724930781269,
+            "bounds": {
+              "x": 206.72539725532684,
+              "y": 290.0584513061274,
+              "w": 136.79630131214637,
+              "h": 30.955048754062773
+            }
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 50.3867671843024,
+              "y": 313.4310765017456,
+              "w": 128.97936980859515,
+              "h": 29.548001083423625
+            }
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 210.63386300710246,
+              "y": 313.4310765017456,
+              "w": 128.97936980859512,
+              "h": 29.548001083423625
+            }
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 44.91491513181655,
+              "y": 365.8045175755386,
+              "w": 93.80317804261466,
+              "h": 29.548001083423685
+            }
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 152.0068767304683,
+              "y": 365.8045175755386,
+              "w": 85.98624653906342,
+              "h": 29.548001083423685
+            }
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 251.28190682556883,
+              "y": 365.8045175755386,
+              "w": 93.80317804261463,
+              "h": 29.548001083423685
+            }
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 16.806402732635128,
+            "bounds": {
+              "x": 42.96068225592874,
+              "y": 402.1923337245696,
+              "w": 97.71164379439028,
+              "h": 30.251524918743204
+            }
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 17.19724930781269,
+            "bounds": {
+              "x": 152.0068767304683,
+              "y": 401.8405718069098,
+              "w": 85.98624653906342,
+              "h": 30.955048754062886
+            }
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 17.19724930781269,
+            "bounds": {
+              "x": 251.28190682556883,
+              "y": 401.8405718069098,
+              "w": 93.80317804261463,
+              "h": 30.955048754062886
+            }
+          },
+          {
+            "name": "EnhancementProbability",
+            "text": "升级成功率 100%",
+            "fontCSS": 16.806402732635128,
+            "bounds": {
+              "x": 42.56983568075119,
+              "y": 476.4531830083062,
+              "w": 304.86032863849766,
+              "h": 30.251524918743257
+            }
+          },
+          {
+            "name": "YuanbaoName",
+            "text": "消耗元宝",
+            "fontCSS": 16.415556157457566,
+            "bounds": {
+              "x": 189.1373013723366,
+              "y": 514.326216143012,
+              "w": 113.34550680149272,
+              "h": 29.548001083423625
+            }
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80",
+            "fontCSS": 17.97894245816781,
+            "bounds": {
+              "x": 189.1373013723366,
+              "y": 535.1974232574936,
+              "w": 113.34550680149272,
+              "h": 32.36209642470209
+            }
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 26.577567112074156,
+            "bounds": {
+              "x": 105.10528770916095,
+              "y": 578.6595624172385,
+              "w": 179.78942458167808,
+              "h": 47.839620801733446
+            }
+          }
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "realUpgrade": true,
+      "allStorageReload": true,
+      "insufficientAndMaxAtomic": true,
+      "equipmentReturn": true,
+      "resize": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "dpr": 3,
+      "member": {
+        "snapshot": {
+          "open": true,
+          "revision": "membership-first-faithful-20261115",
+          "configured": true,
+          "level": 0,
+          "nextLevel": 1,
+          "bonuses": [
+            {
+              "id": "attack",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "defense",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "experience",
+              "current": 0,
+              "next": 200
+            },
+            {
+              "id": "equipmentDrop",
+              "current": 0,
+              "next": 0
+            }
+          ],
+          "probability": 1,
+          "yuanbaoCost": 100,
+          "yuanbao": 100,
+          "goldCost": 0,
+          "permanentProbabilityLineVisible": false,
+          "costOwnedCaptionVisible": false,
+          "resourceOrder": "cost/owned",
+          "noticeVisible": false,
+          "topRightClose": false,
+          "values": {
+            "MembershipLevel": {
+              "value": "Lv.0",
+              "sourceGlyphs": true
+            },
+            "MembershipNextLevel": {
+              "value": "Lv.1",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-2": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-2": {
+              "value": "+2%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipGoldValue": {
+              "value": "0/100000",
+              "sourceGlyphs": true
+            },
+            "MembershipYuanbaoValue": {
+              "value": "100/100",
+              "sourceGlyphs": true
+            },
+            "MembershipUpgradeLabel": {
+              "value": "升级会员",
+              "sourceGlyphs": true
+            }
+          }
+        },
+        "panel": {
+          "x": 34.65769230769233,
+          "y": 71.9999999999999,
+          "w": 250.99182692307699,
+          "h": 378.7692307692309
+        },
+        "button": {
+          "x": 86.26923076923079,
+          "y": 398.02287227639334,
+          "w": 148.07596153846154,
+          "h": 44.5696400625978
+        },
+        "buttonArt": null,
+        "close": {
+          "x": 138.05721153846156,
+          "y": 454.0228722763934,
+          "w": 44.49999999999998,
+          "h": 44.56964006259781
+        },
+        "texts": [],
+        "canvas": {
+          "x": 0.25,
+          "y": 0,
+          "width": 319.5,
+          "height": 568,
+          "top": 0,
+          "right": 319.75,
+          "bottom": 568,
+          "left": 0.25
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "visual": {
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-membership-sizing-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "panel": {
+          "x": 38.14283653846156,
+          "y": 71.9999999999999,
+          "w": 243.71432692307684,
+          "h": 378.7692307692309
+        },
+        "button": {
+          "x": 90.40485276442308,
+          "y": 383.76859877211984,
+          "w": 139.19029447115383,
+          "h": 44.56964006259784
+        },
+        "buttonArt": {
+          "x": 90.40485276442308,
+          "y": 389.21923076923076,
+          "w": 139.19029447115383,
+          "h": 33.66837606837606
+        },
+        "close": {
+          "x": 134,
+          "y": 464.7911400024076,
+          "w": 52.00000000000004,
+          "h": 52.08137715179967
+        },
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 14.135430961538463,
+            "bounds": {
+              "x": 59.15269230769233,
+              "y": 74.36730769230766,
+              "w": 201.69461538461536,
+              "h": 22.62094017094006
+            }
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 62.8294170673077,
+              "y": 176.81912393162392,
+              "w": 86.6656550480769,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 170.5049278846154,
+              "y": 176.81912393162392,
+              "w": 86.66565504807691,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 60.20318509615384,
+              "y": 192.60117521367516,
+              "w": 91.91811899038463,
+              "h": 26.040384615384653
+            }
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 167.87869591346154,
+              "y": 192.60117521367516,
+              "w": 91.91811899038463,
+              "h": 26.040384615384653
+            }
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 62.8294170673077,
+              "y": 207.85715811965807,
+              "w": 86.6656550480769,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 170.5049278846154,
+              "y": 207.85715811965807,
+              "w": 86.66565504807691,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 59.15269230769233,
+              "y": 243.10373931623934,
+              "w": 63.02956730769229,
+              "h": 26.04038461538454
+            }
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 131.1114483173077,
+              "y": 243.10373931623934,
+              "w": 57.777103365384555,
+              "h": 26.04038461538454
+            }
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 197.81774038461535,
+              "y": 243.10373931623934,
+              "w": 63.02956730769231,
+              "h": 26.04038461538454
+            }
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 57.83957632211539,
+              "y": 267.828952991453,
+              "w": 65.65579927884615,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 131.1114483173077,
+              "y": 267.828952991453,
+              "w": 57.777103365384555,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 197.81774038461535,
+              "y": 267.828952991453,
+              "w": 63.02956730769231,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "EnhancementProbability",
+            "text": "升级成功率 100%",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 57.576953125,
+              "y": 317.80544871794865,
+              "w": 204.84609374999997,
+              "h": 26.040384615384596
+            }
+          },
+          {
+            "name": "YuanbaoName",
+            "text": "消耗元宝",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 156.06065204326924,
+              "y": 343.0567307692308,
+              "w": 76.16072716346153,
+              "h": 26.040384615384625
+            }
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80",
+            "fontCSS": 14.444275841346151,
+            "bounds": {
+              "x": 156.06065204326924,
+              "y": 358.0496794871795,
+              "w": 76.16072716346153,
+              "h": 26.040384615384625
+            }
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 17.85837740384615,
+            "bounds": {
+              "x": 99.59666466346154,
+              "y": 389.42965811965814,
+              "w": 120.80667067307692,
+              "h": 32.1953846153846
+            }
+          }
+        ],
+        "canvas": {
+          "x": 0.25,
+          "y": 0,
+          "width": 319.5,
+          "height": 568,
+          "top": 0,
+          "right": 319.75,
+          "bottom": 568,
+          "left": 0.25
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "realUpgrade": true,
+      "allStorageReload": true,
+      "insufficientAndMaxAtomic": true,
+      "equipmentReturn": true,
+      "resize": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 390,
+      "height": 1000,
+      "dpr": 1,
+      "member": {
+        "snapshot": {
+          "open": true,
+          "revision": "membership-first-faithful-20261115",
+          "configured": true,
+          "level": 0,
+          "nextLevel": 1,
+          "bonuses": [
+            {
+              "id": "attack",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "defense",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "experience",
+              "current": 0,
+              "next": 200
+            },
+            {
+              "id": "equipmentDrop",
+              "current": 0,
+              "next": 0
+            }
+          ],
+          "probability": 1,
+          "yuanbaoCost": 100,
+          "yuanbao": 100,
+          "goldCost": 0,
+          "permanentProbabilityLineVisible": false,
+          "costOwnedCaptionVisible": false,
+          "resourceOrder": "cost/owned",
+          "noticeVisible": false,
+          "topRightClose": false,
+          "values": {
+            "MembershipLevel": {
+              "value": "Lv.0",
+              "sourceGlyphs": true
+            },
+            "MembershipNextLevel": {
+              "value": "Lv.1",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-2": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-2": {
+              "value": "+2%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipGoldValue": {
+              "value": "0/100000",
+              "sourceGlyphs": true
+            },
+            "MembershipYuanbaoValue": {
+              "value": "100/100",
+              "sourceGlyphs": true
+            },
+            "MembershipUpgradeLabel": {
+              "value": "升级会员",
+              "sourceGlyphs": true
+            }
+          }
+        },
+        "panel": {
+          "x": 8.2394366197183,
+          "y": 107.112676056338,
+          "w": 373.97887323943667,
+          "h": 563.4859154929577
+        },
+        "button": {
+          "x": 85.14084507042251,
+          "y": 601.4788732394366,
+          "w": 220.63380281690144,
+          "h": 47.6056338028169
+        },
+        "buttonArt": null,
+        "close": {
+          "x": 170.7394366197183,
+          "y": 683.8732394366197,
+          "w": 49.43661971830983,
+          "h": 49.436619718309885
+        },
+        "texts": [],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 1000,
+          "top": 0,
+          "right": 390,
+          "bottom": 1000,
+          "left": 0
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "visual": {
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-membership-sizing-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "panel": {
+          "x": 13.432316118935866,
+          "y": 107.11267605633812,
+          "w": 363.1353677621283,
+          "h": 563.4859154929575
+        },
+        "button": {
+          "x": 91.3029391627543,
+          "y": 579.0321302816901,
+          "w": 207.39412167449143,
+          "h": 50.08763693270731
+        },
+        "buttonArt": {
+          "x": 91.3029391627543,
+          "y": 579.0321302816901,
+          "w": 207.39412167449143,
+          "h": 50.08763693270731
+        },
+        "close": {
+          "x": 169,
+          "y": 684.5985915492959,
+          "w": 52,
+          "h": 52
+        },
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 21.061851330203442,
+            "bounds": {
+              "x": 44.73708920187798,
+              "y": 110.63446302816904,
+              "w": 300.5258215962441,
+              "h": 33.65263106416273
+            }
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 50.21542449139283,
+              "y": 267.62790003912363,
+              "w": 129.1321889671361,
+              "h": 29.583010563380412
+            }
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 210.65238654147106,
+              "y": 267.62790003912363,
+              "w": 129.13218896713613,
+              "h": 29.583010563380412
+            }
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 17.21762519561815,
+            "bounds": {
+              "x": 46.30232785602505,
+              "y": 290.40212245696404,
+              "w": 136.9583822378717,
+              "h": 30.991725352112667
+            }
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 17.21762519561815,
+            "bounds": {
+              "x": 206.7392899061033,
+              "y": 290.40212245696404,
+              "w": 136.95838223787172,
+              "h": 30.991725352112667
+            }
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 50.21542449139283,
+              "y": 313.8024403364632,
+              "w": 129.1321889671361,
+              "h": 29.5830105633803
+            }
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 210.65238654147106,
+              "y": 313.8024403364632,
+              "w": 129.13218896713613,
+              "h": 29.5830105633803
+            }
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 44.73708920187796,
+              "y": 366.2379352503913,
+              "w": 93.9143192488263,
+              "h": 29.5830105633803
+            }
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 151.95593701095464,
+              "y": 366.2379352503913,
+              "w": 86.08812597809077,
+              "h": 29.5830105633803
+            }
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 251.3485915492958,
+              "y": 366.2379352503913,
+              "w": 93.9143192488263,
+              "h": 29.5830105633803
+            }
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 16.826315532081377,
+            "bounds": {
+              "x": 42.78054088419408,
+              "y": 402.6688649256651,
+              "w": 97.82741588419402,
+              "h": 30.28736795774637
+            }
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 17.21762519561815,
+            "bounds": {
+              "x": 151.95593701095464,
+              "y": 402.31668622848207,
+              "w": 86.08812597809077,
+              "h": 30.991725352112667
+            }
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 17.21762519561815,
+            "bounds": {
+              "x": 251.3485915492958,
+              "y": 402.31668622848207,
+              "w": 93.9143192488263,
+              "h": 30.991725352112667
+            }
+          },
+          {
+            "name": "EnhancementProbability",
+            "text": "升级成功率 100%",
+            "fontCSS": 16.826315532081377,
+            "bounds": {
+              "x": 42.38923122065728,
+              "y": 477.01770099765264,
+              "w": 305.22153755868544,
+              "h": 30.28736795774654
+            }
+          },
+          {
+            "name": "YuanbaoName",
+            "text": "消耗元宝",
+            "fontCSS": 16.4350058685446,
+            "bounds": {
+              "x": 189.13035504694835,
+              "y": 514.9356073943661,
+              "w": 113.47980242566508,
+              "h": 29.583010563380242
+            }
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80",
+            "fontCSS": 18.000244522691705,
+            "bounds": {
+              "x": 189.13035504694835,
+              "y": 535.83154342723,
+              "w": 113.47980242566508,
+              "h": 32.40044014084509
+            }
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 26.609057120500776,
+            "bounds": {
+              "x": 104.99877738654148,
+              "y": 579.3451780125196,
+              "w": 180.00244522691702,
+              "h": 47.896302816901425
+            }
+          }
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 1000,
+          "top": 0,
+          "right": 390,
+          "bottom": 1000,
+          "left": 0
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "realUpgrade": true,
+      "allStorageReload": true,
+      "insufficientAndMaxAtomic": true,
+      "equipmentReturn": true,
+      "resize": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "member": {
+        "snapshot": {
+          "open": true,
+          "revision": "membership-first-faithful-20261115",
+          "configured": true,
+          "level": 0,
+          "nextLevel": 1,
+          "bonuses": [
+            {
+              "id": "attack",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "defense",
+              "current": 0,
+              "next": 0
+            },
+            {
+              "id": "experience",
+              "current": 0,
+              "next": 200
+            },
+            {
+              "id": "equipmentDrop",
+              "current": 0,
+              "next": 0
+            }
+          ],
+          "probability": 1,
+          "yuanbaoCost": 100,
+          "yuanbao": 100,
+          "goldCost": 0,
+          "permanentProbabilityLineVisible": false,
+          "costOwnedCaptionVisible": false,
+          "resourceOrder": "cost/owned",
+          "noticeVisible": false,
+          "topRightClose": false,
+          "values": {
+            "MembershipLevel": {
+              "value": "Lv.0",
+              "sourceGlyphs": true
+            },
+            "MembershipNextLevel": {
+              "value": "Lv.1",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-0": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-1": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-2": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-2": {
+              "value": "+2%",
+              "sourceGlyphs": true
+            },
+            "MembershipCurrent-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipNext-3": {
+              "value": "+0%",
+              "sourceGlyphs": true
+            },
+            "MembershipGoldValue": {
+              "value": "0/100000",
+              "sourceGlyphs": true
+            },
+            "MembershipYuanbaoValue": {
+              "value": "100/100",
+              "sourceGlyphs": true
+            },
+            "MembershipUpgradeLabel": {
+              "value": "升级会员",
+              "sourceGlyphs": true
+            }
+          }
+        },
+        "panel": {
+          "x": 440.985144677735,
+          "y": 114.08450704225356,
+          "w": 398.5174921526728,
+          "h": 600.1625135427952
+        },
+        "button": {
+          "x": 522.9324380457265,
+          "y": 640.6283856988082,
+          "w": 235.11068692483278,
+          "h": 50.7042253521127
+        },
+        "buttonArt": null,
+        "close": {
+          "x": 614.1475800684314,
+          "y": 728.3856988082341,
+          "w": 52.68040287942306,
+          "h": 52.65438786565545
+        },
+        "texts": [],
+        "canvas": {
+          "x": 386.875,
+          "y": 0,
+          "width": 506.25,
+          "height": 900,
+          "top": 0,
+          "right": 893.125,
+          "bottom": 900,
+          "left": 386.875
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "visual": {
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-membership-sizing-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "panel": {
+          "x": 446.51875489788836,
+          "y": 114.08450704225356,
+          "w": 386.9624902042233,
+          "h": 600.1625135427952
+        },
+        "button": {
+          "x": 529.4988578619406,
+          "y": 616.7206121343445,
+          "w": 221.00228427611884,
+          "h": 53.3477789815818
+        },
+        "buttonArt": {
+          "x": 529.4988578619406,
+          "y": 616.7206121343445,
+          "w": 221.00228427611884,
+          "h": 53.3477789815818
+        },
+        "close": {
+          "x": 613.9871541501976,
+          "y": 728.2470205850487,
+          "w": 52.02569169960477,
+          "h": 51.99999999999994
+        },
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 22.44382443184495,
+            "bounds": {
+              "x": 479.8775902603214,
+              "y": 117.83552275189595,
+              "w": 320.2448194793571,
+              "h": 35.84303900325028
+            }
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 485.7153864487472,
+              "y": 285.0474674972914,
+              "w": 137.6051958700363,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 656.6794176812165,
+              "y": 285.0474674972914,
+              "w": 137.60519587003634,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 18.34735944933817,
+            "bounds": {
+              "x": 481.54553202844306,
+              "y": 309.30403575297953,
+              "w": 145.94490471064455,
+              "h": 33.00893824485365
+            }
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 18.34735944933817,
+            "bounds": {
+              "x": 652.5095632609124,
+              "y": 309.30403575297953,
+              "w": 145.94490471064447,
+              "h": 33.00893824485365
+            }
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 485.7153864487472,
+              "y": 334.2274512459372,
+              "w": 137.6051958700363,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 656.6794176812165,
+              "y": 334.2274512459372,
+              "w": 137.60519587003634,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 479.8775902603214,
+              "y": 390.0759073672806,
+              "w": 100.0765060872991,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 594.1316013766545,
+              "y": 390.0759073672806,
+              "w": 91.73679724669086,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 700.0459036523795,
+              "y": 390.0759073672806,
+              "w": 100.07650608729908,
+              "h": 31.508531960996834
+            }
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 17.930374007307755,
+            "bounds": {
+              "x": 477.7926630501694,
+              "y": 428.8780809859155,
+              "w": 104.24636050760327,
+              "h": 32.25873510292524
+            }
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 18.34735944933817,
+            "bounds": {
+              "x": 594.1316013766545,
+              "y": 428.5029794149512,
+              "w": 91.73679724669086,
+              "h": 33.00893824485388
+            }
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 18.34735944933817,
+            "bounds": {
+              "x": 700.0459036523795,
+              "y": 428.5029794149512,
+              "w": 100.07650608729908,
+              "h": 33.00893824485388
+            }
+          },
+          {
+            "name": "EnhancementProbability",
+            "text": "升级成功率 100%",
+            "fontCSS": 17.930374007307755,
+            "bounds": {
+              "x": 477.375677608139,
+              "y": 508.06619041170103,
+              "w": 325.24864478372217,
+              "h": 32.258735102925186
+            }
+          },
+          {
+            "name": "YuanbaoName",
+            "text": "消耗元宝",
+            "fontCSS": 17.513388565277346,
+            "bounds": {
+              "x": 633.7452183695439,
+              "y": 548.4521262188516,
+              "w": 120.92577818881978,
+              "h": 31.508531960996777
+            }
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80",
+            "fontCSS": 19.181330333398996,
+            "bounds": {
+              "x": 633.7452183695439,
+              "y": 570.7081527627303,
+              "w": 120.92577818881978,
+              "h": 34.50934452871081
+            }
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 28.355010058068082,
+            "bounds": {
+              "x": 544.093348333005,
+              "y": 617.0540357529794,
+              "w": 191.81330333398998,
+              "h": 51.01381365113755
+            }
+          }
+        ],
+        "canvas": {
+          "x": 386.875,
+          "y": 0,
+          "width": 506.25,
+          "height": 900,
+          "top": 0,
+          "right": 893.125,
+          "bottom": 900,
+          "left": 386.875
+        },
+        "paused": true,
+        "panels": [
+          {
+            "name": "main",
+            "active": false
+          },
+          {
+            "name": "detailRoot",
+            "active": false
+          }
+        ]
+      },
+      "realUpgrade": true,
+      "allStorageReload": true,
+      "insufficientAndMaxAtomic": true,
+      "equipmentReturn": true,
+      "resize": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "isolatedBrowser": true,
+  "realUserStorageAccessed": false
+}

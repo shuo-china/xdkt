@@ -1,0 +1,56 @@
+{
+  "version": "pickup-exp-legends-badge-20261115",
+  "request": "EXP still feels too big; redo it using Let's Go Legends as reference.",
+  "previousSource": "art-source/ui/pickup-feed-lets-go-legends-size-20261115/source.json",
+  "reference": "reference.json",
+  "change": "Replace the wide generated green EXP wordmark with the already-imported original teal circular EXP badge. Preserve original64x64canvas and alpha inset.",
+  "receipts": [
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Exp_5378858931810703572.png",
+      "master": "art-source/ui/pickup-original-reference-20261102/experience.png",
+      "runtime": "assets/resources/art/pickup-original/experience.png",
+      "sha256": "6e703e6d1350116e49d93d8874f3babfe6cb3f3d94fa216e303b5b479b0f489a"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/gold.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/gold.png",
+      "sha256": "9182877fdfa704bebdf06e3cad5c3f1786a913066cd7d20f43ceb833bf42bdd0"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/yuanbao.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/yuanbao.png",
+      "sha256": "f8611a257ddec8c2121b4fd772918a9dcb21df0e81ff817f8cd451c2de849e05"
+    }
+  ],
+  "runtimeSha256": {
+    "assets/scripts/PickupFeed.ts": "13bda4a7b7b2318b30196c5f1be7e06fe0d999c73e93f23a2aa31f29cd349629"
+  },
+  "runtimeFiles": [
+    "assets/scripts/PickupFeed.ts"
+  ],
+  "resourceIconHeightBeforeRowScale": 40.666666666666664,
+  "newestBadgeFrameCssAt390": [
+    19.825,
+    19.825
+  ],
+  "newestVisibleBadgeCssAt390": [
+    18.895703125,
+    17.96640625
+  ],
+  "previousVisibleExpCssAt390": [
+    46.28823529411764,
+    19.825
+  ],
+  "resourceLabelLeft": 85.86524822695034,
+  "preserved": "Gold/yuanbao art/frame geometry and size, equipment rows, font/amount formatting, lifetime/row shrinking, settlement and storage. Shared amount column follows the smaller widest icon; width146 and gap>=14 stay.",
+  "imageGenerationCalls": 0,
+  "runtimeAdded": 0,
+  "runtimeDeleted": 0,
+  "runtimePngChanged": 0,
+  "originalPngReuse": true,
+  "oldWordmarkRetained": true,
+  "limitations": [
+    "Uses an existing original game badge; no new image was generated.",
+    "No physical phone/native touch test; production browser profile/save were not opened."
+  ]
+}

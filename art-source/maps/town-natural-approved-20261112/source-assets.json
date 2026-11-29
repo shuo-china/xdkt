@@ -1,0 +1,873 @@
+{
+  "revision": "town-natural-approved-20261112",
+  "art_source": "existing",
+  "route": "original-game-png-composition",
+  "originals": {
+    "tree-broad-a": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Tree1.prefab(1fc09846d2ce754fef405162f97f9ee6)_589f5d61eab0\\tree1_-7459948023220584796.png",
+      "copy": "sources\\tree-broad-a.png",
+      "sha256": "979f068224d54ed955724f78ccb9e3bd27511968a934828922d242b7c3ddbf00",
+      "art_source": "existing"
+    },
+    "tree-broad-b": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\tree5.prefab(5672694b43a048b94ea663b1f5933778)_f692dc6350ae\\tree5_-5839026745600953410.png",
+      "copy": "sources\\tree-broad-b.png",
+      "sha256": "b02adba4ac55fdc95d3a2a1f13546d1b7e7343b073e111cc1121accfb8a18496",
+      "art_source": "existing"
+    },
+    "tree-pine": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_1.prefab(b84388f944f8ae5171f502fa15a77385)_5f22f58ec3ab\\village_shu_1_7573842544605613069.png",
+      "copy": "sources\\tree-pine.png",
+      "sha256": "59faa31d7e0d12d680a4e74940f119c21551840d261f2cb87a07a5c69b82f020",
+      "art_source": "existing"
+    },
+    "bush-small": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_2.prefab(0c0451777b8c3adccd5f063fe002267c)_747a93fc83b8\\Dec_Grass_3_-4576032545097335053.png",
+      "copy": "sources\\bush-small.png",
+      "sha256": "e261b869bd0b852ec615b63b457449bdc8db1c718f12607592c268a9dd3200ce",
+      "art_source": "existing"
+    },
+    "bush-wide": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_2.prefab(0c0451777b8c3adccd5f063fe002267c)_747a93fc83b8\\Dec_Grass_3_1_-2850963881272935560.png",
+      "copy": "sources\\bush-wide.png",
+      "sha256": "80a7ac3b8da58a513e5855b6e6d10c706ccea2cc1a1e421468b780ab10774e0d",
+      "art_source": "existing"
+    },
+    "grass-sprigs": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_2.prefab(0c0451777b8c3adccd5f063fe002267c)_747a93fc83b8\\Dec_Grass_7_1889894370351988462.png",
+      "copy": "sources\\grass-sprigs.png",
+      "sha256": "74ac3cd8018c22adfe5779342c5408140de8040171ac66b523b33b2cf57903e8",
+      "art_source": "existing"
+    },
+    "grass-specks": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_2.prefab(0c0451777b8c3adccd5f063fe002267c)_747a93fc83b8\\Dec_Grass_1_-5596169086952776170.png",
+      "copy": "sources\\grass-specks.png",
+      "sha256": "f68b03ee69846580e03db094a19de6d98af17c1c9623ad4e1861f9518ffea1da",
+      "art_source": "existing"
+    },
+    "pebbles": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\field_map_2.prefab(0c0451777b8c3adccd5f063fe002267c)_747a93fc83b8\\Dec_Stone_5_-8997824539986410995.png",
+      "copy": "sources\\pebbles.png",
+      "sha256": "29855f57866f8404b7a948e77f46875425b6a4ef936f382f46f19c9d9a18fe03",
+      "art_source": "existing"
+    },
+    "boulder": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Dec_Stone_1_3713355532728402868.png",
+      "copy": "sources\\boulder.png",
+      "sha256": "f19d47899fab63b2b8bc015cd7d41e7dbb7c97079d2a5ddb812817534476bc1e",
+      "art_source": "existing"
+    },
+    "mossy-slab": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Dec_Stone_2_-5429619351852800985.png",
+      "copy": "sources\\mossy-slab.png",
+      "sha256": "62c57220aad2b1618432263f23b751936d49b3fa1b3d2d3c8fc367fdcb1e9433",
+      "art_source": "existing"
+    },
+    "reeds": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Dec_water_7_895447620259462653.png",
+      "copy": "sources\\reeds.png",
+      "sha256": "727bed01c72a3ee870e263529c6c0fc0b2dcd91de27523a1df64c1b5617aeca9",
+      "art_source": "existing"
+    },
+    "subject-smith-workshop": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\smith-workshop.png",
+      "copy": "sources\\subject-smith-workshop.png",
+      "sha256": "70cc9afe474873a39914eeecbb31b964e358492ddd0718fea7ba681e817593a9",
+      "art_source": "existing"
+    },
+    "subject-vip-npc": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\vip-npc.png",
+      "copy": "sources\\subject-vip-npc.png",
+      "sha256": "38747117988a039f542ccb07a1311d978125e587514bfcfc11c4716f85e66f11",
+      "art_source": "existing"
+    },
+    "subject-merchant-house": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\merchant-house.png",
+      "copy": "sources\\subject-merchant-house.png",
+      "sha256": "927ae483392fa84650107db8453cd35033052fd0e1db96bf4d8842de7ddf60f7",
+      "art_source": "existing"
+    },
+    "subject-recycle-npc": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\recycle-npc.png",
+      "copy": "sources\\subject-recycle-npc.png",
+      "sha256": "139c2d0ee1ea83a9c0c9f39faa31ddbd0537dd4b845d085a3fa4cc2f9405c320",
+      "art_source": "existing"
+    },
+    "subject-blood-crystals": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\blood-crystals.png",
+      "copy": "sources\\subject-blood-crystals.png",
+      "sha256": "ecdaf569a528c06f12b8397ef76d1cc31d5d18054e625e3c28d4fad0eb74d0b7",
+      "art_source": "existing"
+    },
+    "subject-altar-base": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\altar-base.png",
+      "copy": "sources\\subject-altar-base.png",
+      "sha256": "728af966432ce34cbf19ee6f8ab29d911578da6ac185752433e113e994799b89",
+      "art_source": "existing"
+    },
+    "subject-bloodstone-npc": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\bloodstone-npc.png",
+      "copy": "sources\\subject-bloodstone-npc.png",
+      "sha256": "3080ffcc2a5c62a69fe129a4d8007278b92c0786632f3395e644398779ebda7d",
+      "art_source": "existing"
+    },
+    "subject-portal-crystal": {
+      "original": "E:\\game\\outputs\\town-layout-editor-20261112\\assets\\portal-crystal.png",
+      "copy": "sources\\subject-portal-crystal.png",
+      "sha256": "a94c650f5bf6a9206986d998c3d75f2fe654a5759499bc883038ea344e9a310c",
+      "art_source": "existing"
+    },
+    "water-1": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_1_-5971332905109491321.png",
+      "copy": "sources\\water-1.png",
+      "sha256": "66f96a07d5f72715f92371704c28a73ca4468cf9838760d59a1471645c1d0b42",
+      "art_source": "existing"
+    },
+    "water-2": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_2_4751014840162171786.png",
+      "copy": "sources\\water-2.png",
+      "sha256": "a2a74a3bcf3941c8356122cb5227f15d812058f7204fea771b32e75802e4f97d",
+      "art_source": "existing"
+    },
+    "water-3": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_3_-625339296646679909.png",
+      "copy": "sources\\water-3.png",
+      "sha256": "54a96d603dbe11d44e2b189ca7a1dd281ef7d3749af5b9b5e9a597cd77d85e8a",
+      "art_source": "existing"
+    },
+    "water-4": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_4_5661632419009062568.png",
+      "copy": "sources\\water-4.png",
+      "sha256": "acba433026f64983bf01541e47a8f288fcd3afd58f3153db999ea093ec281477",
+      "art_source": "existing"
+    },
+    "water-5": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_5_-745792956320311352.png",
+      "copy": "sources\\water-5.png",
+      "sha256": "0b9213c8bffe4ee1fe580841e2f5e17b11744ad8bbeff399c3750dbfae3dd0e6",
+      "art_source": "existing"
+    },
+    "water-6": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_6_9057278565254271897.png",
+      "copy": "sources\\water-6.png",
+      "sha256": "8b8ced92e781bff4abb143f612fc3383881b652105b5ff026380294585c2b960",
+      "art_source": "existing"
+    },
+    "water-7": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_7_5482616816571500517.png",
+      "copy": "sources\\water-7.png",
+      "sha256": "cfc90d5f0568d894a327c3305482638c7b40db4cef5591152b2e20fdbe571b7b",
+      "art_source": "existing"
+    },
+    "water-8": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_8_-138908101477427049.png",
+      "copy": "sources\\water-8.png",
+      "sha256": "a1fb0baaa6e869a817bc0f0fb5cf9a0d447ec054e602a17edce8df28f0f003bf",
+      "art_source": "existing"
+    },
+    "water-9": {
+      "original": "E:\\game\\Top-Heroes-Original\\resources\\textures\\Common.spriteatlas(6dc291dd4e5a8403ec61f1837d0c5608)_0ae0a9a4eec1\\Tile_Water_9_4423969863780861554.png",
+      "copy": "sources\\water-9.png",
+      "sha256": "832378ed2cc0eebd47840cec2661f047b0d56794315c1f8bcaf97bcf3f60471a",
+      "art_source": "existing"
+    }
+  },
+  "derived": {
+    "tree-broad-a": {
+      "texture": "maps/mengzhong-natural/tree-broad-a",
+      "width": 311,
+      "height": 399,
+      "sha256": "d359da8279a7b971d0308c1741b77d8adf062be57b1aa7b0f19dd72dd9978192",
+      "recipe": {
+        "source": "tree-broad-a",
+        "alphaCrop": [
+          0,
+          0,
+          311,
+          399
+        ]
+      }
+    },
+    "tree-broad-b": {
+      "texture": "maps/mengzhong-natural/tree-broad-b",
+      "width": 281,
+      "height": 393,
+      "sha256": "cfb176e91ea9a0f41fe3dabe8b6ec06791bc66ffb76141cc8e432a9b3ffe9d94",
+      "recipe": {
+        "source": "tree-broad-b",
+        "alphaCrop": [
+          0,
+          0,
+          281,
+          393
+        ]
+      }
+    },
+    "tree-pine": {
+      "texture": "maps/mengzhong-natural/tree-pine",
+      "width": 219,
+      "height": 374,
+      "sha256": "d2e28c081f0d0a90428b805b59475bb9f8b3c416a2cff245d3cbcfc5b1ad8162",
+      "recipe": {
+        "source": "tree-pine",
+        "alphaCrop": [
+          0,
+          0,
+          219,
+          374
+        ]
+      }
+    },
+    "bush-small": {
+      "texture": "maps/mengzhong-natural/bush-small",
+      "width": 82,
+      "height": 51,
+      "sha256": "1a0a787d7056113bd62ba3f479e17a8523ebaa44f5c0805c2d676d3b0155c5aa",
+      "recipe": {
+        "source": "bush-small",
+        "alphaCrop": [
+          3,
+          0,
+          85,
+          51
+        ]
+      }
+    },
+    "bush-wide": {
+      "texture": "maps/mengzhong-natural/bush-wide",
+      "width": 213,
+      "height": 155,
+      "sha256": "6c3ff96756a456087f13b3c4035b811a6595041efc18662c975616b35adf2b50",
+      "recipe": {
+        "source": "bush-wide",
+        "alphaCrop": [
+          3,
+          0,
+          216,
+          155
+        ]
+      }
+    },
+    "grass-sprigs": {
+      "texture": "maps/mengzhong-natural/grass-sprigs",
+      "width": 205,
+      "height": 103,
+      "sha256": "eb1eeb3b0b7aeb50da8c5e22544cb3ac363254bc947e1ac02bf5dc55c75f14c0",
+      "recipe": {
+        "source": "grass-sprigs",
+        "alphaCrop": [
+          0,
+          0,
+          205,
+          103
+        ]
+      }
+    },
+    "grass-specks": {
+      "texture": "maps/mengzhong-natural/grass-specks",
+      "width": 86,
+      "height": 58,
+      "sha256": "4d3b3ff0914e90b603db43e5331ac197e07a721883f1d0c5518b017ee6ba7e91",
+      "recipe": {
+        "source": "grass-specks",
+        "alphaCrop": [
+          0,
+          0,
+          86,
+          58
+        ]
+      }
+    },
+    "pebbles": {
+      "texture": "maps/mengzhong-natural/pebbles",
+      "width": 69,
+      "height": 33,
+      "sha256": "1802547ece2cb2e246fc6c26b233dd8cb23fb237971be3eb0e78dec7be9c015b",
+      "recipe": {
+        "source": "pebbles",
+        "alphaCrop": [
+          0,
+          0,
+          69,
+          33
+        ]
+      }
+    },
+    "boulder": {
+      "texture": "maps/mengzhong-natural/boulder",
+      "width": 79,
+      "height": 45,
+      "sha256": "e9a41adcdfcfdafb9e3e2b645e077443a06f2fef6383d67fb13a84b006af0728",
+      "recipe": {
+        "source": "boulder",
+        "alphaCrop": [
+          62,
+          35,
+          141,
+          80
+        ]
+      }
+    },
+    "mossy-slab": {
+      "texture": "maps/mengzhong-natural/mossy-slab",
+      "width": 173,
+      "height": 114,
+      "sha256": "7eb218b9b0e99ed9a7ee77f9c7841df9ea2fce755f6f5bc58174f11e741ad026",
+      "recipe": {
+        "source": "mossy-slab",
+        "alphaCrop": [
+          16,
+          5,
+          189,
+          119
+        ]
+      }
+    },
+    "reeds": {
+      "texture": "maps/mengzhong-natural/reeds",
+      "width": 95,
+      "height": 135,
+      "sha256": "d59fbe73c979ce94edd9cf92e3c72ab40fc88c61b4b4aed9ed8252eb3fa71e67",
+      "recipe": {
+        "source": "reeds",
+        "alphaCrop": [
+          0,
+          0,
+          95,
+          135
+        ]
+      }
+    },
+    "subject-smith-building": {
+      "texture": "maps/mengzhong-natural/subject-smith-building",
+      "width": 350,
+      "height": 323,
+      "sha256": "d89e2c1762c910d943294a9b507c151d7aca619bded2df9cb40778c83c110031",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "smith-building",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -175,
+          -323,
+          175,
+          0
+        ]
+      }
+    },
+    "subject-vip-npc": {
+      "texture": "maps/mengzhong-natural/subject-vip-npc",
+      "width": 93,
+      "height": 112,
+      "sha256": "6de714c0e1ac730997e048bd44d2ece80cb500d4cda39b1eae86c53e0cef90c5",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "vip-npc",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -46,
+          -112,
+          47,
+          0
+        ]
+      }
+    },
+    "subject-merchant-building": {
+      "texture": "maps/mengzhong-natural/subject-merchant-building",
+      "width": 340,
+      "height": 260,
+      "sha256": "8238469e790067db6d108dc68a166d94731cf993b51f952b517559b50f85f69f",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "merchant-building",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -170,
+          -260,
+          170,
+          0
+        ]
+      }
+    },
+    "subject-recycle-npc": {
+      "texture": "maps/mengzhong-natural/subject-recycle-npc",
+      "width": 139,
+      "height": 108,
+      "sha256": "558f00d4286f888a4f8713a5eed12bad89507655d91073ac4b4660328834caaa",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "recycle-npc",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -70,
+          -108,
+          69,
+          0
+        ]
+      }
+    },
+    "subject-bloodstone-building": {
+      "texture": "maps/mengzhong-natural/subject-bloodstone-building",
+      "width": 305,
+      "height": 238,
+      "sha256": "4715f95a7a62c13e07e6cab4caec1475630deb2d059f9f7eba6eb91190a48ffd",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "bloodstone-building",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -152,
+          -170,
+          153,
+          68
+        ]
+      }
+    },
+    "subject-bloodstone-npc": {
+      "texture": "maps/mengzhong-natural/subject-bloodstone-npc",
+      "width": 100,
+      "height": 108,
+      "sha256": "f896bea6e55d37dedd490184bf3f9d636c3b122e80e02b3712134026a182f063",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "bloodstone-npc",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -50,
+          -108,
+          50,
+          0
+        ]
+      }
+    },
+    "mengzhong-center-teleport-stone": {
+      "texture": "maps/mengzhong-natural/mengzhong-center-teleport-stone",
+      "width": 330,
+      "height": 359,
+      "sha256": "d72e52a0237ee81131251b235a3a185f0e5e57859f26d772681b674d3650a976",
+      "recipe": {
+        "operation": "approved-subject-composition",
+        "editorId": "portal",
+        "sourceLayout": "references/user-layout.json",
+        "relativeBounds": [
+          -165,
+          -359,
+          165,
+          0
+        ]
+      }
+    },
+    "tree-broad-b-mirror": {
+      "texture": "maps/mengzhong-natural/tree-broad-b-mirror",
+      "width": 281,
+      "height": 393,
+      "sha256": "50bd098f55889de92f2fcde17fa6a626e287ca58746620839cfd4c6bb3bb55c1",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "tree-broad-b"
+      }
+    },
+    "tree-pine-mirror": {
+      "texture": "maps/mengzhong-natural/tree-pine-mirror",
+      "width": 219,
+      "height": 374,
+      "sha256": "14f5d92dfbeaa301f7ec4b2f5d1c2f005b48ab4ac8f2b131d6b7e6ac1ad29f63",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "tree-pine"
+      }
+    },
+    "tree-broad-a-mirror": {
+      "texture": "maps/mengzhong-natural/tree-broad-a-mirror",
+      "width": 311,
+      "height": 399,
+      "sha256": "08cb23100f371cfc0a990c4020cf561f3e0f1da2c1fc59869268a86f865eca95",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "tree-broad-a"
+      }
+    },
+    "boulder-mirror": {
+      "texture": "maps/mengzhong-natural/boulder-mirror",
+      "width": 79,
+      "height": 45,
+      "sha256": "c87feb0058ed9b6e7b5189e1ab8802b022beacb7cc0e289eb70d755d80a3b76d",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "boulder"
+      }
+    },
+    "mossy-slab-mirror": {
+      "texture": "maps/mengzhong-natural/mossy-slab-mirror",
+      "width": 173,
+      "height": 114,
+      "sha256": "65197d2e47dabb5d9364f4a6025e8835d7d4c7a5425810699f8157c045f98818",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "mossy-slab"
+      }
+    },
+    "grass-specks-mirror": {
+      "texture": "maps/mengzhong-natural/grass-specks-mirror",
+      "width": 86,
+      "height": 58,
+      "sha256": "6918eb827e753ab818f877be1c800ad6ab724b495c4f3d331b72fc40bad55d17",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "grass-specks"
+      }
+    },
+    "pebbles-mirror": {
+      "texture": "maps/mengzhong-natural/pebbles-mirror",
+      "width": 69,
+      "height": 33,
+      "sha256": "80e80bd01f66dc0690ffddb50937c19871b87db027d4b0cb98c461c37f00ddef",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "pebbles"
+      }
+    },
+    "grass-sprigs-mirror": {
+      "texture": "maps/mengzhong-natural/grass-sprigs-mirror",
+      "width": 205,
+      "height": 103,
+      "sha256": "300394b89356611a153be63cc08973a1b225599084db1a3821e140f916382f11",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "grass-sprigs"
+      }
+    },
+    "bush-small-mirror": {
+      "texture": "maps/mengzhong-natural/bush-small-mirror",
+      "width": 82,
+      "height": 51,
+      "sha256": "775b28ba33af9e63123a60ecb6793a358587d26ef490251f378b2fa6d20fb3e1",
+      "recipe": {
+        "operation": "horizontal-mirror",
+        "sourceAsset": "bush-small"
+      }
+    },
+    "rear-wall-2-1": {
+      "texture": "maps/mengzhong-natural/rear-wall-2-1",
+      "width": 981,
+      "height": 780,
+      "sha256": "7a898c49a5eb39ea83a68140b758776919e4895113644088625b6bc6dcef357e",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          2091,
+          1268,
+          3072,
+          2048
+        ]
+      }
+    },
+    "rear-wall-3-1": {
+      "texture": "maps/mengzhong-natural/rear-wall-3-1",
+      "width": 981,
+      "height": 780,
+      "sha256": "6022171f7a2060da3aa146fcbb42ab985a15a2c688666f3ce30bdbc570af35bb",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          3072,
+          1268,
+          4053,
+          2048
+        ]
+      }
+    },
+    "rear-wall-0-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-0-2",
+      "width": 687,
+      "height": 427,
+      "sha256": "7af5bcd2b0a668a37f1b0fad637b578d2a903228d0889b05f8a82a854245a924",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          337,
+          2645,
+          1024,
+          3072
+        ]
+      }
+    },
+    "rear-wall-1-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-1-2",
+      "width": 1024,
+      "height": 738,
+      "sha256": "a5614e174e03fc612748dbaf20b6d40c8cbcb312f55d3ed0ac213ad268837651",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          1024,
+          2060,
+          2048,
+          2798
+        ]
+      }
+    },
+    "rear-wall-2-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-2-2",
+      "width": 196,
+      "height": 114,
+      "sha256": "62697c13b89c46db9a8d9d94b9c4a3be0258371eb3a75aa8aa567899d83ffd7b",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          2048,
+          2048,
+          2244,
+          2162
+        ]
+      }
+    },
+    "rear-wall-3-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-3-2",
+      "width": 196,
+      "height": 114,
+      "sha256": "dcd97c0256c5bbd21efcc73192306499a7228867d035c986dbe04e4ad7f5df65",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          3900,
+          2048,
+          4096,
+          2162
+        ]
+      }
+    },
+    "rear-wall-4-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-4-2",
+      "width": 1024,
+      "height": 738,
+      "sha256": "bf6bc6c899891300cbb18b904bb8d2cb9c5aa2c469cfc8b8a6cb8ee28689113e",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          4096,
+          2060,
+          5120,
+          2798
+        ]
+      }
+    },
+    "rear-wall-5-2": {
+      "texture": "maps/mengzhong-natural/rear-wall-5-2",
+      "width": 687,
+      "height": 427,
+      "sha256": "5cbf8b75856264822e077cb33e0a8a46f7d505b03310114b8caac95068026c8e",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          5120,
+          2645,
+          5807,
+          3072
+        ]
+      }
+    },
+    "rear-wall-0-3": {
+      "texture": "maps/mengzhong-natural/rear-wall-0-3",
+      "width": 241,
+      "height": 118,
+      "sha256": "a2f6896c52b584e565693ccf48f4f2a5b5381562c6eefd8a05c35b28fc5cad7e",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          337,
+          3072,
+          578,
+          3190
+        ]
+      }
+    },
+    "rear-wall-5-3": {
+      "texture": "maps/mengzhong-natural/rear-wall-5-3",
+      "width": 241,
+      "height": 118,
+      "sha256": "a52ff65893614215765e502eb8c8a8dd22133c7c244f77fdf7ba2ba383d3bc23",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          5566,
+          3072,
+          5807,
+          3190
+        ]
+      }
+    },
+    "front-wall-0-2": {
+      "texture": "maps/mengzhong-natural/front-wall-0-2",
+      "width": 116,
+      "height": 153,
+      "sha256": "d414e14c0d0c674007b00f1df6e39db04a8176cc8e249c2b592f7c0f761bac44",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          314,
+          2919,
+          430,
+          3072
+        ]
+      }
+    },
+    "front-wall-5-2": {
+      "texture": "maps/mengzhong-natural/front-wall-5-2",
+      "width": 116,
+      "height": 153,
+      "sha256": "d414e14c0d0c674007b00f1df6e39db04a8176cc8e249c2b592f7c0f761bac44",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          5714,
+          2919,
+          5830,
+          3072
+        ]
+      }
+    },
+    "front-wall-0-3": {
+      "texture": "maps/mengzhong-natural/front-wall-0-3",
+      "width": 701,
+      "height": 529,
+      "sha256": "6a4db4136234d92c2b7c8cb01eeeb2a93ba52de09c5c086e982a5eaa6eac9252",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          323,
+          3072,
+          1024,
+          3601
+        ]
+      }
+    },
+    "front-wall-1-3": {
+      "texture": "maps/mengzhong-natural/front-wall-1-3",
+      "width": 997,
+      "height": 641,
+      "sha256": "0a884cbbf69dfb0beefe6a2bd7cff52f8d51eb1d5e19a9e2d335c7fbb998e343",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          1024,
+          3455,
+          2021,
+          4096
+        ]
+      }
+    },
+    "front-wall-4-3": {
+      "texture": "maps/mengzhong-natural/front-wall-4-3",
+      "width": 997,
+      "height": 641,
+      "sha256": "f544409879e6ef46e3f080532af1d26422ee88d6d846e88a61a18dc396a0de6d",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          4123,
+          3455,
+          5120,
+          4096
+        ]
+      }
+    },
+    "front-wall-5-3": {
+      "texture": "maps/mengzhong-natural/front-wall-5-3",
+      "width": 695,
+      "height": 529,
+      "sha256": "50f4605e410f467c131c6512bca254993a87a8e87715eec018cb68d5e4a231b7",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          5120,
+          3072,
+          5815,
+          3601
+        ]
+      }
+    },
+    "front-wall-1-4": {
+      "texture": "maps/mengzhong-natural/front-wall-1-4",
+      "width": 195,
+      "height": 121,
+      "sha256": "11e17e33f9225709a7746097a214a8ee1c59b99d602bb6c498d09f4d967c34bb",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          1853,
+          4096,
+          2048,
+          4217
+        ]
+      }
+    },
+    "front-wall-2-4": {
+      "texture": "maps/mengzhong-natural/front-wall-2-4",
+      "width": 1024,
+      "height": 717,
+      "sha256": "60df6ffca013508262c340ffa58e5046686a80bd795b5368405eed76edd67814",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          2048,
+          4124,
+          3072,
+          4841
+        ]
+      }
+    },
+    "front-wall-3-4": {
+      "texture": "maps/mengzhong-natural/front-wall-3-4",
+      "width": 1024,
+      "height": 717,
+      "sha256": "f58e402c3ed0839ae3ad5a13dbad9d66768754799f7a0b3755c9bc91c57374fa",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          3072,
+          4124,
+          4096,
+          4841
+        ]
+      }
+    },
+    "front-wall-4-4": {
+      "texture": "maps/mengzhong-natural/front-wall-4-4",
+      "width": 195,
+      "height": 121,
+      "sha256": "43984f14ac11f48d0e4bb946435d3cc970e956cc96873f3be53b459c5853d83c",
+      "recipe": {
+        "operation": "lossless-native-wall-layer-crop",
+        "sourceRevision": "town-layout-editor-20261112",
+        "box": [
+          4096,
+          4096,
+          4291,
+          4217
+        ]
+      }
+    }
+  },
+  "image_generation_calls": 0,
+  "external_api_calls": 0
+}

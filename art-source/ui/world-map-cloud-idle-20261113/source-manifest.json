@@ -1,0 +1,22 @@
+{
+  "revision": "world-map-cloud-idle-20261113",
+  "registration": "registration.json",
+  "before": "before/ and before-assets.json; immutable",
+  "creation": "creation/clouds.png, prompt.txt and receipt.json",
+  "runtime": "runtime/ plus registration hashes",
+  "validation": "reports/world-map-cloud-idle-20261113/summary.json",
+  "previousSource": {
+    "revision": "world-map-ordered-fit-20261113",
+    "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+    "tool": "tools/world-map-ordered.py",
+    "previousSource": {
+      "revision": "world-map-portrait-continent-20261113",
+      "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+      "selectedConcept": 1,
+      "previousCatalogRevision": "world-map-single-line-clean-20261105",
+      "tool": "tools/world-map-portrait.py"
+    }
+  },
+  "pixelProcessing": "No image pixel edits. Original generated RGBA bytes; native full-frame bank plus a dense source rectangle, uniform scale and viewport clipping.",
+  "limits": "Browser mouse interaction and desktop mobile-sized viewports; physical phone/native touch not tested."
+}

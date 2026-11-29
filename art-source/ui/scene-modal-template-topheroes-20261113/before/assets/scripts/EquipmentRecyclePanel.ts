@@ -1,0 +1,132 @@
+import { BlockInputEvents, Color, Label, Mask, Node, ScrollView, Sprite, UITransform, Vec2 } from 'cc';
+import { EquipmentItem, EquipmentStore, EQUIPMENT_SLOTS } from './ProjectUIState';
+import { PopupSkin, hitArea, resizeShade, shade, tap, uiNode, uiText } from './PopupSkin';
+import { EquipmentCell } from './EquipmentViews';
+import { EquipmentRecycleAssets } from './EquipmentRecycleAssets';
+import { EquipmentRecycleModel, RECYCLE_TIERS, RecycleTier } from './EquipmentRecycleModel';
+import { detailEnhancementLevel } from './EquipmentDetailModel';
+import { BACKPACK_GRID_CELL as CELL, BACKPACK_GRID_STEP as ROW, BACKPACK_GRID_COLUMNS as COLUMNS, BACKPACK_GRID_WIDTH } from './BackpackIconLayout';
+
+const WIDTH=1024,HEIGHT=1536,GRID_TOP=344,GRID_HEIGHT=748;
+const INK=new Color(103,52,25),CREAM=new Color(255,246,215);
+const TIER_COLORS=[new Color(114,77,41),new Color(53,124,24),new Color(26,96,164),new Color(135,39,184),new Color(199,99,12),new Color(179,76,7)];
+
+/** Recycle only owned instances, with quotes and an explicit enhanced-item confirmation. */
+export class EquipmentRecyclePanel {
+    readonly root:Node;readonly model=new EquipmentRecycleModel();
+    readonly viewport:Node;readonly content:Node;readonly scroll:ScrollView;
+    private panel:Node;private backdrop:Node;private count:Label;private helper:Label;private empty:Label;
+    private tierChecks:Node[]=[];private cells:{cell:EquipmentCell;check:Node}[]=[];
+    private gridHeight=GRID_HEIGHT;
+    private noticeTimer:ReturnType<typeof setTimeout>|null=null;
+    private confirmId:string|null=null;
+    constructor(parent:Node,private skin:PopupSkin,private art:EquipmentRecycleAssets,private store:EquipmentStore,private onBack:()=>void){
+        this.root=uiNode('EquipmentRecycleLayer',parent);
+        this.backdrop=shade('EquipmentRecycleShade',this.root,720,1280,130);tap(this.backdrop,onBack);
+        this.panel=art.image('EquipmentRecyclePanel',this.root,'skin',0,0,WIDTH,HEIGHT);this.panel.addComponent(BlockInputEvents);
+        this.text('RecycleTitle','装备回收',512,75,64,780,CREAM,7,new Color(94,44,19));
+        const close=hitArea('RecycleClose',this.panel,947-WIDTH/2,HEIGHT/2-83,96,96);tap(close,onBack);
+        this.leftText('RecycleTierHeading','按品级勾选',82,164,37,700);
+        RECYCLE_TIERS.forEach((tier,i)=>{
+            const group=hitArea('RecycleTier-'+tier,this.panel,91+i*148-WIDTH/2,HEIGHT/2-228,144,76);
+            const check=art.image('RecycleTierCheck-'+tier,group,'empty',0,0,51,52);this.tierChecks.push(check);
+            const label=uiText('RecycleTierName-'+tier,group,tier,68,0,34,80,TIER_COLORS[i]);
+            label.horizontalAlign=Label.HorizontalAlign.LEFT;tap(group,()=>this.toggleTier(tier));
+            // The full label is part of the same comfortable hit target.
+            group.getComponent(UITransform).setAnchorPoint(.18,.5);
+        });
+        this.helper=this.leftText('RecycleHelper','点击装备可单独勾选',82,316,32,870);
+        this.viewport=uiNode('RecycleViewport',this.panel,0,HEIGHT/2-GRID_TOP-GRID_HEIGHT/2,BACKPACK_GRID_WIDTH,GRID_HEIGHT);
+        this.viewport.addComponent(Mask).type=Mask.Type.GRAPHICS_RECT;
+        this.content=uiNode('RecycleGridContent',this.viewport,0,GRID_HEIGHT/2,BACKPACK_GRID_WIDTH,GRID_HEIGHT);
+        this.content.getComponent(UITransform).setAnchorPoint(.5,1);
+        this.scroll=this.viewport.addComponent(ScrollView);this.scroll.content=this.content;
+        this.scroll.horizontal=false;this.scroll.vertical=true;this.scroll.elastic=false;this.scroll.inertia=true;this.scroll.brake=.65;
+        this.viewport.on(ScrollView.EventType.SCROLLING,()=>this.renderCells());
+        this.empty=uiText('RecycleEmpty',this.viewport,'暂无可回收装备',0,0,39,780,INK);this.empty.node.active=false;
+        this.count=this.leftText('RecycleSelectedCount','已选 0 件',80,1127,37,650);
+        const clear=hitArea('RecycleClear',this.panel,885-WIDTH/2,HEIGHT/2-1127,140,66);tap(clear,()=>this.clear());
+        this.text('RecycleClearLabel','清空',885,1127,34,125);
+        this.text('RecycleRewardHeading','预计获得',512,1198,38,270,CREAM);
+        this.text('RecycleYuanbaoLabel','元宝',331,1249,34,125,CREAM);
+        this.text('RecycleGoldLabel','金币',747,1249,34,125,CREAM);
+        this.text('RecycleYuanbaoValue','待配置',355,1300,46,218,new Color(255,235,100));
+        this.text('RecycleGoldValue','待配置',790,1300,46,245,new Color(255,235,100));
+        const action=hitArea('RecycleAction',this.panel,0,HEIGHT/2-1422,482,112);tap(action,()=>this.recycle());
+        this.text('RecycleActionLabel','回收装备',512,1422,57,440,CREAM,5,new Color(29,65,84));
+        this.root.active=false;
+    }
+    private text(name:string,value:string,x:number,y:number,size:number,width:number,color=INK,outline=0,outlineColor=INK){
+        const label=uiText(name,this.panel,value,x-WIDTH/2,HEIGHT/2-y,size,width,color);
+        if(outline){label.enableOutline=true;label.outlineColor=outlineColor;label.outlineWidth=outline;}return label;
+    }
+    private leftText(name:string,value:string,x:number,y:number,size:number,width:number){
+        const label=this.text(name,value,x+width/2,y,size,width);label.horizontalAlign=Label.HorizontalAlign.LEFT;return label;
+    }
+    get active(){return this.root.active;}
+    show(){
+        this.hide();this.model.clear();this.root.active=true;this.root.setSiblingIndex(this.root.parent.children.length-1);
+        this.refresh();this.scroll.scrollToTop(0);this.restoreHelper();
+    }
+    refresh(){
+        const offset=this.scroll.getScrollOffset().y;
+        this.model.setItems(this.store.ownedItems,EQUIPMENT_SLOTS.map(slot=>this.store.get(slot)?.id).filter(Boolean));
+        this.content.getComponent(UITransform).height=Math.max(this.gridHeight,Math.ceil(this.model.items.length/COLUMNS)*ROW-(ROW-CELL));
+        this.scroll.scrollToOffset(new Vec2(0,Math.max(0,Math.min(offset,this.scroll.getMaxScrollOffset().y))),0);
+        this.empty.node.active=!this.model.items.length;this.renderSelection();
+    }
+    private renderCells(){
+        const offset=Math.max(0,this.scroll.getScrollOffset().y),first=Math.max(0,Math.floor(offset/ROW)-1)*COLUMNS;
+        const count=Math.min(this.model.items.length,(Math.ceil(this.gridHeight/ROW)+2)*COLUMNS);
+        while(this.cells.length<count){
+            const cell=new EquipmentCell(this.content,this.skin,'RecycleCell',CELL,()=>{if(cell.item)this.toggleItem(cell.item.id);});
+            const check=this.art.image('RecycleItemCheck',cell.root,'empty',CELL/2-17,CELL/2-17,34,34);
+            this.cells.push({cell,check});
+        }
+        this.cells.forEach(({cell,check},i)=>{
+            const index=first+i,item=this.model.items[index];cell.root.active=i<count&&!!item;if(!cell.root.active)return;
+            cell.root.name='RecycleItem-'+item.id;cell.root.setPosition(-BACKPACK_GRID_WIDTH/2+CELL/2+index%COLUMNS*ROW,-CELL/2-Math.floor(index/COLUMNS)*ROW);
+            cell.bind(item,false,this.model.has(item.id));check.getComponent(Sprite).spriteFrame=this.art.frames[this.model.has(item.id)?'checked':'empty'];
+        });
+    }
+    private renderSelection(){
+        this.count.string='已选 '+this.model.count+' 件';
+        if(this.store.economy){const quote=this.store.economy.recycleQuote(this.model.selectedIds);
+            this.panel.getChildByName('RecycleGoldValue').getComponent(Label).string=quote.gold.toLocaleString('en-US');
+            this.panel.getChildByName('RecycleYuanbaoValue').getComponent(Label).string=quote.yuanbao.toLocaleString('en-US');}
+        RECYCLE_TIERS.forEach((tier,i)=>this.tierChecks[i].getComponent(Sprite).spriteFrame=this.art.frames[this.model.tierState(tier)]);
+        this.renderCells();
+    }
+    toggleTier(tier:RecycleTier){this.model.toggleTier(tier);this.restoreHelper();this.renderSelection();}
+    toggleItem(id:string){this.model.toggle(id);this.restoreHelper();this.renderSelection();}
+    clear(){this.model.clear();this.restoreHelper();this.renderSelection();}
+    recycle(){
+        this.stopNotice();this.helper.string=this.model.count?'回收功能暂未开放':'请先勾选装备';this.helper.color=new Color(151,63,29);
+        if(this.store.economy){const ids=this.model.selectedIds;
+            try{const enhanced=ids.some(id=>detailEnhancementLevel(this.store.findItem(id))>0);
+                if(enhanced&&(ids.length!==1||this.confirmId!==ids[0])){
+                    this.confirmId=ids.length===1?ids[0]:null;this.helper.string=ids.length===1?'强化费用不返还，再次点击回收确认':'强化装备请单独选择一件回收';
+                }else {const reward=this.store.economy.recycle(ids,enhanced);this.model.clear();this.confirmId=null;this.refresh();this.helper.string='已获得 '+reward.gold+' 金币、'+reward.yuanbao+' 元宝';}
+            }catch(error){this.helper.string=error.message;}
+        }
+        this.noticeTimer=setTimeout(()=>{this.noticeTimer=null;this.restoreHelper();},2600);
+    }
+    private restoreHelper(){this.stopNotice();this.confirmId=null;this.helper.string=this.store.economy?'按品级勾选跳过强化装备；佩戴及初始装备受保护':'点击装备可单独勾选';this.helper.color=INK;}
+    private stopNotice(){if(this.noticeTimer){clearTimeout(this.noticeTimer);this.noticeTimer=null;}}
+    layout(width:number,height:number){
+        resizeShade(this.backdrop,width,height,130);
+        const scale=Math.min(width/WIDTH,(height-180)/HEIGHT);
+        this.panel.setScale(scale,scale,1);this.panel.setPosition(0,15);
+        const offset=this.scroll.getScrollOffset().y,gridScale=this.skin.equipmentFrameWorldSize/(CELL*Math.abs(this.panel.worldScale.x));
+        this.gridHeight=GRID_HEIGHT/gridScale;this.viewport.setScale(gridScale,gridScale,1);
+        this.viewport.getComponent(UITransform).setContentSize(BACKPACK_GRID_WIDTH,this.gridHeight);
+        this.content.setPosition(0,this.gridHeight/2);this.refresh();
+        this.scroll.scrollToOffset(new Vec2(0,Math.max(0,Math.min(offset,this.scroll.getMaxScrollOffset().y))),0);this.renderCells();
+    }
+    hide(){this.root.active=false;this.scroll?.stopAutoScroll();this.stopNotice();}
+    snapshot(){return {open:this.active,revision:'equipment-recycle-panel-20261105',...this.model.snapshot(),
+        availableIds:this.model.items.map(i=>i.id),visibleIds:this.cells.filter(c=>c.cell.root.active).map(c=>c.cell.item.id),
+        scrollOffset:Math.max(0,this.scroll.getScrollOffset().y),viewportHeight:this.gridHeight,contentHeight:this.content.getComponent(UITransform).height,
+        notice:this.helper.string,previewOnly:!this.store.economy,configured:!!this.store.economy,expectedGold:this.store.economy?.recycleQuote(this.model.selectedIds).gold??null,expectedYuanbao:this.store.economy?.recycleQuote(this.model.selectedIds).yuanbao??null};}
+    destroy(){this.hide();this.root.destroy();}
+}

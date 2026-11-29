@@ -1,0 +1,29 @@
+Project 红蛇移动修正 · red-snake-move-reference-20261103
+2026-11-04
+
+用户指出新版红蛇移动奇怪，要求参考原先做的红蛇。
+直接读取 Project/assets/resources/spine/red-snake/RedSnakePixels.skel 的真实 walk 轨道，不用M1007逐帧替代旧红蛇。
+旧版周期1秒；下腹she2高度固定，she7-11前半身缓慢伸缩，she4-6/16-17尾链分相跟随。
+修正前每个33点骨节各自横纵sin波（相邻相位0.46、周期0.9秒），使长蛇身显得分段抖动。
+本版去掉合成波，用旧walk的世界骨骼位移作来源，去除旧版整体平移（实际推进已由Battle控制），镜像X适配新图朝左。
+后半身映射旧she17→she2，前半身映射she2→she11，按各段弧长重采样到33点，body22下腹锚点保持。
+头、下颚、舌一起跟随旧she11的实际角度与位移。循环改为1秒，31关键姿态；源首尾严格一致。
+
+保留本聊天整图、4件部件、PNG/atlas、骨架初始值、尺寸390×188、待机/攻击/受击/死亡四动画逐字段一致；0生图，0本任务运行TS修改。
+仅2个既有运行文件由本任务修改：RedSnakePixels.json的walk轨道，以及monster-pixels.json中预览范围的下边界扩展0.904像素。
+无本任务新增/删除运行文件。同期地图裁剪、地图JSON及DemoGame/ProjectDebug代码按实时状态保留，完整列表在scope.json；这些改动和删除不是本任务执行。
+旧PNG/atlas SHA256仍与初次接入一致。源/运行/固定编译副本骨骼JSON完全一致。
+原生166姿态最大顶点误差0.0000299073px；37控制/关节标记骨维持。局部坐标保留3位小数，锚点标记的累计量化上限约0.0031像素；可见网格由deform控制。
+
+Creator退出36及finish-build通过；实现构建时typecheck、完整npm、1054资源校验通过。随后并发地图清理独立进行，未回退它的改动。
+Chrome/Edge各1280×900、390×844、320×568六组通过：1秒循环、首尾一致、追击左右/返回左右共24条真实Battle路径，方向、速度、循环轨道与停止待机。
+移动后攻击/受击恢复通过，四个移动端上下文真实浏览器tap触发touchstart，0页面/console/资源错误；未测物理手机。
+测试冻结Spine后手动步进，已显式刷新原生轨道队列，避免把未刷新缓存误判成受击截断。
+固定编译副本隔离同期构建。主9400另验证walk时长1.0、hurt0.55、390×188、当前骨链与HTTP PNG/atlas哈希、五动作入口，页面错误0。
+
+入口：http://127.0.0.1:9400/?monster=redSnake&spawn=all&rev=red-snake-move-reference-20261103
+动作：http://127.0.0.1:9400/monster-actions-preview.html#redSnake
+旧/修前/修后对照：reports/red-snake-move-reference-20261103/compare.html 与move-comparison.gif。
+权威：art-source/monsters/red-snake-active.json → 本版registration.json。
+工具：node tools/red-snake-move.cjs（重采样源）、node tools/red-snake-move.cjs install（安装）、python -X utf8 tools/red-snake-verify.py（转发当前核验）。
+初次接入的输出安装器已加当前版保护，重复运行不恢复旧0.9秒合成波。

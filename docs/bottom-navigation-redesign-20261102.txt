@@ -1,0 +1,30 @@
+Project 底部导航重设计与穿戴文字清理 — 2026-11-02
+
+按用户“已穿戴几个字去掉，而且把底部 UI 重新设计，参考 Top Heroes”直接接入正式 Project。
+底栏采用深栗木底座、暖金圆角框、蓝宝石技能书、金蓝骑士头盔及红白棚顶商店；保留 ? / 技能 / 装备 / ? / 商店顺序。
+三个入口仍打开公共弹窗。开启后，当前入口的图标及文字由同套金色盾牌关闭按钮覆盖，关闭即恢复；加载期间也可直接关闭。详情仍遮挡底栏。
+装备格的“已穿戴”文字及绿色文字底牌已移除；已装备武器/衣服的详情按钮显示“返回”。装备选择和穿戴行为沿用共享状态。
+
+尺寸：720 设计宽、96 底板、104 点击区、144 每格。独立按钮框132×84；功能图标等比限制在82×60，标签为20号原生 Label；问号46×46，关闭按钮等比限制在88×82。底座和按钮框九宫格拉伸，图标不拉伸。实际相机可视区贴底逻辑保持。
+手机实测390宽底栏52px、320宽42.67px。原顶部经验条/金币/元宝、人物预览、装备基础尺寸与盟重背景保持。本轮不改变战斗规则、装备属性或 Demo。
+
+内置 imagegen 共1次生成1536×1024 RGBA八部件图集。原始生成、生产主图、运行PNG及编译PNG逐字节相同，未清理、重画或替换 alpha。生成原始透明像素912304，alpha范围0..254。
+SHA256：418b8116c61f2f1822466968aa14f834edc903413eecd23a4adec6bc4f20834b
+原底栏UUID沿用6f77cf0c-b739-43a2-b41a-bb0ba19a00eb。旧版本PNG与代码在报告before目录保留。
+活动来源：art-source/ui/bottom-navigation-active.json
+完整生产提示词：art-source/ui/bottom-navigation-redesign-20261102/production-prompt.txt
+原始生成与生产素材：同目录atlas-first-output.png、production-atlas.png
+切片、来源及SHA：同目录source.json、frames.json
+运行素材：assets/resources/art/bottom-navigation.png
+
+修复验证中发现的实际输入问题：调试按钮隐藏后，其DOM父区域仍会拦截手机右上衣服格。现在弹窗期间关闭该区域的pointer-events，退出恢复；调试工具继续正常工作。
+
+验证：Creator exit36与finish-build、typecheck、完整npm test、596资源核验；源/固定编译副本236个PNG一致，7个相关脚本的编译source-map内容与源码一致。
+Chrome/Edge各1280×900、390×844、320×844、320×568：原生文字、无已穿戴标记、装备详情返回、主入口连续切换、加载时关闭、拖出后返回不误点击、图标等比、存档保持。完整背包回归每浏览器桌面52件，三个手机尺寸各8件；还覆盖左右饰品、滚动、暂停、技能编辑、调试同步、刷新、异常加载、Esc和遮罩关闭。
+共享9400构建目录在第一次完整回归中被其他授权任务重建，导致短暂404，该轮不计成功结果。最终使用00:29完成的固定构建副本于9416复跑，成功记录在reports/bottom-navigation-redesign-20261102/popup-regression/。固定副本含同期井中月图标角度/偏移更新，该目录变化不归于底栏任务。
+范围：655既有运行文件，648保持，6份为本任务变更，1份backpack-catalog.json为同期其他任务变更；0新增或删除运行文件。完整记录runtime-audit.json。
+
+实机预览：http://127.0.0.1:9400/
+视觉对照：reports/bottom-navigation-redesign-20261102/visual-review.html
+测试：npm run test:navigation-redesign；npm run test:popups。
+独立服务器可通过PROJECT_TEST_URL指定；完整弹窗回归可用PROJECT_TEST_REPORT指定报告目录。

@@ -1,0 +1,41 @@
+
+#///////////////////////////
+# Cocos Creator Project
+#///////////////////////////
+
+/library/
+/temp/
+/local/
+/build/
+/profiles/
+/native/engine/android/**/*/assets
+
+# Local build, verification and generation output
+/.forge/
+/outputs/
+/reports/
+*.log
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+
+# Archived Creator web builds stored alongside the editable art
+/art-source/ui/equipment-enhancement-selected-second-20261115/build-accepted*/
+/art-source/ui/equipment-frames-flat-first-20261113/verification-build/
+/art-source/ui/weapon-approved-hd-20261110/before/build/
+
+#//////////////////////////
+# NPM
+#//////////////////////////
+node_modules/
+
+#//////////////////////////
+# VSCode
+#//////////////////////////
+.vscode/
+
+#//////////////////////////
+# WebStorm
+#//////////////////////////
+.idea/

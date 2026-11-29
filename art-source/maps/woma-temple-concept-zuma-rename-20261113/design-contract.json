@@ -1,0 +1,57 @@
+{
+  "revision": "woma-temple-concept-zuma-rename-20261113",
+  "userRequest": "现有沃玛寺庙改名祖玛寺庙；新沃玛只做设计图，参考现有几图，最终以用户所指迷失沙漠为参照稍小一点",
+  "scene_mode": "baked_scene_mode",
+  "status": "concept-only; not playable or installed",
+  "viewport": "square full-map orthographic overview; portrait runtime camera inherited only on future implementation",
+  "camera": {
+    "projection": "orthographic oblique, same scale language as references",
+    "groundPlane": "square, not a diamond diorama",
+    "axesDegrees": [
+      -31.444612,
+      31.444612
+    ]
+  },
+  "logicalWorld": [
+    224,
+    224
+  ],
+  "referenceWorld": [
+    256,
+    256
+  ],
+  "linearRatioToDesert": 0.875,
+  "areaRatioToDesert": 0.765625,
+  "oldTempleWorld": [
+    96,
+    96
+  ],
+  "futureSourcePixelsPerWorld": 64,
+  "futureSourceExtent": [
+    14336,
+    14336
+  ],
+  "actorFootprint": "inherit game actor scale on future implementation; do not enlarge trees to fill the map",
+  "routes": "southwest arrival clearing to central open field to northeast temple court; west and east flanking loops; passable broad gaps around landmarks",
+  "landmarks": [
+    "northeast roofless mossy temple court",
+    "western partial court",
+    "southeast broken sanctuary",
+    "two small blue-green side ponds"
+  ],
+  "interactions": "none in concept; future monster plan subject to user corrections",
+  "renderOrder": "future floor -> ground details -> independently depth-sorted walls/trees/actors",
+  "art_source": "host_image",
+  "route": "built-in image_gen; no CLI/API fallback",
+  "runtimeRename": {
+    "oldName": "沃玛寺庙",
+    "newName": "祖玛寺庙",
+    "legacyMapIdRetained": "womaTemple",
+    "legacyResourceRetained": "data/maps/woma-temple",
+    "scope": "display names and neutral scene description only; keep geometry, spawns, art and economy unchanged"
+  },
+  "previousDecisions": {
+    "worldMapStoneTombTarget": "lostDesert",
+    "monsterAssignments": "proposal only, not installed"
+  }
+}

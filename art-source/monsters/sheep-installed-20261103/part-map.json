@@ -1,0 +1,276 @@
+[
+  {
+    "id": "trunk",
+    "file": "parts/trunk.png",
+    "crop": [
+      40,
+      65,
+      513,
+      412
+    ],
+    "size": [
+      473,
+      347
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "x": -95,
+      "y": 36,
+      "scale": 0.3
+    },
+    "parent": "root",
+    "jointSource": "Measured from selected complete design and actual part pixels."
+  },
+  {
+    "id": "head",
+    "file": "parts/head.png",
+    "crop": [
+      574,
+      31,
+      957,
+      413
+    ],
+    "size": [
+      383,
+      382
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "anchor": [
+        166,
+        260
+      ],
+      "position": [
+        36,
+        88
+      ],
+      "scale": 0.3
+    },
+    "parent": "neck",
+    "jointSource": "Measured from selected complete design and actual part pixels."
+  },
+  {
+    "id": "head-closed",
+    "file": "parts/head-closed.png",
+    "crop": [
+      999,
+      30,
+      1387,
+      413
+    ],
+    "size": [
+      388,
+      383
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "anchor": [
+        170,
+        261
+      ],
+      "position": [
+        36,
+        88
+      ],
+      "scale": 0.3
+    },
+    "parent": "neck",
+    "jointSource": "Measured from selected complete design and actual part pixels."
+  },
+  {
+    "id": "tail",
+    "file": "parts/tail.png",
+    "crop": [
+      1493,
+      139,
+      1650,
+      323
+    ],
+    "size": [
+      157,
+      184
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "anchor": [
+        104,
+        100
+      ],
+      "position": [
+        -91,
+        87
+      ],
+      "scale": 0.19
+    },
+    "parent": "root",
+    "jointSource": "Measured from selected complete design and actual part pixels."
+  },
+  {
+    "id": "hind-far",
+    "file": "parts/hind-far.png",
+    "crop": [
+      169,
+      498,
+      318,
+      797
+    ],
+    "size": [
+      149,
+      299
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      94,
+      45
+    ],
+    "knee": [
+      32,
+      157
+    ],
+    "toe": [
+      80,
+      281
+    ],
+    "anchor": [
+      -47,
+      113
+    ],
+    "scale": 0.25,
+    "side": "far",
+    "anatomy": "far hind, backward hock",
+    "rotation": 0,
+    "displaySize": [
+      37.25,
+      74.75
+    ],
+    "parent": "trunk",
+    "depth": 0,
+    "jointSource": "Measured generated limb; continuous two-bone knee/hock skinning."
+  },
+  {
+    "id": "fore-far",
+    "file": "parts/fore-far.png",
+    "crop": [
+      618,
+      499,
+      743,
+      807
+    ],
+    "size": [
+      125,
+      308
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      70,
+      40
+    ],
+    "knee": [
+      42,
+      170
+    ],
+    "toe": [
+      78,
+      289
+    ],
+    "anchor": [
+      45,
+      113
+    ],
+    "scale": 0.27,
+    "side": "far",
+    "anatomy": "far fore, elbow/carpus",
+    "rotation": 0,
+    "displaySize": [
+      33.75,
+      83.16000000000001
+    ],
+    "parent": "trunk",
+    "depth": 1,
+    "jointSource": "Measured generated limb; continuous two-bone knee/hock skinning."
+  },
+  {
+    "id": "hind-near",
+    "file": "parts/hind-near.png",
+    "crop": [
+      1021,
+      472,
+      1178,
+      834
+    ],
+    "size": [
+      157,
+      362
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      94,
+      53
+    ],
+    "knee": [
+      28,
+      193
+    ],
+    "toe": [
+      76,
+      345
+    ],
+    "anchor": [
+      -74,
+      116
+    ],
+    "scale": 0.25,
+    "side": "near",
+    "anatomy": "near hind, backward hock",
+    "rotation": 0,
+    "displaySize": [
+      39.25,
+      90.5
+    ],
+    "parent": "trunk",
+    "depth": 2,
+    "jointSource": "Measured generated limb; continuous two-bone knee/hock skinning."
+  },
+  {
+    "id": "fore-near",
+    "file": "parts/fore-near.png",
+    "crop": [
+      1432,
+      464,
+      1593,
+      857
+    ],
+    "size": [
+      161,
+      393
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      75,
+      52
+    ],
+    "knee": [
+      61,
+      210
+    ],
+    "toe": [
+      98,
+      372
+    ],
+    "anchor": [
+      18,
+      120
+    ],
+    "scale": 0.25,
+    "side": "near",
+    "anatomy": "near fore, elbow/carpus",
+    "rotation": 0,
+    "displaySize": [
+      40.25,
+      98.25
+    ],
+    "parent": "trunk",
+    "depth": 3,
+    "jointSource": "Measured generated limb; continuous two-bone knee/hock skinning."
+  }
+]

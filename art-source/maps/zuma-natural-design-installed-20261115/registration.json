@@ -1,0 +1,666 @@
+{
+  "revision": "zuma-natural-design-installed-20261115",
+  "parentRevision": "zuma-square-design-installed-20261115",
+  "approvedConcept": "zuma-square-natural-layout-concept-20261115",
+  "approvedImageSHA256": "48c4a296de4d3e40d0952a22ce96d2ff73e9c960e36ca2cf21dc27613a4faf3f",
+  "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+  "runtimeMapId": "womaTemple",
+  "displayName": "祖玛寺庙",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sceneSourceSize": [
+    16384,
+    16384
+  ],
+  "pixelsPerWorld": 64,
+  "floorChunks": 1024,
+  "uniqueFloorTextures": 105,
+  "propPlacements": 1634,
+  "solidBases": 1424,
+  "runtimeTextures": {
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-up.png": "38279314dfaba2680fa18d971ff356a742df3301ad3d6416bcc9d39abddfccbd",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-down.png": "45921eaf221257176d4aee218127296a49e29b285c1c339b3944de432855b14b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-1.png": "d1d20eb0ac6cd1daa8a2444bba15ca8f42b44ed8609a287045cda41f1c76566a",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-2.png": "aa7a831d16854c406601d49ce04a8017e7599952094a1e9ec5ab32342a7c92ef",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-3.png": "7821b58715712407adaaae26c3b0b8ed9b8a64a04254387bf493c51fded86c7e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-4.png": "88392e5c0413c08e01b2920ef8e26fc164a230229c12f595bbfecea5c78cb2e3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-1.png": "8ee5cdcb45d701e566283451933584bc56b580f94992cfe753ea679253f2e603",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-2.png": "2fff131dfabf328092194824bb48900b4e9e740533328ed8600356dcafa528e6",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-1.png": "86b98b6e8041e7b898469f47b2ce7ae311a7e4451f0ae19695770e6fafd15bd5",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-2.png": "3404c19bb182e5d613598d56db86ffc3f3cb3291ab5a3084e32e8adf126752dc",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-3.png": "14dd9fdf56c8841ad0ad4bba8b33a4a3204ef200fdfbc113f643b12f244482e3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-4.png": "0876d2c904336846cba028ffaa7ef3faa1d61d8ea2a3f91281c8b52ff861446e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/shrub-purple-1.png": "968695295a6a23b2823d4c32f8d98d6cdbecc6a25d41c78578c5ab821cbdf19e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fern.png": "125f056ef2bbb572967ae4dd5399627f1f7ed60e3900037d01404d2ab62108c3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/reeds-teal.png": "b773eacfe9052c100c507bac605db27aeb5d83b71bf6ebaffc2b79ead7e06de3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fungi-1.png": "9321250eabdd9b344838fa02d6bb536494745cf839f2fca2d8752f0d0471ae50",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/moss.png": "8a08e7f979ac876d9c0c6c8f0c02fd25b7e5bffdec323e6dde51395a063dc498",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/great-statue.png": "273805ad42a8ab45b4214eae4128fb05ef3b69001ff3a861d96da7bd2c72f0a9",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/guardian-statue.png": "df04ff1fdaad4ebbd924bce0c6f94fad016e47da8f6e4a2fdcd62b1eca7c0950",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flame-altar.png": "b4f621dc5cb49122d46eacaf65bc19077dd61ae30302f75e5ffdd1313272553b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/violet-pillar.png": "14f5b5873a0986ff74be9fd694baccb31862cd5d90ae4e51c31dd9ca9ff7b287",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/small-shrine.png": "e5d486bef7858dba255a4fb145bc9b614c0169a00cfed6493f0661ec84aecca8",
+    "assets/resources/maps/square-forest/square-4276478989592065748.png": "d83d8ef1433b1e63ec7e106a3d098413f2e720f0267fffc1a34222d53601739f",
+    "assets/resources/maps/square-forest/square-3823615902232822313.png": "5b7dbeb10c34e83672b630ed07b820487a73951c6fd76acafd9f7207e7fd1b3b",
+    "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar.png": "0139b5d35efc69ea73f86093fc18a77cda1f0d59a0856053a8271caacb2110d2",
+    "assets/resources/maps/zuma-native-tile-scale-20261114/boundary-moss-rock.png": "e7652a9dd645025da509f519adfb0c88181a7d8bc8486a3451276add81b5b222",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-a70213a95ebe1c7d.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-61679ca7a1cd07cf.png": "f5ecc529de5cbd8053b5763d67dfefbd515956ec13fd0300d818e315c4658a68",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-ca5ed626c644df4f.png": "331a14b79f021c0d2a71ef9de833acbb342217c49a983554ee628b8324fa8ba9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-fbef2da5b2158eef.png": "361d858f216b971e35fc09fb1e3f77fc47231bf7f1d944da67c405c0b1d881fb",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b4c0eb0af0348b94.png": "cdb0eec0974f6bbbbbcbe9c5985eb0a9895a974d50559a8d94bf84a95c05cb94",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-cc4390a658463a26.png": "77301c29b5a70c2f6aeaa88d2bf4a5c112ccfc8939a72aec6530325fcff0137c",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-4cdd5fcb245f6e07.png": "3843a5defaf6428d0753408b0eff4b66c8a8f3497842290106c88d2b504261b2",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-2e0a989b40c6a9eb.png": "f51ea6a52b49b81786ffa224b831977a229bd6e0c00aba7dd493546391703ffc",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-c4d766b91f12e9e1.png": "0c63ad1c6b447074b0a8ccc173f4288fc1c9ea111dd7f19bdc94935889deb3c9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e9fd708fdd071c69.png": "1404ed795ed7dc803c40bc61060cc494d17e889849b09e53e933361720eaceb4",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-190e80b690d2c11a.png": "93256108e64889473d62f22d52a1aeffa45a571da0a496ea823a2a7cb55a058e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-51cb7c1adfef6804.png": "ca756399abcbf1db2250493048c6404d21bc545797a0579470c1fde7339c9543",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-0e37b260a17aeffa.png": "d744e1f1cdf7568c98324b4e8536f2d5f35a1f2fd58085363c08e9a5c7b5ccc7",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-801f9394294f48f2.png": "cc75dbfbfb0b99fb07c0c426b10e530297e589ac6a04540be50ea63df61e22d7",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-dd998aaedd501890.png": "06e761fedeb655719a8d5f23ed696dfb140b9f48cc626a99972f75be64a88037",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-f7db64b2070ebfab.png": "51cdc46f119c658d824f87bfd6b98a2992fe44cbdb5777068cb8991a05cc860c",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3c4cd04d3c5c5b4d.png": "da98e7d7dac562ff23045808b82aed48ad180b5f8a1d8a08ea2b81bbdd9a708e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-aa60b62c2ca7badc.png": "a03ece98dfd701662e59b2f2255206ce6be95bc4760895798e302ad5f6423af6",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-c888d5767dc7ceca.png": "9e1ed4a6cb7edad67e23c737e1ef3d474c07936ca8f907918030d634700a1df8",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-850b713f97d1c78d.png": "8c9679be87fcb6f75eb460e9a6c36f4c25a45fc6defef0ce089f2da366724238",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e36730252caa990d.png": "5d8c60d6dd15d9deee368a2a01ed2b956da397ca11f5c89b057d4d3ccaca8dc5",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-d2801c8f9d1b5fbe.png": "340cb574a058d6f0e5f352d685c3939ccb5154a6cb5814553a4b7b53d05db44a",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7a5673c65ea5d3e1.png": "c510d2bb46742b2a29d231308b86515cc25a01db342f248a6d7f6a535c153b8b",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e9c8369e135b79ad.png": "07745ee9b8089ff554a700d44802bb853dde6684b18569223650a88383705de3",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b99bb7b2921608a0.png": "48616bcabdf110fb2e8b4c726c3234b0b21b30e33b9073fd81a03e9ddb61d43b",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-76df8618a38dbe08.png": "18420fd9a4be2352adc8c5ee21341c15d76cd82185bb5f99f0f36c1b9f568ad9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b519d8d75f224412.png": "c73cf3ffeaf6e6e57f95e3e7a2523af2894112eed7bcc49bf50f962c955025b7",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-d8fd77da7ada7105.png": "c3c574484096ef0cfc3f2390f1e57b4f82b4bc245d8786c630c28ce61c4298b8",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-fc1fecb977fd4ce7.png": "3d8c96101350dfba15745b0427ca1202b8190222fc592d49c9cc76e6786b827d",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-10c8d9ea30c0c2b5.png": "3ac953e97c702a013291d38216b4d5986febb80b67011730798970a2acb8825d",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-0b233b2e7cf72e9d.png": "7d07846fe796bf68a155f6be84609cfa5cc62fe642c4bcc267bb1e9431a74bf8",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b9f6616057fa7831.png": "6e68b3be70dd448a0dea51c2d87518b31a66984645f300490d23a3d729187313",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-75359316677ec982.png": "1c37bb83dc17c6168ba4f7e2dac986e4f653ea0903a4bd85b1c76bb820f20048",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-a1b6b9927b482520.png": "68a8cf524ffe1ea5b0be28ae8253846b55a513e0d788d4f36bc05a90c8c65717",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-87bf5dc48668a7ee.png": "516e00068e7e949121de514210c349f46b03c8e8e356e78b926a6ccff889249a",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-f92185051378bc37.png": "1cf40517c3826816348fdd965196438e6cf31931888615b941f608b6c27f067f",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-20f35cdbd7fcffcb.png": "1a73c8c26571d5ccb9ae137613a08c668ca4990d16e1cb27b7c379f859d7edca",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b9f48793410344b9.png": "2ab619cde3916305ca56cf4ef0773ac9ee2e1d8c0b2a40162299242d1ce47af9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-d92059087a0f27f3.png": "0e2a7ea62deb832edeb6a804801bf4182dd1d09a3d862c6acedc845c646511d8",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-160cfdacae228f09.png": "7b0bade5cc182eef825bb9289f9a0ac2e9e52774f522e0f423bf776b63da70f9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3588628feec2be7a.png": "13be65a8c108564ca8a3291efe5c5210d5cade0858352a525f5c7e3525a9c929",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-1e9ef831e0d74180.png": "aa42d386b8f1e44c6a7298021d32da851049509a18409c58f61a07178e7e5124",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-cb89937333ad3de5.png": "7aa48146a02769df647e8dd893b0abd1c6fcd7ae2b3a4be8d375cffd41a8a6f0",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-47f76ccc9e1bb3fe.png": "7a90bc9ef90ee15e3850fe09c015a659134ef46cd62358ed588a3d0c00846d7e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-d808735ab754fde4.png": "9f72fbbcb95a6c56209d335f54adfc9896209c21ee0eca828ed154c9eb09e539",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-19853de732fd4c1c.png": "2fb7149e531167bc354f8c0b234feb7cf2a1bf20f89149d0b147ac23661b307e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b654530e6d7d9a0c.png": "3b06d8a7511d06712581366e325932300597b11b262e222822f23dfed6bb35cc",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-aa767e516b40b92b.png": "268c604fcee236f536e51794b9284e44c748f0f5bc2223edf26765ab201c800e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-79d37624ad608798.png": "57e0201911104026edf30c55c3ea3de6957bf20c03effdc8c3b6cada52160d6e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-09cb40ff31e6d659.png": "ff2ccf1ee93cd5ca26e7f35e53543e8485aacc9916116f73a63599d197b517fb",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-004a59daf23dbb83.png": "518991ad6646303c7ad60621da196b458c5c7ee44d60a371500b470b26145d95",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-96afc6c657987088.png": "63991595f172f8fd47ab679df5caa6ed536ae20490aabf69065de51a2a630176",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-65e4d795f66ff8f0.png": "5ef8cd7fcdf0f505150430e473273d5b2c5fc340edf4168a1b43f82c3082d3ce",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7d2e23a790d448ed.png": "ea6bd5384db8eeb52b490e5afd59e7170c6225c586f3dd93bdaaafbb29e4f0e7",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-76e04bb08faed67b.png": "292bd1684a9b9d5070fece5bcb4cdbfe41c623aa00994702d1953776146465bc",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8b38dd16a0b42709.png": "870a580aefe197fea418e3b0cc73acf2aa01da9aebaa93cd807adf5232ea51b9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e5a753ecc95a1b6e.png": "068aca98b08dba2951851349a6c8a707af18db4c3bced50b0c159180c26c0f65",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8439fc3b496a0d7e.png": "83d35ae405f6d92bb3ecef06ff0b1c03fac9b6e4919e164d40465b3d0a5e1935",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-bc141a9427b8555c.png": "8f8dba5833d76694c17b01824ca6336e5645ed5038c29d19669e963528824be2",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e120a02bc171096a.png": "507616c9bca3351854400372dbf74f315d5443cee4bbfae205f49f9f3e423225",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e4320998e697ed8f.png": "07dcda795212a2c9704e2448cb93077ca9e2f6e00fc9c2fbabbee86f9b6fb430",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-64eb6d4292e834ba.png": "0b3656846f9afdc98e77fdb2d0317f7f5cf65e30ba31c4f0f2c898fa059412b4",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3fb011d5f13f5c62.png": "7ac7a1198ce4751c73df32d7686a6c354bac7781c4e6bf46c5818b35d1b460cd",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8ef67c37757ef8fb.png": "5a65cbfbe5adc9076b651c5f64cbadcd9eedf0136fb4098fe1fcf3b6551ae0b5",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-629df8cf382f8ed9.png": "d130accf49b7b538a7cf1a06ea460985adfb8ac13ba6569d1080e6f12a9510ad",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7cdbe5f2cc46d89a.png": "583343bcc7cea5aafad7b215254b8c72cdbd80066b10fb39e7bf6a2b5da022f4",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-0e370a9efefcad86.png": "459c29cded75e74373423ae2b8bb4b50c64d9d8eea0e7e68d7a0ee7629f3b87a",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-bbec58931edfe353.png": "fbc761befad97bfbaa078f841aec848fcba716bd6b45e85e0f45327736ec0a97",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-285a0bc8bbe6d68f.png": "10903e9d76d263c9d0fa2d4c0b780f1627fc3e9648af4baf266376647589dcd0",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-76d26048bf067c7d.png": "b6ef1a843a4f14b05b4558361cc7a39332bf293c72d8277e2d2b6d423abae027",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-9ede99ccb6bc0432.png": "6bba0b853a2567c37de21ff98367a25db13ef784084ebe47e0a48cad784f849d",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3e7ae76c79532130.png": "24d926de30955feceb40ace2cd06a3044c56f6c78ac775852a409fc2d569b204",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-890631616574532b.png": "b691b414792bcb40db47640de9645b285f5cdf8c441723a36c0c902e44ab4efe",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-5ecf4beb66b27d02.png": "dbce07dfa259b8911f0bc18d23d1c0422d5998e3e1ff5053b61a1ec5b0db42be",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-c3cbc479701c8a01.png": "7d9911d11fdc8450fa5ec098a9e8e873a607973ebde5191e08e5ca0ef03cc814",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-067baa8c9a1433fc.png": "fcb8aa7bffa39489c4ba0e1d9d4d65b46455fdf412233aa6bd3d13b061948e06",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3a5edb9fed4e6429.png": "9b8127b16647e3a52716727111b0cdd84aa687d0de908b141c95ccad59363561",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-4baf2edaac8cd5ef.png": "3cc742b61d8c7fcdab6b4610e2b5a895bbe9216dc2b8e89eab0752d98ffb30aa",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-c07c77d7a5f92558.png": "7a9994ddc990755832cb4d1c9f81156a249f82f0afa49195ad96f1939377493f",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-b384f85a23b8c46b.png": "7c2bacd6266753b11e2ac754f192f2761696aa07baf86d4b76ee66e370a7cb38",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-5a114d6aa1f900b9.png": "78912e930603819bcd2539207f85972fa0968e90296409e5dd2fca966f87ec03",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-c46537e8d5d9d2a8.png": "dbc622509c973558f6def32f5df95e7d1501fbe058e95acb5c2854a6825880b5",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-4141e32cf70354ea.png": "8d3a169c2ec09dc6746b294fa5842ab5140feb5c00b85e827593d33f598d80c3",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7d817c5f3882c980.png": "3650e820899fb177cee7319f37b61a54c6158261792da49c427a93094d9ecdff",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-6993ae6b7c50d860.png": "4daf2270c32b540d0bdc051c9c456b40ae410512c6ce4aac9c99ddbf285b147d",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-9a66007bca0533d2.png": "2584e97a1811143f741acd436a6a1537a045dfe9cd8285170f4e40235f041768",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3c4c543c8af74345.png": "8d5bf4583409b6609a0b645313f917a5f7fd7f6937935512e3892d93b71cef39",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-0329f7dd48f0fda5.png": "da507dbd9241cf565c685acbb9c3e21c129b6bd0ee3b516e7d9fde8b3de1d6d3",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-26a7092e62eb5cbc.png": "f5cb9bac970c1374510378b69b47462e66e9f33337f2f2acf788b3c1df2a98b8",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8b7476e7aa972029.png": "8ece4f6467070735c0cfd9e58c1715d172c7ed43697584b09ecde936bcab4424",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7e9132b398335b7b.png": "bebd9e05705c6ff6b3acfd6d715662d47355997ba178ed7eb8cf387fe50f1f0b",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8657e3fdde0d5e5d.png": "e4e21d384c53b408b7eeb715061dde3ef95f7f149077b5525d5e52b98a52da9e",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-1c1e4fd5bff9dbfe.png": "bfde9e004a8de8f1f237c6cd2a73cf79d1f48ccd9b608e55b34c1344e1dc06e5",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-f5394e72283514d6.png": "1aa93e0132377a5a0e67450539fd2386f6fa051f1bc8e246e2bbe28bed6675fe",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-9b53ce1c1656efe5.png": "e685e3c7cf631db4cc2ad75e2b863080ae819de5b23cb669b3c3eda3d7181656",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8ecc429a6078ccb5.png": "7d70e871c219dfc65ac232eb09d707c16e27da3b47819df89d2ee17984d0fede",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-560a32bacb8b11c3.png": "de8d9e836d46bc5d4d84dc00f17a62cc11fc3d148ebc69bdaef5efa3b14c97fd",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-ccb110dd91f965f5.png": "40c8cd06d681ac41e2bb4a8db8748e46f162b1f5f4a66d38993b9ac22c5f1d3a",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-e8d49f77a78e26a4.png": "e5d607258d5c026115ab80d5e89a084b3895b997fa1695590b392e3817d7a3bc",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-08c60632bf9f61ea.png": "89efa1d5556209398a34b6f363ec753d68d63abf018087ce4463b71363d84b8c",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-99bcd9b1d4c30c8b.png": "898b2810b96b69c5e9bd1d9cafe783b64b221855906c67645ff19c54485e6d25",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-8089636e1319a047.png": "dcbdce4ecc2d60d35adcffeb7ec2cfef593f25dc975ca38d3167ee37a63128a9",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-3f61a6b849865371.png": "c2599f8480129042ee29e23ce8eb00b88e499e5252f3211a54f08f2467704065",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-397bb020a563e900.png": "6ef7007931ddf8944bb4d6f737897205748213c48bc07483e17d2fd74854f583",
+    "assets/resources/maps/zuma-natural-design-installed-20261115/floor-7673ffd5fcd37027.png": "7cea82f36633b8770d09a6517346a8f1e390eb0118018679379bc1c46362c977"
+  },
+  "reusedAssetTypes": 26,
+  "newAssetTypes": 0,
+  "newImageGenerationCalls": 0,
+  "runtimeTsChanges": 0,
+  "landmarks": [
+    {
+      "name": "southwest-cleared-entry",
+      "source": [
+        2848.255183413078,
+        13169.913875598086
+      ],
+      "world": {
+        "x": -83.49601275917065,
+        "y": -77.77990430622009
+      }
+    },
+    {
+      "name": "southwest-shrine-entry",
+      "source": [
+        2848.255183413078,
+        13614.137161084529
+      ],
+      "world": {
+        "x": -83.49601275917065,
+        "y": -84.72089314194577
+      }
+    },
+    {
+      "name": "southwest-shrine-east",
+      "source": [
+        3658.309409888357,
+        14110.622009569379
+      ],
+      "world": {
+        "x": -70.83891547049441,
+        "y": -92.47846889952154
+      }
+    },
+    {
+      "name": "northwest-forest-gap",
+      "source": [
+        7003.049441786284,
+        4651.279106858055
+      ],
+      "world": {
+        "x": -18.577352472089316,
+        "y": 55.3237639553429
+      }
+    },
+    {
+      "name": "northwest-lake-south",
+      "source": [
+        2926.6475279106858,
+        7159.834130781499
+      ],
+      "world": {
+        "x": -82.27113237639554,
+        "y": 16.12759170653908
+      }
+    },
+    {
+      "name": "northwest-lake-west",
+      "source": [
+        405.0271132376395,
+        4638.213716108453
+      ],
+      "world": {
+        "x": -121.67145135566189,
+        "y": 55.52791068580542
+      }
+    },
+    {
+      "name": "northern-forest-east",
+      "source": [
+        8962.858054226475,
+        2390.9665071770337
+      ],
+      "world": {
+        "x": 12.044657097288678,
+        "y": 90.64114832535884
+      }
+    },
+    {
+      "name": "northeast-west-approach",
+      "source": [
+        10569.901116427432,
+        4703.540669856459
+      ],
+      "world": {
+        "x": 37.15470494417863,
+        "y": 54.50717703349282
+      }
+    },
+    {
+      "name": "northeast-east-approach",
+      "source": [
+        13065.390749601276,
+        4664.344497607655
+      ],
+      "world": {
+        "x": 76.14673046251994,
+        "y": 55.119617224880386
+      }
+    },
+    {
+      "name": "northeast-altar-front",
+      "source": [
+        11941.767145135565,
+        4311.578947368421
+      ],
+      "world": {
+        "x": 58.59011164274321,
+        "y": 60.631578947368425
+      }
+    },
+    {
+      "name": "between-guardians",
+      "source": [
+        11693.524720893141,
+        4193.99043062201
+      ],
+      "world": {
+        "x": 54.711323763955335,
+        "y": 62.4688995215311
+      }
+    },
+    {
+      "name": "great-statue-front",
+      "source": [
+        11758.851674641148,
+        4050.2711323763956
+      ],
+      "world": {
+        "x": 55.732057416267935,
+        "y": 64.71451355661881
+      }
+    },
+    {
+      "name": "east-pool-west-bank",
+      "source": [
+        11758.851674641148,
+        8453.307814992026
+      ],
+      "world": {
+        "x": 55.732057416267935,
+        "y": -4.082934609250401
+      }
+    },
+    {
+      "name": "east-pool-south-bank",
+      "source": [
+        14437.25677830941,
+        10648.29346092504
+      ],
+      "world": {
+        "x": 97.58213716108452,
+        "y": -38.37958532695376
+      }
+    },
+    {
+      "name": "southeast-pool-west-bank",
+      "source": [
+        12320.663476874002,
+        12529.709728867623
+      ],
+      "world": {
+        "x": 64.51036682615629,
+        "y": -67.77671451355661
+      }
+    },
+    {
+      "name": "southeast-pool-south-bank",
+      "source": [
+        13797.052631578947,
+        13627.20255183413
+      ],
+      "world": {
+        "x": 87.57894736842104,
+        "y": -84.92503987240829
+      }
+    },
+    {
+      "name": "central-crossing",
+      "source": [
+        8453.307814992026,
+        8466.373205741627
+      ],
+      "world": {
+        "x": 4.082934609250401,
+        "y": -4.287081339712927
+      }
+    },
+    {
+      "name": "south-loop",
+      "source": [
+        9603.062200956938,
+        14241.27591706539
+      ],
+      "world": {
+        "x": 22.047846889952154,
+        "y": -94.51993620414672
+      }
+    },
+    {
+      "name": "west-loop",
+      "source": [
+        2325.6395534290273,
+        10112.612440191388
+      ],
+      "world": {
+        "x": -91.66188197767144,
+        "y": -30.00956937799043
+      }
+    },
+    {
+      "name": "first-spur-north",
+      "source": [
+        4324.6443381180225,
+        6872.395534290271
+      ],
+      "world": {
+        "x": -60.4274322169059,
+        "y": 20.618819776714517
+      }
+    },
+    {
+      "name": "first-spur-south",
+      "source": [
+        4272.382775119617,
+        9472.408293460925
+      ],
+      "world": {
+        "x": -61.24401913875599,
+        "y": -20.006379585326954
+      }
+    },
+    {
+      "name": "second-spur-north",
+      "source": [
+        8936.727272727272,
+        9093.511961722488
+      ],
+      "world": {
+        "x": 11.636363636363626,
+        "y": -14.086124401913878
+      }
+    },
+    {
+      "name": "second-spur-south",
+      "source": [
+        8453.307814992026,
+        11144.778309409889
+      ],
+      "world": {
+        "x": 4.082934609250401,
+        "y": -46.13716108452951
+      }
+    },
+    {
+      "name": "third-spur-south",
+      "source": [
+        9224.165869218501,
+        13457.352472089315
+      ],
+      "world": {
+        "x": 16.12759170653908,
+        "y": -82.27113237639554
+      }
+    }
+  ],
+  "allSpawnsUnchanged": {
+    "heroSpawn": true,
+    "previewSpawns": true,
+    "wolfSpawns": true,
+    "redBoarSpawns": true,
+    "whiteBoarSpawns": true,
+    "womaLeaderSpawns": true,
+    "womaWarriorSpawns": true,
+    "flowerKissSpiderSpawns": true,
+    "steelFangSpiderNewSpawns": true
+  },
+  "noConceptPixelsInRuntimeArt": true,
+  "status": "validated and installed",
+  "qaAnchorAdjustment": {
+    "before": {
+      "name": "between-guardians",
+      "source": [
+        11758.851674641148,
+        4193.99043062201
+      ],
+      "world": {
+        "x": 55.732057416267935,
+        "y": 62.4688995215311
+      }
+    },
+    "after": {
+      "name": "between-guardians",
+      "source": [
+        11693.524720893141,
+        4193.99043062201
+      ],
+      "world": {
+        "x": 54.711323763955335,
+        "y": 62.4688995215311
+      }
+    },
+    "reason": "Move the QA/preview checkpoint to the centre of the open left-guardian/altar passage, with +/-0.5 and +/-0.7 walking clearance; runtime objects unchanged."
+  },
+  "finalStandardNavigationReport": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\nav-refined-1\\nav-report.json",
+  "slotRefinements": [
+    {
+      "inputPockets": [
+        {
+          "cells": 2,
+          "at": [
+            790.0,
+            1986.0
+          ]
+        },
+        {
+          "cells": 1,
+          "at": [
+            418.0,
+            2222.0
+          ]
+        },
+        {
+          "cells": 1,
+          "at": [
+            2338.0,
+            3106.0
+          ]
+        },
+        {
+          "cells": 1,
+          "at": [
+            3310.0,
+            3206.0
+          ]
+        }
+      ],
+      "changedMaterialCells": [
+        [
+          196,
+          495
+        ],
+        [
+          197,
+          495
+        ],
+        [
+          198,
+          495
+        ],
+        [
+          196,
+          496
+        ],
+        [
+          197,
+          496
+        ],
+        [
+          198,
+          496
+        ],
+        [
+          196,
+          497
+        ],
+        [
+          197,
+          497
+        ],
+        [
+          198,
+          497
+        ],
+        [
+          103,
+          554
+        ],
+        [
+          104,
+          554
+        ],
+        [
+          105,
+          554
+        ],
+        [
+          103,
+          555
+        ],
+        [
+          104,
+          555
+        ],
+        [
+          105,
+          555
+        ],
+        [
+          103,
+          556
+        ],
+        [
+          104,
+          556
+        ],
+        [
+          105,
+          556
+        ],
+        [
+          583,
+          775
+        ],
+        [
+          584,
+          775
+        ],
+        [
+          585,
+          775
+        ],
+        [
+          583,
+          776
+        ],
+        [
+          584,
+          776
+        ],
+        [
+          585,
+          776
+        ],
+        [
+          583,
+          777
+        ],
+        [
+          584,
+          777
+        ],
+        [
+          585,
+          777
+        ],
+        [
+          826,
+          800
+        ],
+        [
+          827,
+          800
+        ],
+        [
+          828,
+          800
+        ],
+        [
+          826,
+          801
+        ],
+        [
+          827,
+          801
+        ],
+        [
+          828,
+          801
+        ],
+        [
+          826,
+          802
+        ],
+        [
+          827,
+          802
+        ],
+        [
+          828,
+          802
+        ]
+      ],
+      "report": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\nav-refined-1\\nav-report.json"
+    }
+  ],
+  "runtimeMapSHA256": "02cf7d6c56a4b46a9bcd6d8dd0d92840de493bb19cc9e05d5b8a59bb6e5d2652",
+  "finalNativeNavigation": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\native-navigation.json",
+  "widePassages": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\wide-passages.json",
+  "finalBrowser": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\browser-validation.json",
+  "acceptedBuild": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\build-accepted-1",
+  "sourceFiles": {
+    "zuma-natural-design-browser.cjs": "5f1539cb230827a9a4140eff992b423cc803685467bf8c5e73c3407a156134f6",
+    "zuma-natural-design-install.py": "dd2f7d7f51427a72a50ce93e59c4f2e07d63d0062f94493903566711b70ac389",
+    "zuma-natural-design-primary.cjs": "c370335c19a13bcc2688c48eaaf0d21b22c210d4ba41020fcc903f9881057cf7",
+    "zuma-natural-design-test.cjs": "6bb3525999fc473bb69f54bcb0b0b9b445e012d1dafbb875be5bfff13055bfc5",
+    "zuma-natural-wide-passages.cjs": "0d159e1695c2b0dc1cbe2eecd85e99c6bfd25dadfa361c7bcc36505c547ded09"
+  },
+  "limits": [
+    "Isolated installed Chrome at desktop and simulated mobile viewports/CDP touch; no physical phone/native touch tested.",
+    "User browser and real saves untouched.",
+    "Current native sprite dimensions retained; concept is a composition reference, not a pixel-identical runtime plate.",
+    "Concurrent town surface/JSON updates retained; frozen snapshot does not claim their latest complete implementation.",
+    "Water and flame artwork static."
+  ],
+  "actorConcurrentAudit": "E:\\game\\Project\\reports\\zuma-natural-design-installed-20261115\\actor-concurrent-source-audit.json",
+  "actorPolicy": "This task changes no TS. Concurrent heroDisplayScale=base*1.1 was already present in the baseline inventory and accepted/current compiled DemoGame; retained. No map size compensation."
+}

@@ -1,0 +1,71 @@
+{
+  "version": "pickup-currencies-legends-original-20261115",
+  "request": "Replace gold and yuanbao pickup icons with Let's Go Legends originals and match current EXP size.",
+  "previousSource": "art-source/ui/pickup-exp-legends-badge-20261115/source.json",
+  "reference": "reference.json",
+  "receipts": [
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Exp_5378858931810703572.png",
+      "runtime": "assets/resources/art/pickup-original/experience.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/experience.png",
+      "sha256": "6e703e6d1350116e49d93d8874f3babfe6cb3f3d94fa216e303b5b479b0f489a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Coin_3478976132497754467.png",
+      "runtime": "assets/resources/art/pickup-original/gold.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/gold.png",
+      "sha256": "79518d3246c2b8db252d55ee5126aedb682435f2a17ef905f156ea1665f8103a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Diamond_2491032426279335289.png",
+      "runtime": "assets/resources/art/pickup-original/yuanbao.png",
+      "master": "art-source/ui/pickup-currencies-legends-original-20261115/originals/yuanbao.png",
+      "sha256": "35ea8378b5daba23c5036b72f5eb41c75096ef4816b0192a53bd8d44c3dbde0c"
+    }
+  ],
+  "runtimeFiles": [
+    "assets/scripts/PickupFeed.ts"
+  ],
+  "runtimeSha256": {
+    "assets/scripts/PickupFeed.ts": "f045d33b9f357577c1f51201a396d74d93b08392fa6bdf390e4b0a3cb7192dcb",
+    "assets/resources/art/pickup-original/yuanbao.png": "35ea8378b5daba23c5036b72f5eb41c75096ef4816b0192a53bd8d44c3dbde0c",
+    "assets/resources/art/pickup-original/yuanbao.png.meta": "add0fbb7226d4b8e31f519f3e5b8631ca4baddad7b4ca9797017e88f85dbc6ee"
+  },
+  "ownAdded": [
+    "assets/resources/art/pickup-original/yuanbao.png",
+    "assets/resources/art/pickup-original/yuanbao.png.meta"
+  ],
+  "resourceIconRects": {
+    "experience": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "gold": [
+      6,
+      7,
+      115,
+      113
+    ],
+    "yuanbao": [
+      4,
+      17,
+      115,
+      94
+    ]
+  },
+  "resourceFrameHeights": {
+    "experience": 40.666666666666664,
+    "gold": 36.854166666666664,
+    "yuanbao": 36.854166666666664
+  },
+  "visibleHeightCssAt390Newest": 17.96640625,
+  "amountColumnLeft": 69.08754432624113,
+  "premiumIconMapping": "Original UI_Icon_Currency_Diamond is used for the existing Project yuanbao presentation; all values, names, reward rules and storage keys stay unchanged.",
+  "unchangedExp": true,
+  "imageGenerationCalls": 0,
+  "runtimePngChanged": 0,
+  "runtimeDeleted": 0,
+  "oldArtRetained": true
+}

@@ -1,0 +1,27 @@
+{
+  "revision": "chimpanzee-native-v1-20261029",
+  "identity": "appr-116",
+  "name": "血僵尸",
+  "template": "Chimpanzee",
+  "source": "E:\\game\\Demo\\art-source\\monsters\\blood-zombie\\native-v1-20261029",
+  "gameQuery": "?monster=bloodZombie",
+  "bodyPixels": [
+    510,
+    512
+  ],
+  "targetBodyPixels": [
+    496,
+    527
+  ],
+  "imagegenCalls": 3,
+  "actions": [
+    "idle",
+    "run",
+    "attack",
+    "die"
+  ],
+  "hitResponse": "Existing combat flash; no invented native hit animation.",
+  "gameScale": 0.62,
+  "attackTimeScale": 1.3333333333333333,
+  "impactSeconds": 0.4
+}

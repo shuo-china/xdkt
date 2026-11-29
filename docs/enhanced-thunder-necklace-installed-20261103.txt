@@ -1,0 +1,32 @@
+强化雷霆项链接入 Project：enhanced-thunder-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=enhanced-thunder-necklace-installed-20261103
+底栏“装备” → 项链分类 → 强化雷霆项链。
+
+直接采用本聊天确认的272×240透明紧裁PNG，接入0次新生图。
+图鉴当前绑定items/frames/000776.png，主体34×30，固定8倍。
+图号776/1152的历史来源冲突照录在制作source.json，不更改图鉴绑定。
+确认稿SHA256：d98921fc6e5a8960a5a43433c8129620dd98fdbada61071aeed75bbada6b4915。
+素材、完整Prompt、原始生成RGBA、原背包PNG和风格参考保存在art-source/accessories/enhanced-thunder-necklace-installed-20261103/。
+权威项链来源清单：art-source/accessories/necklaces-active.json。
+
+沿用公共400×400显示基准、倍率1.0、0°朝向、内框居中及原y=-2，Sprite.trim=false。
+格子76.16×67.2，穿戴槽84.32×74.4，详情142.8×126设计单位。
+沿用非武器掉落密度.38，图标103.36×91.2，统一挂点和2.2秒时序保持。
+支持详情、穿戴、卸下、刷新恢复、调试选择和掉落预览，默认不自动穿戴。
+
+攻击值未核实：目录attack=null，详情与调试标注“攻击待确认”，已穿戴时不增加攻击。
+未指定品级：tier为空，沿用普通框默认显示，不推断品级或创建品级光柱。
+Equipment.range仅计入已知攻击；其余已有装备的攻击、外观和显示规则保持。
+本任务不向Demo写入；共享目录中同期新增项链保留，实际变化列于reports同名目录scope.json。
+
+工具：python -X utf8 tools/enhanced-thunder-necklace.py prepare|install|verify|compiled|scope。
+prepare仅首次，不覆盖基线；install幂等且保留已有目录条目。
+专项浏览器：设置NECKLACE_VERSION=enhanced-thunder-necklace-installed-20261103及NECKLACE_ID=necklace-enhanced-thunder-necklace-8x-20261103，运行node tools/ghost-necklace-browser-test.cjs。
+测试与构建证据：reports/enhanced-thunder-necklace-installed-20261103/。
+
+最终验证：Creator exit36/finish-build、typecheck、完整npm test、834资源、安装幂等、确认稿/源/运行/编译/主9400 HTTP PNG字节一致通过。
+Chrome/Edge各1280×900、390×844、320×568共6组，真实输入、详情、穿戴卸下、刷新恢复、调试同步、掉落预览通过。
+每组全部60件掉落布局与生命周期及2次真实同ID击杀重生通过，6组页面错误0；浏览器触屏模拟，未测物理手机。
+为避开同期重建，6组对冻结构建副本9411验证；随后主9400详情、穿戴不增加攻击、PNG真实HTTP哈希、0资源/页面错误单独复核通过。
+本任务运行修改目录JSON及4TS，新增PNG/meta共2份；基线890份保持，另外10份同期项链新增已单列保留，无删除。

@@ -1,0 +1,15 @@
+世界地图：第一版竖向大陆已接入
+
+入口：原游戏9400，刷新后点击城镇传送石本体或纯图标气泡。
+选定视觉：outputs/world-map-portrait-concepts-20261113/displayed-1.png，按实际显示第一张解析。
+保留森林试炼场、盟重省、蜈蚣洞、沃玛、祖玛、魔龙、石墓、火龙八个名称与ID；不恢复隐藏新手村或已移除地图入口。
+
+实现：原MengzhongWorldMap.ts与世界图JSON两个既有运行文件修改；新增两个内置imagegen PNG及meta、目录meta共五个资源文件。地形纯底图与标题/提示/说明框分层，名称和选中样式为实时UI，当前地点沿用既有绿色“当前”标记。390×844按第一版比例显示，短屏完整收纳大陆，桌面居中竖屏列；八个名称至少14 CSS px，独立点击区至少44×44，无需横向拖动找地区。点击地标或名称更新说明，拖动取消选择，支持放大查看及复位缩放。
+
+传送继续未开放，不配置价格、费用、等级、购买、目标场景或经济规则。返回/Escape恢复游戏画布和暂停状态，窗口尺寸变化时重排。传送石落点、93摆放、7NPC纯图标和六帧上限、碰撞出生、存档及游戏地图目录保持。同期town-ground-layered-calm地面、后续town-road-soft-ponds道路/池塘/碰撞与共享DemoGame变化留证保留，不以本任务快照回退，也不认证其完整功能。
+
+素材：本轮内置imagegen三次，两个完整UI清理稿中一份仅复用UI区域，另一份留档未引用；采用单独949×1658纯地形稿，避免将长屏整体压扁。原始图与提示词、三份收据、之前快照均在art-source/ui/world-map-portrait-continent-20261113，不覆盖before。无CLI/API备用路径。运行PNG保持生成原字节，旧PNG零本任务修改。
+
+验证：typecheck、完整npm（含新地图几何与地标测试）、Creator+finish-build、稳定构建与主构建的完整TS/JSON及两个PNG映射、实际HTTP校验通过。CUA独立9533源的390×844、320×568、1280×900各八区真实点击、暂停/返回、全存储重载保持；另检查八地标、拖动取消、缩放、双入口、Escape、改变尺寸后的恢复、蜈蚣洞回城入口。控制台error/warn0。未操作用户正式9400浏览器/存档或实体手机；无原生触摸实测。构建既有配置诊断留档。
+
+复核：python -X utf8 tools/world-map-portrait.py verify / compiled / compiled primary / http_verify；node tools/world-map-portrait-test.cjs。package只允许首次，拒绝覆盖已登记资源。权威art-source/ui/world-map-portrait-active.json，截图390-installed-world-map.png及visual-comparison.png在同名reports目录。不要恢复横图裁切、配置待定价格或旧版文字气泡。

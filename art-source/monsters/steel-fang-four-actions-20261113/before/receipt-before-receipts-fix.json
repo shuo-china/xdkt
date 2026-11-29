@@ -1,0 +1,314 @@
+{
+  "installed": true,
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "choices": {
+    "idle": {
+      "indices": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        54,
+        63,
+        72,
+        81,
+        90,
+        99
+      ],
+      "duration": 4.458333,
+      "times": [
+        0.0,
+        0.371528,
+        0.743055,
+        1.114583,
+        1.486111,
+        1.857639,
+        2.229166,
+        2.600694,
+        2.972222,
+        3.34375,
+        3.715277,
+        4.086805
+      ]
+    },
+    "move": {
+      "indices": [
+        27,
+        29,
+        32,
+        34,
+        36,
+        38,
+        41,
+        43,
+        45,
+        47,
+        50,
+        52
+      ],
+      "duration": 1.125,
+      "times": [
+        0.0,
+        0.09375,
+        0.1875,
+        0.28125,
+        0.375,
+        0.46875,
+        0.5625,
+        0.65625,
+        0.75,
+        0.84375,
+        0.9375,
+        1.03125
+      ]
+    },
+    "attack": {
+      "indices": [
+        0,
+        29,
+        48,
+        58,
+        62,
+        66,
+        72,
+        78,
+        83,
+        88,
+        94,
+        106
+      ],
+      "times": [
+        0,
+        0.1,
+        0.2,
+        0.28,
+        0.34,
+        0.4,
+        0.46,
+        0.52,
+        0.58,
+        0.64,
+        0.72,
+        0.79
+      ],
+      "duration": 0.8
+    },
+    "die": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        0.0,
+        0.12,
+        0.24,
+        0.36,
+        0.48,
+        0.6,
+        0.72,
+        0.84
+      ],
+      "duration": 0.96
+    }
+  },
+  "oldMetrics": {
+    "width": 448.1875,
+    "height": 275.125,
+    "shadowX": 0,
+    "shadowWidth": 255.6,
+    "previewBounds": [
+      -186.31882911392407,
+      -3.482594936708861,
+      198.50791139240508,
+      302.9857594936709
+    ]
+  },
+  "newMetrics": {
+    "width": 500,
+    "height": 272,
+    "shadowX": 0,
+    "shadowWidth": 260,
+    "previewBounds": [
+      -340,
+      -80,
+      460,
+      368
+    ]
+  },
+  "textureReferenceHeight": 136,
+  "worldHeight": 272,
+  "noHurt": true,
+  "changed": [
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json",
+    "assets/resources/data/monster-pixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts"
+  ],
+  "hashes": {
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFrames.png": "70cf30dbba7dfdc67ac350af6c153c873ee5147cc60c76e4601e8813af5e6d14",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.atlas": "f76af77cf2ce9796f07dc7b843881ab659e75db0bd4f82a1aa37cf7ba366a2e5",
+    "assets/resources/spine/steel-fang-spider-frames/SteelFangSpiderFramesPixels.json": "5e0ca50df9484cac88574edc9d4debb32d6e2e82b2af7774a3749044ec5dbc04"
+  },
+  "defaultRosterChanged": false,
+  "death": {
+    "sameScaleAllGeneratedFrames": 0.6142506142506142,
+    "entryFrame": "idle_00 reused to eliminate pose jump",
+    "rowsUseFixedGroundY": 363,
+    "frames": [
+      {
+        "frame": 0,
+        "sourceBounds": [
+          29,
+          115,
+          436,
+          362
+        ],
+        "textureBounds": [
+          45,
+          48,
+          295,
+          184
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": true
+      },
+      {
+        "frame": 1,
+        "sourceBounds": [
+          28,
+          129,
+          433,
+          363
+        ],
+        "textureBounds": [
+          44,
+          40,
+          293,
+          184
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 2,
+        "sourceBounds": [
+          27,
+          156,
+          431,
+          363
+        ],
+        "textureBounds": [
+          44,
+          57,
+          292,
+          184
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 3,
+        "sourceBounds": [
+          24,
+          179,
+          412,
+          363
+        ],
+        "textureBounds": [
+          42,
+          71,
+          280,
+          184
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 4,
+        "sourceBounds": [
+          22,
+          189,
+          413,
+          369
+        ],
+        "textureBounds": [
+          41,
+          77,
+          281,
+          188
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 5,
+        "sourceBounds": [
+          23,
+          194,
+          411,
+          369
+        ],
+        "textureBounds": [
+          41,
+          80,
+          279,
+          187
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 6,
+        "sourceBounds": [
+          24,
+          197,
+          412,
+          369
+        ],
+        "textureBounds": [
+          42,
+          82,
+          280,
+          188
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      },
+      {
+        "frame": 7,
+        "sourceBounds": [
+          24,
+          204,
+          413,
+          369
+        ],
+        "textureBounds": [
+          42,
+          86,
+          281,
+          187
+        ],
+        "scale": 0.6142506142506142,
+        "entryUsesActualMother": false
+      }
+    ]
+  },
+  "deathMaster": "E:/game/outputs/steel-fang-death-20261113/death-sheet.png",
+  "textureScaleExplanation": "Legend D2 68 source pixels -> 136 stored pixels. Existing project world mapping 2x retained (272 world units), near previous275.125, no second display enlargement."
+}

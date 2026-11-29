@@ -1,0 +1,38 @@
+{
+  "request": "城镇地图在现有的基础上加点装饰，现在显得太空旷",
+  "mode": "native scene / authored area",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "sourcePixelsPerWorldUnit": 64,
+  "origin": [
+    3072,
+    3072
+  ],
+  "displayScale": 0.7692307692307693,
+  "actorRadius": 0.54,
+  "viewports": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "art_source": "existing",
+  "route": "existing approved town PNGs, no generation or pixel changes",
+  "design": "Irregular tree groups in four lawns, matching small stones and three-colour flower pockets; flowers also beside the two shop courtyards and both pond banks.",
+  "preserve": "All original 94 placements, 17 user layout entities, houses/NPCs/portal/noticeboard, ground/roads/two ponds, wall, actors/camera, seven services and six-frame cap; no lamps, furniture or idle NPCs.",
+  "collision": "Only trunk/stone foot circles add blocked native cells; flowers remain walkable. Preserve every pre-existing blocked cell. Prove actual Battle radius connectivity and all service/bank routes."
+}

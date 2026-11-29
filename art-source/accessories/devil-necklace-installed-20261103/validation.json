@@ -1,0 +1,35 @@
+{
+  "generator": "built-in image_gen",
+  "generated_original_size": [
+    1366,
+    1152
+  ],
+  "generated_alpha_bbox": [
+    14,
+    1,
+    1357,
+    1152
+  ],
+  "final_size": [
+    256,
+    216
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    256,
+    216
+  ],
+  "alpha_range": [
+    0,
+    255
+  ],
+  "fixed_scale": 8,
+  "original_subject_size": [
+    32,
+    27
+  ],
+  "final_sha256": "f120a9b60fe461e758b63c298e74b274284cb52ab5c1a68be7aaa9c97a72fa1e",
+  "geometry_processing": "Tight alpha crop and premultiplied-alpha Lanczos resampling to explicitly requested 256x216; recrop after rounding; no alpha threshold or background removal.",
+  "rounding_recrop_passes": 1
+}

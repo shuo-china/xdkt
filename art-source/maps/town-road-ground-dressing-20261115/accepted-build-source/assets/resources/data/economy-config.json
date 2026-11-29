@@ -1,0 +1,1671 @@
+{
+  "version": 1,
+  "revision": "economy-installed-20261105",
+  "experienceSource": "original.json monster[0].kill_exp / elite_kill_exp",
+  "equipmentAttributeRounding": "floor",
+  "skillLearningRevision": "skill-learning-character-level-20261105",
+  "skillLevelCap": 4,
+  "enhancementTransferEnabled": false,
+  "enhancementRevision": "enhancement-unlimited-20261105",
+  "skills": [
+    {
+      "skillId": "gongsha",
+      "name": "攻杀剑术",
+      "fromLevel": 0,
+      "toLevel": 1,
+      "gold": 0,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 10000,
+      "cooldownMs": null,
+      "requiredCharacterLevel": 1
+    },
+    {
+      "skillId": "gongsha",
+      "name": "攻杀剑术",
+      "fromLevel": 1,
+      "toLevel": 2,
+      "gold": 17000,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 10300,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "gongsha",
+      "name": "攻杀剑术",
+      "fromLevel": 2,
+      "toLevel": 3,
+      "gold": 140000,
+      "yuanbao": 35,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 10600,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "gongsha",
+      "name": "攻杀剑术",
+      "fromLevel": 3,
+      "toLevel": 4,
+      "gold": 1050000,
+      "yuanbao": 280,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 11000,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "cisha",
+      "name": "刺杀剑术",
+      "fromLevel": 0,
+      "toLevel": 1,
+      "gold": 10000,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 18000,
+      "cooldownMs": null,
+      "requiredCharacterLevel": 10
+    },
+    {
+      "skillId": "cisha",
+      "name": "刺杀剑术",
+      "fromLevel": 1,
+      "toLevel": 2,
+      "gold": 21250,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 19620,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "cisha",
+      "name": "刺杀剑术",
+      "fromLevel": 2,
+      "toLevel": 3,
+      "gold": 175000,
+      "yuanbao": 45,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 21240,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "cisha",
+      "name": "刺杀剑术",
+      "fromLevel": 3,
+      "toLevel": 4,
+      "gold": 1312500,
+      "yuanbao": 350,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 23400,
+      "cooldownMs": null,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "liehuo",
+      "name": "烈火剑法",
+      "fromLevel": 0,
+      "toLevel": 1,
+      "gold": 50000,
+      "yuanbao": 50,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 26700,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": 20
+    },
+    {
+      "skillId": "liehuo",
+      "name": "烈火剑法",
+      "fromLevel": 1,
+      "toLevel": 2,
+      "gold": 25500,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 29103,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "liehuo",
+      "name": "烈火剑法",
+      "fromLevel": 2,
+      "toLevel": 3,
+      "gold": 210000,
+      "yuanbao": 53,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 31506,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "liehuo",
+      "name": "烈火剑法",
+      "fromLevel": 3,
+      "toLevel": 4,
+      "gold": 1575000,
+      "yuanbao": 420,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 34710,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "kaitian",
+      "name": "开天斩",
+      "fromLevel": 0,
+      "toLevel": 1,
+      "gold": 200000,
+      "yuanbao": 200,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 32500,
+      "cooldownMs": 25000,
+      "requiredCharacterLevel": 30
+    },
+    {
+      "skillId": "kaitian",
+      "name": "开天斩",
+      "fromLevel": 1,
+      "toLevel": 2,
+      "gold": 34000,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 35425,
+      "cooldownMs": 25000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "kaitian",
+      "name": "开天斩",
+      "fromLevel": 2,
+      "toLevel": 3,
+      "gold": 280000,
+      "yuanbao": 70,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 38350,
+      "cooldownMs": 25000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "kaitian",
+      "name": "开天斩",
+      "fromLevel": 3,
+      "toLevel": 4,
+      "gold": 2100000,
+      "yuanbao": 560,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 42250,
+      "cooldownMs": 25000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "zhuri",
+      "name": "逐日剑法",
+      "fromLevel": 0,
+      "toLevel": 1,
+      "gold": 300000,
+      "yuanbao": 300,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 22000,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": 40
+    },
+    {
+      "skillId": "zhuri",
+      "name": "逐日剑法",
+      "fromLevel": 1,
+      "toLevel": 2,
+      "gold": 42500,
+      "yuanbao": 0,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 23980,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "zhuri",
+      "name": "逐日剑法",
+      "fromLevel": 2,
+      "toLevel": 3,
+      "gold": 350000,
+      "yuanbao": 88,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 25960,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    },
+    {
+      "skillId": "zhuri",
+      "name": "逐日剑法",
+      "fromLevel": 3,
+      "toLevel": 4,
+      "gold": 2625000,
+      "yuanbao": 700,
+      "successBps": 10000,
+      "castGold": 0,
+      "castYuanbao": 0,
+      "books": 0,
+      "damageMultiplierBps": 28600,
+      "cooldownMs": 8000,
+      "requiredCharacterLevel": null
+    }
+  ],
+  "membership": [
+    {
+      "level": 1,
+      "gold": 0,
+      "yuanbao": 100,
+      "cumulativeYuanbao": 100,
+      "attackBonusBps": 0,
+      "defenseBonusBps": 0,
+      "experienceBonusBps": 200,
+      "equipmentDropBonusBps": 0,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 2,
+      "gold": 0,
+      "yuanbao": 300,
+      "cumulativeYuanbao": 400,
+      "attackBonusBps": 100,
+      "defenseBonusBps": 100,
+      "experienceBonusBps": 400,
+      "equipmentDropBonusBps": 200,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 3,
+      "gold": 0,
+      "yuanbao": 600,
+      "cumulativeYuanbao": 1000,
+      "attackBonusBps": 100,
+      "defenseBonusBps": 100,
+      "experienceBonusBps": 600,
+      "equipmentDropBonusBps": 400,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 4,
+      "gold": 0,
+      "yuanbao": 1200,
+      "cumulativeYuanbao": 2200,
+      "attackBonusBps": 200,
+      "defenseBonusBps": 200,
+      "experienceBonusBps": 800,
+      "equipmentDropBonusBps": 600,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 5,
+      "gold": 0,
+      "yuanbao": 2400,
+      "cumulativeYuanbao": 4600,
+      "attackBonusBps": 200,
+      "defenseBonusBps": 200,
+      "experienceBonusBps": 1000,
+      "equipmentDropBonusBps": 800,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 6,
+      "gold": 0,
+      "yuanbao": 4000,
+      "cumulativeYuanbao": 8600,
+      "attackBonusBps": 300,
+      "defenseBonusBps": 300,
+      "experienceBonusBps": 1200,
+      "equipmentDropBonusBps": 1000,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 7,
+      "gold": 0,
+      "yuanbao": 6000,
+      "cumulativeYuanbao": 14600,
+      "attackBonusBps": 300,
+      "defenseBonusBps": 300,
+      "experienceBonusBps": 1400,
+      "equipmentDropBonusBps": 1200,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 8,
+      "gold": 0,
+      "yuanbao": 9000,
+      "cumulativeYuanbao": 23600,
+      "attackBonusBps": 400,
+      "defenseBonusBps": 400,
+      "experienceBonusBps": 1600,
+      "equipmentDropBonusBps": 1400,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 9,
+      "gold": 0,
+      "yuanbao": 13000,
+      "cumulativeYuanbao": 36600,
+      "attackBonusBps": 400,
+      "defenseBonusBps": 400,
+      "experienceBonusBps": 1800,
+      "equipmentDropBonusBps": 1600,
+      "successBps": 10000,
+      "permanent": true
+    },
+    {
+      "level": 10,
+      "gold": 0,
+      "yuanbao": 18000,
+      "cumulativeYuanbao": 54600,
+      "attackBonusBps": 500,
+      "defenseBonusBps": 500,
+      "experienceBonusBps": 2000,
+      "equipmentDropBonusBps": 2000,
+      "successBps": 10000,
+      "permanent": true
+    }
+  ],
+  "bloodstones": [
+    {
+      "itemId": "recovery-stone-tier-01-20261104",
+      "name": "原生血晶",
+      "tier": 1,
+      "gold": 0,
+      "yuanbao": 0,
+      "cumulativeYuanbao": 0,
+      "hpRegenMilli": 1000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-02-20261104",
+      "name": "铜托血石",
+      "tier": 2,
+      "gold": 0,
+      "yuanbao": 80,
+      "cumulativeYuanbao": 80,
+      "hpRegenMilli": 2000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-03-20261104",
+      "name": "银爪血石",
+      "tier": 3,
+      "gold": 0,
+      "yuanbao": 200,
+      "cumulativeYuanbao": 280,
+      "hpRegenMilli": 3000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-04-20261104",
+      "name": "金叶血石",
+      "tier": 4,
+      "gold": 0,
+      "yuanbao": 500,
+      "cumulativeYuanbao": 780,
+      "hpRegenMilli": 5000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-05-20261104",
+      "name": "曜阳血石",
+      "tier": 5,
+      "gold": 0,
+      "yuanbao": 1000,
+      "cumulativeYuanbao": 1780,
+      "hpRegenMilli": 8000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-06-20261104",
+      "name": "灵翼血石",
+      "tier": 6,
+      "gold": 0,
+      "yuanbao": 2000,
+      "cumulativeYuanbao": 3780,
+      "hpRegenMilli": 12000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-07-20261104",
+      "name": "王冠血石",
+      "tier": 7,
+      "gold": 0,
+      "yuanbao": 4000,
+      "cumulativeYuanbao": 7780,
+      "hpRegenMilli": 18000,
+      "successBps": 10000
+    },
+    {
+      "itemId": "recovery-stone-tier-08-20261104",
+      "name": "圣耀血石",
+      "tier": 8,
+      "gold": 0,
+      "yuanbao": 8000,
+      "cumulativeYuanbao": 15780,
+      "hpRegenMilli": 26000,
+      "successBps": 10000
+    }
+  ],
+  "recycle": [
+    {
+      "itemId": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "kind": "weapon",
+      "tier": "入门",
+      "gold": 1000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "kind": "weapon",
+      "tier": "入门",
+      "gold": 1000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "kind": "weapon",
+      "tier": "入门",
+      "gold": 1000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "kind": "weapon",
+      "tier": "入门",
+      "gold": 1000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "kind": "weapon",
+      "tier": "成长",
+      "gold": 4000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "kind": "weapon",
+      "tier": "成长",
+      "gold": 4000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "kind": "weapon",
+      "tier": "成长",
+      "gold": 4000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "kind": "weapon",
+      "tier": "成长",
+      "gold": 4000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "kind": "weapon",
+      "tier": "进阶",
+      "gold": 16000,
+      "yuanbao": 4,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "kind": "weapon",
+      "tier": "名器",
+      "gold": 60000,
+      "yuanbao": 24,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "kind": "weapon",
+      "tier": "名器",
+      "gold": 60000,
+      "yuanbao": 24,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "kind": "weapon",
+      "tier": "王者",
+      "gold": 200000,
+      "yuanbao": 80,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "kind": "weapon",
+      "tier": "天龙",
+      "gold": 600000,
+      "yuanbao": 240,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-cloth-male-items-8x-20261030",
+      "name": "布衣",
+      "kind": "outfit",
+      "tier": "入门",
+      "gold": 750,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-light-armor-male-items-8x-20261030",
+      "name": "轻型盔甲",
+      "kind": "outfit",
+      "tier": "入门",
+      "gold": 750,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-war-god-armor-male-8x-20261030",
+      "name": "战神盔甲",
+      "kind": "outfit",
+      "tier": "成长",
+      "gold": 3000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-tianmo-armor-male-8x-20261030",
+      "name": "天魔神甲",
+      "kind": "outfit",
+      "tier": "名器",
+      "gold": 45000,
+      "yuanbao": 18,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-thunder-armor-male-8x-20261030",
+      "name": "雷霆战甲",
+      "kind": "outfit",
+      "tier": "名器",
+      "gold": 45000,
+      "yuanbao": 18,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-fengtian-armor-male-8x-20261030",
+      "name": "凤天魔甲",
+      "kind": "outfit",
+      "tier": "名器",
+      "gold": 45000,
+      "yuanbao": 18,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-wangzhe-armor-male-8x-20261030",
+      "name": "王者战甲",
+      "kind": "outfit",
+      "tier": "王者",
+      "gold": 150000,
+      "yuanbao": 60,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "outfit-tianlong-holy-robe-male-8x-20261030",
+      "name": "天龙圣衣",
+      "kind": "outfit",
+      "tier": "天龙",
+      "gold": 450000,
+      "yuanbao": 180,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-iron-bracelet-8x-20261030",
+      "name": "铁手镯",
+      "kind": "bracelet",
+      "tier": "入门",
+      "gold": 500,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-large-bracelet-20261030",
+      "name": "大手镯",
+      "kind": "bracelet",
+      "tier": "入门",
+      "gold": 500,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-gold-bracelet-8x-20261030",
+      "name": "金手镯",
+      "kind": "bracelet",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-death-glove-8x-20261030",
+      "name": "死神手套",
+      "kind": "bracelet",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-ghost-glove-8x-20261030",
+      "name": "幽灵手套",
+      "kind": "bracelet",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-knight-bracelet-8x-20261030",
+      "name": "骑士手镯",
+      "kind": "bracelet",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-yanluo-glove-8x-20261030",
+      "name": "阎罗手套",
+      "kind": "bracelet",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-shengzhan-bracelet-8x-20261030",
+      "name": "圣战手镯",
+      "kind": "bracelet",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "kind": "bracelet",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "kind": "bracelet",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-war-god-bracelet-8x-20261030",
+      "name": "战神手镯",
+      "kind": "bracelet",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-wangzhe-wristguard-20261030",
+      "name": "王者护腕",
+      "kind": "bracelet",
+      "tier": "王者",
+      "gold": 100000,
+      "yuanbao": 40,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "bracelet-tianlong-bracer-8x-20261030",
+      "name": "天龙护腕",
+      "kind": "bracelet",
+      "tier": "天龙",
+      "gold": 300000,
+      "yuanbao": 120,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-bronze-ring-8x-20261030",
+      "name": "古铜戒指",
+      "kind": "ring",
+      "tier": "入门",
+      "gold": 500,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-black-crystal-ring-8x-20261030",
+      "name": "黑色水晶戒指",
+      "kind": "ring",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-gold-ring-8x-20261030",
+      "name": "金戒指",
+      "kind": "ring",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-skull-ring-8x-20261030",
+      "name": "骷髅戒指",
+      "kind": "ring",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-coral-ring-8x-20261030",
+      "name": "珊瑚戒指",
+      "kind": "ring",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-dragon-ring-8x-20261030",
+      "name": "龙之戒指",
+      "kind": "ring",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-power-ring-8x-20261030",
+      "name": "力量戒指",
+      "kind": "ring",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-shengzhan-ring-8x-20261030",
+      "name": "圣战戒指",
+      "kind": "ring",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-thunder-war-ring-8x-20261030",
+      "name": "雷霆战戒",
+      "kind": "ring",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-strengthened-thunder-war-ring-8x-20261030",
+      "name": "强化雷霆战戒",
+      "kind": "ring",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-war-god-ring-8x-20261030",
+      "name": "战神戒指",
+      "kind": "ring",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-wangzhe-war-ring-approved-20261030",
+      "name": "王者战戒",
+      "kind": "ring",
+      "tier": "王者",
+      "gold": 100000,
+      "yuanbao": 40,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "ring-tianlong-war-ring-8x-20261030",
+      "name": "天龙战戒",
+      "kind": "ring",
+      "tier": "天龙",
+      "gold": 300000,
+      "yuanbao": 120,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-ghost-necklace-8x-20261103",
+      "name": "幽灵项链",
+      "kind": "necklace",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-green-necklace-8x-20261103",
+      "name": "绿色项链",
+      "kind": "necklace",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-tianlong-necklace-8x-20261103",
+      "name": "天龙项链",
+      "kind": "necklace",
+      "tier": "天龙",
+      "gold": 300000,
+      "yuanbao": 120,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-gold-necklace-8x-20261103",
+      "name": "金项链",
+      "kind": "necklace",
+      "tier": "入门",
+      "gold": 500,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-war-god-necklace-8x-20261103",
+      "name": "战神项链",
+      "kind": "necklace",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-shengzhan-necklace-8x-20261103",
+      "name": "圣战项链",
+      "kind": "necklace",
+      "tier": "进阶",
+      "gold": 8000,
+      "yuanbao": 2,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-thunder-necklace-8x-20261103",
+      "name": "雷霆项链",
+      "kind": "necklace",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-enhanced-thunder-necklace-8x-20261103",
+      "name": "强化雷霆项链",
+      "kind": "necklace",
+      "tier": "名器",
+      "gold": 30000,
+      "yuanbao": 12,
+      "randomDropEligible": false,
+      "attributePending": true
+    },
+    {
+      "itemId": "necklace-blue-jade-necklace-8x-20261103",
+      "name": "蓝色翡翠项链",
+      "kind": "necklace",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-traditional-necklace-8x-20261103",
+      "name": "传统项链",
+      "kind": "necklace",
+      "tier": "入门",
+      "gold": 500,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    },
+    {
+      "itemId": "necklace-devil-necklace-8x-20261103",
+      "name": "魔鬼项链",
+      "kind": "necklace",
+      "tier": "成长",
+      "gold": 2000,
+      "yuanbao": 0,
+      "randomDropEligible": true,
+      "attributePending": false
+    }
+  ],
+  "enhancement": {
+    "version": 2,
+    "maxLevel": null,
+    "attributeBonusBpsPerLevel": 1800,
+    "successBaseWeight": 10,
+    "successLevelWeight": 1,
+    "goldGrowthOffset": 10,
+    "goldRoundingUnit": 100,
+    "yuanbaoFreeTargetLevels": 3,
+    "yuanbaoGoldScale": 5000,
+    "failureLevelLoss": 1,
+    "minimumLevel": 0,
+    "failureConsumesCost": true,
+    "baseCosts": [
+      {
+        "tier": "入门",
+        "kind": "weapon",
+        "gold": 5000
+      },
+      {
+        "tier": "入门",
+        "kind": "outfit",
+        "gold": 3800
+      },
+      {
+        "tier": "入门",
+        "kind": "bracelet",
+        "gold": 2500
+      },
+      {
+        "tier": "入门",
+        "kind": "ring",
+        "gold": 2500
+      },
+      {
+        "tier": "入门",
+        "kind": "necklace",
+        "gold": 2500
+      },
+      {
+        "tier": "成长",
+        "kind": "weapon",
+        "gold": 7500
+      },
+      {
+        "tier": "成长",
+        "kind": "outfit",
+        "gold": 5700
+      },
+      {
+        "tier": "成长",
+        "kind": "bracelet",
+        "gold": 3800
+      },
+      {
+        "tier": "成长",
+        "kind": "ring",
+        "gold": 3800
+      },
+      {
+        "tier": "成长",
+        "kind": "necklace",
+        "gold": 3800
+      },
+      {
+        "tier": "进阶",
+        "kind": "weapon",
+        "gold": 10000
+      },
+      {
+        "tier": "进阶",
+        "kind": "outfit",
+        "gold": 7500
+      },
+      {
+        "tier": "进阶",
+        "kind": "bracelet",
+        "gold": 5000
+      },
+      {
+        "tier": "进阶",
+        "kind": "ring",
+        "gold": 5000
+      },
+      {
+        "tier": "进阶",
+        "kind": "necklace",
+        "gold": 5000
+      },
+      {
+        "tier": "名器",
+        "kind": "weapon",
+        "gold": 15000
+      },
+      {
+        "tier": "名器",
+        "kind": "outfit",
+        "gold": 11300
+      },
+      {
+        "tier": "名器",
+        "kind": "bracelet",
+        "gold": 7500
+      },
+      {
+        "tier": "名器",
+        "kind": "ring",
+        "gold": 7500
+      },
+      {
+        "tier": "名器",
+        "kind": "necklace",
+        "gold": 7500
+      },
+      {
+        "tier": "王者",
+        "kind": "weapon",
+        "gold": 20000
+      },
+      {
+        "tier": "王者",
+        "kind": "outfit",
+        "gold": 15000
+      },
+      {
+        "tier": "王者",
+        "kind": "bracelet",
+        "gold": 10000
+      },
+      {
+        "tier": "王者",
+        "kind": "ring",
+        "gold": 10000
+      },
+      {
+        "tier": "王者",
+        "kind": "necklace",
+        "gold": 10000
+      },
+      {
+        "tier": "天龙",
+        "kind": "weapon",
+        "gold": 30000
+      },
+      {
+        "tier": "天龙",
+        "kind": "outfit",
+        "gold": 22500
+      },
+      {
+        "tier": "天龙",
+        "kind": "bracelet",
+        "gold": 15000
+      },
+      {
+        "tier": "天龙",
+        "kind": "ring",
+        "gold": 15000
+      },
+      {
+        "tier": "天龙",
+        "kind": "necklace",
+        "gold": 15000
+      }
+    ]
+  },
+  "normalMonsterRewards": [
+    {
+      "id": "forest",
+      "name": "新手森林",
+      "mapId": "noviceCamp",
+      "goldMin": 180,
+      "goldMax": 260,
+      "yuanbao": 0,
+      "equipmentChanceBps": 800,
+      "proposedRespawnMs": 8000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        85,
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "蜈蚣洞",
+      "mapId": "centipedeCave",
+      "goldMin": 450,
+      "goldMax": 650,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1000,
+      "proposedRespawnMs": 10000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        20,
+        65,
+        15,
+        0,
+        0,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "desert",
+      "name": "迷失沙漠",
+      "mapId": "lostDesert",
+      "goldMin": 800,
+      "goldMax": 1200,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1000,
+      "proposedRespawnMs": 12000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        0,
+        55,
+        42,
+        3,
+        0,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "woma",
+      "name": "沃玛寺庙（普通怪经济待配）",
+      "mapId": "womaTemple",
+      "goldMin": 900,
+      "goldMax": 1300,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1100,
+      "proposedRespawnMs": 15000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        0,
+        40,
+        55,
+        5,
+        0,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "plague",
+      "name": "瘟疫之地（后续开放）",
+      "mapId": "plagueLand",
+      "goldMin": 1100,
+      "goldMax": 1500,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1100,
+      "proposedRespawnMs": 15000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        0,
+        25,
+        67,
+        8,
+        0,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": "魔龙荒原（后续开放）",
+      "mapId": "demonDragonWasteland",
+      "goldMin": 1400,
+      "goldMax": 1800,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1200,
+      "proposedRespawnMs": 18000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        0,
+        15,
+        70,
+        14,
+        1,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "火龙峡谷（普通怪经济待配）",
+      "mapId": "scorchingCanyon",
+      "goldMin": 1700,
+      "goldMax": 2300,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1200,
+      "proposedRespawnMs": 20000,
+      "enabled": false,
+      "equipmentTierWeights": [
+        0,
+        10,
+        65,
+        23,
+        2,
+        0
+      ],
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    }
+  ],
+  "bosses": [
+    {
+      "id": "B1",
+      "name": "白野猪/邪恶钳虫的独立精英版",
+      "respawnMinutes": 10,
+      "gold": 8000,
+      "yuanbaoMin": 20,
+      "yuanbaoMax": 30,
+      "guaranteedEquipmentRolls": 1,
+      "extraEquipmentChanceBps": 0,
+      "enabled": false,
+      "existingResourceId": null,
+      "currentDeployedMapId": null,
+      "equipmentTierWeights": [
+        0,
+        80,
+        20,
+        0,
+        0,
+        0
+      ],
+      "targetKillSeconds": [
+        20,
+        40
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "沃玛教主",
+      "respawnMinutes": 30,
+      "gold": 30000,
+      "yuanbaoMin": 80,
+      "yuanbaoMax": 120,
+      "guaranteedEquipmentRolls": 1,
+      "extraEquipmentChanceBps": 1500,
+      "enabled": true,
+      "existingResourceId": "womaLeader",
+      "currentDeployedMapId": "womaTemple",
+      "equipmentTierWeights": [
+        0,
+        30,
+        65,
+        5,
+        0,
+        0
+      ],
+      "targetKillSeconds": [
+        40,
+        75
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "祖玛教主",
+      "respawnMinutes": 45,
+      "gold": 60000,
+      "yuanbaoMin": 180,
+      "yuanbaoMax": 220,
+      "guaranteedEquipmentRolls": 1,
+      "extraEquipmentChanceBps": 2500,
+      "enabled": true,
+      "existingResourceId": "zumaLeader",
+      "currentDeployedMapId": "plagueLand",
+      "equipmentTierWeights": [
+        0,
+        0,
+        80,
+        19,
+        1,
+        0
+      ],
+      "targetKillSeconds": [
+        60,
+        90
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "瘟疫领主（暂定名，待制作）",
+      "respawnMinutes": 60,
+      "gold": 120000,
+      "yuanbaoMin": 350,
+      "yuanbaoMax": 450,
+      "guaranteedEquipmentRolls": 1,
+      "extraEquipmentChanceBps": 3500,
+      "enabled": false,
+      "existingResourceId": null,
+      "currentDeployedMapId": null,
+      "equipmentTierWeights": [
+        0,
+        0,
+        55,
+        42,
+        3,
+        0
+      ],
+      "targetKillSeconds": [
+        90,
+        120
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "魔龙教主",
+      "respawnMinutes": 90,
+      "gold": 240000,
+      "yuanbaoMin": 650,
+      "yuanbaoMax": 750,
+      "guaranteedEquipmentRolls": 2,
+      "extraEquipmentChanceBps": 0,
+      "enabled": true,
+      "existingResourceId": "magicDragonLord",
+      "currentDeployedMapId": "demonDragonWasteland",
+      "equipmentTierWeights": [
+        0,
+        0,
+        20,
+        72,
+        7.8,
+        0.2
+      ],
+      "targetKillSeconds": [
+        90,
+        150
+      ]
+    },
+    {
+      "id": "B6",
+      "name": "火龙（待制作）",
+      "respawnMinutes": 120,
+      "gold": 400000,
+      "yuanbaoMin": 1000,
+      "yuanbaoMax": 1200,
+      "guaranteedEquipmentRolls": 2,
+      "extraEquipmentChanceBps": 2500,
+      "enabled": false,
+      "existingResourceId": null,
+      "currentDeployedMapId": null,
+      "equipmentTierWeights": [
+        0,
+        0,
+        0,
+        88,
+        11,
+        1
+      ],
+      "targetKillSeconds": [
+        120,
+        180
+      ]
+    }
+  ],
+  "bossRewardLimit": {
+    "fullRewardCountPerCharacterPerDay": 24,
+    "sharedAcrossBossTypes": true,
+    "resetTimezone": "Asia/Shanghai",
+    "resetAt": "00:00",
+    "afterLimitGoldBps": 2000,
+    "afterLimitYuanbao": 0,
+    "afterLimitEquipmentRolls": 0,
+    "note": "产品规则草案；界面显示剩余次数，跨图/刷新/重开不重置。"
+  },
+  "lootRule": {
+    "tierSelection": "one weighted categorical draw per equipment roll",
+    "itemSelection": "uniform among eligible catalog item IDs in chosen tier",
+    "missingTierPolicy": "configuration error; do not silently redirect to a different tier",
+    "bossCurrency": "uniform inclusive integer; 100% chance on an eligible credited kill",
+    "equipmentBonus": "multiply only probabilistic roll count chance; do not alter guaranteed count, tier weights or currencies",
+    "claimOwner": "one credited character, no per-party-member duplication in v1",
+    "firstKillBonus": null,
+    "exceptionalRollChanceBps": 0
+  },
+  "tierOrder": [
+    "入门",
+    "成长",
+    "进阶",
+    "名器",
+    "王者",
+    "天龙"
+  ],
+  "initialGrant": {
+    "gold": 100000,
+    "yuanbao": 100,
+    "once": true
+  },
+  "bossBindings": {
+    "womaLeader": "B2",
+    "zumaLeader": "B3",
+    "magicDragonLord": "B5"
+  },
+  "baseExperience": {
+    "normal": 5,
+    "boss": 20
+  }
+}

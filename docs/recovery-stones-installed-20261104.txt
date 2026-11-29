@@ -1,0 +1,30 @@
+Project 回血石八阶固定佩戴接入 / recovery-stones-installed-20261104
+
+用户已确认八阶设计，并明确：按现有饰品尺寸制作；不增加筛选栏；不能卸下；不会掉落。后续明确本次先接外观和固定佩戴，回血数值与升级规则稍后定。
+
+实现：
+- 复用本聊天批准的八张 1254x1254 RGBA 原图，接入 0 次生图、0 次单独计费 AI API。
+- 依据当前 37 件饰品最长边中位数 224 像素，裁掉外围透明空白后等比 LANCZOS 导出；形体、配色和朝向保留。所有原图、提示词、参考、收据和裁切信息均留档。
+- 复用 400x400 公共基准、0 度、y=-2。124 穿戴槽最长边 69.44，210 详情槽最长边 117.6；无额外逐件倍率。
+- 使用装备页左侧第二个原预留槽，默认佩戴第一阶；点击查看详情，只有返回与关闭，没有穿戴/卸下按钮。底层普通 equip 路径和空值卸下均拒绝操作。
+- 八阶独立目录 recovery-stones.json，与原 63 件背包目录分离；原武器/衣服/手镯/戒指/项链五筛选不变，背包、掉落和拾取提示不增加回血石。
+- 保存到 project.equipment.bloodstone，刷新/重开保留；旧档、失效 ID 或错误种类回退第一阶，保留其它装备。
+- 调试 -> 回血石外观，可切换八阶观察；不是游戏内升级机制。
+- 不新增攻击、回血数值、回血计时器、升级价格或升级按钮。
+
+本任务运行修改六个 TS：Equipment / ProjectUIState / EquipmentViews / PopupManager / ProjectDebug / DemoGame。
+新增八 PNG/八 meta 与独立 JSON/meta，共 18 文件，无运行文件删除。原 backpack-catalog.json 和所有既有装备 PNG 不变。
+未向 Demo 写入；检测到同期 Demo 石墓与蜈蚣洞更新，在 scope 单列，保留实时内容，不按旧哈希恢复。
+
+验证：
+- Creator 36 / finish-build、typecheck、完整 npm test、1079 资源核验通过。
+- 八张源/运行/编译/9400 HTTP PNG SHA256 一致；重复导出保持所有运行字节。
+- Chrome/Edge 各 1280x900、390x844、320x568，六组共 48 阶检查：真实点按、浏览器模拟触屏、槽位/详情比例、五分类、不能卸下、保存刷新、正常项链穿脱和拒绝掉落，页面错误 0。
+- 原弹窗四尺寸八组回归，186 件装备操作、背包滚动/技能/商店/暂停/加载取消与重试通过。
+- 原掉落层级四组回归，2268 次层级检查，以及真实逻辑击杀同 ID 300/5600ms、重生和拾取通过，页面错误 0。
+- 未测试物理手机。
+
+权威 art-source/accessories/recovery-stones-active.json，源与报告同名目录。
+工具 python -X utf8 tools/recovery-stones.py prepare/export/verify/compiled/scope，prepare 仅首次；拒绝覆盖后续数值/升级规则或新版本。
+测试 npm run test:recovery-stones。
+入口 http://127.0.0.1:9400/?rev=recovery-stones-installed-20261104，底栏装备 -> 左侧第二格。

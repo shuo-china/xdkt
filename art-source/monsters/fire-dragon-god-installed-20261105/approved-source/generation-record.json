@@ -1,0 +1,55 @@
+{
+  "target": "火龙神",
+  "revision": "fire-dragon-god-20261105",
+  "builtinImagegenCalls": 4,
+  "separatelyBilledAIApiCalls": 0,
+  "stages": [
+    "full character",
+    "six-part atlas",
+    "atlas alpha cleanup",
+    "four-frame fire breath"
+  ],
+  "prompts": [
+    "prompt-master.txt",
+    "prompt-parts.txt",
+    "prompt-parts-alpha.txt",
+    "prompt-flame.txt"
+  ],
+  "originalFiles": [
+    "master-generated.png",
+    "parts-background-a1.png",
+    "parts-alpha-a2.png",
+    "flame-generated.png"
+  ],
+  "referenceM": 1007,
+  "parts": 6,
+  "fireFrames": 4,
+  "animatedActions": 5,
+  "animationFrameCount": 157,
+  "runtimeWrites": {
+    "Demo": 0,
+    "Project": 0
+  },
+  "delivery": "standalone preview and source parts; custom canvas articulated rig, not Spine package",
+  "bodyPixels": [
+    995,
+    1119
+  ],
+  "iab": {
+    "url": "http://127.0.0.1:9526/",
+    "observed": [
+      "loaded all five action panels",
+      "playing attack and hit",
+      "collapsed death pose",
+      "light background toggle"
+    ],
+    "viewportChanged": false,
+    "tabRetained": true
+  },
+  "originalGeneratedPaths": {
+    "master-generated.png": "D:/Codex/Home/generated_images/01a1a9ad-8ea6-76c2-ad66-f4b714f986fe/exec-a64ec1b9-862d-4077-8d4b-1ba103b8bb11.png",
+    "parts-background-a1.png": "D:/Codex/Home/generated_images/01a1a9ad-8ea6-76c2-ad66-f4b714f986fe/exec-cf6cfd10-883b-4f16-8005-8500b551bbc9.png",
+    "parts-alpha-a2.png": "D:/Codex/Home/generated_images/01a1a9ad-8ea6-76c2-ad66-f4b714f986fe/exec-334518e0-45dc-434b-b425-4eb9e20def69.png",
+    "flame-generated.png": "D:/Codex/Home/generated_images/01a1a9ad-8ea6-76c2-ad66-f4b714f986fe/exec-a23d5cab-6e68-4f36-90e3-7b79b313f641.png"
+  }
+}

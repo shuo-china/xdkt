@@ -1,0 +1,530 @@
+{
+  "rock-wall": {
+    "file": "individual/rock-wall.png",
+    "width": 1040,
+    "height": 352,
+    "sha256": "7b0d1aa6d03c33abe94cbf4c5e8be6230ddcd59740272595a55493a9976d8d26",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/rock-wall.png",
+    "masterSHA256": "763e72d973abe239c648aa95df494ab266e9219e30f303645cf91db40a36c88e",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        143,
+        201,
+        1637,
+        691
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "stalactite-ledge": {
+    "file": "individual/stalactite-ledge.png",
+    "width": 1040,
+    "height": 445,
+    "sha256": "9821e51366c727cb8a693a31fb22d2e96733cfc5e6229155d22f5e1f4e7791f5",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/stalactite-ledge.png",
+    "masterSHA256": "db258fff20edc832ef1855981173fb4f345919e86b7c1c0630daf6213f65a879",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        70,
+        101,
+        1703,
+        785
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "stalagmite": {
+    "file": "individual/stalagmite.png",
+    "width": 660,
+    "height": 839,
+    "sha256": "5dac02b59ecb51112a9a0afad643cec5a3817480b6e3ed08f8b31eb685c71b43",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/stalagmite.png",
+    "masterSHA256": "28c40b9bcf2310a4ebb2af5f6c3bd390726bd71ce1d6927d5257a4e20509dfa0",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        327,
+        167,
+        971,
+        990
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "boulder": {
+    "file": "individual/boulder.png",
+    "width": 1040,
+    "height": 666,
+    "sha256": "f52b272d96d77951ef02a5c7c8dfdf3f6dc5942efd2636a237e1b4f8b7d6efea",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/boulder.png",
+    "masterSHA256": "f2837ac0e87f9a81f059dd986c61fcc8893d028f179628521a3a6ed75f9382c2",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        265,
+        107,
+        1365,
+        805
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "rubble": {
+    "file": "individual/rubble.png",
+    "width": 926,
+    "height": 384,
+    "sha256": "42eafb1a7230ed12e49fea86d0b0d9b5609b536778482605097151f48362eabd",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/rubble.png",
+    "masterSHA256": "ccf82f777af5cdc28554669160cc85c2ff8b5ee636f0e9c3c46d78ec42369c4d",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        312,
+        321,
+        1222,
+        689
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "double-arch": {
+    "file": "individual/double-arch.png",
+    "width": 1040,
+    "height": 938,
+    "sha256": "e65cf8b21d60c7808cd16b9c7630f9bb86010022dd4a0b69dabaa7a9ee7c75b6",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/double-arch.png",
+    "masterSHA256": "f895d03f0596b6130f70be0613684d6f2141dbd2b2b39c53d755da0e88417c6b",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        243,
+        25,
+        1290,
+        968
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "pillar": {
+    "file": "individual/pillar.png",
+    "width": 323,
+    "height": 1040,
+    "sha256": "e9547722f4368ff69b3dae18580291847b081af522b881a31e36b787e10aecd9",
+    "pivot": [
+      0.5,
+      0.97
+    ],
+    "art_source": "host_image",
+    "master": "generated/pillar.png",
+    "masterSHA256": "5c4a3ae7897815c5149f688020efe65a2075d75d5ad24eb1ab37a020746c4e1f",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        430,
+        101,
+        748,
+        1161
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "broken-wall": {
+    "file": "individual/broken-wall.png",
+    "width": 1040,
+    "height": 634,
+    "sha256": "fabb66ebab60c67d3031afd5ffd1151c8a07bc190003066db66af4387792b82e",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/broken-wall.png",
+    "masterSHA256": "2c7cc935956319ef4eef47252672cd03cbce75345460921bb59e31559904e34b",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        187,
+        160,
+        1356,
+        865
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "mine-mouth": {
+    "file": "individual/mine-mouth.png",
+    "width": 1040,
+    "height": 658,
+    "sha256": "f577ba1d1c2a647d1a3b550d50b10630e03722c7b8e27e48a6e7d858410712c4",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-mouth.png",
+    "masterSHA256": "8737359414a79360abda32c2b3494afa5961462d236a4718b1e51a9f7903fb41",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        180,
+        146,
+        1346,
+        877
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "mine-track": {
+    "file": "individual/mine-track.png",
+    "width": 1040,
+    "height": 708,
+    "sha256": "6fac59c06d1ba56ea999f1526956adaee4346b085e9063d71f686728e79a52a6",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-track.png",
+    "masterSHA256": "a4eb7a6023a899d67ba1220bd528cc85f407631b54cbf7c5aa89eb928c72cd19",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        68,
+        46,
+        1452,
+        981
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "mine-cart": {
+    "file": "individual/mine-cart.png",
+    "width": 885,
+    "height": 839,
+    "sha256": "ecb69e0bb681bb3b01e088fad4f2e7f6910f7f3366816457309192c9fbb784cc",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/mine-cart.png",
+    "masterSHA256": "db5270a883b1d6a9270a4171dd7766eb0c1e657be6165c6a6acadc94b3aeb6f0",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        223,
+        191,
+        1092,
+        1014
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "timber-brace": {
+    "file": "individual/timber-brace.png",
+    "width": 1040,
+    "height": 773,
+    "sha256": "1ba2f3c1630e99aec1f90a9afb400e11308f32c15a665d73779ffb86f3d9fb82",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/timber-brace.png",
+    "masterSHA256": "52eba038c958e21d596eb92c76afaf39824ecd5cbc11897a03350b0fa68d9c7f",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        220,
+        109,
+        1297,
+        905
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "ore-vein": {
+    "file": "individual/ore-vein.png",
+    "width": 1040,
+    "height": 597,
+    "sha256": "f76221931a2c9aa024a601e349158f14a93f143f140f7b68028c60652c688f58",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/ore-vein.png",
+    "masterSHA256": "e84d18f7c018431c9e8c8bb94e967365b34b9220e71c80c16cf6425e04052ac6",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        98,
+        133,
+        1440,
+        894
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "bones": {
+    "file": "individual/bones.png",
+    "width": 1040,
+    "height": 621,
+    "sha256": "956e98ddb058e4c10ade4e84055078018c29227cac099b4b01b29741b2700d2d",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/bones.png",
+    "masterSHA256": "1c5164a695ee8a08f927cb1ca8d59bc3dad5c79d7c6ed6c3f620a004439d63d1",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        172,
+        188,
+        1336,
+        876
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "eggs": {
+    "file": "individual/eggs.png",
+    "width": 836,
+    "height": 730,
+    "sha256": "646ce2592b916dfe40921a0915a73d0ea3ceeb1499cdd6de6e7f9aaf60962e40",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/eggs.png",
+    "masterSHA256": "ba2e8471d97b1de209c6843dca618d9e2063d770c867964ebaf89613e286e40e",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        358,
+        233,
+        1178,
+        947
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "mushrooms": {
+    "file": "individual/mushrooms.png",
+    "width": 762,
+    "height": 531,
+    "sha256": "ae5cd591606571ead24e2dc28f765dd86a320a98de4491906a21ea825141b5d0",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/mushrooms.png",
+    "masterSHA256": "35cd9710a9b6d2f2428d85d0aadfb8b3cb064e3a8ce2f93137299ced492eec43",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        380,
+        220,
+        1126,
+        735
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "pond-west": {
+    "file": "individual/pond-west.png",
+    "width": 1040,
+    "height": 520,
+    "sha256": "ffe3498a4a46be1a0802b68481345b46c0a7e10a74f3aef84c532b9ee13ac51f",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/pond-west.png",
+    "masterSHA256": "99e0910b5969322bf986252d6c6cc0f11344d0e86672f659b3f8a049aa75439a",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        131,
+        178,
+        1433,
+        819
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "pond-east": {
+    "file": "individual/pond-east.png",
+    "width": 961,
+    "height": 965,
+    "sha256": "fbd85642927184f7c506019814c40d06dcc758435a6b1454162cb2b5e6ad6bb4",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/pond-east.png",
+    "masterSHA256": "f58b1e2315ab3bd4f87fea65d70cf5b88ddb11e31c0b9b3c090cf0bf90e62471",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        161,
+        121,
+        1106,
+        1070
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "paving": {
+    "file": "individual/paving.png",
+    "width": 1040,
+    "height": 577,
+    "sha256": "1be5e8f19a942f53b9d9ddaed497f17e6a8036b417cb297bbbebfda57dd10d1c",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/paving.png",
+    "masterSHA256": "463fcb742fa66b6ade61c620278a9a01d28d56b644369b0188b614f742f8accf",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        112,
+        142,
+        1446,
+        873
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "cliff-platform": {
+    "file": "individual/cliff-platform.png",
+    "width": 1040,
+    "height": 556,
+    "sha256": "5b982b7fd86979231abcab5e4295831636e2021e4d349707cab5348139909637",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/cliff-platform.png",
+    "masterSHA256": "7b9a8a0e12e4c5600f5b01eb27bfab1675fad52d63e754a8020879fb067764c1",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        24,
+        119,
+        1461,
+        877
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "cave-rim": {
+    "file": "individual/cave-rim.png",
+    "width": 1040,
+    "height": 566,
+    "sha256": "0a39519ad2e7c525948670f810eba9393b4a6b952649c09ecf56cd65b2412ba4",
+    "pivot": [
+      0.5,
+      0.88
+    ],
+    "art_source": "host_image",
+    "master": "generated/cave-rim.png",
+    "masterSHA256": "52822450985f6bf9e15da9bbbd8723030fce66b8b726ccc21cffc22b73f238c9",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        28,
+        121,
+        1500,
+        911
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  },
+  "nest-pit": {
+    "file": "individual/nest-pit.png",
+    "width": 1040,
+    "height": 562,
+    "sha256": "e936d4d95dc83d7b0ab367b01a130625455608730d60f7fbbce119bf6d25a60c",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "art_source": "host_image",
+    "master": "generated/nest-pit.png",
+    "masterSHA256": "a69ace1b3d90c1718ab1294a25383030366f009fa9fcf3fc579fc5e503bf48a9",
+    "processing": {
+      "alphaBelow": 8,
+      "trim": [
+        82,
+        138,
+        1448,
+        867
+      ],
+      "uniformResize": true,
+      "padding": 8
+    }
+  }
+}

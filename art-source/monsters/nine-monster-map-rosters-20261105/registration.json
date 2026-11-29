@@ -1,0 +1,562 @@
+{
+  "revision": "nine-monster-map-rosters-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/mir-wolf/MirWolfPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/mir-wolf/MirWolfPixels.atlas",
+      "sha256": "fb6410c638d48db371d19f4ccda871bc372cff987397ca1f00d35d21f1f7ee0a"
+    },
+    {
+      "runtime": "assets/resources/spine/mir-wolf/MirWolf.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/mir-wolf/MirWolf.png",
+      "source": "E:/game/Demo/assets/resources/spine/mir-wolf/MirWolf.png",
+      "sha256": "83d6cb47157c60ec142dff8f4f9dbc6303e703c1f0d89931f555cf8884007d72"
+    },
+    {
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "sha256": "bc7fb9da12bab092e9062c3a07b2030696d713c5bf73598b4adb303d82c678e2"
+    },
+    {
+      "runtime": "assets/resources/spine/hook-cat/HookCatPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hook-cat/HookCatPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/hook-cat/HookCatPixels.atlas",
+      "sha256": "6c422c8a84c19508e32f04edb187909e32842515de065506cb09249793fea5a1"
+    },
+    {
+      "runtime": "assets/resources/spine/hook-cat/HookCat.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hook-cat/HookCat.png",
+      "source": "E:/game/Demo/assets/resources/spine/hook-cat/HookCat.png",
+      "sha256": "364571394b82e6bd8b1462da3cda987a450b5043681f9f9fc9e7b75ab4ef4adc"
+    },
+    {
+      "runtime": "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "sha256": "b848f3cfd31865faf82fbb98b12248009b8ef6c2a0f0aee3c1f8c7f75d90effc"
+    },
+    {
+      "runtime": "assets/resources/spine/orc/OrcPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/orc/OrcPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/orc/OrcPixels.atlas",
+      "sha256": "61a45618c7d7bdaf9ae2d549e7995615ffd792cfacc112e2dd4104fd2f7c54e8"
+    },
+    {
+      "runtime": "assets/resources/spine/orc/Orc.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/orc/Orc.png",
+      "source": "E:/game/Demo/assets/resources/spine/orc/Orc.png",
+      "sha256": "336b69ab52a57dfb09feff5f0a8f31bfa58466a4c2ede5e9ae29c01c7f496c92"
+    },
+    {
+      "runtime": "assets/resources/spine/orc/OrcPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/orc/OrcPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/orc/OrcPixels.skel",
+      "sha256": "e19b89b5f93eada907388d120957bf0c16d3ac87fdaa5739ceb08d90ca298f6b"
+    },
+    {
+      "runtime": "assets/resources/spine/scarecrow/ScarecrowPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/scarecrow/ScarecrowPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/scarecrow/ScarecrowPixels.atlas",
+      "sha256": "f7038b928e28aba4034a0ee35d6a03a47484a609873ca80603b93b064b0f0733"
+    },
+    {
+      "runtime": "assets/resources/spine/scarecrow/Scarecrow.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/scarecrow/Scarecrow.png",
+      "source": "E:/game/Demo/assets/resources/spine/scarecrow/Scarecrow.png",
+      "sha256": "bafc273537a20a3e70ad655c564e92dff4905dfc0de9d09111a55dd507039e55"
+    },
+    {
+      "runtime": "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "sha256": "3af0fc0bc712110a2269f28a2e1192d6558dc60327cfcb0ecf3463e4afe7ef17"
+    },
+    {
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarriorPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/woma-warrior/WomaWarriorPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/woma-warrior/WomaWarriorPixels.atlas",
+      "sha256": "27da358d13d82190caf01c76cb04203e5545b92cb9d2768c116f4e15c595ba24"
+    },
+    {
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarrior.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/woma-warrior/WomaWarrior.png",
+      "source": "E:/game/Demo/assets/resources/spine/woma-warrior/WomaWarrior.png",
+      "sha256": "dac5ab365e903004a90d495eda59f82dfa73b010fd633e6437447c1419d003ef"
+    },
+    {
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "sha256": "c32a8de741d93a8e21b593a094851bcbac8599dadd1898fa627e70c0cfb98ee2"
+    },
+    {
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/niumo-king/NiumoKingPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/niumo-king/NiumoKingPixels.atlas",
+      "sha256": "aa81fa530cf75a6d1d8b9c19c04ae4cda439f661f3d171b0ba85daa29a1d60f3"
+    },
+    {
+      "runtime": "assets/resources/spine/niumo-king/NiumoKing.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/niumo-king/NiumoKing.png",
+      "source": "E:/game/Demo/assets/resources/spine/niumo-king/NiumoKing.png",
+      "sha256": "54a5e93058ca70dd44d466b0a0cdc07ba1fd6ba6924300ac5a7a27a2717cf827"
+    },
+    {
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "source": "E:/game/Demo/assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "sha256": "3e1a294d35c3a31e1a87b67917a45abce2530ccef21944b346925c7907875798"
+    },
+    {
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/blood-zombie/BloodZombiePixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/blood-zombie/BloodZombiePixels.atlas",
+      "sha256": "4bdfe3b6c3653caaab8f8ce98961b3994022943657f9c2b75f08241b6908425d"
+    },
+    {
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombie.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/blood-zombie/BloodZombie.png",
+      "source": "E:/game/Demo/assets/resources/spine/blood-zombie/BloodZombie.png",
+      "sha256": "3d7a08f7d1e84e19fe0011d75552cdd77b3997a7bfd2bc9ffef560d944a37c5f"
+    },
+    {
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "sha256": "d8f2acdc62ade15c82d5ea9d9f50d5b192a319486097dfc8d5fbfefd28acd27b"
+    },
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.atlas",
+      "sha256": "c68d54868fa6a2ac390877946c6720ba6dd24c20c711d3a51bccb580436d2d85"
+    },
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiser.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiser.png",
+      "source": "E:/game/Demo/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiser.png",
+      "sha256": "38b4bef36badb48e1bb014be530ee495b6f0ec08e520348aa93dfcf98a7f36b3"
+    },
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "sha256": "8f46bb4fa4a6c01a77841c7c5e9fb8b117cef2ddb7aad6235f794b08a4b1987d"
+    },
+    {
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.atlas",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.atlas",
+      "sha256": "a92305934cbf6b00920f301661740e69dd0636b07bd9825904022f277dbb9308"
+    },
+    {
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png",
+      "source": "E:/game/Demo/assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png",
+      "sha256": "d6a36adf1feac3d57e602dcc40eb3953bd0a10084444965a80fd7e8974688d6d"
+    },
+    {
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "master": "art-source/monsters/nine-monster-map-rosters-20261105/demo-source/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "source": "E:/game/Demo/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "sha256": "cc942e01415bed2d473269b5112d46559370e18a1c3e043c1c6163feb5068c47"
+    }
+  ],
+  "specs": [
+    {
+      "id": "wolf",
+      "name": "狼",
+      "mapSlug": "lost-desert",
+      "runtime": "spine/mir-wolf/MirWolf"
+    },
+    {
+      "id": "hookCat",
+      "name": "多钩猫",
+      "mapSlug": "lost-desert",
+      "runtime": "spine/hook-cat/HookCat"
+    },
+    {
+      "id": "orc",
+      "name": "半兽人",
+      "mapSlug": "lost-desert",
+      "runtime": "spine/orc/Orc"
+    },
+    {
+      "id": "scarecrow",
+      "name": "稻草人",
+      "mapSlug": "novice-camp",
+      "runtime": "spine/scarecrow/Scarecrow"
+    },
+    {
+      "id": "womaWarrior",
+      "name": "沃玛战士",
+      "mapSlug": "woma-temple",
+      "runtime": "spine/woma-warrior/WomaWarrior"
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "mapSlug": "plague-land",
+      "runtime": "spine/niumo-king/NiumoKing"
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "mapSlug": "plague-land",
+      "runtime": "spine/blood-zombie/BloodZombie"
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "mapSlug": "demon-dragon-wasteland",
+      "runtime": "spine/demon-dragon-bruiser/DemonDragonBruiser"
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "mapSlug": "demon-dragon-wasteland",
+      "runtime": "spine/hongmo-pig-guard/HongmoPigGuard"
+    }
+  ],
+  "placements": {
+    "lost-desert": {
+      "wolfSpawns": [
+        {
+          "x": 48.75,
+          "y": -16.75
+        }
+      ],
+      "hookCatSpawns": [
+        {
+          "x": -55.25,
+          "y": -75.75
+        }
+      ],
+      "orcSpawns": [
+        {
+          "x": -44.75,
+          "y": -62.75
+        }
+      ]
+    },
+    "novice-camp": {
+      "scarecrowSpawns": [
+        {
+          "x": -63.75,
+          "y": 10.75
+        }
+      ]
+    },
+    "woma-temple": {
+      "womaWarriorSpawns": [
+        {
+          "x": -54.25,
+          "y": -0.75
+        }
+      ]
+    },
+    "plague-land": {
+      "niumoKingSpawns": [
+        {
+          "x": 56.25,
+          "y": 10.75
+        }
+      ],
+      "bloodZombieSpawns": [
+        {
+          "x": 7.75,
+          "y": 33.75
+        }
+      ]
+    },
+    "demon-dragon-wasteland": {
+      "demonDragonBruiserSpawns": [
+        {
+          "x": -64.25,
+          "y": -42.75
+        }
+      ],
+      "hongmoPigGuardSpawns": [
+        {
+          "x": -57.75,
+          "y": -57.25
+        }
+      ]
+    }
+  },
+  "preservedRosters": {
+    "lost-desert": {
+      "redBoarSpawns": [
+        {
+          "x": 77.75,
+          "y": 24.25
+        }
+      ],
+      "whiteBoarSpawns": [
+        {
+          "x": 67.75,
+          "y": 80.25
+        }
+      ],
+      "blackBoarSpawns": [
+        {
+          "x": -9.25,
+          "y": 11.25
+        }
+      ],
+      "blackMaggotSpawns": [
+        {
+          "x": -56.25,
+          "y": -20.75
+        }
+      ]
+    },
+    "novice-camp": {
+      "chickenSpawns": [
+        {
+          "x": -71.75,
+          "y": 6.75
+        },
+        {
+          "x": -69.75,
+          "y": 6.75
+        }
+      ],
+      "deerSpawns": [
+        {
+          "x": -77.75,
+          "y": 8.75
+        },
+        {
+          "x": -79.75,
+          "y": 8.75
+        }
+      ],
+      "redSnakeSpawns": [
+        {
+          "x": -72.75,
+          "y": 4.75
+        },
+        {
+          "x": -70.75,
+          "y": 3.75
+        }
+      ],
+      "sheepSpawns": [
+        {
+          "x": -74.75,
+          "y": 11.75
+        },
+        {
+          "x": -71.75,
+          "y": 13.75
+        }
+      ]
+    },
+    "woma-temple": {
+      "womaLeaderSpawns": [
+        {
+          "x": 55.25,
+          "y": -9.75
+        }
+      ]
+    },
+    "plague-land": {
+      "zumaGuardianSpawns": [
+        {
+          "x": -62.25,
+          "y": 2.75
+        }
+      ],
+      "zumaStatueSpawns": [
+        {
+          "x": -13.25,
+          "y": 37.25
+        }
+      ]
+    },
+    "demon-dragon-wasteland": {
+      "demonDragonBladesmanSpawns": [
+        {
+          "x": -86.75,
+          "y": -52.25
+        }
+      ],
+      "magicDragonLordSpawns": [
+        {
+          "x": -76.75,
+          "y": -49.25
+        }
+      ]
+    }
+  },
+  "routes": {
+    "lost-desert": {
+      "reachableBodyCells": 200013,
+      "radius": 0.7,
+      "spawns": [
+        {
+          "kind": "wolf",
+          "point": {
+            "x": 48.75,
+            "y": -16.75
+          },
+          "requestedAnchor": [
+            48.75,
+            -16.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 368
+        },
+        {
+          "kind": "hookCat",
+          "point": {
+            "x": -55.25,
+            "y": -75.75
+          },
+          "requestedAnchor": [
+            -55.25,
+            -75.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 42
+        },
+        {
+          "kind": "orc",
+          "point": {
+            "x": -44.75,
+            "y": -62.75
+          },
+          "requestedAnchor": [
+            -44.75,
+            -62.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 89
+        }
+      ]
+    },
+    "novice-camp": {
+      "reachableBodyCells": 59173,
+      "radius": 0.7,
+      "spawns": [
+        {
+          "kind": "scarecrow",
+          "point": {
+            "x": -63.75,
+            "y": 10.75
+          },
+          "requestedAnchor": [
+            -63.75,
+            10.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 30
+        }
+      ]
+    },
+    "woma-temple": {
+      "reachableBodyCells": 20790,
+      "radius": 0.7,
+      "spawns": [
+        {
+          "kind": "womaWarrior",
+          "point": {
+            "x": -54.25,
+            "y": -0.75
+          },
+          "requestedAnchor": [
+            -54.25,
+            -0.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 38
+        }
+      ]
+    },
+    "plague-land": {
+      "reachableBodyCells": 25532,
+      "radius": 0.7,
+      "spawns": [
+        {
+          "kind": "niumoKing",
+          "point": {
+            "x": 56.25,
+            "y": 10.75
+          },
+          "requestedAnchor": [
+            56.25,
+            10.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 439
+        },
+        {
+          "kind": "bloodZombie",
+          "point": {
+            "x": 7.75,
+            "y": 33.75
+          },
+          "requestedAnchor": [
+            7.75,
+            33.75
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 282
+        }
+      ]
+    },
+    "demon-dragon-wasteland": {
+      "reachableBodyCells": 109999,
+      "radius": 0.7,
+      "spawns": [
+        {
+          "kind": "demonDragonBruiser",
+          "point": {
+            "x": -64.25,
+            "y": -42.75
+          },
+          "requestedAnchor": [
+            -63.75,
+            -42.25
+          ],
+          "adjustment": 0.7071067811865476,
+          "routeCellsFromHero": 80
+        },
+        {
+          "kind": "hongmoPigGuard",
+          "point": {
+            "x": -57.75,
+            "y": -57.25
+          },
+          "requestedAnchor": [
+            -57.75,
+            -57.25
+          ],
+          "adjustment": 0.0,
+          "routeCellsFromHero": 84
+        }
+      ]
+    }
+  },
+  "ownRuntimeFiles": [
+    "assets/scripts/Battle.ts",
+    "assets/scripts/MonsterConfig.ts",
+    "assets/resources/data/monster-catalog.json",
+    "assets/resources/data/monster-pixels.json",
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/maps/lost-desert.json",
+    "assets/resources/data/maps/novice-camp.json",
+    "assets/resources/data/maps/woma-temple.json",
+    "assets/resources/data/maps/plague-land.json",
+    "assets/resources/data/maps/demon-dragon-wasteland.json"
+  ],
+  "quantity": "One new creature per requested kind",
+  "sourceAnimations": "Every original animation retained. Current Demo attack rates, facing, straight alpha and 1.8-second death fade retained by existing Project renderer. No new hurt/skill rules.",
+  "wolfContract": "Original unit 60020 / original data unchanged; other eight copy their exact current Demo constants.",
+  "economy": "Existing map reward/respawn rules and boss bindings unchanged; no new boss rules for Niumo King.",
+  "newImageGeneration": 0,
+  "paidApiCalls": 0
+}

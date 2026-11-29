@@ -1,0 +1,144 @@
+{
+  "weapon": "开天",
+  "body_width_multiplier": 1.25,
+  "formula": "423/139.75*19.25*1.25",
+  "target_body_width_exact": 72.83318425760287,
+  "basis": {
+    "reference": "reference-measurement.json",
+    "nativeEquivalentLength": 139.75,
+    "nativeEquivalentBodyWidth": 19.25,
+    "rigidLength": 423
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "images": 3,
+    "serviceRejectedWithoutImage": 1,
+    "rounds": 2,
+    "selected": "generated-r2-a1.png",
+    "selectedSha256": "117abd64c6e459d193de66562d1fa20635311e4040dedc15f30bd3706ac97c7a",
+    "discarded": [
+      {
+        "file": "generated-r1-a1.png",
+        "reason": "Full sword narrowed too much; not adopted."
+      },
+      {
+        "file": "generated-r1-a2.png",
+        "reason": "Rejected local adoption had fringes at the end transitions; not adopted."
+      }
+    ],
+    "prompts": [
+      "prompt-r1-a1.txt",
+      "prompt-r1-a2.txt",
+      "prompt-r2-a1-retry.txt"
+    ],
+    "fixedStart": "before.png"
+  },
+  "natural_export": {
+    "inputSize": [
+      742,
+      2120
+    ],
+    "crop": {
+      "left": 14,
+      "top": 10,
+      "width": 703,
+      "height": 2028
+    },
+    "resizedSize": [
+      147,
+      423
+    ],
+    "uniformScale": 0.20857988165680474,
+    "roundedScale": [
+      0.20910384068278806,
+      0.20857988165680474
+    ],
+    "noAxisStretch": true
+  },
+  "local_adoption": {
+    "x": [
+      0,
+      54
+    ],
+    "y": [
+      0,
+      300
+    ],
+    "fullWeightRows": [
+      0,
+      300
+    ],
+    "horizontalFeather": [
+      50,
+      54
+    ],
+    "integerTranslation": [
+      2,
+      0
+    ],
+    "changedPixels": 6458,
+    "changedBox": [
+      23,
+      0,
+      54,
+      300
+    ],
+    "source": "uniformly exported generated-r2-a1 outer silver panel including natural end transitions; original inner silver edge retained",
+    "noProceduralDrawing": true
+  },
+  "output": {
+    "file": "开天.png",
+    "size": [
+      148,
+      423
+    ],
+    "length_px": 423,
+    "body_width_px": 73,
+    "body_width_range": {
+      "min": 72,
+      "median": 73,
+      "max": 73
+    },
+    "body_width_error_px": 0.1668157423971337,
+    "body_measurement_rows": [
+      80,
+      250
+    ],
+    "alpha_threshold": 128,
+    "grip_center_px": [
+      74.0467576791809,
+      380.6134969325153
+    ],
+    "grip_width_px": 12,
+    "usable_grip_length_px": 31.141104294478566,
+    "contact_y": [
+      365.04294478527606,
+      396.18404907975463
+    ],
+    "grip_normalized": [
+      0.5003159302647358,
+      0.8997955010224948
+    ],
+    "sha256": "e256eaccb27a334b1983d36cc448ebfd2d1affc1ed2bd7fd06deae9ce05d186e"
+  },
+  "preservation": {
+    "reference": "before.png",
+    "referenceSha256": "8ebf40ab574d16d3147de99c363aceab59297f016b6ce2a2b1b3d933d93fc560",
+    "allPixelsOutsideEditIdentical": true,
+    "originalGuardAndGripAndPommelIdentical": true,
+    "protectedRegion": "x>=54 OR y>=300",
+    "outerEdgeMovementPx": {
+      "min": 6,
+      "median": 6,
+      "max": 6
+    },
+    "oppositeSpineMovementPx": {
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "noHandleResampling": true,
+    "noRigOrAnimationChange": true
+  },
+  "coordinates": "Top-left origin, x right, y down. Original 148x423 canvas and real grip retained."
+}

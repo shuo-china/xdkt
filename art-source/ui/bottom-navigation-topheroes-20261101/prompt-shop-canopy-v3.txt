@@ -1,0 +1,9 @@
+Mode: built-in image_gen, one targeted edit.
+Edit target: design.png
+Shop reference: ../design-03.png
+Output: design-shop-canopy-v3.png
+
+Use case: precise-object-edit.
+Image 1 is the EDIT TARGET, current approved simple full-width bottom navigation concept. Image 2 is a REFERENCE ONLY for the shop icon at its far right.
+Change ONLY the shop icon in the FIFTH rightmost position of image 1: replace the brown pouch with blue gemstone by a compact hand-painted wooden merchant stall with a RED AND CREAM striped canopy and a gold coin on its front, borrowing the shop icon design from image 2. Match the Top Heroes chunky soft painted fantasy UI style and icon scale of image 1, with warm brown outline and restrained soft shading. The new stall should occupy approximately the old pouch's bounding area and sit above the unchanged label 商店.
+Strict invariants: preserve the entire image 1 canvas and composition, battlefield background, honey-tan edge-to-edge shallow bottom panel, thin top separator, every position, both unframed question marks, closed skill book icon, helmet equipment icon, all Chinese labels 技能 装备 商店, typography, colors and spacing. Do not adopt image 2's dark rounded dock, dividers, armor icon or question-mark frames. No other edits. Output one revised image at the same aspect ratio and dimensions as image 1. No added text, badges or watermark.

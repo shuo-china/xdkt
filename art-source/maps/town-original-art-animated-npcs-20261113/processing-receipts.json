@@ -1,0 +1,1241 @@
+{
+  "walls": {
+    "wallModuleSourceSha256": "5309e286c4fef53ed185a5c316fa2e1cb66ee569e3e63e0d8d6d3f92297dc4b9",
+    "towerSourceSha256": "9fa8018df149794e5cde96e7f338e210c89d9c724cb85836123eefd17732cff0",
+    "measuredSlope": 0.5398944638123804,
+    "gridSlope": 0.6114718614718615,
+    "verticalShear": 0.07157739765948112,
+    "uniformScale": 0.23069036226930964,
+    "repeatCountPerSide": 11,
+    "towers": [
+      [
+        3072.0,
+        1520.0
+      ],
+      [
+        5772.0,
+        3170.974025974026
+      ],
+      [
+        3072.0,
+        4821.948051948052
+      ],
+      [
+        372.0,
+        3170.974025974026
+      ]
+    ],
+    "towerOutputSize": [
+      82,
+      122
+    ],
+    "oldPlacementRecordsPreserved": true,
+    "coverage": {
+      "rear": {
+        "newPixels": 395621,
+        "outsideOldPlacementCoverage": 0
+      },
+      "objects": {
+        "newPixels": 402885,
+        "outsideOldPlacementCoverage": 2
+      }
+    },
+    "modules": [
+      {
+        "layer": "rear",
+        "index": 0,
+        "position": [
+          3072,
+          1462
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 1,
+        "position": [
+          3317,
+          1612
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 2,
+        "position": [
+          3562,
+          1762
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 3,
+        "position": [
+          3808,
+          1912
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 4,
+        "position": [
+          4053,
+          2063
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 5,
+        "position": [
+          4299,
+          2213
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 6,
+        "position": [
+          4544,
+          2363
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 7,
+        "position": [
+          4790,
+          2513
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 8,
+        "position": [
+          5035,
+          2663
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 9,
+        "position": [
+          5281,
+          2813
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 10,
+        "position": [
+          5526,
+          2963
+        ],
+        "flip": false
+      },
+      {
+        "layer": "rear",
+        "index": 0,
+        "position": [
+          2801,
+          1462
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 1,
+        "position": [
+          2556,
+          1612
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 2,
+        "position": [
+          2311,
+          1762
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 3,
+        "position": [
+          2065,
+          1912
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 4,
+        "position": [
+          1820,
+          2063
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 5,
+        "position": [
+          1574,
+          2213
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 6,
+        "position": [
+          1329,
+          2363
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 7,
+        "position": [
+          1083,
+          2513
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 8,
+        "position": [
+          838,
+          2663
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 9,
+        "position": [
+          592,
+          2813
+        ],
+        "flip": true
+      },
+      {
+        "layer": "rear",
+        "index": 10,
+        "position": [
+          347,
+          2963
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 0,
+        "position": [
+          372,
+          3113
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 1,
+        "position": [
+          617,
+          3263
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 2,
+        "position": [
+          862,
+          3413
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 3,
+        "position": [
+          1108,
+          3563
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 4,
+        "position": [
+          1353,
+          3714
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 5,
+        "position": [
+          1599,
+          3864
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 6,
+        "position": [
+          1844,
+          4014
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 7,
+        "position": [
+          2090,
+          4164
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 8,
+        "position": [
+          2335,
+          4314
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 9,
+        "position": [
+          2581,
+          4464
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 10,
+        "position": [
+          2826,
+          4614
+        ],
+        "flip": false
+      },
+      {
+        "layer": "objects",
+        "index": 0,
+        "position": [
+          5501,
+          3113
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 1,
+        "position": [
+          5256,
+          3263
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 2,
+        "position": [
+          5011,
+          3413
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 3,
+        "position": [
+          4765,
+          3563
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 4,
+        "position": [
+          4520,
+          3714
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 5,
+        "position": [
+          4274,
+          3864
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 6,
+        "position": [
+          4029,
+          4014
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 7,
+        "position": [
+          3783,
+          4164
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 8,
+        "position": [
+          3538,
+          4314
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 9,
+        "position": [
+          3292,
+          4464
+        ],
+        "flip": true
+      },
+      {
+        "layer": "objects",
+        "index": 10,
+        "position": [
+          3047,
+          4614
+        ],
+        "flip": true
+      }
+    ]
+  },
+  "terrain": {
+    "route": "builtin-imagegen",
+    "grassSource": "93117919f46ede2d3a41be65ccb7012c1560f9b2ed5b1f1be1457782ac83f9e8",
+    "dirtSource": "c17b40c67ecd9336f50ecd941656f226fc47862d6cf468f915b38447683c8391",
+    "roadMask": "E:\\game\\outputs\\town-editor-reference-axis-20261113\\road-mask.png",
+    "roadMaskSha256": "af1d0774594f69b288e415f39287e3e2d5d0b42a963c08c9dcb265985bd72e05",
+    "roadShapePreserved": true,
+    "nativeGrassAndDirtPixelsRetained": false,
+    "periodicMaterialProcessing": "uniform resize, mirrored 2x2 quilting",
+    "pondSource": "E:\\game\\Project\\art-source\\maps\\town-reference-interior-20261112\\creation\\pond.png",
+    "pondSha256": "61d58895a046d5f5a24053db32088e85cb3cd95ece49f1a740a1e2041e382435",
+    "pondPlacement": [
+      4283,
+      3507,
+      470,
+      274
+    ]
+  },
+  "npcs": {
+    "subject-smith-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "smith",
+        "assetId": "subject-smith-npc",
+        "route": "builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\smith-master.png",
+        "sourceSha256": "5f50927e4f9390bbbb11dce46a6ac67c19727f63dc92b83618983dd9b4f81788",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png",
+        "referenceSha256": "b1a3d7d665efdea0445c3678970c0003aee339bdda6fe695e860949a24b097ad",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.11189029843888476,
+        "oldVisibleHeight": 124.86957305779539,
+        "parentFootOffsetSource": [
+          11.619807492878182,
+          0.2601449438704001
+        ],
+        "normalization": {
+          "crop": [
+            236,
+            100,
+            913,
+            1311
+          ],
+          "uniformScale": 0.9248554913294798,
+          "translation": [
+            85,
+            212
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "raise",
+          "sourceSha256": "0f3463665d28d260d9f6aa4a9d34f25b3433e8eaedb0f87f1483ff1ebf42cecc",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "strike",
+          "sourceSha256": "1f6767be1cff9c75cfc3820e44cbf14068f652e19a1334015da5bf6d22d531e1",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "recover",
+          "sourceSha256": "a022bdeb0e2849c2b08fe2d89af9f9e4ccaf6847d63a2ec093ac7a44ee4f0ff0",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "edd0576104be90a5cdee27606c56afa0500da69604cecb350ca9635f86e4298d",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 5,
+      "durationMs": 2200,
+      "atlasSha256": "89f50473f33e3c43c32059ff116504ad48c07421e53f2e1030c38622a857dbf5",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          700
+        ],
+        [
+          "raise",
+          180
+        ],
+        [
+          "strike",
+          110
+        ],
+        [
+          "recover",
+          200
+        ],
+        [
+          "master",
+          550
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          350
+        ]
+      ]
+    },
+    "weapon-seller-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "weapons",
+        "assetId": "weapon-seller-npc",
+        "route": "builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\weapons-master.png",
+        "sourceSha256": "76579ebafaac9ea244b0eb8973bea80ce8ff06d35bbd1cf1a74e1a51a5efeda0",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\weapons\\reference.png",
+        "referenceSha256": "e6b0ed3b41b7ade448663a7f21e92a65777cc9c5d36dda18d6abe99d77f6e947",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.10269047594126895,
+        "oldVisibleHeight": 114.70526162639742,
+        "parentFootOffsetSource": [
+          -10.204634761807878,
+          0.2583451838432355
+        ],
+        "normalization": {
+          "crop": [
+            395,
+            143,
+            943,
+            1136
+          ],
+          "uniformScale": 1.1278952668680766,
+          "translation": [
+            253,
+            212
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "inspect",
+          "sourceSha256": "305ea5f5fce44424c0b9618499d09a6f76c7d9778485156ea273292bb414b960",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "show",
+          "sourceSha256": "ac1d4f4d81d7ece51e77bda9a48f1feb21425d221b029b9104eabcd661ed11fd",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "dded1adf948bdee66720ab4403187e7ca7ec439e1621446aa5a2d9a2e9fea84b",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 4,
+      "durationMs": 2810,
+      "atlasSha256": "14d6b8c2ce357b91873be4ad903c1ca03f2e264274c0093469ed48a8f01bce1f",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          800
+        ],
+        [
+          "inspect",
+          450
+        ],
+        [
+          "show",
+          500
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          500
+        ]
+      ]
+    },
+    "subject-vip-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "membership",
+        "assetId": "subject-vip-npc",
+        "route": "existing-approved-builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\membership-previous.png",
+        "sourceSha256": "a87ee946ca36e5173e14b3bf5063955c999fced2fca19a888923a1fe59a8f67e",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\membership\\reference.png",
+        "referenceSha256": "2398cb78dc3a7c635a83d62967fbfdb4bb1aa7fe240727cda9b136885e405d1d",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.09804328449943775,
+        "oldVisibleHeight": 109.51434878587196,
+        "parentFootOffsetSource": [
+          -5.481308411214954,
+          0.3237674760853626
+        ],
+        "normalization": {
+          "crop": [
+            1,
+            2,
+            856,
+            1358
+          ],
+          "uniformScale": 0.8259587020648967,
+          "translation": [
+            215,
+            212
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "breathe",
+          "sourceSha256": "affd5d5ab249a5fe83a4ead9a2d953dde5068741d9f9da96fbb9c21f1515b2f8",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "9157d6dcb91a60378bc94dd373fb2a3a644ab1157c464f8697e063ed1ef5de38",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 3,
+      "durationMs": 2790,
+      "atlasSha256": "f83df526edbc2ac605b8494e2d03b50defa1a9f099ddd3768d3b9522fa4f6fbc",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          850
+        ],
+        [
+          "breathe",
+          480
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          900
+        ]
+      ]
+    },
+    "subject-recycle-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "recycle",
+        "assetId": "subject-recycle-npc",
+        "route": "existing-approved-builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\recycle-previous.png",
+        "sourceSha256": "ed2ece3054a9a439925d0dcde717a329505697a8f5cdf00876cff610913f0f9e",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\recycle\\reference.png",
+        "referenceSha256": "99db3584a5f41f01de035c7dc8bf4f41c42cb6a6e1a3a0c2540b855b2b9f72de",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.09813920050825072,
+        "oldVisibleHeight": 109.7196261682243,
+        "parentFootOffsetSource": [
+          -4.571428571428573,
+          0.28037383177569875
+        ],
+        "normalization": {
+          "crop": [
+            0,
+            0,
+            684,
+            1176
+          ],
+          "uniformScale": 0.9523809523809523,
+          "translation": [
+            232,
+            212
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "breathe",
+          "sourceSha256": "4788685298caef45a2e13735b07a4aeeeefe64b2a1b82615523661fd0ea19339",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "33c81460d2503568626c713de9a3b333bc0df1dd9e3179eedf74b13196395b38",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 3,
+      "durationMs": 2790,
+      "atlasSha256": "7fec31ede763911f909cb1ce76f2545bacd3b03ce6cc52081168ff621ff0af28",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          850
+        ],
+        [
+          "breathe",
+          480
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          900
+        ]
+      ]
+    },
+    "subject-bloodstone-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "bloodstone",
+        "assetId": "subject-bloodstone-npc",
+        "route": "existing-approved-builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\bloodstone-previous.png",
+        "sourceSha256": "cc0c61803969b124c13deb71c450d43dabc498431fe307eec5491d20d3ef5a0b",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\bloodstone\\reference.png",
+        "referenceSha256": "14aeaf430d0d1fd9ab7e4b9a9949954e7dc95a476266100703333fdb081f433c",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.09822599880739415,
+        "oldVisibleHeight": 109.81666666666666,
+        "parentFootOffsetSource": [
+          2.568047337278106,
+          0.09166666666666878
+        ],
+        "normalization": {
+          "crop": [
+            1,
+            0,
+            675,
+            1200
+          ],
+          "uniformScale": 0.9333333333333333,
+          "translation": [
+            171,
+            211
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "breathe",
+          "sourceSha256": "c45ffa628ff2cfa0ecde51057a7b4c37d7c81fabee906bc1f9fc57c2aa415582",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "dc9991200ece716e196dd34ae18f11dd96a8c372582fa1a5ff4db74f114de614",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 3,
+      "durationMs": 2790,
+      "atlasSha256": "3bb1017eab390518ac5f52cebad4bb1f88552fbec9cf14c50d735ade6390716f",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          850
+        ],
+        [
+          "breathe",
+          480
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          900
+        ]
+      ]
+    },
+    "tailor-visitor": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "tailor",
+        "assetId": "tailor-visitor",
+        "route": "existing-approved-builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\tailor-previous.png",
+        "sourceSha256": "2179544df4d10f4ff5257b511c9bb122769a592d8cb769b3c9caca10a78dd991",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\tailor\\reference.png",
+        "referenceSha256": "89757d57bc2109f74f64e2272ab74054c04a04d0d6070c8be04b55490d0aa9a6",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.09807774890640582,
+        "oldVisibleHeight": 109.5528455284553,
+        "parentFootOffsetSource": [
+          -3.40381791483113,
+          0.35772357723577675
+        ],
+        "normalization": {
+          "crop": [
+            1,
+            0,
+            681,
+            1228
+          ],
+          "uniformScale": 0.9120521172638436,
+          "translation": [
+            237,
+            212
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "breathe",
+          "sourceSha256": "da658dfc167474668468a43be1030e14d44c1f10bc7ffd6e254fa29a8c6b627b",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "ed5b321f0f89c4b1da76574f09ecb784571ab789c34010ab2d2e5009cfb9ae0b",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 3,
+      "durationMs": 2790,
+      "atlasSha256": "5fc2c02ca7b2407556a52e0c54f9c3041fc29689a402ebf2760b6b584ea153da",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          850
+        ],
+        [
+          "breathe",
+          480
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          900
+        ]
+      ]
+    },
+    "gemshop-npc": {
+      "route": "builtin-imagegen",
+      "master": {
+        "name": "jeweller",
+        "assetId": "gemshop-npc",
+        "route": "existing-approved-builtin-imagegen",
+        "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\references\\jeweller-previous.png",
+        "sourceSha256": "1c95341fb76ccaab400cb22109033e4e5c87e1b46eeebfe014c946c4742f3bb8",
+        "reference": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\jeweller\\reference.png",
+        "referenceSha256": "aff117cda026594ea01a12f495630c8fcb7129ac499ded22ef71002206921166",
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceAnchor": [
+          512,
+          1330
+        ],
+        "facing": "u+",
+        "finish": "hd",
+        "scenePixelsPerCanonicalPixel": 0.0982207193858612,
+        "oldVisibleHeight": 109.71254355400697,
+        "parentFootOffsetSource": [
+          0.4274999999999972,
+          0.2874564459930351
+        ],
+        "normalization": {
+          "crop": [
+            0,
+            0,
+            600,
+            1148
+          ],
+          "uniformScale": 0.975609756097561,
+          "translation": [
+            215,
+            213
+          ]
+        }
+      },
+      "poses": [
+        {
+          "phase": "breathe",
+          "sourceSha256": "bc8f6f600769ea142ae6ab87c830cf25770edb83798be2ee31b4b8181fd4789a",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        },
+        {
+          "phase": "blink",
+          "sourceSha256": "3b00e14779e7501d5d30c824d79a761eef837f08675a872cc687af204da768d4",
+          "sourceSize": [
+            1024,
+            1536
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "stationaryMasterComposite": true
+        }
+      ],
+      "uniquePoseCount": 3,
+      "durationMs": 2790,
+      "atlasSha256": "9ba28505e9faba06cfb914c87cc9e340efe3885be56b2856b1f9a9c9066e35c2",
+      "registration": "one common 1024x1536 canvas, no pose recrop/rescale/rotation; stationary master compositing, common quarter-size premultiplied resize",
+      "timeline": [
+        [
+          "master",
+          850
+        ],
+        [
+          "breathe",
+          480
+        ],
+        [
+          "master",
+          450
+        ],
+        [
+          "blink",
+          110
+        ],
+        [
+          "master",
+          900
+        ]
+      ]
+    }
+  },
+  "ui": {
+    "bubble": {
+      "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\ui-bubble.png",
+      "sourceSha256": "a1fece937c4536b8094aa47ecad73f48e4c08a337a5c0399af18e42b8e242dbd",
+      "runtime": "maps/mengzhong-original-art/ui-bubble",
+      "size": [
+        98,
+        115
+      ],
+      "sha256": "52f58fa24a4727cf52a1c6c3ddcba514400959ff76003c1afff8a6f27bf13fd0",
+      "processing": "alpha cleanup, tight crop, 2px guard, premultiplied resize"
+    },
+    "panel": {
+      "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\ui-panel-opaque.png",
+      "sourceSha256": "9752c5b7baeee2c8a740721d339667adae1de9e5ebde05a79414a3f7481e9602",
+      "runtime": "maps/mengzhong-original-art/ui-panel",
+      "size": [
+        702,
+        331
+      ],
+      "sha256": "66c7fc26f0554ac26e138893a18f4ecfcc7bab1703a326234c22b7bc152ec229",
+      "processing": "alpha cleanup, tight crop, 2px guard, premultiplied resize"
+    },
+    "close": {
+      "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\ui-close.png",
+      "sourceSha256": "66a0b46ab09a466eaa26cee94c0622f61854b1195cab63fbcde8d8e7d328ec77",
+      "runtime": "maps/mengzhong-original-art/ui-close",
+      "size": [
+        43,
+        43
+      ],
+      "sha256": "4ac0f92af1deae196b97e8f85acc7bfc938783b95631a12608342a507e131cc2",
+      "processing": "alpha cleanup, tight crop, 2px guard, premultiplied resize"
+    },
+    "recycle": {
+      "source": "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\creation\\ui-recycle.png",
+      "sourceSha256": "1bcd0f33a2e25c5f051fdbe89c1943e8048a4da76b9b6063eb93b4879f0349a3",
+      "runtime": "maps/mengzhong-original-art/ui-recycle",
+      "size": [
+        74,
+        74
+      ],
+      "sha256": "2a6b8ce7f7e87396c548acb3c832ae86ff51147a821ba8fbfe97de84c9d17d74",
+      "processing": "alpha cleanup, tight crop, 2px guard, premultiplied resize"
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "currentMap": {
+    "id": "lostDesert",
+    "name": "迷失沙漠",
+    "revision": "lost-desert-ground-details-20261104",
+    "world": [
+      256,
+      256
+    ],
+    "floorChunks": 256,
+    "props": 4769
+  },
+  "existingLandmarks": [
+    {
+      "name": "southwest-entry",
+      "label": "西南骨骸入口",
+      "world": {
+        "x": -65.25,
+        "y": -86.75
+      },
+      "requested": [
+        -65,
+        -87
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "west-oasis",
+      "label": "西南绿洲",
+      "world": {
+        "x": -47.25,
+        "y": -55.25
+      },
+      "requested": [
+        -48,
+        -55
+      ],
+      "displacement": 0.7905694150420949
+    },
+    {
+      "name": "west-bank",
+      "label": "西北水岸",
+      "world": {
+        "x": -95.25,
+        "y": 44.75
+      },
+      "requested": [
+        -95,
+        45
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "northwest-basin",
+      "label": "西北遗迹",
+      "world": {
+        "x": -56.25,
+        "y": 55.25
+      },
+      "requested": [
+        -56,
+        55
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "north-connection",
+      "label": "北侧通道",
+      "world": {
+        "x": -20.25,
+        "y": 101.25
+      },
+      "requested": [
+        -20,
+        101
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "center-west",
+      "label": "中西岩群",
+      "world": {
+        "x": -63.25,
+        "y": 30.25
+      },
+      "requested": [
+        -63,
+        30
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "center",
+      "label": "中央沙地",
+      "world": {
+        "x": -7.25,
+        "y": -7.75
+      },
+      "requested": [
+        -7,
+        -8
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "center-east",
+      "label": "中东树群",
+      "world": {
+        "x": 35.75,
+        "y": -3.25
+      },
+      "requested": [
+        35,
+        -6
+      ],
+      "displacement": 2.850438562747845
+    },
+    {
+      "name": "southeast-basin",
+      "label": "东南方尖碑",
+      "world": {
+        "x": 47.75,
+        "y": -42.75
+      },
+      "requested": [
+        48,
+        -43
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "south-connection",
+      "label": "南侧通道",
+      "world": {
+        "x": 11.75,
+        "y": -102.75
+      },
+      "requested": [
+        12,
+        -103
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "east-oasis",
+      "label": "东侧绿洲",
+      "world": {
+        "x": 71.75,
+        "y": 41.25
+      },
+      "requested": [
+        72,
+        41
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "northeast-ruins",
+      "label": "东北金字塔",
+      "world": {
+        "x": 55.75,
+        "y": 80.25
+      },
+      "requested": [
+        56,
+        80
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "north-end",
+      "label": "北端遗迹",
+      "world": {
+        "x": 49.75,
+        "y": 97.25
+      },
+      "requested": [
+        50,
+        97
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "east-loop",
+      "label": "东侧环路",
+      "world": {
+        "x": 106.75,
+        "y": 50.25
+      },
+      "requested": [
+        107,
+        50
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "west-loop",
+      "label": "西侧环路",
+      "world": {
+        "x": -107.25,
+        "y": 30.25
+      },
+      "requested": [
+        -107,
+        30
+      ],
+      "displacement": 0.3535533905932738
+    },
+    {
+      "name": "southwest-loop",
+      "label": "西南环路",
+      "world": {
+        "x": -67.25,
+        "y": -103.75
+      },
+      "requested": [
+        -67,
+        -104
+      ],
+      "displacement": 0.3535533905932738
+    }
+  ],
+  "proposedZones": [
+    {
+      "id": "northwest-oasis-ruin",
+      "worldCenter": [
+        -43,
+        40
+      ],
+      "retain": [
+        "西北水岸",
+        "狮身像",
+        "断柱与碎石"
+      ]
+    },
+    {
+      "id": "northeast-pyramids",
+      "worldCenter": [
+        39,
+        42
+      ],
+      "retain": [
+        "三座金字塔",
+        "第二狮身像",
+        "遗迹门框"
+      ]
+    },
+    {
+      "id": "central-loop",
+      "worldCenter": [
+        0,
+        0
+      ],
+      "retain": [
+        "中央沙地",
+        "岩群",
+        "仙人掌",
+        "连接步道"
+      ]
+    },
+    {
+      "id": "east-gates",
+      "worldCenter": [
+        43,
+        7
+      ],
+      "retain": [
+        "断门石框",
+        "残墙",
+        "铺地",
+        "小水洼"
+      ]
+    },
+    {
+      "id": "southwest-oasis-entry",
+      "worldCenter": [
+        -40,
+        -37
+      ],
+      "retain": [
+        "西南绿洲",
+        "骨骸入口",
+        "沙漠树群"
+      ]
+    },
+    {
+      "id": "southeast-camp",
+      "worldCenter": [
+        40,
+        -24
+      ],
+      "retain": [
+        "矮石屋营地",
+        "小绿洲",
+        "树木"
+      ]
+    },
+    {
+      "id": "south-obelisks",
+      "worldCenter": [
+        24,
+        -52
+      ],
+      "retain": [
+        "方尖碑阵",
+        "古柱",
+        "残存铺地"
+      ]
+    }
+  ],
+  "coordinateStatus": "Proposed logical zone centers, not installed positions and not a measured annotation of the generated painting.",
+  "actorAndRouteIntent": {
+    "keepActorScale": true,
+    "keepPropScale": true,
+    "targetMainRouteWidthWorld": [
+      5,
+      8
+    ],
+    "targetSecondaryRouteWidthWorld": [
+      3,
+      5
+    ],
+    "navigationStatus": "design intent only; must rebuild and validate collision and reachability when installed"
+  },
+  "sourceReference": {
+    "path": "references/current-desert-overview.jpg",
+    "sha256": "7958690f3dec1cc1ea7f78046bbf7df8d400a17d9b2c93ab738d01595b5fd801",
+    "note": "Current environment layout uses the ground-details revision; subsequent roster-only changes do not alter this overview."
+  }
+}

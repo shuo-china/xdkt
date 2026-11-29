@@ -1,0 +1,52 @@
+{
+  "weaponId": "iron-sword-238-width14-20261028",
+  "displayName": "铁剑·1.4",
+  "gameRoot": "E:\\game\\Demo",
+  "url": "http://127.0.0.1:9317/?weapon=iron-sword-238-width14-20261028",
+  "sprite": "铁剑.png",
+  "originalSize": [
+    46,
+    238
+  ],
+  "sourceGrip": [
+    23.08243727598566,
+    206.07724719101122
+  ],
+  "scale": [
+    1,
+    1
+  ],
+  "sharedCanvas": [
+    896,
+    448
+  ],
+  "sharedGrip": [
+    176,
+    256
+  ],
+  "rotationClockwiseDegrees": 78,
+  "catalogCountAtVerification": 8,
+  "defaultId": "judgement-rod-192-width13-nocord-20261028",
+  "previousEntriesPreserved": true,
+  "typecheckPassed": true,
+  "assetVerificationPassed": true,
+  "buildPassed": true,
+  "switchTestsPassed": true,
+  "poseTestsPassed": true,
+  "checkedCombinations": 192,
+  "checks": [
+    "Mouse click changes the rendered weapon without changing battle state, geometry or animation.",
+    "J/K switch both ways.",
+    "192 weapon/outfit/pose/facing combinations preserve state and binding.",
+    "Outfit changes, restarts and 30 repeated switches keep the selected texture; unknown IDs are ignored.",
+    "Saved selection survives reload; explicit URL selection takes priority.",
+    "Every weapon remains visible and directly clickable on one panel, without pagination or overlap.",
+    "The selected weapon iron-sword-238-width14-20261028 survives J/K, outfit changes, restart and reload with every button still visible.",
+    "Additional weapons wrap into another visible row; no real catalog data is modified.",
+    "Every weapon is visible and selectable by touch on a narrow mobile viewport."
+  ],
+  "maximumGripError": 1.643970058820279E-05,
+  "errors": [],
+  "reportDirectory": "E:\\game\\Demo\\reports\\iron-sword-238-width14-20261028",
+  "note": "已接入当前成功生成版本；实际握段10×34.43像素，保留原图约1像素握宽偏差。"
+}

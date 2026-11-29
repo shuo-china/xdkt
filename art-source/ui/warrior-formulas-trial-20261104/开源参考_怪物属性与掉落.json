@@ -1,0 +1,4805 @@
+{
+  "status": "31种开源参考怪物，非当前官服数据库；带编号变体未合并进普通版。",
+  "drop_caveat": "chance保留原始分母和重复条目，不将同名多条直接相加当成至少掉一件的概率；配置不等于官服规则。",
+  "rows": [
+    {
+      "monster": "鸡",
+      "level": 5,
+      "hp": 5,
+      "experience": 5,
+      "min_attack": 1,
+      "max_attack": 1,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 3,
+      "speed_raw": 0,
+      "walk_speed_ms": 1400,
+      "attack_interval_ms": 3000,
+      "drops": [
+        {
+          "item_id": "鸡肉",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "鸡肉",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "鸡肉",
+          "chance": "1/16",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/鸡.json"
+    },
+    {
+      "monster": "鹿",
+      "level": 12,
+      "hp": 15,
+      "experience": 15,
+      "min_attack": 2,
+      "max_attack": 4,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 4,
+      "speed_raw": 2,
+      "walk_speed_ms": 1400,
+      "attack_interval_ms": 3000,
+      "drops": [
+        {
+          "item_id": "肉",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "肉",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "肉",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "鹿血",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "鹿血",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/鹿.json"
+    },
+    {
+      "monster": "羊",
+      "level": 13,
+      "hp": 20,
+      "experience": 20,
+      "min_attack": 1,
+      "max_attack": 3,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 7,
+      "speed_raw": 0,
+      "walk_speed_ms": 1400,
+      "attack_interval_ms": 3000,
+      "drops": [
+        {
+          "item_id": "肉",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "肉",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/羊.json"
+    },
+    {
+      "monster": "稻草人",
+      "level": 10,
+      "hp": 15,
+      "experience": 12,
+      "min_attack": 1,
+      "max_attack": 2,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 5,
+      "speed_raw": 0,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/8",
+          "min_count": 800,
+          "max_count": 800
+        },
+        {
+          "item_id": "金创药(小量)",
+          "chance": "1/7",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(小量)",
+          "chance": "1/7",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "六角戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金项链",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀项链",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "乌木剑",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/稻草人.json"
+    },
+    {
+      "monster": "钉耙猫",
+      "level": 13,
+      "hp": 23,
+      "experience": 18,
+      "min_attack": 2,
+      "max_attack": 4,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 5,
+      "speed_raw": 2,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/8",
+          "min_count": 800,
+          "max_count": 800
+        },
+        {
+          "item_id": "金创药(小量)",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(小量)",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "古铜戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "六角戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "钢手镯",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金项链",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "乌木剑",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/钉耙猫.json"
+    },
+    {
+      "monster": "多钩猫",
+      "level": 13,
+      "hp": 22,
+      "experience": 17,
+      "min_attack": 2,
+      "max_attack": 4,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 5,
+      "speed_raw": 2,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 800,
+          "max_count": 800
+        },
+        {
+          "item_id": "金创药(小量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(小量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "古铜戒指",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铁手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "钢手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "乌木剑",
+          "chance": "1/150",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/多钩猫.json"
+    },
+    {
+      "monster": "半兽人",
+      "level": 15,
+      "hp": 30,
+      "experience": 25,
+      "min_attack": 4,
+      "max_attack": 9,
+      "defense": 1,
+      "magic_defense": 0,
+      "hit": 6,
+      "speed_raw": 5,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/8",
+          "min_count": 300,
+          "max_count": 300
+        },
+        {
+          "item_id": "金创药(小量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(小量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "古铜戒指",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "乌木剑",
+          "chance": "1/80",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/半兽人.json"
+    },
+    {
+      "monster": "森林雪人",
+      "level": 16,
+      "hp": 36,
+      "experience": 30,
+      "min_attack": 7,
+      "max_attack": 10,
+      "defense": 2,
+      "magic_defense": 0,
+      "hit": 7,
+      "speed_raw": 2,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 200,
+          "max_count": 200
+        },
+        {
+          "item_id": "金创药(小量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(小量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "古铜戒指",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "六角戒指",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀项链",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "乌木剑",
+          "chance": "1/150",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/森林雪人.json"
+    },
+    {
+      "monster": "红蛇",
+      "level": 17,
+      "hp": 50,
+      "experience": 50,
+      "min_attack": 7,
+      "max_attack": 12,
+      "defense": 0,
+      "magic_defense": 2,
+      "hit": 11,
+      "speed_raw": 5,
+      "walk_speed_ms": 1200,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 600,
+          "max_count": 600
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/537",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神油",
+          "chance": "1/237",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "青铜斧",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黄色水晶项链",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法头盔",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "钢手镯",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大手镯",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铁手镯",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "传统项链",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/红蛇.json"
+    },
+    {
+      "monster": "虎蛇",
+      "level": 18,
+      "hp": 53,
+      "experience": 53,
+      "min_attack": 10,
+      "max_attack": 11,
+      "defense": 0,
+      "magic_defense": 2,
+      "hit": 12,
+      "speed_raw": 5,
+      "walk_speed_ms": 1200,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 600,
+          "max_count": 600
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/537",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神油",
+          "chance": "1/237",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法头盔",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "青铜剑",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大手镯",
+          "chance": "1/24",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金项链",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "传统项链",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/虎蛇.json"
+    },
+    {
+      "monster": "毒蜘蛛",
+      "level": 16,
+      "hp": 42,
+      "experience": 42,
+      "min_attack": 6,
+      "max_attack": 9,
+      "defense": 2,
+      "magic_defense": 1,
+      "hit": 8,
+      "speed_raw": 5,
+      "walk_speed_ms": 900,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "毒蜘蛛牙齿",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "毒蜘蛛牙齿",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "毒蜘蛛牙齿",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/毒蜘蛛.json"
+    },
+    {
+      "monster": "骷髅",
+      "level": 18,
+      "hp": 90,
+      "experience": 85,
+      "min_attack": 7,
+      "max_attack": 10,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 11,
+      "speed_raw": 3,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/5",
+          "min_count": 1000,
+          "max_count": 1000
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝色水晶戒指",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔鬼项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "琥珀项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凤凰明珠",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "坚固手套",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法手镯",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灯笼项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "青铜头盔",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黄色水晶项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法头盔",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "小手镯",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "六角戒指",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "皮制手套",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银手镯",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "钢手镯",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大手镯",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "轻型盔甲(男)",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "轻型盔甲(女)",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "八荒",
+          "chance": "1/214",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "半月",
+          "chance": "1/214",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "海魂",
+          "chance": "1/214",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凌风",
+          "chance": "1/214",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/骷髅.json"
+    },
+    {
+      "monster": "骷髅战士",
+      "level": 19,
+      "hp": 105,
+      "experience": 95,
+      "min_attack": 2,
+      "max_attack": 15,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 11,
+      "speed_raw": 3,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/75",
+          "min_count": 2000,
+          "max_count": 2000
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝色水晶戒指",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "琥珀项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黄色水晶项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "皮制手套",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大手镯",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "轻型盔甲(男)",
+          "chance": "1/114",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "海魂",
+          "chance": "1/74",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凌风",
+          "chance": "1/74",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/骷髅战士.json"
+    },
+    {
+      "monster": "骷髅精灵",
+      "level": 40,
+      "hp": 500,
+      "experience": 600,
+      "min_attack": 7,
+      "max_attack": 24,
+      "defense": 5,
+      "magic_defense": 4,
+      "hit": 14,
+      "speed_raw": 5,
+      "walk_speed_ms": 1200,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/3",
+          "min_count": 4250,
+          "max_count": 4250
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士手镯",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀手镯",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "降魔",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "破魂",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "斩马刀",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "偃月",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生铁戒指",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂火符",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大火球",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "召唤骷髅",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "瞬息移动",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "隐身术",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "攻杀剑术",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "集体隐身术",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "爆裂火焰",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵盾",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/骷髅精灵.json"
+    },
+    {
+      "monster": "僵尸",
+      "level": 25,
+      "hp": 155,
+      "experience": 160,
+      "min_attack": 12,
+      "max_attack": 16,
+      "defense": 0,
+      "magic_defense": 0,
+      "hit": 11,
+      "speed_raw": 13,
+      "walk_speed_ms": 2000,
+      "attack_interval_ms": 3000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/13",
+          "min_count": 1000,
+          "max_count": 1000
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/6",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "施毒术",
+          "chance": "1/96",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "攻杀剑术",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "隐身术",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大火球",
+          "chance": "1/83",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "精神力战法",
+          "chance": "1/21",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "火球术",
+          "chance": "1/21",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "治愈术",
+          "chance": "1/21",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "基本剑术",
+          "chance": "1/21",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "钢手镯",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "皮制手套",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "大手镯",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "玻璃戒指",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "牛角戒指",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝色水晶戒指",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凤凰明珠",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "琥珀项链",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/僵尸.json"
+    },
+    {
+      "monster": "尸王",
+      "level": 40,
+      "hp": 500,
+      "experience": 800,
+      "min_attack": 18,
+      "max_attack": 36,
+      "defense": 3,
+      "magic_defense": 3,
+      "hit": 15,
+      "speed_raw": 5,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2800,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/4",
+          "min_count": 2000,
+          "max_count": 2000
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "刺杀剑术",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "半月弯刀",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "野蛮冲撞",
+          "chance": "1/280",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "火墙",
+          "chance": "1/40",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "疾光电影",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "地狱雷光",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣言术",
+          "chance": "1/250",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法盾",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "神圣战甲术",
+          "chance": "1/50",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "集体隐身术",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵盾",
+          "chance": "1/40",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "困魔咒",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵启示",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "群体治疗术",
+          "chance": "1/180",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/尸王.json"
+    },
+    {
+      "monster": "蜈蚣",
+      "level": 26,
+      "hp": 230,
+      "experience": 230,
+      "min_attack": 12,
+      "max_attack": 18,
+      "defense": 0,
+      "magic_defense": 5,
+      "hit": 13,
+      "speed_raw": 5,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/18",
+          "min_count": 1200,
+          "max_count": 1200
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/17",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/17",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士手镯",
+          "chance": "1/69",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀手镯",
+          "chance": "1/69",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "死神手套",
+          "chance": "1/83",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/79",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "坚固手套",
+          "chance": "1/56",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔力手镯",
+          "chance": "1/56",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "斩马刀",
+          "chance": "1/152",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "破魂",
+          "chance": "1/119",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "青铜头盔",
+          "chance": "1/77",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑色水晶项链",
+          "chance": "1/77",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黄色水晶项链",
+          "chance": "1/77",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀项链",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(男)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(女)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/蜈蚣.json"
+    },
+    {
+      "monster": "钳虫",
+      "level": 31,
+      "hp": 270,
+      "experience": 250,
+      "min_attack": 15,
+      "max_attack": 25,
+      "defense": 5,
+      "magic_defense": 7,
+      "hit": 13,
+      "speed_raw": 5,
+      "walk_speed_ms": 1500,
+      "attack_interval_ms": 1800,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/96",
+          "min_count": 1800,
+          "max_count": 1800
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "死神手套",
+          "chance": "1/83",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/79",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凝霜",
+          "chance": "1/42",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/73",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "白色虎齿项链",
+          "chance": "1/55",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凤凰明珠",
+          "chance": "1/59",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灯笼项链",
+          "chance": "1/59",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "偃月",
+          "chance": "1/109",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "青铜头盔",
+          "chance": "1/77",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(女)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/钳虫.json"
+    },
+    {
+      "monster": "黑色恶蛆",
+      "level": 28,
+      "hp": 230,
+      "experience": 180,
+      "min_attack": 10,
+      "max_attack": 15,
+      "defense": 5,
+      "magic_defense": 0,
+      "hit": 13,
+      "speed_raw": 5,
+      "walk_speed_ms": 500,
+      "attack_interval_ms": 1500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/6",
+          "min_count": 900,
+          "max_count": 900
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/7",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士手镯",
+          "chance": "1/69",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀手镯",
+          "chance": "1/69",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/79",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凝霜",
+          "chance": "1/42",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/73",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士头盔",
+          "chance": "1/73",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅戒指",
+          "chance": "1/97",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "斩马刀",
+          "chance": "1/152",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "破魂",
+          "chance": "1/119",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀项链",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/67",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/黑色恶蛆.json"
+    },
+    {
+      "monster": "红野猪",
+      "level": 32,
+      "hp": 330,
+      "experience": 320,
+      "min_attack": 18,
+      "max_attack": 25,
+      "defense": 0,
+      "magic_defense": 8,
+      "hit": 13,
+      "speed_raw": 5,
+      "walk_speed_ms": 1200,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 900,
+          "max_count": 900
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 300,
+          "max_count": 300
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "降妖除魔戒指",
+          "chance": "1/89",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/86",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/375",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(男)",
+          "chance": "1/375",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/375",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金手镯",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道德戒指",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "斩马刀",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "偃月",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生铁戒指",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "白色虎齿项链",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灯笼项链",
+          "chance": "1/62",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/红野猪.json"
+    },
+    {
+      "monster": "黑野猪",
+      "level": 35,
+      "hp": 310,
+      "experience": 380,
+      "min_attack": 20,
+      "max_attack": 26,
+      "defense": 10,
+      "magic_defense": 0,
+      "hit": 13,
+      "speed_raw": 5,
+      "walk_speed_ms": 800,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 900,
+          "max_count": 900
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 300,
+          "max_count": 300
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "放大镜",
+          "chance": "1/66",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士头盔",
+          "chance": "1/89",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/86",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/375",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/375",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金手镯",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道德戒指",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魅力戒指",
+          "chance": "1/75",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士手镯",
+          "chance": "1/66",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅戒指",
+          "chance": "1/82",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灯笼项链",
+          "chance": "1/62",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/黑野猪.json"
+    },
+    {
+      "monster": "白野猪",
+      "level": 50,
+      "hp": 1000,
+      "experience": 1600,
+      "min_attack": 30,
+      "max_attack": 55,
+      "defense": 15,
+      "magic_defense": 15,
+      "hit": 17,
+      "speed_raw": 15,
+      "walk_speed_ms": 800,
+      "attack_interval_ms": 1800,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/5",
+          "min_count": 9000,
+          "max_count": 9000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/3",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金手镯",
+          "chance": "1/37",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道德戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魅力戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生铁戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅戒指",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "放大镜",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "竹笛",
+          "chance": "1/25",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士头盔",
+          "chance": "1/146",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凝霜",
+          "chance": "1/131",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "珊瑚戒指",
+          "chance": "1/124",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "降妖除魔戒指",
+          "chance": "1/123",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/159",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/159",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/159",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/106",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/175",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/173",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(女)",
+          "chance": "1/175",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(男)",
+          "chance": "1/173",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/175",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(女)",
+          "chance": "1/173",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(男)",
+          "chance": "1/236",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(女)",
+          "chance": "1/245",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(女)",
+          "chance": "1/245",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(男)",
+          "chance": "1/245",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(男)",
+          "chance": "1/245",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(女)",
+          "chance": "1/245",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "刺杀剑术",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "半月弯刀",
+          "chance": "1/400",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "野蛮冲撞",
+          "chance": "1/600",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "火墙",
+          "chance": "1/156",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "疾光电影",
+          "chance": "1/190",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "地狱雷光",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣言术",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法盾",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "神圣战甲术",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "集体隐身术",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵盾",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "困魔咒",
+          "chance": "1/200",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵启示",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "群体治疗术",
+          "chance": "1/300",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/白野猪.json"
+    },
+    {
+      "monster": "祖玛卫士",
+      "level": 43,
+      "hp": 495,
+      "experience": 480,
+      "min_attack": 22,
+      "max_attack": 34,
+      "defense": 15,
+      "magic_defense": 15,
+      "hit": 15,
+      "speed_raw": 7,
+      "walk_speed_ms": 700,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/24",
+          "min_count": 2500,
+          "max_count": 2500
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/14",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/14",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "放大镜",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "竹笛",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "降妖除魔戒指",
+          "chance": "1/83",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/68",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "死神手套",
+          "chance": "1/68",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/52",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/61",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(女)",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/74",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/祖玛卫士.json"
+    },
+    {
+      "monster": "祖玛弓箭手",
+      "level": 40,
+      "hp": 385,
+      "experience": 370,
+      "min_attack": 12,
+      "max_attack": 18,
+      "defense": 10,
+      "magic_defense": 10,
+      "hit": 15,
+      "speed_raw": 5,
+      "walk_speed_ms": 1000,
+      "attack_interval_ms": 2500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/9",
+          "min_count": 2500,
+          "max_count": 2500
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/17",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/17",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/68",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "死神手套",
+          "chance": "1/68",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(女)",
+          "chance": "1/52",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(男)",
+          "chance": "1/94",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(女)",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道德戒指",
+          "chance": "1/94",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魅力戒指",
+          "chance": "1/52",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/祖玛弓箭手.json"
+    },
+    {
+      "monster": "祖玛雕像",
+      "level": 42,
+      "hp": 495,
+      "experience": 450,
+      "min_attack": 20,
+      "max_attack": 32,
+      "defense": 12,
+      "magic_defense": 12,
+      "hit": 15,
+      "speed_raw": 7,
+      "walk_speed_ms": 900,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/915",
+          "min_count": 2500,
+          "max_count": 2500
+        },
+        {
+          "item_id": "金创药(中量)",
+          "chance": "1/16",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法药(中量)",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/14",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "太阳水",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "放大镜",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "竹笛",
+          "chance": "1/38",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士头盔",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凝霜",
+          "chance": "1/33",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/52",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/84",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(女)",
+          "chance": "1/90",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魅力戒指",
+          "chance": "1/52",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士手镯",
+          "chance": "1/78",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑檀手镯",
+          "chance": "1/78",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "坚固手套",
+          "chance": "1/78",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/祖玛雕像.json"
+    },
+    {
+      "monster": "祖玛教主",
+      "level": 60,
+      "hp": 3000,
+      "experience": 3000,
+      "min_attack": 40,
+      "max_attack": 65,
+      "defense": 20,
+      "magic_defense": 20,
+      "hit": 30,
+      "speed_raw": 22,
+      "walk_speed_ms": 300,
+      "attack_interval_ms": 1000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/3",
+          "min_count": 2000,
+          "max_count": 2000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/2",
+          "min_count": 2000,
+          "max_count": 2000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/8",
+          "min_count": 2000,
+          "max_count": 2000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祖玛头像",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/8",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/11",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "三眼手镯",
+          "chance": "1/21",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骑士手镯",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "绿色项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔铃铛",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑铁头盔",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "裁决之杖",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙纹剑",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骨玉权杖",
+          "chance": "1/100",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "嗜魂法杖",
+          "chance": "1/15000",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(男)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(女)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(男)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(女)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(男)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(女)",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/祖玛教主.json"
+    },
+    {
+      "monster": "沃玛教主",
+      "level": 60,
+      "hp": 2200,
+      "experience": 2500,
+      "min_attack": 35,
+      "max_attack": 60,
+      "defense": 17,
+      "magic_defense": 17,
+      "hit": 20,
+      "speed_raw": 20,
+      "walk_speed_ms": 800,
+      "attack_interval_ms": 1500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/2",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "狂风戒指",
+          "chance": "1/11",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "沃玛号角",
+          "chance": "1/4",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "放大镜",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "竹笛",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "道士头盔",
+          "chance": "1/13",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "凝霜",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "珊瑚戒指",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "降妖除魔戒指",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骷髅头盔",
+          "chance": "1/14",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "死神手套",
+          "chance": "1/19",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "修罗",
+          "chance": "1/14",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金戒指",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "蓝翡翠项链",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "金手镯",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(男)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "重盔甲(女)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(女)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂战衣(男)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(男)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法长袍(女)",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祈祷头盔",
+          "chance": "1/20",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "困魔咒",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "神圣战甲术",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵盾",
+          "chance": "1/23",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "群体治疗术",
+          "chance": "1/63",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔法盾",
+          "chance": "1/123",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "半月弯刀",
+          "chance": "1/123",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/沃玛教主.json"
+    },
+    {
+      "monster": "赤月恶魔",
+      "level": 60,
+      "hp": 5000,
+      "experience": 5000,
+      "min_attack": 50,
+      "max_attack": 85,
+      "defense": 18,
+      "magic_defense": 30,
+      "hit": 25,
+      "speed_raw": 15,
+      "walk_speed_ms": 0,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 10000,
+          "max_count": 10000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/2",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天尊头盔",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天尊项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天尊戒指",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天尊手镯",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "裁决之杖",
+          "chance": "1/46",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙纹剑",
+          "chance": "1/40",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骨玉权杖",
+          "chance": "1/44",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "血饮",
+          "chance": "1/81",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "绿色项链",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "狂风项链",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂项链",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔铃铛",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑铁头盔",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "力量戒指",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "紫碧螺",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "三眼手镯",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "泰坦戒指",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骑士手镯",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之手镯",
+          "chance": "1/15",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "井中月",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "无极棍",
+          "chance": "1/9",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血戒指",
+          "chance": "1/22",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血手镯",
+          "chance": "1/22",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血项链",
+          "chance": "1/22",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(男)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(女)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(男)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(女)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(男)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(女)",
+          "chance": "1/10",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/赤月恶魔.json"
+    },
+    {
+      "monster": "双头金刚",
+      "level": 60,
+      "hp": 3000,
+      "experience": 3000,
+      "min_attack": 30,
+      "max_attack": 55,
+      "defense": 20,
+      "magic_defense": 20,
+      "hit": 18,
+      "speed_raw": 22,
+      "walk_speed_ms": 500,
+      "attack_interval_ms": 1500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/4",
+          "min_count": 6000,
+          "max_count": 6000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血戒指",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血项链",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血手镯",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "法神戒指",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "法神头盔",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "法神手镯",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "法神项链",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "三眼手镯",
+          "chance": "1/31",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骑士手镯",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "绿色项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔铃铛",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑铁头盔",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/双头金刚.json"
+    },
+    {
+      "monster": "双头血魔",
+      "level": 60,
+      "hp": 3000,
+      "experience": 3000,
+      "min_attack": 30,
+      "max_attack": 55,
+      "defense": 20,
+      "magic_defense": 20,
+      "hit": 18,
+      "speed_raw": 22,
+      "walk_speed_ms": 500,
+      "attack_interval_ms": 1500,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/2",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血戒指",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血项链",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔血手镯",
+          "chance": "1/53",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣战戒指",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣战手镯",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣战项链",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "圣战头盔",
+          "chance": "1/18",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "三眼手镯",
+          "chance": "1/31",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骑士手镯",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "绿色项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔铃铛",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑铁头盔",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/26",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/29",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/双头血魔.json"
+    },
+    {
+      "monster": "牛魔王",
+      "level": 60,
+      "hp": 3000,
+      "experience": 5000,
+      "min_attack": 45,
+      "max_attack": 70,
+      "defense": 20,
+      "magic_defense": 24,
+      "hit": 18,
+      "speed_raw": 25,
+      "walk_speed_ms": 400,
+      "attack_interval_ms": 2000,
+      "drops": [
+        {
+          "item_id": "金币",
+          "chance": "1/1",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/2",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "金币",
+          "chance": "1/4",
+          "min_count": 8000,
+          "max_count": 8000
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效魔法药",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效金创药",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/2",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "强效太阳水",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙牙",
+          "chance": "1/600",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "怒斩",
+          "chance": "1/590",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "逍遥扇",
+          "chance": "1/620",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "三眼手镯",
+          "chance": "1/31",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "骑士手镯",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "绿色项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "灵魂项链",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔铃铛",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/30",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之手镯",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "黑铁头盔",
+          "chance": "1/39",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "炼狱",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "阎罗手套",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "龙之戒指",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "魔杖",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "生命项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "思贝儿手镯",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "红宝石戒指",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "银蛇",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "天珠项链",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "心灵手镯",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "铂金戒指",
+          "chance": "1/12",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "祝福油",
+          "chance": "1/1",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(男)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "战神盔甲(女)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(女)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "幽灵战衣(男)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(男)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        },
+        {
+          "item_id": "恶魔长袍(女)",
+          "chance": "1/32",
+          "min_count": 1,
+          "max_count": 1
+        }
+      ],
+      "source": "https://github.com/debugeek/OpenMir2/blob/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/monsters/牛魔王.json"
+    }
+  ]
+}

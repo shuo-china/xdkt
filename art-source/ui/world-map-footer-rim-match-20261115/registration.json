@@ -1,0 +1,68 @@
+{
+  "revision": "world-map-footer-rim-match-20261115",
+  "previousSource": {
+    "revision": "world-map-region-preview-20261115",
+    "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+    "tool": "tools/world-map-region-preview.py",
+    "previousSource": {
+      "revision": "world-map-proportional-footer-20261115",
+      "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+      "tool": "tools/world-map-proportional-footer.py",
+      "previousSource": {
+        "revision": "world-map-cloud-header-20261114",
+        "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+        "tool": "tools/world-map-cloud-header.py",
+        "previousSource": {
+          "revision": "world-map-cloud-idle-20261113",
+          "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+          "tool": "tools/world-map-cloud-idle.py",
+          "previousSource": {
+            "revision": "world-map-ordered-fit-20261113",
+            "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+            "tool": "tools/world-map-ordered.py",
+            "previousSource": {
+              "revision": "world-map-portrait-continent-20261113",
+              "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+              "selectedConcept": 1,
+              "previousCatalogRevision": "world-map-single-line-clean-20261105",
+              "tool": "tools/world-map-portrait.py"
+            }
+          }
+        }
+      }
+    },
+    "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "4cdfac2db68b336b83cc7ba39d184b2789b8de42b3e1e9ed44a5dd668d045cad",
+    "assets/resources/data/mengzhong-world-map.json": "3ec272aa71645e4658e01f9786389233a49d072bbc20ba7e6525960a2edc3649"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [],
+  "ownRemoved": [],
+  "imageGenerationCalls": 0,
+  "pngEdits": 0,
+  "sourceBorderRowsExcluded": [
+    1747,
+    1750
+  ],
+  "cloudTailSourceRect": [
+    0,
+    1660,
+    841,
+    87
+  ],
+  "mapContentSourceSize": [
+    841,
+    1747
+  ],
+  "mapTextureSourceSize": [
+    841,
+    1870
+  ],
+  "footer": "Same copper and rim crops as BottomNavigation; 12/1207 rim height per column width; unpacked frames.",
+  "preserved": "Native artwork scale, 56 CSS px return bar, 480 px map column, centered card, region geometry/order, travel modal rules, balances and storage."
+}

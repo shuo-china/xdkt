@@ -1,0 +1,16 @@
+{
+  "art_source": "existing",
+  "originArtSource": "host_image",
+  "source": "E:\\game\\Project\\art-source\\maps\\woma-square-newassets-20261112\\individual",
+  "sourceKeys": [
+    "earth",
+    "dust",
+    "water",
+    "slate"
+  ],
+  "processing": "tile periodicization, data-defined road mask, semantic water mask and shoreline compositing; no concept pixels in runtime",
+  "size": [
+    4096,
+    4096
+  ]
+}

@@ -1,0 +1,14 @@
+左侧拾取图标尺寸已接入：pickup-feed-topheroes-size-20261115
+
+用户确认按 Top Heroes 的拾取提示大小调整，非仅把三种图标彼此等高。
+本地 Top Heroes ItemIconTemplate 基础图标框50×50，Canvas参考宽750；按本游戏720参考宽换算，并补偿最新一行0.9缩放，图标绘制高度由46改为53.333333设计单位，最新行最终48设计单位（390屏约26CSS像素，增大15.94%）。旧行继续按既有0.85/0.8/0.75/0.7递减。
+保持经验/金币/元宝原PNG、原比例、alpha紧裁、同可见高度；数量列根据图标宽度自动右移，间距至少14且列宽146，装备行、文字、背景、时间与经济存档规则未改。
+
+自身仅PickupFeed.ts一个既有运行文件改，无运行增删/PNG改/生图。before、来源路径和SHA、精确patch、QA脚本与历史保留。权威pickup-feed-active.json指向同名source.json，并继承旧equal-height登记。
+
+最终typecheck、完整npm test、独立Creator退出36及finish-build通过。五组viewport/DPR三种资源最新行尺寸/比例/数字间距/不越屏及预览存储、暂停/隐藏恢复/消失通过；固定候选与9400各实测红野猪击杀，实际经验和金币出现，console/page error/warn均0。候选发布前78完整TS/31完整JSON/4229PNG与当前源一致，发布12958文件前后源SHA稳定，未删文件。9400的HTML/JS、两完整TS及三原PNG HTTP复核通过。
+
+早期桌面0.017CSSpx绘图区取整断言与公共构建期间缺map/404保留qa-history-notices；不计通过。保留同期魔血石/会员/技能代码和素材，不认证其完整流程；最后技能源码在本候选发布后继续变化，未再次复制旧候选。未操作正式浏览器/真实存档，未测实体手机。采用Top Heroes本地提取基础尺寸，不声称原客户端动画逐帧/逐像素相同。
+
+核验：python -X utf8 tools/pickup-feed-topheroes-size.py verify / compiled / http_verify / scope。
+预览：outputs同名preview-390.png；击杀实拍primary-real-kill-390.png。

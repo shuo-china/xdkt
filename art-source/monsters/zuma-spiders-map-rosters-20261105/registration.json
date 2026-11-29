@@ -1,0 +1,46 @@
+{
+  "revision": "zuma-spiders-map-rosters-20261105",
+  "changes": {
+    "plague-land": {
+      "zumaLeaderSpawns": [
+        {
+          "x": 47.25,
+          "y": -24.25
+        }
+      ]
+    },
+    "woma-temple": {
+      "steelFangSpiderSpawns": [
+        {
+          "x": -46.25,
+          "y": 15.25
+        }
+      ],
+      "flowerKissSpiderSpawns": [
+        {
+          "x": -4.25,
+          "y": 8.25
+        }
+      ]
+    },
+    "lost-desert": {
+      "blackMaggotSpawns": []
+    }
+  },
+  "descriptions": {
+    "plagueLand": "厚岩壁、枯林与河池围绕古老遗迹；祖玛教主、祖玛卫士、祖玛雕像、牛魔王和血僵尸驻守其间。",
+    "womaTemple": "折廊与柱厅通向祭台；沃玛战士、钢牙蜘蛛与花吻蜘蛛巡守，沃玛教主盘踞祭台大厅。",
+    "lostDesert": "沙地、水岸、岩群与古老遗迹之间，栖息着红野猪、黑野猪、白野猪、狼、多钩猫和半兽人。"
+  },
+  "boss": "Existing B3 enabled and deployed to plagueLand; all reward, combat and respawn values retained.",
+  "ownRuntimeFiles": [
+    "assets/resources/data/maps/plague-land.json",
+    "assets/resources/data/maps/woma-temple.json",
+    "assets/resources/data/maps/lost-desert.json",
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/economy-config.json"
+  ],
+  "newImages": 0,
+  "paidAiCalls": 0,
+  "newAssets": 0
+}

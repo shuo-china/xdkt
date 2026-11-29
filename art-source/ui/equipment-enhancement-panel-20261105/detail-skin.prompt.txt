@@ -1,0 +1,27 @@
+Use case: precise-object-edit
+Asset type: transparent runtime UI skin for the equipment enhancement detail popup.
+The attached Image 1 is the EDIT TARGET. Preserve its full original 1093 x 1439 canvas, original layout, scale, positions, proportions and all unmentioned pixels as closely as possible. Do NOT redesign or reflow anything.
+
+Remove only the dynamic elements listed below, replacing each removed area with the exact surrounding paper or card fill:
+1. Remove the ENTIRE gold square equipment slot at upper left, including its gold frame and the blue/gold necklace illustration inside. Leave uninterrupted original cream parchment. The future game will draw the actual equipment here.
+2. Remove the identity text "天龙项链", blue "+3" next to it and the type text "项链" beneath. Leave the upper identity area blank cream paper. Do not close up this empty space.
+3. Inside the beige comparison card, remove the large blue "+3" and the ENTIRE line "攻击 3–9".
+4. Inside the green comparison card, remove the large blue "+4" and the ENTIRE line "攻击 3–10".
+5. In the coin resource card, remove ONLY numeric values "2,000" and "12,500".
+6. In the ingot resource card, remove ONLY numeric values "20" and "180".
+7. Remove the dark brown OUTSIDE background around the popup and between the popup and the bottom red X. Those exterior pixels must be genuinely transparent alpha, not a checkerboard, not a painted backdrop. Preserve the popup outline, antialiased edge and the standalone red X outline. The panel interior is opaque.
+
+MUST PRESERVE, exactly in the original positions and sizes:
+- orange/brown/gold outer frame and cream parchment interior;
+- the main top title "装备强化";
+- upper-left tan "返回" button and left-pointing arrow;
+- the thin divider under the empty item identity area;
+- both beige and pale-green rounded comparison cards, their inset title pills and exact headings "强化前" and "强化后";
+- the golden right arrow between the comparison cards;
+- the "消耗资源" title pill and side ornaments;
+- both enclosed resource cards, purple coin/ingot icon squares, actual gold coin and gold ingot illustrations;
+- all static resource labels "金币", "元宝", "消耗", "拥有";
+- the centered blue button with its exact white/outlined "强化" text;
+- the red circular X close button separated outside the frame at the bottom.
+
+Do not add sample values, placeholders, instructions, checkboxes, new art, outlines or labels. Keep every static Chinese character accurate. Keep all blank target regions empty. Output ONE complete game-ready transparent RGBA skin at the same aspect ratio with the same full-canvas geometry as the reference. Never crop or resize the UI within the canvas.

@@ -1,0 +1,64 @@
+{
+  "candidate": "r2-a2",
+  "actual": {
+    "file": "天龙圣剑.png",
+    "size": [
+      131,
+      411
+    ],
+    "length_px": 411,
+    "grip_center_px": [
+      65.5,
+      347.35406342913774
+    ],
+    "grip_normalized": [
+      0.5,
+      0.8451437066402379
+    ],
+    "contact_region_y": [
+      332.79187314172447,
+      361.916253716551
+    ],
+    "contact_length_px": 29.124380574826546,
+    "grip_width": {
+      "rows": [
+        335.79187314172447,
+        358.916253716551
+      ],
+      "alpha_threshold": 128,
+      "median": 17,
+      "min": 17,
+      "max": 17,
+      "center_x": 65.5
+    },
+    "body_width": {
+      "rows": [
+        82,
+        164
+      ],
+      "alpha_threshold": 128,
+      "median": 31,
+      "min": 31,
+      "max": 33,
+      "center_x": 65.5
+    },
+    "scale_x": 0.20436817472698907,
+    "scale_y": 0.20366699702675917,
+    "alpha_bbox": [
+      0,
+      0,
+      131,
+      411
+    ],
+    "sha256": "8dcd66842c794b1e35256919274a2d4fd16924940d7b8080022ace5d2963ac53"
+  },
+  "bodyTarget": 47,
+  "gripWidthTarget": 11,
+  "gripLengthTarget": 31.25885558583107,
+  "fullyCompliant": false,
+  "reasons": [
+    "主体代表宽31px，未达到47px",
+    "握段宽17px，未达到11px",
+    "可握长度29.1244px，未达到约31.26px"
+  ]
+}

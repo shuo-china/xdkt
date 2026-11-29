@@ -1,0 +1,34 @@
+祖玛寺庙：按本聊天扩展版设计1:1落地
+
+当前入口仍为map=womaTemple，显示祖玛寺庙。用户明确要求把刚才扩展版设计复刻到祖玛地图，覆盖先前“新沃玛仅概念”的安装范围。没有增加独立沃玛地图，也没有打开世界地图传送。
+
+范围与尺度
+地图从96×96落实为144×144，长宽各1.5倍、面积2.25倍。该尺度以既有祖玛人物/树木尺度和本次明确扩展要求校准，不把之前未校准224规划推算为336。人物、镜头、显示倍率、战斗数值不改。
+源为woma-temple-expanded-150pct-20261113/woma-expanded-150pct.png，原生成PNG字节/SHA保持。本次0生图/CLI/API；直接使用已确认的现有图像，art_source=existing，原创来源host_image。完整创作提示词仍在前一版本中。
+
+1:1与分层
+三处遗迹、两处水池、路径、树石与画风使用确认图原像素。4块地表/阴影底图，714张独立alpha遮挡切片（443树冠/树干、239石块、20墙段、12柱），仍使用SharedMapScene与原生人物脚点深度排序。静态底图保留完整光影画面，遮挡切片取同位置同RGB，不是重新生成素材套相似布局。原尺寸软件重组RGBA差0；在独立Cocos GPU上下文隐藏HUD和演员后，以1254×1254原尺寸捕获，RGB所有像素差0。
+这是一张静态场景的精确分层复刻，不是可任意重摆的通用素材包；以后挪树或墙须同步修订底图，避免残影。近景细节以1254²源画为限，未冒称补出了更高分辨率细节。
+
+碰撞与角色
+水面按两处真实颜色轮廓；树只阻挡树干、墙只阻挡墙脚，外围闭合，树冠不按整矩形阻挡。627×627碰撞格，0.229665世界/格。实测原生人物半径0.54，277593个合法站位全部连通，17区域7190 tick、754.95世界距离实际移动通过。17条便携预览walker路线也全部ok，0无效移动与阻挡终止。
+原人物出生与现有沃玛首领坐标保持，经济首领存档key不改。原4种配置怪物与当前仅1种已批准显示过滤保持；旧新属性、战斗数值、经济配置均不改。仅新钢牙蜘蛛预留出生从[-24.125,8.875]移到[-24.344497607655498,8.956937799043061]（约0.2343世界）避开新墙脚。未擅自部署前文的怪物预分配。
+
+验证
+类型检查、完整npm、Creator退出36与finish-build通过。718PNG编译原字节、地图和目录JSON语义、SharedMapScene/DemoGame/Battle/MapCatalog四完整TS映射通过。独立冻结构建与正式9400 HTTP的718PNG和两JSON SHA通过。冻结构建地址以stable-build.json为准。
+独立Chrome1280×900、390×844、320×568：714节点/4地表/17区域、双池阻挡、树前后遮挡、真实键盘或CDP模拟触屏移动、菜单/回城往返/刷新及隔离上下文全部存储通过，页面error/warn0。未操作用户正式浏览器、真实存档或实体手机。
+
+保留的采样提示（原文数据）
+Project/reports/zuma-expanded-replica-20261113/bundle-navigation/nav-report.json: id=unreachable_walkable_area; status=warn; value={"pockets": 10, "cells": 30}; threshold="reported"
+Project/reports/zuma-expanded-replica-20261113/bundle-navigation-actual/nav-report.json: id=unreachable_walkable_area; status=warn; value={"pockets": 10, "cells": 16}; threshold="reported"
+以上是4邻网格采样小孤点提示（17目标均可达、thin_gaps=0），区别于真实游戏8方向移动；未宣称这些历史提示不存在。原生实际站位全连通与两套walker均另验通过。标准预览脚本因未下载其指定Chromium而SKIPPED，已使用已安装Chrome补验并保存scene-snapshot-chrome。初轮清理/出生/共享构建读取问题与Creator两个既有配置诊断见qa-history.json。
+
+范围保护
+本任务仅两既有运行JSON改；新718PNG与meta、目录meta共1437项运行增，0运行TS自身改、0删除、0既有PNG自身修改。其余同期怪物Pixels JSON与人物/弹窗/地图选择TS及人物图等差异按scope.json留证保留，不回退、不认证其完整功能。旧地表/墙/树素材、before、原稿、旧登记均不删除或覆盖。旧woma-temple.py与woma-square-newassets.py验证转当前，旧安装拒覆盖。
+
+复核
+python -X utf8 tools/zuma-expanded-replica.py verify / compiled / http_verify / scope
+node tools/zuma-expanded-replica-test.cjs
+ZUMA_BUILD_ROOT与ZUMA_QA_URL可选择独立冻结构建；浏览器脚本是tools/zuma-expanded-replica-browser.cjs。
+权威zuma-temple-active/woma-temple-active指同名registration。preview-390.png是游戏实拍；gpu-full-map.png是原生GPU全图，画面和确认稿逐像素一致。
+

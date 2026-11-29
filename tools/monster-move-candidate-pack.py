@@ -1,0 +1,9 @@
+"""Pack isolated move review assets. Does not edit runtime resources."""
+import json,sys
+from pathlib import Path
+from PIL import Image,ImageOps
+p=Path('reports/monster-frame-migration-20261110');mid=sys.argv[1];src=p/sys.argv[2];c=json.loads((src/'candidate.json').read_text(encoding='utf-8-sig'));dst=p/'verification28/build'/('qa-'+mid);dst.mkdir(exist_ok=True);n=c['cellSize'];s=c.get('nativeScale',json.loads((p/'staged'/mid/'registration.json').read_text(encoding='utf-8-sig'))['nativeScale']);im=Image.new('RGBA',(n*3,n*2));att={};lines=['Candidate.png',f'size: {n*3}, {n*2}','format: RGBA8888','filter: Linear, Linear','repeat: none'];keys=[]
+for i in range(6):
+ name=f'move_{i:02}';f=src/'frames'/(name+'.png');f=f if f.exists() else src/(name+'.png');frame=Image.open(f);assert frame.size==(n,n);runtime=json.loads((p/'staged'/mid/'config-used.json').read_text(encoding='utf-8-sig')).get('runtimeFacing',c.get('authoredFacing'));frame=ImageOps.mirror(frame) if runtime!=c.get('authoredFacing') else frame;im.paste(frame,(i%3*n,i//3*n));att[name]={'type':'region','path':name,'x':0,'y':(c['groundY']-n/2)*s,'width':n*s,'height':n*s};lines += [name,'  rotate: false',f'  xy: {i%3*n}, {i//3*n}',f'  size: {n}, {n}',f'  orig: {n}, {n}','  offset: 0, 0','  index: -1'];keys.append({'time':i/6,'name':name})
+keys.append({'time':1,'name':'move_00'});sk={'skeleton':{'spine':'3.8.99'},'bones':[{'name':'root'}],'slots':[{'name':'frame','bone':'root','attachment':'move_00'}],'skins':[{'name':'default','attachments':{'frame':att}}],'animations':{'move':{'slots':{'frame':{'attachment':keys}}}}};im.save(dst/'Candidate.png');(dst/'Candidate.json').write_text(json.dumps(sk));(dst/'Candidate.atlas').write_text('\n'.join(lines)+'\n');(dst/'candidate-source.json').write_text(json.dumps({'source':str(src),'candidate':c},indent=2))
+

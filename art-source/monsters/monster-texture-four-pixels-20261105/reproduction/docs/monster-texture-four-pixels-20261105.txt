@@ -1,0 +1,23 @@
+怪物PNG四倍参考像素导出（按本次武器流程）
+
+用户明确要求按刚完成的weapon-handheld-four-pixels-20261105方式修改。此次直接重采样28张运行PNG的物理宽高，保留上一轮已确认的怪物显示尺寸；没有回退320基准或再次乘0.8875。
+
+原PNG逐张归档为不可变master。现有部件已经有各自缩放、变形和姿态，无法把整个图集画布直接当作传奇原图。因此一次导入时，以已批准idle0姿态中的UV三角形面积与世界三角形面积标定页坐标密度，取UV面积加权中位数排除退化三角形，并冻结referenceCanvas。生产直接计算round(referenceCanvas×4)，build只从归档master读取。和武器迁移一样，保留历史已批准局部像素/轮廓差异，不声称每个旧部件都回到未修订图鉴的精确四倍；新怪物仍从图鉴相近朝向主体像素×4开始制作。
+
+像素导出沿用武器的逐RGBA通道BICUBIC仿射采样，维持原直alpha/PMA编码。图集保留原逻辑页大小与区域坐标，作为虚拟参考页；物理PNG大小独立，GPU仍使用相同归一UV。这样旧骨架、网格、关节、位移、动画、材质和显示大小不变，不新增运行时补偿倍率。图集逻辑尺寸不代表实际PNG宽高，工具及后续编辑必须读取recipe两种尺寸。
+
+示例（均为图集整页尺寸，不是单只怪物的主体宽高）：
+鸡：1024×1152 → 208×234。
+钢牙蜘蛛：2048×2048 → 999×999。
+魔龙教主：4096×2048 → 2117×1058。
+祖玛教主：4096×2048 → 7529×3764（帧图本身原来较低像素密度；增大导出不创造新细节）。
+
+权威：art-source/monsters/size-standard-active.json中的textureSource，指向art-source/monsters/monster-texture-four-pixels-20261105/registration.json。recipe/reference-calibration记录冻结参考坐标、原稿哈希、旧逻辑页、物理导出尺寸与采样方法。旧骨架尺寸来源保留，原始PNG不覆盖归档。
+
+工具：
+node tools/monster-texture-four-pixels-measure.cjs（仅一次，不得重标定已导出图片）
+python -X utf8 tools/monster-texture-four-pixels.py prepare/build/install/verify/compiled
+node tools/monster-texture-four-pixels-browser.cjs before/after
+python -X utf8 tools/monster-texture-four-pixels-quality.py
+
+prepare和measure拒绝重复归档；build可重复执行，每次都从不可变master生成。原稿不得用generated替换。验证检查PNG字节可复现、UUID保持，允许的运行改动仅28PNG与Creator自动meta。骨架/atlas/TS/地图/阵容/经济及武器本次均无修改。独立浏览器检查实际加载PNG宽高、全部28怪的动作双向和预览开关，保存before/after实拍。最终检查数字以reports同名目录summary.json为准。未测实体手机，不操作用户正式浏览器或正式存档。

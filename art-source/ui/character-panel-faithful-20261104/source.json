@@ -1,0 +1,38 @@
+{
+  "revision": "character-panel-faithful-20261104",
+  "approvedReference": "approved-reference.png",
+  "receipts": [
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/atlas.png",
+      "runtime": "assets/resources/art/character-panel-faithful/atlas.png",
+      "sha256": "542374030fd41406ce6138184989d608063b6afb0e63942d13215ecf4bd7166e"
+    },
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/manifest.json",
+      "runtime": "assets/resources/data/character-panel-faithful.json",
+      "sha256": "79a38e0d8f3a9bbac3c3e10a630982a567d92481d8dbd17a2cbd05b44c3e59b8"
+    }
+  ],
+  "generation": {
+    "builtInCalls": 1,
+    "separatelyBilledApiCalls": 0,
+    "purpose": "Erase-only local repair donor; original source pixels remain outside explicitly recorded repair regions"
+  },
+  "coordinateReference": [
+    853,
+    1844
+  ],
+  "dynamic": [
+    "native Spine/current outfit and weapon",
+    "actual combat values",
+    "existing HUD XP percent"
+  ],
+  "omitted": [
+    "勇者",
+    "更换装备",
+    "属性来源",
+    "基础属性装饰剑",
+    "当前生命/血条",
+    "design-only example footnote"
+  ]
+}

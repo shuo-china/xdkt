@@ -1,0 +1,50 @@
+{
+  "revision": "deer-single-attack-20261113",
+  "sourceIndices": [
+    0,
+    24,
+    27,
+    30,
+    36,
+    45,
+    51,
+    57,
+    81,
+    84,
+    87,
+    106
+  ],
+  "oldIndices": [
+    0,
+    25,
+    31,
+    38,
+    46,
+    53,
+    63,
+    74,
+    83,
+    91,
+    98,
+    106
+  ],
+  "sourceVideo": "E:\\game\\outputs\\deer-four-actions-20261113\\deer-attack.mp4",
+  "sourceVideoSha256": "6738d51eb32165c34c4f79ac3a891594bd86647582b359e2ac67afa214ef206e",
+  "changedRuntime": [
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png"
+  ],
+  "nonAttackPixelsUnchanged": true,
+  "timingAndGeometryUnchanged": true,
+  "duration": 0.8,
+  "hitTime": 0.4,
+  "textureToWorld": 2,
+  "attackFrames": 12,
+  "newHash": "7ff73f32100b485ae1a599ee2f11776b6c98513ac3b2720b70900ab3575d51ef",
+  "preservedHashes": {
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "1bcda2494550ea7926793b17f2b41fc49689c50dd2c1674c294ebb63f53678f8",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "513f4a7efdab2157a017e90631a82e9468405731e02ba0f530cb2f0bbc8dfb6d",
+    "assets/resources/data/monster-pixels.json": "d3e9743ef92b0132286517aaf125e3624ed1f93171fd1423836092211c3233f3",
+    "assets/scripts/DemoGame.ts": "32cb8512d39133af29a750d0b9a3ad4d55ca8c8bdaa9717bbbb3dedc980a714d",
+    "assets/scripts/MonsterConfig.ts": "a462b5e281e4c954c36dafb2fbb09600390b302b00b3e23ee29dea027463dfb0"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "key": "v1-short",
+  "label": "01-拳峰短直刺",
+  "prompt": "E:\\game\\outputs\\enhanced-thunder-glove-knuckle-spikes-20261112\\v1-short\\prompt.txt",
+  "raw": {
+    "path": "E:\\game\\outputs\\enhanced-thunder-glove-knuckle-spikes-20261112\\v1-short\\generated-original.png",
+    "sha256": "9aa3b0456baae542e0d98986e0d33f0363a2218f9462677fdacb694085aa96e1",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  "final": {
+    "path": "E:\\game\\outputs\\enhanced-thunder-glove-knuckle-spikes-20261112\\01-拳峰短直刺.png",
+    "sha256": "facd583d646c2f3dd258edd491c01e7adc7078f2ee21ad7ac8790ec749a2e774",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaBounds": [
+      0,
+      0,
+      511,
+      512
+    ]
+  },
+  "export": {
+    "sourceCrop": [
+      6,
+      1,
+      1253,
+      1250
+    ],
+    "resampling": "uniform premultiplied LANCZOS",
+    "alphaCleanup": "raw<=8; final<=3"
+  },
+  "generationCalls": 1
+}

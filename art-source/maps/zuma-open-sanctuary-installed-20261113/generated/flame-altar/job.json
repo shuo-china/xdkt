@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2",
+  "options": {
+    "model": "gpt-image-2",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  "promptSha256": "e2d62802d073a4ea14aa4c773bd82b699daafcca44e9ec39df4a787dbe0374f4",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\art-source\\maps\\zuma-open-sanctuary-installed-20261113\\references\\flame-altar.png",
+      "sha256": "0b6d64b65c77440b9ae500d72fd065b50fc0c7029cac5f1cee0e3720be01e820",
+      "size": [
+        180,
+        129
+      ],
+      "mime": "image/png",
+      "bytes": 41582
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\maps\\zuma-open-sanctuary-installed-20261113\\generated\\flame-altar",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": "medium",
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "36b9f75693506f3db2626f9be2e94c3d25a2d816006e437d18d9df2a245c563e",
+  "estimate": {
+    "usd": 0.053,
+    "currency": "USD",
+    "basis": "1 output_image x 0.053 = 0.053 USD list price (verified 2026-10-06); excludes tax and rejected attempts; input image and text tokens are not included",
+    "pricesVersion": "2026-10-06",
+    "items": [
+      {
+        "unit": "output_image",
+        "quantity": 1,
+        "usdEach": 0.053,
+        "usd": 0.053,
+        "source": "https://developers.openai.com/api/docs/guides/image-generation",
+        "verifiedAt": "2026-10-06",
+        "quality": "medium",
+        "size": "1024x1024"
+      }
+    ]
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "calls": 1,
+    "estimateUsd": 0.053,
+    "apiHost": "api.openai.com"
+  },
+  "status": "done",
+  "clientRequestId": "9453979d70684213a4de924980177176",
+  "receipt": {
+    "startedAt": "2026-11-13T15:07:42.710Z",
+    "submittedAt": "2026-11-13T15:07:44.743Z",
+    "completedAt": "2026-11-13T15:08:44.146Z",
+    "wallMs": 61436,
+    "providerMs": 59390,
+    "attempt": 1,
+    "purpose": "Approved Zuma map independent flame-altar",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "E:\\game\\Project",
+    "reservationId": "35b2e484bf3942c7acd854cb3195a84b",
+    "status": "done"
+  },
+  "providerRequestId": "req_6402b13ffac647769a74f3dc52d9d0e6",
+  "artifact": {
+    "path": "generated.png",
+    "bytes": 1185587,
+    "sha256": "3f2faf53b92119a60cd93698f07afd8ac64d78d1b9f6c71a68d177228dfb2c4f",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "hasAlphaChannel": false
+  },
+  "returnedModel": null,
+  "providerUsage": {
+    "input_tokens": 446,
+    "output_tokens": 1756,
+    "total_tokens": 2202
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "revision": "skill-list-expanded-20261105",
+  "generator": "built-in image_gen",
+  "raw": "skin-kit-raw.png",
+  "reference": "D:/Codex/Temp/codex-clipboard-c89e33eb-4c57-4e5e-a4a7-026e9e49d368.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "alpha": {
+    "preserved": true,
+    "min": 0,
+    "max": 254,
+    "fullyTransparentPixels": 636080,
+    "above128Pixels": 855306
+  },
+  "frames": {
+    "header": {
+      "rect": [
+        104,
+        4,
+        749,
+        240
+      ]
+    },
+    "counter": {
+      "rect": [
+        927,
+        82,
+        525,
+        132
+      ],
+      "insets": [
+        64,
+        64,
+        32,
+        32
+      ]
+    },
+    "row": {
+      "rect": [
+        12,
+        274,
+        748,
+        254
+      ],
+      "insets": [
+        48,
+        48,
+        45,
+        45
+      ]
+    },
+    "row-selected": {
+      "rect": [
+        772,
+        270,
+        752,
+        260
+      ],
+      "insets": [
+        52,
+        52,
+        48,
+        48
+      ]
+    },
+    "button-green": {
+      "rect": [
+        39,
+        562,
+        473,
+        181
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ]
+    },
+    "button-blue": {
+      "rect": [
+        530,
+        560,
+        476,
+        182
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ]
+    },
+    "button-disabled": {
+      "rect": [
+        1032,
+        565,
+        463,
+        177
+      ],
+      "insets": [
+        82,
+        82,
+        42,
+        42
+      ]
+    },
+    "max-badge": {
+      "rect": [
+        77,
+        793,
+        382,
+        213
+      ]
+    },
+    "book": {
+      "rect": [
+        519,
+        794,
+        205,
+        187
+      ]
+    },
+    "coin": {
+      "rect": [
+        784,
+        813,
+        165,
+        168
+      ]
+    },
+    "chevron": {
+      "rect": [
+        1017,
+        842,
+        156,
+        105
+      ]
+    },
+    "lock": {
+      "rect": [
+        1258,
+        802,
+        153,
+        183
+      ]
+    }
+  },
+  "notes": [
+    "Inspected generated result: all twelve components present, no text, no navigation, no large outer panel.",
+    "RGB under alpha-zero contains arbitrary generated colors; preserve full original RGBA and blend using alpha. Do not infer opacity from RGB.",
+    "No image editing or painting applied. Rectangles intentionally include a thin antialias margin; insets are suggested source pixel cuts."
+  ]
+}

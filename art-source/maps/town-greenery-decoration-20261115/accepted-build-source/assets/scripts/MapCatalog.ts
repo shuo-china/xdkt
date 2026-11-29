@@ -1,0 +1,42 @@
+import type { MapConfig } from './Battle';
+
+export interface MapDefinition {
+    id:string; name:string; resource:string; mode:'arena'|'field'|'safe'; description:string;
+    background?:[number,number,number];
+}
+export interface MapCatalogData { version:number; defaultId:string; maps:MapDefinition[] }
+
+/** Map IDs and resource paths live in data/map-catalog.json, not in scene-loading branches. */
+export function parseMapCatalog(value:any):MapCatalogData {
+    if(value?.version!==1||!Array.isArray(value.maps)||!value.maps.length)throw new Error('Invalid map catalog');
+    const ids=new Set<string>();
+    for(const map of value.maps){
+        if(!map||typeof map.id!=='string'||!/^[a-zA-Z0-9_-]+$/.test(map.id)||ids.has(map.id)
+            ||typeof map.name!=='string'||!map.name||typeof map.description!=='string'
+            ||typeof map.resource!=='string'||!/^data\/[a-zA-Z0-9_/-]+$/.test(map.resource)
+            ||!['arena','field','safe'].includes(map.mode))throw new Error('Invalid map definition');
+        ids.add(map.id);
+    }
+    if(!ids.has(value.defaultId))throw new Error('Default map is not registered');
+    return value as MapCatalogData;
+}
+
+export function resolveMap(catalog:MapCatalogData,id:string|null):MapDefinition {
+    return catalog.maps.find(map=>map.id===id)||catalog.maps.find(map=>map.id===catalog.defaultId)!;
+}
+
+/** Load only the selected map. Other registered maps are not preloaded. */
+export async function loadConfiguredMap(catalog:MapCatalogData,id:string|null,load:(resource:string)=>Promise<MapConfig>){
+    const definition=resolveMap(catalog,id),source=await load(definition.resource);
+    if(!source||!(source.width>0)||!(source.height>0)||!source.heroSpawn||!Array.isArray(source.obstacles))
+        throw new Error('Invalid map data: '+definition.id);
+    const map:MapConfig=definition.id==='monsterShowcase'?{"id": "monsterShowcase", "name": "六怪动作查看 · 人物无敌", "width": 26, "height": 40, "seed": 20261111, "heroSpawn": {"x": 0, "y": -3}, "obstacles": [], "wolfSpawns": [], "huangquanLeaderSpawns": [{"x": -5, "y": 2}], "niumoKingSpawns": [{"x": 0, "y": 2}], "magicDragonLordSpawns": [{"x": 5, "y": 2}], "zumaGuardianSpawns": [{"x": -5, "y": -2}], "womaLeaderSpawns": [{"x": 5, "y": -2}], "deerSpawns": [{"x": 0, "y": -7}]}:{...source,id:definition.id,name:definition.name};
+    return {definition,map};
+}
+
+export function mapUrl(catalog:MapCatalogData,id:string,currentUrl:string){
+    if(!catalog.maps.some(map=>map.id===id))throw new Error('Map is not registered: '+id);
+    const url=new URL(currentUrl);url.searchParams.set('map',id);
+    for(const key of ['monster','spawn','bag','loot'])url.searchParams.delete(key);
+    return url.toString();
+}

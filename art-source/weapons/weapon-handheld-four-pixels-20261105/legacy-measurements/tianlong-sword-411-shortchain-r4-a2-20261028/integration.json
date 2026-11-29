@@ -1,0 +1,158 @@
+{
+  "weaponId": "tianlong-sword-411-shortchain-r4-a2-20261028",
+  "name": "天龙圣剑·1.4",
+  "sourceOutput": "E:\\game\\outputs\\天龙圣剑-初稿短链合规循环-20261028",
+  "source": "E:\\game\\Demo\\art-source\\weapons\\tianlong-sword-411-shortchain-r4-a2-20261028\\天龙圣剑.png",
+  "sourceSha256": "dbc211078df39954185f5bbd0320b651cd337276591b9daf012f1fe561729727",
+  "sourceSize": [
+    164,
+    411
+  ],
+  "sourceGrip": [
+    81.85813148788928,
+    354.3494141971055
+  ],
+  "sourceGripNormalized": [
+    0.49913494809688586,
+    0.8621640248104756
+  ],
+  "sharedCanvas": [
+    896,
+    480
+  ],
+  "sharedGrip": [
+    176,
+    288
+  ],
+  "rotationCCW": -78,
+  "scale": [
+    1,
+    1
+  ],
+  "packedSprite": "art-source/weapons/catalog/tianlong-sword-411-shortchain-r4-a2-20261028.png",
+  "packedSha256": "29c19aa4513570217ae721444c967d0c45b718e7d0961ff4d790552c1c5817f8",
+  "packedAlphaBounds": [
+    120,
+    195,
+    523,
+    362
+  ],
+  "replacedId": "tianlong-sword-411-cleanfirst-r2-a2-20261028",
+  "retainedIds": [
+    "wood-sword-192-width2-20261028",
+    "bronze-sword-192-width16-smooth-20261028",
+    "iron-sword-238-width14-20261028",
+    "bronze-axe-210-width18-fullhead-20261028",
+    "bahuang-283-width125-coaxial-20261028",
+    "lingfeng-332-width14-20261028",
+    "shura-262-width13-clean-20261028",
+    "frost-sword-305-width128-20261028",
+    "lianyu-326-width13-20261028",
+    "jingzhongyue-308-stateitem-ratio-v5-20261028",
+    "judgement-rod-192-width13-nocord-20261028",
+    "dragon-slayer-378-width11-first-20261028",
+    "fate-blade-360-width13-revised-20261028",
+    "crimson-magic-sword-405-width15-20261028",
+    "kaitian-423-shortchain-r1s2-20261028",
+    "king-blade-381-width12-v2-20261028",
+    "haoyue-divine-sword-485-cleanfirst-a2-20261028",
+    "blood-warblade-506-width11-v2-20261028",
+    "shenshe-warblade-738-width11-r4-20261028",
+    "radiance-warblade-430-width11-20261028",
+    "shenlong-warblade-741-width11-20261028",
+    "lingyang-battleaxe-631-width11-20261028",
+    "shenyang-warblade-588-compliant-r3a2-20261028",
+    "shenhou-warblade-637-cleanfirst-a1-20261028",
+    "premium-legendary-sword-515-width11-r2-20261028",
+    "zhanmadao-326-width13-coaxial-v8-20261028"
+  ],
+  "preservedDefaultId": "judgement-rod-192-width13-nocord-20261028",
+  "rounds": 4,
+  "stepsPerRound": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "targetTolerance": {
+    "length": 411,
+    "body_width": 47,
+    "body_tolerance": 2,
+    "grip_width": 11,
+    "grip_width_tolerance": 2,
+    "grip_length": 31.25885558583107,
+    "grip_length_tolerance": 2.5
+  },
+  "actual": {
+    "file": "天龙圣剑.png",
+    "size": [
+      164,
+      411
+    ],
+    "length_px": 411,
+    "grip_center_px": [
+      81.85813148788928,
+      354.3494141971055
+    ],
+    "grip_normalized": [
+      0.49913494809688586,
+      0.8621640248104756
+    ],
+    "contact_region_y": [
+      339.90351481736735,
+      368.79531357684357
+    ],
+    "contact_length_px": 28.891798759476217,
+    "grip_width": {
+      "rows": [
+        342.90351481736735,
+        365.79531357684357
+      ],
+      "alpha_threshold": 128,
+      "median": 13,
+      "min": 13,
+      "max": 13,
+      "center_x": 81.5
+    },
+    "body_width": {
+      "rows": [
+        82,
+        164
+      ],
+      "alpha_threshold": 128,
+      "median": 49,
+      "min": 48,
+      "max": 51,
+      "center_x": 82
+    },
+    "scale_x": 0.2837370242214533,
+    "scale_y": 0.2832529290144728,
+    "alpha_bbox": [
+      0,
+      0,
+      164,
+      411
+    ],
+    "sha256": "dbc211078df39954185f5bbd0320b651cd337276591b9daf012f1fe561729727"
+  },
+  "fullyCompliantWithinAcceptedTolerance": true,
+  "gameURL": "http://127.0.0.1:9317/?weapon=tianlong-sword-411-shortchain-r4-a2-20261028",
+  "validation": {
+    "build": true,
+    "typecheck": true,
+    "assetVerification": true,
+    "browser": true,
+    "weaponOutfitPoseFacingCombinations": 2688,
+    "weaponCountAtFinalVerification": 28,
+    "errors": [],
+    "visualInspection": [
+      "clean-idle",
+      "clean-attack",
+      "clean-run"
+    ],
+    "switchReport": "reports/tianlong-shortchain-20261028/switch/switch-tests.json",
+    "poseReport": "reports/tianlong-shortchain-20261028/poses/poses.json",
+    "concurrentChangesPreserved": true
+  },
+  "buildNote": "首次构建与同期工作发生目录/清单同步竞争；已按最新全部清单重建，最终切换验证通过。"
+}

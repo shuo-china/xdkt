@@ -1,0 +1,31 @@
+{
+  "revision": "zuma-square-design-installed-20261115",
+  "approvedConcept": "zuma-square-lava-rhythm-concept-20261115",
+  "world": [
+    256,
+    256
+  ],
+  "ppu": 64,
+  "source": [
+    16384,
+    16384
+  ],
+  "actorRadius": 0.54,
+  "nativeSizes": "zuma-native-tile-scale-20261114/native-size-table.json",
+  "composition": "full square enclosure; three approved irregular pools; sparse edge tree groups; three staggered low rock/broken-wall spurs; northeast open deity court; southwest open small shrine",
+  "art_source": "existing",
+  "newImageGeneration": 0,
+  "conceptUse": "semantic water polygons and authored region/foot positions only; no concept RGB in runtime",
+  "scalePolicy": "native prop dimensions locked; clustered landmark spacing calibrated at native scale around approved region centre, not a 1254px painting enlarged across world",
+  "kept": [
+    "square outline",
+    "256 world extent",
+    "original hero/all monster spawn coordinates and economy identities",
+    "actor and camera code",
+    "main deity on earth without steps",
+    "rear marked pillar",
+    "altar clearances",
+    "sparse trees and broad lanes",
+    "all other maps and latest UI"
+  ]
+}

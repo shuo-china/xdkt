@@ -1,0 +1,502 @@
+{
+  "route": "builtin-imagegen only",
+  "nativePixelsInstalled": false,
+  "grassMaterialPlacement": "single full-surface image, no mirrored repetitive quilting",
+  "meadowRegions": [
+    [
+      3070,
+      2060,
+      660,
+      400,
+      0.4
+    ],
+    [
+      1810,
+      2760,
+      530,
+      330,
+      0.32
+    ],
+    [
+      4300,
+      2760,
+      600,
+      360,
+      0.42
+    ],
+    [
+      2240,
+      3600,
+      430,
+      270,
+      0.27
+    ],
+    [
+      3770,
+      3850,
+      450,
+      310,
+      0.32
+    ],
+    [
+      2990,
+      4260,
+      650,
+      370,
+      0.45
+    ]
+  ],
+  "decals": [
+    {
+      "key": "worn-earth",
+      "center": [
+        3071.4843338914134,
+        1958.8016618891613
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        2996.4843338914134,
+        1979.8016618891613
+      ],
+      "width": 155,
+      "height": 36,
+      "opacity": 0.8,
+      "flip": true
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        3531.2079970177315,
+        2143.5803192838907
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        3606.2079970177315,
+        2164.5803192838907
+      ],
+      "width": 150,
+      "height": 35,
+      "opacity": 0.8,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        2610.562814040506,
+        2146.1838831749906
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        2535.562814040506,
+        2167.1838831749906
+      ],
+      "width": 154,
+      "height": 36,
+      "opacity": 0.8,
+      "flip": true
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        4449.207997017732,
+        2704.91148811506
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        4524.207997017732,
+        2725.91148811506
+      ],
+      "width": 161,
+      "height": 37,
+      "opacity": 0.8,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        4905.506135297262,
+        2990.247431651123
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        4830.506135297262,
+        3011.247431651123
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.8,
+      "flip": true
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        5367.207997017732,
+        3266.2426569462286
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        5442.207997017732,
+        3287.2426569462286
+      ],
+      "width": 150,
+      "height": 35,
+      "opacity": 0.8,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        2265.5193116350893,
+        4139.778107295389
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        2190.5193116350893,
+        4160.778107295389
+      ],
+      "width": 164,
+      "height": 38,
+      "opacity": 0.8,
+      "flip": true
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        3186.9579970177315,
+        4038.073014089086
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        3261.9579970177315,
+        4059.073014089086
+      ],
+      "width": 152,
+      "height": 35,
+      "opacity": 0.8,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        3872.0193116350893,
+        4139.778107295389
+      ],
+      "width": 135,
+      "height": 46,
+      "opacity": 0.17,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        3797.0193116350893,
+        4160.778107295389
+      ],
+      "width": 166,
+      "height": 38,
+      "opacity": 0.8,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        2580,
+        2130
+      ],
+      "width": 145,
+      "height": 52,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        3460,
+        2180
+      ],
+      "width": 163,
+      "height": 59,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        1790,
+        2810
+      ],
+      "width": 181,
+      "height": 65,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        4370,
+        2860
+      ],
+      "width": 145,
+      "height": 52,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        2260,
+        3080
+      ],
+      "width": 163,
+      "height": 59,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        2720,
+        3740
+      ],
+      "width": 181,
+      "height": 65,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        3720,
+        3860
+      ],
+      "width": 145,
+      "height": 52,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        3180,
+        4290
+      ],
+      "width": 163,
+      "height": 59,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        4150,
+        3560
+      ],
+      "width": 181,
+      "height": 65,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        4740,
+        3785
+      ],
+      "width": 145,
+      "height": 52,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        4580,
+        3880
+      ],
+      "width": 163,
+      "height": 59,
+      "opacity": 0.7,
+      "flip": false
+    },
+    {
+      "key": "clover-patch",
+      "center": [
+        2070,
+        3930
+      ],
+      "width": 181,
+      "height": 65,
+      "opacity": 0.7,
+      "flip": true
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        2210,
+        2810
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        3820,
+        2720
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": true
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        1730,
+        3670
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        4220,
+        3610
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": true
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        2560,
+        4070
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": false
+    },
+    {
+      "key": "grass-tuft",
+      "center": [
+        3410,
+        4130
+      ],
+      "width": 170,
+      "height": 39,
+      "opacity": 0.72,
+      "flip": true
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        3250,
+        2900
+      ],
+      "width": 260,
+      "height": 89,
+      "opacity": 0.18,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        2500,
+        3310
+      ],
+      "width": 155,
+      "height": 53,
+      "opacity": 0.14,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        1920,
+        3660
+      ],
+      "width": 155,
+      "height": 53,
+      "opacity": 0.14,
+      "flip": false
+    },
+    {
+      "key": "worn-earth",
+      "center": [
+        3980,
+        3520
+      ],
+      "width": 150,
+      "height": 51,
+      "opacity": 0.14,
+      "flip": false
+    }
+  ],
+  "detailGrassAreaFraction": 0.017176347515401834,
+  "protectedOutsidePixelCount": 29678532,
+  "roadCorePixelsPreserved": 1434971,
+  "pondRectPreserved": [
+    4283,
+    3507,
+    470,
+    274
+  ],
+  "changedFloorCount": 18,
+  "placementAndCollisionUnchanged": true
+}

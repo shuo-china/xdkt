@@ -1,0 +1,18 @@
+Project 刺杀方向接入 — cisha-direction-20261101
+
+最终范围：只将刺杀增量剑气改为按本次攻击的二维 direction 旋转，与现有开天/逐日的方向规则一致。烈火保持原有刀刃定角方式；生成函数、同步绘制循环、更新函数和数组类型均与接入前逐段相同。独立展示页里的烈火任意方向版本仍只是试做，不是游戏运行版本。
+
+入口：http://127.0.0.1:9400/ 。刷新后生效。
+
+刺杀在创建本刀特效时复制并冻结 Battle attack 事件的 direction；每帧用此方向减去当前图块的注册轴线角度，不以人物左右 facing 代替二维方向。增量层单独记录左右图块选择，左半面镜像规则采用 swordOrientation；不改变攻杀基础层的方向与刀尖/握柄轴线校准。
+原武器握点、逐帧注册、等比尺度、冰蓝配色、透明混合、前三个空槽、85ms帧序和尾淡出保持。释放前保留原握点注册；释放后沿用既有 weaponPose 锁定位置，不随后续人物移动、转身或换武器漂移。人物骨骼不旋转。
+Battle.ts、伤害、范围、冷却、单次命中、怪物、装备属性、HUD及素材保持。Demo全部既有assets保持。0次生图、0新增运行资源；本轮只编辑Project/assets/scripts/DemoGame.ts运行代码。
+
+资源：刺杀PNG SHA256 f3fc5c12bec9ba3acfc9c9cc631b38b601faed69b203ddf53c82a239e6e2ac91；烈火仍为1cee8cd09b79124455140eb497ce075b0a5890f1161278b25fed659926590034。原有全部PNG与基线一致；刺杀/烈火/攻杀/开天两层/逐日六张运行PNG在编译目录中均逐字节一致。
+
+验证：Creator正常退出36，finish-build完成；npm run typecheck、npm test、596资源核验通过。Chrome/Edge各429方向/阶段/三武器姿态（刺杀按攻击方向、烈火按原刀刃方向），各22真实attack/release/hit路线及40既有释放/移动/取消检查通过。鼠标与390真实触屏各四组刺杀/烈火前摇取消和释放锁定通过，0页面异常。刺杀方向误差约1.33e-15，握点与等比误差0。最终编译sourcemap内DemoGame源字节与当前源码一致。
+
+工具：node Project/tools/cisha-liehuo-direction-test.cjs；node Project/tools/cisha-liehuo-input-test.cjs；Project npm run test:release。
+报告：Project/reports/cisha-liehuo-direction-20261101/validation.json、input-validation.json、final-scope-validation.json、implementation.diff及Chrome/Edge 720/390实机截图。
+接入前源：Project/art-source/skills/cisha-liehuo-direction-20261101/DemoGame.ts.before与Battle.ts.before。
+本轮基线1740份既有assets中，任务自身仅改DemoGame.ts。同期EquipmentViews.ts及PopupManager.ts的外部改动已保留；其余1737份基线文件保持，不以旧快照恢复同期弹窗工作。

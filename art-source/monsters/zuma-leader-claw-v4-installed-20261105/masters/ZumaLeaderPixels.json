@@ -1,0 +1,623 @@
+{
+  "skeleton": {
+    "spine": "3.8.99",
+    "width": 464,
+    "height": 500,
+    "images": "./"
+  },
+  "bones": [
+    {
+      "name": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "body",
+      "bone": "root",
+      "attachment": "Idle-000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "body": {
+          "Idle-000": {
+            "type": "region",
+            "path": "Idle-000",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 464,
+            "height": 500
+          },
+          "Idle-001": {
+            "type": "region",
+            "path": "Idle-001",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 466,
+            "height": 500
+          },
+          "Idle-002": {
+            "type": "region",
+            "path": "Idle-002",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 466,
+            "height": 500
+          },
+          "Idle-003": {
+            "type": "region",
+            "path": "Idle-003",
+            "x": -1.0,
+            "y": 249.5,
+            "width": 466,
+            "height": 499
+          },
+          "Idle-004": {
+            "type": "region",
+            "path": "Idle-004",
+            "x": -1.0,
+            "y": 249.5,
+            "width": 468,
+            "height": 499
+          },
+          "Idle-005": {
+            "type": "region",
+            "path": "Idle-005",
+            "x": -1.0,
+            "y": 249.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-006": {
+            "type": "region",
+            "path": "Idle-006",
+            "x": -1.0,
+            "y": 249.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-007": {
+            "type": "region",
+            "path": "Idle-007",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-008": {
+            "type": "region",
+            "path": "Idle-008",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 470,
+            "height": 498
+          },
+          "Idle-009": {
+            "type": "region",
+            "path": "Idle-009",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 470,
+            "height": 498
+          },
+          "Idle-010": {
+            "type": "region",
+            "path": "Idle-010",
+            "x": -1.0,
+            "y": 247.5,
+            "width": 470,
+            "height": 497
+          },
+          "Idle-011": {
+            "type": "region",
+            "path": "Idle-011",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 470,
+            "height": 498
+          },
+          "Idle-012": {
+            "type": "region",
+            "path": "Idle-012",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 470,
+            "height": 498
+          },
+          "Idle-013": {
+            "type": "region",
+            "path": "Idle-013",
+            "x": -1.0,
+            "y": 248.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-014": {
+            "type": "region",
+            "path": "Idle-014",
+            "x": -1.0,
+            "y": 249.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-015": {
+            "type": "region",
+            "path": "Idle-015",
+            "x": -1.0,
+            "y": 249.0,
+            "width": 468,
+            "height": 498
+          },
+          "Idle-016": {
+            "type": "region",
+            "path": "Idle-016",
+            "x": -1.0,
+            "y": 249.5,
+            "width": 468,
+            "height": 499
+          },
+          "Idle-017": {
+            "type": "region",
+            "path": "Idle-017",
+            "x": -1.0,
+            "y": 249.5,
+            "width": 466,
+            "height": 499
+          },
+          "Idle-018": {
+            "type": "region",
+            "path": "Idle-018",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 466,
+            "height": 500
+          },
+          "Idle-019": {
+            "type": "region",
+            "path": "Idle-019",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 466,
+            "height": 500
+          },
+          "Move-000": {
+            "type": "region",
+            "path": "Move-000",
+            "x": -1.5,
+            "y": 251.5,
+            "width": 451,
+            "height": 509
+          },
+          "Move-001": {
+            "type": "region",
+            "path": "Move-001",
+            "x": 0.5,
+            "y": 254.5,
+            "width": 457,
+            "height": 503
+          },
+          "Move-002": {
+            "type": "region",
+            "path": "Move-002",
+            "x": 1.0,
+            "y": 256.5,
+            "width": 476,
+            "height": 507
+          },
+          "Move-003": {
+            "type": "region",
+            "path": "Move-003",
+            "x": 1.5,
+            "y": 253.5,
+            "width": 485,
+            "height": 515
+          },
+          "Move-004": {
+            "type": "region",
+            "path": "Move-004",
+            "x": 3.0,
+            "y": 258.0,
+            "width": 506,
+            "height": 506
+          },
+          "Move-005": {
+            "type": "region",
+            "path": "Move-005",
+            "x": 3.5,
+            "y": 258.5,
+            "width": 519,
+            "height": 505
+          },
+          "Move-006": {
+            "type": "region",
+            "path": "Move-006",
+            "x": 1.0,
+            "y": 255.5,
+            "width": 506,
+            "height": 503
+          },
+          "Move-007": {
+            "type": "region",
+            "path": "Move-007",
+            "x": -1.5,
+            "y": 250.0,
+            "width": 487,
+            "height": 500
+          },
+          "Move-008": {
+            "type": "region",
+            "path": "Move-008",
+            "x": -3.0,
+            "y": 250.0,
+            "width": 478,
+            "height": 500
+          },
+          "Move-009": {
+            "type": "region",
+            "path": "Move-009",
+            "x": -3.5,
+            "y": 256.0,
+            "width": 459,
+            "height": 504
+          },
+          "Move-010": {
+            "type": "region",
+            "path": "Move-010",
+            "x": -4.0,
+            "y": 256.5,
+            "width": 448,
+            "height": 513
+          },
+          "Move-011": {
+            "type": "region",
+            "path": "Move-011",
+            "x": -5.0,
+            "y": 258.0,
+            "width": 440,
+            "height": 516
+          },
+          "Move-012": {
+            "type": "region",
+            "path": "Move-012",
+            "x": -8.0,
+            "y": 261.0,
+            "width": 432,
+            "height": 520
+          },
+          "Move-013": {
+            "type": "region",
+            "path": "Move-013",
+            "x": -7.5,
+            "y": 260.5,
+            "width": 431,
+            "height": 519
+          },
+          "Move-014": {
+            "type": "region",
+            "path": "Move-014",
+            "x": -2.5,
+            "y": 254.5,
+            "width": 439,
+            "height": 513
+          },
+          "Attack-000": {
+            "type": "region",
+            "path": "Attack-000",
+            "x": -1.0,
+            "y": 250.0,
+            "width": 464,
+            "height": 500
+          },
+          "Attack-001": {
+            "type": "region",
+            "path": "Attack-001",
+            "x": 14.0,
+            "y": 254.5,
+            "width": 476,
+            "height": 517
+          },
+          "Attack-002": {
+            "type": "region",
+            "path": "Attack-002",
+            "x": 20.5,
+            "y": 260.5,
+            "width": 539,
+            "height": 531
+          },
+          "Attack-003": {
+            "type": "region",
+            "path": "Attack-003",
+            "x": -27.0,
+            "y": 263.5,
+            "width": 488,
+            "height": 545
+          },
+          "Attack-004": {
+            "type": "region",
+            "path": "Attack-004",
+            "x": 14.5,
+            "y": 205.5,
+            "width": 481,
+            "height": 479
+          },
+          "Attack-005": {
+            "type": "region",
+            "path": "Attack-005",
+            "x": 14.5,
+            "y": 207.5,
+            "width": 487,
+            "height": 463
+          },
+          "Attack-006": {
+            "type": "region",
+            "path": "Attack-006",
+            "x": 5.5,
+            "y": 219.0,
+            "width": 483,
+            "height": 470
+          },
+          "Attack-007": {
+            "type": "region",
+            "path": "Attack-007",
+            "x": -0.5,
+            "y": 246.5,
+            "width": 465,
+            "height": 493
+          },
+          "Hit-000": {
+            "type": "region",
+            "path": "Hit-000",
+            "x": -6.5,
+            "y": 254.5,
+            "width": 471,
+            "height": 523
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "slots": {
+        "body": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "Idle-000"
+            },
+            {
+              "time": 0.04,
+              "name": "Idle-001"
+            },
+            {
+              "time": 0.08,
+              "name": "Idle-002"
+            },
+            {
+              "time": 0.12,
+              "name": "Idle-003"
+            },
+            {
+              "time": 0.16,
+              "name": "Idle-004"
+            },
+            {
+              "time": 0.2,
+              "name": "Idle-005"
+            },
+            {
+              "time": 0.24,
+              "name": "Idle-006"
+            },
+            {
+              "time": 0.28,
+              "name": "Idle-007"
+            },
+            {
+              "time": 0.32,
+              "name": "Idle-008"
+            },
+            {
+              "time": 0.36,
+              "name": "Idle-009"
+            },
+            {
+              "time": 0.4,
+              "name": "Idle-010"
+            },
+            {
+              "time": 0.44,
+              "name": "Idle-011"
+            },
+            {
+              "time": 0.48,
+              "name": "Idle-012"
+            },
+            {
+              "time": 0.52,
+              "name": "Idle-013"
+            },
+            {
+              "time": 0.56,
+              "name": "Idle-014"
+            },
+            {
+              "time": 0.6,
+              "name": "Idle-015"
+            },
+            {
+              "time": 0.64,
+              "name": "Idle-016"
+            },
+            {
+              "time": 0.68,
+              "name": "Idle-017"
+            },
+            {
+              "time": 0.72,
+              "name": "Idle-018"
+            },
+            {
+              "time": 0.76,
+              "name": "Idle-019"
+            },
+            {
+              "time": 0.8,
+              "name": "Idle-019"
+            }
+          ]
+        }
+      }
+    },
+    "walk": {
+      "slots": {
+        "body": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "Move-000"
+            },
+            {
+              "time": 0.04,
+              "name": "Move-001"
+            },
+            {
+              "time": 0.08,
+              "name": "Move-002"
+            },
+            {
+              "time": 0.12,
+              "name": "Move-003"
+            },
+            {
+              "time": 0.16,
+              "name": "Move-004"
+            },
+            {
+              "time": 0.2,
+              "name": "Move-005"
+            },
+            {
+              "time": 0.24,
+              "name": "Move-006"
+            },
+            {
+              "time": 0.28,
+              "name": "Move-007"
+            },
+            {
+              "time": 0.32,
+              "name": "Move-008"
+            },
+            {
+              "time": 0.36,
+              "name": "Move-009"
+            },
+            {
+              "time": 0.4,
+              "name": "Move-010"
+            },
+            {
+              "time": 0.44,
+              "name": "Move-011"
+            },
+            {
+              "time": 0.48,
+              "name": "Move-012"
+            },
+            {
+              "time": 0.52,
+              "name": "Move-013"
+            },
+            {
+              "time": 0.56,
+              "name": "Move-014"
+            },
+            {
+              "time": 0.6,
+              "name": "Move-014"
+            }
+          ]
+        }
+      }
+    },
+    "attack": {
+      "slots": {
+        "body": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "Attack-000"
+            },
+            {
+              "time": 0.1,
+              "name": "Attack-001"
+            },
+            {
+              "time": 0.2,
+              "name": "Attack-002"
+            },
+            {
+              "time": 0.3,
+              "name": "Attack-003"
+            },
+            {
+              "time": 0.4,
+              "name": "Attack-004"
+            },
+            {
+              "time": 0.5,
+              "name": "Attack-005"
+            },
+            {
+              "time": 0.6,
+              "name": "Attack-006"
+            },
+            {
+              "time": 0.7,
+              "name": "Attack-007"
+            },
+            {
+              "time": 0.8,
+              "name": "Attack-007"
+            }
+          ]
+        }
+      }
+    },
+    "hurt": {
+      "slots": {
+        "body": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "Hit-000"
+            },
+            {
+              "time": 0.22,
+              "name": "Hit-000"
+            }
+          ]
+        }
+      }
+    },
+    "die": {
+      "slots": {
+        "body": {
+          "attachment": [
+            {
+              "time": 0,
+              "name": "Hit-000"
+            },
+            {
+              "time": 1.1,
+              "name": "Hit-000"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

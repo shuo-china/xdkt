@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('E:/game/Project/art-source/characters/face-animation-20261110/build-layers.py');s=p.read_text().replace("opened=Image.open(A/'parts/mouth-open.png').convert('RGBA')","opened=original if '--eyes-only' in sys.argv else Image.open(A/'parts/mouth-open.png').convert('RGBA')").replace("clean=Image.open(A/'parts/face-clean.png').convert('RGBA')","clean=original if '--eyes-only' in sys.argv else Image.open(A/'parts/face-clean.png').convert('RGBA')");p.write_text(s)

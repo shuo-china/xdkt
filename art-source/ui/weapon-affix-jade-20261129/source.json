@@ -1,0 +1,80 @@
+{
+  "design": "青玉镶钉",
+  "sourceTool": "built-in ImageGen",
+  "sourceFile": "selected-design.png",
+  "sourceSize": [
+    1672,
+    941
+  ],
+  "sourceSha256": "fefb3348b46b6dfed82b405dfc738bd802e369c9214814100f5efd6b8a8fd8b8",
+  "runtimeFile": "assets/resources/art/equipment-detail-faithful/weapon-affix-jade.png",
+  "textureSize": [
+    192,
+    192
+  ],
+  "textureSha256": "8d19e99943c050ecfa2368925127a44ef06a086c66548f0ccac23ab4486ed055",
+  "frames": [
+    {
+      "name": "bead",
+      "source": [
+        761,
+        588,
+        34,
+        34
+      ],
+      "rect": [
+        3,
+        3,
+        34,
+        34
+      ]
+    },
+    {
+      "name": "mount-1",
+      "source": [
+        577,
+        488,
+        115,
+        46
+      ],
+      "rect": [
+        3,
+        40,
+        115,
+        46
+      ]
+    },
+    {
+      "name": "mount-2",
+      "source": [
+        964,
+        488,
+        150,
+        46
+      ],
+      "rect": [
+        3,
+        90,
+        150,
+        46
+      ]
+    },
+    {
+      "name": "mount-3",
+      "source": [
+        1350,
+        488,
+        181,
+        46
+      ],
+      "rect": [
+        3,
+        140,
+        181,
+        46
+      ]
+    }
+  ],
+  "extraction": "The circular heading stud keeps its original extracted pixels. The three equipment-frame strips repeat the same stud with transparent space around it and retain the established bead centers.",
+  "previousTextureSha256": "0fd397847c7dd58ff99f165be891069e166acdeee8deefe056309812e3cb19b5"
+}

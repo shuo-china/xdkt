@@ -1,0 +1,28 @@
+{
+  "trainerSourceHeight": 71,
+  "trainerHeight": 320,
+  "targetSourceBodyBox": [
+    0,
+    0,
+    101,
+    111
+  ],
+  "shadowExclusion": "RGB sum > 50 identifies body bounds; thresholds 50/75/100/125 agree. Checked source image visually. Ground shadow excluded.",
+  "h": 1.5633802816901408,
+  "w": 1.4225352112676057,
+  "targetPixels": [
+    455,
+    500
+  ],
+  "assembledBodyBox": [
+    167,
+    194,
+    631,
+    694
+  ],
+  "assembledBodyPixels": [
+    464,
+    500
+  ],
+  "sameScaleAcrossActions": true
+}

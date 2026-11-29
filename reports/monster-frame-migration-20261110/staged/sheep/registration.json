@@ -1,0 +1,1814 @@
+{
+  "passed": true,
+  "id": "sheep",
+  "revision": "frames-batch-20261110",
+  "renderer": "whole-frame region swap; one fixed root and one fixed slot",
+  "directions": "left/right via existing runtime horizontal mirror; only one raster facing authored",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "uniqueFrameHashes": 28,
+  "nativeScale": 1.2241379310344827,
+  "existingMetrics": {
+    "height": 177.5,
+    "width": 193.475,
+    "shadowX": 0,
+    "shadowWidth": 124.25,
+    "previewBounds": [
+      -110.07308263778685,
+      -19.76995086669922,
+      132.83479118347168,
+      191.55267467498777
+    ]
+  },
+  "existingMetricsFileSha256": "cf662173c582e0d6b5d97cfed5366964071c63689d9b9969eec1c1965687ad5d",
+  "firstIdleHeight": 177.5,
+  "suggestedPreviewBounds": [
+    -91.81034482758619,
+    -1.2241379310344827,
+    179.94827586206895,
+    212.99999999999997
+  ],
+  "referenceEvidence": {
+    "appearance": "appr-43",
+    "viewed": "original five-action contact sheet",
+    "timing": "template only, not certified official",
+    "attackContactIndex": 4
+  },
+  "limitations": [
+    "Structural validation does not certify art quality, reference identity, action semantics, timing, or game integration.",
+    "No runtime files, catalog, metrics, character or head assets modified.",
+    "Height is preserved from monster-pixels.json; original width is recorded, not forced by stretching new art."
+  ],
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        0,
+        0,
+        229,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        154,
+        155,
+        311,
+        300
+      ],
+      "rgbaSha256": "9f74c30187f71b47ab452f563a0219913b0b19844aa9a6265cc60e23c7c6e574",
+      "packed": [
+        0,
+        179,
+        161,
+        149
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_00",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        153,
+        313,
+        302
+      ]
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        229,
+        0,
+        458,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        154,
+        150,
+        313,
+        300
+      ],
+      "rgbaSha256": "31cb07835d4d2ab6e378e268093ce49c3633801a2a3cdb55aed110ef45f047ef",
+      "packed": [
+        597,
+        0,
+        163,
+        154
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_01",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        148,
+        315,
+        302
+      ]
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        458,
+        0,
+        687,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        154,
+        167,
+        318,
+        300
+      ],
+      "rgbaSha256": "f0d578d44fce5d7dd0d5b6c51b73ada82441b3c9f8076387bd52396759cb95ec",
+      "packed": [
+        345,
+        328,
+        168,
+        137
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_02",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        165,
+        320,
+        302
+      ]
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        687,
+        0,
+        916,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        156,
+        168,
+        319,
+        300
+      ],
+      "rgbaSha256": "95a700c61d734f4048074a38a4826a1c46e8faf35dde897c03b27286c60deb6b",
+      "packed": [
+        513,
+        328,
+        167,
+        136
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_03",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        154,
+        166,
+        321,
+        302
+      ]
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        0,
+        229,
+        229,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        152,
+        164,
+        320,
+        300
+      ],
+      "rgbaSha256": "a34b4147f3829957091887309e2f22d9e86d7a65c75fd97c571470c1d7ae69f5",
+      "packed": [
+        852,
+        179,
+        172,
+        140
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_00",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        150,
+        162,
+        322,
+        302
+      ]
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        229,
+        229,
+        458,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        154,
+        162,
+        319,
+        300
+      ],
+      "rgbaSha256": "64705bc04dcb105f04f333b2f95efb8e6b6a7e827ad533e8359b269f29522ff4",
+      "packed": [
+        332,
+        179,
+        169,
+        142
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_01",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        160,
+        321,
+        302
+      ]
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        458,
+        229,
+        687,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        154,
+        162,
+        321,
+        301
+      ],
+      "rgbaSha256": "592ab35c4fabc14c1457420ba970c33f1d9ddee84dc0ecfe7d0a8a56b3b76a5f",
+      "packed": [
+        161,
+        179,
+        171,
+        143
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_02",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        160,
+        323,
+        303
+      ]
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        687,
+        229,
+        916,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        157,
+        163,
+        327,
+        300
+      ],
+      "rgbaSha256": "a6207130b8aa9ebe81ab67ea92e612c4e5d0eef08d1c3beedacc680a0a231ddb",
+      "packed": [
+        501,
+        179,
+        174,
+        141
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_03",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        155,
+        161,
+        329,
+        302
+      ]
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        916,
+        229,
+        1145,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        161,
+        166,
+        330,
+        299
+      ],
+      "rgbaSha256": "f4499adc255c7954b9ec2e76eed5f2a50a80217914a2fc5c70b983a7ba871d16",
+      "packed": [
+        172,
+        328,
+        173,
+        137
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_04",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        159,
+        164,
+        332,
+        301
+      ]
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        1145,
+        229,
+        1374,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        108
+      ],
+      "alphaBounds": [
+        157,
+        164,
+        330,
+        300
+      ],
+      "rgbaSha256": "8541108a585e54d5b29ad81b5907f91a960f8674610a22f1ff44b42100f645e9",
+      "packed": [
+        675,
+        179,
+        177,
+        140
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_05",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        155,
+        162,
+        332,
+        302
+      ]
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        0,
+        458,
+        229,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        110
+      ],
+      "alphaBounds": [
+        153,
+        166,
+        321,
+        300
+      ],
+      "rgbaSha256": "a01b4ac4075c0e92053ae971ae689cb411b2d6c8eec87114c26c252ad94cac35",
+      "packed": [
+        0,
+        328,
+        172,
+        138
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_00",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        151,
+        164,
+        323,
+        302
+      ]
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        229,
+        458,
+        458,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        110
+      ],
+      "alphaBounds": [
+        153,
+        170,
+        320,
+        300
+      ],
+      "rgbaSha256": "6d4fbde694228109fac3c9bd8e5ac9e646f0ef17a9fb125f9b43d240acac6e8e",
+      "packed": [
+        680,
+        328,
+        171,
+        134
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_01",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        151,
+        168,
+        322,
+        302
+      ]
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        458,
+        458,
+        687,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        110
+      ],
+      "alphaBounds": [
+        150,
+        178,
+        324,
+        300
+      ],
+      "rgbaSha256": "957d567de02115782e6613807ad635e179fe0fbdb8954a19c74c69eeec792279",
+      "packed": [
+        339,
+        466,
+        178,
+        126
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_02",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        148,
+        176,
+        326,
+        302
+      ]
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        687,
+        458,
+        910,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        110
+      ],
+      "alphaBounds": [
+        135,
+        180,
+        335,
+        299
+      ],
+      "rgbaSha256": "79837bd0d2047cdde76c6e2cac3e9033a9839fc6f74a4f6e61f83fe173739815",
+      "packed": [
+        517,
+        466,
+        204,
+        123
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_03",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        133,
+        178,
+        337,
+        301
+      ]
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        910,
+        458,
+        1145,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        59,
+        110
+      ],
+      "alphaBounds": [
+        137,
+        184,
+        357,
+        299
+      ],
+      "rgbaSha256": "6a02cf4db4361a22534be7e8e7a7b502fc8b2d77bdd322222114a0a822a0252c",
+      "packed": [
+        0,
+        599,
+        224,
+        119
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_04",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        135,
+        182,
+        359,
+        301
+      ]
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        1145,
+        458,
+        1374,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        110
+      ],
+      "alphaBounds": [
+        157,
+        171,
+        331,
+        300
+      ],
+      "rgbaSha256": "8abde5097b149aea1c368adec94eafb0f47395aba4a3fe464a0da19428c91cb7",
+      "packed": [
+        0,
+        466,
+        178,
+        133
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_05",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        155,
+        169,
+        333,
+        302
+      ]
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        916,
+        0,
+        1145,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        154,
+        147,
+        304,
+        300
+      ],
+      "rgbaSha256": "07bf7af320bd6f22cb8d5ebe503f04ab99c5cb2716ee09daee590a68a6189faf",
+      "packed": [
+        443,
+        0,
+        154,
+        157
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_00",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        152,
+        145,
+        306,
+        302
+      ]
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        1145,
+        0,
+        1374,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        105
+      ],
+      "alphaBounds": [
+        159,
+        130,
+        298,
+        300
+      ],
+      "rgbaSha256": "45aff76a182f7f363b81621688ed06787ff2d14437d37ff5506dd2d57237152c",
+      "packed": [
+        145,
+        0,
+        143,
+        174
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_01",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        157,
+        128,
+        300,
+        302
+      ]
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        0,
+        687,
+        229,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        151,
+        138,
+        302,
+        300
+      ],
+      "rgbaSha256": "2bcc8aa896cb0b44181fe24143eb8237fe8c422a14443e1fd9bf6d73b520cc09",
+      "packed": [
+        288,
+        0,
+        155,
+        166
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_00",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        149,
+        136,
+        304,
+        302
+      ]
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        229,
+        687,
+        458,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        153,
+        126,
+        294,
+        301
+      ],
+      "rgbaSha256": "b664ec5af3a5056e358e7b701a8f46aa29704602a51ba7cd11a05dac249b771f",
+      "packed": [
+        0,
+        0,
+        145,
+        179
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_01",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        151,
+        124,
+        296,
+        303
+      ]
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        458,
+        687,
+        687,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        159,
+        154,
+        317,
+        301
+      ],
+      "rgbaSha256": "dbb56caabe2db7d418802c127138c0b3ea1b33b4a72cbae40f91275bdac8a57a",
+      "packed": [
+        760,
+        0,
+        162,
+        151
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_02",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        157,
+        152,
+        319,
+        303
+      ]
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        687,
+        687,
+        916,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        161,
+        177,
+        318,
+        300
+      ],
+      "rgbaSha256": "f2ff5abcdd831d9f025ba8108fbbbdde9e2bc1479ffb7ead5b309ad4fcf91cc8",
+      "packed": [
+        178,
+        466,
+        161,
+        127
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_03",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        159,
+        175,
+        320,
+        302
+      ]
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        916,
+        687,
+        1145,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        148,
+        192,
+        336,
+        298
+      ],
+      "rgbaSha256": "aad387ab8923f63e77ccb55e8fddc6c951e3832f71516087189da4ced89620cd",
+      "packed": [
+        224,
+        599,
+        192,
+        110
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_04",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        146,
+        190,
+        338,
+        300
+      ]
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        1145,
+        687,
+        1374,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        112
+      ],
+      "alphaBounds": [
+        159,
+        183,
+        336,
+        301
+      ],
+      "rgbaSha256": "73e6aef9fbf3cc5412092843eefeae76c6ed98b4e072a645e0e29751bbf74b88",
+      "packed": [
+        721,
+        466,
+        181,
+        122
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_05",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        157,
+        181,
+        338,
+        303
+      ]
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        0,
+        916,
+        229,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        117
+      ],
+      "alphaBounds": [
+        153,
+        195,
+        330,
+        300
+      ],
+      "rgbaSha256": "7549db3eb5784e579dbaf00ac76b7a89045f7aee4074ece66b488e20c8233085",
+      "packed": [
+        416,
+        599,
+        181,
+        109
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_06",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        151,
+        193,
+        332,
+        302
+      ]
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        229,
+        916,
+        458,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        117
+      ],
+      "alphaBounds": [
+        149,
+        201,
+        328,
+        300
+      ],
+      "rgbaSha256": "096e17da268439b2cd547bfe1ca4efd2a01771fc6a1888109be0442d61395ce3",
+      "packed": [
+        597,
+        599,
+        183,
+        103
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_07",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        147,
+        199,
+        330,
+        302
+      ]
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        458,
+        916,
+        687,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        117
+      ],
+      "alphaBounds": [
+        147,
+        202,
+        331,
+        300
+      ],
+      "rgbaSha256": "1327bbc0402f59b5265459220b3f2d3d7f3599fe9deccc0d07ee027e49f5d69f",
+      "packed": [
+        780,
+        599,
+        188,
+        102
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_08",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        145,
+        200,
+        333,
+        302
+      ]
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\sheep\\generated.png",
+      "sourceSha256": "1ed7dd4ec7b4bf101e6f304c7db704f3045006ccb1a3aa44b6565383acd3d789",
+      "crop": [
+        687,
+        916,
+        916,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        117
+      ],
+      "alphaBounds": [
+        147,
+        210,
+        333,
+        300
+      ],
+      "rgbaSha256": "9e47fab2b52cdcc8cfb5fb282023f1ed28ec310debf57e3a68e9c4f28ca2d010",
+      "packed": [
+        0,
+        718,
+        190,
+        94
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_09",
+        "x": 0,
+        "y": 110.17241379310344,
+        "width": 514.1379310344827,
+        "height": 514.1379310344827
+      },
+      "atlasTrimCrop": [
+        145,
+        208,
+        335,
+        302
+      ]
+    }
+  ],
+  "orientation": {
+    "authoredFacing": "left",
+    "runtimeFacing": "right",
+    "wholeCanvasMirrored": true
+  },
+  "actionAnchorCorrection": {
+    "source": "reports\\monster-frame-migration-20261110\\corrected-forest\\sheep\\config.json",
+    "proof": [
+      {
+        "frame": "idle_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          155,
+          311,
+          300
+        ],
+        "afterBounds": [
+          154,
+          155,
+          311,
+          300
+        ]
+      },
+      {
+        "frame": "idle_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          150,
+          313,
+          300
+        ],
+        "afterBounds": [
+          154,
+          150,
+          313,
+          300
+        ]
+      },
+      {
+        "frame": "idle_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          167,
+          318,
+          300
+        ],
+        "afterBounds": [
+          154,
+          167,
+          318,
+          300
+        ]
+      },
+      {
+        "frame": "idle_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          156,
+          168,
+          319,
+          300
+        ],
+        "afterBounds": [
+          156,
+          168,
+          319,
+          300
+        ]
+      },
+      {
+        "frame": "move_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          152,
+          164,
+          320,
+          300
+        ],
+        "afterBounds": [
+          152,
+          164,
+          320,
+          300
+        ]
+      },
+      {
+        "frame": "move_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          162,
+          319,
+          300
+        ],
+        "afterBounds": [
+          154,
+          162,
+          319,
+          300
+        ]
+      },
+      {
+        "frame": "move_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          162,
+          321,
+          301
+        ],
+        "afterBounds": [
+          154,
+          162,
+          321,
+          301
+        ]
+      },
+      {
+        "frame": "move_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          157,
+          163,
+          327,
+          300
+        ],
+        "afterBounds": [
+          157,
+          163,
+          327,
+          300
+        ]
+      },
+      {
+        "frame": "move_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          161,
+          166,
+          330,
+          299
+        ],
+        "afterBounds": [
+          161,
+          166,
+          330,
+          299
+        ]
+      },
+      {
+        "frame": "move_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          157,
+          164,
+          330,
+          300
+        ],
+        "afterBounds": [
+          157,
+          164,
+          330,
+          300
+        ]
+      },
+      {
+        "frame": "attack_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          153,
+          166,
+          321,
+          300
+        ],
+        "afterBounds": [
+          153,
+          166,
+          321,
+          300
+        ]
+      },
+      {
+        "frame": "attack_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          153,
+          170,
+          320,
+          300
+        ],
+        "afterBounds": [
+          153,
+          170,
+          320,
+          300
+        ]
+      },
+      {
+        "frame": "attack_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          150,
+          178,
+          324,
+          300
+        ],
+        "afterBounds": [
+          150,
+          178,
+          324,
+          300
+        ]
+      },
+      {
+        "frame": "attack_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          135,
+          180,
+          335,
+          299
+        ],
+        "afterBounds": [
+          135,
+          180,
+          335,
+          299
+        ]
+      },
+      {
+        "frame": "attack_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          137,
+          184,
+          357,
+          299
+        ],
+        "afterBounds": [
+          137,
+          184,
+          357,
+          299
+        ]
+      },
+      {
+        "frame": "attack_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          157,
+          171,
+          331,
+          300
+        ],
+        "afterBounds": [
+          157,
+          171,
+          331,
+          300
+        ]
+      },
+      {
+        "frame": "hurt_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          154,
+          147,
+          304,
+          300
+        ],
+        "afterBounds": [
+          154,
+          147,
+          304,
+          300
+        ]
+      },
+      {
+        "frame": "hurt_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          159,
+          130,
+          298,
+          300
+        ],
+        "afterBounds": [
+          159,
+          130,
+          298,
+          300
+        ]
+      },
+      {
+        "frame": "die_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          151,
+          138,
+          302,
+          300
+        ],
+        "afterBounds": [
+          151,
+          138,
+          302,
+          300
+        ]
+      },
+      {
+        "frame": "die_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          153,
+          126,
+          294,
+          301
+        ],
+        "afterBounds": [
+          153,
+          126,
+          294,
+          301
+        ]
+      },
+      {
+        "frame": "die_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          159,
+          154,
+          317,
+          301
+        ],
+        "afterBounds": [
+          159,
+          154,
+          317,
+          301
+        ]
+      },
+      {
+        "frame": "die_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          161,
+          177,
+          318,
+          300
+        ],
+        "afterBounds": [
+          161,
+          177,
+          318,
+          300
+        ]
+      },
+      {
+        "frame": "die_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          148,
+          192,
+          336,
+          298
+        ],
+        "afterBounds": [
+          148,
+          192,
+          336,
+          298
+        ]
+      },
+      {
+        "frame": "die_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          159,
+          183,
+          336,
+          301
+        ],
+        "afterBounds": [
+          159,
+          183,
+          336,
+          301
+        ]
+      },
+      {
+        "frame": "die_06",
+        "deltaY": -1,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          153,
+          196,
+          330,
+          301
+        ],
+        "afterBounds": [
+          153,
+          195,
+          330,
+          300
+        ]
+      },
+      {
+        "frame": "die_07",
+        "deltaY": 1,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          149,
+          200,
+          328,
+          299
+        ],
+        "afterBounds": [
+          149,
+          201,
+          328,
+          300
+        ]
+      },
+      {
+        "frame": "die_08",
+        "deltaY": 2,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          147,
+          200,
+          331,
+          298
+        ],
+        "afterBounds": [
+          147,
+          202,
+          331,
+          300
+        ]
+      },
+      {
+        "frame": "die_09",
+        "deltaY": 6,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          147,
+          204,
+          333,
+          294
+        ],
+        "afterBounds": [
+          147,
+          210,
+          333,
+          300
+        ]
+      }
+    ],
+    "method": "Reviewed action/landed-pose translation only; exact trimmed pixels preserved; no scale/timing/facing change"
+  },
+  "atlasOptimization": {
+    "id": "sheep",
+    "oldAtlasSize": [
+      3360,
+      1680
+    ],
+    "newAtlasSize": [
+      1024,
+      1024
+    ],
+    "oldRgbaMiB": 21.533203125,
+    "newRgbaMiB": 4.0,
+    "exactFullFrameRgbaRoundtrips": 28,
+    "maximumPixelWorldCoordinateError": 2.842170943040401e-14,
+    "padding": 2,
+    "method": "Atlas-only transparent crop; region size and center compensation; no resampling or source frame edits",
+    "applied": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "weapon": "王者之刃",
+  "source_frame": 1420,
+  "source_binding_status": "多源冲突参考",
+  "source_note": "使用图鉴当前展示的1420图；不同公开参考存在图号冲突，非当前服务器确认。",
+  "preprocess": "preprocess.json",
+  "reference_scale": 1,
+  "wood_length_px": 63,
+  "target_length_px": 125,
+  "wood_axis": [
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      63
+    ]
+  ],
+  "target_axis": [
+    [
+      23,
+      0
+    ],
+    [
+      23,
+      125
+    ]
+  ],
+  "body_region_y": [
+    0,
+    90
+  ],
+  "representative_width_rows": [
+    30,
+    60
+  ],
+  "reference_body_width_px": 19,
+  "reference_body_max_width_px": 33,
+  "reference_guard_width_px": 46,
+  "measurement": "预处理后alpha>=128，主体中间三分之一区域横截面跨度中位数；手、护手、握段与柄尾不计入主体宽度。",
+  "uncertainty_source_px": 1,
+  "r": 1.9841269841269842,
+  "wood_final_length_px": 192,
+  "final_length_px": 381,
+  "body_width_multiplier": 1.2,
+  "final_body_width_exact_px": 69.4944,
+  "final_body_width_rounded_px": 69,
+  "final_crown_width_exact_px": 120.7008,
+  "grip_master": "E:/game/outputs/木剑-木剑192-主体2-20261028/木剑.png",
+  "grip_width_px": 11,
+  "grip_contact_length_px": 31.25885558583107,
+  "generation": "Fresh built-in image_gen drawing; no prior generated King's Blade used as input."
+}

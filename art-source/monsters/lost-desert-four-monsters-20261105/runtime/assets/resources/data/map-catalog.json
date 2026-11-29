@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "defaultId": "noviceCamp",
+  "maps": [
+    {
+      "id": "noviceCamp",
+      "name": "新手森林",
+      "resource": "data/maps/novice-camp",
+      "mode": "field",
+      "description": "湖泊与林间道路相连，栖息着鸡、鹿、红蛇和羊。"
+    },
+    {
+      "id": "centipedeCave",
+      "name": "蜈蚣洞",
+      "resource": "data/maps/centipede-cave",
+      "mode": "field",
+      "description": "石笋洞壁与地下积水之间，栖息着黑色恶蛆、巨型蠕虫、蜈蚣、邪恶钳虫和蝎蛇。"
+    },
+    {
+      "id": "lostDesert",
+      "name": "迷失沙漠",
+      "resource": "data/maps/lost-desert",
+      "mode": "field",
+      "description": "沙地、水岸、岩群与古老遗迹之间，栖息着红野猪、黑野猪、白野猪和黑色恶蛆。"
+    },
+    {
+      "id": "scorchingCanyon",
+      "name": "火龙峡谷",
+      "resource": "data/maps/scorching-canyon",
+      "mode": "safe",
+      "description": "熔岩尖岩环绕暗红峡谷，首尾相连；当前无怪物，自由探索。"
+    }
+  ]
+}

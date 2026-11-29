@@ -1,0 +1,45 @@
+{
+  "name": "天龙项链",
+  "atlas_name": "天龙项链(战)",
+  "catalog_id": "necklaces-0959",
+  "atlas_entry": "E:/game/传奇图鉴.html",
+  "source_items": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\000823.png",
+  "source_canvas": [
+    36,
+    30
+  ],
+  "source_alpha_bbox": [
+    0,
+    0,
+    33,
+    30
+  ],
+  "source_body": [
+    33,
+    30
+  ],
+  "scale": 8,
+  "target_body": [
+    264,
+    240
+  ],
+  "final_canvas": [
+    264,
+    240
+  ],
+  "final_alpha_bbox": [
+    0,
+    0,
+    264,
+    240
+  ],
+  "transparent_background": true,
+  "tool": "built-in image_gen",
+  "generation_calls": 1,
+  "prompt_file": "prompt.txt",
+  "raw_generation": "天龙项链-生成原稿.png",
+  "final": "天龙项链.png",
+  "postprocess": "Alpha bounding-box crop; premultiplied-alpha Lanczos resize to requested 264x240. No redrawing or added padding.",
+  "source_sha256": "5701a3aea1a9594a48d0cddd08d7b67aefde62f7809af90e910d644b60afb24f",
+  "final_sha256": "428a5cac60e17250917b18c11aacc19c8b00b69e59c1daaf41d69c703e8af8ca"
+}

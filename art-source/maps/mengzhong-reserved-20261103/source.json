@@ -1,0 +1,17 @@
+{
+  "revision": "mengzhong-reserved-20261103",
+  "tool": "built-in image_gen",
+  "productionCalls": 3,
+  "approvedConceptSha256": "c015a849c44212aecb879bd9e91d6b2406e9dac81668f7a0aa6d53f7e74d128d",
+  "generated": {
+    "structures": "77b9c3d8eab3dbb308a119d9542c9fa8fe1ecd9ba47c15186e94d042da3691ed",
+    "props": "e56578944b3ea4854c8ce93f53a156c9abc8b355cebe3e98ed5818b34ebd83cd",
+    "terrain": "a9266b5f9e2cd42a579e493ed976a43aa52312ef0c22ab6b97373374365e144f"
+  },
+  "layout": "layout.json",
+  "map": "assets/resources/data/map-mengzhong.json",
+  "parts": 17,
+  "placements": 170,
+  "floorChunks": 48,
+  "policy": "Independent RGBA crops; no flattening of buildings into walkable terrain. Stable reserve IDs, no active destinations or economy."
+}

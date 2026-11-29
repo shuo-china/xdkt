@@ -1,0 +1,94 @@
+{
+  "file": "轮4-步骤1.png",
+  "size": [
+    1063,
+    1479
+  ],
+  "alpha8": {
+    "threshold": 8,
+    "total_components": 9,
+    "main": {
+      "area": 273652,
+      "box": [
+        246,
+        15,
+        817,
+        1465
+      ]
+    },
+    "detached_components": 8,
+    "detached_pixels": 19,
+    "largest_detached": [
+      {
+        "area": 10,
+        "box": [
+          505,
+          1268,
+          506,
+          1278
+        ]
+      },
+      {
+        "area": 3,
+        "box": [
+          663,
+          956,
+          664,
+          959
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          399,
+          956,
+          400,
+          957
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          505,
+          1265,
+          506,
+          1266
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          505,
+          1308,
+          506,
+          1309
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          482,
+          1394,
+          483,
+          1395
+        ]
+      }
+    ]
+  },
+  "alpha128": {
+    "threshold": 128,
+    "total_components": 1,
+    "main": {
+      "area": 269768,
+      "box": [
+        247,
+        16,
+        816,
+        1464
+      ]
+    },
+    "detached_components": 0,
+    "detached_pixels": 0,
+    "largest_detached": []
+  }
+}

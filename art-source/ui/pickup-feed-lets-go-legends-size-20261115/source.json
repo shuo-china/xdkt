@@ -1,0 +1,44 @@
+{
+  "version": "pickup-feed-lets-go-legends-size-20261115",
+  "request": "User corrected the reference game to Let's Go Legends and asked to continue.",
+  "supersedesReferenceGame": "Top Heroes",
+  "previousSource": "art-source/ui/pickup-feed-topheroes-size-20261115/source.json",
+  "reference": "reference.json",
+  "referenceBasis": "Native AlarmDropItem iconDropItem RectTransform is61x61; Canvas is1080x1920. Convert to720-wide Project UI. Both newest rows apply.9, so no inverse scale compensation.",
+  "resourceIconHeightBeforeRowScale": 40.666666666666664,
+  "newestHeightCssAt390": 19.825000000000003,
+  "newestHeightDesignAt720": 36.6,
+  "relativeSizeFromPrevious": 0.7625000000000001,
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/experience.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/experience.png",
+      "sha256": "f5709f3c77d5ab5c014398656e4e0d8a5c3e25b960aa76b894827182bad68551"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/gold.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/gold.png",
+      "sha256": "9182877fdfa704bebdf06e3cad5c3f1786a913066cd7d20f43ceb833bf42bdd0"
+    },
+    {
+      "runtime": "assets/resources/art/pickup-feed-transparent/yuanbao.png",
+      "master": "art-source/ui/pickup-feed-transparent-20261102/yuanbao.png",
+      "sha256": "f8611a257ddec8c2121b4fd772918a9dcb21df0e81ff817f8cd451c2de849e05"
+    }
+  ],
+  "runtimeSha256": {
+    "assets/scripts/PickupFeed.ts": "d3ef06c945e2486687a946fc5042155d10b9f383084a6ef8c0ab13cec021581a"
+  },
+  "runtimeFiles": [
+    "assets/scripts/PickupFeed.ts"
+  ],
+  "preserved": "Current custom resource art/alpha crops/aspect ratios/equal visible heights, shared amount column with>=14 gap and width146, fonts, equipment row, lifetime/age shrinking, settlement and save keys.",
+  "imageGenerationCalls": 0,
+  "runtimeAdded": 0,
+  "runtimeDeleted": 0,
+  "limitations": [
+    "Matches native box height and row scaling; current custom artwork retains its aspect rather than forcing original square Image geometry.",
+    "No pixel-identical cross-engine rendering claim.",
+    "No physical phone/native touch test; production browser profile and save were not opened."
+  ]
+}

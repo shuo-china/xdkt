@@ -1,0 +1,3525 @@
+--- before/assets/scripts/EconomyStore.ts
++++ after/assets/scripts/EconomyStore.ts
+@@ -1,5 +1,6 @@
+ import { itemAttributeBonus } from './CharacterAttributes';
+ import { WarriorProgression } from './WarriorProgression';
++import { enhancedAttribute, enhancementTerms, validateEnhancementRules } from './EquipmentEnhancementRules';
+ import type { EquipmentItem, SkillId } from './ProjectUIState';
+ import type { Slot } from './Equipment';
+ 
+@@ -14,7 +15,7 @@
+     invested:Money;credit:Money;
+ }
+ export interface EconomySave extends Money {
+-    version:1;skillRulesVersion?:2;revision:number;nextId:number;rng:number;vip:number;stone:number;
++    version:1;skillRulesVersion?:2;revision:number;nextId:number;rng:number;enhancementRng?:number;vip:number;stone:number;
+     skills:Record<SkillId,number>;instances:EquipmentInstance[];equipped:Partial<Record<Slot,string>>;
+     spawns:Record<string,{generation:number;availableAt:number}>;
+     bossDay:string;bossCount:number;experienceMilli:number;lastClock:number;
+@@ -54,10 +55,12 @@
+             const rows=c.skills.filter(r=>r.skillId===id&&r.toLevel===level);
+             if(rows.length!==1||rows[0].fromLevel!==level-1)throw new Error('技能等级配置无效');
+         }
+-        for(const section of ['skills','membership','bloodstones','recycle','enhancement'])for(const row of c[section]){
++        for(const section of ['skills','membership','bloodstones','recycle'])for(const row of c[section]){
+             if(!integer(row.gold)||!integer(row.yuanbao))throw new Error('经济费用必须为非负整数');
+         }
+         for(const row of c.skills)if(row.fromLevel===0&&(!integer(row.requiredCharacterLevel)||row.requiredCharacterLevel<1))throw new Error('技能学习等级配置无效');
++        validateEnhancementRules(c.enhancement);
++        for(const item of this.catalog)if(!c.enhancement.baseCosts.some(r=>r.tier===item.tier&&r.kind===item.kind))throw new Error('装备强化费用缺失');
+         if(c.recycle.length!==this.catalog.length||this.catalog.some(i=>!c.recycle.some(r=>r.itemId===i.id)))throw new Error('装备价格与目录不一致');
+         for(const row of [...c.normalMonsterRewards,...c.bosses])if(Math.abs(row.equipmentTierWeights.reduce((a:number,b:number)=>a+b,0)-100)>1e-7)throw new Error('掉落权重总和必须为100');
+         for(const tier of c.tierOrder)if(!this.catalog.some(i=>i.tier===tier&&c.recycle.some(r=>r.itemId===i.id&&r.randomDropEligible)))throw new Error('掉落品级缺少装备');
+@@ -68,10 +71,11 @@
+             ||!integer(s.rng)||s.rng>0xffffffff||!integer(s.lastClock)||!Array.isArray(s.instances)||!s.equipped||!s.spawns||!integer(s.bossCount)||typeof s.bossDay!=='string')throw new Error('Invalid save');
+         if(s.skillRulesVersion!==undefined&&s.skillRulesVersion!==2)throw new Error('Invalid skill version');
+         if(SKILLS.some(id=>!integer(s.skills?.[id])||s.skills[id]>(s.skillRulesVersion===2?4:10))||s.skills.gongsha<1)throw new Error('Invalid skills');
++        if(s.enhancementRng!==undefined&&(!integer(s.enhancementRng)||s.enhancementRng<1||s.enhancementRng>0xffffffff))throw new Error('Invalid enhancement random state');
+         const ids=new Set<string>();
+         for(const i of s.instances){
+             if(typeof i.instanceId!=='string'||ids.has(i.instanceId)||!this.catalog.some(c=>c.id===i.catalogId)
+-                ||!integer(i.enhancement)||i.enhancement>10||typeof i.protected!=='boolean'||typeof i.locked!=='boolean'
++                ||!integer(i.enhancement)||typeof i.protected!=='boolean'||typeof i.locked!=='boolean'
+                 ||!integer(i.invested?.gold)||!integer(i.invested?.yuanbao)||!integer(i.credit?.gold)||!integer(i.credit?.yuanbao))throw new Error('Invalid equipment');
+             ids.add(i.instanceId);
+         }
+@@ -130,12 +134,10 @@
+     private instance(id:string,s=this.state){const item=s.instances.find(i=>i.instanceId===id);if(!item)throw new Error('未持有该装备');return item;}
+     projectInstance(instance:EquipmentInstance,level=instance.enhancement):EquipmentItem{
+         const base=this.catalog.find(i=>i.id===instance.catalogId),bonus=itemAttributeBonus(base,'classic');
+-        const row=this.config.enhancement.find(r=>r.tier===base.tier&&r.kind===base.kind&&r.toLevel===level);
+-        const bonusBps=row?.totalAttributeBonusBps||0,attributes=clone(bonus),breakdown:any={};
++        const attributes=clone(bonus),breakdown:any={};
+         for(const key of ['attack','defense','maxHp'] as const){
+             const value=bonus[key];if(value===undefined)continue;
+-            // Final equipment values are integers in both UI and combat (user decision 2026-11-05).
+-            const scale=(v:number)=>Math.floor((v*(10000+bonusBps)+5000)/10000);
++            const scale=(v:number)=>enhancedAttribute(v,level,this.config.enhancement);
+             (attributes as any)[key]=Array.isArray(value)?value.map(scale):scale(value);
+             breakdown[key]={base:clone(value),natural:Array.isArray(value)?[0,0]:0,exceptionalCurrent:Array.isArray(value)?[0,0]:0};
+         }
+@@ -167,16 +169,16 @@
+     enhancementQuote(id:string){
+         const instance=this.instance(id),base=this.catalog.find(i=>i.id===instance.catalogId);
+         if(this.config.recycle.find(r=>r.itemId===base.id)?.attributePending)throw new Error('该装备属性待确认');
+-        const row=this.config.enhancement.find(r=>r.tier===base.tier&&r.kind===base.kind&&r.fromLevel===instance.enhancement);
+-        if(!row)return null;
+-        return {...row,gold:Math.max(0,row.gold-instance.credit.gold),yuanbao:Math.max(0,row.yuanbao-instance.credit.yuanbao),
++        const row=enhancementTerms(this.config.enhancement,base.tier,base.kind,instance.enhancement);
++        return {...row,fullGold:row.gold,fullYuanbao:row.yuanbao,gold:Math.max(0,row.gold-instance.credit.gold),yuanbao:Math.max(0,row.yuanbao-instance.credit.yuanbao),
+             next:this.projectInstance(instance,instance.enhancement+1)};
+     }
+     enhance(id:string,expected=this.instance(id).enhancement){return this.transaction(s=>{
+-        const i=this.instance(id,s);if(i.enhancement!==expected)throw new Error('强化等级已变更');const q=this.enhancementQuote(id);if(!q)throw new Error('装备已满级');
+-        const full=this.config.enhancement.find(r=>r.tier===q.tier&&r.kind===q.kind&&r.toLevel===q.toLevel);
+-        this.spend(s,q);i.credit.gold=Math.max(0,i.credit.gold-full.gold);i.credit.yuanbao=Math.max(0,i.credit.yuanbao-full.yuanbao);
+-        i.invested.gold+=q.gold;i.invested.yuanbao+=q.yuanbao;return ++i.enhancement;
++        const i=this.instance(id,s);if(i.enhancement!==expected)throw new Error('强化等级已变更');const q=this.enhancementQuote(id);
++        this.spend(s,q);i.credit.gold=Math.max(0,i.credit.gold-q.fullGold);i.credit.yuanbao=Math.max(0,i.credit.yuanbao-q.fullYuanbao);
++        const success=this.random(s,'enhancementRng')<q.successChance;
++        i.invested.gold+=q.gold;i.invested.yuanbao+=q.yuanbao;i.enhancement=success?q.toLevel:q.failureLevel;
++        return {success,fromLevel:q.fromLevel,toLevel:i.enhancement,gold:q.gold,yuanbao:q.yuanbao,successChance:q.successChance};
+     });}
+     day(now:number){return new Date(now+8*3600000).toISOString().slice(0,10);}
+     now(){return Math.max(this.clock(),this.state.lastClock);}
+@@ -186,7 +188,9 @@
+         const normal=this.config.normalMonsterRewards.find(r=>r.mapId===mapId);
+         if(!normal)return null;return {boss,normal,respawnMs:boss?boss.respawnMinutes*60000:normal.proposedRespawnMs};
+     }
+-    private random(s:EconomySave){let x=s.rng;x^=x<<13;x^=x>>>17;x^=x<<5;s.rng=x>>>0||1;return s.rng/4294967296;}
++    private random(s:EconomySave,key:'rng'|'enhancementRng'='rng'){
++        let x=s[key]??((s.rng^0x9e3779b9)>>>0);x=x||1;x^=x<<13;x^=x>>>17;x^=x<<5;s[key]=x>>>0||1;return s[key]/4294967296;
++    }
+     claimKill(key:string,generation:number,mapId:string,kind:string,equipmentBonusBps=0):RewardReceipt|null{
+         const plan=this.rewardPlan(mapId,kind),now=this.now(),old=this.spawnState(key);
+         if(!plan||old.generation!==generation||old.availableAt>now)return null;
+--- before/assets/scripts/EquipmentEnhancementModel.ts
++++ after/assets/scripts/EquipmentEnhancementModel.ts
+@@ -3,15 +3,15 @@
+ import { detailEnhancementLevel, equipmentDetailRows } from './EquipmentDetailModel';
+ import type { EconomyStore } from './EconomyStore';
+ 
+-export const ENHANCEMENT_REVISION='equipment-enhancement-panel-20261105';
++export const ENHANCEMENT_REVISION='enhancement-unlimited-20261105';
+ export const ENHANCEMENT_KINDS=['weapon','outfit','bracelet','ring','necklace'] as const;
+-export type EnhancementCategory='all'|typeof ENHANCEMENT_KINDS[number];
++export type EnhancementCategory=typeof ENHANCEMENT_KINDS[number];
+ export const enhancementAllowed=(item:EquipmentItem)=>ENHANCEMENT_KINDS.includes(item.kind as any);
+ 
+ /** Read-only selection and quotes; EconomyStore owns all mutations. */
+ export class EquipmentEnhancementModel {
+     items:EquipmentItem[]=[];
+-    category:EnhancementCategory='all';
++    category:EnhancementCategory='weapon';
+     selectedId:string|null=null;
+     setItems(items:readonly EquipmentItem[]){
+         const seen=new Set<string>();
+@@ -21,10 +21,10 @@
+         }).slice().sort((a,b)=>a.rank-b.rank||ENHANCEMENT_KINDS.indexOf(a.kind as any)-ENHANCEMENT_KINDS.indexOf(b.kind as any)||a.id.localeCompare(b.id));
+         if(!this.items.some(item=>item.id===this.selectedId))this.selectedId=null;
+     }
+-    get visible(){return this.items.filter(item=>this.category==='all'||item.kind===this.category);}
++    get visible(){return this.items.filter(item=>item.kind===this.category);}
+     get selected(){return this.items.find(item=>item.id===this.selectedId)||null;}
+     setCategory(kind:EnhancementCategory){
+-        if(kind!=='all'&&!ENHANCEMENT_KINDS.includes(kind))return false;
++        if(!ENHANCEMENT_KINDS.includes(kind))return false;
+         this.category=kind;this.selectedId=null;return true;
+     }
+     select(id:string){
+@@ -32,12 +32,13 @@
+         this.selectedId=id;return true;
+     }
+     back(){this.selectedId=null;}
+-    reset(){this.category='all';this.selectedId=null;}
++    reset(){this.category='weapon';this.selectedId=null;}
+     preview(profile:AttributeProfile,economy?:EconomyStore){
+         const item=this.selected;if(!item)return null;
+         let q:any=null,error='';if(economy)try{q=economy.enhancementQuote(item.id);}catch(e){error=e.message;}
+         return {itemId:item.id,name:item.name,kind:item.kind,currentLevel:detailEnhancementLevel(item),
+             current:equipmentDetailRows(item,profile).map(row=>({key:row.key,label:row.label,value:row.value,total:row.total})),
+-            nextLevel:q?.toLevel??null,nextAttributes:q?equipmentDetailRows(q.next,profile):null,goldCost:q?.gold??null,yuanbaoCost:q?.yuanbao??null,configured:!!economy,error};
++            nextLevel:q?.toLevel??null,nextAttributes:q?equipmentDetailRows(q.next,profile):null,goldCost:q?.gold??null,yuanbaoCost:q?.yuanbao??null,
++            failureLevel:q?.failureLevel??null,successChance:q?.successChance??null,attributeBonusBpsPerLevel:q?.attributeBonusBpsPerLevel??null,configured:!!economy,error};
+     }
+ }
+--- before/assets/scripts/EquipmentEnhancementPanel.ts
++++ after/assets/scripts/EquipmentEnhancementPanel.ts
+@@ -6,6 +6,7 @@
+ import { hitArea, PopupSkin, resizeShade, shade, tap, uiNode, uiText } from './PopupSkin';
+ import { KIND_NAMES } from './EquipmentViews';
+ import { EquipmentEnhancementAssets } from './EquipmentEnhancementAssets';
++import { successChanceText } from './EquipmentEnhancementRules';
+ import { EnhancementCategory, ENHANCEMENT_KINDS, ENHANCEMENT_REVISION, EquipmentEnhancementModel } from './EquipmentEnhancementModel';
+ 
+ const GW=1039,GH=1514,DW=1093,DH=1439,LEFT=86,TOP=340,CELL=160,COL=174,ROW=167,GRID_W=856,GRID_H=995;
+@@ -20,6 +21,7 @@
+     private cells:Cell[]=[];private thumb:Node;private empty:Label;private identity:Cell;
+     private name:Label;private level:Label;private kind:Label;private before:Label;private after:Label;
+     private currentRows:Label[]=[];private nextRows:Label[]=[];private gold:Label;private yuanbao:Label;private notice:Label;
++    private chance:Label;private risk:Label;private growth:Label;
+     private offsets:Partial<Record<EnhancementCategory,number>>={};private timer:ReturnType<typeof setTimeout>|null=null;
+     constructor(parent:Node,private skin:PopupSkin,private art:EquipmentEnhancementAssets,private store:EquipmentStore,
+         private profile:()=>AttributeProfile,private currencies:()=>{gold:number;yuanbao:number},private onExit:()=>void){
+@@ -28,11 +30,9 @@
+         this.gridPanel=art.image('EnhancementGridPanel',this.root,'grid',0,0,GW,GH);this.gridPanel.addComponent(BlockInputEvents);
+         this.detailPanel=art.image('EnhancementDetailPanel',this.root,'detail',0,0,DW,DH);this.detailPanel.addComponent(BlockInputEvents);
+         art.image('EnhancementCleanHeader',this.detailPanel,'detail-header-blank',212.5-DW/2,DH/2-139,223,96).setScale(-1,1,1);
+-        const kinds:EnhancementCategory[]=['all',...ENHANCEMENT_KINDS];
+-        kinds.forEach((kind,i)=>{
+-            const tab=art.image('EnhancementCategory-'+kind,this.gridPanel,'tab',155+i*149-GW/2,GH/2-215,145,67);
+-            if(kind==='all')this.label('EnhancementAll',tab,'全部',0,0,37,128,INK);
+-            else skin.icon('CategoryIcon-'+kind,tab,kind,0,0,52);
++        ENHANCEMENT_KINDS.forEach((kind,i)=>{
++            const tab=art.image('EnhancementCategory-'+kind,this.gridPanel,'tab',LEFT+CELL/2+i*COL-GW/2,GH/2-215,145,67);
++            skin.icon('CategoryIcon-'+kind,tab,kind,0,0,52);
+             tap(tab,()=>this.setCategory(kind));this.tabs.push(tab);
+         });
+         this.viewport=uiNode('EnhancementGridViewport',this.gridPanel,LEFT+GRID_W/2-GW/2,GH/2-TOP-GRID_H/2,GRID_W,GRID_H);
+@@ -46,11 +46,14 @@
+         this.hit('EnhancementGridClose',this.gridPanel,520,1450,112,112,GW,GH,onExit);
+         this.hit('EnhancementDetailClose',this.detailPanel,547,1352,116,116,DW,DH,onExit);
+         this.hit('EquipmentEnhance',this.detailPanel,547,1152,548,132,DW,DH,()=>this.enhance());
+-        this.identity=this.createCell(this.detailPanel,230,()=>{});this.identity.root.name='EnhancementCurrentItem';
++        this.identity=this.createCell(this.detailPanel,200,()=>{});this.identity.root.name='EnhancementCurrentItem';
+         this.identity.root.setPosition(257-DW/2,DH/2-348);this.identity.level.node.active=false;
+         this.name=this.text('EnhancementItemName','',400,315,59,500,INK);this.name.horizontalAlign=Label.HorizontalAlign.LEFT;
+         this.level=this.text('EnhancementItemLevel','',930,315,59,140,BLUE);
+         this.kind=this.text('EnhancementItemKind','',400,390,42,500,BROWN);this.kind.horizontalAlign=Label.HorizontalAlign.LEFT;
++        this.chance=this.text('EnhancementChance','',547,477,36,920,BLUE);
++        this.risk=this.text('EnhancementRisk','',547,1240,29,900,BROWN);
++        this.growth=this.text('EnhancementGrowth','',547,772,24,940,BROWN);
+         this.before=this.text('EnhancementBeforeLevel','',303,627,70,350,BLUE);
+         this.after=this.text('EnhancementAfterLevel','待配置',790,627,44,350,BLUE);
+         this.text('EnhancementGoldCost','待配置',357,963,39,160,INK).horizontalAlign=Label.HorizontalAlign.LEFT;
+@@ -60,7 +63,9 @@
+         this.notice=this.text('EnhancementNotice','强化功能暂未开放',547,1240,29,760,BROWN);this.notice.node.active=false;
+         this.root.active=false;
+     }
+-    private label(name:string,parent:Node,value:string,x:number,y:number,size:number,width:number,color=INK){return uiText(name,parent,value,x,y,size,width,color);}
++    private label(name:string,parent:Node,value:string,x:number,y:number,size:number,width:number,color=INK){
++        const label=uiText(name,parent,value,x,y,size,width,color);label.enableWrapText=false;return label;
++    }
+     private text(name:string,value:string,x:number,y:number,size:number,width:number,color=INK){
+         // Left-aligned fields use x as their left edge; centered fields use x as their center.
+         const left=['EnhancementItemName','EnhancementItemKind','EnhancementGoldCost','EnhancementYuanbaoCost','EnhancementGoldOwned','EnhancementYuanbaoOwned'].includes(name);
+@@ -89,7 +94,7 @@
+     show(){
+         this.hide();this.model.reset();this.offsets={};this.model.setItems(this.store.ownedItems);
+         this.root.active=true;this.root.setSiblingIndex(this.root.parent.children.length-1);
+-        this.renderState();this.resizeContent();this.scroll.scrollToTop(0);this.setCategory('all');
++        this.renderState();this.resizeContent();this.scroll.scrollToTop(0);this.setCategory(this.model.category);
+     }
+     refresh(){
+         const id=this.model.selectedId;this.model.setItems(this.store.ownedItems);
+@@ -101,7 +106,7 @@
+         this.offsets[this.model.category]=this.scroll.getScrollOffset().y;this.scroll.stopAutoScroll();
+         if(!this.model.setCategory(kind))return;
+         this.resizeContent();this.scroll.scrollToOffset(new Vec2(0,this.offsets[kind]||0),0);
+-        ['all',...ENHANCEMENT_KINDS].forEach((k,i)=>this.tabs[i].getComponent(Sprite).spriteFrame=this.art.frames[k===kind?'tabSelected':'tab']);
++        ENHANCEMENT_KINDS.forEach((k,i)=>this.tabs[i].getComponent(Sprite).spriteFrame=this.art.frames[k===kind?'tabSelected':'tab']);
+         this.renderState();this.renderCells();
+     }
+     private resizeContent(){this.content.getComponent(UITransform).height=Math.max(GRID_H,Math.ceil(this.model.visible.length/5)*ROW-(ROW-CELL));}
+@@ -125,12 +130,15 @@
+     private renderState(){this.gridPanel.active=!this.detailOpen;this.detailPanel.active=this.detailOpen;}
+     private renderDetail(){
+         const p=this.model.preview(this.profile(),this.store.economy),item=this.model.selected;if(!p||!item)return;
+-        this.bindCell(this.identity,item,230);this.name.string=item.name;this.level.string='+'+p.currentLevel;this.kind.string=KIND_NAMES[item.kind];
++        this.bindCell(this.identity,item,200);this.name.string=item.name;this.level.string='+'+p.currentLevel;this.kind.string=KIND_NAMES[item.kind];
+         this.level.node.setPosition(400-DW/2+Math.min(item.name.length*59,500)+65,DH/2-315);
+         this.before.string='+'+p.currentLevel;
+-        if(this.store.economy){this.after.string=p.nextLevel?'+'+p.nextLevel:p.error?'待确认':'已满级';
++        if(this.store.economy){this.after.string=p.nextLevel!==null?'+'+p.nextLevel:'—';
+             this.detailPanel.getChildByName('EnhancementGoldCost').getComponent(Label).string=p.goldCost===null?'—':this.money(p.goldCost);
+-            this.detailPanel.getChildByName('EnhancementYuanbaoCost').getComponent(Label).string=p.yuanbaoCost===null?'—':this.money(p.yuanbaoCost);}
++            this.detailPanel.getChildByName('EnhancementYuanbaoCost').getComponent(Label).string=p.yuanbaoCost===null?'—':this.money(p.yuanbaoCost);
++            this.chance.string=p.successChance===null?p.error:'成功率 '+successChanceText(p.successChance)+(p.successChance===1?' · 本次必成':' · 失败退至 +'+p.failureLevel);
++            this.risk.string=p.successChance===null?'':p.successChance===1?'成功 +1 · 强化等级无上限':'失败仍消耗本次资源 · 最低 +0';
++            this.growth.string=p.attributeBonusBpsPerLevel===null?'':'每级基础属性 +'+p.attributeBonusBpsPerLevel/100+'% · 属性向下取整';}
+         for(const label of [...this.currentRows,...this.nextRows]){label.node.active=false;label.node.destroy();}this.currentRows=[];this.nextRows=[];
+         const count=p.current.length,size=count===1?48:count===2?34:Math.max(21,32-(count-3)*3),step=count===1?0:Math.min(33,92/count);
+         const top=count===1?704:682;
+@@ -143,9 +151,12 @@
+     }
+     private money(value:number){return Number.isFinite(value)?Math.max(0,Math.floor(value)).toLocaleString('en-US'):'待配置';}
+     enhance(){if(!this.detailOpen)return;this.clearNotice();
+-        if(this.store.economy)try{const level=this.store.economy.enhance(this.model.selectedId,detailEnhancementLevel(this.model.selected));this.refresh();this.notice.string='强化成功，当前 +'+level;}catch(error){this.notice.string=error.message;}
+-        this.renderDetail();this.notice.node.active=true;this.timer=setTimeout(()=>this.clearNotice(),2400);}
+-    private clearNotice(){if(this.timer){clearTimeout(this.timer);this.timer=null;}this.notice.node.active=false;}
++        if(this.store.economy)try{const result=this.store.economy.enhance(this.model.selectedId,detailEnhancementLevel(this.model.selected));this.refresh();
++            this.notice.string=(result.success?'强化成功：':'强化失败：')+'+'+result.fromLevel+' → +'+result.toLevel+(result.success?'':'（资源已消耗）');
++            this.notice.color=result.success?GREEN:new Color(176,39,25);
++        }catch(error){this.notice.string=error.message;this.notice.color=new Color(176,39,25);}
++        this.renderDetail();this.risk.node.active=false;this.notice.node.active=true;this.timer=setTimeout(()=>this.clearNotice(),2400);}
++    private clearNotice(){if(this.timer){clearTimeout(this.timer);this.timer=null;}this.notice.node.active=false;this.risk.node.active=true;}
+     back(){
+         if(this.detailOpen){this.model.back();this.clearNotice();this.renderState();this.scroll.scrollToOffset(new Vec2(0,this.offsets[this.model.category]||0),0);this.renderCells();}
+         else this.onExit();
+--- before/assets/scripts/EquipmentEnhancementRules.ts
++++ after/assets/scripts/EquipmentEnhancementRules.ts
+@@ -0,0 +1,42 @@
++/** Unbounded progression formulas. Currency and projected attributes stay exact integers. */
++export interface EnhancementRules {
++    version:2;maxLevel:null;attributeBonusBpsPerLevel:number;
++    successBaseWeight:number;successLevelWeight:number;
++    goldGrowthOffset:number;goldRoundingUnit:number;yuanbaoFreeTargetLevels:number;yuanbaoGoldScale:number;
++    failureLevelLoss:1;minimumLevel:0;failureConsumesCost:true;
++    baseCosts:{tier:string;kind:string;gold:number}[];
++}
++const positive=(n:number)=>Number.isSafeInteger(n)&&n>0;
++const whole=(n:number)=>Number.isSafeInteger(n)&&n>=0;
++function safe(n:bigint){
++    if(n>BigInt(Number.MAX_SAFE_INTEGER))throw new Error('强化数值超出可保存范围');
++    return Number(n);
++}
++const ceilDivide=(n:bigint,d:bigint)=>(n+d-BigInt(1))/d;
++export function validateEnhancementRules(r:EnhancementRules){
++    if(!r||r.version!==2||r.maxLevel!==null||r.failureLevelLoss!==1||r.minimumLevel!==0||r.failureConsumesCost!==true
++        ||![r.attributeBonusBpsPerLevel,r.successBaseWeight,r.successLevelWeight,r.goldGrowthOffset,r.goldRoundingUnit,r.yuanbaoFreeTargetLevels,r.yuanbaoGoldScale].every(positive)
++        ||!Array.isArray(r.baseCosts)||!r.baseCosts.length||r.baseCosts.some(v=>!positive(v.gold)))throw new Error('强化规则配置无效');
++    if(new Set(r.baseCosts.map(v=>v.tier+'|'+v.kind)).size!==r.baseCosts.length)throw new Error('强化基础费用重复');
++}
++export function enhancedAttribute(base:number,level:number,r:EnhancementRules){
++    if(!whole(base)||!whole(level))throw new Error('装备属性或强化等级无效');
++    // Integer division is floor: always derive from the original base, never from a rounded prior level.
++    return safe(BigInt(base)*(BigInt(10000)+BigInt(r.attributeBonusBpsPerLevel)*BigInt(level))/BigInt(10000));
++}
++export function enhancementTerms(r:EnhancementRules,tier:string,kind:string,level:number){
++    if(!whole(level)||!Number.isSafeInteger(level+1))throw new Error('强化等级超出可保存范围');
++    const base=r.baseCosts.find(v=>v.tier===tier&&v.kind===kind);if(!base)throw new Error('强化基础费用未配置');
++    const l=BigInt(level),offset=BigInt(r.goldGrowthOffset),unit=BigInt(r.goldRoundingUnit),gold=BigInt(base.gold);
++    const yuanLevel=BigInt(Math.max(0,level+1-r.yuanbaoFreeTargetLevels));
++    return {fromLevel:level,toLevel:level+1,failureLevel:Math.max(0,level-r.failureLevelLoss),
++        gold:safe(ceilDivide(gold*(offset+l)*(offset+l),offset*offset*unit)*unit),
++        yuanbao:safe(ceilDivide(gold*yuanLevel*yuanLevel,BigInt(r.yuanbaoGoldScale))),
++        successChance:r.successBaseWeight/(r.successBaseWeight+r.successLevelWeight*level),
++        attributeBonusBpsPerLevel:r.attributeBonusBpsPerLevel};
++}
++export function successChanceText(chance:number){
++    const percent=chance*100;
++    if(percent<0.01)return '<0.01%';
++    return Number(percent.toFixed(2))+'%';
++}
+--- before/assets/scripts/EquipmentEnhancementRules.ts.meta
++++ after/assets/scripts/EquipmentEnhancementRules.ts.meta
+@@ -0,0 +1,9 @@
++{
++  "ver": "4.0.24",
++  "importer": "typescript",
++  "imported": true,
++  "uuid": "2b5612e4-aa78-470f-8e1d-ddb18ce14927",
++  "files": [],
++  "subMetas": {},
++  "userData": {}
++}
+--- before/assets/resources/data/economy-config.json
++++ after/assets/resources/data/economy-config.json
+@@ -1137,3008 +1137,172 @@
+       "attributePending": false
+     }
+   ],
+-  "enhancement": [
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 600000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1000000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1500000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 3800,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 30000,
+-      "yuanbao": 8,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 112500,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 450000,
+-      "yuanbao": 113,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 750000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1125000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 2500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 20000,
+-      "yuanbao": 5,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 75000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 300000,
+-      "yuanbao": 75,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 500000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 750000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 2500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 20000,
+-      "yuanbao": 5,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 75000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 300000,
+-      "yuanbao": 75,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 500000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 750000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 2500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 20000,
+-      "yuanbao": 5,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 75000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 300000,
+-      "yuanbao": 75,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 500000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "入门",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 750000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 900000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1500000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 2250000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 5700,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 11300,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 22500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 45000,
+-      "yuanbao": 12,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 90000,
+-      "yuanbao": 23,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 168800,
+-      "yuanbao": 45,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 337500,
+-      "yuanbao": 90,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 675000,
+-      "yuanbao": 169,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1125000,
+-      "yuanbao": 338,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1687500,
+-      "yuanbao": 675,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 3800,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 30000,
+-      "yuanbao": 8,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 112500,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 450000,
+-      "yuanbao": 113,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 750000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1125000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 3800,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 30000,
+-      "yuanbao": 8,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 112500,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 450000,
+-      "yuanbao": 113,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 750000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1125000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 3800,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 30000,
+-      "yuanbao": 8,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 112500,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 450000,
+-      "yuanbao": 113,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 750000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "成长",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1125000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 40000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 160000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 600000,
+-      "yuanbao": 160,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1200000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 2000000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 3000000,
+-      "yuanbao": 1200,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 900000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1500000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 2250000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 600000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1000000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1500000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 600000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1000000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1500000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 5000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 40000,
+-      "yuanbao": 10,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 150000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 600000,
+-      "yuanbao": 150,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1000000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "进阶",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 1500000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1800000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 3000000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 4500000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 11300,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 22500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 45000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 90000,
+-      "yuanbao": 23,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 180000,
+-      "yuanbao": 45,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 337500,
+-      "yuanbao": 90,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 675000,
+-      "yuanbao": 180,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1350000,
+-      "yuanbao": 338,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 2250000,
+-      "yuanbao": 675,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 3375000,
+-      "yuanbao": 1350,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 900000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1500000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 2250000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 900000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1500000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 2250000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 7500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 60000,
+-      "yuanbao": 15,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 225000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 900000,
+-      "yuanbao": 225,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 1500000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "名器",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 2250000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 40000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 80000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 160000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 320000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 600000,
+-      "yuanbao": 160,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 1200000,
+-      "yuanbao": 320,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 2400000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 4000000,
+-      "yuanbao": 1200,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 6000000,
+-      "yuanbao": 2400,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1800000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 3000000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 4500000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 40000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 160000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 600000,
+-      "yuanbao": 160,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1200000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 2000000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 3000000,
+-      "yuanbao": 1200,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 40000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 160000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 600000,
+-      "yuanbao": 160,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1200000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 2000000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 3000000,
+-      "yuanbao": 1200,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 10000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 20000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 40000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 80000,
+-      "yuanbao": 20,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 160000,
+-      "yuanbao": 40,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 300000,
+-      "yuanbao": 80,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 600000,
+-      "yuanbao": 160,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1200000,
+-      "yuanbao": 300,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 2000000,
+-      "yuanbao": 600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "王者",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 3000000,
+-      "yuanbao": 1200,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 120000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 480000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 1800000,
+-      "yuanbao": 480,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 3600000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 6000000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "weapon",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 9000000,
+-      "yuanbao": 3600,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 22500,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 45000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 90000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 180000,
+-      "yuanbao": 45,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 360000,
+-      "yuanbao": 90,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 675000,
+-      "yuanbao": 180,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 1350000,
+-      "yuanbao": 360,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 2700000,
+-      "yuanbao": 675,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 4500000,
+-      "yuanbao": 1350,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "outfit",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 6750000,
+-      "yuanbao": 2700,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1800000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 3000000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "bracelet",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 4500000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1800000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 3000000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "ring",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 4500000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 0,
+-      "toLevel": 1,
+-      "gold": 15000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 1,
+-      "toLevel": 2,
+-      "gold": 30000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 400
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 2,
+-      "toLevel": 3,
+-      "gold": 60000,
+-      "yuanbao": 0,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 3,
+-      "toLevel": 4,
+-      "gold": 120000,
+-      "yuanbao": 30,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 900
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 4,
+-      "toLevel": 5,
+-      "gold": 240000,
+-      "yuanbao": 60,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1200
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 5,
+-      "toLevel": 6,
+-      "gold": 450000,
+-      "yuanbao": 120,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 1600
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 6,
+-      "toLevel": 7,
+-      "gold": 900000,
+-      "yuanbao": 240,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2000
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 7,
+-      "toLevel": 8,
+-      "gold": 1800000,
+-      "yuanbao": 450,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 2500
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 8,
+-      "toLevel": 9,
+-      "gold": 3000000,
+-      "yuanbao": 900,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3100
+-    },
+-    {
+-      "tier": "天龙",
+-      "kind": "necklace",
+-      "fromLevel": 9,
+-      "toLevel": 10,
+-      "gold": 4500000,
+-      "yuanbao": 1800,
+-      "successBps": 10000,
+-      "totalAttributeBonusBps": 3800
+-    }
+-  ],
++  "enhancement": {
++    "version": 2,
++    "maxLevel": null,
++    "attributeBonusBpsPerLevel": 1800,
++    "successBaseWeight": 10,
++    "successLevelWeight": 1,
++    "goldGrowthOffset": 10,
++    "goldRoundingUnit": 100,
++    "yuanbaoFreeTargetLevels": 3,
++    "yuanbaoGoldScale": 5000,
++    "failureLevelLoss": 1,
++    "minimumLevel": 0,
++    "failureConsumesCost": true,
++    "baseCosts": [
++      {
++        "tier": "入门",
++        "kind": "weapon",
++        "gold": 5000
++      },
++      {
++        "tier": "入门",
++        "kind": "outfit",
++        "gold": 3800
++      },
++      {
++        "tier": "入门",
++        "kind": "bracelet",
++        "gold": 2500
++      },
++      {
++        "tier": "入门",
++        "kind": "ring",
++        "gold": 2500
++      },
++      {
++        "tier": "入门",
++        "kind": "necklace",
++        "gold": 2500
++      },
++      {
++        "tier": "成长",
++        "kind": "weapon",
++        "gold": 7500
++      },
++      {
++        "tier": "成长",
++        "kind": "outfit",
++        "gold": 5700
++      },
++      {
++        "tier": "成长",
++        "kind": "bracelet",
++        "gold": 3800
++      },
++      {
++        "tier": "成长",
++        "kind": "ring",
++        "gold": 3800
++      },
++      {
++        "tier": "成长",
++        "kind": "necklace",
++        "gold": 3800
++      },
++      {
++        "tier": "进阶",
++        "kind": "weapon",
++        "gold": 10000
++      },
++      {
++        "tier": "进阶",
++        "kind": "outfit",
++        "gold": 7500
++      },
++      {
++        "tier": "进阶",
++        "kind": "bracelet",
++        "gold": 5000
++      },
++      {
++        "tier": "进阶",
++        "kind": "ring",
++        "gold": 5000
++      },
++      {
++        "tier": "进阶",
++        "kind": "necklace",
++        "gold": 5000
++      },
++      {
++        "tier": "名器",
++        "kind": "weapon",
++        "gold": 15000
++      },
++      {
++        "tier": "名器",
++        "kind": "outfit",
++        "gold": 11300
++      },
++      {
++        "tier": "名器",
++        "kind": "bracelet",
++        "gold": 7500
++      },
++      {
++        "tier": "名器",
++        "kind": "ring",
++        "gold": 7500
++      },
++      {
++        "tier": "名器",
++        "kind": "necklace",
++        "gold": 7500
++      },
++      {
++        "tier": "王者",
++        "kind": "weapon",
++        "gold": 20000
++      },
++      {
++        "tier": "王者",
++        "kind": "outfit",
++        "gold": 15000
++      },
++      {
++        "tier": "王者",
++        "kind": "bracelet",
++        "gold": 10000
++      },
++      {
++        "tier": "王者",
++        "kind": "ring",
++        "gold": 10000
++      },
++      {
++        "tier": "王者",
++        "kind": "necklace",
++        "gold": 10000
++      },
++      {
++        "tier": "天龙",
++        "kind": "weapon",
++        "gold": 30000
++      },
++      {
++        "tier": "天龙",
++        "kind": "outfit",
++        "gold": 22500
++      },
++      {
++        "tier": "天龙",
++        "kind": "bracelet",
++        "gold": 15000
++      },
++      {
++        "tier": "天龙",
++        "kind": "ring",
++        "gold": 15000
++      },
++      {
++        "tier": "天龙",
++        "kind": "necklace",
++        "gold": 15000
++      }
++    ]
++  },
+   "normalMonsterRewards": [
+     {
+       "id": "forest",
+@@ -4355,7 +1519,7 @@
+     },
+     {
+       "id": "B3",
+-      "name": "祖玛教主（现有资源，未配正式出生）",
++      "name": "祖玛教主",
+       "respawnMinutes": 45,
+       "gold": 60000,
+       "yuanbaoMin": 180,
+@@ -4374,9 +1538,9 @@
+         60,
+         90
+       ],
+-      "enabled": false,
++      "enabled": true,
+       "existingResourceId": "zumaLeader",
+-      "currentDeployedMapId": null
++      "currentDeployedMapId": "plagueLand"
+     },
+     {
+       "id": "B4",
+@@ -4499,8 +1663,9 @@
+     "boss": 20
+   },
+   "experienceSource": "original.json monster[0].kill_exp / elite_kill_exp",
+-  "equipmentAttributeRounding": "nearest-integer",
++  "equipmentAttributeRounding": "floor",
+   "skillLearningRevision": "skill-learning-character-level-20261105",
+   "skillLevelCap": 4,
+-  "enhancementTransferEnabled": false
++  "enhancementTransferEnabled": false,
++  "enhancementRevision": "enhancement-unlimited-20261105"
+ }

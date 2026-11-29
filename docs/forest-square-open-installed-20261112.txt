@@ -1,0 +1,44 @@
+Project 方形森林接入 · forest-square-open-installed-20261112
+
+入口：http://127.0.0.1:9400/?map=squareForest
+游戏地图选择中新增“方形森林”。原“新手森林”仍为默认，原有九个入口和阵容保留。
+本图为无怪物的自由探索场景；未新增刷怪、掉落、经济或存档规则。
+
+来源
+用户选择的是 outputs/forest-square-open-concept-20261111 的森林效果图。
+1600 像素选图与留存预览逐像素对应，采用完整 4096 原构图和原素材摆放数据。
+逻辑尺寸 64×64，64 源像素/世界单位；公共人物、武器、怪物和技能尺度不变。
+16 块 1024 地面 + 747 独立物件 + 12 种物件贴图，共 28 运行 PNG。
+树木、灌木、岩石与人物按脚点深度排序；水面和地面细节在角色下层。
+分层图重新合成与原 4096 效果图每个 RGB 像素一致，最大通道差 0。
+
+阻挡
+池塘、地图外围、树干、岩石、树桩和木头有阻挡；树冠及低矮草丛不作整片阻挡。
+导航网格 0.25 世界单位；现有 Battle 的 0.65 半径检查覆盖 16 个主要区域。
+原有代码实际移动 11313 tick，未越过阻挡；有树丛内部独立小空隙，未用作出生或目的地。
+纯逻辑空场景模拟十分钟，0 怪物、0 伤害、0 奖励、不误判胜利。
+
+检查
+typecheck、完整 npm test、Creator 36 和 finish-build 通过。
+28 编译 PNG 原字节、完整地图/目录 JsonAsset、7 项当前 TypeScript 源码映射一致。
+Chrome 1280×900、Chrome 390×844、Edge 320×568 三组实际 WebGL 页面：
+16 区域、树木前后遮挡、键盘/CDP 模拟触摸、池塘/边界、地图选择暂停、
+重开/重载、盟重往返与独立 QA 存储检查通过；未测实体手机。
+
+范围与现有问题
+自身唯一已有运行文件修改为 map-catalog.json；其余为新地图独立资源。
+Creator 本次导入自动更新了七项既有服装 PNG.meta，服装 PNG 原字节保持。
+期间另项工作修改的三张背包手镯 PNG 保留，当前库存素材验证与最终编译字节一致。
+既有全资源校验在 monster-pixels.json 与旧 master 登记不符处失败，
+该文件与本轮接入前快照 SHA256 相同；未由本任务改写或放宽校验。
+详 reports/forest-square-open-installed-20261112/existing-resource-validation-issue.json。
+Demo 17910 个原有运行文件全保持。未刷新或改写用户原先打开的正式页。
+
+可复核
+工具：python tools/forest-square-open.py install / verify / scope。
+原始图、素材、摆放数据不可变留存于 art-source/maps/forest-square-open-installed-20261112/source。
+权威登记：art-source/maps/square-forest-active.json。
+逻辑：node tools/forest-square-open-test.cjs。
+浏览器：node tools/forest-square-open-browser.cjs。
+reports 同名目录含实机截图、导航图、编译、范围和 QA 结果。
+接入过程中 0 生图、0 图像 API、0 运行 TypeScript 改动。

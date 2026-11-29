@@ -1,0 +1,57 @@
+{
+  "version": "gold-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-gold-necklace-8x-20261103",
+    "name": "金项链",
+    "kind": "necklace",
+    "equipId": "gold-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-gold-necklace-8x-20261103",
+    "width": 192,
+    "height": 168,
+    "displayRotation": 0,
+    "rank": 4,
+    "tier": "",
+    "attack": [
+      0,
+      1
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/06_共享与待确认素材/items/frames/000222.png",
+  "sourceSubject": [
+    24,
+    21
+  ],
+  "scale": 8,
+  "outputSize": [
+    192,
+    168
+  ],
+  "rankPolicy": "Append order within the existing necklace category; not a level or rarity.",
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt",
+    "attack": [
+      0,
+      1
+    ],
+    "marker": "金项链 |\n2 |\n0-1 |",
+    "description": "Archived classic accessory table; Gold Necklace level-2 row."
+  },
+  "archivedOnly": {
+    "level": 2,
+    "durability": 8,
+    "weight": 1,
+    "agility": 1,
+    "note": "Archive reference only; runtime applies attack only, with no new stat mechanics."
+  },
+  "tier": null,
+  "tierPolicy": "Unspecified; use existing plain fallback, no quality effect.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-gold-necklace-8x-20261103.png",
+      "master": "art-source/accessories/gold-necklace-installed-20261103/金项链.png",
+      "sha256": "2799a3b72f4275991bc860ded79b0f8669a7facb6a32718c537b3508023c7cef"
+    }
+  ]
+}

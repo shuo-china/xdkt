@@ -1,0 +1,6 @@
+Project红蛇已按用户最终选择恢复对比页左侧旧版。
+直接使用spine/red-snake/RedSnakePixels的原PNG、atlas、skel，三个文件与本轮保存源逐字节一致。
+没有生图；旧版19骨骼及全部动作不改，公共密度不改；原生主体154×163，尺寸信息和阴影适配。
+仅修改目录指向、像素元数据、DemoGame中红蛇正向和0.3秒受击锁定。战斗数值、掉落、重生不改。
+本轮无Demo写入、无新增删除运行资产，新版试做资源保留归档；对比页标明左侧已接入，右侧试做版。
+权威art-source/monsters/red-snake-active.json；源与报告同名目录；工具tools/red-snake-legacy-restore.py install/verify。

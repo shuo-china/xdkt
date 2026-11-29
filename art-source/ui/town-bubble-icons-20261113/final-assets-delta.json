@@ -1,0 +1,29 @@
+{
+  "ownChanged": {
+    "assets/resources/data/mengzhong-npcs.json": {
+      "before": "a6fc7b3f7d042aaef03e8d315b32bec861a6d6237057ab3a0e802a5c264de236",
+      "after": "54b057faef97f441471505d56597680f20ddedc0e3d8608ea0c62c50c752e288"
+    },
+    "assets/scripts/MengzhongNpcDialogue.ts": {
+      "before": "ae8417b9accd0f8a94f5a6837abbc7f08141efa21c70766b6b0ef10b1ce17274",
+      "after": "fcabe47ecde8424df8cf85f90e37452f17d386f6bcefa3810008fb0c3fe9415b"
+    },
+    "assets/scripts/TownInteractionUi.ts": {
+      "before": "5aaa3aad3e38b6fa1cfee14200674c28353f41fcb977dbedf7f91f5efd451e2c",
+      "after": "50cf2367453b8be01abf4a46136850a8a90aba44afef15276e50e673a9b71ec0"
+    }
+  },
+  "ownAdded": [
+    "assets/resources/art/town-bubble-icons-20261113.meta",
+    "assets/resources/art/town-bubble-icons-20261113/accessory.png",
+    "assets/resources/art/town-bubble-icons-20261113/accessory.png.meta",
+    "assets/resources/art/town-bubble-icons-20261113/armor.png",
+    "assets/resources/art/town-bubble-icons-20261113/armor.png.meta",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png.meta"
+  ],
+  "foreignChanged": {},
+  "foreignAdded": [],
+  "removed": [],
+  "unchangedExistingAssets": 5701
+}

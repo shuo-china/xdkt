@@ -1,0 +1,41 @@
+{
+  "revision": "toast-warning-20261125",
+  "generator": "ImageGen",
+  "prompt": "prompt.txt",
+  "original": "warning-original.png",
+  "originalSha256": "abeba82fd6f3f394f8f79eab93a71d7e8b5462b290ddd903d1e28895adebc351",
+  "originalSize": [
+    1254,
+    1254
+  ],
+  "export": {
+    "cropXYWH": [
+      36,
+      90,
+      1173,
+      1046
+    ],
+    "clearAlphaAtOrBelow": 8,
+    "resampling": "premultiplied Lanczos",
+    "scaledSize": [
+      124,
+      111
+    ],
+    "canvas": [
+      128,
+      128
+    ],
+    "position": [
+      2,
+      8
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/top-message-toast-20261124/warning.png",
+      "master": "art-source/ui/toast-warning-20261125/warning.png",
+      "sha256": "4cd141065599f39eb9cb650fa47c7dd8b13b31a433ef95672c5a81e850e1e35f",
+      "spriteFrame": "bf3ea1e0-bdbd-4f83-ba91-91d422835fd3@f9941"
+    }
+  ]
+}

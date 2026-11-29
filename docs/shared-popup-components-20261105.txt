@@ -1,0 +1,20 @@
+公共弹窗组件统一（2026-11-05）
+
+用户要求：会员升级像魔血石升级一样从底部滑出，人物和技能改用装备、背包的公共弹窗组件。
+
+结果：PopupShell继续作为五个底栏页面唯一外框。人物、技能移除原来独立的纸面、四边框、标题底牌；标题改用与背包一致的普通文字。人物庭院、原生角色、四行属性和经验保持，技能卡片内容、展开/收起、未开放升级和短屏滚动保持。技能不再创建独立右上关闭按钮，使用共用底栏关闭、Esc或外部遮罩。
+
+新增BottomPopup.ts，统一五个底栏页面、会员和魔血石的0.2秒sineOut底部滑入。会员与魔血石保留各自批准的内部皮肤。共同底部停靠位置为固定96单位底栏上沿。重复layout不打断滑入，关闭会取消运动，窗口尺寸变化时重新贴合底部；快速关闭再打开不会残留动画。PopupManager继续统一暂停、页面切换、遮罩及逐层返回。
+
+本轮只改6份既有运行TS：PopupSkin、PopupManager、CharacterPanelFaithful、SkillListPanel、BloodstoneUpgradePanel、MembershipUpgradePanel。新增BottomPopup.ts及meta两文件。基线3156文件中3149原字节保持，另1份同期EquipmentEnhancementPanel.ts变化单列保留，不归因于本任务。原PNG/JSON/meta未修改，无运行删除，无Demo写入，无生图和付费API。原有魔血石reference-sizing皮肤、已删除的名称/单位/标题以及当前边距保留。同期技能空白点击收起和去掉“可升级”标签继续保留。
+
+验证：typecheck、完整npm test、共享动画针对重复布局/关闭中断/重开/resize的专用测试通过。Creator正常退出36、finish-build完成；7份运行TS的编译源码与当前文件一致。IAB主9400实际点击五个底栏页面、会员入口、魔血石正式入口，逐帧读取位置确认滑入向上且最终底边正确。人物/技能共用MainPopup原面板帧；旧人物/技能外框节点及技能右上关闭均不存在。
+
+默认651×622、390×844、320×568实际CSS尺寸检查通过。技能空白收起/标题重开/升级提示和短屏末尾滚动通过，拖动不误收起。会员及魔血石点击未开放按钮，不改装备、血量、币值、战斗状态和Project存档。Esc、遮罩逐层返回，根页关闭恢复游戏，刷新重开通过。最终error/warn日志为空，测试视口已恢复，会员页打开保留。
+
+限制：全局资源核验仍被另一路资源assets/resources/art/backpack-navigation-20261105.png缺失阻塞，不宣称全局通过；未跑独立Chrome/Edge全套、实体手机或触摸注入。本轮浏览器验证针对公共弹窗，不宣称同期强化面板变更已通过完整回归。
+
+源登记：art-source/ui/shared-popup-active.json。
+代码快照：art-source/ui/shared-popup-components-20261105/runtime。
+实拍和结果：reports/shared-popup-components-20261105，final-panels.png为三张实拍的游戏画布裁切并排，没有改变画面内容。
+复核：node tools/shared-popup-motion-test.cjs；python tools/shared-popup-components.py compiled；python tools/shared-popup-proof.py。

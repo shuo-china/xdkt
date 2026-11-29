@@ -1,0 +1,111 @@
+{
+  "version": "tianlong-glove-dragon-head-installed-20261112",
+  "itemId": "bracelet-tianlong-bracer-8x-20261030",
+  "name": "天龙护腕",
+  "appearance": "天龙手套·龙首尖爪",
+  "authorization": "User supplied the final dragon-head claw image and explicitly requested replacement in game.",
+  "generationDuringInstallation": 0,
+  "billedApiCalls": 0,
+  "approvedOriginalSha256": "5bd5f364204658bdb7d8e839bb802eea49cc2219536dfe70f79cd67fad1e026b",
+  "approvedOriginalBytesArchived": true,
+  "normalization": "Alpha<=3 dust cleanup; tight crop; premultiplied proportional LANCZOS to the existing visible longest420, centered512 RGBA; no redraw or rotation.",
+  "previousReceipt": {
+    "id": "bracelet-tianlong-bracer-8x-20261030",
+    "name": "天龙护腕",
+    "kind": "bracelet",
+    "source": "art-source/ui/inventory-redesign-20261110/bracelet-tianlong-bracer-8x-20261030-source.png",
+    "sourceSha256": "e390304aa0bd5c0ad9f52522257968112b69c9a53158247a4577ac93487d9ac9",
+    "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+    "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-tianlong-bracer-8x-20261030.png",
+    "sha256": "357183fdd37ce3b0a3d52a82c4010fa8fbe0c7b39a7634adf0256346ca4de6f8",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      60,
+      46,
+      451,
+      466
+    ],
+    "dropIconScale": 0.6285714285714286,
+    "legacyVisibleExtent": 264.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/bracelet-tianlong-bracer-8x-20261030.png",
+    "previousSha256": "d3680cb030058d8e132c25f9601649155b9083f563958e32a2bfc18284d4558e"
+  },
+  "receipts": [
+    {
+      "id": "bracelet-tianlong-bracer-8x-20261030",
+      "name": "天龙护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/approved-original.png",
+      "sourceSha256": "5bd5f364204658bdb7d8e839bb802eea49cc2219536dfe70f79cd67fad1e026b",
+      "master": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/tianlong-glove-512.png",
+      "output": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/tianlong-glove-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-tianlong-bracer-8x-20261030.png",
+      "sha256": "1dc4c7b65b0f68358931f5d96499bdf059cd46fc9fa184854a8314360b258710",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        46,
+        465,
+        466
+      ],
+      "dropIconScale": 0.6285714285714286,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-tianlong-bracer-8x-20261030.png",
+      "previousSha256": "d3680cb030058d8e132c25f9601649155b9083f563958e32a2bfc18284d4558e",
+      "normalization": "approved-tianlong-glove-longest420-20261112",
+      "revisionSource": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-tianlong-bracer-8x-20261030",
+        "name": "天龙护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-tianlong-bracer-8x-20261030-source.png",
+        "sourceSha256": "e390304aa0bd5c0ad9f52522257968112b69c9a53158247a4577ac93487d9ac9",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-tianlong-bracer-8x-20261030.png",
+        "sha256": "357183fdd37ce3b0a3d52a82c4010fa8fbe0c7b39a7634adf0256346ca4de6f8",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          60,
+          46,
+          451,
+          466
+        ],
+        "dropIconScale": 0.6285714285714286,
+        "legacyVisibleExtent": 264.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-tianlong-bracer-8x-20261030.png",
+        "previousSha256": "d3680cb030058d8e132c25f9601649155b9083f563958e32a2bfc18284d4558e"
+      }
+    }
+  ],
+  "previousActive": {
+    "version": "inventory-redesign-20261110",
+    "source": "art-source/ui/inventory-redesign-20261110/registration.json",
+    "tool": "tools/inventory-redesign.py",
+    "size": [
+      512,
+      512
+    ],
+    "count": 63,
+    "weaponOverrideSource": "art-source/ui/weapon-approved-hd-20261110/registration.json",
+    "braceletOverrideSource": "art-source/ui/war-god-bracelet-circular-mouth-20261112/registration.json",
+    "braceletsThreeOverrideSource": "art-source/ui/bracelets-approved-three-20261112/registration.json",
+    "warGodRingOverrideSource": "art-source/ui/war-god-ring-local-point-installed-20261112/registration.json",
+    "thunderBracersOverrideSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+    "goldRingOverrideSource": "art-source/ui/gold-ring-old-bracelet-20261112/registration.json",
+    "largeBraceletOverrideSource": "art-source/ui/large-bracelet-user-upload-20261112/registration.json",
+    "knightBraceletOverrideSource": "art-source/ui/knight-bracelet-subtle-decoration-20261112/registration.json",
+    "thunderGloveOverrideSource": "art-source/ui/thunder-glove-installed-20261112/registration.json"
+  },
+  "preserved": "Catalog bytes, ID, name, bracelet category/slots, attack0-12, rank13, Tianlong tier, transforms, visible longest420, dropIconScale and legacy drop extent, meta UUID, all other assets."
+}

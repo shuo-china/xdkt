@@ -1,0 +1,49 @@
+{
+  "revision": "top-message-toast-20261124",
+  "design": "E:/game/outputs/top-message-toast-concepts-20261124/refined-05/refined.png",
+  "production": "ImageGen，分别绘制透明铁锤与蓝封金扣信封，按主体等比缩放并保留透明边缘。文字在游戏中排版。",
+  "assets": {
+    "hammer": {
+      "source": "art-source/ui/top-message-toast-20261124/hammer.png",
+      "rawSha256": "6f213af2e6a89a7b71e64d6abcdeac91fe6e8226664ab60fc59081b6c57d1966",
+      "runtimeSha256": "c159ce1ce6c59a15d1ab2247954da491d1f28d90cc5f642ed67a12ed99767ef4",
+      "size": [
+        128,
+        128
+      ],
+      "format": "RGBA",
+      "alphaBoundsAbove8": [
+        9,
+        2,
+        118,
+        126
+      ],
+      "spriteFrame": "6f46134c-fdb2-48be-8cd5-9c1a6d4d8dc1@f9941",
+      "packagedTexture": "assets/resources/native/6f/6f46134c-fdb2-48be-8cd5-9c1a6d4d8dc1.dc510.webp",
+      "compiledSha256": "b37edf811280be02133907639b5be0f6f6aba02cb7659398542620f13c4de946",
+      "compiledAlphaMatches": true,
+      "prompt": "hammer-prompt.txt"
+    },
+    "message": {
+      "source": "art-source/ui/top-message-toast-20261124/message.png",
+      "rawSha256": "db5fe53223b2bc1effb5f952200719cbd4cc723d8cfeab5a0a9050b6571c83f5",
+      "runtimeSha256": "527d9f6a55e31d7fef8e080fb896305f4a8f35811bc9de82122ef1bfb26c3ba1",
+      "size": [
+        128,
+        128
+      ],
+      "format": "RGBA",
+      "alphaBoundsAbove8": [
+        2,
+        9,
+        126,
+        118
+      ],
+      "spriteFrame": "2d2c46c9-5487-4e14-9813-c79d3ddf2b1a@f9941",
+      "packagedTexture": "assets/resources/native/2d/2d2c46c9-5487-4e14-9813-c79d3ddf2b1a.da8bc.webp",
+      "compiledSha256": "8b246ce8210142bdd16d4c8362b71b46a647646aabb0da36b23672a45e718d02",
+      "compiledAlphaMatches": true,
+      "prompt": "message-prompt.txt"
+    }
+  }
+}

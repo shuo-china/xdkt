@@ -1,0 +1,15 @@
+Project 项链分级 necklace-tiers-20261103
+用户要求：把project中的项链分个级。
+参照 Project 现有戒指、手镯成长序列，采用已有品级与呈现规则；这是本项目分级，不声称传奇原版稀有度。
+入门（棕）：金项链、传统项链。
+成长（绿）：魔鬼项链、蓝色翡翠项链。
+进阶（蓝）：幽灵项链、绿色项链、圣战项链。
+名器（紫，紫光柱）：雷霆项链、强化雷霆项链、战神项链。
+天龙（金，金光柱）：天龙项链（维持原级）。当前没有王者项链。
+更新 catalog 的10个 tier 字段，以及相应10份 registration 的 item.tier/tier/tierPolicy/tierSource。necklaces-active 增加 gradingSource，原来源列表保持。equipment-drop-test 改为统计新增项链的非特效/紫色品级，保留原52件固定基数。
+攻击、未知攻击状态、rank/显示顺序、PNG/meta、尺寸、几何、2.2秒时序、运行TS及Demo均保持；强化雷霆攻击仍为待确认。
+构建/finish-build、typecheck、完整npm test、854资源校验、11张项链编译PNG一致、编译目录及主9400 HTTP目录一致通过。
+Chrome/Edge各1280×900与390×844四组共44项项链：真实编译目录、格子/详情/穿戴边框、详情品级/攻击、光柱/拾取颜色及刷新恢复通过。
+另复用已有pickup-feed-browser-test，输出隔离到本报告pickup子目录：Chrome/Edge各1280×900、390×844、320×568六组，378装备名称/颜色与落地名称隐藏、12次真实击杀重生、预览/暂停/去重/鼠标/浏览器模拟触屏通过，页面错误0。未测物理手机。
+运行scope仅backpack-catalog.json变，0新增删除，所有其他Project及Demo运行资产保持；before位于art-source/accessories/necklace-tiers-20261103/before。
+权威分级说明：Project/art-source/accessories/necklace-tiers-20261103/source.json；入口http://127.0.0.1:9400/ → 装备 → 项链。

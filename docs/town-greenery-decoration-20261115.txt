@@ -1,0 +1,14 @@
+城镇装饰补充：town-greenery-decoration-20261115
+
+在现有盟重土城上补充22棵树、15组小石和111簇花，共148个独立摆放。四角草地、两座店院外围、店铺两侧及双池岸边形成小组景观，主十字路口与服务入口保持开阔。
+直接复用当前城镇七种树/石/三色花PNG，art_source=existing；没有生图/API/CLI，没有修改PNG或新增运行资源。原94物件、17个用户主体布局、建筑和NPC朝向、传送石地面中心、告示牌、城墙、软路缘与双池地面、人物和镜头比例保持原值。未恢复路灯、家具或闲逛NPC，未操作旧编辑器与用户保存。
+仅1个既有运行地图JSON修改；新增37个树干/石脚碰撞，105个格由可走变阻挡，其余格不变；花可通行。半径0.54的5630个可站点全部连通，40路/5297tick；标准bundle/nav/Chrome便携walker均通过、warnings0。原生1280/390/320三尺寸检查全部242节点、148新贴片比例、12区/尺寸、树前后遮挡、键盘及CDP模拟触控、暂停刷新全存储/回城通过；7NPC+传送8入口各三尺寸物理点击通过。主9400普通390四区及普通390/1280补验通过，最终console/page error/warn0。
+typecheck、完整npm、七NPC时序、Creator36+finish、88城镇PNG/完整城镇JSON与每origin92实际HTTP身份通过。主/冻结完整源码范围见compiled.json和compiled-candidate.json，冻结后的同期公共弹窗/魔血石/拾取提示和祖玛地图变化已列明保留，未用冻结旧包覆盖主构建，不认证其完整流程。
+基线4324个旧PNG字节保持。未测实体手机或原生设备触摸，未使用用户正式浏览器或真实存档，水与植物静态。
+前两轮狭缝失败、池水中的测试探针修正、9625占用、共享构建404/冷启中止和Creator旧诊断均留qa-history-notices，最终通过记录独立列明。
+
+入口：http://127.0.0.1:9400/?map=mengzhong&rev=town-greenery-decoration-20261115
+总览：E:/game/outputs/town-greenery-decoration-20261115/map-overview.png
+对照：E:/game/outputs/town-greenery-decoration-20261115/before-after.jpg
+复核：python -X utf8 tools/town-decoration.py verify / compiled / http_verify；node tools/town-decoration-navigation.cjs；node tools/town-decoration-browser.cjs。
+旧生产地图工具只读CLI转当前核验，旧写入拒覆盖。before不可覆盖；保持当前自然分组与通行空隙，不回退空旷旧版或移动原用户主体。

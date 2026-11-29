@@ -1,0 +1,89 @@
+{
+  "metrics": {
+    "height": 242.141,
+    "width": 464.024,
+    "shadowX": 0,
+    "shadowWidth": 240,
+    "previewBounds": [
+      -256.353,
+      -11.153000000000006,
+      249.647,
+      279.446
+    ]
+  },
+  "reference": "appr121 mon13 D2 stand380",
+  "landmarks": {
+    "reference_body_x": [
+      16,
+      98
+    ],
+    "reference_body_length": 82,
+    "target_texture_body_length": 164,
+    "video_body_x": [
+      320,
+      1000
+    ],
+    "video_scale": 0.2411764705882353,
+    "uniform_all_video_frames": true,
+    "death_uniform_scale": 0.574286546301689
+  },
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "times": {
+    "idle": 1.92,
+    "move": 1.2000000000000002,
+    "attack": 0.8,
+    "die": 1.12
+  },
+  "attackImpactTime": 0.4,
+  "removed_second_windup": true,
+  "sourceFrames": {
+    "idle": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88
+    ],
+    "move": [
+      8,
+      11,
+      14,
+      16,
+      19,
+      22,
+      24,
+      27,
+      30,
+      33,
+      36,
+      38
+    ],
+    "attack": [
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      69,
+      96,
+      102,
+      106
+    ]
+  },
+  "pngBytes": 1417264
+}

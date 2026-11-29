@@ -1,0 +1,144 @@
+{
+  "version": "knight-bracelet-subtle-decoration-20261112",
+  "itemId": "bracelet-knight-bracelet-8x-20261030",
+  "name": "骑士手镯",
+  "authorization": "User requested simple decoration of the current in-game knight bracelet gold band.",
+  "generation": "One built-in image_gen edit; zero separately billed API calls.",
+  "generationCalls": 1,
+  "billedApiCalls": 0,
+  "approvedOriginalSha256": "46f2b84d2a2055d243aa55e945e9fb486866bbd9d7eaaf3979168214b4dbc520",
+  "edit": "Narrow gold border and three sparse shallow gold motifs; retain silver beast-head identity and open-ring design.",
+  "normalization": "Alpha<=3 dust removal, tight crop, premultiplied uniform LANCZOS to longest420, centered512 RGBA; no procedural art repainting.",
+  "previousReceipt": {
+    "id": "bracelet-knight-bracelet-8x-20261030",
+    "name": "骑士手镯",
+    "kind": "bracelet",
+    "source": "art-source/ui/bracelets-approved-three-20261112/bracelet-knight-v4-512.png",
+    "sourceSha256": "229c776fb9a1ba1c1a135f438294908ae48f51bf6741a74258bb0dab837b1a19",
+    "master": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+    "output": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+    "sha256": "309640517fefa978e0902570532a8be6f0b73c49438449b01afdbc72b5f66d18",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      49,
+      46,
+      463,
+      466
+    ],
+    "dropIconScale": 0.5714285714285714,
+    "legacyVisibleExtent": 240.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+    "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab",
+    "normalization": "approved-bracelet-longest420",
+    "previousApprovedReceipt": {
+      "id": "bracelet-knight-bracelet-8x-20261030",
+      "name": "骑士手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-knight-bracelet-8x-20261030-source.png",
+      "sourceSha256": "6eb49782f3c2727e3049aa6e8bc86a1ff81132fba1dcef3c900fa4d38741c010",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+      "sha256": "1072fcf2e34ecad0942072f1144faf08fc10db1682a0ef631ae5dd7bccd61ffd",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        47,
+        466,
+        464
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+      "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab"
+    }
+  },
+  "receipts": [
+    {
+      "id": "bracelet-knight-bracelet-8x-20261030",
+      "name": "骑士手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/knight-bracelet-subtle-decoration-20261112/generated-original.png",
+      "sourceSha256": "46f2b84d2a2055d243aa55e945e9fb486866bbd9d7eaaf3979168214b4dbc520",
+      "master": "art-source/ui/knight-bracelet-subtle-decoration-20261112/knight-bracelet-512.png",
+      "output": "art-source/ui/knight-bracelet-subtle-decoration-20261112/knight-bracelet-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+      "sha256": "5a0054737513c97cc8f4e4bab12d71d3469f0a6b16f7fa9a60bf51c3eb09f028",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        48,
+        46,
+        464,
+        466
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+      "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab",
+      "normalization": "approved-knight-bracelet-longest420",
+      "previousApprovedReceipt": {
+        "id": "bracelet-knight-bracelet-8x-20261030",
+        "name": "骑士手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/bracelets-approved-three-20261112/bracelet-knight-v4-512.png",
+        "sourceSha256": "229c776fb9a1ba1c1a135f438294908ae48f51bf6741a74258bb0dab837b1a19",
+        "master": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+        "output": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+        "sha256": "309640517fefa978e0902570532a8be6f0b73c49438449b01afdbc72b5f66d18",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          49,
+          46,
+          463,
+          466
+        ],
+        "dropIconScale": 0.5714285714285714,
+        "legacyVisibleExtent": 240.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+        "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab",
+        "normalization": "approved-bracelet-longest420",
+        "previousApprovedReceipt": {
+          "id": "bracelet-knight-bracelet-8x-20261030",
+          "name": "骑士手镯",
+          "kind": "bracelet",
+          "source": "art-source/ui/inventory-redesign-20261110/bracelet-knight-bracelet-8x-20261030-source.png",
+          "sourceSha256": "6eb49782f3c2727e3049aa6e8bc86a1ff81132fba1dcef3c900fa4d38741c010",
+          "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+          "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+          "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+          "sha256": "1072fcf2e34ecad0942072f1144faf08fc10db1682a0ef631ae5dd7bccd61ffd",
+          "size": [
+            512,
+            512
+          ],
+          "alphaBounds": [
+            46,
+            47,
+            466,
+            464
+          ],
+          "dropIconScale": 0.5714285714285714,
+          "legacyVisibleExtent": 240.0,
+          "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+          "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab"
+        }
+      },
+      "revisionSource": "art-source/ui/knight-bracelet-subtle-decoration-20261112/registration.json"
+    }
+  ],
+  "preserved": "Item ID/name/category/tier/attack2-2/rank, catalog bytes, display and drop scale, PNG meta/UUID, all other runtime resources."
+}

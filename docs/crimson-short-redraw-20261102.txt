@@ -1,0 +1,20 @@
+赤血魔剑缩短重绘 — crimson-short-redraw-20261102
+
+用户要求“赤血魔剑短一点，重新生图”，随后明确选择接入 Project。
+内置 image_gen 实际调用 1 次，原始生成 PNG 为 1010×1558；完整提示词、原稿、原始输出及 SHA 保存在 Project/art-source/weapons/crimson-short-redraw-20261102/。
+
+成品 91×385，原稿 91×405，总长减少20像素（4.9383%）。新生成剑身用0.296统一倍率导出，X/Y相同，剑身中段alpha>=128宽度中位数32px，原稿同为32px。没有逐轴拉伸、UV压缩或运行时长度补偿。
+原稿y273..404的护手/握柄/柄尾RGBA仅向上整数平移20px，全部像素逐字节相同。实际握点(45.37290502793296,332.76955602537)。公共896×480页、握点(176,288)、-78度装箱与1:1像素尺度沿用；按原人物Spine方式预乘RGB，alpha按正常导出保留。
+
+沿用crimson-magic-sword-405-width15-20261028稳定ID、UUID、名字、排序和图鉴属性；ID中的405是历史标识，不是当前长度。背包图标同步91×385，沿用Project400×400基准、-45度展示与统一倍率，按新轮廓重算居中。只有本武器刀尖表一行更新为[0.559152,0.45625]，攻杀刀光端点随新刀尖；井中月握柄轴线与所有其它刀尖原样保留。
+
+650份接入前assets/scripts与assets/resources文件中，本任务变化6份：两PNG/两meta、backpack-catalog.json、WeaponVfxTips.ts；其余644份保持，0新增运行资源。同期井中月背包角度/偏移变化在同一catalog中完整保留并单独记录concurrent.json；同期新版底栏也完整保留。Demo运行文件与本次基线逐字节一致。战斗/人物网格/骨骼/动作/地图/技能PNG保持。
+
+验证：Creator exit36与finish-build、typecheck、npm test、596资源核验通过；源与编译PNG一致。Chrome/Edge各144姿态、8套服装，实际GPU UV误差0/握点误差0，其他武器刀光对照保持，0页面异常。Chrome/Edge各1280×900、390×844、320×568，52件背包完整轮廓/详情/穿戴回归通过；赤血目标三尺寸真实鼠标或触屏点击、放大、装备、重开/刷新保留通过，0页面异常。
+一次初始浏览器运行撞上另一个聊天重建共享预览，出现瞬时404，已废弃；稳定合并构建上重跑全部检查通过。
+
+权威源：Project/art-source/weapons/crimson-short-redraw-20261102/source.json。
+工具：python -X utf8 Project/tools/crimson-short-redraw.py assemble / install / verify；prepare仅首次保存不可覆盖基线。
+测试：Project/tools/crimson-short-browser-test.cjs、crimson-inventory-test.cjs；原equipment-size-browser-test.cjs回归保持。
+报告/同尺度前后图/实机图：Project/reports/crimson-short-redraw-20261102/。
+预览：http://127.0.0.1:9400/ 。

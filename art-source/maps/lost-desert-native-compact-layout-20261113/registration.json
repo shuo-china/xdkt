@@ -1,0 +1,60 @@
+{
+  "revision": "lost-desert-native-compact-layout-20261113",
+  "status": "native-asset design ready for visual review; not installed",
+  "userRequest": [
+    "可以，变成游戏中的视角",
+    "不要这种小路",
+    "就用这个地图中的地图贴片元素，重新设计出来一个小一点的地图"
+  ],
+  "scope": "Retain previously selected 160x160 design-only scope.",
+  "runtimeMapId": "lostDesert",
+  "runtimeWorld": [
+    256,
+    256
+  ],
+  "proposedWorld": [
+    160,
+    160
+  ],
+  "edgeRatioToRuntime": 0.625,
+  "areaRatioToRuntime": 0.390625,
+  "art_source": "existing",
+  "route": "Original game PNG asset kit, map layout data and native sprite composition",
+  "generationCallsThisRevision": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "artifact": "E:\\game\\outputs\\lost-desert-native-compact-layout-20261113\\desert-native-compact-design.png",
+  "sha256": "f3856f44a9756c19be849c211cdc2f7750d159fc935b488637f5ae611dd46467",
+  "pixels": [
+    2000,
+    2000
+  ],
+  "sourceUserImage": "references/user-native-map.png",
+  "sourceUserImageSHA256": "5a33107fb26a6eab6869996b7e69a5d77324a50f53b913c51ad4ee725ab89bb7",
+  "retainedOriginalForegroundTypes": 48,
+  "usedOriginalAssetTypesIncludingDust": 50,
+  "propCount": 2141,
+  "mainCounts": {
+    "jinzita": 3,
+    "dec_3": 2,
+    "dec_4": 7,
+    "dec_5": 7,
+    "shizhu_1": 3,
+    "shizhu_2": 7,
+    "bone_1": 4
+  },
+  "nativePNGReferencesVerified": 330,
+  "runtimeWrites": [],
+  "runtimeActiveChanged": false,
+  "layout": "scene-layout.json",
+  "sourceTool": "source-tool.py",
+  "previewGround": "terrain-preview.png",
+  "groundCaveat": "Preview ground derived from native samples and relocated shore pixels; native foreground PNGs remain byte-for-byte untouched. No new painted path.",
+  "previousConcept": "art-source/maps/lost-desert-compact-generated-20261113/registration.json",
+  "designReview": "reports/lost-desert-native-compact-layout-20261113/design-review.json",
+  "limits": [
+    "Terrain water/shore source pixels were uniformly resampled and relocated; broad native dust stamps are scaled separately from foreground sprites.",
+    "Layout design only: no production collision, spawn migration, navigation, or game installation.",
+    "The 2000x2000 output is a preview, not a runtime terrain texture or a claim of mobile-device testing."
+  ]
+}

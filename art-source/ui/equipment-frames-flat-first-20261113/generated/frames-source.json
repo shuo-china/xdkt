@@ -1,0 +1,174 @@
+{
+  "source": "E:\\game\\Project\\art-source\\ui\\equipment-frames-flat-first-20261113\\generated\\frames-raw.png",
+  "sha256": "b6ff0bfaa95969d42aafc7d1e3e25f2269466d32528befb7fe4445367286150a",
+  "size": [
+    1024,
+    1536
+  ],
+  "frames": {
+    "brown": {
+      "rect": [
+        111,
+        71,
+        342,
+        328
+      ],
+      "visibleRect": [
+        114,
+        74,
+        336,
+        322
+      ]
+    },
+    "green": {
+      "rect": [
+        571,
+        71,
+        342,
+        328
+      ],
+      "visibleRect": [
+        574,
+        74,
+        336,
+        322
+      ]
+    },
+    "blue": {
+      "rect": [
+        111,
+        435,
+        342,
+        328
+      ],
+      "visibleRect": [
+        114,
+        438,
+        336,
+        322
+      ]
+    },
+    "purple": {
+      "rect": [
+        571,
+        435,
+        342,
+        328
+      ],
+      "visibleRect": [
+        574,
+        438,
+        336,
+        322
+      ]
+    },
+    "gold": {
+      "rect": [
+        111,
+        798,
+        341,
+        328
+      ],
+      "visibleRect": [
+        114,
+        801,
+        335,
+        322
+      ]
+    },
+    "empty": {
+      "rect": [
+        571,
+        798,
+        342,
+        328
+      ],
+      "visibleRect": [
+        574,
+        801,
+        336,
+        322
+      ]
+    },
+    "selection": {
+      "rect": [
+        111,
+        1162,
+        341,
+        327
+      ],
+      "visibleRect": [
+        114,
+        1165,
+        335,
+        321
+      ]
+    }
+  },
+  "stats": {
+    "brown": {
+      "centerRGBA": [
+        148,
+        108,
+        84,
+        254
+      ],
+      "areaAlphaGt32": 104949
+    },
+    "green": {
+      "centerRGBA": [
+        64,
+        164,
+        65,
+        254
+      ],
+      "areaAlphaGt32": 105258
+    },
+    "blue": {
+      "centerRGBA": [
+        56,
+        118,
+        190,
+        254
+      ],
+      "areaAlphaGt32": 105168
+    },
+    "purple": {
+      "centerRGBA": [
+        140,
+        56,
+        225,
+        254
+      ],
+      "areaAlphaGt32": 105448
+    },
+    "gold": {
+      "centerRGBA": [
+        208,
+        145,
+        32,
+        254
+      ],
+      "areaAlphaGt32": 105247
+    },
+    "empty": {
+      "centerRGBA": [
+        141,
+        125,
+        116,
+        254
+      ],
+      "areaAlphaGt32": 105544
+    },
+    "selection": {
+      "centerRGBA": [
+        101,
+        76,
+        22,
+        0
+      ],
+      "areaAlphaGt32": 28268
+    }
+  },
+  "note": "Raw built-in image_gen output unchanged. Full-image alpha>32 connected components; outside dust mainly alpha<=3. Colored interiors are alpha254 and exhibit mild RGB variation rather than exact requested solid color. Selection center alpha0. Shapes are ~336x322, first row likewise; no per-cell clipping."
+}

@@ -1,0 +1,14 @@
+{
+  "revision": "town-editor-reference-axis-20261113",
+  "scope": "Recreate the reference in the existing strict-grid editor; user controls final building/NPC placement",
+  "mapBeforeSha256": "9482771f5e5f90566f7bbc7f7fc2a405f3fe273ecc34dd68cc1c8975978660e1",
+  "referenceSha256": "5e5d96df7b98f50fc1bf36605046626f0a1b86138c353a685b3738d5d90e6a9f",
+  "gridReferenceSha256": "fdf131578f5967b85e3b8dc8b5e61e19b5ad1fd068d49be81f1db36c89b85b9f",
+  "roadMaterial": "Original game dirt road, not generated paving",
+  "noMinorPaths": true,
+  "nativeWallsRetained": true,
+  "buildingAndNpcArtSeparate": true,
+  "buildingAndNpcFacing": "Canonical U+; horizontal mirror is V+; world-ground orthogonality, no arbitrary screen rotation",
+  "legacyEditorRetained": true,
+  "oldSavedLayoutsUnchanged": true
+}

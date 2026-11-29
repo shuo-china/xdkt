@@ -1,0 +1,77 @@
+{
+  "prefab": "E:\\game\\Top-Heroes-Original\\resources\\structures\\HeroSkillEnhanceUp.prefab(bfc4a3f7f4c3b02f282db1d9e6556f00)_f217d2a0bb63\\objects.json",
+  "sha256": "91b916878b0498785a99a842dce50287dfc4185f587c583d7a677e621a42f599",
+  "fonts": [
+    {
+      "path": "HeroSkillEnhanceUp/Window/labTitle",
+      "fontSize": 40.0,
+      "fontSizeBase": 40.0,
+      "autoSizing": 0
+    },
+    {
+      "path": "HeroSkillEnhanceUp/Window/costRoot/costLabel",
+      "fontSize": 30.0,
+      "fontSizeBase": 30.0,
+      "autoSizing": 0
+    },
+    {
+      "path": "HeroSkillEnhanceUp/Window/costRoot/upGradeBtn/UIText",
+      "fontSize": 30.0,
+      "fontSizeBase": 30.0,
+      "autoSizing": 0
+    },
+    {
+      "path": "HeroSkillEnhanceUp/Window/skillBasic/skillLevel",
+      "fontSize": 30.0,
+      "fontSizeBase": 30.0,
+      "autoSizing": 0
+    },
+    {
+      "path": "HeroSkillEnhanceUp/Window/skillDes",
+      "fontSize": 26.0,
+      "fontSizeBase": 26.0,
+      "autoSizing": 1
+    }
+  ],
+  "rects": [
+    {
+      "path": "HeroSkillEnhanceUp/Window/costRoot/upGradeBtn",
+      "size": {
+        "x": 251.041015625,
+        "y": 100.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    {
+      "path": "HeroSkillEnhanceUp/Window",
+      "size": {
+        "x": 732.27490234375,
+        "y": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ],
+  "buttonSpriteId": -1539944867222764652,
+  "referenceToDesignScale": 1.5854701510103026,
+  "attributeTextMapping": "skillDes 26",
+  "currencyNameMapping": "body 26",
+  "currencyValueMapping": "costLabel 30",
+  "noticeMapping": "body 26",
+  "sourceTextureSize": [
+    1091,
+    1442
+  ],
+  "paintedBottomExclusive": 1399,
+  "nativeComparisonBounds": [
+    684,
+    1010
+  ]
+}

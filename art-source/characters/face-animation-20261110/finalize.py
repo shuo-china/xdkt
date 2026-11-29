@@ -1,0 +1,4 @@
+from pathlib import Path
+import json
+A=Path('E:/game/Project/art-source/characters/face-animation-20261110');p=A/'install.py';s=p.read_text(encoding='utf-8-sig');s=s.replace("shutil.copyfile(A/'before/active.json',active);print('Restored prior head-only revision. Rebuild required.')","shutil.copyfile(A/'before/active.json',active);shutil.copyfile(H/'character-remake-preview.html',R/'build/web-desktop/character-remake-preview.html');print('Restored prior head-only revision. Rebuild required.')");p.write_text(s,encoding='utf-8')
+(A/'delivered-images.json').write_text(json.dumps({'installed-face-blink.png':{'library_file_id':'libfile_fde3_f-8fd60710dd308191bbc394ab4f2e52e5_c3eb1d9e49c081918eb6e6fe9b0f4f91','version':0},'installed-face-attack.png':{'library_file_id':'libfile_fde3_f-95408c406bb48191ae93a7a786451124_c3eb1d9e49c081918eb6e6fe9b0f4f91','version':0}},indent=2))

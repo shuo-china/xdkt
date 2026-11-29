@@ -1,0 +1,414 @@
+{
+  "passed": true,
+  "monsters": 28,
+  "actionsPerMonster": 5,
+  "totalActions": 140,
+  "addedHurt": 15,
+  "retainedPoses": 3255,
+  "newPoses": 375,
+  "maxRetainedVertexError": 0,
+  "results": [
+    {
+      "id": "deer",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "chicken",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "redSnake",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "steelFangSpider",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "evilCentipede",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "flowerKissSpider",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "giantWorm",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "sheep",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "scorpionSnake",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 25.465261459350586,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "redBoar",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 27.07360076904297,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "blackBoar",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 27.07360076904297,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "whiteBoar",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 30.6265869140625,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "zumaLeader",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "magicDragonLord",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "womaLeader",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "demonDragonBladesman",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 43.25366973876953,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "zumaGuardian",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 30.039997100830078,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "zumaStatue",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "fireDragonGod",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": false,
+      "maxHurtVertexMotion": 0,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "wolf",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 7.804229736328125,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "hookCat",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 22.842079162597656,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "orc",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 25.55717658996582,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "scarecrow",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 19.247108459472656,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "womaWarrior",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 33.28008270263672,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "niumoKing",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 51.61341857910156,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "bloodZombie",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 47.26579284667969,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "demonDragonBruiser",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 45.35308837890625,
+      "maximumFootEndpointDrift": 0
+    },
+    {
+      "id": "hongmoPigGuard",
+      "actions": [
+        "idle",
+        "move",
+        "attack",
+        "die",
+        "hurt"
+      ],
+      "addedHurt": true,
+      "maxHurtVertexMotion": 46.083770751953125,
+      "maximumFootEndpointDrift": 0
+    }
+  ],
+  "scope": {
+    "changed": [
+      "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "assets/resources/spine/chicken/ChickenPixels.json",
+      "assets/resources/spine/deer/DeerPixels.skel",
+      "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "assets/resources/spine/orc/OrcPixels.skel",
+      "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "assets/resources/spine/sheep/SheepPixels.json",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/MonsterConfig.ts",
+      "assets/scripts/MonsterTestViewer.ts"
+    ],
+    "added": [],
+    "removed": []
+  },
+  "mapsEconomyPNGAtlasAndOtherAssetsUnchanged": true
+}

@@ -1,0 +1,12 @@
+{
+  "revision": "mengzhong-flat-town-20261103",
+  "status": "concept-only",
+  "mode": "built-in image_gen",
+  "calls": 1,
+  "prompt": "重新设计这座盟重土城，参考Top Heroes主城的建筑布局：所有建筑直接落在同一片平地上，使用宽主街和分支小路连接错落分布的独立小建筑。完全去掉四周六个独立庭院区域，取消圆形围墙、分区台地和环形对称布局，改成紧凑自然的普通街区。全图不要任何台阶、楼梯、高台或坡道，建筑门口也与道路齐平。中央只留一个与地面齐平的蓝色传送阵，周围留空地。保留沙漠土城、沙岩城墙、橙红屋顶、商铺摊位，采用Top Heroes圆润卡通手绘风格和高位等距视角。无文字，无UI。",
+  "reference": "../mengzhong-single-portal-20261103/concept.png",
+  "output": "concept.png",
+  "portalCount": 1,
+  "design": "Single ground-level central portal; continuous flat street network, staggered buildings, no elevated peripheral courts or stairs.",
+  "runtimeIntegrated": false
+}

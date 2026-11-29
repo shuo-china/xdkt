@@ -1,0 +1,3 @@
+from pathlib import Path
+A=Path('E:/game/Project/art-source/characters/head-left-20261110');p=A/'character-remake-preview.html';s=p.read_text(encoding='utf-8-sig').replace('独立眨眼、嘴型及领口修正','头部左移微调').replace('眼睛使用独立动画轨道，攻击时切换嘴型。','头部与眼口整体左移，保留独立眨眼与攻击嘴型。');p.write_text(s,encoding='utf-8')
+(A/'README.md').write_text('Head and all facial meshes shifted left by 8 skeleton units. Body, atlas pixels and all original clips unchanged. Only the default human.skel runtime asset changed.\n\nStart: npm run serve from E:\\game\\Project. Preview: http://127.0.0.1:9400/character-remake-preview.html\n\nRollback: python art-source/characters/head-left-20261110/restore.py then npm run build.\n',encoding='utf-8')

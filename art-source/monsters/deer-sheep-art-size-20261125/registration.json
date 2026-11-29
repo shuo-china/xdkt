@@ -1,0 +1,107 @@
+{
+  "art_source": "existing",
+  "previousRelease": "e8c48185ae904d73",
+  "actorDensity": 0.28,
+  "animals": {
+    "deer": {
+      "artScale": 1.35,
+      "previousMasters": {
+        "DeerFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/97884f6f35b9f368d96c041064a6061f06310e20c6100169a054420a8310b2be/DeerFrames-h4-p000.png",
+        "DeerFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/1bcda2494550ea7926793b17f2b41fc49689c50dd2c1674c294ebb63f53678f8/DeerFramesPixels.atlas",
+        "DeerFramesPixels.json": "art-source/monsters/frame-runtime-masters/74f54d80f662082eba62a67a18d2ce3f4585d739b0ff896c0b74965d3c616380/DeerFramesPixels.json"
+      },
+      "previousMetrics": {
+        "height": 224,
+        "width": 218,
+        "shadowX": 0,
+        "shadowWidth": 128,
+        "previewBounds": [
+          -200,
+          -32,
+          200,
+          288
+        ]
+      },
+      "sourceDirectories": [
+        "outputs/deer-four-actions-20261113",
+        "outputs/deer-video-strike-20261119",
+        "outputs/deer-death-generated-20261113"
+      ],
+      "metrics": {
+        "height": 302.4,
+        "width": 294.3,
+        "shadowX": 0,
+        "shadowWidth": 172.8,
+        "previewBounds": [
+          -270,
+          -43.2,
+          270,
+          388.8
+        ]
+      },
+      "files": {
+        "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": "be7647379eb6affb9141febbe6642a24b246f2dbbacfa52f9b3a8672eaa6083c",
+        "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "455a3f6d528a1f7e7a7090686ae74fd856c5bf83f38f9fc6ec08d29a2bd596fd",
+        "assets/resources/spine/deer-frames/DeerFramesPixels.json": "9b5afae01004c0a6d564612245fb446bc5c2fb9f89222e29ec0bfdc904bd6a6f"
+      },
+      "previousCalibration": {
+        "legendFrame": "mon17/000380",
+        "bodyHeightLegend": 48,
+        "bodyHeightTexture": 96,
+        "excludesAntlers": true,
+        "sameScaleAcrossDeathFrames": true,
+        "textureToWorld": 2,
+        "canvas": [
+          200,
+          160
+        ],
+        "anchor": [
+          100,
+          144
+        ]
+      }
+    },
+    "sheep": {
+      "artScale": 1.375,
+      "previousMasters": {
+        "SheepFrames.png": "art-source/monsters/frame-runtime-masters/fa77cfa8240c98f69b1bfa1928d77aa843173e3a5d5294e7b30cb669855fd6e2/SheepFrames.png",
+        "SheepFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/f1a990d70f4d0ad628791b9ce14e4dc5cdc129553c2457b7ee588e51b5a41b49/SheepFramesPixels.atlas",
+        "SheepFramesPixels.json": "art-source/monsters/frame-runtime-masters/efbfae10b0abfd462f7f152258abe60fed2169760ab30615347d570fdb1609ef/SheepFramesPixels.json"
+      },
+      "previousMetrics": {
+        "height": 188.0,
+        "width": 204.92,
+        "shadowX": 0.0,
+        "shadowWidth": 131.6,
+        "previewBounds": [
+          -130.82758620689657,
+          -36.0,
+          189.17241379310343,
+          220.0
+        ]
+      },
+      "sourceDirectories": [
+        "outputs/sheep-video-install-20261113",
+        "outputs/sheep-idle-fix-20261113",
+        "outputs/sheep-death-20261113"
+      ],
+      "metrics": {
+        "height": 258.5,
+        "width": 281.765,
+        "shadowX": 0,
+        "shadowWidth": 180.95,
+        "previewBounds": [
+          -179.8879310345,
+          -49.5,
+          260.1120689655,
+          302.5
+        ]
+      },
+      "files": {
+        "assets/resources/spine/sheep-frames/SheepFrames.png": "0309fb7ea120990ff84fd25df5b93c2ff6ae0b3a65ebf21c087386fc821bd388",
+        "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": "f7d562110800c49a2ede618e2e19ae8e6cca412c5468256f9b0e3aa06a393c8b",
+        "assets/resources/spine/sheep-frames/SheepFramesPixels.json": "c007621be7817d600115b2b0c6e6024d2144b8396acca37435ff9352c27658ce"
+      }
+    }
+  }
+}

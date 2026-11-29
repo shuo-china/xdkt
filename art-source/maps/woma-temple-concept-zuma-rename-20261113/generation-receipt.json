@@ -1,0 +1,44 @@
+{
+  "route": "host_image",
+  "tool": "built-in image_gen",
+  "source": "D:\\Codex\\Home\\generated_images\\01a1d4f5-2707-7a40-a3b1-580fe003e589\\exec-886a8414-f7b5-4b3c-92a5-b3968b0feffd.png",
+  "archive": "E:\\game\\Project\\art-source\\maps\\woma-temple-concept-zuma-rename-20261113\\new-woma-temple-concept.png",
+  "output": "E:\\game\\outputs\\woma-temple-concept-zuma-rename-20261113\\new-woma-temple-concept.png",
+  "sha256": "3efc111448ef26acb9eb268d7b08792307606b6450e62a33524f812b86956df1",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "nativeGeneratedBytesPreserved": true,
+  "model": null,
+  "estimateUsd": null,
+  "modelAndCostNote": "Tool did not report exact model or cost; not inferred.",
+  "prompt": "prompt-compact-retry.txt",
+  "promptSHA256": "dfc6238ebaebf706dd6f3644b578e28cd1bfe1b121bb2832f558ce387d84b923",
+  "reference": "references/compact-reference-sheet.jpg",
+  "referenceSHA256": "d4c72fc781644a753cc1bc722d52934cf1aea66691885eb180c9d01bb38051a2",
+  "attempts": 3,
+  "successfulImages": 1,
+  "failedAttempts": 2,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "plannedWorld": [
+    224,
+    224
+  ],
+  "comparisonWorld": [
+    256,
+    256
+  ],
+  "status": "needs-visual-review; concept only, not a playable map",
+  "visualReview": {
+    "cohesiveMutedForestStyle": true,
+    "threeSeparatedSmallRuins": true,
+    "twoSidePonds": true,
+    "largeOpenCenter": true,
+    "fullMapOverview": true,
+    "noCharactersLabelsOrUI": true,
+    "runtimeGeometryOrReachabilityClaim": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "installed": true,
+  "id": "scorpion",
+  "counts": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "metrics": {
+    "height": 326,
+    "width": 444,
+    "shadowWidth": 256,
+    "shadowX": 0,
+    "previewBounds": [
+      -240.5373,
+      -15.157700000000006,
+      249.4627,
+      362.23929999999996
+    ]
+  },
+  "reference": {
+    "library": "mon9",
+    "frame": "001100",
+    "direction": 2,
+    "bodyAxisX": [
+      15,
+      79
+    ],
+    "bodyLengthPixels": 64,
+    "targetTextureBodyLength": 128,
+    "pixelToWorld": 2,
+    "excludes": "curved tail, pincers, legs, shadow"
+  },
+  "changedRuntime": [
+    "assets\\resources\\spine\\scorpion-frames\\ScorpionFrames-h4-p000.png",
+    "assets\\resources\\spine\\scorpion-frames\\ScorpionFramesPixels.atlas",
+    "assets\\resources\\spine\\scorpion-frames\\ScorpionFramesPixels.json",
+    "assets/resources/data/monster-pixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json"
+  ],
+  "metasPreserved": true,
+  "scorpionSnakePreserved": true,
+  "files": {
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png": "cb1ccf67fcb39b089216a5458295ca0319c8346d36aea588fbd5d4b55b4c708d",
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png.meta": "0b03a817cc5aa520eab2e157c5dedde68959ce07bfa3d2484095da5e98f4bc20",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas": "862c2a3b01cd14e30ed6492b61acc183cc786b83a504864d064ae6988f56af99",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas.meta": "f5acd372d2317b7ec8ae4cd44580ac9f3a36cb95f5f07a88a7793a3ee52097f1",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json": "d7eabc188ca00c33a43f59e18d14eedd325b45d2d15d4aed284148f8927d5535",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json.meta": "2b68dc1e4e8100904aae9d83fd9d6e5409e187324fde9b82eb9b8abb681246af"
+  },
+  "attackContactSeconds": 0.4
+}

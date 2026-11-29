@@ -1,0 +1,247 @@
+{
+  "revision": "hero-basic-wear-20261119",
+  "art_source": "host_image",
+  "generation": "built-in image_gen",
+  "model": "host-managed",
+  "output": "proportion-generated.png",
+  "originalSha256": "30e57c5e4d1a15274e4ea8e83fb35ada167138e001209ee51761a531b6ff8afa",
+  "generationSize": [
+    1536,
+    1024
+  ],
+  "prompt": "proportion-prompt.txt",
+  "fit": "fit.json",
+  "estimateUsd": 0,
+  "backAccessory": null,
+  "supersedes": "art-source/characters/hero-undergarment-20261119/source.json",
+  "references": [
+    {
+      "path": "outputs/hero-basic-wear-20261119/registered-source-parts.png",
+      "sha256": "2ea64fbad8d178848fdd7431e88eef875c6e15290a3756c43a4e398df3a4ef3b"
+    },
+    {
+      "path": "outputs/hero-basic-wear-20261119/humanoid-reference.jpg",
+      "sha256": "81303afbe4aa3defc5815823954ce84011e47df455f60bc2a71b0ab09704f16a"
+    },
+    {
+      "path": "outputs/hero-basic-wear-20261119/initial-comparison.jpg",
+      "sha256": "80e3ad312799600751128d784f92b1417ac7558d0839d570c73b4c6967eb675a"
+    },
+    {
+      "path": "Project/art-source/characters/hero-basic-wear-20261119/generated.png",
+      "sha256": "8e850f2ebe4478acb2aaf0a4e9e8f39395fae90c768aac9d7679d22774495d8c"
+    },
+    {
+      "path": "prompts/references/original-outfit-parts.png",
+      "sha256": "9b0261d75719046e5ee643719daaaf3dba1533c6e11f5da5e1612a9a103a6f68"
+    }
+  ],
+  "topHeroesComparison": {
+    "human.png": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\textures\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human_9211415510496717697.png",
+      "sha256": "d6016a3f7beb1958b721ac0411f24244b46b09e2a6d32492342fc4d150720440"
+    },
+    "human.atlas": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\texts\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human.atlas_-1725596183534990932.txt",
+      "sha256": "46259f832340a7b98c591baa85815981cb830dd2dd260f4b6536b46df099c8e5"
+    },
+    "human.skel": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\texts\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human.skel_-6575153463135691628.bytes",
+      "sha256": "7499bc9d81498e1022c718e97a5aeba8fb122076707c478ef37b3f53d46068b7"
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/outfits/hero-basic-wear-20261119/human.png",
+      "master": "art-source/characters/hero-basic-wear-20261119/packed/human.png",
+      "sha256": "52834893bc697ef26a9f31d9d664d6f1d294704180ccc2cec2af1737b8fb8c54"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-basic-wear-20261119/human.atlas",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.atlas",
+      "sha256": "d5ee190533bd16f06c0535c25c65e84e20403c6f253e5a615401a85495eb7b74"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-basic-wear-20261119/human.skel",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.skel",
+      "sha256": "2daf5874c872b68715bcd225357f51724bd8ffdfdf940f94295dbb99e58206ba"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-basic-wear-20261119/weapon.png",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/weapon.png",
+      "sha256": "aec1e225387a114f12a481c7f1f689dd5c2556cdbe8cd3f09ee7d5d9f9dea657"
+    }
+  ],
+  "firstFit": {
+    "output": "generated.png",
+    "originalSha256": "8e850f2ebe4478acb2aaf0a4e9e8f39395fae90c768aac9d7679d22774495d8c",
+    "prompt": "prompt.txt",
+    "references": [
+      {
+        "path": "Project/art-source/characters/hero-undergarment-20261119/generated.png",
+        "sha256": "0382dd8d9eebcbfdf78b07d6149788175560633b9b9f4039cc0855ea12c1ed57"
+      },
+      {
+        "path": "Demo/art-source/outfits/cloth-male-r2-20261028/parts-light.png",
+        "sha256": "80358e59ada4cbc0a63c7d60bede9186c6bdac987eb247670222d4683998ffba"
+      },
+      {
+        "path": "prompts/references/original-outfit-parts.png",
+        "sha256": "9b0261d75719046e5ee643719daaaf3dba1533c6e11f5da5e1612a9a103a6f68"
+      },
+      {
+        "path": "Demo/art-source/outfits/cloth-male-r2-20261028/references/original-wearing-reference.png",
+        "sha256": "1f543bb1d537b7e4ab4fd3387bee10d5cfc39870beb675abff9504f34dfac513"
+      },
+      {
+        "path": "outputs/hero-undergarment-20261119/candidate/idle-right.png",
+        "sha256": "e98b252b18a61b4d6504adf0b80cecf31f84aa326cab3a73e2f6fc91bb0693c6"
+      }
+    ],
+    "atlas": "first-fit/human.png",
+    "atlasSha256": "2f1df4e596c5fb5e92962068296a1644b98347289e523d71447d1a9ac53267ab",
+    "release": "439cddb3003f4d11"
+  },
+  "rosterStudy": "outputs/hero-basic-wear-20261119/roster.json",
+  "artworkChecks": {
+    "partCount": 10,
+    "parts": [
+      {
+        "region": "archer18",
+        "native": [
+          125,
+          91
+        ],
+        "alphaBounds": [
+          2,
+          0,
+          123,
+          91
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer17",
+        "native": [
+          70,
+          68
+        ],
+        "alphaBounds": [
+          0,
+          1,
+          70,
+          68
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer22",
+        "native": [
+          45,
+          63
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          45,
+          63
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer19",
+        "native": [
+          92,
+          100
+        ],
+        "alphaBounds": [
+          2,
+          0,
+          89,
+          100
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer20",
+        "native": [
+          84,
+          96
+        ],
+        "alphaBounds": [
+          1,
+          0,
+          83,
+          96
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "zuojiao",
+        "native": [
+          78,
+          49
+        ],
+        "alphaBounds": [
+          0,
+          0,
+          78,
+          49
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer21",
+        "native": [
+          65,
+          68
+        ],
+        "alphaBounds": [
+          3,
+          2,
+          64,
+          67
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer16",
+        "native": [
+          68,
+          69
+        ],
+        "alphaBounds": [
+          7,
+          1,
+          63,
+          65
+        ],
+        "alphaComponents": 1
+      },
+      {
+        "region": "archer15",
+        "native": [
+          129,
+          51
+        ],
+        "alphaBounds": null,
+        "alphaComponents": 0
+      },
+      {
+        "region": "archer23",
+        "native": [
+          188,
+          102
+        ],
+        "alphaBounds": null,
+        "alphaComponents": 0
+      }
+    ],
+    "pixelsChangedOutsideRegions": 0,
+    "textureFormat": "premultiplied RGBA"
+  },
+  "status": "superseded",
+  "supersededBy": "cloth-fallback-unequip-only-20261119",
+  "archivedRuntime": "art-source/characters/hero-basic-wear-20261119/superseded-runtime",
+  "publishedRevision": "06ea27ed58c24a0f"
+}

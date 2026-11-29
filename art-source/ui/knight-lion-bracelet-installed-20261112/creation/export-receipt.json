@@ -1,0 +1,28 @@
+{
+  "source": "E:\\game\\outputs\\knight-lion-bracelet-thicker-20261112\\generated-original.png",
+  "output": "E:\\game\\outputs\\knight-lion-bracelet-thicker-20261112\\knight-lion-bracelet-thicker-512.png",
+  "sourceCrop": [
+    6,
+    169,
+    1241,
+    1,
+    1094,
+    1
+  ],
+  "alphaCleanup": "alpha <= 3 only; crop bounds measured at alpha > 8 to exclude near-transparent halo; no artistic retouch",
+  "outputSize": [
+    512,
+    512
+  ],
+  "proportionalDrawSize": [
+    512,
+    384
+  ],
+  "offset": [
+    0,
+    64
+  ],
+  "sampling": "System.Drawing premultiplied HighQualityBicubic, TileFlipXY",
+  "imageGenerationMode": "built-in image_gen; 1 call total",
+  "installedToGame": false
+}

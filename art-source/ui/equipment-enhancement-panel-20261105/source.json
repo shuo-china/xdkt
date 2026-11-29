@@ -1,0 +1,69 @@
+{
+  "revision": "equipment-enhancement-panel-20261105",
+  "approvedDesigns": [
+    "approved-grid.png",
+    "approved-detail.png"
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-enhancement-panel/grid.png",
+      "master": "art-source/ui/equipment-enhancement-panel-20261105/grid-skin-original.png",
+      "sha256": "24b945ee9caa288441105f1208d4b98d80f1e408684c7bfa9526de0dbc29149b"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-enhancement-panel/detail.png",
+      "master": "art-source/ui/equipment-enhancement-panel-20261105/detail-skin-original.png",
+      "sha256": "336f2ef781e0b714c24fe7c55330d020757706f79b5857db9f9103e2ccd67c01"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-enhancement-panel/controls.png",
+      "master": "art-source/ui/equipment-enhancement-panel-20261105/controls-original.png",
+      "sha256": "7b4b1f5c88b485993d3c4e8904ae9965d1d360a93959e1d0eb410b0c6ce20a08"
+    }
+  ],
+  "entry": "装备 → 强化装备 → 装备网格 → 强化详情",
+  "filters": [
+    "全部",
+    "武器",
+    "衣服",
+    "手镯",
+    "戒指",
+    "项链"
+  ],
+  "excluded": [
+    "bloodstone"
+  ],
+  "rules": {
+    "configured": false,
+    "userDecision": "先接界面，规则后续再配",
+    "writesStorage": false,
+    "writesEquipment": false,
+    "writesCurrency": false,
+    "currentAttributes": "equipmentDetailRows / live attribute profile",
+    "ownedCurrency": "TopHud.values",
+    "nextAttributes": null,
+    "costs": null
+  },
+  "visual": "approved layout and painted transparent skins; real Project item art and tiers replace illustrative inventory; unavailable future values intentionally pending",
+  "runtimeFiles": [
+    "assets/scripts/PopupManager.ts",
+    "assets/scripts/EquipmentEnhancementModel.ts",
+    "assets/scripts/EquipmentEnhancementModel.ts.meta",
+    "assets/scripts/EquipmentEnhancementAssets.ts",
+    "assets/scripts/EquipmentEnhancementAssets.ts.meta",
+    "assets/scripts/EquipmentEnhancementPanel.ts",
+    "assets/scripts/EquipmentEnhancementPanel.ts.meta",
+    "assets/resources/art/equipment-enhancement-panel.meta",
+    "assets/resources/art/equipment-enhancement-panel/grid.png",
+    "assets/resources/art/equipment-enhancement-panel/grid.png.meta",
+    "assets/resources/art/equipment-enhancement-panel/detail.png",
+    "assets/resources/art/equipment-enhancement-panel/detail.png.meta",
+    "assets/resources/art/equipment-enhancement-panel/controls.png",
+    "assets/resources/art/equipment-enhancement-panel/controls.png.meta",
+    "assets/resources/data/equipment-enhancement-art.json",
+    "assets/resources/data/equipment-enhancement-art.json.meta"
+  ],
+  "generator": "built-in image_gen",
+  "calls": 3,
+  "paidApiCalls": 0
+}

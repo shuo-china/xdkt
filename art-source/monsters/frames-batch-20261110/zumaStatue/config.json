@@ -1,0 +1,300 @@
+{
+  "id": "zumaStatue",
+  "name": "ZumaStatueFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 256,
+  "groundY": 225,
+  "columns": 8,
+  "alphaFloor": 8,
+  "contactFrameIndex": 3,
+  "referenceEvidence": {
+    "appearance": "appr-61",
+    "visualVerified": "Original GIF reviewed: green bronze horned armored demon, long forked silver polearm, overhead chop and prone death",
+    "timing": "Reference template only"
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            229,
+            229,
+            458
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            229,
+            458,
+            458
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            229,
+            687,
+            458
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            229,
+            916,
+            458
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            229,
+            1145,
+            458
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            458
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            458,
+            229,
+            687
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            458,
+            458,
+            687
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            458,
+            687,
+            687
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            458,
+            916,
+            687
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            458,
+            1145,
+            687
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            458,
+            1374,
+            687
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            687,
+            916,
+            916
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            687,
+            1145,
+            916
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            687,
+            1374,
+            916
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            916,
+            1145,
+            1145
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            916,
+            1374,
+            1145
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

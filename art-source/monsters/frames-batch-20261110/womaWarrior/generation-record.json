@@ -1,0 +1,24 @@
+{
+  "id": "womaWarrior",
+  "generator": "built-in image_gen",
+  "authoredFacing": "left",
+  "originalReference": "appr-30",
+  "originalActionInspection": "All five GIFs rendered as ordered contact rows and viewed; indexed timings are reference templates, not verified official timings.",
+  "sourceContactSheet": "reports/monster-frame-migration-20261110/womaWarrior-appr-30-reference.jpg",
+  "style": "Chunky painted Top Heroes interpretation; accepted orc style input used directly for chicken, textual style thereafter.",
+  "directImageInputs": "original enlarged idle detail + current Project segmented atlas; original action contact reviewed separately and motion described in prompt",
+  "notUsed": "No old Project skeletal motion captures, no deer frame reuse, no code-painted anatomy.",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "attackContactIndex": 4,
+  "attackSecondsPerFrame": 0.1,
+  "limitations": "Generated raster interpretation, not literal original frame repaint. Small silhouette/placement drift possible. Runtime mirrored-facing and native playback QA belongs to integrator.",
+  "technicalProcessing": "AlphaFloor8, source cell cropping with reviewed custom boundaries, constant source scale, per-row baseline offsets. No per-frame resizing or deformation.",
+  "sha256": "993c0d25904f3761771b4c35f625e78bac6e517a2a8fb6f181aefe4025770bb4",
+  "staged": "reports/monster-frame-migration-20261110/staged/womaWarrior"
+}

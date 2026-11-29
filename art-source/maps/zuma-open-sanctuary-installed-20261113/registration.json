@@ -1,0 +1,417 @@
+{
+  "revision": "zuma-open-sanctuary-installed-20261113",
+  "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+  "runtimeMapId": "womaTemple",
+  "displayName": "祖玛寺庙",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sceneSourceSize": [
+    4096,
+    4096
+  ],
+  "pixelsPerWorld": 16.0,
+  "floorChunks": 64,
+  "propPlacements": 1534,
+  "solidBases": 711,
+  "art_source": [
+    "existing",
+    "api"
+  ],
+  "approvedImageSha256": "6bd72c813c3d4653085c83269e13df868545dfe0890a33a695fb62c5c6724a83",
+  "runtimeTextures": {
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-up.png": "38279314dfaba2680fa18d971ff356a742df3301ad3d6416bcc9d39abddfccbd",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-down.png": "45921eaf221257176d4aee218127296a49e29b285c1c339b3944de432855b14b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-short.png": "84de9379b02b1ae027b501949b2a5bbf1c7755bc65d7162316f340e6325c4e22",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-tall.png": "e28657c7318c304f0780e8d80884addd8d27e033843b60407a958ac4df245c39",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-1.png": "d1d20eb0ac6cd1daa8a2444bba15ca8f42b44ed8609a287045cda41f1c76566a",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-2.png": "aa7a831d16854c406601d49ce04a8017e7599952094a1e9ec5ab32342a7c92ef",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-3.png": "7821b58715712407adaaae26c3b0b8ed9b8a64a04254387bf493c51fded86c7e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-4.png": "88392e5c0413c08e01b2920ef8e26fc164a230229c12f595bbfecea5c78cb2e3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-1.png": "8ee5cdcb45d701e566283451933584bc56b580f94992cfe753ea679253f2e603",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-2.png": "2fff131dfabf328092194824bb48900b4e9e740533328ed8600356dcafa528e6",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-1.png": "86b98b6e8041e7b898469f47b2ce7ae311a7e4451f0ae19695770e6fafd15bd5",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-2.png": "3404c19bb182e5d613598d56db86ffc3f3cb3291ab5a3084e32e8adf126752dc",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-3.png": "14dd9fdf56c8841ad0ad4bba8b33a4a3204ef200fdfbc113f643b12f244482e3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-4.png": "0876d2c904336846cba028ffaa7ef3faa1d61d8ea2a3f91281c8b52ff861446e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/shrub-purple-1.png": "968695295a6a23b2823d4c32f8d98d6cdbecc6a25d41c78578c5ab821cbdf19e",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/leaf-clump.png": "29eb98e1fb4557322bc590ab404b69284052f2f07b9bf9785aa0a5a705ccd41a",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fern.png": "125f056ef2bbb572967ae4dd5399627f1f7ed60e3900037d01404d2ab62108c3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/reeds-teal.png": "b773eacfe9052c100c507bac605db27aeb5d83b71bf6ebaffc2b79ead7e06de3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fungi-1.png": "9321250eabdd9b344838fa02d6bb536494745cf839f2fca2d8752f0d0471ae50",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/moss.png": "8a08e7f979ac876d9c0c6c8f0c02fd25b7e5bffdec323e6dde51395a063dc498",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flowers.png": "5804771fc65eb1b5bc206d229c4cfb8f6c3be0e492ced888eb8c05ae01218676",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/great-statue.png": "273805ad42a8ab45b4214eae4128fb05ef3b69001ff3a861d96da7bd2c72f0a9",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/guardian-statue.png": "df04ff1fdaad4ebbd924bce0c6f94fad016e47da8f6e4a2fdcd62b1eca7c0950",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flame-altar.png": "b4f621dc5cb49122d46eacaf65bc19077dd61ae30302f75e5ffdd1313272553b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/violet-pillar.png": "14f5b5873a0986ff74be9fd694baccb31862cd5d90ae4e51c31dd9ca9ff7b287",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/small-shrine.png": "e5d486bef7858dba255a4fb145bc9b614c0169a00cfed6493f0661ec84aecca8",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-0.png": "b6151ffc466e5efb803a22240404535117ae65947e042f819399fc16ed9a4b31",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-0.png": "4d2b3894498dfbbe99ac350f0461f6c484d569c8d7973804b6289c2d1edf7ff6",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-0.png": "e3ff8ab6a81d55083ff621deae9eca0690c275898c8e001f5515d0f417412f80",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-0.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-0.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-0.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-0.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-0.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-1.png": "e3b7a1781623dc344a214817b565ce047404b5f09d8e53c57c5444205e3f07c3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-1.png": "3071edfcdee9b7a650ad58fa0a75551f35144fc99b2c536eb7045daf366124ce",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-1.png": "dbb012c3b4b99f50fdcfed7723511ede89be69af1cab52d89e6d9c2208400276",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-1.png": "fb6b3ed622512f2626b40fb86697e777af12d2acf7089b41b0b9999c51db4214",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-1.png": "9fed5349e8bd8a0a70e66d29b8f50f2d8e904cd087610a71c5c9e8c3aba0056c",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-1.png": "17ce35773f136a675cd6bfb18737c9fc44197b17d7f8ee7a4d08f44ab4f76893",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-1.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-1.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-2.png": "3470b8f25ea614dbba5b3b82c72399be1478007a1daa51734a0e234b623ba2bb",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-2.png": "fffd55083fb8bc0b2501ee94a20d29675646bbebef575ff1081dd4d1d200bbfe",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-2.png": "450d56409d214f98bda95ccde591fd06f3c23fd75aee6d49a3a76223d5357281",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-2.png": "e44b1d34c132a3a4c35616e7baae8c159a73bd520a2ab5aa3524f898dd812dd9",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-2.png": "b43b55aa1c24f60490f3e7167e51120f780eba1634caaa89132c794461fcccdd",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-2.png": "487200fe7c5871a6f2fd68d8eae0345f3c02715bad3f856af7360d1540d0ed32",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-2.png": "313b816620980b4c4053d751431228cbcc7d4d48ff8f99b1af06a0ff39ef96fe",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-2.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-3.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-3.png": "d2d57489bd8c902ced523079c3144d2a6bab4fef6c367c7e49504a1a33ead389",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-3.png": "c70408a62cb53c34fcea7423d3be11837c23c8e9e01ee8b062b682c1de35d784",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-3.png": "eb7a213d8c802d60615b594921ae6a19719bd6cc1a0c6bf701ffbc08548357f4",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-3.png": "236e68bb232448ae53f2eb0a506fbab1665f40a09b18c9bc68c6c23c3465a071",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-3.png": "3c7b4d1e2e910a00feeef1eed97b5603057e5821be8d887cbef7742ca88c3368",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-3.png": "ac35b60793a0ae4f114fa46521513e8b2d2c6e068149a0b723e49a6aba26dcaf",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-3.png": "6afcc9a5e6ceb81e93740a0272c516f18112f8d083db8169a110843ae8ee29f1",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-4.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-4.png": "0c4279fa883e68f4cc6cec2383c87b02b66ba4331931cf461d1d2c4fbd1d1e13",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-4.png": "67d7846fe17d0d866fa0f3d8f7b98ae5c2ba180972a4d49ecbaf6817472765d2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-4.png": "7580e8b39c8fde509aa0391e8d6eca897fd560eca0f78c8916c599bd2aa1d83f",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-4.png": "00dd7c3e046d0962569e9136d27e130aaae9cb1148e213ab784464c654881f9b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-4.png": "1672eb6b1df7089a394eca6b98caf7bd94cc77d06781cc1d0e12570479abec2b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-4.png": "c664f13d59427826eea1e00a7f808ffc6acc52b53612a2066306dd3add3fcd1c",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-4.png": "b2e7fbeedbaf04aff8aa7c41a957ae2efc0f1754d11e4d1ffccacc3b0c80f27a",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-5.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-5.png": "8cd726e38be2b0f4c701b01709d9b762f06a8bea40c91d7f0b575ce5d8e2e0f1",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-5.png": "d5f2c5d1d241b91d31bad6d4d0f5e712260d9bfd6fd59c8d05b9ebf96e0fed1d",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-5.png": "e2bfe47e627ba8ed4856063ae6a405d2c0cc6e11b7c92449b3701945c86f1104",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-5.png": "3e7b9436691f887be380723d741a127f3e7daef81a0458655bd366433cc5eb2f",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-5.png": "2ca36a05f02ea1fffc37d040a80f4b80126fbb3ced9357e7988319b90f91d190",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-5.png": "291c64c398c1cad5e18df36631bd6afaef0455b81fb42e048d9b93ff0f206aaf",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-5.png": "81185b0d65e002ed7031efe317ee515e4b32dc9c66350430f70e5c4b35618d7b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-6.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-6.png": "bd0d0ffdbf1317cfdc784c7e898c686f1aad82edf5ef9c159f562d0ae74fd929",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-6.png": "8f8e70fc0567b0419d93f01a7ab5d44181d9e1462bda336873b77aab29d749d0",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-6.png": "6275f006844baeb58d930acb7f24d0fc0ed84a533822d6b2a294cfa062574a5c",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-6.png": "6e786197891132214b2b9dee596328bcda49685bdc6ef39db739fd0c968b5d08",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-6.png": "7a8d87e1bca1a5891f3bce5977ac836db7ee65d5d7dacbca9357f42f0198d941",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-6.png": "e1e9a51c383379d4803d3cf4fd5c41b02ce690dc0301a2174ff775070c2eda38",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-6.png": "9b89cfbbb5cca5b3cef8aea683fb6719200bbe5237cdeb5b31e05959f107f685",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-7.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-7.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-7.png": "8569131958ea0dc11065b68c3a6d2a4c74f9744fdd4b01892c134bbda83f953b",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-7.png": "9d13634c339e16d0c3ad71ae9868da7cf8f69ed490538632de17863308bf82be",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-7.png": "a00386bc3050f1406c067968b58953133e8191198589c148e6cc2e1c418c69d3",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-7.png": "4ae40a966d5d6413b7edab8eac7ba5614e8bf50c7e5abfee4ca9dd387360c048",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-7.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2",
+    "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-7.png": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2"
+  },
+  "newAssetTypes": 5,
+  "reusedAssetTypes": 22,
+  "landmarks": [
+    {
+      "name": "southwest-cleared-entry",
+      "source": [
+        693.3333333333333,
+        2826.6666666666665
+      ],
+      "world": {
+        "x": -84.66666666666666,
+        "y": -48.66666666666666
+      }
+    },
+    {
+      "name": "southwest-shrine-entry",
+      "source": [
+        800.0,
+        3226.6666666666665
+      ],
+      "world": {
+        "x": -78.0,
+        "y": -73.66666666666666
+      }
+    },
+    {
+      "name": "southwest-shrine-east",
+      "source": [
+        1093.3333333333333,
+        3413.333333333333
+      ],
+      "world": {
+        "x": -59.66666666666667,
+        "y": -85.33333333333334
+      }
+    },
+    {
+      "name": "northwest-forest-gap",
+      "source": [
+        1581.3333333333333,
+        1061.3333333333333
+      ],
+      "world": {
+        "x": -29.16666666666667,
+        "y": 61.66666666666667
+      }
+    },
+    {
+      "name": "northwest-lake-south",
+      "source": [
+        1066.6666666666665,
+        1626.6666666666665
+      ],
+      "world": {
+        "x": -61.33333333333333,
+        "y": 26.33333333333333
+      }
+    },
+    {
+      "name": "northwest-lake-west",
+      "source": [
+        266.66666666666663,
+        1146.6666666666665
+      ],
+      "world": {
+        "x": -111.33333333333333,
+        "y": 56.33333333333333
+      }
+    },
+    {
+      "name": "northern-forest-east",
+      "source": [
+        2106.6666666666665,
+        626.6666666666666
+      ],
+      "world": {
+        "x": 3.666666666666657,
+        "y": 88.83333333333334
+      }
+    },
+    {
+      "name": "northeast-west-approach",
+      "source": [
+        2226.6666666666665,
+        1200.0
+      ],
+      "world": {
+        "x": 11.166666666666657,
+        "y": 53.0
+      }
+    },
+    {
+      "name": "northeast-east-approach",
+      "source": [
+        3733.333333333333,
+        1360.0
+      ],
+      "world": {
+        "x": 105.33333333333334,
+        "y": 43.0
+      }
+    },
+    {
+      "name": "northeast-altar-front",
+      "source": [
+        2893.333333333333,
+        1573.3333333333333
+      ],
+      "world": {
+        "x": 52.83333333333334,
+        "y": 29.66666666666667
+      }
+    },
+    {
+      "name": "between-guardians",
+      "source": [
+        2960.0,
+        1101.3333333333333
+      ],
+      "world": {
+        "x": 57.0,
+        "y": 59.16666666666667
+      }
+    },
+    {
+      "name": "great-statue-front",
+      "source": [
+        3168.0,
+        906.6666666666666
+      ],
+      "world": {
+        "x": 70.0,
+        "y": 71.33333333333334
+      }
+    },
+    {
+      "name": "east-pool-west-bank",
+      "source": [
+        2786.6666666666665,
+        2186.6666666666665
+      ],
+      "world": {
+        "x": 46.16666666666666,
+        "y": -8.666666666666657
+      }
+    },
+    {
+      "name": "east-pool-south-bank",
+      "source": [
+        3280.0,
+        2773.333333333333
+      ],
+      "world": {
+        "x": 77.0,
+        "y": -45.33333333333334
+      }
+    },
+    {
+      "name": "southeast-pool-west-bank",
+      "source": [
+        3093.333333333333,
+        3173.333333333333
+      ],
+      "world": {
+        "x": 65.33333333333334,
+        "y": -70.33333333333334
+      }
+    },
+    {
+      "name": "southeast-pool-south-bank",
+      "source": [
+        3416.0,
+        3584.0
+      ],
+      "world": {
+        "x": 85.5,
+        "y": -96.0
+      }
+    },
+    {
+      "name": "central-crossing",
+      "source": [
+        2013.3333333333333,
+        2026.6666666666665
+      ],
+      "world": {
+        "x": -2.1666666666666714,
+        "y": 1.3333333333333286
+      }
+    },
+    {
+      "name": "south-loop",
+      "source": [
+        2186.6666666666665,
+        3680.0
+      ],
+      "world": {
+        "x": 8.666666666666657,
+        "y": -102.0
+      }
+    },
+    {
+      "name": "west-loop",
+      "source": [
+        653.3333333333333,
+        2173.333333333333
+      ],
+      "world": {
+        "x": -87.16666666666666,
+        "y": -7.833333333333343
+      }
+    }
+  ],
+  "allSpawnsUnchanged": {
+    "heroSpawn": true,
+    "previewSpawns": true,
+    "wolfSpawns": true,
+    "redBoarSpawns": true,
+    "whiteBoarSpawns": true,
+    "womaLeaderSpawns": true,
+    "womaWarriorSpawns": true,
+    "flowerKissSpiderSpawns": true,
+    "steelFangSpiderNewSpawns": true
+  },
+  "economicBossOriginPreserved": true,
+  "runtimeTsChanges": 0,
+  "spawnPropAdjustments": [
+    {
+      "instanceId": "prop-1063",
+      "spawn": "womaWarriorSpawns",
+      "before": [
+        2016.42523970833,
+        1997.5306103889961
+      ],
+      "after": [
+        1975.5643999283338,
+        1974.7763062616652
+      ]
+    },
+    {
+      "instanceId": "prop-1163",
+      "spawn": "heroSpawn",
+      "before": [
+        1725.3333333333333,
+        2618.6666666666665
+      ],
+      "after": [
+        1766.3871594363875,
+        2643.530251489643
+      ]
+    }
+  ],
+  "noConceptPixelsInRuntimeArt": true,
+  "status": "validated and installed",
+  "navigationRefinement": {
+    "reason": "Appendix-C standard nav found one isolated one-cell slot between southeast bank rocks; close the slot in runtime and preview consistently.",
+    "cells": [
+      [
+        831,
+        771
+      ]
+    ],
+    "nativeSafePositionsBefore": 722427,
+    "nativeSafePositionsAfter": 722425,
+    "nativeSafePositionsClosed": 2,
+    "spawnsAndAnchorsStillClear": true
+  },
+  "validatedAt": "2026-11-13T15:51:48.570330+00:00",
+  "runtimePngCount": 91,
+  "ownRuntimeChangedFiles": [
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/maps/woma-temple.json"
+  ],
+  "ownRuntimeAddedFiles": 183,
+  "existingRuntimePngsUnchanged": 3238,
+  "nativeNavigation": {
+    "actualRadius": 0.54,
+    "safePositions": 722425,
+    "isolated": 0,
+    "routes": 19,
+    "physicalTicks": 13367,
+    "worldDistance": 1403.5350000001938
+  },
+  "browserViewports": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "mainEntry": "http://127.0.0.1:9400/?map=womaTemple&rev=zuma-open-sanctuary-installed-20261113",
+  "generatedAssetCalls": 5,
+  "deliveryOverview": "E:\\game\\outputs\\zuma-open-sanctuary-installed-20261113\\game-overview.png",
+  "otherConcurrentWorkPreserved": true
+}

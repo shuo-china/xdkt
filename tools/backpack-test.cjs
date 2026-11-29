@@ -1,0 +1,25 @@
+const fs=require('fs'),ts=require('typescript'),assert=require('node:assert/strict');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
+const {InventoryStore}=require('../assets/scripts/InventoryStore.ts');
+const data=new Map,storage={getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v)};
+const items=[{id:'potion',name:'药品测试',kind:'consumable'},{id:'ore',name:'材料测试',kind:'material'},{id:'book',name:'书籍测试',kind:'skillBook'},
+    {id:'sword',name:'武器',kind:'weapon'},{id:'stone',name:'固定石',kind:'bloodstone'},{id:'equipped',name:'错误分类',kind:'material'}];
+const make=()=>new InventoryStore(items,new Set(['equipped']),'test',storage);
+let store=make(),changes=0;store.subscribe(()=>changes++);
+assert.deepEqual(store.stacks,[],'A catalog does not grant items');assert.equal(data.size,0,'Opening does not write a save');
+for(const id of ['sword','stone','equipped','unknown'])assert.equal(store.add(id,1),false);
+for(const amount of [-1,0,NaN,Infinity,1.5,Number.MAX_SAFE_INTEGER+1])assert.equal(store.add('potion',amount),false);
+assert.equal(store.add('potion',2),true);assert.equal(store.add('potion',3),true);assert.equal(store.count('potion'),5);assert.equal(changes,2);
+assert.equal(store.add('book',1),true);assert.equal(store.remove('potion',6),false);assert.equal(store.remove('potion',-1),false);
+store=make();assert.equal(store.count('potion'),5);assert.equal(store.count('book'),1);assert.equal(store.stacks.length,2);
+assert.equal(store.remove('potion',5),true);assert.equal(store.stacks.length,1);assert.equal(make().count('potion'),0);
+assert.equal(store.add('ore',Number.MAX_SAFE_INTEGER),true);assert.equal(store.add('ore',1),false);
+const trial=new InventoryStore(items,new Set(),'trial',storage);assert.deepEqual(trial.stacks,[]);
+data.set('test',JSON.stringify({version:1,quantities:{potion:4,book:1.2,ore:-1,sword:99,unknown:5}}));store=make();
+assert.deepEqual(store.stacks.map(s=>[s.item.id,s.quantity]),[['potion',4]]);
+store.add('potion',1);assert.equal(JSON.parse(data.get('test')).quantities.unknown,5,'Temporarily missing catalog entries retain their saved quantity');
+data.set('test','bad-json');assert.deepEqual(make().stacks,[]);
+const failing=new InventoryStore(items,new Set(),'blocked',{getItem:()=>null,setItem:()=>{throw Error('quota')}});
+assert.equal(failing.add('potion',1),false);assert.deepEqual(failing.stacks,[]);
+assert.deepEqual(require('../assets/resources/data/inventory-catalog.json').items,[],'No test rewards in production');
+console.log('PASS: owned-only stacks, equipment exclusion, arbitrary non-equipment kinds, persistence, invalid data, overflow, removal, isolated saves and storage failure');

@@ -1,0 +1,12 @@
+Mode: built-in image_gen, one production asset edit with transparent_background=true.
+Input: approved-design.png
+Output: production-master.png
+
+Use case: precise-object-edit, production UI asset extraction.
+Edit the supplied approved TOP HUD concept into ONE transparent production sprite master for Cocos. Preserve the original canvas dimensions and exact positions/scales of the HUD artwork.
+Required changes:
+1. Remove ALL sandy ground, grass, rocks and landscape, replacing it with genuine fully transparent alpha. All areas outside the actual UI pieces must be transparent, including inside the empty left profile region. Do not paint a checkerboard.
+2. Keep the long experience bar's existing slender gold/brown frame in its current position near the top. Remove the cyan fill and percentage text entirely. Restore the whole interior to the same clean empty dark-brown track as the unfilled right side. No text remains.
+3. Keep both currency counter panels in their current right-hand positions, their translucent warm-brown fill and subtle rim, the ROUND GOLD COIN icon in the left counter and GOLD YUANBAO icon in the right counter. Remove the numeric amounts '395.6K' and '370' completely, leaving clean empty number spaces of the existing brown panel. No numbers, no lettering.
+4. In the transparent unused lower half, add ONE isolated slender horizontal mint-cyan experience fill capsule, matching the original fill's painted aqua glow and bevel. Place it across almost the whole width around y=430, far below the other pieces, about 28 pixels tall at this original approximately 1942-wide canvas. Rounded ends, clean alpha outside. This is a separate sprite element for a masked dynamic progress bar, NOT another UI panel.
+Preserve the hand-painted Top Heroes casual-fantasy style, coin and sycee silhouettes, outlines, warm gold/tan palette, soft highlights, and all original non-text HUD details. No redesign, no new decoration, no device frame, no characters, no shadows cast onto a background. Exactly one empty EXP track, two blank currency counters with their respective coin/sycee icons, and one detached cyan fill strip. Entire remaining image transparent.

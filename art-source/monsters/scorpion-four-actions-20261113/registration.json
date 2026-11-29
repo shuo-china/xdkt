@@ -1,0 +1,609 @@
+{
+  "id": "scorpion",
+  "counts": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "metrics": {
+    "height": 326,
+    "width": 444,
+    "shadowWidth": 256,
+    "shadowX": 0,
+    "previewBounds": [
+      -240.5373,
+      -15.157700000000006,
+      249.4627,
+      362.23929999999996
+    ]
+  },
+  "reference": {
+    "library": "mon9",
+    "frame": "001100",
+    "direction": 2,
+    "bodyAxisX": [
+      15,
+      79
+    ],
+    "bodyLengthPixels": 64,
+    "targetTextureBodyLength": 128,
+    "pixelToWorld": 2,
+    "excludes": "curved tail, pincers, legs, shadow"
+  },
+  "sourceFrames": {
+    "idle": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72,
+      81,
+      94,
+      106
+    ],
+    "move": [
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54
+    ],
+    "attack": [
+      0,
+      20,
+      28,
+      36,
+      44,
+      50,
+      56,
+      58,
+      60,
+      92,
+      100,
+      106
+    ]
+  },
+  "deathSource": "built-in image_gen; 8 poses; fixed scale, ground alignment only",
+  "records": [
+    {
+      "name": "idle_00",
+      "pixelSize": [
+        222,
+        163
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_01",
+      "pixelSize": [
+        222,
+        163
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_02",
+      "pixelSize": [
+        229,
+        171
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_03",
+      "pixelSize": [
+        221,
+        160
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_04",
+      "pixelSize": [
+        216,
+        153
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_05",
+      "pixelSize": [
+        228,
+        169
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_06",
+      "pixelSize": [
+        226,
+        169
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_07",
+      "pixelSize": [
+        216,
+        153
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_08",
+      "pixelSize": [
+        224,
+        166
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_09",
+      "pixelSize": [
+        228,
+        170
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_10",
+      "pixelSize": [
+        221,
+        161
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "idle_11",
+      "pixelSize": [
+        222,
+        163
+      ],
+      "fixedScale": 0.43243243243243246,
+      "sourceRoot": [
+        663.0,
+        556
+      ]
+    },
+    {
+      "name": "move_00",
+      "pixelSize": [
+        222,
+        162
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_01",
+      "pixelSize": [
+        221,
+        161
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_02",
+      "pixelSize": [
+        221,
+        161
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_03",
+      "pixelSize": [
+        222,
+        161
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_04",
+      "pixelSize": [
+        224,
+        162
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_05",
+      "pixelSize": [
+        225,
+        162
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_06",
+      "pixelSize": [
+        226,
+        164
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_07",
+      "pixelSize": [
+        226,
+        167
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_08",
+      "pixelSize": [
+        226,
+        166
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_09",
+      "pixelSize": [
+        225,
+        163
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_10",
+      "pixelSize": [
+        224,
+        163
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "move_11",
+      "pixelSize": [
+        223,
+        163
+      ],
+      "fixedScale": 0.43071643071643073,
+      "sourceRoot": [
+        666.0,
+        556
+      ]
+    },
+    {
+      "name": "attack_00",
+      "pixelSize": [
+        222,
+        162
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_01",
+      "pixelSize": [
+        222,
+        162
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_02",
+      "pixelSize": [
+        223,
+        164
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_03",
+      "pixelSize": [
+        222,
+        165
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_04",
+      "pixelSize": [
+        223,
+        164
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_05",
+      "pixelSize": [
+        222,
+        163
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_06",
+      "pixelSize": [
+        211,
+        142
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_07",
+      "pixelSize": [
+        211,
+        142
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_08",
+      "pixelSize": [
+        215,
+        149
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_09",
+      "pixelSize": [
+        222,
+        161
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_10",
+      "pixelSize": [
+        222,
+        162
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "attack_11",
+      "pixelSize": [
+        222,
+        163
+      ],
+      "fixedScale": 0.40500201694231547,
+      "sourceRoot": [
+        666.0,
+        564
+      ]
+    },
+    {
+      "name": "die_00",
+      "pixelSize": [
+        222,
+        180
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        394
+      ]
+    },
+    {
+      "name": "die_01",
+      "pixelSize": [
+        221,
+        169
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        388
+      ]
+    },
+    {
+      "name": "die_02",
+      "pixelSize": [
+        220,
+        154
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        387
+      ]
+    },
+    {
+      "name": "die_03",
+      "pixelSize": [
+        219,
+        137
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        396
+      ]
+    },
+    {
+      "name": "die_04",
+      "pixelSize": [
+        216,
+        124
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        394
+      ]
+    },
+    {
+      "name": "die_05",
+      "pixelSize": [
+        220,
+        109
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        395
+      ]
+    },
+    {
+      "name": "die_06",
+      "pixelSize": [
+        220,
+        99
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        395
+      ]
+    },
+    {
+      "name": "die_07",
+      "pixelSize": [
+        221,
+        99
+      ],
+      "fixedScale": 0.530760589440296,
+      "sourceRoot": [
+        227.5,
+        395
+      ]
+    }
+  ]
+}

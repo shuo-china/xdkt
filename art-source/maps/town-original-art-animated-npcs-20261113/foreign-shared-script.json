@@ -1,0 +1,8 @@
+{
+  "path": "assets/scripts/DemoGame.ts",
+  "previousRuntimeSha256": "b0b4bd571827a7be2593c850674eef64800e2d6b8af4ff801db425c26ab3b2f0",
+  "currentRuntimeSha256": "5ada2505f794fae03fe2ddfe3f83fcc1780b601ffa2829b939f9bd3af42adadb",
+  "scope": "Concurrent deer orientation flag only; preserved, not authored by this town task",
+  "diff": "--- \n+++ \n@@ -782,7 +782,7 @@\n \n     private face(u:Unit,v:ActorView){\n \n-        const forward=(u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='steelFangSpider'||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;\n+        const forward=(u.kind==='deer'||u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='steelFangSpider'||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;\n \n         const displayScale=this.actorDisplayScale();\n \n",
+  "townAnimationHooksUnchanged": true
+}

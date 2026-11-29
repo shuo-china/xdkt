@@ -1,0 +1,133 @@
+{
+  "candidateOnly": true,
+  "poses": [
+    {
+      "label": "idle",
+      "facing": 1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "idle-1.png"
+    },
+    {
+      "label": "run-a",
+      "facing": 1,
+      "time": 0.08,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-a-1.png"
+    },
+    {
+      "label": "run-b",
+      "facing": 1,
+      "time": 0.3,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-b-1.png"
+    },
+    {
+      "label": "attack-windup",
+      "facing": 1,
+      "time": 0.085,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-windup-1.png"
+    },
+    {
+      "label": "attack-hit",
+      "facing": 1,
+      "time": 0.255,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-hit-1.png"
+    },
+    {
+      "label": "attack-recover",
+      "facing": 1,
+      "time": 0.425,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-recover-1.png"
+    },
+    {
+      "label": "die",
+      "facing": 1,
+      "time": 0.8,
+      "name": "die",
+      "duration": 1.2666666507720947,
+      "finite": true,
+      "file": "die-1.png"
+    },
+    {
+      "label": "idle",
+      "facing": -1,
+      "time": 0.2,
+      "name": "idle",
+      "duration": 1.3333333730697632,
+      "finite": true,
+      "file": "idle--1.png"
+    },
+    {
+      "label": "run-a",
+      "facing": -1,
+      "time": 0.08,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-a--1.png"
+    },
+    {
+      "label": "run-b",
+      "facing": -1,
+      "time": 0.3,
+      "name": "run",
+      "duration": 0.5333333611488342,
+      "finite": true,
+      "file": "run-b--1.png"
+    },
+    {
+      "label": "attack-windup",
+      "facing": -1,
+      "time": 0.085,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-windup--1.png"
+    },
+    {
+      "label": "attack-hit",
+      "facing": -1,
+      "time": 0.255,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-hit--1.png"
+    },
+    {
+      "label": "attack-recover",
+      "facing": -1,
+      "time": 0.425,
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568,
+      "finite": true,
+      "file": "attack-recover--1.png"
+    },
+    {
+      "label": "die",
+      "facing": -1,
+      "time": 0.8,
+      "name": "die",
+      "duration": 1.2666666507720947,
+      "finite": true,
+      "file": "die--1.png"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

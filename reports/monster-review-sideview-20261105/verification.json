@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "activeMonsters": 28,
+  "mapComparisons": [
+    "centipede-cave.json",
+    "demon-dragon-wasteland.json",
+    "lost-desert.json",
+    "mengzhong.json",
+    "novice-camp.json",
+    "plague-land.json",
+    "scorching-canyon.json",
+    "woma-temple.json"
+  ],
+  "mapsPreserveTerrainAndOtherRosters": true,
+  "economyAndBattleUnchanged": true,
+  "compiledResources": 16,
+  "completeCompiledSources": [
+    "MonsterTestViewer.ts",
+    "ProjectDebug.ts",
+    "DemoGame.ts",
+    "MonsterConfig.ts",
+    "MonsterRoster.ts",
+    "Battle.ts"
+  ],
+  "art": [
+    {
+      "id": "steel-fang-spider",
+      "bones": 21,
+      "slots": 12,
+      "parts": 12,
+      "originalRgbaCrops": true,
+      "sourcePngSha256": "bc1207432d8e86f36eb77b655045521d2a1008bd429c7e76c4bee2cc153c144b",
+      "partsSha256": "c1e0c1a8555c987d6eb904e56f7ee1af4e24787f9ba5f99a7b77ed00b254c0b1"
+    },
+    {
+      "id": "evil-centipede",
+      "bones": 21,
+      "slots": 12,
+      "parts": 12,
+      "originalRgbaCrops": true,
+      "sourcePngSha256": "5a39578f3b5d6b69eced0e0cb6204ac25766511e5afa23a52a6f27d371a34295",
+      "partsSha256": "83374b1d2d09d4b9b6c54a02280b468b3d717a1fac82bfcb52a7b2bde6522ecc"
+    },
+    {
+      "id": "flower-kiss-spider",
+      "bones": 21,
+      "slots": 12,
+      "parts": 12,
+      "originalRgbaCrops": true,
+      "sourcePngSha256": "4131f7a207534a31c2597ff792ea720c902d7420fe2fd0ee9ece959de734db5a",
+      "partsSha256": "043e14de01627b52bfa6872aae3898383b1a2c187bb94321e10f48281639ce60"
+    }
+  ],
+  "scope": {
+    "changed": [
+      "assets/resources/data/map-catalog.json",
+      "assets/resources/data/monster-catalog.json",
+      "assets/resources/data/monster-pixels.json",
+      "assets/resources/data/maps/centipede-cave.json",
+      "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/MonsterConfig.ts",
+      "assets/scripts/ProjectDebug.ts"
+    ],
+    "added": [
+      "assets/resources/spine/evil-centipede-sideview.meta",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png.meta",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.atlas",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.atlas.meta",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json.meta",
+      "assets/resources/spine/flower-kiss-spider-sideview.meta",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png.meta",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.atlas",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.atlas.meta",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json.meta",
+      "assets/resources/spine/red-snake-flat-face.meta",
+      "assets/resources/spine/red-snake-flat-face/RedSnake.png",
+      "assets/resources/spine/red-snake-flat-face/RedSnake.png.meta",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.atlas",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.atlas.meta",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel.meta",
+      "assets/resources/spine/steel-fang-spider-sideview.meta",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png.meta",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas.meta",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json.meta",
+      "assets/scripts/MonsterTestViewer.ts",
+      "assets/scripts/MonsterTestViewer.ts.meta"
+    ],
+    "removed": [],
+    "ownChanged": [
+      "assets/resources/data/map-catalog.json",
+      "assets/resources/data/monster-catalog.json",
+      "assets/resources/data/monster-pixels.json",
+      "assets/resources/data/maps/centipede-cave.json",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/MonsterConfig.ts",
+      "assets/scripts/ProjectDebug.ts"
+    ],
+    "concurrentChangedPreserved": [
+      "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+      "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json"
+    ],
+    "sharedFileWithConcurrentZumaEntry": "assets/resources/data/monster-pixels.json"
+  },
+  "concurrentPixelsPreserved": {
+    "zumaLeader": {
+      "before": {
+        "height": 500,
+        "width": 464,
+        "shadowX": 0,
+        "shadowWidth": 260,
+        "previewBounds": [
+          -271,
+          -34,
+          290,
+          536
+        ]
+      },
+      "after": {
+        "height": 500,
+        "width": 428.364,
+        "shadowX": 0,
+        "shadowWidth": 260,
+        "previewBounds": [
+          -280,
+          -30,
+          290,
+          530
+        ]
+      },
+      "source": "art-source/monsters/zuma-leader-topheroes-20261105/registration.json"
+    }
+  }
+}

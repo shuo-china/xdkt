@@ -1,0 +1,43 @@
+{
+  "firstGeneratedScuff": {
+    "status": "visual draft revised",
+    "file": "creation/scuff.png",
+    "reason": "Initial colour too cool/gray for the current warm ochre road. One built-in colour refinement produced scuff-refined.png; both originals/prompts/SHA receipts retained."
+  },
+  "firstPlacementDraft": {
+    "status": "rejected before install",
+    "files": [
+      "road-detail-first-too-regular.jpg",
+      "overview-first-too-regular.png",
+      "placements-first-too-regular.json",
+      "processing-first-too-regular.json"
+    ],
+    "reason": "Large repeated full clusters looked too regular and heavy. Split ten original alpha components, used smaller individually varied scuffs, reduced contrast, retained irregular open gaps.",
+    "firstChangedPixels": 242612,
+    "acceptedChangedPixels": 121876
+  },
+  "initialDependencyCheck": {
+    "status": "FAIL; no runtime installation",
+    "value": "ENOENT: no such file or directory, open 'E:\\game\\outputs\\town-road-ground-dressing-20261115\\map.json'",
+    "threshold": "assembly must finish before navigation/preview",
+    "resolution": "The async assembly cell was still running. Waited for completion; sequential navigation, preview, install and every accepted browser check then passed."
+  },
+  "creatorExistingDiagnostics": {
+    "file": "build-stderr.log",
+    "messages": [
+      "web-desktop 插件构建配置无版本号，将跳过数据迁移",
+      "构建参数 mainBundleCompressionType (merge_dep) 校验失败,  compression type(undefined) is invalid for this platform!, 将会使用默认值 \"merge_dep\""
+    ],
+    "result": "Build wrapper enforced Creator 36 and successful finish-build. Exact source/PNG/JSON/HTTP checks accepted."
+  },
+  "capabilityDoctor": {
+    "file": "doctor.json",
+    "route": "Built-in image_gen default path from imagegen skill; 4 successful calls, no API/CLI.",
+    "warnings": [
+      "python.path: other python.exe on PATH: ~/AppData/Local/Microsoft/WindowsApps/python.exe",
+      "encoding.stdout: stdout=gbk: non-ASCII text can be garbled in pipes",
+      "encoding.files: open() and read_text() without encoding= use cp936"
+    ],
+    "resolution": "Explicit python -X utf8 and UTF-8 file reads/writes used; optional codeart renderer and alternative media routes were not needed."
+  }
+}

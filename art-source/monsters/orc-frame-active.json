@@ -1,0 +1,17 @@
+{
+  "source": "art-source/monsters/orc-frame-sample-20261110",
+  "registration": "art-source/monsters/orc-frame-sample-20261110/registration.json",
+  "previousSkeleton": "spine/orc/Orc",
+  "currentSkeleton": "spine/orc-frames/OrcFrames",
+  "status": "Orc-only prototype awaiting user visual approval; do not restore legacy orc via bulk skeleton rebuild",
+  "runtimeFiles": {
+    "assets\\resources\\spine\\orc-frames\\OrcFrames.png": "c602d30e5b2c10be83ea407015e54b67118758b095a838ebcbffb00ce6cb73dc",
+    "assets\\resources\\spine\\orc-frames\\OrcFrames.png.meta": "f69e2990f2e89d6b586cda80b9a99d3534cec1a23556d04379b1f2cb7aee3e55",
+    "assets\\resources\\spine\\orc-frames\\OrcFramesPixels.atlas": "e6ba3ef79e513d2ff799165c244b50db89233edf5b18cf68dc81613eaeba3858",
+    "assets\\resources\\spine\\orc-frames\\OrcFramesPixels.atlas.meta": "a92d925643a3d10beb4565da01781a9124b91b434a4f133cf7dd8978bc313a3c",
+    "assets\\resources\\spine\\orc-frames\\OrcFramesPixels.json": "51df19847e61375be0d89d117e678d5429f3e6d4547e9b30a2054be0d4440a05",
+    "assets\\resources\\spine\\orc-frames\\OrcFramesPixels.json.meta": "6346a2cd45dcce08a263ac311ed52034d2aa23b3f986256dbc207c2d16bac153"
+  },
+  "timingRevision": "reports/monster-frame-migration-20261110/staged/orc/timing-alignment.json",
+  "timingNote": "Contact frame3 source .533333 / existing4/3 speed = unchanged400ms; prior preview test omitted explicit contact-pose assertion."
+}

@@ -1,0 +1,53 @@
+{
+  "revision": "bloodstone-upgrade-compact-20261105",
+  "parentRevision": "bloodstone-upgrade-clean-labels-20261105",
+  "mode": "ui-only",
+  "tool": "Cocos SpriteFrame nine-slice layout; existing PNG unchanged",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin.png",
+      "master": "art-source/ui/bloodstone-upgrade-panel-20261104/generated/blank-skin.png",
+      "sha256": "b9cd2356ff69813f86a949c1c7abc14b83817cb5d1bd913bf1147110bdfa3aec"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin-clean-labels-20261105.png",
+      "master": "art-source/ui/bloodstone-upgrade-clean-labels-20261105/skin-clean.png",
+      "sha256": "4d1d4212226097b3ae552236dd286c13922ef11e5f2257b1f08c17bb00df1720"
+    }
+  ],
+  "rules": {
+    "enhancement": "unconfigured",
+    "cost": "unconfigured",
+    "probability": "unconfigured",
+    "attributeSource": "CharacterAttributes.itemAttributeBonus for active map profile",
+    "iconSource": "currently equipped bloodstone",
+    "levelSource": "current catalog rank; no maximum displayed",
+    "writesEquipment": false,
+    "writesCurrency": false
+  },
+  "removedUI": [
+    "CurrentAttributeHeading",
+    "CurrentBloodstoneAttribute",
+    "EnhancedAttributeHeading",
+    "cream title badge and ornaments",
+    "inset heading ornaments"
+  ],
+  "layout": {
+    "sourceSize": [
+      1161,
+      1354
+    ],
+    "panelSize": [
+      1161,
+      1214
+    ],
+    "collapsedEmptyBand": [
+      500,
+      640
+    ],
+    "lowerContentOffsetY": -140,
+    "retainOriginalScaleFit": true,
+    "retainFontAndControlSizes": true
+  },
+  "builtInImageCalls": 0
+}

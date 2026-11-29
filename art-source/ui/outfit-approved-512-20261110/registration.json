@@ -1,0 +1,256 @@
+{
+  "version": "outfit-approved-512-20261110",
+  "count": 8,
+  "records": [
+    {
+      "id": "outfit-cloth-male-items-8x-20261030",
+      "name": "布衣",
+      "sha256": "5b42ee5ce7983162ce709e5f7aec2d3d4d6b01d743bd9e6453d0379ba61ef6ec",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-cloth-male-items-8x-20261030.png",
+      "previous": {
+        "id": "outfit-cloth-male-items-8x-20261030",
+        "name": "布衣",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/cloth-source.png",
+        "sourceSha256": "56d0d9b74f45ad2c14ce1a32fdf8b0a8224c630b7248faea954ba0a4284ab98d",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-cloth-male-items-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-cloth-male-items-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-cloth-male-items-8x-20261030.png",
+        "sha256": "53691873821d20d92099f976abfdf49cac448b021c5c7f921250c86e3135bc9a",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          61,
+          46,
+          451,
+          466
+        ],
+        "dropIconScale": 0.6285714285714286,
+        "legacyVisibleExtent": 264.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-cloth-male-items-8x-20261030.png",
+        "previousSha256": "303056dd2db58d0517f4600016ebe9fdde9deaa66746053bb5eda55a9ca409eb"
+      }
+    },
+    {
+      "id": "outfit-light-armor-male-items-8x-20261030",
+      "name": "轻型盔甲",
+      "sha256": "4756eff08d714dc4ce2364fb8e132961ebc70e82c0364dede2cf9f519d47548a",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-light-armor-male-items-8x-20261030.png",
+      "previous": {
+        "id": "outfit-light-armor-male-items-8x-20261030",
+        "name": "轻型盔甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-light-armor-male-items-8x-20261030-source.png",
+        "sourceSha256": "0c4693bc21a4df016aa9afffadc8a07abdbe71b74c39dccdff292c83d84a06e0",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-light-armor-male-items-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-light-armor-male-items-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-light-armor-male-items-8x-20261030.png",
+        "sha256": "6c7569bae00830d5e4928f7ed4f956ff25256ba0012c508fa3149a9ad49fbd5b",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          61,
+          46,
+          450,
+          466
+        ],
+        "dropIconScale": 0.6285714285714286,
+        "legacyVisibleExtent": 264.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-light-armor-male-items-8x-20261030.png",
+        "previousSha256": "56dd1f87a9e78b34986286a3115ae083bb840f43ef47c3b5caeb35a0b4e70e65"
+      }
+    },
+    {
+      "id": "outfit-war-god-armor-male-8x-20261030",
+      "name": "战神盔甲",
+      "sha256": "b8fcd3afc138e1b743e7a6b8455ad1de48ce2d112a0d8430e3aaeafe1c982722",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-war-god-armor-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-war-god-armor-male-8x-20261030",
+        "name": "战神盔甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-war-god-armor-male-8x-20261030-source.png",
+        "sourceSha256": "aeeb78a80db204013a76336741cdc907e0695fd5fc6951870e54277f240e5d3b",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-war-god-armor-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-war-god-armor-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-war-god-armor-male-8x-20261030.png",
+        "sha256": "7efb98a3c4bfc14f51d34324c98c26392081d1a9d1443118c6b8753f83a4f9f5",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          47,
+          46,
+          465,
+          466
+        ],
+        "dropIconScale": 0.6476190476190476,
+        "legacyVisibleExtent": 272.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-war-god-armor-male-8x-20261030.png",
+        "previousSha256": "841579d0d88e64c3a4ea91534f3c2befa766b716a683b750b5df10ec422a4515"
+      },
+      "latestApprovedSource": "art-source/wargod-ragged-approved/wargod-ragged-512.png"
+    },
+    {
+      "id": "outfit-tianmo-armor-male-8x-20261030",
+      "name": "天魔神甲",
+      "sha256": "a21183974ac6852cbb6e5975a02bf16df454672bf0447d700cf980d7cbe9ff44",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianmo-armor-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-tianmo-armor-male-8x-20261030",
+        "name": "天魔神甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-tianmo-armor-male-8x-20261030-source.png",
+        "sourceSha256": "3e7f1f220222c9fcd0a93ff51ab1aff72f215c9521db99dd98ad24ab24c427ab",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-tianmo-armor-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-tianmo-armor-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianmo-armor-male-8x-20261030.png",
+        "sha256": "b47f7e415a99114016dc2ed1154349943f51faecd44a825da30fe3a51d04585b",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          61,
+          46,
+          451,
+          466
+        ],
+        "dropIconScale": 0.6476190476190476,
+        "legacyVisibleExtent": 272.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-tianmo-armor-male-8x-20261030.png",
+        "previousSha256": "af84a36c26ea0249319600a5c2476a2d12d162bfe97a90847f548ddc7ed74b8f"
+      }
+    },
+    {
+      "id": "outfit-thunder-armor-male-8x-20261030",
+      "name": "雷霆战甲",
+      "sha256": "4efa03a4c9702f01a1fcde4aaf77648f20089c820bed6b31c8d50eddb1d1a9de",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-thunder-armor-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-thunder-armor-male-8x-20261030",
+        "name": "雷霆战甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-thunder-armor-male-8x-20261030-source.png",
+        "sourceSha256": "a0f965b07dd80d382fc83f78f5fdc03967aeda630b167d84fc8524fa5c0a8857",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-thunder-armor-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-thunder-armor-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-thunder-armor-male-8x-20261030.png",
+        "sha256": "101182abcf0c767daebfa61c97a3f1da3d3fc8a4fd43f9756e7bca0afd0eb769",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          47,
+          46,
+          464,
+          466
+        ],
+        "dropIconScale": 0.6476190476190476,
+        "legacyVisibleExtent": 272.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-thunder-armor-male-8x-20261030.png",
+        "previousSha256": "fa0b0a4e9cdf23a27f971034bd30105ea6a03bd616534ea8f91b12254e570315"
+      }
+    },
+    {
+      "id": "outfit-fengtian-armor-male-8x-20261030",
+      "name": "凤天魔甲",
+      "sha256": "fc1cd2856943edbd5a3eafc1812f3d0c11830c95c52d6c54fffd1b6f779d3d52",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-fengtian-armor-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-fengtian-armor-male-8x-20261030",
+        "name": "凤天魔甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-fengtian-armor-male-8x-20261030-source.png",
+        "sourceSha256": "854b1cfc84c65858fd036df2715c6d628dbb284e909e24ef73910374e800466f",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-fengtian-armor-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-fengtian-armor-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-fengtian-armor-male-8x-20261030.png",
+        "sha256": "ff89b210115c206d46148ef279d06b05f5a51873260a51f007acf556389e6def",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          57,
+          46,
+          455,
+          466
+        ],
+        "dropIconScale": 0.6476190476190476,
+        "legacyVisibleExtent": 272.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-fengtian-armor-male-8x-20261030.png",
+        "previousSha256": "72ae1a116ed6619d24f758fdecd8103c9e802173b4186e902d40e85463b7ddc4"
+      }
+    },
+    {
+      "id": "outfit-wangzhe-armor-male-8x-20261030",
+      "name": "王者战甲",
+      "sha256": "9bfcecee9897ff0f4b4637e033d4db4e592d3b8e40e48a6f998d839cf49f6a65",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-wangzhe-armor-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-wangzhe-armor-male-8x-20261030",
+        "name": "王者战甲",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-wangzhe-armor-male-8x-20261030-source.png",
+        "sourceSha256": "de448565a35f2c18932823efdc46512e76a6992787ba8daf0ff4bbf9922dd30e",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-wangzhe-armor-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-wangzhe-armor-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-wangzhe-armor-male-8x-20261030.png",
+        "sha256": "097a366c4edfb5d95cf0cd4593e2ecbdd041a3ee3878f4b8ea4e6d1724edb564",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          80,
+          46,
+          431,
+          466
+        ],
+        "dropIconScale": 0.6285714285714286,
+        "legacyVisibleExtent": 264.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-wangzhe-armor-male-8x-20261030.png",
+        "previousSha256": "f50cdb1baf752805c7e1931284f5cf87b084c216ae6ea5348777a6efb1c85bfc"
+      }
+    },
+    {
+      "id": "outfit-tianlong-holy-robe-male-8x-20261030",
+      "name": "天龙圣衣",
+      "sha256": "6d7eccbb07519f047482001e12107ca2896f7c97582e6601a59f8e884b9f1a7c",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "previous": {
+        "id": "outfit-tianlong-holy-robe-male-8x-20261030",
+        "name": "天龙圣衣",
+        "kind": "outfit",
+        "source": "art-source/ui/inventory-redesign-20261110/outfit-tianlong-holy-robe-male-8x-20261030-source.png",
+        "sourceSha256": "0dcae7b94c78122e3bc9418f0cbb8004ec7356751b66f6ced4b0c15328a47199",
+        "master": "art-source/ui/inventory-redesign-20261110/final/outfit-tianlong-holy-robe-male-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/outfit-tianlong-holy-robe-male-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianlong-holy-robe-male-8x-20261030.png",
+        "sha256": "8b3a1d8122eb0ca3ff7651196893975d0ff514b87bf5d9077155595950d40cd0",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          94,
+          46,
+          417,
+          466
+        ],
+        "dropIconScale": 0.6285714285714286,
+        "legacyVisibleExtent": 264.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/outfit-tianlong-holy-robe-male-8x-20261030.png",
+        "previousSha256": "2a2acf2b1674f1d35e4588807a4a7ab6ebf55245ce8fa87722c7a825334fc7c0"
+      }
+    }
+  ],
+  "backup": "E:\\game\\Project\\art-source\\ui\\outfit-approved-512-20261110\\before"
+}

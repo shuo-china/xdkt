@@ -1,0 +1,65 @@
+{
+  "asset": "天龙手套-龙首尖爪",
+  "editRequest": "图1龙首战甲造型 + 图2金色尖爪",
+  "editBase": "references/01-龙首战甲.png",
+  "clawReference": "references/02-龙鳞利爪.png",
+  "date": "2026-11-12",
+  "generationMode": "built-in image_gen",
+  "generationCalls": 1,
+  "separatelyBilledApiCalls": 0,
+  "catalogIdentity": "bracelets-0965 / 天龙护腕(战) / items frame 826",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sourceCropBox": [
+    11,
+    2,
+    1254,
+    1248
+  ],
+  "alphaCleanupThreshold": 3,
+  "resampling": "premultiplied RGBA LANCZOS, proportional",
+  "scaledSize": [
+    511,
+    512
+  ],
+  "scaledCropBox": [
+    0,
+    0,
+    511,
+    512
+  ],
+  "finalSubjectSize": [
+    511,
+    512
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "outputSize": [
+    512,
+    512
+  ],
+  "outputMode": "RGBA",
+  "visibleAlphaBox": [
+    0,
+    0,
+    511,
+    512
+  ],
+  "visibleSize": [
+    511,
+    512
+  ],
+  "fillsAtLeastOneDimension": true,
+  "sourceSha256": "bde7b21ef052fe9dbd144f87b71c8b9ae4b0419304e6c7f5a49cf901824b5fdf",
+  "outputSha256": "96d4669b61ee526e2393a829b1602c6f4c6a32aaef8050535fec6c4399e9fec8",
+  "promptSha256": "3b706168f1fd6cf72e500379311d46aecc4ac91796e5d9ce3233fc247aa9413b",
+  "referenceSha256": {
+    "01-龙首战甲.png": "a0bef5e70ede68d45b2e8ee34327ec63311540e2c8fe6739cd90810d0e2a9a45",
+    "02-龙鳞利爪.png": "1dfbc507965c8d1cc9947b4da2046d4dacdd12bec8302699cb1369509c84c3e2"
+  },
+  "runtimeInstalled": false
+}

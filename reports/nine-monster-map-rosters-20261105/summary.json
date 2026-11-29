@@ -1,0 +1,92 @@
+{
+  "revision": "nine-monster-map-rosters-20261105",
+  "passed": true,
+  "placements": {
+    "lost-desert": {
+      "wolfSpawns": [
+        {
+          "x": 48.75,
+          "y": -16.75
+        }
+      ],
+      "hookCatSpawns": [
+        {
+          "x": -55.25,
+          "y": -75.75
+        }
+      ],
+      "orcSpawns": [
+        {
+          "x": -44.75,
+          "y": -62.75
+        }
+      ]
+    },
+    "novice-camp": {
+      "scarecrowSpawns": [
+        {
+          "x": -63.75,
+          "y": 10.75
+        }
+      ]
+    },
+    "woma-temple": {
+      "womaWarriorSpawns": [
+        {
+          "x": -54.25,
+          "y": -0.75
+        }
+      ]
+    },
+    "plague-land": {
+      "niumoKingSpawns": [
+        {
+          "x": 56.25,
+          "y": 10.75
+        }
+      ],
+      "bloodZombieSpawns": [
+        {
+          "x": 7.75,
+          "y": 33.75
+        }
+      ]
+    },
+    "demon-dragon-wasteland": {
+      "demonDragonBruiserSpawns": [
+        {
+          "x": -64.25,
+          "y": -42.75
+        }
+      ],
+      "hongmoPigGuardSpawns": [
+        {
+          "x": -57.75,
+          "y": -57.25
+        }
+      ]
+    }
+  },
+  "exactSourceAssets": 27,
+  "movementTicks": 4160,
+  "nativePoses": 324,
+  "nativeVertices": 516018,
+  "sourceClips": 54,
+  "browserGroups": 3,
+  "browserBase": "http://127.0.0.1:9439",
+  "currentMainValidation": "main-current-validation.json",
+  "currentCompiledValidation": "compiled-validation.json",
+  "validatedSourceManifest": "art-source/monsters/nine-monster-map-rosters-20261105/validated-build-source/sha256.json",
+  "scope": "scope-validation.json",
+  "ownRuntimeChanged": 9,
+  "ownRuntimeAdded": 63,
+  "ownRuntimeDeleted": 0,
+  "demoPreserved": 17910,
+  "concurrentAmendment": "zuma-spiders-map-rosters-20261105",
+  "iabObserved": "Formal lostDesert page loaded at default viewport; no manual inventory/storage edits",
+  "limitations": [
+    "Detailed browser matrix uses the pre-amendment frozen build; main-current check covers current five-map rosters and economy.",
+    "No physical phone or native touch test.",
+    "Concurrent equipment UI and later boss/spider behavior are not claimed as fully tested by this task."
+  ]
+}

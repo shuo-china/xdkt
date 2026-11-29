@@ -1,0 +1,44 @@
+{
+  "version": "red-snake-join-fix-20261104",
+  "id": "redSnake",
+  "body": [
+    180,
+    191
+  ],
+  "item": {
+    "id": "redSnake",
+    "name": "红蛇",
+    "skeleton": "spine/red-snake-compact-20261104/RedSnakeCompact",
+    "spawnKey": "redSnakeSpawns"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompact.png",
+      "master": "art-source/monsters/red-snake-join-fix-20261104/RedSnakeCompact.png",
+      "sha256": "a708b3ca6d1a9ff99fba70978d46494773e3b655949a79fd6cd9c5ef5232aef0"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.atlas",
+      "master": "art-source/monsters/red-snake-join-fix-20261104/RedSnakeCompactPixels.atlas",
+      "sha256": "b03701eef2e1b1754a2866f6fdd8df8965429124a675598c2c7c9ee6a0150699"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.skel",
+      "master": "art-source/monsters/red-snake-join-fix-20261104/RedSnakeCompactPixels.skel",
+      "sha256": "240abb8bb7fe3b7d0c96145ce289337225ac207eb8d32160679bd7b98d8eceae"
+    }
+  ],
+  "design": "User chose left legacy compact structure and right newly generated red-snake appearance. Generated compact master and registered two-part atlas repaint.",
+  "structureSource": "Project retained legacy spine/red-snake/RedSnakePixels.skel; original 19-bone weighted body and head meshes.",
+  "appearanceSource": "This chat outputs/red-snake-20261103 coral red/orange, dark-red diamonds, cream belly, amber eye and fangs.",
+  "animationMethod": "Original native idle/walk/attack/die/run byte payloads retained; original hurt sampled and retimed to0.55s. Root uniformly normalized and mirrored to retain current facing convention and shared density.",
+  "combat": "Existing redSnake unit610036/projectile61003601, HP150/attack8/speed1.55/400ms hit/800ms attack baseline, 2.2s drops/5s respawn unchanged.",
+  "sourceOutput": "E:\\game\\outputs\\red-snake-compact-20261104",
+  "successfulImageGenerations": 0,
+  "sourcePrompts": [
+    "prompt-full.txt",
+    "prompt-atlas.txt"
+  ],
+  "repair": "New RGB registered onto the exact legacy atlas alpha; opaque hidden overlap roots filled from nearest valid painted RGB. Root floor translated +2 native pixels, scale and every animation payload unchanged.",
+  "previousVersion": "red-snake-compact-20261104"
+}

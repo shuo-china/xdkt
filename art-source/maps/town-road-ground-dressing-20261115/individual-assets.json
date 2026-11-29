@@ -1,0 +1,187 @@
+{
+  "scuff-refined": {
+    "file": "individual/scuff-refined.png",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-road-ground-dressing-20261115\\creation\\scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "abe2ce0dee3ad8f9455094022aa496643601b3991e114d8f16ff6c5a6b25d98c",
+    "width": 1658,
+    "height": 296,
+    "crop": [
+      178,
+      231,
+      1836,
+      527
+    ],
+    "alphaBelow": 8,
+    "art_source": "host_image",
+    "processing": "Native alpha cleanup below 8 and crop only; uniform resize/flip/opacity at placement; original pixels and prompt retained."
+  },
+  "pebbles": {
+    "file": "individual/pebbles.png",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-road-ground-dressing-20261115\\creation\\pebbles.png",
+    "sourceSha256": "68298ecc29d4cf4a9c0947c5b6fa4a4759bb7a449bddb4cd928f046831e2d201",
+    "sha256": "70f697de1a88f5f5e28518c304576e4851d9b6c358c6019d79a3caec0017de22",
+    "width": 1001,
+    "height": 398,
+    "crop": [
+      433,
+      189,
+      1434,
+      587
+    ],
+    "alphaBelow": 8,
+    "art_source": "host_image",
+    "processing": "Native alpha cleanup below 8 and crop only; uniform resize/flip/opacity at placement; original pixels and prompt retained."
+  },
+  "leaves": {
+    "file": "individual/leaves.png",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-road-ground-dressing-20261115\\creation\\leaves.png",
+    "sourceSha256": "544671123e15a83c5bd9531e62fca21ced8dfc9be6d60b4c4434afb4ec89ae44",
+    "sha256": "5011ea659204da6d807ca9e0424499930326c143f906b264c19893da6e30ea30",
+    "width": 1075,
+    "height": 327,
+    "crop": [
+      440,
+      226,
+      1515,
+      553
+    ],
+    "alphaBelow": 8,
+    "art_source": "host_image",
+    "processing": "Native alpha cleanup below 8 and crop only; uniform resize/flip/opacity at placement; original pixels and prompt retained."
+  },
+  "grass": {
+    "file": "individual/grass.png",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\creation\\grass-tuft-fixed.png",
+    "sourceSha256": "99dd8f6a4f88040a9cbe5f401eb4cdffc877772c32af8f4c37aa03f790beb563",
+    "sha256": "5624b59e598fa8891e21d3908537b9d9e4b034d4db76ef05c649955b181d1194",
+    "width": 1462,
+    "height": 335,
+    "crop": [
+      183,
+      208,
+      1645,
+      543
+    ],
+    "alphaBelow": 8,
+    "art_source": "existing",
+    "processing": "Native alpha cleanup below 8 and crop only; uniform resize/flip/opacity at placement; original pixels and prompt retained."
+  },
+  "dust": {
+    "file": "individual/dust.png",
+    "source": "E:\\game\\Project\\art-source\\maps\\town-ground-layered-calm-20261113\\creation\\worn-earth-fixed.png",
+    "sourceSha256": "69fbc9cb97b5ec5c9c3c1033163ada005cfd2ccc94658064af68451c5a630d62",
+    "sha256": "07ef6161b71507a0500a4014cceb3336dc4fa5d01a90278ee4e1023e8523a0fb",
+    "width": 1792,
+    "height": 605,
+    "crop": [
+      98,
+      108,
+      1890,
+      713
+    ],
+    "alphaBelow": 8,
+    "art_source": "existing",
+    "processing": "Native alpha cleanup below 8 and crop only; uniform resize/flip/opacity at placement; original pixels and prompt retained."
+  },
+  "scuff-piece-0": {
+    "file": "individual/scuff-piece-0.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "e696bec5187e03ba2e084e740bc0920e524db1aa6f0c34ee1d40b369ee1d8199",
+    "width": 237,
+    "height": 119,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-1": {
+    "file": "individual/scuff-piece-1.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "d74de2983e3e6bff1739b9bb8199319145e50097925bda78e288da583a4aac12",
+    "width": 163,
+    "height": 83,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-2": {
+    "file": "individual/scuff-piece-2.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "5ccdae31f81aee52e080d357b283357895df32fb1c20868419d94b9abf71b0f6",
+    "width": 158,
+    "height": 77,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-3": {
+    "file": "individual/scuff-piece-3.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "ad857f3ac6f2c70a1f33d7398851d164ce8f3227a143ca40cd475fb68a2ff0ad",
+    "width": 227,
+    "height": 104,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-4": {
+    "file": "individual/scuff-piece-4.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "bac12d15cac74079c567fc8118d5bbe64b96df986da430a3251d93288200935d",
+    "width": 187,
+    "height": 93,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-5": {
+    "file": "individual/scuff-piece-5.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "8352fd076665dc9d051f9727409c840ecba742acdc0eeef8ec53bfb0d061d654",
+    "width": 492,
+    "height": 190,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-6": {
+    "file": "individual/scuff-piece-6.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "1168c7c06f4d6126688de3e8fda3cd3eca9a05ecfd429e4603e5ed70d7d2a268",
+    "width": 413,
+    "height": 161,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-7": {
+    "file": "individual/scuff-piece-7.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "0d1084f4e7520dec88725dddb42676f770ad01bebb02d5aed079060200801234",
+    "width": 216,
+    "height": 115,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-8": {
+    "file": "individual/scuff-piece-8.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "a8bdc9c65389f26f13ebb405b4aa83286fd4f83e8f0808935351429df5766831",
+    "width": 162,
+    "height": 84,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  },
+  "scuff-piece-9": {
+    "file": "individual/scuff-piece-9.png",
+    "source": "creation/scuff-refined.png",
+    "sourceSha256": "f92564187613bf7854d00b96df278915a1e44441447e1fec43538d549bf5016f",
+    "sha256": "449b9835e057c05341cc3c27cbbe28aa996001c62f59ef60cebdaa9a9a81fe66",
+    "width": 143,
+    "height": 75,
+    "art_source": "host_image",
+    "processing": "Extract one existing native alpha component; original RGB unchanged; no new painting."
+  }
+}

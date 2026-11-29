@@ -1,0 +1,15 @@
+{
+  "route": "builtin-imagegen",
+  "jobs": [
+    {
+      "key": "grass-texture",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A new original seamless hand-painted GRASS GROUND TEXTURE for the approved isometric fantasy town. Flat orthographic material swatch fills the entire square image, no viewpoint or horizon. Warm muted yellow-green with average close to RGB(128,152,64), delicate low contrast natural grass mottling, tiny indistinct blades and soft painterly grain. Uniform diffuse lighting over the whole swatch, matte finish, no directional vignette, shadows, tree, flower, rock, weed cluster, paths, grid, floor diamond, border or text. Avoid strong large blobs or iconic details that reveal repetition. OPAQUE image, not transparent. It will replace an existing material under unchanged paths and objects; no map, only seamless ground material."
+    },
+    {
+      "key": "dirt-texture",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A new original seamless hand-painted COMPACTED EARTH ROAD MATERIAL swatch for a warm isometric fantasy village. Entire square image uniformly filled with warm desaturated ochre tan compacted soil, average color close to RGB(177,143,91). Fine restrained earth grain and sparse tiny light beige specks, extremely low contrast, broad readable clean surface. This is DIRT, no paving bricks or cobbles. Flat orthographic material only, uniform diffuse light, no road outline, grass edge, floor diamond, border, horizon, wheel marks, footprints, large stones, shadow, glow, grid, text, logos or objects. OPAQUE, not transparent. Must tile without a visible boundary, no vignette. The existing straight cross-road mask is preserved separately."
+    }
+  ]
+}

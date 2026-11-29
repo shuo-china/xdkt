@@ -1,0 +1,26 @@
+雷霆/强化雷霆手套确认图接入：thunder-gloves-approved-pair-20261112
+
+用户本轮附图明确指定：图1作为强化雷霆，图2作为雷霆，替换到游戏。
+图1为金边手套、四个拳峰短直刺；尖刺位于四指根部关节，护腕无刺。图2为银灰无刺普通手套。
+游戏名称继续为强化雷霆护腕/雷霆护腕，稳定ID、手镯分类、名器rank10/9、攻击1–5/1–4、UI尺寸、掉落倍率0.4375/0.40625和meta UUID全部保持。
+
+附件原RGBA1254×1254字节保存在art-source/ui/thunder-gloves-approved-pair-20261112/approved-originals。
+图1原SHA：c19adbea875196573ebc3865e7a70c5e7779597936210f2db6a7d7109dfaf011。
+图2原SHA：0e9d2bd846ab537564bbff05ef8f7c9bf29c08608200b0a5099688bc0a5a3b3e。
+采用此前两图既有导出规则：alpha<=8清近透明尘点、紧裁、预乘等比LANCZOS最长512、居中512RGBA、导出alpha<=3清理，不重绘不转向，0生图/0付费API。
+强化运行SHA：facd583d646c2f3dd258edd491c01e7adc7078f2ee21ad7ac8790ec749a2e774；alpha边界[0,0,511,512]。
+普通运行SHA：904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f；alpha边界[0,3,512,508]。
+从附件导出的像素分别与本聊天拳峰短直刺确认版、已接入的普通银手套一致。普通运行图已经符合图2，不重复改写。仅强化款1运行PNG改变，其余4995项assets字节保持。
+
+权威registration.json记录图1/图2与装备ID的绑定，两个inventory收据均保留previousApprovedReceipt；active新增thunderGlovesPairOverrideSource并保留旧链。resource-manifest仅更新强化款当前一行，旧SHA已与该装备历史源文件字节核实。catalog原字节及两个PNG.meta原字节保持。
+before不可覆盖，保留运行原图/全部相关登记/旧工具；tool-snapshots保留本次工具。旧thunder-glove与thunder-bracers验证转发新pair，旧安装器拒重复，旧rollback拒覆盖后续收据。新工具install拒重复。
+未采用先前护腕尖刺错误稿、弯钩拳峰或棱锥拳峰备选，未替换其他饰品或同期天龙手套。
+
+验证：typecheck、Creator36及finish-build通过；63装备源/运行/编译PNG逐字节匹配。独立Chrome1280×900、390×844、320×568两件各三组，背包及详情/装备及详情/左手镯穿戴/掉落/关闭刷新/实际PNG SHA均通过。主9400两件各390复核通过。全部error/warn0，正常背包预览前后localStorage一致。
+实拍及browser-enhanced-validation.json、browser-ordinary-validation.json、main-smoke-enhanced-validation.json、main-smoke-ordinary-validation.json在reports同名目录；固定构建6751文件另存。
+未操作正式浏览器/正式存档，未测实体手机、原生触摸或完整经济。无TS/玩法改动，未重复未改TS单测或全资源历史来源核对。
+
+复核：python -X utf8 tools/thunder-gloves-approved-pair.py verify
+编译核对：python -X utf8 tools/thunder-gloves-approved-pair.py compiled
+63装备核对：python -X utf8 tools/inventory-redesign.py compiled
+游戏入口：http://127.0.0.1:9400/ → 背包/装备 → 手镯 → 强化雷霆护腕/雷霆护腕。

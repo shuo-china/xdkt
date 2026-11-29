@@ -1,0 +1,63 @@
+{
+  "scope": "Local stateitem equipment-window illustrations, distinct from weapon.wzl in-world appearance frames.",
+  "records": [
+    {
+      "name": "井中月",
+      "source_stateitem": "E:/game/传奇图鉴/02_装备/名称参考图/井中月_stateitem_48.png",
+      "prepared_file": "E:\\game\\outputs\\井中月-主体1.1倍-20261028\\references\\井中月-镜像竖直8倍.png",
+      "prepared_size_8x": [
+        196,
+        884
+      ],
+      "preparation": "Both originals mirrored once, rotated upright, same native reference scale, common8x sampling; not individually equal-height scaled.",
+      "native_total_height": 110.5,
+      "estimated_grip_8x": [
+        77,
+        771
+      ],
+      "estimated_grip_native": [
+        9.625,
+        96.375
+      ],
+      "estimated_grip_to_top_vertical_native": 96.375,
+      "estimated_grip_to_farthest_head_native": 96.32517356589605,
+      "tip_8x": [
+        64.5,
+        0.5
+      ],
+      "measurement_uncertainty": "Original palm overlaps handle; grip is manual estimate about+/-1 native pixel, not an accepted generated grip standard."
+    },
+    {
+      "name": "裁决之杖",
+      "source_stateitem": "E:/game/传奇图鉴/02_装备/名称参考图/裁决之杖_stateitem_55.png",
+      "prepared_file": "E:\\game\\outputs\\裁决-主体1.6倍-20261028\\references\\裁决之杖-镜像竖直8倍.png",
+      "prepared_size_8x": [
+        152,
+        1186
+      ],
+      "preparation": "Both originals mirrored once, rotated upright, same native reference scale, common8x sampling; not individually equal-height scaled.",
+      "native_total_height": 148.25,
+      "estimated_grip_8x": [
+        73.5,
+        845.5
+      ],
+      "estimated_grip_native": [
+        9.1875,
+        105.6875
+      ],
+      "estimated_grip_to_top_vertical_native": 105.6875,
+      "estimated_grip_to_farthest_head_native": 105.6276626883318,
+      "tip_8x": [
+        79.5,
+        0.5
+      ],
+      "measurement_uncertainty": "Original palm overlaps handle; grip is manual estimate about+/-1 native pixel, not an accepted generated grip standard."
+    }
+  ],
+  "ratios": {
+    "total_height_jing_to_judgement_including_cords": 0.7453625632377741,
+    "palm_to_head_jing_to_judgement_estimate": 0.9119313171788724
+  },
+  "explanation": "Judgement total includes long cords below the pommel. The original palm-to-head relationship is closer than the total-height ratio but Jingzhongyue remains approximatelyone tenth shorter. The current Demo near-equal palm-to-head reach also fails to preserve this inventory-art relationship.",
+  "game_assets_modified": false
+}

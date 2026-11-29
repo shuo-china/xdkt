@@ -1,0 +1,13 @@
+{
+  "version": "monster-test-outfit-destroy-fix-20261112",
+  "runtime": "assets/scripts/OutfitBackAccessory.ts",
+  "beforeSha256": "28e4f5910462f32296e17d76c45c473293c2d77e1dfa0f1c63f55763349b82bb",
+  "sha256": "5981c12706e6ca9787f2e4bac9f097349adb8ba6c10ce0a13a65169f3a619d36",
+  "cause": "Deferred accessory destruction writes Skeleton.sockets after restart cleared skeletonData. Multiple remaining sockets cause AttachUtil.init to read bones from a null runtime skeleton, repeatedly aborting the deferred-destruction/frame loop even while game.isPaused is false.",
+  "fix": "Clear component ownership references first, mutate sockets only on a strictly-valid skeleton with live runtime data/bone, and destroy the socket node only when strictly valid. Live follow/scale/rotation/configuration code is unchanged.",
+  "unchangedAssets": 4995,
+  "additions": 0,
+  "deletions": 0,
+  "previousPreviewSource": "art-source/ui/monster-test-stage-render-fix-20261112/registration.json",
+  "preservedCompressionSource": "art-source/monsters/monster-frames-lossless-png-20261112/registration.json"
+}

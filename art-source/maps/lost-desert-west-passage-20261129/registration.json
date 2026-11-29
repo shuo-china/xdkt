@@ -1,0 +1,31 @@
+{
+  "revision": "lost-desert-west-passage-20261129",
+  "runtime": "assets/resources/data/maps/lost-desert.json",
+  "baseMapRevision": "lost-desert-individual-installed-20261114",
+  "beforeMapSha256": "9b52c98c181de153e2ae9dd293b71814dc9739e7d335de80ae58db59c1d8c48a",
+  "mapSha256": "36d3e1c440737d5858a2eeca9a8796847dc9bf4c492bb365e23e9bfb0b1fe411",
+  "art_source": "existing",
+  "placement": "desert-0076",
+  "beforeFootWorld": [
+    -71.06858054226475,
+    1.5311004784689004
+  ],
+  "afterFootWorld": [
+    -69.81858054226475,
+    2.0311004784689004
+  ],
+  "collisionRadii": [
+    0.96,
+    0.3
+  ],
+  "reopened": 22,
+  "newlyBlocked": 22,
+  "minimapChangedBoxPixels": [
+    61,
+    612,
+    92,
+    631
+  ],
+  "minimapSha256": "22397a651cb22c3a38d411f5fd311722b206dab68be3972d60f6d0d3161a02e9",
+  "retainedAreaSpawnPositions": 75
+}

@@ -1,0 +1,352 @@
+{
+  "head": {
+    "id": "head",
+    "image": "parts/head.png",
+    "width": 315,
+    "height": 340,
+    "scale": 0.6470588235294118,
+    "anchor": [
+      157.5,
+      272.0
+    ],
+    "at": [
+      20,
+      305
+    ],
+    "bone": "head",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      21,
+      13,
+      336,
+      353
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      2,
+      2
+    ],
+    "sha256": "32a7c1609e8b729732458e33e88fae64a168bd5912871ffe009207811541c176"
+  },
+  "head_attack": {
+    "id": "head_attack",
+    "image": "parts/head_attack.png",
+    "width": 313,
+    "height": 340,
+    "scale": 0.6470588235294118,
+    "anchor": [
+      156.5,
+      272.0
+    ],
+    "at": [
+      20,
+      305
+    ],
+    "bone": "head",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      384,
+      13,
+      697,
+      353
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      321,
+      2
+    ],
+    "sha256": "b4c2c13327564facffd7dc8709e78dd55dfcd3033ab5889926f75cb53a67569a"
+  },
+  "head_dead": {
+    "id": "head_dead",
+    "image": "parts/head_dead.png",
+    "width": 315,
+    "height": 340,
+    "scale": 0.6470588235294118,
+    "anchor": [
+      157.5,
+      272.0
+    ],
+    "at": [
+      20,
+      305
+    ],
+    "bone": "head",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      745,
+      13,
+      1060,
+      353
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      638,
+      2
+    ],
+    "sha256": "68d7e07d1b5055dc3f0c96b25fba71078c5fc04febdba0fc9a85f0581fe47b90"
+  },
+  "torso": {
+    "id": "torso",
+    "image": "parts/torso.png",
+    "width": 311,
+    "height": 328,
+    "scale": 0.6097560975609756,
+    "anchor": [
+      155.5,
+      164.0
+    ],
+    "at": [
+      0,
+      250
+    ],
+    "bone": "body",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      1111,
+      25,
+      1422,
+      353
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      957,
+      2
+    ],
+    "sha256": "627f4674e54442ab8700aec53a38008e33f210cf49ea3f7ff6f85e26aa05e163"
+  },
+  "near_arm": {
+    "id": "near_arm",
+    "image": "parts/near_arm.png",
+    "width": 247,
+    "height": 352,
+    "scale": 0.6392045454545454,
+    "anchor": [
+      160.55,
+      56.32
+    ],
+    "at": [
+      -100,
+      312
+    ],
+    "bone": "nearUpper",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      412,
+      364,
+      659,
+      716
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      1272,
+      2
+    ],
+    "sha256": "c89183a699b04b9467d6562d0f7382df072779b9e073fb1dc1ffe1300f04f247"
+  },
+  "far_arm": {
+    "id": "far_arm",
+    "image": "parts/far_arm.png",
+    "width": 280,
+    "height": 346,
+    "scale": 0.6213872832369942,
+    "anchor": [
+      75.60000000000001,
+      44.980000000000004
+    ],
+    "at": [
+      100,
+      309
+    ],
+    "bone": "farUpper",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      754,
+      366,
+      1034,
+      712
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      1523,
+      2
+    ],
+    "sha256": "d20365c3def80a07413cc43018ce2480df757f0b115c6390d9f0147f8fe7d7a4"
+  },
+  "tail": {
+    "id": "tail",
+    "image": "parts/tail.png",
+    "width": 292,
+    "height": 316,
+    "scale": 0.5221518987341772,
+    "anchor": [
+      248.2,
+      47.4
+    ],
+    "at": [
+      -20,
+      170
+    ],
+    "bone": "tailRoot",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      1125,
+      382,
+      1417,
+      698
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      2,
+      358
+    ],
+    "sha256": "bae75d6479891dabf732239eff146b0dc81684123d394cb2bb24e45c0e0db561"
+  },
+  "near_wing": {
+    "id": "near_wing",
+    "image": "parts/near_wing.png",
+    "width": 271,
+    "height": 356,
+    "scale": 0.9550561797752809,
+    "anchor": [
+      176.15,
+      242.08
+    ],
+    "at": [
+      -40,
+      290
+    ],
+    "bone": "nearWing",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      772,
+      724,
+      1043,
+      1080
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      298,
+      358
+    ],
+    "sha256": "15a9be7de58ce7cdb84d41289aaf545a091e2a65919c318e9fa1d689a1ccbda7"
+  },
+  "far_wing": {
+    "id": "far_wing",
+    "image": "parts/far_wing.png",
+    "width": 271,
+    "height": 356,
+    "scale": 0.9550561797752809,
+    "anchor": [
+      94.85,
+      242.08
+    ],
+    "at": [
+      40,
+      290
+    ],
+    "bone": "farWing",
+    "source": "parts-atlas.png",
+    "sourceCrop": [
+      1127,
+      724,
+      1398,
+      1080
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      573,
+      358
+    ],
+    "sha256": "8401b173be14f90497a18b745dcf526c6a438efded7a706fdbfd9f9676091f58"
+  },
+  "lower_body": {
+    "id": "lower_body",
+    "image": "parts/lower_body.png",
+    "width": 1102,
+    "height": 956,
+    "scale": 0.2510460251046025,
+    "anchor": [
+      551.0,
+      0
+    ],
+    "at": [
+      0,
+      235
+    ],
+    "bone": "pelvis",
+    "source": "lower-body-generated.png",
+    "sourceCrop": [
+      123,
+      143,
+      1225,
+      1099
+    ],
+    "alphaPreserved": true,
+    "atlasXY": [
+      848,
+      358
+    ],
+    "sha256": "dd43005d13bf7fa98d5c2d2d25929397195cb3775e0a571d09f0eee43635aec7"
+  },
+  "swipe": {
+    "id": "swipe",
+    "image": "parts/swipe.png",
+    "width": 818,
+    "height": 669,
+    "scale": 0.4334828101644245,
+    "anchor": [
+      409.0,
+      334.5
+    ],
+    "at": [
+      55,
+      190
+    ],
+    "bone": "fx",
+    "source": "effects-generated.png",
+    "sourceCrop": [
+      21,
+      113,
+      839,
+      782
+    ],
+    "effect": true,
+    "alphaPreserved": true,
+    "atlasXY": [
+      2,
+      1318
+    ],
+    "sha256": "d760344e3211731d85784f4aa4c37c06dea7510ff9877712e80944e8237e5753"
+  },
+  "dust": {
+    "id": "dust",
+    "image": "parts/dust.png",
+    "width": 818,
+    "height": 320,
+    "scale": 0.34375,
+    "anchor": [
+      409.0,
+      320
+    ],
+    "at": [
+      0,
+      -5
+    ],
+    "bone": "fx",
+    "source": "effects-generated.png",
+    "sourceCrop": [
+      909,
+      423,
+      1727,
+      743
+    ],
+    "effect": true,
+    "alphaPreserved": true,
+    "atlasXY": [
+      824,
+      1318
+    ],
+    "sha256": "9d22fdf9b3708f97dee035ce3369d4bcdb0cca8d06e1e031b790fabd8435100d"
+  }
+}

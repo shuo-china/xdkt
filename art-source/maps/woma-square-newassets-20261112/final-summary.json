@@ -1,0 +1,54 @@
+{
+  "revision": "woma-square-newassets-20261112",
+  "implemented": true,
+  "previewUrl": "http://127.0.0.1:9400/?map=womaTemple&rev=woma-square-newassets-20261112",
+  "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+  "worldSize": [
+    96,
+    96
+  ],
+  "newSourceAtlases": 4,
+  "newPropTypesProduced": 34,
+  "runtimePropTypes": 31,
+  "floorChunks": 36,
+  "independentPlacements": 1565,
+  "allInstalledMapArtNew": true,
+  "wholeMapGenerationUsed": false,
+  "typecheckPassed": true,
+  "creatorExitCode": 36,
+  "finishBuildPassed": true,
+  "compiledPngByteChecks": 67,
+  "configuredMonsters": 4,
+  "displayedMonstersUnderExistingFilter": 1,
+  "existingActorArtStatsAndDisplayPolicyPreserved": true,
+  "bodyRadius": 0.65,
+  "bodyReachableCells": 89934,
+  "physicalWalkingTicks": 21291,
+  "checkedRegions": 16,
+  "browserViews": [
+    "chrome-1280",
+    "chrome-390",
+    "msedge-320"
+  ],
+  "browserErrors": 0,
+  "browserWarnings": 0,
+  "finalBundleStatus": "pass",
+  "finalNavStatus": "pass",
+  "thinGaps": 0,
+  "unreachableTargets": 0,
+  "ownRuntimeChanges": {
+    "modified": 2,
+    "added": 135,
+    "deleted": 0,
+    "typescript": 0
+  },
+  "concurrentUiPreserved": {
+    "changed": 9,
+    "added": 4
+  },
+  "demoRuntimeUnchanged": true,
+  "physicalPhoneTested": false,
+  "nativeTouchTested": false,
+  "fullEconomyCycleTested": false,
+  "visualApproval": "pending user review"
+}

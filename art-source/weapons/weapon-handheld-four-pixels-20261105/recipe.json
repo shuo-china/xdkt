@@ -1,0 +1,850 @@
+{
+  "version": "weapon-handheld-four-pixels-20261105",
+  "weapons": [
+    {
+      "id": "wood-sword-192-width2-20261028",
+      "name": "木剑·2",
+      "texture": "art/weapons/wood-sword-192-width2-20261028",
+      "runtime": "assets/resources/art/weapons/wood-sword-192-width2-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/wood-sword-192-width2-20261028.png",
+      "masterSha256": "aec1e225387a114f12a481c7f1f689dd5c2556cdbe8cd3f09ee7d5d9f9dea657",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/木剑_stateitem_30.png",
+      "referenceSha256": "8c64d5103100527423b1f6b844d9636ae13a6a37b4846d2c35195c7b49532925",
+      "legacyRegistration": {
+        "id": "wood-sword-192-width2-20261028",
+        "name": "木剑·2",
+        "sprite": "art-source/weapons/catalog/wood-sword-192-width2-20261028.png",
+        "sha256": "aec1e225387a114f12a481c7f1f689dd5c2556cdbe8cd3f09ee7d5d9f9dea657",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\wood-sword-192-width2-20261028\\weapon.png",
+        "sourceSha256": "aec1e225387a114f12a481c7f1f689dd5c2556cdbe8cd3f09ee7d5d9f9dea657",
+        "sourceGrip": null,
+        "rotation": 0,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          150,
+          246,
+          339,
+          301
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "75a4b5334cbbe51f833be175a32e22bdc7320216d47b304641a246374a17fb88",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑·1.6",
+      "texture": "art/weapons/bronze-sword-192-width16-smooth-20261028",
+      "runtime": "assets/resources/art/weapons/bronze-sword-192-width16-smooth-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/bronze-sword-192-width16-smooth-20261028.png",
+      "masterSha256": "d96a5750c9d6e418dfca75171a232a5c3816972006090f0f6dc8b392615eeaee",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/青铜剑_stateitem_31.png",
+      "referenceSha256": "307fcaef7ffd99017bfbee59752fcf38e42e72684b025a1d94b6a20e4c1872df",
+      "legacyRegistration": {
+        "id": "bronze-sword-192-width16-smooth-20261028",
+        "name": "青铜剑·1.6",
+        "sprite": "art-source/weapons/catalog/bronze-sword-192-width16-smooth-20261028.png",
+        "sha256": "d96a5750c9d6e418dfca75171a232a5c3816972006090f0f6dc8b392615eeaee",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\bronze-sword-192-width16-smooth-20261028\\青铜剑.png",
+        "sourceSha256": "03d3fa7955b45a58b85d4b94c620cc6838fae14435feba264c3eba62d55a7801",
+        "sourceGrip": [
+          22.6757425742574,
+          189.245901639344
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          143,
+          240,
+          361,
+          307
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "d268124eebc702507d2a3e13f6a3e1edaeb2465a9cc197421f420949afd69bde",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "iron-sword-238-width14-20261028",
+      "name": "铁剑·1.4",
+      "texture": "art/weapons/iron-sword-238-width14-20261028",
+      "runtime": "assets/resources/art/weapons/iron-sword-238-width14-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/iron-sword-238-width14-20261028.png",
+      "masterSha256": "b8573b9d035c116ebde0b667825aeac86d2d5293ab3f86b80ac0e00a27e57dc1",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "06_共享与待确认素材/stateitem/frames/000036.png",
+      "referenceSha256": "c378132fd8cb5c622ae66dfedf36854f2a3cd0ac2fe6b81440415292bad4f0f4",
+      "legacyRegistration": {
+        "id": "iron-sword-238-width14-20261028",
+        "name": "铁剑·1.4",
+        "sprite": "art-source/weapons/catalog/iron-sword-238-width14-20261028.png",
+        "sha256": "b8573b9d035c116ebde0b667825aeac86d2d5293ab3f86b80ac0e00a27e57dc1",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\iron-sword-238-width14-20261028\\铁剑.png",
+        "sourceSha256": "cc987a31aacf407d0839e881b37ff34f521e16322f3be84fa111d3e86be934d5",
+        "sourceGrip": [
+          23.0824372759857,
+          206.077247191011
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          143,
+          229,
+          378,
+          306
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "f2134712d7c6d1a3cb8b79d43e00220b5a4851a5c8673f1fd2b4815320d2b389",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧·1.6",
+      "texture": "art/weapons/bronze-axe-210-width16-broad-root-20261029",
+      "runtime": "assets/resources/art/weapons/bronze-axe-210-width16-broad-root-20261029.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/bronze-axe-210-width16-broad-root-20261029.png",
+      "masterSha256": "06c5bc10c4684fab3eae36508d431107b898be46804ca589614ecfd6bc97d200",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/青铜斧_stateitem_32.png",
+      "referenceSha256": "2d369441139136aa45fb8d5e6afaddf528735d71aac3ff59c1a521590526d98f",
+      "legacyRegistration": {
+        "id": "bronze-axe-210-width16-broad-root-20261029",
+        "name": "青铜斧·1.6",
+        "sprite": "art-source/weapons/catalog/bronze-axe-210-width16-broad-root-20261029.png",
+        "sha256": "06c5bc10c4684fab3eae36508d431107b898be46804ca589614ecfd6bc97d200",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\bronze-axe-210-width16-broad-root-20261029\\青铜斧.png",
+        "sourceSha256": "ae82d64edae9969af13723f1b8449d1c073a1a1cd699ebab964ed4606f9315ce",
+        "sourceGrip": [
+          31.5,
+          175.5
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          141,
+          228,
+          361,
+          351
+        ],
+        "straightAlphaPackedSha256": "0d0858e9554b9a5bb40c72d816a119eea732180c4855b4745e61d1edb92d14db",
+        "alphaEncoding": "premultiplied",
+        "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true; packed RGB*=alpha only. Source, alpha and opaque pixels remain unchanged."
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "bahuang-283-width125-coaxial-20261028",
+      "name": "八荒·1.25",
+      "texture": "art/weapons/bahuang-283-width125-coaxial-20261028",
+      "runtime": "assets/resources/art/weapons/bahuang-283-width125-coaxial-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/bahuang-283-width125-coaxial-20261028.png",
+      "masterSha256": "88a24d93043d689bd3ea23c08ab32bd01e3d94e1d5eb229fd5118dc74053aa02",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/八荒_stateitem_44.png",
+      "referenceSha256": "f1d1f21aa7dece10d3fd40999762bc2e29e4c35cbdacf2b3a67a85445ac6e915",
+      "legacyRegistration": {
+        "id": "bahuang-283-width125-coaxial-20261028",
+        "name": "八荒·1.25",
+        "sprite": "art-source/weapons/catalog/bahuang-283-width125-coaxial-20261028.png",
+        "sha256": "88a24d93043d689bd3ea23c08ab32bd01e3d94e1d5eb229fd5118dc74053aa02",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\bahuang-283-width125-coaxial-20261028\\八荒.png",
+        "sourceSha256": "1344f42b79fa69ecdcf87ebb9b2a6d955b071c91c1860fdc6f2fb2f9917293ef",
+        "sourceGrip": [
+          41.4369085173502,
+          243.601186322401
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          137,
+          197,
+          407,
+          305
+        ]
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "lingfeng-332-width14-20261028",
+      "name": "凌风·1.4",
+      "texture": "art/weapons/lingfeng-332-width14-20261028",
+      "runtime": "assets/resources/art/weapons/lingfeng-332-width14-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/lingfeng-332-width14-20261028.png",
+      "masterSha256": "f9d2c0a14a8eb818d13aee303caa592c59607c26f8558cb2ea3d8d25b4603f78",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/凌风_stateitem_34.png",
+      "referenceSha256": "f7578e81ff3be15f843075f37adae95ac2f9ccdde91348907b2baddc0d46ede4",
+      "legacyRegistration": {
+        "id": "lingfeng-332-width14-20261028",
+        "name": "凌风·1.4",
+        "sprite": "art-source/weapons/catalog/lingfeng-332-width14-20261028.png",
+        "sha256": "f9d2c0a14a8eb818d13aee303caa592c59607c26f8558cb2ea3d8d25b4603f78",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\lingfeng-332-width14-20261028\\凌风.png",
+        "sourceSha256": "da78830a9a7ea12ae79ae974ceae1740559b2f2c97c9356a164ae67531360cfc",
+        "sourceGrip": [
+          18.5,
+          290.3705722070845
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          135,
+          217,
+          460,
+          307
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "b14a5560c2e770f7e87add99d2400e00ad6a83eac1bbf68eab29e1c258ce21d0",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀·1.3",
+      "texture": "art/weapons/zhanmadao-326-width13-coaxial-v8-20261028",
+      "runtime": "assets/resources/art/weapons/zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "masterSha256": "9c74a4ab4cebdd1199a52fdd8b6614050609107a43934d09e8d3f515256142b2",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/斩马刀_stateitem_37.png",
+      "referenceSha256": "c764a9f7220a75f1d12d8be76c35e2d4760a48ae7b315973b7ab038f54d4a19b",
+      "legacyRegistration": {
+        "id": "zhanmadao-326-width13-coaxial-v8-20261028",
+        "name": "斩马刀·1.3",
+        "sprite": "art-source/weapons/catalog/zhanmadao-326-width13-coaxial-v8-20261028.png",
+        "sha256": "9c74a4ab4cebdd1199a52fdd8b6614050609107a43934d09e8d3f515256142b2",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\zhanmadao-326-width13-coaxial-v8-20261028\\斩马刀-共轴v8.png",
+        "sourceSha256": "4b9d649bd0b510364133f853619dc9973d1200f1ca31165f32b014c4778b9bf1",
+        "sourceGrip": [
+          37.7442019099591,
+          272.741473396999
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          120,
+          195,
+          438,
+          316
+        ]
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗·1.4",
+      "texture": "art/weapons/shura-262-width14-wide-socket-grip12-20261029",
+      "runtime": "assets/resources/art/weapons/shura-262-width14-wide-socket-grip12-20261029.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/shura-262-width14-wide-socket-grip12-20261029.png",
+      "masterSha256": "29250189851c0f2c6bac2416ede157e74594c6c53c5adf5dde488fae72005a1d",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/修罗_stateitem_40.png",
+      "referenceSha256": "7bad758cb926cf59426ea2962293dc66e9d9349d75b91d44b0e248a5a68b1ca3",
+      "legacyRegistration": {
+        "id": "shura-262-width14-wide-socket-grip12-20261029",
+        "name": "修罗·1.4",
+        "sprite": "art-source/weapons/catalog/shura-262-width14-wide-socket-grip12-20261029.png",
+        "sha256": "29250189851c0f2c6bac2416ede157e74594c6c53c5adf5dde488fae72005a1d",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\shura-262-width14-wide-socket-grip12-20261029\\修罗.png",
+        "sourceSha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712",
+        "sourceGrip": [
+          76,
+          212.66713681241185
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          126,
+          179,
+          394,
+          347
+        ],
+        "straightAlphaPackedSha256": "4c0e4c970a452b5c1bcded0948d57c2365fff6d59cde8b1841003b262ebdb842",
+        "alphaEncoding": "premultiplied",
+        "alphaEncodingReason": "Existing hero Spine consumes premultiplied pages. Only packed RGB*=alpha; source and alpha remain unchanged."
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "frost-sword-305-width128-20261028",
+      "name": "凝霜·1.28",
+      "texture": "art/weapons/frost-sword-305-width128-20261028",
+      "runtime": "assets/resources/art/weapons/frost-sword-305-width128-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/frost-sword-305-width128-20261028.png",
+      "masterSha256": "f881abef65fe13465738ec7b89808aeefc4027880710c1022d69067cc0695046",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/凝霜_stateitem_45.png",
+      "referenceSha256": "62d3cd4d5acdfa3a3d5e70b91efa25006bd5de9d497cbb1e97b162708d11b7ec",
+      "legacyRegistration": {
+        "id": "frost-sword-305-width128-20261028",
+        "name": "凝霜·1.28",
+        "sprite": "art-source/weapons/catalog/frost-sword-305-width128-20261028.png",
+        "sha256": "f881abef65fe13465738ec7b89808aeefc4027880710c1022d69067cc0695046",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\frost-sword-305-width128-20261028\\凝霜.png",
+        "sourceSha256": "ed83486286b7342125058e6ea9d00cb522992a911555c5806cdb1e05e5ac484f",
+        "sourceGrip": [
+          36.5,
+          255.52361396303903
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          127,
+          225,
+          427,
+          318
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "b3da8697768d509f905e6499733d1bea007d7e674d7174797ff4a864786538c7",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱·1.2",
+      "texture": "art/weapons/lianyu-270-width12-shorttail-20261029",
+      "runtime": "assets/resources/art/weapons/lianyu-270-width12-shorttail-20261029.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/lianyu-270-width12-shorttail-20261029.png",
+      "masterSha256": "2b03b8de5ec2a14c4c181695247c69050526906226950ec7539d9368f51a8fc5",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/炼狱_stateitem_41.png",
+      "referenceSha256": "f408db78c1b85b2b51ff516021fb5a4f3fddc8a5e95f8e06b5b56141e5cd402d",
+      "legacyRegistration": {
+        "id": "lianyu-270-width12-shorttail-20261029",
+        "name": "炼狱·1.2",
+        "sprite": "art-source/weapons/catalog/lianyu-270-width12-shorttail-20261029.png",
+        "sha256": "2b03b8de5ec2a14c4c181695247c69050526906226950ec7539d9368f51a8fc5",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\lianyu-270-width12-shorttail-20261029\\炼狱.png",
+        "sourceSha256": "83f0f1720aa2fbae8adb89f45143fde8dbea979553242ab4af563c1e22a8a00c",
+        "sourceGrip": [
+          72.87740029542097,
+          222.8238596491228
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          128,
+          181,
+          395,
+          330
+        ],
+        "straightAlphaPackedSha256": "98ee31d762a0c182e094db433d8376db4e3710a286323c3bce2c3827d9588615",
+        "alphaEncoding": "premultiplied",
+        "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true. Packed RGB*=alpha only; source, alpha and opaque pixels remain unchanged."
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑·1.5",
+      "texture": "art/weapons/crimson-magic-sword-405-width15-20261028",
+      "runtime": "assets/resources/art/weapons/crimson-magic-sword-405-width15-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/crimson-magic-sword-405-width15-20261028.png",
+      "masterSha256": "33ab06f465f9130170b085aeb6c1839bdc275552eb94486bbaa06215930ee6f3",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "06_共享与待确认素材/stateitem/frames/000066.png",
+      "referenceSha256": "e844e97785fbe93d6a486972c1f570028d78d1c5f367a550506c0c9c0a82f67d",
+      "legacyRegistration": {
+        "id": "crimson-magic-sword-405-width15-20261028",
+        "name": "赤血魔剑·1.5",
+        "sprite": "art-source/weapons/catalog/crimson-magic-sword-405-width15-20261028.png",
+        "sha256": "2be60616b48652a47d16ba9e548f8ef7731d3b93a3d6c7d462214af53e64c74b",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\crimson-magic-sword-405-width15-20261028\\赤血魔剑.png",
+        "sourceSha256": "84bf77a230859b8f00b166182eeaf0160dcabb35d629a48bfbcec495243cd1fa",
+        "sourceGrip": [
+          45.372905027933,
+          352.76955602537
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          125,
+          207,
+          521,
+          318
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "e7928fb81b2f2c702618f324d0b07a44ba92ee4afe7966b91af82cd458b0dedd",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃·1.3",
+      "texture": "art/weapons/fate-blade-360-width13-revised-20261028",
+      "runtime": "assets/resources/art/weapons/fate-blade-360-width13-revised-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/fate-blade-360-width13-revised-20261028.png",
+      "masterSha256": "8f9b0e02fda4d5a2dc67108f2060c0ca8b55d2be0f7ec7da4fbd66903c04bf6c",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/命运之刃_stateitem_65.png",
+      "referenceSha256": "865362d987b77a7643a843c871117dd0a84c921f550d9cd9b4c1d4d8e8b942e5",
+      "legacyRegistration": {
+        "id": "fate-blade-360-width13-revised-20261028",
+        "name": "命运之刃·1.3",
+        "sprite": "art-source/weapons/catalog/fate-blade-360-width13-revised-20261028.png",
+        "sha256": "8f9b0e02fda4d5a2dc67108f2060c0ca8b55d2be0f7ec7da4fbd66903c04bf6c",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\fate-blade-360-width13-revised-20261028\\命运之刃-续稿.png",
+        "sourceSha256": "0fe144753a78567f3db95fca89ae08ae0c55a2e8d06093b6dd3939795bba6ebf",
+        "sourceGrip": [
+          33.95510204081633,
+          287.32166890982506
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          104,
+          195,
+          451,
+          316
+        ]
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月·加宽",
+      "texture": "art/weapons/jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "runtime": "assets/resources/art/weapons/jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "masterSha256": "2a4f7edfdfdd6053fa2277dbc3d8fbb8a777b30a9d2565847e5d44873cbf786e",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/井中月_stateitem_48.png",
+      "referenceSha256": "0bf742f8f80a7d0c5ab813bf6ef03e14a5baf9b5e85d586ef5b691ff3e3c80af",
+      "legacyRegistration": {
+        "id": "jingzhongyue-308-stateitem-ratio-v5-20261028",
+        "name": "井中月·加宽",
+        "sprite": "art-source/weapons/catalog/jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+        "sha256": "2a4f7edfdfdd6053fa2277dbc3d8fbb8a777b30a9d2565847e5d44873cbf786e",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\jingzhongyue-308-stateitem-ratio-v5-20261028\\井中月.png",
+        "sourceSha256": "cc86e7117f180e3b32a3af5649f91b4d60c6c4895bc5802eb56eade8ffd8d07c",
+        "sourceGrip": [
+          89.04234776972136,
+          272.73154537457395
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          140,
+          149,
+          427,
+          303
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "c6c3ce10a8dee3e9e41721795e4015510616af7f20a0f0209b0a1ef0be018cee",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决·1.3",
+      "texture": "art/weapons/judgement-rod-192-width13-nocord-20261028",
+      "runtime": "assets/resources/art/weapons/judgement-rod-192-width13-nocord-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/judgement-rod-192-width13-nocord-20261028.png",
+      "masterSha256": "83d0ae9b9a387dea8e23f4d118c42294839045d2d075f0d5600b6c8d8bd47c40",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/裁决之杖_stateitem_55.png",
+      "referenceSha256": "f3c7c908006afa6507e83fb74a933bea580004f382e14bfad55e1c45de9978c1",
+      "legacyRegistration": {
+        "id": "judgement-rod-192-width13-nocord-20261028",
+        "name": "裁决·1.3",
+        "sprite": "art-source/weapons/catalog/judgement-rod-192-width13-nocord-20261028.png",
+        "sha256": "83d0ae9b9a387dea8e23f4d118c42294839045d2d075f0d5600b6c8d8bd47c40",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\judgement-rod-192-width13-nocord-20261028\\裁决.png",
+        "sourceSha256": "812ded2385f72d46562b28c5c000af625169299bd121e0e65b8f05262edf9c29",
+        "sourceGrip": [
+          35.5,
+          312.0504804244945
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          134,
+          193,
+          483,
+          307
+        ],
+        "canvasMigration": {
+          "report": "reports/shenshe-warblade-738-first-20261028/canvas-migration.json",
+          "previousSha256": "a79b5c688e4d7ce4403ba59055c6f762b004a8eace33439464cc91e2c3448d17",
+          "pixelTranslation": [
+            0,
+            32
+          ],
+          "resampled": false
+        }
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "dragon-slayer-378-width12-20261029",
+      "name": "屠龙刀·1.2",
+      "texture": "art/weapons/dragon-slayer-378-width12-20261029",
+      "runtime": "assets/resources/art/weapons/dragon-slayer-378-width12-20261029.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/dragon-slayer-378-width12-20261029.png",
+      "masterSha256": "e9ba2140c163279cb15b63f88835af852efa4c20465686ebf004dea2f321cbbe",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "02_装备/名称参考图/屠龙_stateitem_57.png",
+      "referenceSha256": "64d25760663684ad8f53023dca2785e78c0a03d910e9987ecdc3a00545dfaa53",
+      "legacyRegistration": {
+        "id": "dragon-slayer-378-width12-20261029",
+        "name": "屠龙刀·1.2",
+        "sprite": "art-source/weapons/catalog/dragon-slayer-378-width12-20261029.png",
+        "sha256": "e9ba2140c163279cb15b63f88835af852efa4c20465686ebf004dea2f321cbbe",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\dragon-slayer-378-width12-20261029\\屠龙刀.png",
+        "sourceSha256": "c2c9f5991e24a24d03e440d197f1735b07928dd447d94dbec898806168b66a21",
+        "sourceGrip": [
+          56.606896551724134,
+          342
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          140,
+          179,
+          516,
+          331
+        ],
+        "straightAlphaPackedSha256": "b486f596e0906cad968cff76007af77604aae33ca0850924cbd84d48c662bb54",
+        "alphaEncoding": "premultiplied",
+        "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true; only packed RGB*=alpha, preserving source pixels and alpha."
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "kaitian-423-width125-edge-20261029",
+      "name": "开天·1.25",
+      "texture": "art/weapons/kaitian-423-width125-edge-20261029",
+      "runtime": "assets/resources/art/weapons/kaitian-423-width125-edge-20261029.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/kaitian-423-width125-edge-20261029.png",
+      "masterSha256": "42ce6273d91338ab0828fd600f5340ce4069f8b23703ee8f0d8ee941d22b160b",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "06_共享与待确认素材/stateitem/frames/000072.png",
+      "referenceSha256": "dedd3449ddbe103b8ebd5de273a99c8c8d4732b1dd3addb192fed2df3da78296",
+      "legacyRegistration": {
+        "id": "kaitian-423-width125-edge-20261029",
+        "name": "开天·1.25",
+        "sprite": "art-source/weapons/king-kaitian-redraw-20261101/kaitian/packed.png",
+        "sha256": "42ce6273d91338ab0828fd600f5340ce4069f8b23703ee8f0d8ee941d22b160b",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\king-kaitian-redraw-20261101\\kaitian\\开天.png",
+        "sourceSha256": "33e87f2f4edcbff49792a8bde2b9da2e0ce036bc8a07ca18902364ddc2ca559f",
+        "sourceGrip": [
+          75.0467576791809,
+          359.6134969325153
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          134,
+          177,
+          521,
+          354
+        ],
+        "straightAlphaPackedSha256": "a72bd7cb7d76f2ed711deb65f59af35a4d97da2459d48ae6afa264db351e3a23",
+        "alphaEncoding": "premultiplied",
+        "alphaEncodingReason": "Existing hero Spine expects premultiplied RGB; original generated alpha is retained apart from near-transparent noise cleanup.",
+        "artRevision": "king-kaitian-redraw-20261101"
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "king-blade-381-width12-v2-20261028",
+      "name": "王者之刃·1.2",
+      "texture": "art/weapons/king-blade-381-width12-v2-20261028",
+      "runtime": "assets/resources/art/weapons/king-blade-381-width12-v2-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/king-blade-381-width12-v2-20261028.png",
+      "masterSha256": "c60c7374d89bd55dac7c3e6cf07b2b5b3a8d0a9fcb2aefd3366bd1291394f82e",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "06_共享与待确认素材/stateitem/frames/001420.png",
+      "referenceSha256": "a19b953ad584ae6b5e1f5ce98b53e4d406cfaca4c965f295a50a9143d00efa83",
+      "legacyRegistration": {
+        "id": "king-blade-381-width12-v2-20261028",
+        "name": "王者之刃·1.2",
+        "sprite": "art-source/weapons/king-blade-clean-20261101/packed.png",
+        "sha256": "c60c7374d89bd55dac7c3e6cf07b2b5b3a8d0a9fcb2aefd3366bd1291394f82e",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\king-blade-clean-20261101\\王者之刃.png",
+        "sourceSha256": "d96dbde886e8533cb50c1bdfa1472f79e2644fa6aab92acd7dce40e3601422e1",
+        "sourceGrip": [
+          75.5,
+          332.74583610926
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          119,
+          171,
+          506,
+          351
+        ],
+        "straightAlphaPackedSha256": "c61ea28f492e78a26796aff52c6cb667842b43e7061c5093e193614a9bca800f",
+        "alphaEncoding": "premultiplied",
+        "artRevision": "king-blade-clean-20261101",
+        "alphaEncodingReason": "Existing hero uses premultiplied RGB; generated cleanup with exterior alpha-noise pruning, original hand grip retained."
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    },
+    {
+      "id": "tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑·1.4",
+      "texture": "art/weapons/tianlong-sword-411-shortchain-r4-a2-20261028",
+      "runtime": "assets/resources/art/weapons/tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "master": "art-source/weapons/weapon-handheld-four-pixels-20261105/masters/tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "masterSha256": "29c19aa4513570217ae721444c967d0c45b718e7d0961ff4d790552c1c5817f8",
+      "masterSize": [
+        896,
+        480
+      ],
+      "referenceExtent": [
+        294,
+        157.5
+      ],
+      "referenceImage": "06_共享与待确认素材/stateitem/frames/000828.png",
+      "referenceSha256": "6a752c86b3b475500aa63598af4153f2cd135fc655c739e4fff2cd926344eb95",
+      "legacyRegistration": {
+        "id": "tianlong-sword-411-shortchain-r4-a2-20261028",
+        "name": "天龙圣剑·1.4",
+        "sprite": "art-source/weapons/catalog/tianlong-sword-411-shortchain-r4-a2-20261028.png",
+        "sha256": "29c19aa4513570217ae721444c967d0c45b718e7d0961ff4d790552c1c5817f8",
+        "source": "E:\\game\\Demo\\art-source\\weapons\\tianlong-sword-411-shortchain-r4-a2-20261028\\天龙圣剑.png",
+        "sourceSha256": "dbc211078df39954185f5bbd0320b651cd337276591b9daf012f1fe561729727",
+        "sourceGrip": [
+          81.85813148788928,
+          354.3494141971055
+        ],
+        "rotation": -78,
+        "scale": [
+          1,
+          1
+        ],
+        "alphaBounds": [
+          120,
+          195,
+          523,
+          362
+        ]
+      },
+      "alphaEncodingPolicy": "Interpolate the stored four channels independently; preserve each approved page's existing straight/premultiplied convention."
+    }
+  ]
+}

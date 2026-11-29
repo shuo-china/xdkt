@@ -1,0 +1,124 @@
+{
+  "status": "pass",
+  "revision": "public-modal-paper-direct-20261113",
+  "sharedPaper": "#f7dfce",
+  "implementation": "Existing panel.png paper pixels directly recolored. Native Graphics/HTML pseudo-element overlays removed.",
+  "paper": {
+    "status": "pass",
+    "ownChanged": [
+      "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png",
+      "assets/scripts/ModalTemplate.ts",
+      "assets/scripts/MapSelection.ts"
+    ],
+    "ownAdded": [],
+    "ownDeleted": [],
+    "paperPixelsExactRgbAndOpaque": 1363555,
+    "protectedFrameAndOutsidePixelsIdentical": 209309,
+    "pngSize": [
+      1024,
+      1536
+    ],
+    "metaUuidUnchanged": true,
+    "noRuntimeColorOverlay": true,
+    "concurrentAssetsPreserved": {
+      "ownership": "Concurrent character public-panel resources (5 files) added after the UI publication gate. Preserved, not produced or functionally certified by this color task.",
+      "added": {
+        "assets/resources/art/character-detail-public-modal-20261113.meta": "fa0e9ab1ba8fb1f920cf4f0e51f0716445d10bae30e86bc8b1662bbed1ea644d",
+        "assets/resources/art/character-detail-public-modal-20261113/stat-icons.png.meta": "dd1ae522499ea3475b59b712189c88f5ede17c98abec0c0a0ccff778586b2299",
+        "assets/resources/art/character-detail-public-modal-20261113/stat-icons.png": "78b99d2037b821b0b21635ca4dbb39e40a266361ba2353332b60868a39f27f75",
+        "assets/resources/data/character-detail-public.json.meta": "30b30c33b38b386fc6cc7b94d9b6c476a98dd0592b7315863449044690905937",
+        "assets/resources/data/character-detail-public.json": "c325b1182b1fe4c0436f8645ea7d3fd6afa325307ad208ed91d89f357d79fb87"
+      },
+      "deleted": {}
+    },
+    "otherChangedPreserved": {
+      "assets/scripts/CharacterPanelFaithful.ts": "547a07a1621d7998fd1dc613049400d3f44c199833ed8b58087760ef3301c7eb",
+      "assets/scripts/PopupManager.ts": "3dbb6b4d1b44bef043d1d5e28e3e1a58ff24ab12c26d78b100accaf90116368e",
+      "assets/scripts/PopupSkin.ts": "2211a00255b65264499ca50a0c6179aa864dd8049e28acc5a8966bf767ef2b42"
+    }
+  },
+  "build": {
+    "path": "E:/game/outputs/public-modal-paper-direct-20261113/creator-paper-direct-final/web-desktop",
+    "port": 9539
+  },
+  "currentSourceGate": {
+    "status": "pass",
+    "build": "E:\\game\\outputs\\public-modal-paper-direct-20261113\\creator-paper-direct-final\\web-desktop",
+    "currentTS": 73,
+    "tsMismatches": [],
+    "currentJsons": 29,
+    "jsonMismatches": [],
+    "currentConcurrentPngs": 718,
+    "pngMismatches": []
+  },
+  "httpIdentities": 158,
+  "typecheck": "pass",
+  "npmTest": "pass",
+  "creatorExit": 36,
+  "finishBuild": "pass",
+  "browser": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 320,
+        "height": 568,
+        "surface": {
+          "h": 376.07892376681616,
+          "w": 268.38,
+          "x": 25.81000000000001,
+          "y": 49.86831988846825
+        },
+        "action": {
+          "h": 48.2152466367713,
+          "w": 137.49961883408076,
+          "x": 90.94931614349775,
+          "y": 364.7741494848808
+        }
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "surface": {
+          "h": 594.674798206278,
+          "w": 425.25,
+          "x": 427.375,
+          "y": 79.78182839308478
+        },
+        "action": {
+          "h": 76.24035874439463,
+          "w": 217.86911434977577,
+          "x": 530.5887051569507,
+          "y": 577.7266714424122
+        }
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "surface": {
+          "h": 458.34618834080703,
+          "w": 327.6,
+          "x": 31.200000000000006,
+          "y": 136.65397840573735
+        },
+        "action": {
+          "h": 58.762331838565046,
+          "w": 167.83991031390133,
+          "x": 110.7127802690583,
+          "y": 520.4454582263652
+        }
+      }
+    ],
+    "html": {
+      "background": "rgba(0, 0, 0, 0)",
+      "borderImage": "url(\"http://127.0.0.1:9539/assets/resources/native/d4/d463285b-5d7e-56b4-a402-1364eb7f19d2.png\")",
+      "links": 8,
+      "pseudoBackground": "rgba(0, 0, 0, 0)",
+      "pseudoContent": "none"
+    },
+    "noNativeOverlay": true,
+    "storageUnchanged": true,
+    "logs": []
+  },
+  "userFormalBrowserOrSavesOperated": false,
+  "physicalPhoneTested": false
+}

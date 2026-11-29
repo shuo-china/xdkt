@@ -1,0 +1,81 @@
+{
+  "revision": "town-native-terrain-edges-20261112",
+  "previousRevision": "town-natural-approved-20261112",
+  "layoutUnchanged": true,
+  "propsUnchanged": true,
+  "collisionUnchanged": true,
+  "waterAlphaUnchanged": true,
+  "waterRepair": "Native sand/shallow strip before foam, calm native fill beyond it; no continuous foam contour.",
+  "roadRepair": "Measured alpha silhouettes of native Tile_Road_12..17 for shoulders, gentle single-cross centre shifts and native Tile_Road_18 broad rounded grass-corner caps.",
+  "corners": [
+    {
+      "name": "west",
+      "nativeTip": [
+        140.90791975881262,
+        64.30627705627701
+      ],
+      "scale": 7.0,
+      "source": "road-broad-corner",
+      "offset": [
+        2588,
+        2899
+      ]
+    },
+    {
+      "name": "east",
+      "nativeTip": [
+        140.90791975881262,
+        64.30627705627701
+      ],
+      "scale": 7.0,
+      "source": "road-broad-corner",
+      "offset": [
+        3297,
+        2899
+      ]
+    },
+    {
+      "name": "north",
+      "nativeTip": [
+        140.90791975881262,
+        64.30627705627701
+      ],
+      "scale": 7.0,
+      "source": "road-broad-corner",
+      "offset": [
+        2630,
+        2873
+      ]
+    },
+    {
+      "name": "south",
+      "nativeTip": [
+        140.90791975881262,
+        64.30627705627701
+      ],
+      "scale": 7.0,
+      "source": "road-broad-corner",
+      "offset": [
+        2630,
+        3307
+      ]
+    }
+  ],
+  "maxCentreShiftLogical": 0.012,
+  "nominalRoadWidthLogical": 0.085,
+  "nativeTextures": [
+    "grass",
+    "road-12",
+    "road-13",
+    "road-14",
+    "road-15",
+    "road-16",
+    "road-17",
+    "road-rounded-corner",
+    "road-broad-corner",
+    "water-bank",
+    "water-fill"
+  ],
+  "imageGenerationCalls": 0,
+  "externalApiCalls": 0
+}

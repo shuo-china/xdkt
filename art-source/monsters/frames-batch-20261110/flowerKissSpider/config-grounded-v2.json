@@ -1,0 +1,473 @@
+{
+  "id": "flowerKissSpider",
+  "name": "FlowerKissSpiderFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 256,
+  "groundY": 221,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-117",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Purple plated abdomen, ivory banded legs orange joints and fangs, venom spit, shell fracture death. Viewed all original action poses. Small pose drift remains."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            84
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            78
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            75
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            81
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            33,
+            91
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            90
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            92
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            79
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            32,
+            79
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            81
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            29,
+            83
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            83
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            80
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            35,
+            89
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            32,
+            83
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            36,
+            98
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            33,
+            81
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            34,
+            68
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            73
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            30,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            97
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            123
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            126
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\flowerKissSpider\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "position": [
+            31,
+            134
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "right",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "Move row +4. Spit attack has nonuniform rear-support heights, manually anchored reviewed rear leg poses; no intentional whole-body jump in source action. Broken corpse row -4.",
+    "offsets": {
+      "idle": 0,
+      "move": 4,
+      "attack": [
+        -3,
+        9,
+        11,
+        12,
+        14,
+        -1
+      ],
+      "hurt": 0,
+      "die": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -4,
+        -4,
+        -4,
+        -4
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

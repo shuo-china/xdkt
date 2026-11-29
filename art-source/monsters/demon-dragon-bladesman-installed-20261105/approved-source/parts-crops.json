@@ -1,0 +1,173 @@
+{
+  "head": {
+    "file": "parts/head.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      29,
+      33,
+      443,
+      378
+    ],
+    "width": 414,
+    "height": 345,
+    "atlas": [
+      4,
+      4,
+      414,
+      345
+    ],
+    "sha256": "82a42e3b5445ee45fc0f6872a4f1c263e5e8818c80a322bd8f788a1f8318c2ad"
+  },
+  "near_arm": {
+    "file": "parts/near_arm.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      938,
+      23,
+      1192,
+      393
+    ],
+    "width": 254,
+    "height": 370,
+    "atlas": [
+      426,
+      4,
+      254,
+      370
+    ],
+    "sha256": "95418b4e977aadf4f7f5e062402626c1d5dee4bc2046a111471129cf12e47751"
+  },
+  "far_arm": {
+    "file": "parts/far_arm.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      134,
+      419,
+      400,
+      772
+    ],
+    "width": 266,
+    "height": 353,
+    "atlas": [
+      688,
+      4,
+      266,
+      353
+    ],
+    "sha256": "6e12e06388e3901525d2b90e12c436e28e5d3f5dedeabb02bdf89db7a2d81a95"
+  },
+  "near_leg": {
+    "file": "parts/near_leg.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      498,
+      443,
+      770,
+      754
+    ],
+    "width": 272,
+    "height": 311,
+    "atlas": [
+      962,
+      4,
+      272,
+      311
+    ],
+    "sha256": "3eca9ae6fe2d0c453b91730ba4d6bb443fe68ccdfffe6e6873b024ef9335b2ef"
+  },
+  "far_leg": {
+    "file": "parts/far_leg.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      963,
+      471,
+      1201,
+      730
+    ],
+    "width": 238,
+    "height": 259,
+    "atlas": [
+      1242,
+      4,
+      238,
+      259
+    ],
+    "sha256": "34c0081967c4cf606593b41b0c0b3efe83ae30367e150cecf283b1be86fdbd67"
+  },
+  "near_shoulder": {
+    "file": "parts/near_shoulder.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      46,
+      798,
+      418,
+      1178
+    ],
+    "width": 372,
+    "height": 380,
+    "atlas": [
+      1488,
+      4,
+      372,
+      380
+    ],
+    "sha256": "632455b808a4106b5fada59c508d73f0d1e9bd7d2a4cbd5a2d9a53765bf8802a"
+  },
+  "far_shoulder": {
+    "file": "parts/far_shoulder.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      499,
+      863,
+      759,
+      1142
+    ],
+    "width": 260,
+    "height": 279,
+    "atlas": [
+      4,
+      392,
+      260,
+      279
+    ],
+    "sha256": "18f99080f827a14d58a831a782f4f7fe66c9588c8a9084dfddefb31c0ff85b3b"
+  },
+  "weapon": {
+    "file": "parts/weapon.png",
+    "source": "parts-generated.png",
+    "sourceCrop": [
+      834,
+      813,
+      1293,
+      1186
+    ],
+    "width": 459,
+    "height": 373,
+    "atlas": [
+      272,
+      392,
+      459,
+      373
+    ],
+    "sha256": "b0f543c508375ce9f4ec26d061707c0d051b946beaa131fadc919caacf637fac"
+  },
+  "torso": {
+    "file": "parts/torso.png",
+    "source": "torso-generated.png",
+    "sourceCrop": [
+      231,
+      149,
+      1237,
+      935
+    ],
+    "width": 1006,
+    "height": 786,
+    "atlas": [
+      739,
+      392,
+      1006,
+      786
+    ],
+    "sha256": "6953782ad5573adffb53e00a70261e3983caba111068c5fe6a4431d32b63d3ff"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "revision": "face-animation-20261110",
+  "scope": "Default head lower neck seam; independent eye slots, mouth slot and looping blink track",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.png",
+      "master": "art-source/characters/face-animation-20261110/candidate/human.png",
+      "sha256": "aab005f51140169bfc5cc06ddc397a487a4ae58d812c9f52f2ed08bdf128b936",
+      "beforeSha256": "bba1e454c29a1bcf45fd2a88cf4622d2a6f1a052021c7b17d3d745a1c84e0710"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.skel",
+      "master": "art-source/characters/face-animation-20261110/candidate/human.skel",
+      "sha256": "7385064790c7865aa3a24cca6702e166ee00fd47997df61081e607459da7fd88",
+      "beforeSha256": "78be572fabc4ce0f43dc940a7f1aaf3f30cdaf76de373f0f97535e4377ffa38d"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.atlas",
+      "master": "art-source/characters/face-animation-20261110/candidate/human.atlas",
+      "sha256": "d5ee190533bd16f06c0535c25c65e84e20403c6f253e5a615401a85495eb7b74",
+      "beforeSha256": "e3ece8900aba787f3f380d33270702b6af1c5823ffccddc4f9f01578dc3c6cf5"
+    }
+  ],
+  "scriptSha256": "e12def4fb9f97f8e9788b9e45b8e79d4adf2064a0a6539a75e574056bf1d16e4",
+  "originalBodyPixelsPreserved": true,
+  "originalClipsByteIdentical": 25,
+  "addedClip": "face_blink",
+  "restore": "python art-source/characters/face-animation-20261110/install.py restore; npm run build"
+}

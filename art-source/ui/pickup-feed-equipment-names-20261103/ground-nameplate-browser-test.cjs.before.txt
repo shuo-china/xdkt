@@ -1,0 +1,62 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const root=path.resolve(__dirname,'..'),version='ground-nameplate-below-reference-20261103',report=path.join(root,'reports',version);
+fs.mkdirSync(report,{recursive:true});
+const build=path.join(report,'build-snapshot');fs.cpSync(path.join(root,'build/web-desktop'),build,{recursive:true});
+const types={'.html':'text/html','.js':'application/javascript','.json':'application/json','.png':'image/png','.wasm':'application/wasm','.css':'text/css','.ttf':'font/ttf'};
+const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://localhost'),file=path.resolve(build,'.'+(url.pathname==='/'?'/index.html':decodeURIComponent(url.pathname)));
+ if(!file.startsWith(build+path.sep)){res.writeHead(403);res.end();return;}
+ fs.readFile(file,(err,data)=>{res.writeHead(err?404:200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});res.end(err?'Not found':data);});});
+const frame=p=>p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+(async()=>{
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port,results=[];
+ try{for(const channel of ['chrome','msedge']){
+  const browser=await chromium.launch({channel,headless:true});
+  try{for(const [width,height] of [[1280,900],[390,844],[320,568]]){
+   const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:width<720?2:1,hasTouch:width<720,isMobile:width<720}),page=await context.newPage(),errors=[];
+   page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
+   await page.goto(url+'/?test=1&rev='+version);await page.waitForFunction(()=>window.__demoReady);
+   await page.evaluate(()=>{window.__project.game.enabled=false;});
+   await page.addScriptTag({path:path.join(root,'tools/ground-nameplate-runtime-test.js')});
+   const checks=await page.evaluate(()=>window.runGroundNameplateChecks());
+   const lifecycle=await page.evaluate(async()=>{
+    const p=window.__project,g=p.game,fx=g.equipmentDrops,items=p.store.items,check=(v,m)=>{if(!v)throw Error(m)};
+    let lifecycles=0;
+    for(const item of items){
+     fx.clear();const d=fx.spawn(item.id,{x:0,y:0});
+     check(!d.tag.active&&d.icon.scale.x===1,'fall');fx.update(.5);check(d.tag.active,'ground');
+     const before=d.tag.position.y;fx.update(1.199);check(d.tag.active&&d.tag.position.y===before,'stable ground');
+     fx.update(.002);check(!d.tag.active,'collection');fx.update(.5);check(!fx.active.length&&fx.pickups.length===1,'pickup');lifecycles++;
+    }
+    fx.clear();g.restart();g.enabled=false;const b=g.battle,target=b.units.find(u=>u.kind!=='hero'),deaths=[];
+    b.hero.hp=b.hero.maxHp=100000;b.attackRange=[1000,1000];
+    for(let i=0;i<2400&&deaths.length<2;i++){
+     const live=b.units[target.id];if(live.hp>0){live.hp=1;b.hero.target=live.id;b.hero.x=live.x-1;b.hero.y=live.y;}else{b.hero.x=live.origin.x-4;b.hero.y=live.origin.y;}
+     b.step();if(b.events.some(e=>e.type==='death'&&e.unit===target.id))deaths.push(b.time);g.consumeEvents();fx.update(.05,false);
+    }
+    for(let i=0;i<46;i++)fx.update(.05,false);check(deaths.length===2&&fx.pickups.length>=2,'real kills and respawn');
+    g.battle.attackRange=[...p.equipment.range()];g.restart();g.enabled=false;fx.clear();return{lifecycles,deaths};
+   });
+   // Capture three representative names in the running Cocos renderer, using preview-only drops.
+   await page.evaluate(()=>{
+    const p=window.__project,g=p.game,fx=g.equipmentDrops;g.updateWorld(1);g.enabled=false;
+    const h=fx.host.hero(),names=['木剑','屠龙','天龙圣剑'];fx.clear();
+    names.forEach((name,i)=>{const item=p.store.items.find(x=>x.name===name);if(!item)throw Error('Missing '+name);fx.spawn(item.id,{x:h.x+40,y:h.y+235-i*195},true,true);});fx.update(.6,false);
+   });await frame(page);
+   await page.screenshot({path:path.join(report,`${channel}-${width}-below.png`)});
+   // Resize an existing dense group; its labels must keep reference size and remain separate.
+   await page.evaluate(()=>{const p=window.__project,fx=p.game.equipmentDrops;fx.clear();for(let i=0;i<24;i++)fx.spawn(p.store.items[i].id,{x:i%3*15,y:i%4*7},true,true);fx.update(.6,false);});
+   await page.setViewportSize({width:width===320?390:320,height:844});
+   await page.waitForFunction(()=>{const g=window.__project.game,fx=g.equipmentDrops,pixels=document.querySelector('canvas').getBoundingClientRect().height/(g.canvas.getComponent('cc.Canvas').cameraComponent.orthoHeight*2)*Math.abs(fx.overlay.worldScale.y);return Math.abs(fx.nameplateScale()*pixels-5/6)<.001;},{},{timeout:3000}).catch(async e=>{console.log('RESIZE',await page.evaluate(()=>{const g=window.__project.game,fx=g.equipmentDrops;return{rect:document.querySelector('canvas').getBoundingClientRect().toJSON(),camera:g.canvas.getComponent('cc.Canvas').cameraComponent.orthoHeight,scale:fx.nameplateScale(),world:fx.overlay.worldScale.y,canvasScale:g.canvas.worldScale.y,dpr:devicePixelRatio};}));throw e;});await frame(page);
+   const resized=await page.evaluate(()=>{
+    const g=window.__project.game,fx=g.equipmentDrops;fx.update(0,false);const pixels=document.querySelector('canvas').getBoundingClientRect().height/(g.canvas.getComponent('cc.Canvas').cameraComponent.orthoHeight*2)*Math.abs(fx.overlay.worldScale.y);
+    for(const d of fx.active){if(Math.abs(d.tag.scale.y*24*pixels-20)>.05)throw Error('Resize font '+JSON.stringify({pixels,scale:d.tag.scale.y,world:fx.overlay.worldScale.y,canvas:document.querySelector('canvas').getBoundingClientRect().toJSON(),inner:[innerWidth,innerHeight]}));}
+    for(let i=0;i<fx.active.length;i++)for(let j=i+1;j<fx.active.length;j++){
+     const a=fx.active[i],b=fx.active[j],aw=a.tag.getComponent('cc.UITransform').width*a.tag.scale.x,bw=b.tag.getComponent('cc.UITransform').width*b.tag.scale.x;
+     if(Math.abs(a.tag.position.x-b.tag.position.x)<(aw+bw)/2&&Math.abs(a.tag.position.y-b.tag.position.y)<19*(a.tag.scale.y+b.tag.scale.y)-.01)throw Error('Resize overlap');
+    }return{names:fx.active.length,fontCss:fx.active[0].tag.scale.y*24*pixels};
+   });
+   assert.deepEqual(errors,[]);results.push({channel,width,height,checks,lifecycle,resized,errors});
+   fs.writeFileSync(path.join(report,'browser-validation.json'),JSON.stringify(results,null,2));console.log('PASS',channel,width,checks.items.length,lifecycle.lifecycles,JSON.stringify(lifecycle.deaths));await context.close();
+  }}finally{await browser.close();}
+ }}finally{server.close();}
+})().catch(e=>{console.error(e);server.close();process.exitCode=1});

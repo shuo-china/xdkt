@@ -1,0 +1,163 @@
+{
+  "id": 1014,
+  "description": "Spider-like monster from Lets Go Legends, local_monster_1014",
+  "unit": {
+    "Index": 1014,
+    "SpriteIndex": 0,
+    "UnitType": 1,
+    "UnitSubType": 0,
+    "UnitTypeKey": 0,
+    "PrefabKey": "Monster",
+    "FrameType": 2,
+    "Weapon": 0,
+    "Scale": 0.699999988079071,
+    "SpriteScale": 0,
+    "ShadowScale": 1.0,
+    "MoveSpeed": 1.100000023841858,
+    "ColSize": 0.699999988079071,
+    "AttackTerm": 0.800000011920929,
+    "AttackAnimationSpeed": 1.0,
+    "Hp": 1.0,
+    "Atk": 1.0,
+    "Defense": 1.0,
+    "IgnoreDefense": 1.0,
+    "Dodge": 1.0,
+    "IgnoreDodge": 1.0,
+    "HpBarPosY": 1.2000000476837158,
+    "DamageFontPosY": 1.2000000476837158,
+    "ConditionEffectResist": [],
+    "FootPosY": 0.0,
+    "TargetType": 12,
+    "targetSearchTypes": 1,
+    "ReconDistance": 3.0,
+    "Weight": 100.0,
+    "AttackSkillKey": 30251,
+    "RangeAttackIndex": 0,
+    "OverrideActiveSkillKey": "",
+    "ActiveSKillPosForward": 0.0,
+    "ActiveSKillPosY": 0.0,
+    "SkillKeys": [],
+    "HueShift": 142,
+    "MaxSpawnCount": 0,
+    "DialogueBubble": [],
+    "UIScale": 1.2000000476837158,
+    "UIX": 20.0,
+    "UIY": 24.0,
+    "UIScaleAdventure": 0.6000000238418579,
+    "UIXAdventure": 37.0,
+    "UIYAdventure": 43.0,
+    "DeathMotion": false,
+    "DeathSoundKey": 302,
+    "BalloonSoundKey": 287,
+    "DespawnEffectKey": "",
+    "DespawnEffectScale": 0.0
+  },
+  "sprites": [],
+  "nativeSkeleton": false,
+  "availableActions": {
+    "Idle": 4,
+    "Move": 6,
+    "Attack": 8,
+    "Hit": 1
+  },
+  "attackActionFrame": 5,
+  "DeathMotion": false,
+  "adaptation": "Evil Centipede six legs and paired mandibles; motion organization reconstructed from M sprite sequences; no native skeleton. Death authored.",
+  "verifiedOriginalFrames": [
+    {
+      "file": "1014_Attack_1_8105107251324192261.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_1_8105107251324192261.png",
+      "sha256": "dfa9bca9f6d7e7da2cbc1e42e9c4e420abd9bff4d45811e581ace165bc8e4371"
+    },
+    {
+      "file": "1014_Attack_2_4200723238981376990.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_2_4200723238981376990.png",
+      "sha256": "8b6812a956e306d4d920420d222ebdc7267e511a0f80f41426c058f3f963a679"
+    },
+    {
+      "file": "1014_Attack_3_6047692483517685127.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_3_6047692483517685127.png",
+      "sha256": "fa4454069db0be0c171dcab1fc88b74450e6eb867ec14e9afec4e220d9e0f617"
+    },
+    {
+      "file": "1014_Attack_4_-4907855886151469858.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_4_-4907855886151469858.png",
+      "sha256": "d576839a2ea213c9faf4e3a9dccfd86cd8924fe31fb7dc09b7a0658240ec2209"
+    },
+    {
+      "file": "1014_Attack_5_970256952585215520.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_5_970256952585215520.png",
+      "sha256": "0644e66ccce1b38b7ada754722a7d2535da0214aa298edef89ec1ec40f8d8fbb"
+    },
+    {
+      "file": "1014_Attack_6_8784623583858364588.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_6_8784623583858364588.png",
+      "sha256": "ed6b210efdb1fc519dfa6252ef5bda33d5a9a63c4b40ac66a573688091c5cf25"
+    },
+    {
+      "file": "1014_Attack_7_4830928239370662001.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_7_4830928239370662001.png",
+      "sha256": "666018587ac97edc60bb4929a720d73f25b75823e652ced09cc7da51477be350"
+    },
+    {
+      "file": "1014_Attack_8_6512757149598677902.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Attack_8_6512757149598677902.png",
+      "sha256": "14553baba9504dd7232099290a6cd2150db3d188c9c601331e6318110c3d59f0"
+    },
+    {
+      "file": "1014_Hit_1_-2441310990605584720.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Hit_1_-2441310990605584720.png",
+      "sha256": "faf8e363492a04373e27d6443e069f18aef462ca0f6ced4591f17364395fbb0a"
+    },
+    {
+      "file": "1014_Idle_1_-3109824078926767953.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Idle_1_-3109824078926767953.png",
+      "sha256": "732fc2138ee022625e87575a7b8c6cfdad3fd3c644e85396ebb4e43d1732f1a1"
+    },
+    {
+      "file": "1014_Idle_2_-1969867427937403345.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Idle_2_-1969867427937403345.png",
+      "sha256": "37117d3bb1ee29a4dfab9f391e4d549c61e6a15d32e92dfb551813376e47f7a8"
+    },
+    {
+      "file": "1014_Idle_3_-2261160759741319241.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Idle_3_-2261160759741319241.png",
+      "sha256": "971ea175eb9b406c2fdd855d12f0da1d238c43683671bd6fb19ee99dc423a1f6"
+    },
+    {
+      "file": "1014_Idle_4_-8888062540343801735.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Idle_4_-8888062540343801735.png",
+      "sha256": "c8bc72c343fa396b5b3c039ebd3f7faa7a6fe1ac223320bf8c0096a78e6feb75"
+    },
+    {
+      "file": "1014_Move_1_-8220025141379111488.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_1_-8220025141379111488.png",
+      "sha256": "53de0427c9bc7da4daec619dedca2b1ef26b9f7336cf0a135f4dbb3f8c9c5068"
+    },
+    {
+      "file": "1014_Move_2_-3849388226668647537.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_2_-3849388226668647537.png",
+      "sha256": "cfab8971baea04f9a012ca9124010541d1c392d4c32b5d591d006afd70340263"
+    },
+    {
+      "file": "1014_Move_3_4623720219104485430.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_3_4623720219104485430.png",
+      "sha256": "9a03232b0f41c9e9b48c1f8dc8997e20513ac9ca623a6f45f61db83ff8474a46"
+    },
+    {
+      "file": "1014_Move_4_5435875001048199708.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_4_5435875001048199708.png",
+      "sha256": "2adce8562642f8b379044a67121cc175c9ce64535a4c1858917fab3b2968abc4"
+    },
+    {
+      "file": "1014_Move_5_6139103148417176498.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_5_6139103148417176498.png",
+      "sha256": "de17a7b227291ccf44e4be8cff19b9be48f952b4b479652029007053d927e8c6"
+    },
+    {
+      "file": "1014_Move_6_-4254710905819339820.png",
+      "source": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_monster_assets_assets_02_content_local_monster_1014_a94989f01965\\1014_Move_6_-4254710905819339820.png",
+      "sha256": "a673b37eb0bf63d17fb33cb8bcd0fe43d74fc85a0c887ac645dd650594e9d753"
+    }
+  ]
+}

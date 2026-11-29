@@ -1,0 +1,18 @@
+火龙神 · 2026-11-05
+
+已完成完整形象、六个主体部件、四帧喷火特效，以及待机、移动、攻击、受击、死亡五组动画。打开 index.html 即可离线播放全部动作，支持暂停、逐帧、速度、左右镜像和关节显示。
+本次仅交付独立素材与动画预览，没有接入 Demo / Project，没有修改怪物数值、出生点、装备或存档。
+
+比例：练功师按 320px。用户已确认火龙神采用约 3.5 倍高，目标高1120px、宽约1008px。最终待机主体995×1119px，宽误差-1.29%，高误差-0.089%。完整生成稿与拆件拼装有局部差异，不是逐像素复刻。
+练功师图鉴原帧主体高71px；火龙神在图鉴中缺失。本地 dragon.wzl 仅64字节、527个空槽。火龙神尺寸是用户确认的估算值，不是假称从同尺度原帧测出的官方尺寸。
+
+身份参考：https://games.sina.com.cn/o/z/cq/2013-10-30/1908506274_5.shtml 中火龙图片；图像原网址 https://i1.sinaimg.cn/gm/cr/2013/1030/3153161132.jpg 。赤红长躯、金色腹甲、长角须鬃、盘身和喷火特征亦与 https://mir.17173.com/content/2022-05-26/20220526182316593.shtml 描述互证。
+已实看 Let's Go Legends 的186个待机候选；进一步比较1007盘蛇、1022小飞龙、1113海马。选M=1007盘蛇，其地面盘身、抬颈蓄力最适合；1022的飞翼结构和1113的直立游动形态不适合。Top Heroes原Troll图集作为绘画风格参考，保留在reference/topheroes-style.png。
+M本地素材为19序列帧：Idle4、Move6、Attack8、Hit1，没有可直接提取复用的骨骼，也没有死亡帧（DeathMotion=false）。本次为参考M姿态重建的自定义关节/连续颈部网格，增加龙爪、铰接下颌、喷火和盘身倒伏；不是原版骨骼，不是Spine导出。
+颈部以6×16网格连续弯曲，头部与下颌共享挂点；双臂按近远侧固定，远臂位于身体后方；前侧盘身按同一原图的实际轮廓遮住颈根。左右朝向整体镜像，不交换手脚。
+
+所有生成均用内置imagegen，4次调用，0次单独计费AI API。所有实际Prompt及原RGBA保留。拆件只裁切、打包，关节/绘制缩放在播放器完成，没有手工重绘原PNG。parts-background-a1.png空白区域残留RGB/极低alpha，追加alpha清理稿；最终Canvas合成检查不含棕色背景。
+Chrome和Edge分别检查250个动作/朝向采样，共500组；无裁切、空帧、非有限姿态或页面错误。播放器桌面1440×1160与390×844无横向溢出，暂停/重开/镜像/关节/倍速/逐帧/背景按钮检查通过。未测实体手机或游戏引擎接入。
+
+主要文件：fire-dragon-god-body.png（紧裁透明待机图），master-generated.png（生成完整稿），parts/（六主体与四火焰帧），rig.json、part-map.json（骨架与部件挂点），viewer.js（动画驱动），animations/（五独立GIF），all-actions.gif（总览），validation.json（完整检查结果）。
+复现：python -X utf8 prepare.py；node export-check.cjs；python -X utf8 package.py。原始参考研究另见study.py和reference-study.py。

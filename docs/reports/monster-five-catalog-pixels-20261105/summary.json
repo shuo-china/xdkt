@@ -1,0 +1,212 @@
+{
+  "revision": "monster-five-catalog-pixels-20261105",
+  "runtimeModified": [
+    "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+    "assets/resources/spine/giant-worm/GiantWorm.png",
+    "assets/resources/spine/niumo-king/NiumoKing.png",
+    "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png"
+  ],
+  "runtimeAdded": [],
+  "runtimeRemoved": [],
+  "imageGenerationCalls": 0,
+  "paidApiCalls": 0,
+  "PNGCount": 5,
+  "other23MonsterPngsUnchanged": true,
+  "allSkeletonsAtlasUVAnimationTSMapsEconomyAndWeaponResourcesUnchanged": true,
+  "userClarification": "Only PNG resolution; do not change game size. The user expected PNG size to change display automatically; actual browser verification shows fixed game geometry stays unchanged.",
+  "sizing": "Same-direction catalogue body x4; preserve existing artwork proportions and fit into target bounds. Physical resolution compared at frozen median atlas texel density; not a claim that both drawing proportions or every old part exactly match catalogue pixels.",
+  "checks": {
+    "creatorBuildAndFinish": true,
+    "resourceVerificationCount": 4396,
+    "compiledPNGs": 28,
+    "completeTSMappings": [
+      "DemoGame.ts",
+      "MonsterTestViewer.ts",
+      "MonsterConfig.ts",
+      "Battle.ts",
+      "DisplaySettings.ts",
+      "PickupFeed.ts"
+    ],
+    "browserStates": 450,
+    "browserMatrix": [
+      [
+        "chrome",
+        1280,
+        900
+      ],
+      [
+        "chrome",
+        390,
+        844
+      ],
+      [
+        "msedge",
+        320,
+        568
+      ]
+    ],
+    "previewBattleAndStorageUnchanged": true,
+    "minimumSilhouetteIoU": 0.9676145339652449,
+    "maximumBoundaryDifferenceCSS": 0
+  },
+  "notTested": [
+    "physical phones",
+    "native touch",
+    "full economy regression",
+    "unchanged TS unit test suite"
+  ],
+  "userBrowser": "No reload or edits to the user formal browser or saved data",
+  "rows": [
+    {
+      "id": "steelFangSpider",
+      "catalogBody": [
+        91,
+        67
+      ],
+      "target4x": [
+        364,
+        268
+      ],
+      "beforeEquivalentBodyPixels": [
+        448,
+        274
+      ],
+      "afterEquivalentBodyPixels": [
+        364,
+        224
+      ],
+      "PNG": {
+        "before": [
+          999,
+          999
+        ],
+        "after": [
+          813,
+          813
+        ]
+      },
+      "originalArtAspectRatioRetained": true
+    },
+    {
+      "id": "evilCentipede",
+      "catalogBody": [
+        142,
+        86
+      ],
+      "target4x": [
+        568,
+        344
+      ],
+      "beforeEquivalentBodyPixels": [
+        570,
+        361
+      ],
+      "afterEquivalentBodyPixels": [
+        542,
+        344
+      ],
+      "PNG": {
+        "before": [
+          1115,
+          1115
+        ],
+        "after": [
+          1062,
+          1062
+        ]
+      },
+      "originalArtAspectRatioRetained": true
+    },
+    {
+      "id": "flowerKissSpider",
+      "catalogBody": [
+        115,
+        98
+      ],
+      "target4x": [
+        460,
+        392
+      ],
+      "beforeEquivalentBodyPixels": [
+        584,
+        330
+      ],
+      "afterEquivalentBodyPixels": [
+        460,
+        259
+      ],
+      "PNG": {
+        "before": [
+          1165,
+          1165
+        ],
+        "after": [
+          918,
+          918
+        ]
+      },
+      "originalArtAspectRatioRetained": true
+    },
+    {
+      "id": "giantWorm",
+      "catalogBody": [
+        100,
+        57
+      ],
+      "target4x": [
+        400,
+        228
+      ],
+      "beforeEquivalentBodyPixels": [
+        387,
+        221
+      ],
+      "afterEquivalentBodyPixels": [
+        399,
+        229
+      ],
+      "PNG": {
+        "before": [
+          527,
+          264
+        ],
+        "after": [
+          544,
+          272
+        ]
+      },
+      "originalArtAspectRatioRetained": true
+    },
+    {
+      "id": "niumoKing",
+      "catalogBody": [
+        137,
+        153
+      ],
+      "target4x": [
+        548,
+        612
+      ],
+      "beforeEquivalentBodyPixels": [
+        579,
+        609
+      ],
+      "afterEquivalentBodyPixels": [
+        549,
+        576
+      ],
+      "PNG": {
+        "before": [
+          812,
+          812
+        ],
+        "after": [
+          768,
+          768
+        ]
+      },
+      "originalArtAspectRatioRetained": true
+    }
+  ]
+}

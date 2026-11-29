@@ -1,0 +1,4 @@
+Project武器图标尺寸微调最新为 `weapon-inventory-size-tuning-20261102`：用户要求青铜斧、炼狱小一点，最终开天和屠龙各放大5%；按本轮前派生图主体，青铜斧/炼狱90%，开天/屠龙105%，非叠加于中途110%开天试做。recipe新增整数sizePercent并烘焙PNG，默认100，DisplaySettings运行倍率保持。原母版等比重新导出，装备槽/详情/掉落同步；4PNG+4meta+catalog共9运行文件改，693保持，其他14武器PNG/饰品/衣服/全部原母版/手持/战斗/运行TS保持，无新增删除运行资产。Creator36/finish-build/typecheck/npm/637资源/编译一致通过；最终Chrome/Edge三尺寸312格/136详情/136穿戴及四组52掉落生命周期/重生击杀通过，0页面错误。目视检查四件前后对照与390背包。配方仍art-source/weapons/weapon-inventory-derived-20261102/recipe.json，工具npm run icons:update，报告reports/weapon-inventory-size-tuning-20261102，未重跑完整技能姿态矩阵，未测物理手机。
+
+当前四件尺寸（含固定透明安全边）：青铜斧296×230，炼狱275×276，开天238×261，屠龙252×222。百分比按可见主体的等比变换计算，不按含安全边的PNG宽高计算。
+四件配方sizePercent=90/90/105/105；更新命令npm run icons:update。

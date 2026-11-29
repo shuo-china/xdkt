@@ -1,0 +1,252 @@
+{
+  "units": "pixels at trainer body height 320",
+  "view": "elevated front, L and R denote image sides; mirror the complete rig for alternate orientation",
+  "source": "M 1014 sprite motion, reconstructed joints; no native skeleton exists",
+  "body": {
+    "abdomen": {
+      "x": -85.68,
+      "y": 0,
+      "scale": 0.56
+    },
+    "head": {
+      "x": -68.8,
+      "y": 161,
+      "scale": 0.43
+    },
+    "fang-L": {
+      "x": -43,
+      "y": 241,
+      "scale": 0.23
+    },
+    "fang-R": {
+      "x": 12,
+      "y": 241,
+      "scale": 0.23
+    }
+  },
+  "legs": [
+    {
+      "id": "leg-L0",
+      "root": [
+        207,
+        85
+      ],
+      "knee": [
+        154,
+        42
+      ],
+      "toe": [
+        8,
+        250
+      ],
+      "anchor": [
+        -51,
+        140
+      ],
+      "scale": 0.46,
+      "rotation": -0.13,
+      "phase": 0
+    },
+    {
+      "id": "leg-R0",
+      "root": [
+        41,
+        89
+      ],
+      "knee": [
+        89,
+        34
+      ],
+      "toe": [
+        228,
+        262
+      ],
+      "anchor": [
+        51,
+        140
+      ],
+      "scale": 0.46,
+      "rotation": 0.13,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-L1",
+      "root": [
+        268,
+        82
+      ],
+      "knee": [
+        198,
+        36
+      ],
+      "toe": [
+        11,
+        303
+      ],
+      "anchor": [
+        -67,
+        174
+      ],
+      "scale": 0.56,
+      "rotation": 0.02,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-R1",
+      "root": [
+        38,
+        84
+      ],
+      "knee": [
+        109,
+        40
+      ],
+      "toe": [
+        292,
+        315
+      ],
+      "anchor": [
+        67,
+        174
+      ],
+      "scale": 0.54,
+      "rotation": -0.02,
+      "phase": 0
+    },
+    {
+      "id": "leg-L2",
+      "root": [
+        264,
+        83
+      ],
+      "knee": [
+        200,
+        32
+      ],
+      "toe": [
+        13,
+        328
+      ],
+      "anchor": [
+        -68,
+        217
+      ],
+      "scale": 0.49,
+      "rotation": 0.02,
+      "phase": 0
+    },
+    {
+      "id": "leg-R2",
+      "root": [
+        39,
+        81
+      ],
+      "knee": [
+        111,
+        38
+      ],
+      "toe": [
+        290,
+        341
+      ],
+      "anchor": [
+        68,
+        217
+      ],
+      "scale": 0.47000000000000003,
+      "rotation": -0.02,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-L3",
+      "root": [
+        165,
+        61
+      ],
+      "knee": [
+        91,
+        44
+      ],
+      "toe": [
+        79,
+        321
+      ],
+      "anchor": [
+        -43,
+        253
+      ],
+      "scale": 0.445,
+      "rotation": 0.2,
+      "phase": 0.5
+    },
+    {
+      "id": "leg-R3",
+      "root": [
+        39,
+        70
+      ],
+      "knee": [
+        102,
+        47
+      ],
+      "toe": [
+        140,
+        337
+      ],
+      "anchor": [
+        43,
+        253
+      ],
+      "scale": 0.43,
+      "rotation": -0.2,
+      "phase": 0
+    }
+  ],
+  "hierarchy": {
+    "root": [
+      "abdomen",
+      "thorax"
+    ],
+    "thorax": [
+      "head",
+      "fang-L",
+      "fang-R",
+      "eight hip joints"
+    ],
+    "hip": "knee",
+    "knee": "toe"
+  },
+  "jointCoverage": "whole continuous leg texture with two-bone smooth skinning across elbow, roots overlap behind carapace",
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6,
+      "basis": "M Idle 4 frames; gentle breathing, planted feet"
+    },
+    {
+      "id": "walk",
+      "label": "行走",
+      "duration": 0.8,
+      "basis": "M Move 6 frames; alternating support and swing, eight-leg adaptation"
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "duration": 0.8,
+      "basis": "M Attack 8 frames; crouch then mouth thrust, peak at frame 5"
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.55,
+      "basis": "M Hit 1 pose adapted with recoil and recovery"
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4,
+      "basis": "authored fold/collapse; M has DeathMotion=false"
+    }
+  ]
+}

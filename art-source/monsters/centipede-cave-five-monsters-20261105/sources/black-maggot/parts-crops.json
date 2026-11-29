@@ -1,0 +1,146 @@
+[
+  {
+    "id": "body",
+    "label": "连续甲壳躯干",
+    "file": "parts/body.png",
+    "crop": [
+      56,
+      9,
+      518,
+      379
+    ],
+    "size": [
+      462,
+      370
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "head",
+    "label": "头与颈部",
+    "file": "parts/head.png",
+    "crop": [
+      658,
+      62,
+      977,
+      353
+    ],
+    "size": [
+      319,
+      291
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "jaw",
+    "label": "成对口器",
+    "file": "parts/jaw.png",
+    "crop": [
+      1185,
+      195,
+      1369,
+      313
+    ],
+    "size": [
+      184,
+      118
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-0-0",
+    "label": "近侧前足",
+    "file": "parts/leg-0-0.png",
+    "crop": [
+      169,
+      429,
+      394,
+      699
+    ],
+    "size": [
+      225,
+      270
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-0-1",
+    "label": "近侧中足",
+    "file": "parts/leg-0-1.png",
+    "crop": [
+      699,
+      433,
+      892,
+      686
+    ],
+    "size": [
+      193,
+      253
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-0-2",
+    "label": "近侧后足",
+    "file": "parts/leg-0-2.png",
+    "crop": [
+      1192,
+      442,
+      1382,
+      679
+    ],
+    "size": [
+      190,
+      237
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-1-0",
+    "label": "远侧前足",
+    "file": "parts/leg-1-0.png",
+    "crop": [
+      199,
+      771,
+      367,
+      981
+    ],
+    "size": [
+      168,
+      210
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-1-1",
+    "label": "远侧中足",
+    "file": "parts/leg-1-1.png",
+    "crop": [
+      715,
+      769,
+      864,
+      975
+    ],
+    "size": [
+      149,
+      206
+    ],
+    "source": "parts-generated.png"
+  },
+  {
+    "id": "leg-1-2",
+    "label": "远侧后足",
+    "file": "parts/leg-1-2.png",
+    "crop": [
+      1203,
+      786,
+      1352,
+      973
+    ],
+    "size": [
+      149,
+      187
+    ],
+    "source": "parts-generated.png"
+  }
+]

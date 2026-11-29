@@ -1,0 +1,36 @@
+{
+  "revision": "character-panel-layout-fixed-20261104",
+  "assetRevision": "character-panel-faithful-20261104",
+  "receipts": [
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/atlas.png",
+      "runtime": "assets/resources/art/character-panel-faithful/atlas.png",
+      "sha256": "542374030fd41406ce6138184989d608063b6afb0e63942d13215ecf4bd7166e"
+    },
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/manifest.json",
+      "runtime": "assets/resources/data/character-panel-faithful.json",
+      "sha256": "79a38e0d8f3a9bbac3c3e10a630982a567d92481d8dbd17a2cbd05b44c3e59b8"
+    }
+  ],
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterPanelFaithful.ts": "97c857224ce6060b62eea35b86fcd2e98017fc233f5d7de65f2db6ae4fba41bc",
+    "assets/scripts/BottomNavigation.ts": "a05f027c96c6866499338afc1e8747b1d00f5be6fcd754a4829b5411b5be4ed8",
+    "assets/scripts/PopupManager.ts": "3065199671a478c720556fce698b4acd280d12d550347a6b2292f355f1b09349"
+  },
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  },
+  "layout": {
+    "popupWidth": 704,
+    "navigationVisualHeight": 96,
+    "navigationTouchHeight": 104,
+    "policy": "Keep shared navbar geometry and skin; selected first bay changes to its ordinary close icon only. Full-width popup uses uniformly scaled source art and fixed source border strips; short screens scroll the interior instead of shrinking the whole popup.",
+    "paperCoverage": "Only unprinted parchment stretches on tall screens; original bottom frame is fixed outside the content mask."
+  },
+  "artSource": "art-source/ui/character-panel-faithful-20261104/source.json",
+  "limitations": [
+    "IAB mouse/wheel verification; simulated touch, physical phone and separate Chrome/Edge sessions not tested this round."
+  ]
+}

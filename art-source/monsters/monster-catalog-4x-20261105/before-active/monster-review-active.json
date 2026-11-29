@@ -1,0 +1,14 @@
+{
+  "revision": "monster-review-sideview-20261105",
+  "source": "art-source/monsters/monster-review-sideview-20261105/registration.json",
+  "report": "reports/monster-review-sideview-20261105/verification.json",
+  "activeMonsterCount": 28,
+  "removedFromGameplay": [
+    "blackMaggot",
+    "centipede"
+  ],
+  "movement": "one movement action, displayed as 移动; unused historical source clips are archived",
+  "viewer": "MonsterTestViewer.ts; standalone render-only actor paused under monster-test owner",
+  "attackRevision": "sideview-attack-amplitude-20261105",
+  "attackSource": "art-source/monsters/sideview-attack-amplitude-20261105/registration.json"
+}

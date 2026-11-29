@@ -1,0 +1,97 @@
+{
+  "M": {
+    "name": "SRBB",
+    "skinId": 60175,
+    "bones": 32,
+    "slots": 15,
+    "source": {
+      "name": "SRBB",
+      "skinIds": [
+        60175
+      ],
+      "avatar": "Avatar/Spine/Monster/SRBB",
+      "textures": [
+        "E:\\game\\Top-Heroes-Original\\resources\\textures\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB_125223630097575053.png"
+      ],
+      "skeletons": [
+        "E:\\game\\Top-Heroes-Original\\resources\\texts\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB.skel_-3636731346520866864.bytes"
+      ],
+      "atlases": [
+        "E:\\game\\Top-Heroes-Original\\resources\\texts\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB.atlas_-6440718423358584178.txt"
+      ],
+      "inspection": {
+        "status": "unreviewed; inspect before selecting"
+      }
+    },
+    "hashes": {
+      "E:\\game\\Top-Heroes-Original\\resources\\texts\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB.skel_-3636731346520866864.bytes": "4913eed3415479452cb4560c8ddd4d67e1ca57c6f6ffa3088d8a2aa5e1d2cc7b",
+      "E:\\game\\Top-Heroes-Original\\resources\\texts\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB.atlas_-6440718423358584178.txt": "01189413871364a45e251c56daa8caf9b57d0422aa430118b4430fa2d7702f24",
+      "E:\\game\\Top-Heroes-Original\\resources\\textures\\SRBB.prefab(c519a62f1654079aa7f9b1ef00248ef8)_0b5301d21ac8\\SRBB_125223630097575053.png": "dab72eeb49ca001abf7b9383315dde6fa848eafe6a147f8f1e8276c43edb18cb"
+    }
+  },
+  "actions": [
+    {
+      "name": "attack",
+      "duration": 0.800000011920929
+    },
+    {
+      "name": "die",
+      "duration": 1.8333333730697632
+    },
+    {
+      "name": "idle",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "run",
+      "duration": 0.5333333611488342
+    },
+    {
+      "name": "skill0",
+      "duration": 1.5
+    },
+    {
+      "name": "stun",
+      "duration": 2
+    },
+    {
+      "name": "walk",
+      "duration": 1
+    }
+  ],
+  "export": {
+    "maxWorldMatrixDifference": 0,
+    "samples": 427,
+    "originalCurvesPreserved": true,
+    "removedOriginalArtTimelines": {
+      "attack": {
+        "deform": 16,
+        "attachment": 15
+      },
+      "die": {
+        "deform": 16,
+        "attachment": 15
+      },
+      "idle": {
+        "deform": 16,
+        "attachment": 15
+      },
+      "run": {
+        "deform": 5,
+        "attachment": 13
+      },
+      "skill0": {
+        "deform": 16,
+        "attachment": 15
+      },
+      "stun": {
+        "deform": 2,
+        "attachment": 4
+      },
+      "walk": {
+        "deform": 4,
+        "attachment": 11
+      }
+    }
+  }
+}

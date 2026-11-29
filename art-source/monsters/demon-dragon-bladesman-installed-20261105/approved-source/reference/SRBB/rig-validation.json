@@ -1,0 +1,41 @@
+{
+  "runtime": "Cocos Creator 3.8.8 / Spine 3.8 WASM",
+  "bones": 32,
+  "slots": 15,
+  "bounds": [
+    -172.25238037109375,
+    -128.2134246826172,
+    276.5672607421875,
+    245.6470489501953
+  ],
+  "animations": {
+    "attack": {
+      "duration": 0.800000011920929,
+      "sampledFrames": 25
+    },
+    "die": {
+      "duration": 1.8333333730697632,
+      "sampledFrames": 56
+    },
+    "idle": {
+      "duration": 1.3333333730697632,
+      "sampledFrames": 41
+    },
+    "run": {
+      "duration": 0.5333333611488342,
+      "sampledFrames": 17
+    },
+    "skill0": {
+      "duration": 1.5,
+      "sampledFrames": 46
+    },
+    "stun": {
+      "duration": 2,
+      "sampledFrames": 61
+    },
+    "walk": {
+      "duration": 1,
+      "sampledFrames": 31
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": "red-snake-natural-20261104",
+  "id": "redSnake",
+  "body": [
+    180,
+    185
+  ],
+  "item": {
+    "id": "redSnake",
+    "name": "红蛇",
+    "skeleton": "spine/red-snake-compact-20261104/RedSnakeCompact",
+    "spawnKey": "redSnakeSpawns"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompact.png",
+      "master": "art-source/monsters/red-snake-natural-20261104/RedSnakeCompact.png",
+      "sha256": "42d57c0b2c15b833af4ced55f0ffd7a13f3bfe7e7e202c01ca86eb0e307e1bcd"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.atlas",
+      "master": "art-source/monsters/red-snake-natural-20261104/RedSnakeCompactPixels.atlas",
+      "sha256": "b03701eef2e1b1754a2866f6fdd8df8965429124a675598c2c7c9ee6a0150699"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.skel",
+      "master": "art-source/monsters/red-snake-natural-20261104/RedSnakeCompactPixels.skel",
+      "sha256": "c48c866eb9f9c96f83285655c3c3971e34246be60dfb553e7b182e98139e1707"
+    }
+  ],
+  "design": "Slightly flatter reptilian head, neutral closed mouth, red cheek and cream underside. Legacy compact structure with current red diamond appearance retained.",
+  "structureSource": "Project retained legacy spine/red-snake/RedSnakePixels.skel; original 19-bone weighted body and head meshes.",
+  "appearanceSource": "head-generated.png edited from head-edit-target.png; previous body texture retained",
+  "animationMethod": "Original walk/attack/hurt/die payloads unchanged; idle/run sampled at60fps to clear only head deform; head follows original she11 rotation and translation.",
+  "combat": "Existing redSnake unit610036/projectile61003601, HP150/attack8/speed1.55/400ms hit/800ms attack baseline, 2.2s drops/5s respawn unchanged.",
+  "sourceOutput": "E:\\game\\Project\\art-source\\monsters\\red-snake-natural-20261104",
+  "successfulImageGenerations": 1,
+  "sourcePrompts": [
+    "prompt-head.txt"
+  ],
+  "repair": "Original alpha remains exact; body RGB unchanged. Head mesh rigid on she11, .96 x .90 relative proportions, neck-cap blend, head-specific idle/run deform cleared.",
+  "previousVersion": "red-snake-join-fix-20261104",
+  "generationMode": "built-in ChatGPT image_gen, no separately billed AI API"
+}

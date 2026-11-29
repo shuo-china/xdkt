@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "changed": [
+    "assets/resources/maps/mengzhong-natural/ground-1-2.png",
+    "assets/resources/maps/mengzhong-natural/ground-2-2.png",
+    "assets/resources/maps/mengzhong-natural/ground-3-2.png",
+    "assets/resources/maps/mengzhong-natural/ground-4-2.png",
+    "assets/resources/maps/mengzhong-natural/ground-1-3.png",
+    "assets/resources/maps/mengzhong-natural/ground-2-3.png",
+    "assets/resources/maps/mengzhong-natural/ground-3-3.png",
+    "assets/resources/maps/mengzhong-natural/ground-4-3.png",
+    "assets/resources/data/maps/mengzhong.json"
+  ],
+  "concurrentChangesPreserved": [
+    "assets/scripts/BloodstoneUpgradePanel.ts",
+    "assets/scripts/BottomNavigation.ts",
+    "assets/scripts/BottomPopup.ts",
+    "assets/scripts/DemoGame.ts",
+    "assets/scripts/MembershipUpgradePanel.ts",
+    "assets/scripts/PopupManager.ts",
+    "assets/scripts/ReferencePopup.ts",
+    "assets/scripts/ReturnToTown.ts"
+  ],
+  "concurrentCurrentSha256": {
+    "assets/scripts/BloodstoneUpgradePanel.ts": "bfc942e097a228dac76e3945c8abb11a061fe1161e3f1a0a79296031151ac575",
+    "assets/scripts/BottomNavigation.ts": "7cc504a110461f42ba3405cfc28f7f64ba6bc1dd9a90a15ef11f3dba77aaec58",
+    "assets/scripts/BottomPopup.ts": "e7151bdd0716139d4aa9dc49adfb6d8b3f7f169f5b91442a0397929ec562e900",
+    "assets/scripts/DemoGame.ts": "274014a366c31cacd662e999898333f4aa279dc94c9b3ff3c40d9089966882c6",
+    "assets/scripts/MembershipUpgradePanel.ts": "f77d1e83b0acf3d906909891b012b51fca248d46372fa8ca378981fefb095c1e",
+    "assets/scripts/PopupManager.ts": "e35101b8d5d49e12065cd84b4616debb6b76a13c99e492cbf2d1f25ea28f6dee",
+    "assets/scripts/ReferencePopup.ts": "bc19e2b7bd65192a17314ce2336a4601d30ec4082492dc532fdc749c18f9f354",
+    "assets/scripts/ReturnToTown.ts": "01ef8de0e767741f8a0bfe96f35175235dc483d87ac75c1d31403a392ed9c515"
+  },
+  "concurrentSourceFunctionsCertified": false,
+  "added": 0,
+  "deleted": 0,
+  "otherProjectAssetsPreserved": 5253,
+  "demoAssetsPreserved": 17910,
+  "layoutUnchanged": true,
+  "collisionUnchanged": true,
+  "propsUnchanged": true,
+  "npcFunctionsUnchanged": true,
+  "sourceGenerationCalls": 0,
+  "externalApiCalls": 0
+}

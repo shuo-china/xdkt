@@ -1,0 +1,21 @@
+{
+  "scope": "User latest: appearance only; clicking has no response. No ranking data/popup/handlers/bubble.",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "viewportWidths": [
+    1280,
+    390,
+    320
+  ],
+  "actorRadius": 0.54,
+  "preserve": "all 93 original props, native floor including both ponds and soft road shoulders, walls, spawn, portal, 7 NPC <=6 timelines, icons/services, saves/economy",
+  "newArt": "one compact ranking noticeboard, original built-in imagegen, transparent alpha, U+ grid facing, uniform scale and whole-art centred into 2x2 ground diamond",
+  "placement": "Map user red rectangle through matched native crystal image; align visible artwork inside that rectangle and nearest fitting logical ground tile",
+  "collision": "Only two ground support posts; native actual-radius all-domain connectivity and old/new-region routes"
+}

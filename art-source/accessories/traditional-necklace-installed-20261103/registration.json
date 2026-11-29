@@ -1,0 +1,63 @@
+{
+  "version": "traditional-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-traditional-necklace-8x-20261103",
+    "name": "传统项链",
+    "kind": "necklace",
+    "equipId": "traditional-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-traditional-necklace-8x-20261103",
+    "width": 224,
+    "height": 176,
+    "displayRotation": 0,
+    "rank": 5,
+    "tier": "入门",
+    "attack": [
+      0,
+      0
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/02_装备/名称参考图/传统项链_items_237.png",
+  "sourceSubject": [
+    28,
+    22
+  ],
+  "scale": 8,
+  "outputSize": [
+    224,
+    176
+  ],
+  "rankPolicy": "Append order within the existing necklace category; not a level or rarity.",
+  "attackSource": {
+    "file": "outputs/mir-cisha-reference-20261027/source/OpenMir2/configs/items/accessories/传统项链.json",
+    "attack": [
+      0,
+      0
+    ],
+    "snapshot": "original-item-stats.json",
+    "marker": "\"min_attack\": 0,",
+    "description": "Archived OpenMir2 Traditional Necklace looks=237, explicit min_attack=0 and max_attack=0; classic table attack column blank."
+  },
+  "archivedOnly": {
+    "level": 3,
+    "durability": 8,
+    "weight": 1,
+    "accuracy": 1,
+    "alternateReferenceDefense": [
+      0,
+      1
+    ],
+    "note": "Classic table accuracy+1 and OpenMir2 defense0-1 differ; both archived only. Runtime uses verified attack0-0, no new stat mechanics."
+  },
+  "tier": "入门",
+  "tierPolicy": "Project presentation grade requested by user; follows existing ring/bracelet progression. Not a claim of original-game rarity. Attack and all other item fields unchanged.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-traditional-necklace-8x-20261103.png",
+      "master": "art-source/accessories/traditional-necklace-installed-20261103/传统项链.png",
+      "sha256": "24b706ec27760d67a2cf4a70ac7a830a46a3ccc11aae1a18d050770e496ff67a"
+    }
+  ],
+  "tierSource": "art-source/accessories/necklace-tiers-20261103/source.json"
+}

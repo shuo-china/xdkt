@@ -1,0 +1,10 @@
+import json,hashlib
+from pathlib import Path
+P=Path('.');Q=P/'reports/idle-three-recheck-20261113';B=P/'art-source/monsters/idle-three-stable-20261113';read=lambda p:json.loads(p.read_text('utf-8-sig'));r=read(Q/'receipt.json');oldactive=read(B/'before/art-source/monsters/frame-animation-active.json');active=read(P/'art-source/monsters/frame-animation-active.json');checks=[]
+for id,rec in r.items():
+ old=read(B/'before'/rec['runtime']);new=read(P/rec['runtime']);assert old['animations']==new['animations'];assert all(v==new['skins'][0]['attachments']['frame'][k] for k,v in old['skins'][0]['attachments']['frame'].items() if not k.startswith('idle_'))
+ for path,sha in oldactive['monsters'][id]['files'].items():
+  if path!=rec['runtime']:assert hashlib.sha256((P/path).read_bytes()).hexdigest()==sha,path
+ checks.append({'id':id,'onlyIdleRegionPoseMappingChanged':True,'otherRuntimeFileHashesUnchanged':True})
+summary={'passed':read(Q/'browser-after.json')['passed'],'cause':'Source idle has nonuniform torso sway and scorpion tail excursion while world foot footprint/actor position are stable; prior constant-bottom check missed perceived body drift. No whole-body translation introduced.','fix':'Conservative stable-pose ping-pong idle; 12 timeline slots for evilCentipede/scorpion and 10 for corpseKing, original durations. 4/4/5 distinct approved existing poses. Natural restrained breathing remains.','checks':checks,'compiledHTTP':read(Q/'compiled-http-final.json'),'tests':{'typecheck':'passed','npmTest':'passed','monsterGuard':'passed','build':'passed','runtime':'3 monsters x 2 viewports x catalog/field x 3 loops, matching source pose mapping and offsets, no page errors','verifyResources':'Blocked by pre-existing missing source for assets/resources/art/character-detail-first-installed-20261113/character-clean.png'},'backup':B.as_posix(),'records':r}
+(Q/'final-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));print('PASS exact non-idle and PNG/atlas unchanged; all six runtime cases passed')

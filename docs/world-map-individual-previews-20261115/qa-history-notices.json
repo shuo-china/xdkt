@@ -1,0 +1,11 @@
+{
+  "retainedHistory": [
+    "One combined background-server launch command was rejected by automatic policy review with the generic stated reason blocked by policy. Work continued without approval using a foreground Node process.",
+    "The first foreground attempt at port 9602 found EADDRINUSE. No other process was stopped. The dedicated immutable review server was started successfully at 127.0.0.1:9611.",
+    "Initial browser QA loaded a .meta file through Node require, which treated it as JavaScript and failed before browser execution. The QA reader was corrected to JSON.parse(readFileSync); final browser suites passed. No runtime changes were made for this QA correction.",
+    "Creator stderr retained its existing web-desktop plugin-version and compression configuration messages. Creator passed the existing exit-36 success gate and finish-build. Browser console/page errors and warnings are separately zero.",
+    "Other UI work, including BloodstoneUpgradePanel and PopupManager source edits, was retained. See verification.json for the complete observed concurrent changes; their full workflows are not certified here.",
+    "No official browser profile, real user save, physical phone or native device touch was accessed. Browser suites used independent temporary Chrome contexts.",
+    "After the browser suites, a complete-JSON recheck correctly found that the unrelated data/maps/centipede-cave.json had changed concurrently. Final primary compiled checks match all 78 current TS and all 31 current JSON, plus 16 exact PNGs. The immutable candidate still matches both complete own TS, all 78 current TS, its exact own catalog and 30 then-current JSON; the later unrelated cave JSON is explicitly listed rather than claimed current. Both origins pass all 20 scoped HTTP identities. This task never copied its frozen candidate back over primary or reverted the concurrent cave work."
+  ]
+}

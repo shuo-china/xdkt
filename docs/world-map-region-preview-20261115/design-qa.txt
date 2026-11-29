@@ -1,0 +1,13 @@
+world-map-region-preview-20261115
+
+User choice: retain approved world-map art style and use a Mengzhong castle landmark close-up.
+Title 90 -> 78 design px (13.333% smaller); native source rectangle 393,525,441,222, excludes neighbouring forest text and lower name plaque. Focused preview preserves 441:222 aspect, height 330, width 655.54054 design px. The existing 928x1120 outer modal and responsive limits remain.
+Only Mengzhong uses the focused layout. Resource heading/row move within the existing card; opening other regions restores the original preview layout. All region-name labels use the same smaller title size.
+
+Visual review: primary 390 and 1280, plus short 320 and the nine viewport/DPR screenshot set. No unwanted region text, preview stretching or title/resource overlap observed. Both complete changed TS and original PNG identities verified in compiled build.
+
+Validation: typecheck and complete npm test passed; Creator exit-36 gate and finish-build completed. Nine viewport/DPR cases with 72 real region clicks passed; main 390/1280 additionally passed. Console/page errors and warnings: zero. Confirm spends no resources; full storage preserved through close, resize, reopen and reload.
+
+See qa-history-notices.json for failed initial check and concurrent-build limits.
+
+Concurrent successor: world-map-footer-rim-match-20261115 remains the authoritative world-map active pointer and inherits this task. Current selection method equals this immutable registered method; current WorldMapTravelModal.ts matches its exact registered SHA. The isolated build was not published over newer UI. Latest primary 390/1280 checks were repeated after the successor and passed. Final compiled identity counts and limits are in compiled-primary.json and compiled.json.

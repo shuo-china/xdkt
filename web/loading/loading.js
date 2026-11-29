@@ -1,0 +1,125 @@
+(function () {
+    // Cocos's polyfill needs a global binding before it takes its CSP-sensitive fallback.
+    if (!('regeneratorRuntime' in window)) window.regeneratorRuntime = undefined;
+
+    let phase = 'home';
+    let destination = '';
+    let message = '正在加载游戏…';
+    let percent = 0;
+    let failure = '';
+    let exportSave = null;
+    let repairSave = null;
+    let repairLocal = null;
+    let slow = false;
+    let timer;
+    let resumeDownload = null;
+    let downloadIssue = '';
+
+    function render() {
+        const panel = document.getElementById('taptap-startup');
+        if (!panel) return;
+        panel.hidden = phase === 'hidden';
+        if (panel.hidden) return;
+        panel.dataset.phase = phase;
+        panel.querySelector('.loading-destination').textContent = destination;
+        const status = panel.querySelector('.loading-status');
+        const text = failure || downloadIssue || message;
+        if (status.textContent !== text) status.textContent = text;
+        panel.querySelector('progress').value = percent;
+        panel.querySelector('.loading-percent').textContent = percent + '%';
+        const retry = panel.querySelector('.loading-retry');
+        retry.textContent = resumeDownload && !failure ? '继续下载' : '重新加载';
+        retry.hidden = !failure && !slow && !resumeDownload;
+        const saveButton = panel.querySelector('.loading-save-export');
+        if (saveButton) saveButton.hidden = !exportSave;
+        panel.dataset.saveFailure = exportSave ? 'yes' : 'no';
+        panel.querySelector('.loading-local-repair').hidden = !repairLocal;
+        panel.querySelector('.loading-save-manage').hidden = !repairSave;
+    }
+    function watch() {
+        clearTimeout(timer);
+        slow = false;
+        timer = setTimeout(function () { slow = true; render(); }, 35000);
+    }
+    function fail(code, detail, onExport, onRepair, onLocalRepair) {
+        if (phase === 'hidden' || failure) return;
+        repairSave = onRepair || null;
+        repairLocal = onLocalRepair || null;
+        failure = detail || '游戏加载失败（' + code + '）';
+        exportSave = onExport || null;
+        clearTimeout(timer);
+        render();
+    }
+    function ready() {
+        clearTimeout(timer);
+        phase = 'hidden';
+        render();
+    }
+    function continueDownload() {
+        if (!resumeDownload || failure) return;
+        const resume = resumeDownload;
+        resumeDownload = null;
+        downloadIssue = '';
+        message = '正在下载游戏资源…';
+        watch();
+        render();
+        resume();
+    }
+    window.gameLoading = {
+        progress: function (value, text) {
+            const next = Math.max(percent, Math.min(100, Math.round(value)));
+            if (phase !== 'hidden' && !failure && !resumeDownload) watch();
+            percent = next;
+            message = text;
+            render();
+        },
+        retryingResources: function () {
+            if (phase !== 'home' || failure || resumeDownload) return;
+            message = '网络连接不稳定，正在重试…';
+            watch();
+            render();
+        },
+        waitForResourceRetry: function (issue) {
+            clearTimeout(timer);
+            slow = false;
+            downloadIssue = issue + '，请检查网络后继续下载';
+            return new Promise(function (resolve) { resumeDownload = resolve; render(); });
+        },
+        travel: function (name) {
+            phase = 'travel';
+            destination = name;
+            message = '正在准备传送…';
+            percent = 0;
+            failure = '';
+            exportSave = null;repairSave = null;repairLocal = null;
+            watch();
+            render();
+        },
+        ready: ready,
+        fail: fail,
+    };
+    window.addEventListener('error', function (event) {
+        if (phase === 'home' && (event.target instanceof HTMLScriptElement || event instanceof ErrorEvent)) fail('H5-SCRIPT');
+    }, true);
+    window.addEventListener('unhandledrejection', function () { if (phase === 'home') fail('H5-ENGINE'); });
+    window.addEventListener('online', continueDownload);
+    document.addEventListener('DOMContentLoaded', function () {
+        const panel = document.getElementById('taptap-startup');
+        panel.querySelector('.loading-retry').addEventListener('click', function () {
+            if (resumeDownload && !failure) continueDownload();
+            else location.reload();
+        });
+        const saveButton = panel.querySelector('.loading-save-export');
+        panel.querySelector('.loading-local-repair').addEventListener('click', async function () {
+            try { if(repairLocal)await repairLocal(); }
+            catch(e){failure=e instanceof Error?e.message:'旧档暂不可用，请重试。';render();}
+        });
+        panel.querySelector('.loading-save-manage').addEventListener('click', async function () {
+            try { if(repairSave)await repairSave(); }
+            catch(e){failure=e instanceof Error?e.message:'云备份暂不可用，请重试。';render();}
+        });
+        if (saveButton) saveButton.addEventListener('click', function () { if (exportSave) exportSave(); });
+        render();
+    });
+    watch();
+})();

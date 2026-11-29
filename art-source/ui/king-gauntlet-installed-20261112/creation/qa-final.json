@@ -1,0 +1,58 @@
+{
+  "path": "E:\\game\\outputs\\king-gauntlet-20261112\\king-gauntlet-clockwise-512.png",
+  "size": [
+    512,
+    512
+  ],
+  "mode": "RGBA",
+  "alphaBoundsByThreshold": {
+    "0": [
+      10,
+      0,
+      501,
+      512
+    ],
+    "3": [
+      10,
+      0,
+      501,
+      512
+    ],
+    "8": [
+      10,
+      0,
+      501,
+      512
+    ],
+    "16": [
+      11,
+      0,
+      501,
+      512
+    ],
+    "32": [
+      11,
+      0,
+      500,
+      512
+    ],
+    "128": [
+      11,
+      0,
+      500,
+      512
+    ]
+  },
+  "alphaRange": [
+    0,
+    255
+  ],
+  "sha256": "b5ab3df10d66394d86b97833bda68ea02e5547f1cb72536ceb15fee9068f1543",
+  "generatedWith": "built-in image_gen",
+  "prompts": [
+    "prompt-v1.txt",
+    "prompt-v2-five-fingers.txt",
+    "prompt-v3-clockwise.txt"
+  ],
+  "installedToGame": false
+}

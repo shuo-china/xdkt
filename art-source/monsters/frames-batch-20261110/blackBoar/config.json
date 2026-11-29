@@ -1,0 +1,414 @@
+{
+  "id": "blackBoar",
+  "name": "BlackBoarFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 249,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-111",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Charcoal upright tusked boar, studded club, alternating hoof strides, overhead smash, backward supine death. Slight pose drift."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            229,
+            229,
+            456
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            229,
+            458,
+            456
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            229,
+            687,
+            456
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            229,
+            915,
+            456
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            915,
+            229,
+            1145,
+            456
+          ],
+          "position": [
+            28,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            456
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            456,
+            229,
+            687
+          ],
+          "position": [
+            29,
+            27
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            456,
+            458,
+            687
+          ],
+          "position": [
+            29,
+            27
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            456,
+            687,
+            687
+          ],
+          "position": [
+            29,
+            27
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            456,
+            907,
+            687
+          ],
+          "position": [
+            29,
+            27
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            907,
+            456,
+            1145,
+            687
+          ],
+          "position": [
+            20,
+            27
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            456,
+            1374,
+            687
+          ],
+          "position": [
+            29,
+            27
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            916,
+            0,
+            1145,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            0,
+            1374,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            687,
+            913,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            913,
+            687,
+            1142,
+            916
+          ],
+          "position": [
+            26,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1142,
+            687,
+            1374,
+            916
+          ],
+          "position": [
+            26,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

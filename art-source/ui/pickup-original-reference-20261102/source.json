@@ -1,0 +1,103 @@
+{
+  "version": "pickup-original-reference-20261102",
+  "purpose": "Original-resource reference preview requested by user, separate from Top Heroes skin",
+  "imageGenerationCalls": 0,
+  "receipts": [
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_ma_9beac342d419\\UI_Main_white_rect_round_-3269885984356012250.png",
+      "master": "art-source/ui/pickup-original-reference-20261102/background.png",
+      "runtime": "assets/resources/art/pickup-original/background.png",
+      "sha256": "fe67f675727e1fee3d9d75950ffdab7bea8f26dab3161fe3e2d5e7e77dbe7a4d"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Coin_3478976132497754467.png",
+      "master": "art-source/ui/pickup-original-reference-20261102/gold.png",
+      "runtime": "assets/resources/art/pickup-original/gold.png",
+      "sha256": "79518d3246c2b8db252d55ee5126aedb682435f2a17ef905f156ea1665f8103a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\local_atlas_assets_assets_02_content_local_atlas_atlas_ui_co_4d004a978c09\\UI_Icon_Currency_Exp_5378858931810703572.png",
+      "master": "art-source/ui/pickup-original-reference-20261102/experience.png",
+      "runtime": "assets/resources/art/pickup-original/experience.png",
+      "sha256": "6e703e6d1350116e49d93d8874f3babfe6cb3f3d94fa216e303b5b479b0f489a"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\textures\\__data_94d34adebbf8\\UI_Icon_Equipment_1_Sword_5395860383411763469.png",
+      "master": "art-source/ui/pickup-original-reference-20261102/sword.png",
+      "runtime": "assets/resources/art/pickup-original/sword.png",
+      "sha256": "6e59194b867683c02dd138c4e8b480541e1424a2f9e17626e2f69a24b72a318f"
+    },
+    {
+      "original": "E:\\game\\Lets-Go-Legends-Original\\resources\\fonts\\local_font_assets_all_54478b3c86c7\\Font_Common_Hakgyoansim Allimjang TTF B_4630420659962035073.ttf",
+      "master": "art-source/ui/pickup-original-reference-20261102/font.ttf",
+      "runtime": "assets/resources/art/pickup-original/font.ttf",
+      "sha256": "6c99fc277790f100a44908e27d68cb2d2060fd56690d0085cc562c85898a149f"
+    }
+  ],
+  "originalPrefab": "E:\\game\\Lets-Go-Legends-Original\\resources\\structures\\local_ui_assets_assets_02_content_local_ui_display_alarmdrop_600faf8ee836\\objects.json",
+  "originalAnimation": "E:\\game\\Lets-Go-Legends-Original\\resources\\structures\\local_ui_files_assets_all_e8c20d862492\\objects.json",
+  "originalLayout": {
+    "referenceWidth": 1080,
+    "anchor": "top center",
+    "position": [
+      -540,
+      -633
+    ],
+    "container": [
+      300,
+      495
+    ],
+    "slot": [
+      220,
+      60
+    ],
+    "spacing": 15,
+    "item": [
+      80,
+      80
+    ],
+    "background": [
+      109.42999267578125,
+      0,
+      238.86000061035156,
+      70
+    ],
+    "backgroundColor": [
+      0,
+      0,
+      0,
+      100
+    ],
+    "icon": [
+      40,
+      0,
+      61,
+      61
+    ],
+    "text": [
+      86.19999694824219,
+      0,
+      136.61000061035156,
+      61
+    ],
+    "textColor": [
+      248,
+      255,
+      0
+    ],
+    "fontSize": 35,
+    "scales": [
+      0.9,
+      0.85,
+      0.8,
+      0.75,
+      0.7
+    ]
+  },
+  "animation": "Original streamed cubic coefficients, 1.25 second ActiveOff; one queue entry per reference 60Hz frame",
+  "limitations": [
+    "Unity TMP SDF material is rendered using its original TTF in Cocos; no claim of cross-engine pixel identity",
+    "Original sword icon is the original base sword, not Project wood sword",
+    "Preview sample amounts only; no reward settlement"
+  ]
+}

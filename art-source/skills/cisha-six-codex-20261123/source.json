@@ -1,0 +1,92 @@
+{
+  "art_source": "existing",
+  "master": "art-source/skills/cisha-six-codex-20261123/atlas.png",
+  "sha256": "d2f492e33d2141cd080d2fecd9953eeea5d65bf585b8b25f7ab037a7ddc0aa73",
+  "runtime": "assets/resources/art/cisha-extension.png",
+  "sources": [
+    "art-source/skills/gongsha-style-only-20261123/before.png",
+    "art-source/skills/cisha-style-only-20261123/atlas.png"
+  ],
+  "rightFrames": 6,
+  "left": "runtime horizontal mirror",
+  "frames": [
+    {
+      "frame": 1,
+      "timeMs": 0,
+      "body": "hum-3816",
+      "weapon": "weapon-29016",
+      "effect": "magic-1430",
+      "offset": [
+        9,
+        -51
+      ],
+      "nativeOffsetFromSharedLight": [
+        0,
+        -8
+      ]
+    },
+    {
+      "frame": 2,
+      "timeMs": 85,
+      "body": "hum-3817",
+      "weapon": "weapon-29017",
+      "effect": "magic-1431",
+      "offset": [
+        -50,
+        -92
+      ],
+      "nativeOffsetFromSharedLight": [
+        -1,
+        -7
+      ]
+    },
+    {
+      "frame": 3,
+      "timeMs": 170,
+      "body": "hum-3818",
+      "weapon": "weapon-29018",
+      "effect": "magic-1432",
+      "offset": [
+        -42,
+        -85
+      ],
+      "nativeOffsetFromSharedLight": [
+        -2,
+        -6
+      ]
+    },
+    {
+      "frame": 4,
+      "timeMs": 255,
+      "body": "hum-3819",
+      "weapon": "weapon-29019",
+      "effect": "magic-1433",
+      "offset": [
+        -32,
+        -70
+      ]
+    },
+    {
+      "frame": 5,
+      "timeMs": 340,
+      "body": "hum-3820",
+      "weapon": "weapon-29020",
+      "effect": "magic-1434",
+      "offset": [
+        13,
+        -71
+      ]
+    },
+    {
+      "frame": 6,
+      "timeMs": 425,
+      "body": "hum-3821",
+      "weapon": "weapon-29021",
+      "effect": "magic-1435",
+      "offset": [
+        38,
+        -92
+      ]
+    }
+  ]
+}

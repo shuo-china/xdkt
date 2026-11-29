@@ -1,0 +1,36 @@
+{
+  "revision": "town-bubble-icons-20261113",
+  "previousSource": {
+    "revision": "mengzhong-npc-interactions-installed-20261105",
+    "source": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json",
+    "tool": "tools/town-interactions.py",
+    "townLayoutOverrideSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+    "originalArtAnimatedNpcSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json"
+  },
+  "runtime": {
+    "assets/resources/data/mengzhong-npcs.json": "54b057faef97f441471505d56597680f20ddedc0e3d8608ea0c62c50c752e288",
+    "assets/scripts/TownInteractionUi.ts": "50cf2367453b8be01abf4a46136850a8a90aba44afef15276e50e673a9b71ec0",
+    "assets/scripts/MengzhongNpcDialogue.ts": "fcabe47ecde8424df8cf85f90e37452f17d386f6bcefa3810008fb0c3fe9415b",
+    "assets/resources/art/town-bubble-icons-20261113/accessory.png": "fe3e0a9159d3eb17293daf0fd3576503b902b6b144790a39e3126ff5fe56ba26",
+    "assets/resources/art/town-bubble-icons-20261113/armor.png": "14c0accf987650d7b183994fe9311388acc2e53350d62b9eab98dec851da530c",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png": "c2ad06d3ef8685b8d9711042993f79d4fa88a9ee545ee6ea4f72aa8ba94099e9"
+  },
+  "ownChanged": [
+    "assets/resources/data/mengzhong-npcs.json",
+    "assets/scripts/TownInteractionUi.ts",
+    "assets/scripts/MengzhongNpcDialogue.ts"
+  ],
+  "added": [
+    "assets/resources/art/town-bubble-icons-20261113.meta",
+    "assets/resources/art/town-bubble-icons-20261113/accessory.png",
+    "assets/resources/art/town-bubble-icons-20261113/accessory.png.meta",
+    "assets/resources/art/town-bubble-icons-20261113/armor.png",
+    "assets/resources/art/town-bubble-icons-20261113/armor.png.meta",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png.meta"
+  ],
+  "newGenerationCalls": 3,
+  "mapSha256": "94486754d3b78fe421a99730841c6e80685981a75b31579f1dc70fecef6f5db2",
+  "npcAnimationRevision": "town-npc-six-frame-cap-20261113",
+  "scope": "Icon-only teleport and all seven NPC bubbles; three generated merchant pictograms; layout, <=6-frame NPCs, service IDs and economy unchanged"
+}

@@ -1,0 +1,94 @@
+{
+  "revision": "lost-desert-four-monsters-20261105",
+  "placements": {
+    "redBoarSpawns": [
+      {
+        "x": 77.75,
+        "y": 24.25
+      }
+    ],
+    "blackBoarSpawns": [
+      {
+        "x": -9.25,
+        "y": 11.25
+      }
+    ],
+    "whiteBoarSpawns": [
+      {
+        "x": 67.75,
+        "y": 80.25
+      }
+    ],
+    "blackMaggotSpawns": [
+      {
+        "x": -56.25,
+        "y": -20.75
+      }
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-boar/RedBoarPixels.atlas",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/red-boar/RedBoarPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/red-boar/RedBoarPixels.atlas",
+      "sha256": "6dc8264264809774266b9a398034c6e03b1cab5d1513ad9b52e677485ad33927"
+    },
+    {
+      "runtime": "assets/resources/spine/red-boar/RedBoar.png",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/red-boar/RedBoar.png",
+      "source": "E:/game/Demo/assets/resources/spine/red-boar/RedBoar.png",
+      "sha256": "5d0f800fa2196768a367a1312bdf36c11d412177f9d3cd89de77b491b862223e"
+    },
+    {
+      "runtime": "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/red-boar/RedBoarPixels.json",
+      "source": "E:/game/Demo/assets/resources/spine/red-boar/RedBoarPixels.json",
+      "sha256": "579b83aa5bf86731eafe56b377c927cff980f5a44536ce64828d259499fe2321"
+    },
+    {
+      "runtime": "assets/resources/spine/black-boar/BlackBoarPixels.atlas",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/black-boar/BlackBoarPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/black-boar/BlackBoarPixels.atlas",
+      "sha256": "1dd7264e7cd2e73b79add1f707f68f42f8c690ce6e80bf1f23ba007a3e5ae522"
+    },
+    {
+      "runtime": "assets/resources/spine/black-boar/BlackBoar.png",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/black-boar/BlackBoar.png",
+      "source": "E:/game/Demo/assets/resources/spine/black-boar/BlackBoar.png",
+      "sha256": "091cb6295e1333a8778499233d57099591348f32694064b376619b970a8105fa"
+    },
+    {
+      "runtime": "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/black-boar/BlackBoarPixels.json",
+      "source": "E:/game/Demo/assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "sha256": "faf4dd9648554cf4fe46d8631d4003b975928bf6e42ec06da4babc44538e63aa"
+    },
+    {
+      "runtime": "assets/resources/spine/white-boar/WhiteBoarPixels.atlas",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/white-boar/WhiteBoarPixels.atlas",
+      "source": "E:/game/Demo/assets/resources/spine/white-boar/WhiteBoarPixels.atlas",
+      "sha256": "a7eadf0406ccec2e0bb81b9b91ee9ad38d28f4be6abb623b357eff13d3a83290"
+    },
+    {
+      "runtime": "assets/resources/spine/white-boar/WhiteBoar.png",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/white-boar/WhiteBoar.png",
+      "source": "E:/game/Demo/assets/resources/spine/white-boar/WhiteBoar.png",
+      "sha256": "f52559e5b439cf061c05d74778ba7ed1a74589a65da6b24a35b9e9ae85d5af8e"
+    },
+    {
+      "runtime": "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "master": "art-source/monsters/lost-desert-four-monsters-20261105/masters/white-boar/WhiteBoarPixels.json",
+      "source": "E:/game/Demo/assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "sha256": "5e8615103269d2307d8b346c674c375c1c5dba5ee94dd99566c8d9a6a081586f"
+    }
+  ],
+  "reusedBlackMaggot": "art-source/monsters/cave-five-active.json",
+  "quantityPolicy": "One each, following preceding user-approved cave pattern",
+  "unusedSourcePoint": {
+    "x": 48.75,
+    "y": -16.75
+  },
+  "newImageGeneration": 0,
+  "mapRevisionPreserved": "lost-desert-ground-details-20261104",
+  "combat": "Exact Demo boar contracts and existing 4/3 attack playback; existing Project maggot, damage, drops and respawn rules unchanged."
+}

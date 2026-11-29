@@ -1,0 +1,25 @@
+Project 背包 · backpack-panel-20261105
+
+用户确认：底部第四个位置增加背包，只展示实际拥有的非装备物品。
+
+底栏次序：人物 / 技能 / 装备 / 背包 / 商店。
+背包沿用现有 PopupShell 皮肤和五列格；支持数量、原生滚动、只读详情、Esc/遮罩逐层返回、底栏切换与暂停。
+装备页、固定魔血石、回收、战斗公式与装备存档不变。
+
+物品定义：assets/resources/data/inventory-catalog.json 的 items。
+单项：{ id, name, kind, description?, texture? }。
+kind 可以为 consumable / material / skillBook / quest 或其他非装备类型；装备类型及装备/魔血石目录中的 ID 被排除。
+texture 是 resources 下不带扩展名、不带 /spriteFrame 的 PNG 路径；没有图标时显示名称首字。
+当前项目没有非装备物品定义与获得规则，因此正式目录为空，不把图鉴或示例物品发给玩家。
+
+库存入口：game.inventory（InventoryStore）。
+只有已确认发放时调用 add(id, 正整数)，成功返回 true；扣除通过 remove(id, 正整数)，数量不足返回 false。
+同 ID 叠加，数量归零后隐藏；非法数量、未知 ID、装备、溢出和存储失败拒绝写入。
+界面订阅库存变更，打开和查看不写存档。详情仅展示说明和数量，没有未配置的使用/出售按钮。
+存档：普通地图 project.inventory.v1；属性试验场 project.attributeTrial.inventory.v1。
+格式：{ version: 1, quantities: { itemId: positiveSafeInteger } }。
+缺失目录定义的存档数量暂留，但不会显示或发放。
+
+导航图标：一次内置 image_gen 生成的原始 1254×1254 RGBA PNG，直接接入；未改其他 PNG。
+源图与完整提示词：art-source/ui/backpack-panel-20261105/。
+验证：npm run typecheck；npm test（包含 tools/backpack-test.cjs）；npm run build；应用浏览器验收。

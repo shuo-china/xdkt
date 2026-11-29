@@ -1,0 +1,120 @@
+{
+  "revision": "woma-temple-concept-zuma-rename-20261113",
+  "runtimeStatus": "display rename installed and verified",
+  "conceptStatus": "generated; needs user visual review; not installed",
+  "runtimeMapId": "womaTemple",
+  "displayName": "祖玛寺庙",
+  "legacyIdPolicy": "Keep the old womaTemple id/resource and current economy/spawns for compatibility; a later new-Woma installation must choose a distinct id or explicitly migrate identity.",
+  "runtimeChanges": [
+    "assets/resources/data/map-catalog.json",
+    "assets/resources/data/maps/woma-temple.json"
+  ],
+  "runtimeArtChanges": [],
+  "sourceMapNameOnly": true,
+  "geometryCollisionSpawnsAndArtUnchanged": true,
+  "worldMapChanges": false,
+  "newWomaWorld": [
+    224,
+    224
+  ],
+  "sizeReference": {
+    "map": "lostDesert",
+    "world": [
+      256,
+      256
+    ],
+    "edgeRatio": 0.875
+  },
+  "prompt": "prompt.txt",
+  "referenceReceipts": "reference-receipts.json",
+  "art_source": "host_image",
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "generationAttempts": 3,
+  "generatedArtifact": "E:\\game\\outputs\\woma-temple-concept-zuma-rename-20261113\\new-woma-temple-concept.png",
+  "checks": {
+    "typecheck": "passed",
+    "npmTest": "passed",
+    "creatorBuild": "passed (exit 36; finish-build completed)",
+    "compiledAndHTTP": [
+      {
+        "source": "assets/resources/data/map-catalog.json",
+        "httpStatus": 200,
+        "sha256": "e4bf1c55362360791c5d20aa7f2f4bee73855c23fe421450ac92d2dbf6755298"
+      },
+      {
+        "source": "assets/resources/data/maps/woma-temple.json",
+        "httpStatus": 200,
+        "sha256": "1dbcedbf47e2260a07c847aed486f75271f8d8b6dee3cfcb4f547b5ae88b1963"
+      }
+    ],
+    "browsers": [
+      {
+        "width": 1280,
+        "height": 900,
+        "id": "womaTemple",
+        "name": "祖玛寺庙",
+        "world": [
+          96,
+          96
+        ],
+        "props": 1565,
+        "menuAndReload": true,
+        "storagePreserved": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "id": "womaTemple",
+        "name": "祖玛寺庙",
+        "world": [
+          96,
+          96
+        ],
+        "props": 1565,
+        "menuAndReload": true,
+        "storagePreserved": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "id": "womaTemple",
+        "name": "祖玛寺庙",
+        "world": [
+          96,
+          96
+        ],
+        "props": 1565,
+        "menuAndReload": true,
+        "storagePreserved": true,
+        "errors": [],
+        "warnings": []
+      }
+    ]
+  },
+  "concurrentChangesPreserved": {
+    "changed": [
+      "assets/resources/data/equipment-detail-faithful.json",
+      "assets/scripts/EquipmentDetailFaithful.ts"
+    ],
+    "added": "equipment-detail-pixel-faithful-20261113 art/font files; recorded in rename-verification.json",
+    "claim": "preserved only; not certified by this task"
+  },
+  "historicalQA": "reports/woma-temple-concept-zuma-rename-20261113/qa-history.json",
+  "scopeLimit": "New Woma remains a design concept; no new playable scene or monster deployment, no real user save/browser access.",
+  "successfulImages": 1,
+  "failedImagegenAttempts": 2,
+  "generatedArtifactSHA256": "3efc111448ef26acb9eb268d7b08792307606b6450e62a33524f812b86956df1",
+  "generatedPixels": [
+    1254,
+    1254
+  ],
+  "successfulPrompt": "prompt-compact-retry.txt",
+  "generationReceipt": "generation-receipt.json",
+  "finalScope": "reports/woma-temple-concept-zuma-rename-20261113/final-scope.json",
+  "generatedNativeBytesSHA256": "3efc111448ef26acb9eb268d7b08792307606b6450e62a33524f812b86956df1"
+}

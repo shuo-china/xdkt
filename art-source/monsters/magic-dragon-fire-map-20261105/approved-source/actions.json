@@ -1,0 +1,44 @@
+[
+  {
+    "id": "idle",
+    "label": "待机",
+    "duration": 1.6,
+    "basis": "M1084 Idle 4帧姿态参考；新建连续骨骼动画",
+    "loop": true
+  },
+  {
+    "id": "move",
+    "label": "移动",
+    "duration": 0.8,
+    "basis": "M1084 Move 4帧振翼/身体起伏参考",
+    "loop": true
+  },
+  {
+    "id": "attack",
+    "label": "攻击",
+    "duration": 0.8,
+    "basis": "M1084 Attack 8帧：蓄势、举戟、下劈、收势",
+    "loop": false
+  },
+  {
+    "id": "special",
+    "label": "特殊攻击",
+    "duration": 1.6,
+    "basis": "图鉴 Critical 身份参考；新增近战连劈横扫适配",
+    "loop": false
+  },
+  {
+    "id": "hit",
+    "label": "受击",
+    "duration": 0.35,
+    "basis": "M1084 Hit 单帧姿态参考；补充缓冲和恢复",
+    "loop": false
+  },
+  {
+    "id": "die",
+    "label": "死亡",
+    "duration": 1.4,
+    "basis": "图鉴 Die 参考；新增收翼失衡倒地适配",
+    "loop": false
+  }
+]

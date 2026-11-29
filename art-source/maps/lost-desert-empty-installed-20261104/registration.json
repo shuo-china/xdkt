@@ -1,0 +1,27 @@
+{
+  "revision": "lost-desert-empty-installed-20261104",
+  "sourceRevision": "lost-desert-native-square-20261104",
+  "sourceMap": "Demo/assets/resources/data/maps/lost-desert.json",
+  "frozenSource": "demo-source-map.json",
+  "sourceSha256": "bbbe617d53ec733ca93c1f1136e003c1cd0d0a520ee235b8614dec9312e77406",
+  "runtimeMap": "assets/resources/data/maps/lost-desert.json",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sourcePixelsPerWorldUnit": 64,
+  "groundChunks": 256,
+  "props": 1872,
+  "pngCount": 330,
+  "heroSpawn": {
+    "x": -65.25,
+    "y": -86.75
+  },
+  "monsters": 0,
+  "mode": "safe",
+  "generationCalls": 0,
+  "separatelyBilledAiApiCalls": 0,
+  "runtimeTSChanges": 0,
+  "defaultMapUnchanged": "noviceCamp",
+  "limitations": "Static water/dust/fire inherited from Demo; no original quests or cross-map portals. No physical-phone testing."
+}

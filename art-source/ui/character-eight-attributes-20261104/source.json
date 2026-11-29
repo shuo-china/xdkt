@@ -1,0 +1,81 @@
+{
+  "revision": "character-eight-attributes-20261104",
+  "receipts": [
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/atlas.png",
+      "runtime": "assets/resources/art/character-panel-faithful/atlas.png",
+      "sha256": "542374030fd41406ce6138184989d608063b6afb0e63942d13215ecf4bd7166e"
+    },
+    {
+      "master": "art-source/ui/character-panel-faithful-20261104/manifest.json",
+      "runtime": "assets/resources/data/character-panel-faithful.json",
+      "sha256": "79a38e0d8f3a9bbac3c3e10a630982a567d92481d8dbd17a2cbd05b44c3e59b8"
+    }
+  ],
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterAttributes.ts": "bdbf8ab4aac1f9d4599f9b0f90f74e76fb934544ca62d97dcde935b66c8e1b68",
+    "assets/scripts/EquipmentLoot.ts": "0226e08b34278c1f8d05e80707beb63c640b2baff42723382bfe0c0d028b048d",
+    "assets/scripts/AttributeTrial.ts": "960c4784b6eea1a6fd788b65245a3dc27777491cef7f767fd75dbeb93ea45ecd",
+    "assets/scripts/Equipment.ts": "4acfe229d4bc4730c99a7cd5336908031d5a632c422eeb1f2a6502529666063a",
+    "assets/scripts/Battle.ts": "650cb04e12b998b31f6d7cb40adc90a1d073b69addc9019e725024a380c91403",
+    "assets/scripts/ProjectUIState.ts": "88b6a96f2cbb2f06bb6460aa8dabbc49e7375bde4cba09181e3fa1b25d96110a",
+    "assets/scripts/CharacterStats.ts": "725fdef1ca8c53664101d413972feee6d46e1cb4ac0c9eed6ae96231956d3f5b",
+    "assets/scripts/CharacterPanelFaithful.ts": "2bfe997b1a0f2c91ca50bcc6eeee4c7b56c6453ba11a1d0cdf31c880db2ad007",
+    "assets/scripts/EquipmentDropEffects.ts": "2dc657629468410899dd362681b0add040ec8a85c19307c0dba6f33965d3139b",
+    "assets/scripts/DemoGame.ts": "ef2df894783bdd832f4bcc095bd4ee69b7ae157465a1af6f3c1752c4400de1e3",
+    "assets/scripts/ProjectDebug.ts": "bda84d64ee5994c6e671656cbc2ef6c88d1dc3d815218902891fc9bd7ddfa822",
+    "assets/scripts/PopupManager.ts": "99bd99e1c01f549f5a2e0bd7a08e1e475faeeecd4394cfdd5787af51543820c7"
+  },
+  "layoutRevision": "character-panel-layout-fixed-20261104",
+  "attributes": 8,
+  "defaultProfile": "legacy",
+  "trial": "?map=attributeTrial",
+  "baseline": {
+    "maxHp": 19,
+    "attack": [
+      1,
+      1
+    ],
+    "defense": [
+      0,
+      0
+    ],
+    "attackSpeed": 1,
+    "criticalRate": 0,
+    "criticalDamage": 150,
+    "hpRegen": 0,
+    "dropRateBonus": 0
+  },
+  "starter": {
+    "maxHp": 19,
+    "attack": [
+      3,
+      6
+    ],
+    "defense": [
+      2,
+      2
+    ],
+    "hpRegen": 0.2
+  },
+  "trialFixture": {
+    "monster": "sheep",
+    "hp": 12,
+    "attack": 4,
+    "bulletMultiplier": 0.5,
+    "baseEquipmentDropProbability": 0.1,
+    "item": "wood sword",
+    "productionBalance": false
+  },
+  "generation": {
+    "builtInCalls": 0,
+    "separatelyBilledApiCalls": 0
+  },
+  "deferred": [
+    "production monster rebalance",
+    "production equipment drop tables",
+    "stone tiers 2-8 recovery values",
+    "complete equipment attributes",
+    "level progression"
+  ]
+}

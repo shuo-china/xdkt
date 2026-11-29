@@ -1,0 +1,881 @@
+{
+  "version": "magic-dragon-lord-lgl-20261105",
+  "units": "source design pixels; globalScale converts to trainer-320 pixels",
+  "source": "New editable skeleton reconstructed from M1084 sprite poses. M has no native skeleton asset.",
+  "targetBody": [
+    933,
+    757
+  ],
+  "globalScale": 0.8958579881656805,
+  "referenceBodyBox": [
+    143,
+    139,
+    1191,
+    984
+  ],
+  "origin": [
+    710,
+    984
+  ],
+  "pivot": [
+    710,
+    760
+  ],
+  "frameSize": [
+    2000,
+    1500
+  ],
+  "frameOrigin": [
+    1000,
+    1140
+  ],
+  "parts": [
+    {
+      "id": "wing-free",
+      "file": "parts/wing-free.png",
+      "source": "source/parts-core-generated.png",
+      "sourceBox": [
+        123,
+        18,
+        617,
+        543
+      ],
+      "anatomy": "角色右侧/画面左侧翼",
+      "parent": "back",
+      "anchor": [
+        447,
+        302
+      ],
+      "position": [
+        555,
+        420
+      ],
+      "scale": 0.92,
+      "size": [
+        494,
+        525
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "aa93bc39c38dc3f6179854891d7d499111c4d6301515fa853c9b18b4fbd42fdf",
+      "sha256": "3cdbe4759b36e2c2c64e688c59d01a30173f7a9830f84f2574ffc8d40cb294f3",
+      "mesh": "continuous wing fan mesh",
+      "joint": [
+        360,
+        50
+      ],
+      "tip": [
+        15,
+        500
+      ],
+      "blendRadius": 110
+    },
+    {
+      "id": "wing-weapon",
+      "file": "parts/wing-weapon.png",
+      "source": "source/parts-core-generated.png",
+      "sourceBox": [
+        819,
+        23,
+        1308,
+        542
+      ],
+      "anatomy": "角色左侧/画面右侧翼",
+      "parent": "back",
+      "anchor": [
+        31,
+        297
+      ],
+      "position": [
+        780,
+        430
+      ],
+      "scale": 0.92,
+      "size": [
+        489,
+        519
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "1ede05d4e21e01240cb7d7dc3de8320b3928a3587460428c42c75a95caaff1ff",
+      "sha256": "62d642a00f88309cc79438a0b7835a40a9bf7e33925ac09ab6a6dfa65ec9ac31",
+      "mesh": "continuous wing fan mesh",
+      "joint": [
+        135,
+        50
+      ],
+      "tip": [
+        470,
+        500
+      ],
+      "blendRadius": 110
+    },
+    {
+      "id": "body-core",
+      "file": "parts/body-core.png",
+      "source": "source/core-continuous-generated.png",
+      "sourceBox": [
+        218,
+        52,
+        893,
+        1354
+      ],
+      "anatomy": "连续龙首、头颈、胸腹与腰部，颈骨柔性变形",
+      "parent": "root",
+      "anchor": [
+        397,
+        833
+      ],
+      "position": [
+        710,
+        669
+      ],
+      "scale": 0.48,
+      "size": [
+        675,
+        1302
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "5f32b0d02683d147023be24cf009be1e868ee863b6cd5c646a69ce723d7a8463",
+      "sha256": "212d385a54bb4a378e785f219460da63ba90b9804fce95dc30ef50bc9f38b098",
+      "mesh": "continuous head-neck-chest mesh; smooth neck weights",
+      "neck": [
+        397,
+        403
+      ],
+      "neckBlend": 70
+    },
+    {
+      "id": "loincloth",
+      "file": "parts/loincloth.png",
+      "source": "source/core-continuous-generated.png",
+      "sourceBox": [
+        516,
+        858,
+        785,
+        1354
+      ],
+      "anatomy": "腰间垂布前层，原核心裁片",
+      "parent": "root",
+      "anchor": [
+        99,
+        27
+      ],
+      "position": [
+        710,
+        669
+      ],
+      "scale": 0.48,
+      "size": [
+        269,
+        496
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "651a9dc2b2f1db2bdf10be15969977b5db45d970806a6c30f9ba20a2ce276ca5",
+      "sha256": "370fe09bc938d54ee18445e9a35c2e1c68a716dc49d379d2a86b19b5f88a71e3"
+    },
+    {
+      "id": "arm-free",
+      "file": "parts/arm-free.png",
+      "source": "source/parts-limbs-generated.png",
+      "sourceBox": [
+        99,
+        20,
+        472,
+        706
+      ],
+      "anatomy": "角色右臂/画面左侧近臂/空手",
+      "parent": "chest",
+      "anchor": [
+        224,
+        197
+      ],
+      "position": [
+        506,
+        490
+      ],
+      "scale": 0.7,
+      "size": [
+        373,
+        686
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "2c1f050b1284ddb9d16f4532ee688ba28d2e28878d9cd06931b7aebe626975ac",
+      "sha256": "090a30072510bb8169b4e4accbb0adfa8f691c58bbcde9354d92f7b735d6f74c",
+      "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+      "joint": [
+        136,
+        345
+      ],
+      "tip": [
+        118,
+        518
+      ],
+      "blendRadius": 38
+    },
+    {
+      "id": "arm-weapon",
+      "file": "parts/arm-weapon.png",
+      "source": "source/parts-limbs-generated.png",
+      "sourceBox": [
+        605,
+        91,
+        1036,
+        548
+      ],
+      "anatomy": "角色左臂/画面右侧远臂/持戟",
+      "parent": "chest",
+      "anchor": [
+        113,
+        124
+      ],
+      "position": [
+        855,
+        491
+      ],
+      "scale": 0.72,
+      "size": [
+        431,
+        457
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "5b9810152790cd25ccc4b60fd8af7ac93156901df5735b17c30ba3739f6066fb",
+      "sha256": "285d3efbf7e866e9ccefbe1f7057d6ace3e2cede00f51474e4a3d2d09ef233a5",
+      "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+      "joint": [
+        150,
+        314
+      ],
+      "tip": [
+        325,
+        338
+      ],
+      "blendRadius": 42,
+      "grip": [
+        325,
+        338
+      ]
+    },
+    {
+      "id": "leg-near",
+      "file": "parts/leg-near.png",
+      "source": "source/parts-limbs-generated.png",
+      "sourceBox": [
+        1169,
+        84,
+        1494,
+        684
+      ],
+      "anatomy": "角色右腿/画面左侧近腿",
+      "parent": "pelvis",
+      "anchor": [
+        168,
+        80
+      ],
+      "position": [
+        603,
+        696
+      ],
+      "scale": 0.55,
+      "size": [
+        325,
+        600
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "e54ac7d58cece7ee8a12cd534b450e0be8eec0ada6743ab8bc1bdf893480a28b",
+      "sha256": "b2d9e2e65257d369db81482013f846f5822b7af04e19b83d283acd287a6421e4",
+      "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+      "joint": [
+        177,
+        268
+      ],
+      "tip": [
+        166,
+        596
+      ],
+      "blendRadius": 45
+    },
+    {
+      "id": "leg-far",
+      "file": "parts/leg-far.png",
+      "source": "source/parts-limbs-generated.png",
+      "sourceBox": [
+        1714,
+        100,
+        2089,
+        659
+      ],
+      "anatomy": "角色左腿/画面右侧远腿",
+      "parent": "pelvis",
+      "anchor": [
+        150,
+        90
+      ],
+      "position": [
+        817,
+        710
+      ],
+      "scale": 0.55,
+      "size": [
+        375,
+        559
+      ],
+      "rotation": 0,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "a109b5620677d381babbb52bcf752c51fa2a03cd47c33555ea25ea579ed1b2b1",
+      "sha256": "76a63964d79a9e5a89f7a8b1c9a637cae6531a80d7f3b2de5fad6c32ff4cfac8",
+      "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+      "joint": [
+        210,
+        235
+      ],
+      "tip": [
+        250,
+        554
+      ],
+      "blendRadius": 46
+    },
+    {
+      "id": "halberd",
+      "file": "parts/halberd.png",
+      "source": "source/weapon-a1.png",
+      "sourceBox": [
+        342,
+        39,
+        684,
+        1506
+      ],
+      "anatomy": "独立长戟，绑定左手握点",
+      "parent": "arm-weapon",
+      "anchor": [
+        168,
+        881
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "scale": 0.65,
+      "size": [
+        342,
+        1467
+      ],
+      "rotation": 0.8,
+      "alphaPreserved": true,
+      "sourceRGBAsha256": "a07e0383886318af382e72e02da7ea128eea0ae278c7a529e14d06a6391aa31f",
+      "sha256": "4c806fa4b1106c6a225310805f724a1656215b2c3ae28ccd88454f78b675e745",
+      "grip": [
+        168,
+        881
+      ],
+      "shaftAxis": [
+        0,
+        -1
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6,
+      "basis": "M1084 Idle 4帧姿态参考；新建连续骨骼动画",
+      "loop": true
+    },
+    {
+      "id": "move",
+      "label": "移动",
+      "duration": 0.8,
+      "basis": "M1084 Move 4帧振翼/身体起伏参考",
+      "loop": true
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "duration": 0.8,
+      "basis": "M1084 Attack 8帧：蓄势、举戟、下劈、收势",
+      "loop": false
+    },
+    {
+      "id": "special",
+      "label": "特殊攻击",
+      "duration": 1.6,
+      "basis": "图鉴 Critical 身份参考；新增近战连劈横扫适配",
+      "loop": false
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.35,
+      "basis": "M1084 Hit 单帧姿态参考；补充缓冲和恢复",
+      "loop": false
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4,
+      "basis": "图鉴 Die 参考；新增收翼失衡倒地适配",
+      "loop": false
+    }
+  ],
+  "motionKeys": {
+    "attack": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0.18,
+        -0.4,
+        0.2,
+        -0.025,
+        -8,
+        -4
+      ],
+      [
+        0.36,
+        -1.45,
+        0.6,
+        -0.05,
+        -14,
+        -8
+      ],
+      [
+        0.43,
+        -1.4,
+        0.62,
+        -0.035,
+        -7,
+        -6
+      ],
+      [
+        0.59,
+        -0.55,
+        1.6,
+        0.075,
+        18,
+        12
+      ],
+      [
+        0.72,
+        -0.45,
+        1.35,
+        0.055,
+        12,
+        10
+      ],
+      [
+        0.88,
+        -0.16,
+        0.4,
+        0.018,
+        3,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "special": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0.17,
+        -1.45,
+        0.58,
+        -0.055,
+        -14,
+        -8
+      ],
+      [
+        0.28,
+        -1.38,
+        0.68,
+        -0.02,
+        -2,
+        -5
+      ],
+      [
+        0.4,
+        -0.58,
+        1.85,
+        0.065,
+        18,
+        12
+      ],
+      [
+        0.53,
+        -1.18,
+        0.45,
+        -0.035,
+        -5,
+        -5
+      ],
+      [
+        0.65,
+        -1.04,
+        0.65,
+        -0.02,
+        -1,
+        -3
+      ],
+      [
+        0.77,
+        -0.6,
+        1.92,
+        0.085,
+        25,
+        14
+      ],
+      [
+        0.9,
+        -0.18,
+        0.48,
+        0.025,
+        5,
+        4
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "drawOrder": [
+    "wing-weapon",
+    "wing-free",
+    "body-core",
+    "leg-far",
+    "leg-near",
+    "loincloth",
+    "arm-free",
+    "halberd",
+    "arm-weapon"
+  ],
+  "bones": [
+    {
+      "id": "root",
+      "parent": null,
+      "setupWorld": [
+        710,
+        984
+      ],
+      "setupLocal": [
+        710,
+        984
+      ]
+    },
+    {
+      "id": "pelvis",
+      "parent": "root",
+      "setupWorld": [
+        710,
+        760
+      ],
+      "setupLocal": [
+        0,
+        -224
+      ]
+    },
+    {
+      "id": "spine",
+      "parent": "pelvis",
+      "setupWorld": [
+        710,
+        590
+      ],
+      "setupLocal": [
+        0,
+        -170
+      ]
+    },
+    {
+      "id": "chest",
+      "parent": "spine",
+      "setupWorld": [
+        710,
+        491
+      ],
+      "setupLocal": [
+        0,
+        -99
+      ]
+    },
+    {
+      "id": "neck",
+      "parent": "chest",
+      "setupWorld": [
+        710,
+        462.6
+      ],
+      "setupLocal": [
+        0,
+        -28.399999999999977
+      ]
+    },
+    {
+      "id": "head",
+      "parent": "neck",
+      "setupWorld": [
+        710,
+        360
+      ],
+      "setupLocal": [
+        0,
+        -102.60000000000002
+      ]
+    },
+    {
+      "id": "wing-free-root",
+      "parent": "chest",
+      "setupWorld": [
+        555,
+        420
+      ],
+      "setupLocal": [
+        -155,
+        -71
+      ]
+    },
+    {
+      "id": "wing-free-joint",
+      "parent": "wing-free-root",
+      "setupWorld": [
+        474.96,
+        188.16
+      ],
+      "setupLocal": [
+        -80.04000000000002,
+        -231.84
+      ]
+    },
+    {
+      "id": "wing-free-tip",
+      "parent": "wing-free-joint",
+      "setupWorld": [
+        157.56,
+        602.16
+      ],
+      "setupLocal": [
+        -317.4,
+        414.0
+      ]
+    },
+    {
+      "id": "wing-weapon-root",
+      "parent": "chest",
+      "setupWorld": [
+        780,
+        430
+      ],
+      "setupLocal": [
+        70,
+        -61
+      ]
+    },
+    {
+      "id": "wing-weapon-joint",
+      "parent": "wing-weapon-root",
+      "setupWorld": [
+        875.6800000000001,
+        202.76
+      ],
+      "setupLocal": [
+        95.68000000000006,
+        -227.24
+      ]
+    },
+    {
+      "id": "wing-weapon-tip",
+      "parent": "wing-weapon-joint",
+      "setupWorld": [
+        1183.88,
+        616.76
+      ],
+      "setupLocal": [
+        308.20000000000005,
+        414.0
+      ]
+    },
+    {
+      "id": "arm-free-root",
+      "parent": "chest",
+      "setupWorld": [
+        506,
+        490
+      ],
+      "setupLocal": [
+        -204,
+        -1
+      ]
+    },
+    {
+      "id": "arm-free-joint",
+      "parent": "arm-free-root",
+      "setupWorld": [
+        444.4,
+        593.6
+      ],
+      "setupLocal": [
+        -61.60000000000002,
+        103.60000000000002
+      ]
+    },
+    {
+      "id": "arm-free-tip",
+      "parent": "arm-free-joint",
+      "setupWorld": [
+        431.8,
+        714.7
+      ],
+      "setupLocal": [
+        -12.599999999999966,
+        121.10000000000002
+      ]
+    },
+    {
+      "id": "arm-weapon-root",
+      "parent": "chest",
+      "setupWorld": [
+        855,
+        491
+      ],
+      "setupLocal": [
+        145,
+        0
+      ]
+    },
+    {
+      "id": "arm-weapon-joint",
+      "parent": "arm-weapon-root",
+      "setupWorld": [
+        881.64,
+        627.8
+      ],
+      "setupLocal": [
+        26.639999999999986,
+        136.79999999999995
+      ]
+    },
+    {
+      "id": "arm-weapon-tip",
+      "parent": "arm-weapon-joint",
+      "setupWorld": [
+        1007.64,
+        645.0799999999999
+      ],
+      "setupLocal": [
+        126.0,
+        17.279999999999973
+      ]
+    },
+    {
+      "id": "leg-near-root",
+      "parent": "pelvis",
+      "setupWorld": [
+        603,
+        696
+      ],
+      "setupLocal": [
+        -107,
+        -64
+      ]
+    },
+    {
+      "id": "leg-near-joint",
+      "parent": "leg-near-root",
+      "setupWorld": [
+        607.95,
+        799.4
+      ],
+      "setupLocal": [
+        4.9500000000000455,
+        103.39999999999998
+      ]
+    },
+    {
+      "id": "leg-near-tip",
+      "parent": "leg-near-joint",
+      "setupWorld": [
+        601.9,
+        979.8
+      ],
+      "setupLocal": [
+        -6.050000000000068,
+        180.39999999999998
+      ]
+    },
+    {
+      "id": "leg-far-root",
+      "parent": "pelvis",
+      "setupWorld": [
+        817,
+        710
+      ],
+      "setupLocal": [
+        107,
+        -50
+      ]
+    },
+    {
+      "id": "leg-far-joint",
+      "parent": "leg-far-root",
+      "setupWorld": [
+        850.0,
+        789.75
+      ],
+      "setupLocal": [
+        33.0,
+        79.75
+      ]
+    },
+    {
+      "id": "leg-far-tip",
+      "parent": "leg-far-joint",
+      "setupWorld": [
+        872.0,
+        965.2
+      ],
+      "setupLocal": [
+        22.0,
+        175.45000000000005
+      ]
+    },
+    {
+      "id": "weapon-grip",
+      "parent": "arm-weapon-tip",
+      "setupWorld": [
+        1007.64,
+        645.0799999999999
+      ],
+      "setupLocal": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

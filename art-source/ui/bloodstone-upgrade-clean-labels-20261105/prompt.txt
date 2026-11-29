@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Edit target: the provided existing transparent game popup UI skin.
+Perform ONLY two localized removals, keeping the exact original canvas size/aspect ratio and all component coordinates:
+1. Remove the entire tan title badge and both thin gold decorative horizontal lines/diamonds in the cream area, around original y=500..560, x=170..1000. Fill naturally with the same continuous blank cream parchment behind it.
+2. Remove only the two gold horizontal ornament lines/diamonds near the TOP of the dark-brown inset, around original y=676..702, x=280..880. Fill naturally with the existing dark-brown panel texture.
+Keep the inset itself, its outline, dimensions, shadows and corners exactly where they are.
+Aggressive invariants: unchanged outer orange-brown frame, top empty header, cream interior, dark brown inset position/size, golden right-facing triangle at x580 y816, purple square with gold yuanbao at x455 y1033, and glossy blue empty button at x567 y1182. No other removals, no repositioning, no cropping, no new elements, no text whatsoever. Maintain genuine RGBA transparency outside the existing popup outline, and opaque interior. Use the same original artwork and textures; this is surgical cleanup, not redesign. Preserve all unaffected visible pixels as closely as possible.

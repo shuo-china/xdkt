@@ -1,0 +1,15 @@
+天龙手套·龙首尖爪接入 — 2026-11-12
+
+用户最终附图并明确要求“替换到游戏中”。采用附图原稿，而非后续龙角王冠/重铠龙爪/鎏金龙纹三版备选。
+游戏条目沿用天龙护腕，ID bracelet-tianlong-bracer-8x-20261030；手镯类别及双手槽位、攻击0–12、天龙品级rank13不变。
+本次只修改1张运行PNG，其余4995项assets保持，catalog与meta/UUID原字节保持。
+附图1254×1254 RGBA原字节另存 approved-original.png，SHA 5bd5f364204658bdb7d8e839bb802eea49cc2219536dfe70f79cd67fad1e026b。
+仅alpha<=3清近透明尘点、紧裁、预乘LANCZOS等比导出；按既有游戏规范主体最长420居中512RGBA，保持原UI尺寸/dropIconScale与掉落可见尺度。未重绘或旋转；本次接入0生图/0付费API。
+运行图SHA 1dc4c7b65b0f68358931f5d96499bdf059cd46fc9fa184854a8314360b258710，alpha边界 [46, 46, 465, 466]。
+
+来源：art-source/ui/tianlong-glove-dragon-head-installed-20261112/registration.json；inventory收据保留previousApprovedReceipt，active增加tianlongGloveOverrideSource，resource-manifest仅更新当前资源行。
+复核：python -X utf8 tools/tianlong-glove-approved.py verify 或 compiled；install拒绝重复，before不可覆盖。
+检查：typecheck、Creator预期退出36及finish-build、63装备编译字节、inventory整体验证通过；源原稿可逐像素重导出。
+Chrome隔离上下文1280×900、390×844、320×568的背包及详情/装备及详情/左手镯穿戴/掉落/关闭刷新/HTTP实际PNG SHA通过，error=0，warning=0，正常背包预览localStorage保持。
+实拍及完整数据：reports/tianlong-glove-dragon-head-installed-20261112/。未刷新或修改用户正式浏览器会话及存档。未测实体手机/原生触摸/完整经济，未重复未改TS单测或既有全资源历史来源核对。
+后续勿用旧天龙护腕外观或未选三版覆盖本次确认的龙首尖爪手套。

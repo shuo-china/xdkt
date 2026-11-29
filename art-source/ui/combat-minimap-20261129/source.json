@@ -1,0 +1,77 @@
+{
+  "revision": "combat-minimap-20261129",
+  "design": "../outputs/minimap-design-20261129-v2",
+  "approvedForestSha256": "404bf121f19ba2c89fa5c1307125d65a4e8b5b08031adece0286fc8fc11963ba",
+  "inputs": {
+    "squareForest": {
+      "map": "assets/resources/data/maps/square-forest.json",
+      "sha256": "0a60e5e2fd718549fe7483ecb7005928532c6e0c83587587255616990f8261bb"
+    },
+    "centipedeCave": {
+      "map": "assets/resources/data/maps/centipede-cave.json",
+      "sha256": "7e56956de422a0d4648b0f21419b882ea72e13076ea1e367a2ced697a80b3313"
+    },
+    "lostDesert": {
+      "map": "assets/resources/data/maps/lost-desert.json",
+      "sha256": "36d3e1c440737d5858a2eeca9a8796847dc9bf4c492bb365e23e9bfb0b1fe411"
+    },
+    "scorchingCanyon": {
+      "map": "assets/resources/data/maps/scorching-canyon.json",
+      "sha256": "5568323c36b6367adc5708ce6138c8b4353aed815eba25191501160b82ae009e"
+    },
+    "demonDragonWasteland": {
+      "map": "assets/resources/data/maps/demon-dragon-wasteland.json",
+      "sha256": "fbd4dba2e10f4fd9fb2cf2bc1597079c390e6f781f9ac2d8867a07a7baa3eab7"
+    },
+    "womaTemple": {
+      "map": "assets/resources/data/maps/woma-temple.json",
+      "sha256": "5a2c4621dab4d60d3a5d965612ab6cd56189057b170ca2e9801da7161f82a387"
+    },
+    "womaForestTemple": {
+      "map": "assets/resources/data/maps/woma-forest-temple.json",
+      "sha256": "048bebe123ddcde2e736e45c861a964aeb0f49b6acd90b2065f886d39ce931b1"
+    }
+  },
+  "receipts": [
+    {
+      "master": "art-source/ui/combat-minimap-20261129/skin.png",
+      "runtime": "assets/resources/art/combat-minimap/skin.png",
+      "sha256": "941133d29483edf1b1304851c06ce445e430540b4e347c5c69e6513f8316b519"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/square-forest.png",
+      "runtime": "assets/resources/art/combat-minimap/square-forest.png",
+      "sha256": "338ea31f6fa714f9ed44661b3088394d852ecbc3c7ea08165f3f04e293e105d0"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/centipede-cave.png",
+      "runtime": "assets/resources/art/combat-minimap/centipede-cave.png",
+      "sha256": "d14f93c5305d117d62987d16419a6eea8d20765dbc9da382f3329da1d58592d1"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/lost-desert.png",
+      "runtime": "assets/resources/art/combat-minimap/lost-desert.png",
+      "sha256": "22397a651cb22c3a38d411f5fd311722b206dab68be3972d60f6d0d3161a02e9"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/scorching-canyon.png",
+      "runtime": "assets/resources/art/combat-minimap/scorching-canyon.png",
+      "sha256": "5af3cafe1789df421bf5ad378daca93aef80cf655d81ba921c569156c37829ce"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/demon-dragon-wasteland.png",
+      "runtime": "assets/resources/art/combat-minimap/demon-dragon-wasteland.png",
+      "sha256": "b24dfd9d3398619248859d57aafb1ce4ce37ffe7061f30020a8530d7760144de"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/woma-temple.png",
+      "runtime": "assets/resources/art/combat-minimap/woma-temple.png",
+      "sha256": "975a513d17558c8f8416ca93f66c6fcebaa8047a9aa9cc19458986d7d154af10"
+    },
+    {
+      "master": "art-source/ui/combat-minimap-20261129/woma-forest-temple.png",
+      "runtime": "assets/resources/art/combat-minimap/woma-forest-temple.png",
+      "sha256": "c8de63e32fe05c276cbfc65a2a95b13eb8fc35024f2edb6f6f466d48bff8546a"
+    }
+  ]
+}

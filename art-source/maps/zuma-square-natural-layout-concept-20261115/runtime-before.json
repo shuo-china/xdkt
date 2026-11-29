@@ -1,0 +1,26 @@
+{
+  "runtimeMapSHA256": "418c59ec7555ea38754b3727dc35b7d9db580ee58521053d8a271d42685edd33",
+  "runtimeActive": {
+    "revision": "zuma-square-design-installed-20261115",
+    "source": "art-source/maps/zuma-square-design-installed-20261115/registration.json",
+    "displayName": "祖玛寺庙",
+    "runtimeMapId": "womaTemple",
+    "runtimeResource": "data/maps/woma-temple",
+    "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+    "artAndGeometrySource": "art-source/maps/woma-temple-active.json",
+    "policy": "Native 64 PPU tiles; concept only supplies region layout. Actor, camera, economic origins and other maps unchanged.",
+    "previousSource": "art-source/maps/zuma-native-tile-scale-20261114/registration.json",
+    "layoutRevision": "zuma-square-design-installed-20261115",
+    "tool": "tools/zuma-square-design-install.py",
+    "worldSize": [
+      256,
+      256
+    ],
+    "sourceRevision": "zuma-square-design-installed-20261115",
+    "placementSource": "art-source/maps/zuma-square-design-installed-20261115/registration.json",
+    "floorAppearanceRevision": "zuma-square-design-installed-20261115",
+    "parentRevision": "zuma-native-tile-scale-20261114",
+    "previousSourceRevision": "zuma-expanded-replica-20261113",
+    "previousFloorAppearanceRevision": "zuma-expanded-replica-20261113"
+  }
+}

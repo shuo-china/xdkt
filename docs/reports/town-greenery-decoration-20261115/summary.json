@@ -1,0 +1,146 @@
+{
+  "status": "pass",
+  "revision": "town-greenery-decoration-20261115",
+  "installed": true,
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "counts": {
+    "tree": 22,
+    "boulder": 15,
+    "flowers": 111
+  },
+  "addedPlacements": 148,
+  "totalProps": 242,
+  "nativeBaseCirclesAdded": 37,
+  "newBlockedCells": 105,
+  "original94PropsAnd17EntitiesExact": true,
+  "ownRuntimeChanges": [
+    "assets/resources/data/maps/mengzhong.json"
+  ],
+  "ownRuntimeAdds": 0,
+  "ownRuntimeDeletes": 0,
+  "ownRuntimeTSChanges": 0,
+  "newPNG": 0,
+  "oldPNGChanges": 0,
+  "unchangedBaselinePNG": 4324,
+  "art_source": "existing",
+  "generationCalls": 0,
+  "nativeActualRadius": 0.54,
+  "nativeConnectedStands": 5630,
+  "nativeRoutes": 40,
+  "nativeMovementTicks": 5297,
+  "nativeIsolatedStands": 0,
+  "portableRoutes": 40,
+  "candidateViewports": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "primaryViewports": [
+    [
+      390,
+      844
+    ],
+    [
+      1280,
+      900
+    ]
+  ],
+  "validation": [
+    "typecheck",
+    "full npm test",
+    "seven NPC timeline test",
+    "Creator exit 36 + finish-build",
+    "native Battle actual-radius connectivity and movement",
+    "map_bundle validate; map_nav; portable Chrome walker",
+    "all 242 native prop rectangles and 148 added aspects",
+    "depth sorting; keyboard/CDP touch; pause and full storage refresh; field return",
+    "7 NPC services + portal physical taps at 3 sizes",
+    "ordinary primary 390 four scenes; accepted primary normal 390/1280",
+    "88 original town textures + own complete map JSON and main JS/map/HTML: each origin 92 actual HTTP identities"
+  ],
+  "compiledPrimary": {
+    "status": "pass",
+    "build": "E:\\game\\Project\\build\\web-desktop",
+    "fullTS": 78,
+    "fullCurrentTS": 78,
+    "concurrentLaterTS": [],
+    "fullJSON": 31,
+    "fullCurrentJSON": 31,
+    "concurrentLaterJSON": [],
+    "townMapJSONExact": true,
+    "nativeTownPNGs": 88
+  },
+  "compiledCandidate": {
+    "status": "pass",
+    "build": "E:\\game\\outputs\\town-greenery-decoration-20261115\\build-review",
+    "fullTS": 78,
+    "fullCurrentTS": 76,
+    "concurrentLaterTS": [
+      {
+        "path": "assets/scripts/BloodstoneUpgradePanel.ts",
+        "compiledMatchesTaskStart": true,
+        "compiledNormalizedSha256": "b69a9907c16f1812ace5b66cf71014a1047a12bab083f6018bea9ab23b0fe322",
+        "currentSha256": "fa03103bda2adcc8d4fbd49693a7584253d976482577f8ebfe12fe7af6c5dc37",
+        "scope": "Concurrent UI source differs; recorded and retained, no certification of its complete latest flow"
+      },
+      {
+        "path": "assets/scripts/ModalTemplate.ts",
+        "compiledMatchesTaskStart": true,
+        "compiledNormalizedSha256": "114dacc6a7aff4d687d665cb1a12a398164aeaf3a38aefe77ce21eacad78c486",
+        "currentSha256": "944be8c818a39151a1f49a2f9ed91e66be98dbe47a28fd592b8c37293b07f6dc",
+        "scope": "Concurrent UI source differs; recorded and retained, no certification of its complete latest flow"
+      }
+    ],
+    "fullJSON": 31,
+    "fullCurrentJSON": 30,
+    "concurrentLaterJSON": [
+      {
+        "path": "assets/resources/data/maps/woma-temple.json",
+        "scope": "Later unrelated source change preserved; its complete current workflow is outside this town task"
+      }
+    ],
+    "townMapJSONExact": true,
+    "nativeTownPNGs": 88
+  },
+  "concurrentChangesRetained": {
+    "assets/resources/data/maps/woma-temple.json": {
+      "before": "6cfb828af88ae1a17fc85a23807dbc67e2b78042acf35658aef8a307daac1dc9",
+      "after": "9a86e3e0df8a4f385ec35dd2d966304e362b36623983f7deea93802221bb7bdf"
+    },
+    "assets/scripts/BloodstoneUpgradePanel.ts": {
+      "before": "ac4b3e205cc91f287bb713a23b7a1b0924db1d5d09ffcb2c1c0887457032ba82",
+      "after": "007154b53cd2b4c14f54274f24a04433bb9c4a7a80ac05cb344b27bf5c903fe8"
+    },
+    "assets/scripts/ModalTemplate.ts": {
+      "before": "d8199d5af87b3c2f204131aee0ce70ea2c9adac84042a28f54a1c4625edbdba0",
+      "after": "944be8c818a39151a1f49a2f9ed91e66be98dbe47a28fd592b8c37293b07f6dc"
+    },
+    "assets/scripts/PickupFeed.ts": {
+      "before": "f045d33b9f357577c1f51201a396d74d93b08392fa6bdf390e4b0a3cb7192dcb",
+      "after": "692fbcae48d5f2634f02aa4af9cab2cce3569296cf8660a408551bf5f89b6c71"
+    }
+  },
+  "history": "qa-history-notices.json",
+  "limits": [
+    "No physical phone or native device touch tested; CDP touch simulated.",
+    "No user regular browser/profile or actual save data accessed.",
+    "Existing art reused; plants/water remain static.",
+    "Other concurrent maps/UI preserved; their complete flows are outside this town decoration task."
+  ]
+}

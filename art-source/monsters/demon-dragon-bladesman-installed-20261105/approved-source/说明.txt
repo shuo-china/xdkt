@@ -1,0 +1,47 @@
+魔龙刀兵 · 独立素材与全部动作
+
+打开 index.html 即可离线播放，无须 npm、服务器或网络。Chrome / Edge 支持。
+页面包含七动作总览、单动作选择、播放/暂停、时间轴、上一帧/下一帧（30帧/秒）、整体左右翻转、1×/1.5×/2×缩放；放大后舞台可滚动。
+各动作视窗按完整运动范围固定取景，因此挥刀幅度大的动作在总览卡片中会显得较小；骨骼资源的物理比例没有随动作变化。
+
+交付文件
+full-body.png：最终绑定待机的透明整图，含长刀，649×473px。
+master.png / master-a3.png：内置生图选定完整体的原始 RGBA，1310×1201px；保留原字节。
+master-a1.png / master-a2.png：前两次比例修订原稿。
+parts/：最终九个透明部件；parts-overview.png 为最终部件总览。
+parts-generated.png / torso-generated.png：拆件与躯干修订的完整原 RGBA。
+DemonDragonBladesman.json / .atlas / .png：Spine 3.8 最终资源，PNG 为 straight alpha。
+animations/idle.gif、walk.gif、run.gif、attack.gif、skill0.gif、stun.gif、die.gif：七组独立 GIF。
+animations/对应动作/：共270张透明 PNG 帧；GIF 用浅色底便于观察，不代替透明素材。
+all-actions.gif：七动作同时播放；all-actions-overview.jpg：静态总览。
+part-map.json / 关节与部件.csv：原始裁切、挂点、部件比例、骨骼权重及层级对应。
+提示词合集.txt / generation-record.json：5次内置 imagegen 的实际提示词、原输出路径、SHA256。
+reference/：图鉴、SRBB骨骼/动作研究与来源记录。qa/：数值验收与浏览器截图。
+
+尺寸口径
+图鉴练功师 appr-72 / mon8 主体71px，目标 appr-213 / mon22 主体约106×97px。
+h=97/71，w=106/71；练功师320px基准，目标478×437px。
+最终待机主体实测475×437px：宽差−0.63%，高差0%。以每世界单位1输出像素渲染，隐藏外伸长刀，alpha>32测量；包含角刺、护甲、鬃发与爪足。完整图像画布和含刀外接框不能作为主体尺寸。
+
+绑定与适配
+保留 SRBB（60175）的32根骨骼层级、15个插槽、双腿IK与2个transform约束；新图重新测量挂点。9个部件在10个mesh附件中绘制，近臂在原上下臂插槽中按不重叠三角形分层；其网格、UV和权重共享同一连续曲面，肘部不作平切拼接。
+头与鬃发为完整部件，肩甲各一，胸腹腰裙连续；肩根与大腿根留隐藏搭接。上臂/前臂/手和大腿/小腿/爪足使用平滑混合权重。
+原动作的骨骼、IK、transform、颜色、层级曲线与时长沿用；唯一骨骼动画调整是 run/archer22 平移归零，以固定新刀握点。原图专用 deform 与表情切换轨道未复制到新图，不将原顶点变形硬套新部件。死亡保留原淡出。
+完整体和拆件为同一次角色设计的重绘，胸甲细节有少量差异，不声明逐像素复刻。
+
+动作时长
+idle 待机 1.333333s；walk 行走 1.000000s；run 奔跑 0.533333s；attack 攻击 0.800000s；skill0 特殊动作 1.500000s；stun 眩晕 2.000000s；die 死亡 1.833333s。
+GIF 时长按10ms量化，最大差约3.34ms；Spine和展示页采用原浮点时长。stun 不是受击动作。
+
+验证
+Spine 3.8 WASM 与随包 JS 运行时共551姿态、1,841,442个顶点比较，最大坐标误差0.00269318px；刀柄握点最大偏差约2.85e-14px。
+270透明帧均无轮廓裁切，最小画布边距13px；alpha>8连通检查无大于30px且大于主体0.1%的孤立块。该数值检查辅以42个关键姿态实际图像检查，并不单独证明关节美术质量。
+上一版 shoulder-anchor-v2 的 Chrome、Edge 1280×900和390×844四组控件检查通过。当前 body-fit-v3 未改展示页控件代码；本轮重新导出270帧、原生运行时551姿态验证、215姿态分部件搭接检查，并在当前应用内浏览器刷新观察奔跑0.10秒的肩颈连接。未重复四浏览器控件全套或测试实体手机。
+data.js 是最终 JSON / atlas / PNG 的离线封装，已核对数据对象、atlas文本和PNG字节一致；展示页播放该最终骨骼数据，没有另一套手写近似动作。
+
+范围与复现
+最新修订 body-fit-v3：头部下沉、胸甲上提并略放大、两侧肩甲向内向下收拢，增加领口与肩根搭接。保持上一版胸肩绑定，骨骼层级与动画轨道不变；仅整体root等比定标。本次未重新生图。旁边展示页已实际刷新，停在奔跑0.10秒检查肩颈；截图 qa/iab-body-fit-v3.png，近景对照 qa/body-fit-comparison.jpg。
+本任务仅独立交付，未修改 Demo、Project 或原始参考资源。原始SRBB三文件和图鉴参考副本SHA已核对。
+全部新图使用内置 imagegen，5次成功；未调用单独计费 AI API。
+重建脚本为 prepare-parts.py → build-rig.cjs → scan-camera.cjs → build-rig.cjs → capture.cjs → export-frames.cjs → make-deliverables.py。原生验证 native-check.cjs，浏览器验证 browser-check.cjs。
+展示不依赖这些构建工具；重新构建需本机 Python/Pillow/numpy、Node及脚本所引用的既有 Playwright / Cocos Spine WASM。

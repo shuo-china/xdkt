@@ -1,0 +1,96 @@
+{
+  "installed": true,
+  "id": "demonDragonBruiser",
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "changed": [
+    "assets/resources/data/monster-pixels.json",
+    "assets/resources/data/monster-catalog.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFrames.png",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFrames.png.meta",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.atlas",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.atlas.meta",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json.meta"
+  ],
+  "noHurt": true,
+  "defaultRosterChanged": false,
+  "calibration": {
+    "bodyPixelHeight": 222,
+    "legendBodyY": [
+      9,
+      120
+    ],
+    "legendBodyHeight": 111,
+    "ratio": "1:2",
+    "anchorX": 256,
+    "groundY": 320,
+    "bodyWidth": 330,
+    "shadowWidth": 190,
+    "attackTimeScale": 1,
+    "attackContactSeconds": 0.4,
+    "deathTimes": [
+      0,
+      0.12,
+      0.25,
+      0.38,
+      0.52,
+      0.66,
+      0.8,
+      0.94
+    ],
+    "deathDuration": 1.08,
+    "videoCalibration": "staged/video-calibration.json",
+    "deathCalibration": "staged/death-calibration.json"
+  },
+  "metrics": {
+    "height": 444,
+    "width": 330,
+    "shadowX": 0,
+    "shadowWidth": 190,
+    "previewBounds": [
+      -512,
+      -128,
+      512,
+      640
+    ]
+  },
+  "hashes": {
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFrames.png": "eabdf314d2310cb15c78672674038d7c1f666a58e4e4a43bd6272726a4ca2d5c",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFrames.png.meta": "641b3fcec0e3c5c9ef8f3dea6e8c2000c56ee61dac57ee3717a738014ab7fc89",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.atlas": "95d297876d67907142ac5afab52bf09ce63b84bc9b4c9bc39953aa0f9307b917",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.atlas.meta": "3381472d34280d7939783998186f2a346bca8fb9b54b1ba0c0918cc7bfb4e767",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json": "dada0d7a7a61bac19fef95dbd268bd15700d2cbdd8b841b41146bd9027508d51",
+    "assets/resources/spine/demon-dragon-bruiser-frames/DemonDragonBruiserFramesPixels.json.meta": "5b35ef92d0892381810315faab8015d7f94c9b1c7e68446b96a01b5b6af96b28"
+  },
+  "protectedHashes": {
+    "assets/scripts/MonsterRoster.ts": "24d5b326a1a6237a34652fcf462743c0119c516ec2ee3b6c14ad9cde8900ce07",
+    "assets/resources/data/maps/centipede-cave.json": "167eba89b7b48ed2f30e798f7823d1be15f947992aa6b5745217059d2ace1962",
+    "assets/resources/data/maps/demon-dragon-wasteland.json": "329c2c26a0619f141b65dda0362e0c81fe930084789c8967f042e323b3132c7f",
+    "assets/resources/data/maps/lost-desert.json": "1538821ac3e4284950258a7db394f6bdcd96f9aaaa8fee74040d11be541b45a2",
+    "assets/resources/data/maps/mengzhong.json": "60a72e3614803b2d6781512ce7eca38728873e8d5958bac166be3e7f05790cab",
+    "assets/resources/data/maps/novice-camp.json": "5fbf2bea64a186661b2bf350010f602da6f4a03a92cbaeeffd3fb8fa145f7599",
+    "assets/resources/data/maps/plague-land.json": "25c74f567c91563727664b6654b9854fe2361dd584818d80a67e3e58cbc5886d",
+    "assets/resources/data/maps/scorching-canyon.json": "17ce94ab9ef9199593c5f020cf3a47f5976957f85530b60d2648fc3e225b471b",
+    "assets/resources/data/maps/square-forest.json": "79f92d51e44f64d710bd2e271315bda0fe3b565224f45fca6ac56c7c1a7baf41",
+    "assets/resources/data/maps/woma-temple.json": "2520ee2a1af197a8d208f608fba3cb2f91e7240af204ea9e460d68e26251a4d2",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png": "f70643583930ed1cf9d722b7010138c95db99d763de625065b8544edf1dbb164",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png.meta": "962b2e3e1a7d1b5ed0df7ce7733912d73b83b4058fcd1a88436859ed247be0b4",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas": "238a7228c81ac6e1da95d748b3c40496214740b56c38fa1e54bada02173a3b45",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas.meta": "a7e3b961acbe63b724fae3ccdb8f42e9e0130fd9b7f935dd525977a949c37e2d",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json": "f21aed46fa746db5a86be13d2eb4fafbc3ccca45d82ef3334ab742b0c91429f6",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json.meta": "1d2caac4143e724411969e08101f00bd022d3bfbd9f13b0e41cf97bd21762574"
+  },
+  "metaHashes": {
+    "DemonDragonBruiserFrames.png.meta": "641b3fcec0e3c5c9ef8f3dea6e8c2000c56ee61dac57ee3717a738014ab7fc89",
+    "DemonDragonBruiserFramesPixels.atlas.meta": "3381472d34280d7939783998186f2a346bca8fb9b54b1ba0c0918cc7bfb4e767",
+    "DemonDragonBruiserFramesPixels.json.meta": "5b35ef92d0892381810315faab8015d7f94c9b1c7e68446b96a01b5b6af96b28"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "version": "giant-worm-20261103",
+  "source": "M1007 sprite reference; reconstructed articulated rig, no extracted native bones",
+  "units": "pixels at trainer height 320",
+  "bodyScale": 0.75,
+  "headScale": 0.29,
+  "jawScale": 0.15,
+  "sourceChain": [
+    [
+      493,
+      312
+    ],
+    [
+      430,
+      307
+    ],
+    [
+      370,
+      310
+    ],
+    [
+      300,
+      310
+    ],
+    [
+      230,
+      310
+    ],
+    [
+      180,
+      270
+    ],
+    [
+      150,
+      190
+    ],
+    [
+      96,
+      85
+    ]
+  ],
+  "restChain": [
+    [
+      480,
+      280
+    ],
+    [
+      420,
+      280
+    ],
+    [
+      360,
+      282
+    ],
+    [
+      300,
+      278
+    ],
+    [
+      245,
+      270
+    ],
+    [
+      210,
+      240
+    ],
+    [
+      190,
+      202
+    ],
+    [
+      165,
+      162
+    ]
+  ],
+  "headPivot": [
+    930,
+    270
+  ],
+  "headAnchor": [
+    96,
+    85
+  ],
+  "legs": [
+    {
+      "id": "fore1",
+      "anchor": [
+        115,
+        131
+      ],
+      "pivot": [
+        278,
+        500
+      ],
+      "scale": 0.22,
+      "phase": 0,
+      "layer": "front"
+    },
+    {
+      "id": "fore2",
+      "anchor": [
+        134,
+        204
+      ],
+      "pivot": [
+        787,
+        505
+      ],
+      "scale": 0.22,
+      "phase": 0.5,
+      "layer": "front"
+    },
+    {
+      "id": "fore3",
+      "anchor": [
+        163,
+        267
+      ],
+      "pivot": [
+        1311,
+        500
+      ],
+      "scale": 0.22,
+      "phase": 0,
+      "layer": "front"
+    },
+    {
+      "id": "foot1",
+      "anchor": [
+        207,
+        327
+      ],
+      "pivot": [
+        275,
+        828
+      ],
+      "scale": 0.24,
+      "phase": 0.5,
+      "layer": "rear"
+    },
+    {
+      "id": "foot1",
+      "anchor": [
+        280,
+        338
+      ],
+      "pivot": [
+        275,
+        828
+      ],
+      "scale": 0.22,
+      "phase": 0,
+      "layer": "rear"
+    },
+    {
+      "id": "foot2",
+      "anchor": [
+        352,
+        337
+      ],
+      "pivot": [
+        776,
+        827
+      ],
+      "scale": 0.25,
+      "phase": 0.5,
+      "layer": "rear"
+    },
+    {
+      "id": "foot3",
+      "anchor": [
+        426,
+        327
+      ],
+      "pivot": [
+        1285,
+        828
+      ],
+      "scale": 0.24,
+      "phase": 0,
+      "layer": "rear"
+    },
+    {
+      "id": "foot3",
+      "anchor": [
+        465,
+        323
+      ],
+      "pivot": [
+        1285,
+        828
+      ],
+      "scale": 0.19,
+      "phase": 0.5,
+      "layer": "rear"
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6,
+      "basis": "M1007 Idle breathing"
+    },
+    {
+      "id": "walk",
+      "label": "爬行",
+      "duration": 0.8,
+      "basis": "M1007 Move body wave; authored worm proleg gait"
+    },
+    {
+      "id": "attack",
+      "label": "扑咬",
+      "duration": 0.8,
+      "basis": "M1007 Attack coil / rise / forward bite / recover"
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.55,
+      "basis": "M1007 Hit recoil with authored recovery"
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4,
+      "basis": "Authored collapse; M1007 DeathMotion=false"
+    }
+  ],
+  "jointCoverage": "continuous shared-edge body mesh with smoothly blended transforms; padded head overlaps neck; foot roots sit underneath body contour",
+  "note": "Nine generated source parts; six leg textures produce eight anatomically registered prolegs. No single-part mirroring."
+}

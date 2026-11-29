@@ -1,0 +1,10 @@
+拾取图标统一稍放大10%
+版本：pickup-icons-plus10-20261115
+
+经验圆形徽章、金币和元宝蓝钻统一在上版基础放大1.1倍，保留全部原PNG、alpha选框和比例，三者同可见高度；390屏最新行从17.96640625升至19.763046875CSSpx。数量列跟随新图宽度自动移至73.59629876设计单位，146列宽/>=14间距保持。字体、装备行、旧行递减、生命周期、经济存档不变。仅PickupFeed.ts一既有运行改，0运行增删/PNG改/生图，4324旧PNG字节保持。
+
+typecheck/完整npm/独立Creator36+finish通过。五组390/320短/320长/1280/390DPR2实际GPU原纹理裁框alpha/三者放大10%/同可见高/比例/间距、播放定格重播返回/全存储/暂停隐藏恢复过期通过；固定与9400真实红野猪XP金币、主三资源预览通过error warn0，元宝仅展示样例，不伪称普通怪掉落。3相关完整TS、两来源HTML/JS/两全文拾取TS和三原PNG身份通过，独立13233文件冻结。
+
+较后盟重地图JSON变更被当前性守卫检测并拒绝旧整包发布，未回写。主由同期流程已独立编译含本代码，直接核对采用，不认证其他完整功能。原Creator配置提示和守卫记录留qa-history-notices。未动正式浏览器/真实存档，未测实体手机。
+
+active指同名source并保留旧链；旧四版只读核验转当前，tools/pickup-icons-plus10.py verify/compiled/http_verify/scope复核。源/docs/reports/outputs同名，before不可覆盖，preview-390.png与primary-real-kill-390.png可查。

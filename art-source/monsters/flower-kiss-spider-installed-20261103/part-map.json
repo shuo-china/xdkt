@@ -1,0 +1,470 @@
+[
+  {
+    "id": "abdomen",
+    "file": "parts/abdomen.png",
+    "crop": [
+      98,
+      10,
+      383,
+      356
+    ],
+    "size": [
+      285,
+      346
+    ],
+    "placement": {
+      "x": -93,
+      "y": 0,
+      "width": 186,
+      "scale": 0.6526315789473685
+    },
+    "parent": "root"
+  },
+  {
+    "id": "head",
+    "file": "parts/head.png",
+    "crop": [
+      491,
+      88,
+      771,
+      295
+    ],
+    "size": [
+      280,
+      207
+    ],
+    "placement": {
+      "x": -61,
+      "y": 203,
+      "width": 122,
+      "scale": 0.4357142857142857
+    },
+    "parent": "thorax"
+  },
+  {
+    "id": "fang-L",
+    "file": "parts/fang-L.png",
+    "crop": [
+      910,
+      98,
+      1017,
+      318
+    ],
+    "size": [
+      107,
+      220
+    ],
+    "placement": {
+      "x": -38,
+      "y": 267,
+      "width": 34,
+      "scale": 0.3177570093457944
+    },
+    "parent": "thorax"
+  },
+  {
+    "id": "fang-R",
+    "file": "parts/fang-R.png",
+    "crop": [
+      1207,
+      98,
+      1312,
+      317
+    ],
+    "size": [
+      105,
+      219
+    ],
+    "placement": {
+      "x": 4,
+      "y": 267,
+      "width": 34,
+      "scale": 0.3238095238095238
+    },
+    "parent": "thorax"
+  },
+  {
+    "id": "leg-L0",
+    "file": "parts/leg-L0.png",
+    "crop": [
+      39,
+      382,
+      431,
+      694
+    ],
+    "size": [
+      392,
+      312
+    ],
+    "sourceJoints": [
+      [
+        361,
+        128
+      ],
+      [
+        255,
+        27
+      ],
+      [
+        5,
+        302
+      ]
+    ],
+    "bindJoints": [
+      [
+        -65,
+        194
+      ],
+      [
+        -137,
+        74
+      ],
+      [
+        -262,
+        219
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.0,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-L1",
+    "file": "parts/leg-L1.png",
+    "crop": [
+      447,
+      399,
+      789,
+      692
+    ],
+    "size": [
+      342,
+      293
+    ],
+    "sourceJoints": [
+      [
+        308,
+        101
+      ],
+      [
+        191,
+        31
+      ],
+      [
+        3,
+        285
+      ]
+    ],
+    "bindJoints": [
+      [
+        -58,
+        216
+      ],
+      [
+        -154,
+        143
+      ],
+      [
+        -269,
+        327
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.5,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-L2",
+    "file": "parts/leg-L2.png",
+    "crop": [
+      807,
+      409,
+      1099,
+      696
+    ],
+    "size": [
+      292,
+      287
+    ],
+    "sourceJoints": [
+      [
+        259,
+        91
+      ],
+      [
+        158,
+        33
+      ],
+      [
+        10,
+        276
+      ]
+    ],
+    "bindJoints": [
+      [
+        -53,
+        233
+      ],
+      [
+        -153,
+        217
+      ],
+      [
+        -234,
+        420
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.0,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-L3",
+    "file": "parts/leg-L3.png",
+    "crop": [
+      1145,
+      409,
+      1384,
+      694
+    ],
+    "size": [
+      239,
+      285
+    ],
+    "sourceJoints": [
+      [
+        205,
+        74
+      ],
+      [
+        117,
+        27
+      ],
+      [
+        12,
+        275
+      ]
+    ],
+    "bindJoints": [
+      [
+        -48,
+        247
+      ],
+      [
+        -84,
+        267
+      ],
+      [
+        -127,
+        449
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.5,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-R0",
+    "file": "parts/leg-R0.png",
+    "crop": [
+      44,
+      715,
+      436,
+      1039
+    ],
+    "size": [
+      392,
+      324
+    ],
+    "sourceJoints": [
+      [
+        32,
+        130
+      ],
+      [
+        140,
+        31
+      ],
+      [
+        386,
+        314
+      ]
+    ],
+    "bindJoints": [
+      [
+        65,
+        194
+      ],
+      [
+        137,
+        74
+      ],
+      [
+        262,
+        219
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.5,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-R1",
+    "file": "parts/leg-R1.png",
+    "crop": [
+      449,
+      735,
+      795,
+      1038
+    ],
+    "size": [
+      346,
+      303
+    ],
+    "sourceJoints": [
+      [
+        31,
+        97
+      ],
+      [
+        136,
+        30
+      ],
+      [
+        339,
+        297
+      ]
+    ],
+    "bindJoints": [
+      [
+        58,
+        216
+      ],
+      [
+        154,
+        143
+      ],
+      [
+        269,
+        327
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 1.0,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-R2",
+    "file": "parts/leg-R2.png",
+    "crop": [
+      813,
+      738,
+      1117,
+      1039
+    ],
+    "size": [
+      304,
+      301
+    ],
+    "sourceJoints": [
+      [
+        26,
+        90
+      ],
+      [
+        139,
+        33
+      ],
+      [
+        294,
+        292
+      ]
+    ],
+    "bindJoints": [
+      [
+        53,
+        233
+      ],
+      [
+        153,
+        217
+      ],
+      [
+        234,
+        420
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 0.5,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  },
+  {
+    "id": "leg-R3",
+    "file": "parts/leg-R3.png",
+    "crop": [
+      1148,
+      741,
+      1389,
+      1039
+    ],
+    "size": [
+      241,
+      298
+    ],
+    "sourceJoints": [
+      [
+        30,
+        74
+      ],
+      [
+        122,
+        31
+      ],
+      [
+        232,
+        289
+      ]
+    ],
+    "bindJoints": [
+      [
+        48,
+        247
+      ],
+      [
+        84,
+        267
+      ],
+      [
+        127,
+        449
+      ]
+    ],
+    "widthScale": 0.64,
+    "phase": 1.0,
+    "jointBlendPixels": 14,
+    "parent": "thorax",
+    "source": "parts-generated.png",
+    "binding": "continuous mesh with smooth knee overlap, measured source and approved-image bind joints"
+  }
+]

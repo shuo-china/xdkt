@@ -1,0 +1,49 @@
+{
+  "revision": "scorching-canyon-empty-installed-20261104",
+  "complete": true,
+  "entry": "http://127.0.0.1:9400/?map=scorchingCanyon&rev=scorching-canyon-empty-installed-20261104",
+  "mode": "safe",
+  "monsters": 0,
+  "runtimeChanged": [
+    "assets/resources/data/map-catalog.json"
+  ],
+  "runtimeAdded": 699,
+  "sourceRevision": "scorching-canyon-no-road-20261104",
+  "sourcePNGsPreserved": 346,
+  "propsPreserved": 4209,
+  "groundChunks": 237,
+  "creatorExitCode": 36,
+  "typecheck": true,
+  "npmTest": true,
+  "resourceVerificationCount": 2993,
+  "browserBase": "http://127.0.0.1:9400/",
+  "browserGroups": 4,
+  "browserRegionViews": 140,
+  "browserEdgeViews": 32,
+  "nativeInput": [
+    "keyboard",
+    "CDP simulated touch"
+  ],
+  "mainSmokeCases": 3,
+  "otherMapsChecked": [
+    "noviceCamp",
+    "centipedeCave",
+    "lostDesert"
+  ],
+  "pageErrors": 0,
+  "iab": {
+    "actualGameAndFourMapChooserObserved": true,
+    "preservedExistingWeaponAndOutfit": true,
+    "viewportUnchanged": true,
+    "gameLeftOpen": true,
+    "gameScreenshot": "iab-game.png",
+    "menuScreenshot": "iab-map-chooser.png"
+  },
+  "fixedBuildSnapshot": "reports/scorching-canyon-empty-installed-20261104/build-snapshot",
+  "qaServer": "No additional server started; tested existing main 9400 and verified compiled snapshot equivalence.",
+  "limitations": [
+    "No physical phone test",
+    "No new monster roster or combat/drop browser run for this empty map",
+    "Lava and fire remain static"
+  ]
+}

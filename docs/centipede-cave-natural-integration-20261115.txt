@@ -1,0 +1,16 @@
+蜈蚣洞自然衔接修正：centipede-cave-natural-integration-20261115
+
+用户指出双拱门突兀，要求参考本地Top Heroes源码地图设计并检查地图每个细节。本轮读取4份装饰/图块代码、area3_1预制件43个SpriteRenderer及对应Transform/排序，取样研究12张原生墙、岩、石、路、水岸PNG。只研究形态、完整脚边、地面过渡与图块组织，Top Heroes原版RGB运行接入0。
+内置image_gen11次均产出：最终9母版用于旧化双拱、断墙、短柱、低旧铺地、细碎石、接触影、湿土、洞壁变化及柔和地表；第一版拱门视角/第一版湿土白边未采用并完整留存，0 API/CLI。所有生成原图、完整实际提示词、参考SHA与收据在art-source/maps同名目录。
+
+新遗迹完整斜向透视，顶部不规则破损，脚边碎石/接触影和尘土衔接；三块独立铺地改为渐稀相连旧石面。全图岩脚、水岸、矿洞、绿矿脉、虫巢补接触与湿土；洞壁交错新轮廓减少相同模块重复。337地面衔接/铺地印花烘入36全球对齐地表块，仍独立物件脚点遮挡，非整张概念底图。
+保留96²/6144²/64px-world、正常人物镜头及场景.769230769、完整碰撞和所有出生数组逐字段相同，3配置/2批准显示及经济规则保持。全图1334独立摆放；41新运行PNG及meta目录83增，0旧PNG改/运行TS改/删除。既有4280PNG保持。自身地图JSON与catalog两既有运行文件改，后者仅本蜈蚣条目background=[54,37,27]消除上下边界默认绿色；其他地图条目逐字段不变。
+
+typecheck/完整npm、独立及主Creator36+finish通过。独立候选及主分别在核验时78全文TS/31完整JSON/41新PNG通过，源码时间清单留存；其后血石/公共模板/拾取和同期祖玛地图仍更新，后续差异见later-concurrent-source-differences.json。蜈蚣自身两JSON与5完整地图TS再次精确核对，保持当前；不把旧候选回写源，不冒称旧快照含其他任务较后全部更新。9631/9400各45HTTP身份已核验。原生半径.54身体95795可站位置全连通、23路5189tick/544.845距离，标准bundle/nav pass且0孤立0薄缝；安装Chrome便携23/23 walker通过。
+独立Chrome1280/390/320三尺寸共69地标访问、1334各节点几何/遮挡前后/实际移动/键盘或CDP模拟触摸、暂停刷新全存储与回城重进error warn0。35正常模式连续重叠镜头覆盖全图，六联系页逐张复查，另23地标近景；初轮发现绿色外带后单独修正底色并全部重拍。9400普通390八实景与祖玛/新沃玛/沙漠/蜈蚣四地图身份及存储再核对。
+不承诺审美绝对无异议；保留原稿语义布局但重绘细节有差异。未测实体手机/原生设备触摸，水静态；未操作正式浏览器/真实存档。同期间其他界面代码保留，不认证其完整流程。
+
+qa-history-notices保留两次质量迭代、初轮绿色边带、同期PickupFeed较后改变造成第一次全TS拒验（最终独立及主一致重建通过）、默认便携验证SKIPPED（安装Chrome补验）、组合服务命令策略拒绝（改独立Node会话）和Creator已有debug诊断。不冒称初轮全部通过。
+复核：python -X utf8 tools/centipede-natural2.py verify / compiled / http_verify；node tools/centipede-natural2-navigation.cjs --installed；node tools/centipede-natural2-primary.cjs。
+源/报告/说明与E:/game/outputs同名，before、上版、用户截图、未采用原稿不可覆盖。旧centipede-replica.py和centipede-cave.py只读检查转当前，旧写入拒覆盖。
+主入口：http://127.0.0.1:9400/?map=centipedeCave

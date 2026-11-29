@@ -1,0 +1,60 @@
+{
+  "version": "bottom-navigation-original-rim-20261112",
+  "previousNavigation": {
+    "version": "compact-bottom-navigation-20261112",
+    "source": "art-source/ui/compact-bottom-navigation-20261112/registration.json",
+    "previousSource": "art-source/ui/persistent-navigation-20261112/registration.json"
+  },
+  "runtime": "assets/resources/art/bottom-navigation.png",
+  "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+  "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/art/navigation-copper-strip.png",
+      "master": "art-source/ui/persistent-navigation-20261112/navigation-copper-strip.png",
+      "sha256": "50a312841eb81b8f354ba6756be2fc0b21e06d0675a73dcccbfe02ab96c1a579",
+      "sourceRows": [
+        1096,
+        1303
+      ]
+    }
+  ],
+  "runtimeEntry": "assets/scripts/BottomNavigation.ts",
+  "runtimeScriptSha256": "7814816957c1841d9324ca0ca69b72e12312924397cfc24e2ee323793ba2c2a2",
+  "sourceStripSize": [
+    1207,
+    207
+  ],
+  "designSize": [
+    1207,
+    160
+  ],
+  "artScale": 0.8,
+  "woodSample": [
+    692,
+    15,
+    61,
+    192
+  ],
+  "slots": [
+    "角色",
+    "技能",
+    "装备",
+    "背包",
+    "商店"
+  ],
+  "test": "npm run test:navigation",
+  "verification": "reports/bottom-navigation-original-rim-20261112/results.json",
+  "rimSample": [
+    692,
+    0,
+    61,
+    15
+  ],
+  "rimDesignHeight": 12
+}

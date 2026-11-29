@@ -1,0 +1,157 @@
+{
+  "outfitId": "cloth-male-r2-20261028",
+  "defaultId": "cloth-male-r2-20261028",
+  "backAccessory": null,
+  "outfits": [
+    {
+      "id": "cloth-male-r2-20261028",
+      "name": "布衣·男·新稿",
+      "skeleton": "spine/outfits/cloth-male-r2-20261028/human",
+      "backAccessory": null
+    },
+    {
+      "id": "light-armor-male-20261028",
+      "name": "轻型盔甲·男",
+      "skeleton": "spine/outfits/light-armor-male-20261028/human",
+      "backAccessory": null
+    },
+    {
+      "id": "war-god-male-r2-20261028",
+      "name": "战神盔甲·男·新稿2",
+      "skeleton": "spine/outfits/war-god-male-r2-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "texture": "art/outfits/war-god-male-r2-20261028/back",
+        "spriteSha256": "3d9d075bf62885aa94f688ef22e1b8da59c6959b241d9cc1d210020bdd561432",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.9205298013245033,
+          0.9290322580645162
+        ],
+        "displaySize": [
+          151,
+          155
+        ]
+      }
+    },
+    {
+      "id": "tianmo-male-r3-20261029",
+      "name": "天魔神甲·男·新稿3",
+      "skeleton": "spine/outfits/tianmo-male-r3-20261029/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "texture": "art/outfits/tianmo-male-r3-20261029/back",
+        "spriteSha256": "65814cf04261501482f6033e49277ada263748a486231ada36d29a0aa3c25ecf",
+        "offset": [
+          -24,
+          45
+        ],
+        "anchor": [
+          0.6397694524495677,
+          0.7033997655334114
+        ],
+        "displaySize": [
+          296,
+          145.52622478386166
+        ]
+      }
+    },
+    {
+      "id": "thunder-male-r2-20261028",
+      "name": "雷霆战甲·男·新稿",
+      "skeleton": "spine/outfits/thunder-male-r2-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "texture": "art/outfits/thunder-male-r2-20261028/back",
+        "spriteSha256": "fa2e0c600e5eb2aa1f5dc3814c24e22ab9881be18ebad37b7cf539952abccdb8",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.6777027027027027,
+          0.2491730981256891
+        ],
+        "displaySize": [
+          443.51902173913055,
+          271.80523832256176
+        ]
+      }
+    },
+    {
+      "id": "fengtian-armor-male-20261028",
+      "name": "凤天魔甲·男",
+      "skeleton": "spine/outfits/fengtian-armor-male-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "texture": "art/outfits/fengtian-armor-male-20261028/back",
+        "spriteSha256": "8b36e929107cb03301b81e0c201439fbdff2b7aa54523cd8734166424328d7f7",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.9228215767634855,
+          0.9361880772460117
+        ],
+        "displaySize": [
+          136.58690176322418,
+          135
+        ]
+      }
+    },
+    {
+      "id": "wangzhe-armor-male-20261028",
+      "name": "王者战甲·男",
+      "skeleton": "spine/outfits/wangzhe-armor-male-20261028/human",
+      "backAccessory": {
+        "texture": "art/outfits/wangzhe-armor-male-20261028/back",
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "spriteSha256": "1fa7c164af7dd01fe4a0c0ce4141319a71970037000a55656a14e3071fa0dcce",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.8321263989466754,
+          0.9402347918890075
+        ],
+        "displaySize": [
+          254.11232657417284,
+          156.75
+        ]
+      }
+    },
+    {
+      "id": "tianlong-holy-robe-male-20261028",
+      "name": "天龙圣衣·男",
+      "skeleton": "spine/outfits/tianlong-holy-robe-male-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "rotationOffset": 0,
+        "texture": "art/outfits/tianlong-holy-robe-male-20261028/back",
+        "spriteSha256": "4c5b37f2391349780f27e3b94b62af7584280c568ca3c5294f34aac815a3b018",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.6205943331029716,
+          0.2960893854748603
+        ],
+        "displaySize": [
+          420,
+          259.77885279889426
+        ]
+      }
+    }
+  ]
+}

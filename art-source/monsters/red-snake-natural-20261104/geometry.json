@@ -1,0 +1,30 @@
+{
+  "stats": [
+    {
+      "attachment": "she3_5",
+      "vertices": 193,
+      "rigidHeadInfluences": 0
+    },
+    {
+      "attachment": "she3_4",
+      "vertices": 69,
+      "rigidHeadInfluences": 136
+    }
+  ],
+  "headScale": [
+    0.96,
+    0.9
+  ],
+  "headBone": "she11",
+  "changedClips": [
+    "idle",
+    "run"
+  ],
+  "untouchedClips": [
+    "walk",
+    "attack",
+    "hurt",
+    "die"
+  ],
+  "lowerBodyAndTailUnchanged": true
+}

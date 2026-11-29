@@ -1,0 +1,28 @@
+{
+  "revision": "zuma-square-design-installed-20261115",
+  "source": "art-source/maps/zuma-square-design-installed-20261115/registration.json",
+  "sourceRevision": "zuma-square-design-installed-20261115",
+  "archesVisible": false,
+  "mode": "field",
+  "catalog": "assets/resources/data/map-catalog.json",
+  "tool": "tools/zuma-square-design-install.py",
+  "rosterRevision": "zuma-spiders-map-rosters-20261105",
+  "rosterSource": "art-source/monsters/zuma-spiders-map-rosters-20261105/registration.json",
+  "previousSource": "art-source/maps/zuma-native-tile-scale-20261114/registration.json",
+  "parentRevision": "zuma-native-tile-scale-20261114",
+  "layoutRevision": "zuma-square-design-installed-20261115",
+  "placementSource": "art-source/maps/zuma-square-design-installed-20261115/registration.json",
+  "previousSourceRevision": "zuma-expanded-replica-20261113",
+  "floorAppearanceRevision": "zuma-square-design-installed-20261115",
+  "displayNameSource": "art-source/maps/woma-temple-concept-zuma-rename-20261113/registration.json",
+  "displayName": "祖玛寺庙",
+  "legacyMapId": "womaTemple",
+  "semanticRole": "zumaTemple",
+  "runtimeMapId": "womaTemple",
+  "worldSize": [
+    256,
+    256
+  ],
+  "previousFloorAppearanceRevision": "zuma-expanded-replica-20261113",
+  "policy": "Native 64 PPU tiles; concept only supplies region layout. Actor, camera, economic origins and other maps unchanged."
+}

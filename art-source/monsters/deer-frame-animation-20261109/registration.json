@@ -1,0 +1,986 @@
+{
+  "revision": "deer-frame-animation-20261109",
+  "renderer": "whole-image region frame swap, one fixed root and one fixed slot; no bone/mesh deformation",
+  "actions": {
+    "idle": {
+      "frames": 4,
+      "seconds": 1.2
+    },
+    "move": {
+      "frames": 6,
+      "seconds": 0.96
+    },
+    "attack": {
+      "frames": 6,
+      "seconds": 0.666667
+    },
+    "hurt": {
+      "frames": 2,
+      "seconds": 0.24
+    },
+    "die": {
+      "frames": 10,
+      "seconds": 1.05
+    }
+  },
+  "sourceEvidence": {
+    "localDeerIndex": "E:\\game\\传奇图鉴\\07_怪物\\怪物形象\\appr-161\\动作索引.json",
+    "actualDeerCache": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon17\\frames",
+    "referenceDynamicCounts": {
+      "idle": 4,
+      "move": 6,
+      "attack": 6,
+      "hurt": 2,
+      "die": 10
+    },
+    "limitation": "Index uses MA11 reference template; actual cached deer images inspected. Timing is authored for current Project, not official Mir timing."
+  },
+  "directions": "two existing project facings by horizontal mirror, not eight unique Mir directions",
+  "corpse": "die holds last raster; current Project fade/rebirth behavior unchanged; no new harvested-skeleton gameplay",
+  "alphaFloor": 8,
+  "nativeScale": 1.1326190476190476,
+  "firstIdleVisibleHeight": 237.85,
+  "imagegen": {
+    "successfulCalls": 2,
+    "failedCalls": 1,
+    "failedReason": "Windows absolute image path rejected by image tool before generation; conversation-image retry succeeded",
+    "prompts": [
+      "prompt-01.txt",
+      "prompt-02.txt"
+    ]
+  },
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        0,
+        0,
+        229,
+        229
+      ],
+      "sourceAlphaBounds": [
+        39,
+        10,
+        184,
+        220
+      ],
+      "uniformScale": 1,
+      "packed": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        55,
+        30,
+        200,
+        240
+      ],
+      "sha256": "04018bb326263176e8775d7caa9b586090ee94be55c8d54846b5fe94ec389615"
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        229,
+        0,
+        458,
+        229
+      ],
+      "sourceAlphaBounds": [
+        41,
+        7,
+        186,
+        219
+      ],
+      "uniformScale": 1,
+      "packed": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        55,
+        28,
+        200,
+        240
+      ],
+      "sha256": "dd3f1a44300432b7ae4328514d72d3aa3e3728d18c4bcb515d1b2710b8e3e4e1"
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        458,
+        0,
+        687,
+        229
+      ],
+      "sourceAlphaBounds": [
+        42,
+        6,
+        185,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        56,
+        25,
+        199,
+        240
+      ],
+      "sha256": "7a5dbc086393d25c522945ef902d173eabc6358c8dd79cabc7f9af961bf0424a"
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        1145,
+        0,
+        1374,
+        229
+      ],
+      "sourceAlphaBounds": [
+        43,
+        16,
+        187,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        56,
+        35,
+        200,
+        240
+      ],
+      "sha256": "fde81d5675b4ddc174739ebc3415e4c7142183d29afff197e3938cdfe585b61e"
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        0,
+        229,
+        229,
+        458
+      ],
+      "sourceAlphaBounds": [
+        41,
+        13,
+        186,
+        220
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1024,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        55,
+        33,
+        200,
+        240
+      ],
+      "sha256": "8fb4e8a2a684bdd61f7eb98d5f757b92ba0688da1288866f4a4eef7dcb24b52c"
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        229,
+        229,
+        458,
+        458
+      ],
+      "sourceAlphaBounds": [
+        42,
+        14,
+        190,
+        219
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1280,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        54,
+        35,
+        202,
+        240
+      ],
+      "sha256": "a82a3c7e8ddbf9e7084f756db25123a2e9336066612a067bb5859d9cd92c0747"
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        458,
+        229,
+        687,
+        458
+      ],
+      "sourceAlphaBounds": [
+        42,
+        17,
+        189,
+        216
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1536,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        54,
+        41,
+        201,
+        240
+      ],
+      "sha256": "a1a5cf141140a35dd7fa701d71d58e7fd66b3ae93cccdf4f5449614755bf70dc"
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        687,
+        229,
+        916,
+        458
+      ],
+      "sourceAlphaBounds": [
+        42,
+        20,
+        190,
+        218
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1792,
+        0,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        54,
+        42,
+        202,
+        240
+      ],
+      "sha256": "254df167df2e948208cc8b502614f2c8b3df35bd4d08a535357a90787bec5997"
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        916,
+        229,
+        1145,
+        458
+      ],
+      "sourceAlphaBounds": [
+        42,
+        21,
+        188,
+        219
+      ],
+      "uniformScale": 1,
+      "packed": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        55,
+        42,
+        201,
+        240
+      ],
+      "sha256": "10b5113a3b5935d767483b059c29a0e1d10ca6adf5ef60d377457761e0341d83"
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        1145,
+        229,
+        1374,
+        458
+      ],
+      "sourceAlphaBounds": [
+        42,
+        21,
+        191,
+        219
+      ],
+      "uniformScale": 1,
+      "packed": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        53,
+        42,
+        202,
+        240
+      ],
+      "sha256": "a7fcfd683efb40db46a5ead88a989fe36ab9510fc046a5c403f2cf472c1b83c7"
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        0,
+        458,
+        229,
+        687
+      ],
+      "sourceAlphaBounds": [
+        42,
+        14,
+        185,
+        220
+      ],
+      "uniformScale": 1,
+      "packed": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        56,
+        34,
+        199,
+        240
+      ],
+      "sha256": "0f9bc15c14ad197f29d69d2f195a450494949b1a01ac66732996e76501894494"
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        229,
+        458,
+        458,
+        687
+      ],
+      "sourceAlphaBounds": [
+        35,
+        52,
+        197,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        47,
+        71,
+        209,
+        240
+      ],
+      "sha256": "60894d9dd0d04cffe63cbbb2a59abbbaf535a991a915df683216221979176f44"
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        458,
+        458,
+        687,
+        687
+      ],
+      "sourceAlphaBounds": [
+        46,
+        10,
+        188,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1024,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        57,
+        29,
+        199,
+        240
+      ],
+      "sha256": "0b03119925af2830e0d014ad4cbc9f5078c9b4afed7a51a456e8eee981a662f0"
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        687,
+        458,
+        916,
+        687
+      ],
+      "sourceAlphaBounds": [
+        1,
+        62,
+        205,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1280,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        26,
+        81,
+        230,
+        240
+      ],
+      "sha256": "953ab6faeda5137c5e3e2f20d138d1f45b290cd2b0fc2aefd717b4d8a6ff0430"
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        916,
+        458,
+        1145,
+        687
+      ],
+      "sourceAlphaBounds": [
+        4,
+        88,
+        216,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1536,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        22,
+        107,
+        234,
+        240
+      ],
+      "sha256": "16f4c6edf8d30f088d631d621e38e7b162a6faac6522ce1e8132893e1f5f8518"
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        1145,
+        458,
+        1374,
+        687
+      ],
+      "sourceAlphaBounds": [
+        43,
+        18,
+        187,
+        221
+      ],
+      "uniformScale": 1,
+      "packed": [
+        1792,
+        256,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        56,
+        37,
+        200,
+        240
+      ],
+      "sha256": "df910a812acba1e3ed2c0619ed710cc3cd7c745cb20e5529d0d3cd0982f6e7f6"
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        229,
+        687,
+        458,
+        916
+      ],
+      "sourceAlphaBounds": [
+        46,
+        12,
+        185,
+        219
+      ],
+      "uniformScale": 1,
+      "packed": [
+        0,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        58,
+        33,
+        197,
+        240
+      ],
+      "sha256": "9c30b8ac19b37fd8ab91a9177a6d9411fd3793d93d3be21063e87acf7f1525b7"
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "generated-sheet.png",
+      "sourceCell": [
+        458,
+        687,
+        687,
+        916
+      ],
+      "sourceAlphaBounds": [
+        46,
+        31,
+        187,
+        218
+      ],
+      "uniformScale": 1,
+      "packed": [
+        256,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        57,
+        53,
+        198,
+        240
+      ],
+      "sha256": "02d76499f63474f1f11d7a01baedc4755b54071fcaf5bf6c21f765007ad5333e"
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "generated-death.png",
+      "sourceCell": [
+        0,
+        0,
+        397,
+        396
+      ],
+      "sourceAlphaBounds": [
+        100,
+        34,
+        325,
+        381
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        512,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        60,
+        30,
+        196,
+        240
+      ],
+      "sha256": "381db056399690a5aee6a130187cc47b53bfc5422c3108459bdf2806dc5cf6d9"
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "generated-death.png",
+      "sourceCell": [
+        397,
+        0,
+        793,
+        396
+      ],
+      "sourceAlphaBounds": [
+        90,
+        55,
+        325,
+        381
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        768,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        57,
+        43,
+        199,
+        240
+      ],
+      "sha256": "39f548ca3e97e4e0751d5a19476e16e5cba0a0b5c0126ae2cef7d2c8eb84a8d3"
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "generated-death.png",
+      "sourceCell": [
+        793,
+        0,
+        1190,
+        396
+      ],
+      "sourceAlphaBounds": [
+        80,
+        76,
+        320,
+        382
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        1024,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        55,
+        55,
+        200,
+        240
+      ],
+      "sha256": "225a3523a236309face8f073302f0e903332f117df405223ea53de3be4043408"
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "generated-death.png",
+      "sourceCell": [
+        1190,
+        0,
+        1586,
+        396
+      ],
+      "sourceAlphaBounds": [
+        69,
+        102,
+        315,
+        381
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        1280,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        53,
+        71,
+        202,
+        240
+      ],
+      "sha256": "8001779e8cf8fd7c7bf5a7bf98b45b8092aae2ae3cc09049095eb9fcb3a46ad0"
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "generated-death.png",
+      "sourceCell": [
+        1586,
+        0,
+        1983,
+        396
+      ],
+      "sourceAlphaBounds": [
+        61,
+        123,
+        322,
+        382
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        1536,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        49,
+        83,
+        207,
+        240
+      ],
+      "sha256": "845762ff4a35dab894bd44f04acb779dacd16cefdc0af5d4a6426b825bc1bcc4"
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "generated-death.png",
+      "sourceCell": [
+        0,
+        396,
+        397,
+        793
+      ],
+      "sourceAlphaBounds": [
+        74,
+        134,
+        348,
+        373
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        1792,
+        512,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        45,
+        95,
+        211,
+        240
+      ],
+      "sha256": "86505b8173e45bb8eb069bb189576ea6939c23346dec868dcc6547df87e2af75"
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "generated-death.png",
+      "sourceCell": [
+        397,
+        396,
+        793,
+        793
+      ],
+      "sourceAlphaBounds": [
+        54,
+        164,
+        351,
+        374
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        0,
+        768,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        38,
+        113,
+        218,
+        240
+      ],
+      "sha256": "8a7df148c58ea993d698e7bb1c03ee4c21a20092620a9aa7b52fb420a9c5ebdb"
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "generated-death.png",
+      "sourceCell": [
+        793,
+        396,
+        1190,
+        793
+      ],
+      "sourceAlphaBounds": [
+        27,
+        195,
+        348,
+        374
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        256,
+        768,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        31,
+        132,
+        225,
+        240
+      ],
+      "sha256": "90692a80d8306fb83684cf583762c0a0b8fe268d645cae2872b506e7835322b5"
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "generated-death.png",
+      "sourceCell": [
+        1190,
+        396,
+        1586,
+        793
+      ],
+      "sourceAlphaBounds": [
+        13,
+        214,
+        357,
+        371
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        512,
+        768,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        24,
+        145,
+        232,
+        240
+      ],
+      "sha256": "3904e2b0559033a5694927b0bf3bb2b4646a80fbedf08abbd9b59b9152b79bc0"
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "generated-death.png",
+      "sourceCell": [
+        1586,
+        396,
+        1983,
+        793
+      ],
+      "sourceAlphaBounds": [
+        11,
+        219,
+        357,
+        370
+      ],
+      "uniformScale": 0.6051873198847262,
+      "packed": [
+        768,
+        768,
+        256,
+        256
+      ],
+      "alphaBounds": [
+        23,
+        149,
+        232,
+        240
+      ],
+      "sha256": "327d75d9c5e61205e61824f6125d3dbb333caee13fb20eb4fa95bea374ccaf84"
+    }
+  ],
+  "runtimeFiles": {
+    "assets/resources/spine/deer-frames/DeerFrames.png": "0b35cd70bc301c2f3eab7e595b3f0125f5fe412448f0781bccce83d55e123a4d",
+    "assets/resources/spine/deer-frames/DeerFrames.png.meta": "3fd701fb2a320d96f1b08918d93030aafe65cf00b28a45cfd4fa1162dd70819f",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "cc1938de97690592f27dcafa7f1ff307e61feefd76943bfaf9d748e9f3ede773",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas.meta": "740b73e788648043d72f69b51ec279d75b0d338d879708a8405ad7824aa269df",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "f24b0780e6928128cf0400299f69a1dab6e71b55c86769898948bd405e308776",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json.meta": "0a73a1bd927cdddd3b570fb3cd13f0d6d949387d13fe10decbc070c89b981ec0"
+  },
+  "quality": "Prototype: AI raster frames can have inter-frame silhouette, spot and antler drift. No claim of production hand-drawn consistency.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/deer-frames/DeerFrames.png",
+      "master": "art-source/monsters/deer-frame-animation-20261109/masters/DeerFrames.png",
+      "sha256": "0b35cd70bc301c2f3eab7e595b3f0125f5fe412448f0781bccce83d55e123a4d"
+    },
+    {
+      "runtime": "assets/resources/spine/deer-frames/DeerFramesPixels.json",
+      "master": "art-source/monsters/deer-frame-animation-20261109/masters/DeerFramesPixels.json",
+      "sha256": "f24b0780e6928128cf0400299f69a1dab6e71b55c86769898948bd405e308776"
+    },
+    {
+      "runtime": "assets/resources/spine/deer-frames/DeerFramesPixels.atlas",
+      "master": "art-source/monsters/deer-frame-animation-20261109/masters/DeerFramesPixels.atlas",
+      "sha256": "cc1938de97690592f27dcafa7f1ff307e61feefd76943bfaf9d748e9f3ede773"
+    },
+    {
+      "runtime": "assets/resources/data/monster-catalog.json",
+      "master": "art-source/monsters/deer-frame-animation-20261109/masters/monster-catalog.json",
+      "sha256": "7cf1bab28a3ac84f309c5d53afd13c4822856c3a43906bacaf5a0db636f59699"
+    },
+    {
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/deer-frame-animation-20261109/masters/monster-pixels.json",
+      "sha256": "be8de006a65af5d24d5e4a8fbb2f32c148fb078c6d859e3971e25239cae61540"
+    }
+  ]
+}

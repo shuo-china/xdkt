@@ -1,0 +1,20 @@
+人物属性四行双列：character-attributes-four-rows-20261104
+
+用户本轮要求生命值和装备爆率各占半行，第一行改为“生命值／生命恢复”，最后一行为“攻击速度／装备爆率加成”。现用人物页排列为：
+第一行：生命值             生命恢复
+第二行：攻击               防御
+第三行：暴击率             暴击伤害
+第四行：攻击速度           装备爆率加成
+
+“生命值”仍显示最大生命上限，不改为当前剩余生命。“生命恢复”仅更新人物页显示名称，八项数值、战斗与回血规则保持。生命值缩到左列，回复移到第一行右列；装备爆率移到攻速右侧，去掉原独占的第五行；第一行补中间分隔线。原底图烘焙的最大生命值和移速区域使用同一图集空白纸面裁片覆盖，无PNG修改或生图。
+保持704 UI单位宽度、共用固定底栏、原人物和装备预览；短屏内容滚动缩短为四行所需长度，长屏仍延展空白纸面。
+
+自身只改一个既有运行TS：assets/scripts/CharacterPanelFaithful.ts。2372个基线文件中2371不变，无运行新增/删除，原资源/战斗数值/存档代码保持；Demo14379全保持，0本任务Demo写入。0生图、0单独计费API。
+权威art-source/ui/character-panel-active.json保留八项规则revision，appearanceRevision/source指本版。父版代码快照不覆盖，新外观快照仅记录该TS；验证器按外观覆盖项检查，旧register拒绝覆盖新外观。
+
+Creator exit36/finish-build、typecheck、test:character与1055编译PNG一致通过。Chrome/Edge各1280×900、390×844、320×568：排序实测为四行双列、第一/末行文字、标签数值不相交、704宽度、底栏不移、短屏真实滚轮、窄屏模拟触摸、八项数值/装备详情/暂停/刷新重开通过；另两组主图legacy人物页回归通过，页面error0。已观察390顶端和320短屏滑动后的截图。没有重跑完整npm、战斗掉落浏览器套件、实体手机或IAB；本轮运行差异仅布局TS。
+
+截图与记录：reports/character-attributes-four-rows-20261104/browser-validation.json、chrome-390x844-character-top.png、chrome-320x568-character-scrolled.png、runtime.patch、project-scope.json、compiled-validation.json。
+验证：npm run test:character；python -X utf8 tools/character-attributes.py compiled。
+浏览器验证：设置PROJECT_TEST_REPORT为本版报告目录后运行node tools/character-attributes-browser-test.cjs。
+入口：http://127.0.0.1:9400/?map=attributeTrial&rev=character-attributes-four-rows-20261104。主地图人物页也采用同一四行布局；低数值仍只在独立试验场启用。

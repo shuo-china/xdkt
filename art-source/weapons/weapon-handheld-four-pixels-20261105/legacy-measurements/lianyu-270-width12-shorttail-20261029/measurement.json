@@ -1,0 +1,96 @@
+{
+  "weapon": "炼狱",
+  "body_width_multiplier": 1.2,
+  "formula": "326/107*39*1.2",
+  "target_body_width_exact": 142.58691588785047,
+  "basis": "The accepted original 326px atlas-derived width basis remains fixed; shortening the lower tail to 270px never rescaled the head.",
+  "generation": {
+    "tool": "built-in image_gen",
+    "selected": "generated-a1.png",
+    "selected_sha256": "d9563ee6cdbcb396082f2d34f114778ac306e3be2c2ed298e2b4fbfd9b4798c1",
+    "attempts": 1
+  },
+  "headExport": {
+    "source_size": [
+      1268,
+      1241
+    ],
+    "source_alpha32_bounds": [
+      125,
+      67,
+      1143,
+      1053
+    ],
+    "source_head_width": 1016,
+    "source_shaft_axis": 633.5,
+    "meaningful_crop": {
+      "left": 121,
+      "top": 63,
+      "width": 1026,
+      "height": 994
+    },
+    "uniform_scale_requested": 0.140748031496063,
+    "resized_size": [
+      145,
+      140
+    ],
+    "actual_scale": [
+      0.14132553606237816,
+      0.14084507042253522
+    ],
+    "top_crop": 0,
+    "canvas_edge_opaque_rows": 0
+  },
+  "output": {
+    "file": "炼狱.png",
+    "size": [
+      145,
+      270
+    ],
+    "length_px": 270,
+    "body_width_px": 143,
+    "body_width_error_px": 0.41308411214953367,
+    "grip_before_crop": [
+      102.87740029542097,
+      222.8238596491228
+    ],
+    "crop_offset": [
+      30,
+      0
+    ],
+    "grip_center_px": [
+      72.87740029542097,
+      222.8238596491228
+    ],
+    "grip_normalized": [
+      0.5026027606580756,
+      0.8252735542560103
+    ],
+    "grip_width_px": 16,
+    "usable_grip_length_px": 27.452631578947347,
+    "bare_lower_connector_approx_px": 8,
+    "head_blade_profile": {
+      "upper_blade_y": 10,
+      "lower_blade_y": 135
+    },
+    "sha256": "83f0f1720aa2fbae8adb89f45143fde8dbea979553242ab4af563c1e22a8a00c"
+  },
+  "preservation": {
+    "reference": "before-1.25.png",
+    "reference_sha256": "ab2ee9694b5d259f1ede85a0165488b55390068874d1b186f7b598bc0daa944e",
+    "lower_handle_pixels_identical": true,
+    "source_rectangle": [
+      59,
+      100,
+      94,
+      270
+    ],
+    "integer_x_translation": -3,
+    "no_handle_resampling": true,
+    "original_head_blade_profile": {
+      "upper_blade_y": 6,
+      "lower_blade_y": 135
+    }
+  },
+  "coordinateSystem": "Top-left origin, +x right, +y down. Crop offsets subtracted from the actual grip."
+}

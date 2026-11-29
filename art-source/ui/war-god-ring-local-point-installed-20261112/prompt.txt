@@ -1,0 +1,26 @@
+Use case: precise-object-edit.
+Make ONE VERY SMALL LOCAL EDIT to Image 1. This is NOT a rotation of the ring.
+
+REFERENCE ROLES:
+Image 1 (codex-clipboard-d9ab6dd1-aebe-49e1-9310-a6723675cea1.png) is the EXACT EDIT TARGET selected by the user. Use this image as the base. Preserve its camera, shape, framing, golden band, ruby and every ornament outside the tiny edited area.
+Image 2 (codex-clipboard-f4f1cdd8-c07f-411f-ae2a-a15280190329.png) is the annotated instruction/reference. It is the same ring displayed smaller on white. The red stroke marks ONLY the central gold spear-shaped ornament immediately in front of the lower-left portion of the ruby. The red line is NOT artwork and must never appear in the output. Do not copy the white background.
+
+USER'S PRECISE INSTRUCTION:
+其他的不变，只改红色编辑的区域，按照红色标注的方向放下来一点，用图2改。
+Only adjust the CENTRAL GOLD SPEAR-SHAPED RIDGE / elongated downward gold point under the ruby. Lower that single gold point a little to match the marked red direction. Everything else stays unchanged.
+
+LOCAL CHANGE:
+The upper tip/root of this slim gold ridge lies on the bottom-left portion of the ruby and its long lower tip points down-left into the top of the finger opening. Slightly lower the ornament's hanging direction so its long lower tip ends a little farther DOWN and to the RIGHT than currently, following the red stroke. Keep its upper tip/root at the same attachment point.
+On the 641x597 annotated image, the upper reference point is approximately (344,193); the current low tip is near (187,382); the red target lower point is near (214,387). This is a SMALL local tilt/drop of the central gold point around its upper attachment, moving its lower end about 25px right and 5px down in that reference, not moving the whole ring. Match that visual instruction, with slightly lower gold spear angle and same size, same gold facets, same thickness and same artistic styling. Adapt only the tiny immediate gold junction needed so it stays smoothly attached. Keep the ruby itself fixed.
+
+STRICT FREEZE:
+Do NOT change the ring body's orientation or perspective.
+Do NOT rotate, resize, reposition or reshape the whole ring.
+Do NOT alter the ruby's position, outline, facets, highlights, size, brightness or hue.
+Do NOT alter any of the gold side crescents, outer horns, band, oval opening, side shoulders, gold palette or existing painted highlights.
+Do NOT add or remove ornaments. Do NOT redesign any part.
+Do NOT repaint or restyle the image.
+All pixels outside the small central gold-spear editing region should remain identical in appearance.
+
+OUTPUT:
+One ring with this single tiny local correction. Same square composition and canvas as Image 1. Preserve transparency of Image 1, including finger hole. No guide line or annotation, no white background, no text, border, frame, glow or ground shadow.

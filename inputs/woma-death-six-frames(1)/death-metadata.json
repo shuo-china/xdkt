@@ -1,0 +1,152 @@
+{
+  "source": "built-in image_gen; approved Woma master + original Mir appr34 death motion reference only",
+  "sheet_size": [
+    1536,
+    1024
+  ],
+  "grid": [
+    3,
+    2
+  ],
+  "output_canvas": [
+    1344,
+    768
+  ],
+  "standing_height": 540,
+  "scale_all_frames": 1.2,
+  "frames": [
+    {
+      "index": 0,
+      "source_bbox_alpha127": [
+        65,
+        24,
+        460,
+        474
+      ],
+      "source_anchor": [
+        256,
+        474
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        116
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    },
+    {
+      "index": 1,
+      "source_bbox_alpha127": [
+        55,
+        49,
+        482,
+        475
+      ],
+      "source_anchor": [
+        256,
+        475
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        114
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    },
+    {
+      "index": 2,
+      "source_bbox_alpha127": [
+        61,
+        106,
+        478,
+        475
+      ],
+      "source_anchor": [
+        256,
+        475
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        114
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    },
+    {
+      "index": 3,
+      "source_bbox_alpha127": [
+        37,
+        196,
+        485,
+        461
+      ],
+      "source_anchor": [
+        256,
+        461
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        131
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    },
+    {
+      "index": 4,
+      "source_bbox_alpha127": [
+        33,
+        258,
+        484,
+        467
+      ],
+      "source_anchor": [
+        256,
+        467
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        124
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    },
+    {
+      "index": 5,
+      "source_bbox_alpha127": [
+        19,
+        284,
+        484,
+        465
+      ],
+      "source_anchor": [
+        256,
+        465
+      ],
+      "scale": 1.2,
+      "paste": [
+        410,
+        126
+      ],
+      "output_anchor": [
+        717.5,
+        684.444
+      ]
+    }
+  ],
+  "timing_note": "six generated distinct poses, source Mir death10x140ms; integration owner sets gameplay timing. Do not normalize each corpse height."
+}

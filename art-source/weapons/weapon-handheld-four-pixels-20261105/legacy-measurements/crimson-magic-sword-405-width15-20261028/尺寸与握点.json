@@ -1,0 +1,369 @@
+{
+  "weapon": "赤血魔剑",
+  "generator": "built-in image_gen",
+  "intent": "新生成透明装备图；未接入Demo",
+  "reference_measurements_file": "参考测量.json",
+  "preprocessing_file": "预处理.json",
+  "coordinate_system": "左上角为原点，x向右y向下；裁切后握点=裁前握点-裁切左上偏移；归一化=x/画布宽,y/画布高；矩形与行区间为半开区间。",
+  "generated_images": [
+    {
+      "file": "生成原图-1.png",
+      "size": [
+        1066,
+        1475
+      ],
+      "contact_region_y": [
+        1206,
+        1323
+      ],
+      "grip_center_px": [
+        534.0,
+        1264.5
+      ],
+      "grip_normalized": [
+        0.50093808630394,
+        0.8572881355932204
+      ],
+      "grip_width": {
+        "median": 48,
+        "min": 48,
+        "max": 48,
+        "rows": [
+          1216,
+          1313
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_length_px": 117,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "intermediate",
+      "measurement_uncertainty": "握段端点人工判读约±2原稿像素；不把金属护圈计入接触段。"
+    },
+    {
+      "file": "生成原图-2.png",
+      "size": [
+        1067,
+        1475
+      ],
+      "contact_region_y": [
+        1205,
+        1318
+      ],
+      "grip_center_px": [
+        534.5,
+        1261.5
+      ],
+      "grip_normalized": [
+        0.5009372071227741,
+        0.8552542372881355
+      ],
+      "grip_width": {
+        "median": 53,
+        "min": 52,
+        "max": 53,
+        "rows": [
+          1215,
+          1308
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_length_px": 113,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "intermediate",
+      "measurement_uncertainty": "握段端点人工判读约±2原稿像素；不把金属护圈计入接触段。"
+    },
+    {
+      "file": "生成原图-3.png",
+      "size": [
+        1068,
+        1473
+      ],
+      "contact_region_y": [
+        1204,
+        1318
+      ],
+      "grip_center_px": [
+        533.5,
+        1261.0
+      ],
+      "grip_normalized": [
+        0.49953183520599254,
+        0.8560760353021045
+      ],
+      "grip_width": {
+        "median": 49.0,
+        "min": 49,
+        "max": 49,
+        "rows": [
+          1214,
+          1308
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_length_px": 114,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "intermediate",
+      "measurement_uncertainty": "握段端点人工判读约±2原稿像素；不把金属护圈计入接触段。"
+    },
+    {
+      "file": "生成原图-4.png",
+      "size": [
+        1068,
+        1473
+      ],
+      "contact_region_y": [
+        1204,
+        1315
+      ],
+      "grip_center_px": [
+        534.5,
+        1259.5
+      ],
+      "grip_normalized": [
+        0.5004681647940075,
+        0.8550577053632044
+      ],
+      "grip_width": {
+        "median": 38,
+        "min": 37,
+        "max": 39,
+        "rows": [
+          1214,
+          1305
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_length_px": 111,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "intermediate",
+      "measurement_uncertainty": "握段端点人工判读约±2原稿像素；不把金属护圈计入接触段。"
+    },
+    {
+      "file": "生成原图-5.png",
+      "size": [
+        1068,
+        1473
+      ],
+      "contact_region_y": [
+        1204,
+        1314
+      ],
+      "grip_center_px": [
+        535.5,
+        1259.0
+      ],
+      "grip_normalized": [
+        0.5014044943820225,
+        0.8547182620502376
+      ],
+      "grip_width": {
+        "median": 41.0,
+        "min": 41,
+        "max": 41,
+        "rows": [
+          1214,
+          1304
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_length_px": 110,
+      "crop_offset": [
+        0,
+        0
+      ],
+      "status": "selected",
+      "measurement_uncertainty": "握段端点人工判读约±2原稿像素；不把金属护圈计入接触段。"
+    }
+  ],
+  "highres_crop": {
+    "file": "赤血魔剑-高清裁切.png",
+    "size": [
+      358,
+      1419
+    ],
+    "crop_box": [
+      357,
+      23,
+      715,
+      1442
+    ],
+    "crop_offset": [
+      357,
+      23
+    ],
+    "grip_before_crop": [
+      535.5,
+      1259.0
+    ],
+    "grip_center_px": [
+      178.5,
+      1236.0
+    ],
+    "grip_normalized": [
+      0.49860335195530725,
+      0.8710359408033826
+    ]
+  },
+  "output": {
+    "file": "赤血魔剑.png",
+    "size": [
+      91,
+      405
+    ],
+    "length_px": 405,
+    "body_width": {
+      "median": 32.0,
+      "min": 30,
+      "max": 35,
+      "rows": [
+        85,
+        253
+      ],
+      "alpha_threshold": 128
+    },
+    "body_measurement_definition": "中段 y85..252，alpha>=128，外轮廓含描边跨度中位数；与原参考测区y28..82对应。",
+    "grip_width": {
+      "median": 11,
+      "min": 11,
+      "max": 11,
+      "rows": [
+        340,
+        365
+      ],
+      "alpha_threshold": 128
+    },
+    "contact_region_y": [
+      337.0718816067653,
+      368.46723044397464
+    ],
+    "contact_length_px": 31.395348837209326,
+    "contact_length_raster": 31,
+    "grip_before_crop": [
+      45.37290502793296,
+      352.76955602537
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "grip_center_px": [
+      45.37290502793296,
+      352.76955602537
+    ],
+    "grip_normalized": [
+      0.49860335195530725,
+      0.8710359408033826
+    ],
+    "scale_x": 0.2541899441340782,
+    "scale_y": 0.2854122621564482,
+    "alpha_bbox": [
+      0,
+      0,
+      91,
+      405
+    ],
+    "alpha128_bbox": [
+      0,
+      0,
+      91,
+      405
+    ],
+    "sha256": "84bf77a230859b8f00b166182eeaf0160dcabb35d629a48bfbcec495243cd1fa"
+  },
+  "preview": {
+    "file": "赤血魔剑-3倍预览.png",
+    "size": [
+      273,
+      1215
+    ],
+    "scale": 3,
+    "grip_center_px": [
+      136.11871508379886,
+      1058.3086680761098
+    ],
+    "grip_normalized": [
+      0.49860335195530725,
+      0.8710359408033826
+    ],
+    "crop_offset": [
+      0,
+      0
+    ]
+  },
+  "comparison": {
+    "file": "木剑-赤血魔剑-同尺度核对.png",
+    "size": [
+      860,
+      980
+    ],
+    "placements": [
+      {
+        "weapon": "木剑",
+        "scale": 2,
+        "paste_offset": [
+          130,
+          526
+        ],
+        "grip_center_px": [
+          150.7375,
+          858.5994550408719
+        ],
+        "grip_normalized": [
+          0.1752761627906977,
+          0.8761218928988489
+        ]
+      },
+      {
+        "weapon": "赤血魔剑",
+        "scale": 2,
+        "paste_offset": [
+          360,
+          100
+        ],
+        "grip_center_px": [
+          450.74581005586595,
+          805.53911205074
+        ],
+        "grip_normalized": [
+          0.5241230349486813,
+          0.8219786857660611
+        ]
+      }
+    ]
+  },
+  "wood_grip_baseline": {
+    "width_px": 11,
+    "length_px": 31.25885558583107
+  },
+  "validation": {
+    "length_matches": true,
+    "body_width_matches": true,
+    "grip_width_matches": true,
+    "grip_length_difference_px": 0.13649325137825485,
+    "grip_length_note": "两图握段均落在约31像素；本图连续坐标约31.40px，木剑31.26px，差约0.14px，低于人工边界判读误差。",
+    "source_hand_removed": true,
+    "transparent_background": true,
+    "mirrored_once_before_generation": true
+  },
+  "export_method": "按用户独立长度与宽度要求裁切后整图尺寸校准为91×405；X、Y缩放如实记录；无局部拼接、无手工重画；保留生成alpha，使用alpha>=8定位裁切框但不重写alpha。原版两图始终为同一原生尺度。",
+  "prompt_files": [
+    "生成提示词.txt",
+    "修订提示词-主体与握段.txt",
+    "修订提示词-窄握柄.txt",
+    "修订提示词-握柄重绘.txt",
+    "修订提示词-清理背景.txt"
+  ],
+  "source_binding_status": "木剑为原有参考绑定；赤血魔剑为图号对照，本地stateitem零基66；参考Lv.1/35仅作来源信息，不代表当前服务器属性。"
+}

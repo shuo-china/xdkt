@@ -1,0 +1,91 @@
+{
+  "revision": "woma-leader-temple-installed-20261105",
+  "sourceRevision": "woma-leader-hip-continuity-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/woma-leader/WomaLeader.png",
+      "master": "art-source/monsters/woma-leader-temple-installed-20261105/masters/WomaLeader.png",
+      "source": "E:\\game\\outputs\\woma-leader-letsgo-20261105\\WomaLeader.png",
+      "sha256": "977daeff1c28fc2b2912edcd35f15d2ef18ae5abefa31fadf273a297eb07ccbc"
+    },
+    {
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.atlas",
+      "master": "art-source/monsters/woma-leader-temple-installed-20261105/masters/WomaLeaderPixels.atlas",
+      "source": "E:\\game\\outputs\\woma-leader-letsgo-20261105\\WomaLeader.atlas",
+      "sha256": "3e72a57474bc379925b5e733908127bef24fec5bf7db257d8a53fa152f744a66"
+    },
+    {
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "master": "art-source/monsters/woma-leader-temple-installed-20261105/masters/WomaLeaderPixels.json",
+      "source": "E:\\game\\outputs\\woma-leader-letsgo-20261105\\WomaLeader.json",
+      "sha256": "3ca5966e656233d25dfcd273befb135a36ec4df2c78623c350980ac317f4baab"
+    }
+  ],
+  "map": "womaTemple",
+  "spawns": [
+    {
+      "x": 55.25,
+      "y": -9.75
+    }
+  ],
+  "bodyTarget": [
+    419,
+    518
+  ],
+  "assembledBody": [
+    428,
+    509
+  ],
+  "bones": 26,
+  "bodyTextures": 10,
+  "effectTextures": 2,
+  "animationMapping": {
+    "idle": "idle",
+    "move": "move",
+    "attack": "attack",
+    "hurt": "hurt",
+    "die": "die"
+  },
+  "attackPlayback": 1.5,
+  "contactSeconds": 0.4,
+  "death": "1.4s animation, holds until1.7s, fades by2.4s",
+  "combat": "Existing HP150/attack8/speed1.55/400ms contact/5s respawn and drops; no new boss balance.",
+  "hipRepair": "One generated continuous pelvis and both legs; 26 new weighted bones. Upper body RGBA preserved.",
+  "nativeValidation": {
+    "runtime": "Cocos Creator 3.8.8 / Spine 3.8 WASM",
+    "frames": 329,
+    "verticesChecked": 3526551,
+    "maxVertexErrorPixels": 0.0001220703125,
+    "bones": 26,
+    "slots": 10,
+    "actions": [
+      {
+        "clip": "idle",
+        "duration": 1.600000023841858,
+        "frames": 97
+      },
+      {
+        "clip": "move",
+        "duration": 1,
+        "frames": 61
+      },
+      {
+        "clip": "attack",
+        "duration": 1,
+        "frames": 61
+      },
+      {
+        "clip": "hurt",
+        "duration": 0.4000000059604645,
+        "frames": 25
+      },
+      {
+        "clip": "die",
+        "duration": 1.399999976158142,
+        "frames": 85
+      }
+    ]
+  },
+  "newImageCalls": 1,
+  "paidApiCalls": 0
+}

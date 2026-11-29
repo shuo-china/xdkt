@@ -1,0 +1,154 @@
+{
+  "evilCentipede": {
+    "id": "evilCentipede",
+    "runtime": "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json",
+    "before": "8d4d416ec0ca2c4387cd84eaf2958ca8901eb8a6746952fd132035a8519189cb",
+    "after": "567e0dc67be598027aabc8f24caa74611e5f135828ffe73db7dd0cd6298ae982",
+    "names": [
+      "idle_00",
+      "idle_01",
+      "idle_02",
+      "idle_03",
+      "idle_04",
+      "idle_05",
+      "idle_06",
+      "idle_07",
+      "idle_08",
+      "idle_09",
+      "idle_10",
+      "idle_11"
+    ],
+    "sourcePoseIndices": [
+      0,
+      0,
+      1,
+      1,
+      3,
+      3,
+      9,
+      9,
+      3,
+      3,
+      1,
+      1
+    ],
+    "uniquePoses": 4,
+    "bodyRegistrationRangeBeforeTexturePixels": [
+      0,
+      2
+    ],
+    "bodyRegistrationRangeAfterTexturePixels": [
+      0,
+      1
+    ],
+    "footRegistrationBeforeAfter": [
+      0,
+      0
+    ],
+    "nonIdleUnchanged": true,
+    "imageAndAtlasUnchanged": true,
+    "timelineUnchanged": true,
+    "duration": 1.92,
+    "method": "Use a restrained ping-pong idle from existing stable poses; retain original timeline slots and exact foot placement, no image regeneration or resampling."
+  },
+  "scorpion": {
+    "id": "scorpion",
+    "runtime": "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json",
+    "before": "d7eabc188ca00c33a43f59e18d14eedd325b45d2d15d4aed284148f8927d5535",
+    "after": "7bcd4e4663cf0964626df29fb37d65f48138c31f82f2b4ed6ad44bc6770c2c69",
+    "names": [
+      "idle_00",
+      "idle_01",
+      "idle_02",
+      "idle_03",
+      "idle_04",
+      "idle_05",
+      "idle_06",
+      "idle_07",
+      "idle_08",
+      "idle_09",
+      "idle_10",
+      "idle_11"
+    ],
+    "sourcePoseIndices": [
+      0,
+      0,
+      1,
+      1,
+      3,
+      3,
+      10,
+      10,
+      3,
+      3,
+      1,
+      1
+    ],
+    "uniquePoses": 4,
+    "bodyRegistrationRangeBeforeTexturePixels": [
+      0,
+      2
+    ],
+    "bodyRegistrationRangeAfterTexturePixels": [
+      0,
+      0
+    ],
+    "footRegistrationBeforeAfter": [
+      0,
+      0
+    ],
+    "nonIdleUnchanged": true,
+    "imageAndAtlasUnchanged": true,
+    "timelineUnchanged": true,
+    "duration": 2.0,
+    "method": "Use a restrained ping-pong idle from existing stable poses; retain original timeline slots and exact foot placement, no image regeneration or resampling."
+  },
+  "corpseKing": {
+    "id": "corpseKing",
+    "runtime": "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.json",
+    "before": "0c02744e15d4423587f4aa6eec959d6a653399d05cdf17264cded3882dc22494",
+    "after": "ebaf53916b49bcca89f6390ed199432a264d62742291f8d581303f66cb3ffdbf",
+    "names": [
+      "idle_00",
+      "idle_01",
+      "idle_02",
+      "idle_03",
+      "idle_04",
+      "idle_05",
+      "idle_06",
+      "idle_07",
+      "idle_08",
+      "idle_09"
+    ],
+    "sourcePoseIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      1,
+      0,
+      0
+    ],
+    "uniquePoses": 5,
+    "bodyRegistrationRangeBeforeTexturePixels": [
+      1,
+      4
+    ],
+    "bodyRegistrationRangeAfterTexturePixels": [
+      0,
+      1
+    ],
+    "footRegistrationBeforeAfter": [
+      0,
+      0
+    ],
+    "nonIdleUnchanged": true,
+    "imageAndAtlasUnchanged": true,
+    "timelineUnchanged": true,
+    "duration": 1.25,
+    "method": "Use a restrained ping-pong idle from existing stable poses; retain original timeline slots and exact foot placement, no image regeneration or resampling."
+  }
+}

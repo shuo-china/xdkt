@@ -1,0 +1,76 @@
+{
+  "revision": "equipment-compact-double-grid-20261113",
+  "latestUserScope": "Use the first compact layout: left top weapon/outfit, left bottom necklace/bloodstone; right top two bracelets, right bottom two rings. Modify the existing game.",
+  "reference": "art-source/ui/equipment-compact-double-grid-20261113/approved-slot-order.png",
+  "selectedReference": "art-source/ui/equipment-compact-double-grid-20261113/selected-layout.png",
+  "runtime": "assets/scripts/PopupManager.ts",
+  "sha256": "99a29bd2850f142f76afd497294d0618e6f1b5f771607f3dc8e2f36983d3e684",
+  "master": "art-source/ui/equipment-compact-double-grid-20261113/runtime/assets/scripts/PopupManager.ts",
+  "previousSource": "art-source/ui/equipment-preview-plain-20261113/registration.json",
+  "slotRows": [
+    [
+      "weapon",
+      "outfit",
+      "braceletLeft",
+      "braceletRight"
+    ],
+    [
+      "necklace",
+      "bloodstone",
+      "ringLeft",
+      "ringRight"
+    ]
+  ],
+  "slotColumns": [
+    -400,
+    -268,
+    268,
+    400
+  ],
+  "slotSize": 124,
+  "slotRowStep": 132,
+  "preview": {
+    "position": [
+      -14,
+      -240
+    ],
+    "scale": 0.58,
+    "shadows": 1,
+    "usesSharedPopupBackground": true
+  },
+  "categoryY": -330,
+  "listTop": -378,
+  "listHeight": 406,
+  "scope": {
+    "revision": "equipment-compact-double-grid-20261113",
+    "changed": [
+      "assets/scripts/PopupManager.ts"
+    ],
+    "added": [],
+    "removed": [],
+    "unchanged": 5420,
+    "currentSha256": "99a29bd2850f142f76afd497294d0618e6f1b5f771607f3dc8e2f36983d3e684",
+    "allArtAndMetaUnchanged": true
+  },
+  "sharedPopupSource": {
+    "revision": "popup-light-terracotta-20261113",
+    "source": "art-source/ui/popup-light-terracotta-20261113/registration.json",
+    "previousSource": "art-source/ui/popup-ivory-field-20261113/registration.json"
+  },
+  "navigationSource": {
+    "version": "navigation-complete-edges-20261113",
+    "source": "art-source/ui/navigation-complete-edges-20261113/registration.json",
+    "previousSource": "art-source/ui/navigation-icon-spacing-20261113/registration.json"
+  },
+  "browserResults": "reports/equipment-compact-double-grid-20261113/after/results.json",
+  "appearanceResults": "reports/equipment-compact-double-grid-20261113/showcase/results.json",
+  "imageGeneration": {
+    "builtInCalls": 1,
+    "purpose": "Revised visual reference only; no generated art installed into runtime"
+  },
+  "limitations": [
+    "No physical mobile-device test",
+    "No user browser or production save touched",
+    "Two pre-existing Creator configuration notices retained in logs"
+  ]
+}

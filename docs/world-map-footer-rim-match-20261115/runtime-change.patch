@@ -1,0 +1,51 @@
+--- before/MengzhongWorldMap.ts
++++ after/MengzhongWorldMap.ts
+@@ -20,10 +20,14 @@
+ }
+ interface Host {wallet?:()=>{gold:number;yuanbao:number}|null; canOpen:()=>boolean; changed:(open:boolean)=>void; }
+ 
++// The approved map includes three rows of its former footer rim after the clouds.
++// Exclude that baked border so the navigation artwork supplies the only top rim.
++const MAP_FOOTER_BORDER_HEIGHT=3;
++
+ /** Fit every section to the same column; short landscape windows can pan vertically. */
+ export function worldMapPortraitLayout(width:number, height:number, art:PortraitArt, regions:Region[]) {
+     const columnWidth=Math.min(width,480),scale=columnWidth/art.map[2];
+-    const detailHeight=56,imageHeight=art.map[3]*scale;
++    const detailHeight=56,imageHeight=(art.map[3]-MAP_FOOTER_BORDER_HEIGHT)*scale;
+     const mapHeight=Math.max(1,Math.min(height-detailHeight,imageHeight));
+     const markers=regions.filter(r=>r.visible).map(r=>{
+         const [x0,y0,x1,y1]=r.plaqueRect,fontSize=Math.max(14,Math.min(20,columnWidth*.042));
+@@ -111,8 +115,9 @@
+         }
+         map.frames['plaque-selected-clean']=map.slice(selectedPlate,catalog.appearance.selectedPlaqueRect);
+         map.frames['portrait-map']=map.slice(frame,catalog.portrait.map);
+-        map.frames['map-body']=map.slice(frame,[0,0,841,1660]);map.frames['map-tail']=map.slice(frame,[0,1660,841,90]);
++        map.frames['map-body']=map.slice(frame,[0,0,841,1660]);map.frames['map-tail']=map.slice(frame,[0,1660,841,90-MAP_FOOTER_BORDER_HEIGHT]);
+         map.frames['footer-copper']=map.slice(copperFrame,[692,15,61,192]);map.frames['footer-rim']=map.slice(copperFrame,[692,0,61,15]);frame.destroy();copperFrame.destroy();
++        map.frames['footer-copper'].packable=false;map.frames['footer-rim'].packable=false;
+         map.frames['portrait-header']=map.slice(ornaments,catalog.portrait.header);
+         map.frames.back=map.slice(ornaments,catalog.portrait.back);
+         map.frames['bottom-clouds']=map.slice(clouds,[0,0,clouds.originalSize.width,clouds.originalSize.height]);
+@@ -224,8 +229,8 @@
+         this.size(this.viewport,column,layout.mapHeight);this.viewport.setPosition(0,layout.mapY);
+         this.size(this.content,column,layout.imageHeight);
+         this.size(this.mapImage,column,1660*k);this.mapImage.setPosition(0,layout.imageHeight/2-830*k);
+-        // The final 90 source pixels are cloud artwork, never a stretch-to-fill spacer.
+-        const tailHeight=90*k;
++        // Keep the cloud artwork at its native ratio, omitting only the baked footer rim.
++        const tailHeight=(90-MAP_FOOTER_BORDER_HEIGHT)*k;
+         this.size(this.mapClouds,column,tailHeight);this.mapClouds.setPosition(0,-layout.imageHeight/2+tailHeight/2);
+         // Header and region labels remain live controls above the approved continuous sky/map artwork.
+         this.size(this.header,560*k,184*k);this.header.setPosition(0,layout.imageHeight/2-Math.max(185*k,48+92*k));
+@@ -233,7 +238,9 @@
+         this.title.fontSize=52*k;this.title.lineHeight=64*k;this.title.node.setPosition(0,-5*k);this.size(this.title.node,390*k,76*k);
+         this.size(this.bottomClouds,column,56);this.bottomClouds.setPosition(0,-layout.cardHeight/2+28);
+         this.size(this.bottomCloudFill,column,56);this.bottomCloudFill.setPosition(0,0);
+-        const rim=this.bottomClouds.getChildByName('WorldMapFooterRim');this.size(rim,column,4);rim.setPosition(0,26);
++        // Match BottomNavigation's 12-unit rim across its 1207-unit reference width.
++        const rimHeight=12*column/1207;
++        const rim=this.bottomClouds.getChildByName('WorldMapFooterRim');this.size(rim,column,rimHeight);rim.setPosition(0,28-rimHeight/2);
+         this.back.setPosition(-column/2+36,0);this.size(this.back,64,52);this.size(this.backImage,44,44);this.backImage.setScale(.8,.8,1);
+         this.mapScale=k;this.imageSize={width:column,height:layout.imageHeight};
+         for(const marker of this.markers){const geometry=layout.markers.find(g=>g.id===marker.region.id)!;

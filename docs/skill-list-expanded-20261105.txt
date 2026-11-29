@@ -1,0 +1,14 @@
+Project 可展开技能列表 — skill-list-expanded-20261105
+
+入口：主预览9400，底部“技能”。默认展开刺杀剑术，点击卡片标题/箭头收起或切换展开。
+五种完整展示态：攻杀已满级、刺杀可升级、烈火技能书不足、开天未学习、逐日等级锁定。展开显示介绍、当前/下一等级效果和资源消耗；未学习图标灰度，锁定显示锁。320短屏列表可滚动，头部资源和底部导航固定。
+
+用户已明确选择先接界面、保留战斗、等级消耗待配表。因此所有成长数值是独立展示样例。学习/升级按钮只显示未开放说明，不扣款、不修改技能开关或战斗倍率、不写存档。开发调试入口仍保留原技能设置功能。
+
+运行改动：PopupManager / PopupSkin两处共享文件的技能接入；新增SkillListPanel / SkillListPreview与meta、两张RGBA原图与meta、目录meta、技能图集JSON与meta，共11运行新增。无删除，无自身Demo改动。两次内置imagegen，0单独计费API。原RGBA逐字节入项目，坐标切片由Cocos渲染，无覆盖旧素材。共用皮肤加载中同场新增的其他弹窗完整保留。
+
+权威来源：art-source/ui/skill-list-active.json。完整参考、生成提示词、原RGBA、manifest、来源登记及当前源码快照在同名art-source目录。验证和实拍在reports同名目录。
+
+验证：typecheck、Creator36/finish-build、完整npm test（留白调整前）、3022资源校验、两张PNG编译一致、四份TS源码映射一致、原战斗/存档/属性/地图保护验证；IAB主9400默认/390/320相关UI检查，详情见design-qa.md和browser-validation.json。未测独立Chrome/Edge全套或实体手机，不称触摸通过。
+
+后续接规则时用正式配表替换SkillListPreview并接真实存档/资源事务；不能将示例18,600/42、10级上限、倍率或30级解锁当成用户已确认规则。不要恢复旧玩家页的调试参数输入框。

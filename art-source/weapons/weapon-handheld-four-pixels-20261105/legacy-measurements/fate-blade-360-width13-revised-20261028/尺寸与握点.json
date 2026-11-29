@@ -1,0 +1,290 @@
+{
+  "name": "命运之刃",
+  "generator": "built-in image_gen",
+  "generation_count_this_turn": 3,
+  "status": "续稿候选：握段较游戏版更接近制作目标，握宽仍约14px而非11px。未修改游戏内当前版本。",
+  "original_measurements": "原型测量.json",
+  "generated_images": [
+    {
+      "file": "生成原图-1.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        514.5,
+        1189
+      ],
+      "grip_normalized": [
+        0.50244140625,
+        0.7740885416666666
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_width": {
+        "median": 59,
+        "min": 58,
+        "max": 59,
+        "center_x": 514.5,
+        "rows": [
+          1140,
+          1235
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_region_y": [
+        1135,
+        1243
+      ],
+      "contact_length_px": 108,
+      "source": "E:\\game\\outputs\\命运之刃-木剑192-主体1.3-20261028\\生成原图-2.png",
+      "sha256": "3d768719cd649c9221c17f4e77b98b43327c3e769ec47e1970374768f0292976",
+      "measurement_note": "Contact endpoints manually measured at blue wrap boundaries, +/-2 drawing pixels; width from alpha>=128 row spans."
+    },
+    {
+      "file": "生成原图-2.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        514.0,
+        1197.5
+      ],
+      "grip_normalized": [
+        0.501953125,
+        0.7796223958333334
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_width": {
+        "median": 58,
+        "min": 56,
+        "max": 58,
+        "center_x": 514.0,
+        "rows": [
+          1140,
+          1235
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_region_y": [
+        1132,
+        1263
+      ],
+      "contact_length_px": 131,
+      "source": "生成原图-1.png",
+      "sha256": "b3c1dbc184e813f3a3de072bcbbd59d97229b803801368a5d352c383ad770847",
+      "measurement_note": "Contact endpoints manually measured at blue wrap boundaries, +/-2 drawing pixels; width from alpha>=128 row spans."
+    },
+    {
+      "file": "生成原图-3.png",
+      "size_px": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        513.0,
+        1197
+      ],
+      "grip_normalized": [
+        0.5009765625,
+        0.779296875
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_width": {
+        "median": 56,
+        "min": 55,
+        "max": 56,
+        "center_x": 513.0,
+        "rows": [
+          1140,
+          1235
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_region_y": [
+        1132,
+        1262
+      ],
+      "contact_length_px": 130,
+      "source": "生成原图-2.png",
+      "sha256": "a9cf0d001b6500f29675fc33666328ef0c6cc0c2a54f498e271cd773c78a7689",
+      "measurement_note": "Contact endpoints manually measured at blue wrap boundaries, +/-2 drawing pixels; width from alpha>=128 row spans."
+    }
+  ],
+  "selected_image": "生成原图-3.png",
+  "highres_crop": {
+    "file": "命运之刃-高清裁切.png",
+    "size_px": [
+      245,
+      1486
+    ],
+    "grip_center_px": [
+      141.0,
+      1186
+    ],
+    "grip_normalized": [
+      0.5755102040816327,
+      0.7981157469717362
+    ],
+    "crop_offset": [
+      372,
+      11
+    ],
+    "crop_box": [
+      372,
+      11,
+      617,
+      1497
+    ],
+    "grip_before_crop": [
+      513.0,
+      1197
+    ]
+  },
+  "output": {
+    "file": "命运之刃-续稿.png",
+    "size_px": [
+      59,
+      360
+    ],
+    "grip_center_px": [
+      33.95510204081633,
+      287.32166890982506
+    ],
+    "grip_normalized": [
+      0.5755102040816327,
+      0.7981157469717363
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "crop_box": [
+      0,
+      0,
+      59,
+      360
+    ],
+    "source_crop": [
+      372,
+      11,
+      617,
+      1497
+    ],
+    "scale_xy": [
+      0.24081632653061225,
+      0.24226110363391656
+    ],
+    "length_px": 360,
+    "body_width": {
+      "median": 51.0,
+      "min": 48,
+      "max": 53,
+      "center_x": 32.5,
+      "rows": [
+        84,
+        168
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "median": 14,
+      "min": 14,
+      "max": 14,
+      "center_x": 34.0,
+      "rows": [
+        274,
+        297
+      ],
+      "alpha_threshold": 128
+    },
+    "contact_region_y": [
+      271.57469717362045,
+      303.0686406460296
+    ],
+    "contact_length_px": 31.49394347240917,
+    "grip_before_final_crop": [
+      33.95510204081633,
+      287.32166890982506
+    ]
+  },
+  "preview": {
+    "file": "命运之刃-续稿-3倍预览.png",
+    "size_px": [
+      177,
+      1080
+    ],
+    "grip_center_px": [
+      101.86530612244898,
+      861.9650067294751
+    ],
+    "grip_normalized": [
+      0.5755102040816327,
+      0.7981157469717363
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "display_scale": 3
+  },
+  "comparison_board": {
+    "file": "续稿同尺度对比.png",
+    "items": [
+      {
+        "label": "游戏版：17×35.3px",
+        "grip_center_px": [
+          175.43548387096774,
+          720.3210208193419
+        ],
+        "grip_normalized": [
+          0.28296045785639956,
+          0.7662989583184489
+        ],
+        "paste_offset": [
+          106,
+          142
+        ],
+        "display_scale": 2
+      },
+      {
+        "label": "续稿：14×31.5px",
+        "grip_center_px": [
+          444.9102040816326,
+          719.6433378196501
+        ],
+        "grip_normalized": [
+          0.717597103357472,
+          0.7655780189570746
+        ],
+        "paste_offset": [
+          377,
+          145
+        ],
+        "display_scale": 2
+      }
+    ]
+  },
+  "targets": {
+    "length_px": 360,
+    "body_width_px": 52,
+    "grip_width_px": 11,
+    "grip_length_px": 31.25885558583107
+  },
+  "coordinate_system": "左上角原点，x向右、y向下。裁切后减裁切偏移，缩放后逐轴乘实际倍率，归一化坐标为x/图宽、y/图高。",
+  "export_method": "只清理低alpha边缘、裁切透明边与整图等比缩小；整数宽度取整有微小栅格误差。没有局部拉伸或像素拼接。",
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-2.txt",
+    "生成提示词-3.txt"
+  ]
+}

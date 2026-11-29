@@ -1,0 +1,69 @@
+
+WhiteBoar.png
+size: 2048,3220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head_idle
+  rotate: false
+  xy: 4, 4
+  size: 449, 369
+  orig: 449, 369
+  offset: 0, 0
+  index: -1
+head_open
+  rotate: false
+  xy: 461, 4
+  size: 449, 400
+  orig: 449, 400
+  offset: 0, 0
+  index: -1
+head_dead
+  rotate: false
+  xy: 918, 4
+  size: 435, 382
+  orig: 435, 382
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 4, 412
+  size: 1286, 1233
+  orig: 1286, 1233
+  offset: 0, 0
+  index: -1
+arm_near
+  rotate: false
+  xy: 1298, 412
+  size: 282, 460
+  orig: 282, 460
+  offset: 0, 0
+  index: -1
+arm_far
+  rotate: false
+  xy: 4, 1653
+  size: 832, 1563
+  orig: 832, 1563
+  offset: 0, 0
+  index: -1
+leg_near
+  rotate: false
+  xy: 844, 1653
+  size: 246, 191
+  orig: 246, 191
+  offset: 0, 0
+  index: -1
+leg_far
+  rotate: false
+  xy: 1098, 1653
+  size: 227, 178
+  orig: 227, 178
+  offset: 0, 0
+  index: -1
+club
+  rotate: false
+  xy: 1333, 1653
+  size: 614, 261
+  orig: 614, 261
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,32 @@
+{
+  "trainerSource": "传奇图鉴/07_怪物/怪物形象/appr-72/预览.png",
+  "trainerBodyHeight": 320,
+  "trainerOriginalBodyHeight": 71,
+  "h": 3.5,
+  "w": 3.15,
+  "targetBodyPixels": [
+    1008,
+    1120
+  ],
+  "basis": "User approved approx 3.5x height on 2026-11-05; width estimated from Mir official-cooperation screenshot silhouette. Not exact original sprite measurement.",
+  "localDragonLibrary": "E:/ShengquGames/Legend of mir/data/dragon.wzl, 64-byte empty library; 527 empty slots",
+  "M": {
+    "id": 1007,
+    "source": "Lets-Go-Legends-Original",
+    "anatomy": "coiled snake",
+    "nativeFormat": "19 sprite frames; 4 Idle, 6 Move, 8 Attack, 1 Hit. No extracted skeleton. No Die frames, DeathMotion=false",
+    "rigProvenance": "New articulated/weighted cutout rig reconstructed from the native frame motion, adapted to dragon limbs and flame attack."
+  },
+  "actualIdleBodyBounds": [
+    417,
+    140,
+    1412,
+    1259
+  ],
+  "actualIdleBodyPixels": [
+    995,
+    1119
+  ],
+  "widthErrorPercent": -1.29,
+  "heightErrorPercent": -0.089
+}

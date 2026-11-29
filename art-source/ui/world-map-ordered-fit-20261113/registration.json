@@ -1,0 +1,41 @@
+{
+  "revision": "world-map-ordered-fit-20261113",
+  "previousSource": {
+    "revision": "world-map-portrait-continent-20261113",
+    "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+    "selectedConcept": 1,
+    "previousCatalogRevision": "world-map-single-line-clean-20261105",
+    "tool": "tools/world-map-portrait.py"
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "67e56c41476756fbda3d0d091492eb1d218a62bf116fc30ccf280ff802f4c24f",
+    "assets/resources/data/mengzhong-world-map.json": "65eedd53ef7b2bfc771dff6946a1e2ae00a9e6006629b21006801922e1a8eb1b",
+    "assets/resources/art/world-map-ordered-fit-20261113.meta": "892bacea4389c85984592b83ffd1e0771545d6abb9a24f25aee6bfac764312c6",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png": "be57dae47246d63993d55da2242a11a9160301b083d3c74d6ca00a5b6763b4ad",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png.meta": "a7e693f9fd918d5e13ac2846eb59bbfebf56a9801049f17f607a611418651a91",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png": "4119f4ec5b3a7d86b4324573e6809a570bb04790cec093b2b8af2937268afba2",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png.meta": "f8693286d141c3fc1488b1a835691e1e3962444b5a737e312001684a665e7ed5"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [
+    "assets/resources/art/world-map-ordered-fit-20261113.meta",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png",
+    "assets/resources/art/world-map-ordered-fit-20261113/controls.png.meta",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png",
+    "assets/resources/art/world-map-ordered-fit-20261113/map.png.meta"
+  ],
+  "combatOrderTopToBottom": [
+    "centipede-cave",
+    "stone-tomb",
+    "woma",
+    "zuma",
+    "demon-dragon",
+    "fire-dragon"
+  ],
+  "generationCalls": 2,
+  "generationRoute": "built-in image_gen",
+  "scope": "Three-region art/order cycle, corresponding labels/hits, one fitted column, dynamic responsive controls and Chinese line wrapping"
+}

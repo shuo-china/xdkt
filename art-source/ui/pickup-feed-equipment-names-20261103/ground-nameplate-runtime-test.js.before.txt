@@ -1,0 +1,41 @@
+/* Execute with IAB developer CDP on the compiled game. No permanent QA state. */
+window.runGroundNameplateChecks=async function(){
+ const p=window.__project,g=p.game,fx=g.equipmentDrops,items=p.store.items;
+ const check=(v,m)=>{if(!v)throw Error(m)},frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ const saved=JSON.stringify({storage:{...localStorage},slots:p.equipment.slots,values:g.topHud.values});
+ p.closeDebug();g.pauseController.set('nameplate-test',true);fx.clear();
+ const report={viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio},items:[],overlapPairs:0};
+ try{
+  for(const item of items){
+   const d=fx.spawn(item.id,{x:0,y:0},true),s=fx.host.scale();d.age=.6;fx.draw(d);
+   const label=d.tag.getChildByName('LootName').getComponent('cc.Label'),t=d.icon.getComponent('cc.UITransform'),r=d.icon.angle*Math.PI/180;
+   const bottom=(d.icon.position.y-(Math.abs(t.width*Math.sin(r))+Math.abs(t.height*Math.cos(r)))/2)*s;
+   const cssPerUnit=document.getElementById('GameCanvas').getBoundingClientRect().height/(g.canvas.getComponent('cc.Canvas').cameraComponent.orthoHeight*2)*Math.abs(fx.overlay.worldScale.y);
+   check(d.tag.active&&label.string===item.name,'Name missing '+item.name);
+   check(d.tag.position.y+19*d.tag.scale.y<=bottom-3.9*d.tag.scale.y,'Name not below rotated equipment '+item.name);
+   check(Math.abs(label.fontSize*d.tag.scale.y*cssPerUnit-20)<.05,'Reduced reference text size '+item.name);
+   check(!d.tag.getComponent('cc.Graphics'),'Old opaque rounded frame retained');
+   const bg=d.tag.getChildByName('NameplateBackground').getComponent('cc.Sprite');
+   check(bg.color.a===204&&bg.spriteFrame===fx.nameplateFrame,'Original gradient missing');
+   check(d.tag.children.length===4&&label.isBold&&!label.enableWrapText,'Nameplate composition');
+   check(Math.abs(t.width/item.width-(item.kind==='weapon'?.46:.38))<1e-8,'Drop size changed');
+   report.items.push({name:item.name,tier:item.tier,width:d.tag.getComponent('cc.UITransform').width,y:d.tag.position.y,iconBottom:bottom,fontCss:label.fontSize*d.tag.scale.y*cssPerUnit});fx.clear();
+  }
+  // Mixed name lengths and dense positions, including falling reservations.
+  for(let i=0;i<24;i++)fx.spawn(items[(i*7)%items.length].id,{x:(i%3)*15,y:(i%4)*7},true);
+  fx.update(.5,false);
+  const rect=d=>({x:d.tag.position.x,y:d.tag.position.y,w:d.tag.getComponent('cc.UITransform').width*d.tag.scale.x,h:38*d.tag.scale.y});
+  for(let i=0;i<fx.active.length;i++)for(let j=i+1;j<fx.active.length;j++){
+   const a=rect(fx.active[i]),b=rect(fx.active[j]);check(Math.abs(a.x-b.x)>=(a.w+b.w)/2||Math.abs(a.y-b.y)>=(a.h+b.h)/2,'Overlapping ground names');report.overlapPairs++;
+  }
+  const stable=fx.active.slice(1).map(d=>[d,d.tag.position.y]);fx.remove(fx.active[0]);fx.update(.05,false);
+  check(stable.every(([d,y])=>d.tag.position.y===y),'Names jumped after neighbour pickup');
+  const disposed=[...fx.active];fx.clear();await frame();check(disposed.every(d=>!d.tag.isValid),'Nameplate nodes leaked');
+  const plain=items.find(i=>i.tier==='入门'),d=fx.spawn(plain.id,{x:0,y:0});
+  check(!d.tag.active,'Name shown during fall');fx.update(.2,true);check(d.age===0,'Pause advanced drop');
+  fx.update(.5,false);check(d.tag.active,'Ground name hidden');fx.update(1.2,false);check(!d.tag.active,'Name persists during collection');
+  fx.update(.51,false);await frame();check(!d.tag.isValid&&fx.pickups.length===1&&fx.feed.model.pending.length+fx.feed.model.visible.length===1,'Pickup cleanup/feed');
+  check(saved===JSON.stringify({storage:{...localStorage},slots:p.equipment.slots,values:g.topHud.values}),'Presentation changed equipment, currency or save');
+  report.lifecycle={pause:true,fallHidden:true,groundVisible:true,collectionHidden:true,disposed:true,pickupFeed:true,stableOffsets:true,noSettlement:true};return report;
+ }finally{fx.clear();g.pauseController.set('nameplate-test',false);}
+};

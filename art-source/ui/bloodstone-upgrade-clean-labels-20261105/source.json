@@ -1,0 +1,40 @@
+{
+  "revision": "bloodstone-upgrade-clean-labels-20261105",
+  "mode": "ui-only",
+  "approvedDesign": "art-source/ui/bloodstone-upgrade-panel-20261104/approved-design.png",
+  "prompt": "art-source/ui/bloodstone-upgrade-clean-labels-20261105/prompt.txt",
+  "tool": "built-in imagegen",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin.png",
+      "master": "art-source/ui/bloodstone-upgrade-panel-20261104/generated/blank-skin.png",
+      "sha256": "b9cd2356ff69813f86a949c1c7abc14b83817cb5d1bd913bf1147110bdfa3aec"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin-clean-labels-20261105.png",
+      "master": "art-source/ui/bloodstone-upgrade-clean-labels-20261105/skin-clean.png",
+      "sha256": "4d1d4212226097b3ae552236dd286c13922ef11e5f2257b1f08c17bb00df1720"
+    }
+  ],
+  "rules": {
+    "enhancement": "unconfigured",
+    "cost": "unconfigured",
+    "probability": "unconfigured",
+    "attributeSource": "CharacterAttributes.itemAttributeBonus for active map profile",
+    "iconSource": "currently equipped bloodstone",
+    "levelSource": "current catalog rank; no maximum displayed",
+    "writesEquipment": false,
+    "writesCurrency": false
+  },
+  "entry": "equipment -> worn bloodstone -> 魔血石升级",
+  "parentRevision": "bloodstone-upgrade-panel-20261104",
+  "removedUI": [
+    "CurrentAttributeHeading",
+    "CurrentBloodstoneAttribute",
+    "EnhancedAttributeHeading",
+    "cream title badge and ornaments",
+    "inset heading ornaments"
+  ],
+  "originalGeneratedPath": "D:/Codex/Home/generated_images/01a1a72e-1260-7eb3-8d15-d0625afe8de3/exec-e0d4876d-2cf1-446d-992b-1a46a5e32b7f.png",
+  "builtInImageCalls": 1
+}

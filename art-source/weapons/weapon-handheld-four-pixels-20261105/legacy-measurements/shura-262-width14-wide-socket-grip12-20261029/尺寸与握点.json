@@ -1,0 +1,218 @@
+{
+  "weapon": "修罗",
+  "generator": "built-in image_gen",
+  "formula": {
+    "wood_reference_length": 63,
+    "target_reference_length": 86,
+    "r": 1.3650793650793651,
+    "wood_defined_length": 192,
+    "target_length": 262,
+    "target_reference_body_width": 38,
+    "body_multiplier": 1.4,
+    "target_body_width": 162.07441860465116
+  },
+  "sources": {
+    "body": {
+      "file": "generated-a4.png",
+      "sha256": "33aadd84ab9058d324f2b7508a0f6dfb0a22c95387ec750a2003f0ab072bd480",
+      "source_crop": [
+        122,
+        20,
+        1001,
+        1438
+      ]
+    },
+    "grip": {
+      "file": "generated-grip-a1.png",
+      "sha256": "ca6c6c4f3e99285fd80017f4b0bd105b3229e37a494a486e83b054ba4cee017a",
+      "used_crop": [
+        198,
+        500,
+        385,
+        1000
+      ],
+      "used_contact_center_source": [
+        390.5,
+        1000
+      ]
+    }
+  },
+  "export": {
+    "method": "Natural aspect-ratio resizing of generated head and separately generated leather strip; existing lower pole/collars retained. No axis stretching or code-drawn contours.",
+    "base_height": 262,
+    "base_size": [
+      162,
+      262
+    ],
+    "head_crop": [
+      122,
+      20,
+      879,
+      750
+    ],
+    "head_resize_width": 164,
+    "head_size": [
+      164,
+      140
+    ],
+    "head_scale": 0.18657565415244595,
+    "head_position": [
+      23,
+      0
+    ],
+    "grip_resize_height": 32,
+    "grip_scale": 0.032,
+    "grip_position": [
+      93,
+      197
+    ],
+    "grip_size": [
+      12,
+      32
+    ],
+    "alpha_noise_below": 8,
+    "final_crop": [
+      23,
+      0,
+      187,
+      262
+    ]
+  },
+  "output": {
+    "file": "修罗.png",
+    "size": [
+      164,
+      262
+    ],
+    "length_px": 262,
+    "head_width_alpha128": 162,
+    "head_width_error": -0.07441860465115724,
+    "grip_before_crop": [
+      99,
+      212.66713681241185
+    ],
+    "crop_offset": [
+      23,
+      0
+    ],
+    "grip_center_px": [
+      76,
+      212.66713681241185
+    ],
+    "grip_normalized": [
+      0.4634146341463415,
+      0.8117066290550071
+    ],
+    "contact_y": [
+      196.7771509167842,
+      228.5571227080395
+    ],
+    "usable_grip_length": 31.779971791255292,
+    "grip_width_alpha128_median": 12,
+    "sha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712"
+  },
+  "images": [
+    {
+      "file": "修罗.png",
+      "size": [
+        164,
+        262
+      ],
+      "length_px": 262,
+      "head_width_alpha128": 162,
+      "head_width_error": -0.07441860465115724,
+      "grip_before_crop": [
+        99,
+        212.66713681241185
+      ],
+      "crop_offset": [
+        23,
+        0
+      ],
+      "grip_center_px": [
+        76,
+        212.66713681241185
+      ],
+      "grip_normalized": [
+        0.4634146341463415,
+        0.8117066290550071
+      ],
+      "contact_y": [
+        196.7771509167842,
+        228.5571227080395
+      ],
+      "usable_grip_length": 31.779971791255292,
+      "grip_width_alpha128_median": 12,
+      "sha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712"
+    },
+    {
+      "file": "修罗-高清裁切.png",
+      "size": [
+        879,
+        1418
+      ],
+      "grip_before_crop": [
+        526.5,
+        1171
+      ],
+      "crop_offset": [
+        122,
+        20
+      ],
+      "grip_center_px": [
+        404.5,
+        1151
+      ],
+      "grip_normalized": [
+        0.4601820250284414,
+        0.811706629055007
+      ],
+      "status": "full body reference before narrow grip assembly"
+    },
+    {
+      "file": "握段-裁切.png",
+      "size": [
+        385,
+        1000
+      ],
+      "grip_before_crop": [
+        390.5,
+        1000
+      ],
+      "crop_offset": [
+        198,
+        500
+      ],
+      "grip_center_px": [
+        192.5,
+        500
+      ],
+      "grip_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "修罗-4倍预览.png",
+      "size": [
+        656,
+        1048
+      ],
+      "grip_center_px": [
+        304,
+        850.6685472496474
+      ],
+      "grip_normalized": [
+        0.4634146341463415,
+        0.8117066290550071
+      ],
+      "crop_offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "coordinate_system": "Top-left origin, +x right, +y down. Crop offsets subtracted, natural per-part uniform scales recorded. Final actual contact center measured on narrow component between existing collar inner edges.",
+  "measurement_uncertainty": "Contact endpoints identified visually on source, about2 source pixels (0.37 final px). Visible head width includes opaque outline at alpha>=128.",
+  "integration": "Independent art output only"
+}

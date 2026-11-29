@@ -1,0 +1,22 @@
+Project 地面装备名称牌 · ground-nameplate-topheroes-20261102
+
+按用户要求参考 Lets-Go-Legends 原版，适配现有 Top Heroes UI 风格。
+原版 Gradation_Long PNG 原字节复用，透明底纹+上下细线+居中品质文字。
+保留 Project 当前品质语义，文字暖色提亮、加粗和深暖描边；不新增木质实体框。
+名称位于装备上方，按旋转后的完整图标边界避让；长名称自适应宽度。
+密集掉落按实际名称牌矩形向上错开，在生成时分配位置；附近拾取不会令其他名称跳位。
+只在落地阶段显示；原0.3/0.5/0.3时序、拾取通知、装备/光柱大小与特效保持。
+
+运行改动：仅EquipmentDropEffects.ts一个既有TS，新增一个原版渐隐PNG和meta。
+726个基线运行文件725保持、1改，新增2、0删除。0生图。
+来源art-source/ui/ground-nameplate-active.json；原预制件/PNG/复原参考在同名源目录。
+原版参考图为预制件结构复原，不是Unity实机截图，不宣称像素一致。
+
+验证：Creator36/finish-build、npm run typecheck、npm test、657资源检查通过。
+原版PNG与源/运行/compiled字节相同。IAB CSS651x622 DPR3、390x844和320x568 DPR约2
+三组52名称/276密集配对/生命周期/暂停/拾取队列/无结算通过；原52装备图标背包与
+光柱/24组上限/粒子清理/真实同ID300和5600ms两次击杀回归通过；console错误0。
+原生预览选择/重播/返回检查通过。未测物理手机，本轮未重跑Chrome/Edge。
+报告reports/ground-nameplate-topheroes-20261102，复现检查tools/ground-nameplate-runtime-test.js
+通过IAB开发者CDP在编译游戏执行。最终撤销所有临时QA场景与viewport。
+入口9400，右上掉落预览或调试→装备掉落预览。

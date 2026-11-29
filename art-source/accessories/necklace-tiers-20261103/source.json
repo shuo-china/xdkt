@@ -1,0 +1,74 @@
+{
+  "version": "necklace-tiers-20261103",
+  "request": "把project中的项链分个级",
+  "policy": "Use Project existing tiers and corresponding ring/bracelet progression. No 王者 necklace present; do not invent one. Keep inventory order, attacks, art, geometry, timing, runtime TS and Demo unchanged.",
+  "changes": [
+    {
+      "id": "necklace-ghost-necklace-8x-20261103",
+      "name": "幽灵项链",
+      "before": "",
+      "tier": "进阶"
+    },
+    {
+      "id": "necklace-green-necklace-8x-20261103",
+      "name": "绿色项链",
+      "before": "",
+      "tier": "进阶"
+    },
+    {
+      "id": "necklace-tianlong-necklace-8x-20261103",
+      "name": "天龙项链",
+      "before": "天龙",
+      "tier": "天龙"
+    },
+    {
+      "id": "necklace-gold-necklace-8x-20261103",
+      "name": "金项链",
+      "before": "",
+      "tier": "入门"
+    },
+    {
+      "id": "necklace-war-god-necklace-8x-20261103",
+      "name": "战神项链",
+      "before": "",
+      "tier": "名器"
+    },
+    {
+      "id": "necklace-shengzhan-necklace-8x-20261103",
+      "name": "圣战项链",
+      "before": "",
+      "tier": "进阶"
+    },
+    {
+      "id": "necklace-thunder-necklace-8x-20261103",
+      "name": "雷霆项链",
+      "before": "",
+      "tier": "名器"
+    },
+    {
+      "id": "necklace-enhanced-thunder-necklace-8x-20261103",
+      "name": "强化雷霆项链",
+      "before": "",
+      "tier": "名器"
+    },
+    {
+      "id": "necklace-blue-jade-necklace-8x-20261103",
+      "name": "蓝色翡翠项链",
+      "before": "",
+      "tier": "成长"
+    },
+    {
+      "id": "necklace-traditional-necklace-8x-20261103",
+      "name": "传统项链",
+      "before": "",
+      "tier": "入门"
+    },
+    {
+      "id": "necklace-devil-necklace-8x-20261103",
+      "name": "魔鬼项链",
+      "before": "",
+      "tier": "成长"
+    }
+  ],
+  "newImageGenerations": 0
+}

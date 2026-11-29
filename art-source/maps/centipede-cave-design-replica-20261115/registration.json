@@ -1,0 +1,387 @@
+{
+  "revision": "centipede-cave-design-replica-20261115",
+  "status": "installed; native, portable, candidate browser and primary normal browser verified",
+  "runtimeMap": "assets/resources/data/maps/centipede-cave.json",
+  "worldSize": [
+    96,
+    96
+  ],
+  "sourceSize": [
+    6144,
+    6144
+  ],
+  "pixelsPerWorld": 64,
+  "art_source": "host_image",
+  "generationCalls": 23,
+  "successfulCalls": 23,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "independentMasters": 23,
+  "props": 1338,
+  "floorChunks": 36,
+  "runtimeTextures": {
+    "assets/resources/maps/centipede-cave-design-replica-20261115/bones.png": "956e98ddb058e4c10ade4e84055078018c29227cac099b4b01b29741b2700d2d",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/boulder.png": "f52b272d96d77951ef02a5c7c8dfdf3f6dc5942efd2636a237e1b4f8b7d6efea",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/broken-wall.png": "fabb66ebab60c67d3031afd5ffd1151c8a07bc190003066db66af4387792b82e",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/cave-rim.png": "0a39519ad2e7c525948670f810eba9393b4a6b952649c09ecf56cd65b2412ba4",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/cliff-platform.png": "5b982b7fd86979231abcab5e4295831636e2021e4d349707cab5348139909637",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/double-arch.png": "e65cf8b21d60c7808cd16b9c7630f9bb86010022dd4a0b69dabaa7a9ee7c75b6",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/earth.png": "ecbda566d88fddf4aebf870224c9aa369c8e19d1c7d2825fe8337d97cd6e5b80",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-0.png": "f1d60d23e8068a1fd21ae1eacd252ce54bc62e8459b363cf1dfce4267dcbb0c8",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-1.png": "a0c48a04b5c8295bf3a5b883867fdb8cb7f3443a5c9e8cf088eea457a9a3da02",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-2.png": "d378ca47a17d52b3b1f9458cafe8c623151356195a62aa30445f4b82c62d26f4",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-3.png": "93f422b2f2159f48d7d574f42c15ff17d746c81884d5f4ad770d26e5a9602ce2",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-4.png": "acb0908f3bfc2c6743e4867214f1da02477e027d45faa81e8fcd7e74fc4473da",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-0-5.png": "0cee4af9e579043490f3b59ac1f7f51c9e181eb2412e57b7d2ab135713dacea7",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-1-0.png": "d95550b8301105bd610bffde2e3b38136f57cdeb97ad6c5523f46c8001494c4f",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-1-5.png": "68d109982aa52ce1770fcec387765efeee95849c504addf7044e8623f39525dc",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-2-0.png": "ffb1939547e2567b187d63599388a7d8f95ee9441e3ea9bbacffec2f742eadb1",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-2-5.png": "b8802f78a4a5ba2e3b3b6edcb8e22e8a2865c5fed5a760838c86f51dc12fdda6",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-3-0.png": "4ddb3e16ab8625eefb30d60ea2a23d1903b58b1aa561a52d693bd590f6ceb72d",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-3-5.png": "3177a37a8aca48c0dc21d9209acc9e3a6d0d6b06b812cb29f141940bc6116a75",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-4-0.png": "1d9a0b8521fe40f940217dba451280ff518d820484d7297c5bdcc08932881ca4",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-4-5.png": "0ded544688436e0228b9abe0ca31346da7522880fd318aabb6d2cfaf901099e3",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-0.png": "6bcae624c13fef1c6d2af78d3da6c552d96e68f9ee29cb60cd6ee2bfd49bb602",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-1.png": "0273f9cc685e4747dda17d43f55b29259f84703db8ab6964d0866689990023d1",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-2.png": "e6fd2acca7baf9684c867dd7f94d80ad424544f4db7983d5cf0dcfc5b23c0a67",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-3.png": "c28e0e354051d7ab8b935be188f1f2307320d608c900615a221170671d1144be",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-4.png": "da6dad8f00f9a3a12efd442a60f785151cb1b46e647d1097eb0bab6ee890058f",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/edge-5-5.png": "f9e325568358538074e3a2972917d19f63d80118d97a810c33c40e730510f3da",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/eggs.png": "646ce2592b916dfe40921a0915a73d0ea3ceeb1499cdd6de6e7f9aaf60962e40",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/mine-cart.png": "ecb69e0bb681bb3b01e088fad4f2e7f6910f7f3366816457309192c9fbb784cc",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/mine-mouth.png": "f577ba1d1c2a647d1a3b550d50b10630e03722c7b8e27e48a6e7d858410712c4",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/mine-track.png": "6fac59c06d1ba56ea999f1526956adaee4346b085e9063d71f686728e79a52a6",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/mushrooms.png": "ae5cd591606571ead24e2dc28f765dd86a320a98de4491906a21ea825141b5d0",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/nest-pit.png": "e936d4d95dc83d7b0ab367b01a130625455608730d60f7fbbce119bf6d25a60c",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/ore-vein.png": "f76221931a2c9aa024a601e349158f14a93f143f140f7b68028c60652c688f58",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/paving.png": "1be5e8f19a942f53b9d9ddaed497f17e6a8036b417cb297bbbebfda57dd10d1c",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/pillar.png": "e9547722f4368ff69b3dae18580291847b081af522b881a31e36b787e10aecd9",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/pond-east.png": "fbd85642927184f7c506019814c40d06dcc758435a6b1454162cb2b5e6ad6bb4",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/pond-west.png": "ffe3498a4a46be1a0802b68481345b46c0a7e10a74f3aef84c532b9ee13ac51f",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/rock-wall.png": "7b0d1aa6d03c33abe94cbf4c5e8be6230ddcd59740272595a55493a9976d8d26",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/rubble.png": "42eafb1a7230ed12e49fea86d0b0d9b5609b536778482605097151f48362eabd",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/stalactite-ledge.png": "9821e51366c727cb8a693a31fb22d2e96733cfc5e6229155d22f5e1f4e7791f5",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/stalagmite.png": "5dac02b59ecb51112a9a0afad643cec5a3817480b6e3ed08f8b31eb685c71b43",
+    "assets/resources/maps/centipede-cave-design-replica-20261115/timber-brace.png": "1ba2f3c1630e99aec1f90a9afb400e11308f32c15a665d73779ffb86f3d9fb82"
+  },
+  "runtimeSHA256": "d15963589db508343587f1f55d06fd94396d8eae9dc3d56c0baca2bb70a1a84f",
+  "landmarks": [
+    {
+      "name": "south-entry",
+      "reference": [
+        650,
+        1100
+      ],
+      "world": {
+        "x": 1.875,
+        "y": -36.125
+      }
+    },
+    {
+      "name": "southwest-fossil",
+      "reference": [
+        355,
+        1070
+      ],
+      "world": {
+        "x": -20.875,
+        "y": -33.875
+      }
+    },
+    {
+      "name": "southwest-gap",
+      "reference": [
+        165,
+        922
+      ],
+      "world": {
+        "x": -35.375,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "south-centre",
+      "reference": [
+        657,
+        922
+      ],
+      "world": {
+        "x": 2.375,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "nest-approach",
+      "reference": [
+        894,
+        883
+      ],
+      "world": {
+        "x": 20.375,
+        "y": -19.625
+      }
+    },
+    {
+      "name": "nest-inside",
+      "reference": [
+        881,
+        833
+      ],
+      "world": {
+        "x": 19.375,
+        "y": -15.875
+      }
+    },
+    {
+      "name": "east-pool-west",
+      "reference": [
+        884,
+        664
+      ],
+      "world": {
+        "x": 19.625,
+        "y": -2.875
+      }
+    },
+    {
+      "name": "east-pool-east",
+      "reference": [
+        1086,
+        633
+      ],
+      "world": {
+        "x": 35.125,
+        "y": -0.375
+      }
+    },
+    {
+      "name": "ore-front",
+      "reference": [
+        778,
+        665
+      ],
+      "world": {
+        "x": 11.625,
+        "y": -2.875
+      }
+    },
+    {
+      "name": "mine-front",
+      "reference": [
+        327,
+        646
+      ],
+      "world": {
+        "x": -22.875,
+        "y": -1.375
+      }
+    },
+    {
+      "name": "mine-cart-front",
+      "reference": [
+        430,
+        593
+      ],
+      "world": {
+        "x": -15.125,
+        "y": 2.625
+      }
+    },
+    {
+      "name": "west-pool-south",
+      "reference": [
+        301,
+        445
+      ],
+      "world": {
+        "x": -24.875,
+        "y": 13.875
+      }
+    },
+    {
+      "name": "west-pool-north",
+      "reference": [
+        302,
+        330
+      ],
+      "world": {
+        "x": -23.375,
+        "y": 21.375
+      }
+    },
+    {
+      "name": "ruin-front",
+      "reference": [
+        805,
+        451
+      ],
+      "world": {
+        "x": 13.625,
+        "y": 13.375
+      }
+    },
+    {
+      "name": "ruin-court",
+      "reference": [
+        793,
+        374
+      ],
+      "world": {
+        "x": 12.625,
+        "y": 19.375
+      }
+    },
+    {
+      "name": "double-arch-west",
+      "reference": [
+        844,
+        348
+      ],
+      "world": {
+        "x": 16.625,
+        "y": 21.375
+      }
+    },
+    {
+      "name": "double-arch-east",
+      "reference": [
+        899,
+        378
+      ],
+      "world": {
+        "x": 20.875,
+        "y": 19.125
+      }
+    },
+    {
+      "name": "northeast-fossil",
+      "reference": [
+        981,
+        191
+      ],
+      "world": {
+        "x": 27.125,
+        "y": 33.375
+      }
+    },
+    {
+      "name": "north-loop",
+      "reference": [
+        565,
+        112
+      ],
+      "world": {
+        "x": -4.625,
+        "y": 39.375
+      }
+    },
+    {
+      "name": "northwest-loop",
+      "reference": [
+        201,
+        115
+      ],
+      "world": {
+        "x": -32.625,
+        "y": 39.125
+      }
+    },
+    {
+      "name": "west-loop",
+      "reference": [
+        123,
+        434
+      ],
+      "world": {
+        "x": -38.625,
+        "y": 14.875
+      }
+    },
+    {
+      "name": "east-loop",
+      "reference": [
+        1124,
+        922
+      ],
+      "world": {
+        "x": 38.125,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "center",
+      "reference": [
+        634,
+        605
+      ],
+      "world": {
+        "x": 0.625,
+        "y": 1.625
+      }
+    }
+  ],
+  "normalActorCameraCodeChanges": 0,
+  "oldTextureReuse": 0,
+  "conceptRGBReuse": 0,
+  "spawnRemap": [
+    {
+      "before": {
+        "x": 4.25,
+        "y": -76.25
+      },
+      "scaled": {
+        "x": 2.125,
+        "y": -38.125
+      },
+      "after": {
+        "x": 2.125,
+        "y": -38.125
+      }
+    },
+    {
+      "before": {
+        "x": -0.75,
+        "y": -30.75
+      },
+      "scaled": {
+        "x": -0.375,
+        "y": -15.375
+      },
+      "after": {
+        "x": -0.375,
+        "y": -15.375
+      }
+    },
+    {
+      "before": {
+        "x": 13.25,
+        "y": 70.75
+      },
+      "scaled": {
+        "x": 6.625,
+        "y": 35.375
+      },
+      "after": {
+        "x": 6.625,
+        "y": 35.375
+      }
+    },
+    {
+      "before": {
+        "x": 67.25,
+        "y": -32.75
+      },
+      "scaled": {
+        "x": 33.625,
+        "y": -16.375
+      },
+      "after": {
+        "x": 33.625,
+        "y": -16.375
+      }
+    }
+  ],
+  "policy": "Current monster counts, IDs, stats, origin economy and roster chain preserved; remap coordinates only. New generated silhouettes differ in details; no pixel-identical claim.",
+  "qa": "reports/centipede-cave-design-replica-20261115/summary.json",
+  "qaHistory": "reports/centipede-cave-design-replica-20261115/qa-history-notices.json"
+}

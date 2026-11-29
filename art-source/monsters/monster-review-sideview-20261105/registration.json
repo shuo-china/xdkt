@@ -1,0 +1,101 @@
+{
+  "revision": "monster-review-sideview-20261105",
+  "request": "红蛇脸缩扁；第4/5/6三怪重新制作正确侧向；移除黑色恶蛆与蜈蚣；怪物只保留一个移动展示动作",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+      "master": "E:\\game\\outputs\\steel-fang-spider-sideview-20261105\\native-spine\\SteelFangSpider.png",
+      "sha256": "f4500988af91fc22a0931136bcef22e86aca4569a0600c7aebf3b511561c2dde"
+    },
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.atlas",
+      "master": "E:\\game\\outputs\\steel-fang-spider-sideview-20261105\\native-spine\\SteelFangSpiderPixels.atlas",
+      "sha256": "21b223f761a85ce7966a83da0eaec09d9a4fed42febe86078ee1132b3f88ddc2"
+    },
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "master": "E:\\game\\outputs\\steel-fang-spider-sideview-20261105\\native-spine\\SteelFangSpiderPixels.json",
+      "sha256": "cab12122749ab23c1f3c0fbd0ca7bc64ae7aab7ba700e891fc500b59274a8bc2"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+      "master": "E:\\game\\outputs\\evil-centipede-sideview-20261105\\native-spine\\EvilCentipede.png",
+      "sha256": "f28958dd55cc2b2d146b26f1ba5aa00166df06f87e8cfbd7a678d40041087bc5"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.atlas",
+      "master": "E:\\game\\outputs\\evil-centipede-sideview-20261105\\native-spine\\EvilCentipedePixels.atlas",
+      "sha256": "1451b9e86dd5934940ae7c560b36249f8a3b759760b19162188ea8c6326a746f"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "master": "E:\\game\\outputs\\evil-centipede-sideview-20261105\\native-spine\\EvilCentipedePixels.json",
+      "sha256": "ce29e5a3cb47c7d30d43f2195e8c6d9db0b426ea55018c341678ab4908578232"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+      "master": "E:\\game\\outputs\\flower-kiss-spider-sideview-20261105\\native-spine\\FlowerKissSpider.png",
+      "sha256": "82823b0d94be3925069ddf455d929892735fd2d2c519b2eb89b5d9d009fca5de"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.atlas",
+      "master": "E:\\game\\outputs\\flower-kiss-spider-sideview-20261105\\native-spine\\FlowerKissSpiderPixels.atlas",
+      "sha256": "db419f7d54f696ed95f95b4506731cc1589f1ac93560bab03bfea7a50d28b1e0"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "master": "E:\\game\\outputs\\flower-kiss-spider-sideview-20261105\\native-spine\\FlowerKissSpiderPixels.json",
+      "sha256": "2fef4510232e1d365455bc78811da07d26b63ef9e7a3c97f7a2091363deecd18"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnake.png",
+      "master": "E:\\game\\Project\\art-source\\monsters\\monster-review-sideview-20261105\\red-snake-flat-face\\RedSnake.png",
+      "sha256": "ddb5a4218a02b1caafdb8015a94d63c91124ba956e9275798b1c7cda01a8267d"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnakePixels.atlas",
+      "master": "E:\\game\\Project\\art-source\\monsters\\monster-review-sideview-20261105\\red-snake-flat-face\\RedSnakePixels.atlas",
+      "sha256": "df859bd219f85053f54fc93f43775317ab27f6a3ae230b4045a7116e3e870f6b"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "master": "E:\\game\\Project\\art-source\\monsters\\monster-review-sideview-20261105\\red-snake-flat-face\\RedSnakePixels.skel",
+      "sha256": "983d4e5268cac303691a1526e739283e0811156fbdc6933409fa5773f41b74a9"
+    }
+  ],
+  "removed": {
+    "centipede-cave.json": {
+      "blackMaggotSpawns": [
+        {
+          "x": -49.75,
+          "y": -7.25
+        }
+      ],
+      "centipedeSpawns": [
+        {
+          "x": -5.75,
+          "y": 18.25
+        }
+      ]
+    }
+  },
+  "rosterRemovedIds": [
+    "blackMaggot",
+    "centipede"
+  ],
+  "catalogCount": 28,
+  "art": {
+    "newSideviewAssets": 3,
+    "headMeshRevision": 1,
+    "successfulImagegenCalls": 7,
+    "selectedImagegenCalls": 6,
+    "unused": "steel parts cleanup attempt retained only in generation history; first parts alpha is already transparent",
+    "redSnakeHeadScale": [
+      0.9,
+      0.68
+    ],
+    "redSnakeOriginalClipsPreserved": true
+  },
+  "locomotion": "one existing gameplay locomotion clip per monster; display label 移动; duplicate run/walk clips omitted from test chooser, source history retained",
+  "combat": "Existing HP, attack, speed, hit timing, drops and respawn rules retained; viewer never changes battle or save."
+}

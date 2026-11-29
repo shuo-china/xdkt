@@ -1,0 +1,11 @@
+const{chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const R=path.resolve(__dirname,'../reports/membership-first-faithful-20261115');
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});try{const p=await b.newPage({viewport:{width:390,height:844}}),errors=[],warnings=[];
+ p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error')errors.push(m.text());if(m.type()==='warning')warnings.push(m.text());});p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
+ await p.goto('http://127.0.0.1:9400/?map=mengzhong');await p.waitForFunction(()=>window.__demoReady);const saved=await p.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+ await p.evaluate(()=>__project.ui.openTownFunction('membership'));await p.waitForFunction(()=>__project.ui.membershipUpgrade?.active);await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+ const snapshot=await p.evaluate(()=>__project.ui.membershipUpgrade.snapshot());assert.equal(snapshot.revision,'membership-first-faithful-20261115');assert(!snapshot.permanentProbabilityLineVisible&&!snapshot.costOwnedCaptionVisible);
+ await p.screenshot({path:path.join(R,'primary-390.png')});await p.keyboard.press('Escape');await p.evaluate(()=>__project.ui.close());
+ assert.equal(await p.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),saved);assert.deepEqual(errors,[]);assert.deepEqual(warnings,[]);
+ fs.writeFileSync(path.join(R,'primary.json'),JSON.stringify({status:'pass',origin:'http://127.0.0.1:9400',snapshot,readOnly:true,storageUnchanged:true,isolatedBrowser:true,errors,warnings},null,2));console.log('PASS current primary membership opening, deleted copy, screenshot, return, storage and zero errors/warnings');
+ }finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

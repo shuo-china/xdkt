@@ -1,0 +1,2355 @@
+{
+  "version": "inventory-redesign-20261110",
+  "generation": "Built-in image_gen, one independent image per equipment item",
+  "normalization": "Alpha<=3 dust removed, premultiplied-alpha uniform resize to max420, center in512; no artwork repainting",
+  "count": 63,
+  "receipts": [
+    {
+      "id": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "sourceSha256": "7be2e2a922ac3effd64218184a57f8ecc1d52b0fdd79f8620cf5413bc5583f08",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-wood-sword-192-width2-20261028.png",
+      "sha256": "7be2e2a922ac3effd64218184a57f8ecc1d52b0fdd79f8620cf5413bc5583f08",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        7,
+        0,
+        504,
+        512
+      ],
+      "dropIconScale": 0.384765625,
+      "legacyVisibleExtent": 197.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-wood-sword-192-width2-20261028.png",
+      "previousSha256": "b1023931caca6848227bcf450057e4043f7a5e77025700f3947e86fc06c78be2",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "sourceSha256": "c900f5bdcf84475acd3201fa619f02b8707bc555928bc605158724e1b2fc7569",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "sha256": "c900f5bdcf84475acd3201fa619f02b8707bc555928bc605158724e1b2fc7569",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        5,
+        0,
+        506,
+        512
+      ],
+      "dropIconScale": 0.3515625,
+      "legacyVisibleExtent": 180.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "previousSha256": "8e641005295b01a3eccc3fae2be2e4369fa66aab6bf67d025d4d8f807f77ae42",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "sourceSha256": "4cbe32227ff46e05c400a97876e3ebeec34e25e047b047fe68b35c558aae9b18",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-iron-sword-238-width14-20261028.png",
+      "sha256": "4cbe32227ff46e05c400a97876e3ebeec34e25e047b047fe68b35c558aae9b18",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        5,
+        0,
+        507,
+        512
+      ],
+      "dropIconScale": 0.484375,
+      "legacyVisibleExtent": 248.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-iron-sword-238-width14-20261028.png",
+      "previousSha256": "ca88d41e1ae1c1afc2145e60fc98a8e0415454ef744d3852f4ae7994c6858210",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "sourceSha256": "098554a88eb4f113eaec713020be1990d617069d3ecc3eefe00c1ea8a3640264",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "sha256": "098554a88eb4f113eaec713020be1990d617069d3ecc3eefe00c1ea8a3640264",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        11,
+        512,
+        500
+      ],
+      "dropIconScale": 0.56640625,
+      "legacyVisibleExtent": 290.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "previousSha256": "7431a12258e2d10a3a343e511ebe4ba14ed0babd9d0399d5acb050bf072796a0",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "sourceSha256": "4a4edc42d5ecaef0fe3b9408ed6d8c33103b3cb5f9a7c3a260e6bdbf7491c7af",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "sha256": "4a4edc42d5ecaef0fe3b9408ed6d8c33103b3cb5f9a7c3a260e6bdbf7491c7af",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        22,
+        512,
+        490
+      ],
+      "dropIconScale": 0.47656250000000006,
+      "legacyVisibleExtent": 244.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "previousSha256": "1f7585523e213c6925f188b34b0a7e50328a829da669d8151d55601eba46cc54",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "sourceSha256": "f7fea1a07e781a8278290d65c59d98885b79c6eeddc0d78955f7eb9b9665ef66",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-lingfeng-332-width14-20261028.png",
+      "sha256": "f7fea1a07e781a8278290d65c59d98885b79c6eeddc0d78955f7eb9b9665ef66",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        4,
+        512,
+        508
+      ],
+      "dropIconScale": 0.4609375,
+      "legacyVisibleExtent": 236.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-lingfeng-332-width14-20261028.png",
+      "previousSha256": "1be5559c2def2ee241d9117ce8f1bcc1b43c9e628a3be94658fe64caac52fbfa",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "sourceSha256": "efc8f4f455661874b400d15002aac7238094091f53df04cdc1d0f88a554f9a99",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "sha256": "efc8f4f455661874b400d15002aac7238094091f53df04cdc1d0f88a554f9a99",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        511,
+        512
+      ],
+      "dropIconScale": 0.47265624999999994,
+      "legacyVisibleExtent": 242.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "previousSha256": "4b81705ac1e4b649883cd9de57a4ac01720f4730c816ca3135cce4021847de4d",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "sourceSha256": "7aeac15cdf67c9b0f127f3bd81ddc1c35628faba5fe65b3dea3381adfd06fe53",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "sha256": "7aeac15cdf67c9b0f127f3bd81ddc1c35628faba5fe65b3dea3381adfd06fe53",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        10,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.533203125,
+      "legacyVisibleExtent": 273.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "previousSha256": "18f11afce2a0423af7aa326ca0c08c9416de55a53b6bb679fa257f5571c06596",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "sourceSha256": "1178d482258acf410aa08bea3855966d614c24f8f0ad5a5f5d9f33087cf9a070",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-frost-sword-305-width128-20261028.png",
+      "sha256": "1178d482258acf410aa08bea3855966d614c24f8f0ad5a5f5d9f33087cf9a070",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        511,
+        512
+      ],
+      "dropIconScale": 0.462890625,
+      "legacyVisibleExtent": 237.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-frost-sword-305-width128-20261028.png",
+      "previousSha256": "2d17dec6d95e6678680b9c581274c81f2c8a76d7b4a8a7e3a12f059dd47689dc",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "sourceSha256": "4efaf77c3bc4909adc6f1185fe27407e399d715c7af8c26086cccc95bdbe8635",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "sha256": "4efaf77c3bc4909adc6f1185fe27407e399d715c7af8c26086cccc95bdbe8635",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        21,
+        0,
+        491,
+        512
+      ],
+      "dropIconScale": 0.5234375,
+      "legacyVisibleExtent": 268.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "previousSha256": "83223e446f2d13cdea90efb03d1126ddb07ebc82db67a3634f3bd7fc887cc500",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "sourceSha256": "83520fe7ecfc986b52ce3180e50ba1be61269cfb75d9b437c30aaf166975d500",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "sha256": "83520fe7ecfc986b52ce3180e50ba1be61269cfb75d9b437c30aaf166975d500",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        14,
+        0,
+        498,
+        512
+      ],
+      "dropIconScale": 0.47460937500000006,
+      "legacyVisibleExtent": 243.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "previousSha256": "37d072ed284ca107ef5c7ee7570123b6d715db78a94642b8e9d96ef03aaf97eb",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "sourceSha256": "6e1895e9a0d64156c6b5e1993fece5e22f5438104f611b0d96b592fd9d399da6",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-fate-blade-360-width13-revised-20261028.png",
+      "sha256": "6e1895e9a0d64156c6b5e1993fece5e22f5438104f611b0d96b592fd9d399da6",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        26,
+        0,
+        485,
+        512
+      ],
+      "dropIconScale": 0.4609375,
+      "legacyVisibleExtent": 236.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-fate-blade-360-width13-revised-20261028.png",
+      "previousSha256": "177b0e48faa0b7424a0f114405eaad2a51dfdacb7e79de46583c5b92af05148e",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "sourceSha256": "fa40eb1f720036de8dc546ef507517bcf4611fe79aca31edb9aebbde910445e0",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "sha256": "fa40eb1f720036de8dc546ef507517bcf4611fe79aca31edb9aebbde910445e0",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        14,
+        0,
+        500,
+        481
+      ],
+      "dropIconScale": 0.5185185185185185,
+      "legacyVisibleExtent": 252.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "previousSha256": "73b9fced92314d30f6b3597fe22bddab9ce84e90c79059547488f702ad40cfed",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "sourceSha256": "b2847031d238d2dc9f53d5226cc3745f6d202238a8e6f262289f06423829c636",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "sha256": "b2847031d238d2dc9f53d5226cc3745f6d202238a8e6f262289f06423829c636",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        11,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.5078125,
+      "legacyVisibleExtent": 260.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "previousSha256": "dbb0c23a77ac78e1833756621ba146c8d8a34c91b12bcc479a6c3b0d4bc8f809",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "sourceSha256": "3e614f4e2cade5572fdc1bdf50ee12d95ae79f73930e6cf7b4b23fcb19ea7cf7",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-dragon-slayer-378-width12-20261029.png",
+      "sha256": "3e614f4e2cade5572fdc1bdf50ee12d95ae79f73930e6cf7b4b23fcb19ea7cf7",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        19,
+        0,
+        512,
+        509
+      ],
+      "dropIconScale": 0.48330058939096265,
+      "legacyVisibleExtent": 246.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-dragon-slayer-378-width12-20261029.png",
+      "previousSha256": "103e594ba13e056bfae90eb6b2c3454ffa756f9f08008235aeb5ea868c019bbe",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "sourceSha256": "acb9a9322af3c782469151b05325c9994b82a289f59dd4b25aaf562714df9d4f",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-kaitian-423-width125-edge-20261029.png",
+      "sha256": "acb9a9322af3c782469151b05325c9994b82a289f59dd4b25aaf562714df9d4f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        8,
+        0,
+        503,
+        512
+      ],
+      "dropIconScale": 0.5,
+      "legacyVisibleExtent": 256.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-kaitian-423-width125-edge-20261029.png",
+      "previousSha256": "da688f9b680cb4e29f7f16e3356799ecc225b131e658e90fa9564877332ce877",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "sourceSha256": "514b17442bc66b6507240aaf88f9d911d1aa2daf7cd9487b34120f2e2b737ba1",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-king-blade-381-width12-v2-20261028.png",
+      "sha256": "514b17442bc66b6507240aaf88f9d911d1aa2daf7cd9487b34120f2e2b737ba1",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        4,
+        0,
+        507,
+        512
+      ],
+      "dropIconScale": 0.47656250000000006,
+      "legacyVisibleExtent": 244.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-king-blade-381-width12-v2-20261028.png",
+      "previousSha256": "b291855fc36e7796e4221e3e88c60955b620d5622d22610b08cbc05c4c56bb4a",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "sourceSha256": "0ade22a188dadd9ab5c06710aa9b4b760eb0765a6b9fe51cb1e78f024b023d68",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "sha256": "0ade22a188dadd9ab5c06710aa9b4b760eb0765a6b9fe51cb1e78f024b023d68",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        12,
+        512,
+        500
+      ],
+      "dropIconScale": 0.47265624999999994,
+      "legacyVisibleExtent": 242.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "previousSha256": "dd8fe5949b005ae9c8920869565ceb0c073c2664ef10c741a157c6bec383e750",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "outfit-cloth-male-items-8x-20261030",
+      "name": "布衣",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-cloth-male-items-8x-20261030.png",
+      "sourceSha256": "5b42ee5ce7983162ce709e5f7aec2d3d4d6b01d743bd9e6453d0379ba61ef6ec",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-cloth-male-items-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-cloth-male-items-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-cloth-male-items-8x-20261030.png",
+      "sha256": "5b42ee5ce7983162ce709e5f7aec2d3d4d6b01d743bd9e6453d0379ba61ef6ec",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        49,
+        512,
+        463
+      ],
+      "dropIconScale": 0.515625,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-cloth-male-items-8x-20261030.png",
+      "previousSha256": "303056dd2db58d0517f4600016ebe9fdde9deaa66746053bb5eda55a9ca409eb",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-light-armor-male-items-8x-20261030",
+      "name": "轻型盔甲",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-light-armor-male-items-8x-20261030.png",
+      "sourceSha256": "4756eff08d714dc4ce2364fb8e132961ebc70e82c0364dede2cf9f519d47548a",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-light-armor-male-items-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-light-armor-male-items-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-light-armor-male-items-8x-20261030.png",
+      "sha256": "4756eff08d714dc4ce2364fb8e132961ebc70e82c0364dede2cf9f519d47548a",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        102,
+        0,
+        409,
+        512
+      ],
+      "dropIconScale": 0.515625,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-light-armor-male-items-8x-20261030.png",
+      "previousSha256": "56dd1f87a9e78b34986286a3115ae083bb840f43ef47c3b5caeb35a0b4e70e65",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-war-god-armor-male-8x-20261030",
+      "name": "战神盔甲",
+      "kind": "outfit",
+      "source": "art-source/wargod-ragged-approved/wargod-ragged-512.png",
+      "sourceSha256": "b8fcd3afc138e1b743e7a6b8455ad1de48ce2d112a0d8430e3aaeafe1c982722",
+      "master": "art-source/wargod-ragged-approved/wargod-ragged-512.png",
+      "output": "art-source/wargod-ragged-approved/wargod-ragged-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-war-god-armor-male-8x-20261030.png",
+      "sha256": "b8fcd3afc138e1b743e7a6b8455ad1de48ce2d112a0d8430e3aaeafe1c982722",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        9,
+        512,
+        503
+      ],
+      "dropIconScale": 0.53125,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-war-god-armor-male-8x-20261030.png",
+      "previousSha256": "841579d0d88e64c3a4ea91534f3c2befa766b716a683b750b5df10ec422a4515",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-tianmo-armor-male-8x-20261030",
+      "name": "天魔神甲",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianmo-armor-male-8x-20261030.png",
+      "sourceSha256": "a21183974ac6852cbb6e5975a02bf16df454672bf0447d700cf980d7cbe9ff44",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianmo-armor-male-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianmo-armor-male-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianmo-armor-male-8x-20261030.png",
+      "sha256": "a21183974ac6852cbb6e5975a02bf16df454672bf0447d700cf980d7cbe9ff44",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        25,
+        0,
+        486,
+        512
+      ],
+      "dropIconScale": 0.53125,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-tianmo-armor-male-8x-20261030.png",
+      "previousSha256": "af84a36c26ea0249319600a5c2476a2d12d162bfe97a90847f548ddc7ed74b8f",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-thunder-armor-male-8x-20261030",
+      "name": "雷霆战甲",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-thunder-armor-male-8x-20261030.png",
+      "sourceSha256": "4efa03a4c9702f01a1fcde4aaf77648f20089c820bed6b31c8d50eddb1d1a9de",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-thunder-armor-male-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-thunder-armor-male-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-thunder-armor-male-8x-20261030.png",
+      "sha256": "4efa03a4c9702f01a1fcde4aaf77648f20089c820bed6b31c8d50eddb1d1a9de",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        87,
+        0,
+        425,
+        512
+      ],
+      "dropIconScale": 0.53125,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-thunder-armor-male-8x-20261030.png",
+      "previousSha256": "fa0b0a4e9cdf23a27f971034bd30105ea6a03bd616534ea8f91b12254e570315",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-fengtian-armor-male-8x-20261030",
+      "name": "凤天魔甲",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-fengtian-armor-male-8x-20261030.png",
+      "sourceSha256": "fc1cd2856943edbd5a3eafc1812f3d0c11830c95c52d6c54fffd1b6f779d3d52",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-fengtian-armor-male-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-fengtian-armor-male-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-fengtian-armor-male-8x-20261030.png",
+      "sha256": "fc1cd2856943edbd5a3eafc1812f3d0c11830c95c52d6c54fffd1b6f779d3d52",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        26,
+        0,
+        486,
+        512
+      ],
+      "dropIconScale": 0.53125,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-fengtian-armor-male-8x-20261030.png",
+      "previousSha256": "72ae1a116ed6619d24f758fdecd8103c9e802173b4186e902d40e85463b7ddc4",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-wangzhe-armor-male-8x-20261030",
+      "name": "王者战甲",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-wangzhe-armor-male-8x-20261030.png",
+      "sourceSha256": "9bfcecee9897ff0f4b4637e033d4db4e592d3b8e40e48a6f998d839cf49f6a65",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-wangzhe-armor-male-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-wangzhe-armor-male-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-wangzhe-armor-male-8x-20261030.png",
+      "sha256": "9bfcecee9897ff0f4b4637e033d4db4e592d3b8e40e48a6f998d839cf49f6a65",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        18,
+        0,
+        494,
+        512
+      ],
+      "dropIconScale": 0.515625,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-wangzhe-armor-male-8x-20261030.png",
+      "previousSha256": "f50cdb1baf752805c7e1931284f5cf87b084c216ae6ea5348777a6efb1c85bfc",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "outfit-tianlong-holy-robe-male-8x-20261030",
+      "name": "天龙圣衣",
+      "kind": "outfit",
+      "source": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "sourceSha256": "6d7eccbb07519f047482001e12107ca2896f7c97582e6601a59f8e884b9f1a7c",
+      "master": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "output": "art-source/ui/outfit-approved-512-20261110/final/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "sha256": "6d7eccbb07519f047482001e12107ca2896f7c97582e6601a59f8e884b9f1a7c",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        50,
+        0,
+        462,
+        512
+      ],
+      "dropIconScale": 0.515625,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/outfit-tianlong-holy-robe-male-8x-20261030.png",
+      "previousSha256": "2a2acf2b1674f1d35e4588807a4a7ab6ebf55245ce8fa87722c7a825334fc7c0",
+      "normalization": "approved-edge-512-20261110"
+    },
+    {
+      "id": "bracelet-iron-bracelet-8x-20261030",
+      "name": "铁手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-iron-bracelet-8x-20261030-source.png",
+      "sourceSha256": "852d3faa3fc842f1ab19096dd4aa0dafb06e4e2fdd8c5c0105e97da262fdc557",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-iron-bracelet-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-iron-bracelet-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-iron-bracelet-8x-20261030.png",
+      "sha256": "384849309325bac2cc77aa49bca6eb21b1b2154ce935692bbb13ffa5cb8c328c",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        80,
+        466,
+        432
+      ],
+      "dropIconScale": 0.3619047619047619,
+      "legacyVisibleExtent": 152.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-iron-bracelet-8x-20261030.png",
+      "previousSha256": "9c81f0615786bdf23a590799d2e086ae6b6c03f3a40d6986e9843cd3f70a5720"
+    },
+    {
+      "id": "bracelet-large-bracelet-20261030",
+      "name": "大手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-large-bracelet-20261030-source.png",
+      "sourceSha256": "af7a91b6aa828733850f6d75f924e26376bc3f7a0efcfea1f019dcb4d53d86f2",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-large-bracelet-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-large-bracelet-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-large-bracelet-20261030.png",
+      "sha256": "4cb2538e8107121ff512ab1b12fdf9fea1e34603918d5a087bb3e9a393e9fbc9",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        68,
+        466,
+        443
+      ],
+      "dropIconScale": 0.3238095238095238,
+      "legacyVisibleExtent": 136.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-large-bracelet-20261030.png",
+      "previousSha256": "9ce4c260190f3a06e2b87a6de6984ee7233877f9cc5b9a7d1dbc3e0be58a45b6"
+    },
+    {
+      "id": "bracelet-gold-bracelet-8x-20261030",
+      "name": "金手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/bracelets-approved-three-20261112/bracelet-gold-v4-512.png",
+      "sourceSha256": "399f0b415626aebd66312923fa69be084e38dd66619b6f8614888c523261ebf3",
+      "master": "art-source/ui/bracelets-approved-three-20261112/gold-runtime.png",
+      "output": "art-source/ui/bracelets-approved-three-20261112/gold-runtime.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-gold-bracelet-8x-20261030.png",
+      "sha256": "2026803ff63d082f5d4fca1f1d73f70e386af7e85fd2627b4a62452f302b4d07",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        114,
+        466,
+        397
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-gold-bracelet-8x-20261030.png",
+      "previousSha256": "c0da168e17a3b9e95fadcbceb7baf7647ae555930c6af027145607381e528df7",
+      "normalization": "approved-bracelet-longest420",
+      "previousApprovedReceipt": {
+        "id": "bracelet-gold-bracelet-8x-20261030",
+        "name": "金手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-gold-bracelet-8x-20261030-source.png",
+        "sourceSha256": "89229db3263d2a40c78c1d93e9323687e25c7f167bd0acbb3ef7e1e67fd0950e",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-gold-bracelet-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-gold-bracelet-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-gold-bracelet-8x-20261030.png",
+        "sha256": "6a5fd20e847a923ea1ab2e4335c134f50404a455682fd04f5f40bc649df6cf7d",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          66,
+          466,
+          446
+        ],
+        "dropIconScale": 0.5333333333333333,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-gold-bracelet-8x-20261030.png",
+        "previousSha256": "c0da168e17a3b9e95fadcbceb7baf7647ae555930c6af027145607381e528df7"
+      }
+    },
+    {
+      "id": "bracelet-death-glove-8x-20261030",
+      "name": "死神手套",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-death-glove-8x-20261030-source.png",
+      "sourceSha256": "f65becba09f78e6e710eb5c6388f919b898e265a22529e9ab619813c9a71c1cc",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-death-glove-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-death-glove-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-death-glove-8x-20261030.png",
+      "sha256": "814b2ae67ab7b87a9469a711f961e1c62fb0189f49cdb33ecea7cec1abb10eab",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        104,
+        46,
+        407,
+        466
+      ],
+      "dropIconScale": 0.6476190476190476,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-death-glove-8x-20261030.png",
+      "previousSha256": "9c850ba42caded1bf092255ef0d9edf73469eae21aaa6e3e6f956c3deca4ff3e"
+    },
+    {
+      "id": "bracelet-ghost-glove-8x-20261030",
+      "name": "幽灵手套",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-ghost-glove-8x-20261030-source.png",
+      "sourceSha256": "aed563e692518ceb487251ecc5f6dcae18f5f253b1d079845b3806a594356755",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-ghost-glove-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-ghost-glove-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-ghost-glove-8x-20261030.png",
+      "sha256": "81c2de63c69755b7b5d22509065681a2b7ad4eee6f61453476683dbbe3005992",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        83,
+        46,
+        429,
+        466
+      ],
+      "dropIconScale": 0.5142857142857142,
+      "legacyVisibleExtent": 216.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-ghost-glove-8x-20261030.png",
+      "previousSha256": "923c37d7c9fdcda4819d715b8774333291f56d33e542db68c70b1cfb8a8c90e0"
+    },
+    {
+      "id": "bracelet-knight-bracelet-8x-20261030",
+      "name": "骑士手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/bracelets-approved-three-20261112/bracelet-knight-v4-512.png",
+      "sourceSha256": "229c776fb9a1ba1c1a135f438294908ae48f51bf6741a74258bb0dab837b1a19",
+      "master": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+      "output": "art-source/ui/bracelets-approved-three-20261112/knight-runtime.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+      "sha256": "309640517fefa978e0902570532a8be6f0b73c49438449b01afdbc72b5f66d18",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        49,
+        46,
+        463,
+        466
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+      "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab",
+      "normalization": "approved-bracelet-longest420",
+      "previousApprovedReceipt": {
+        "id": "bracelet-knight-bracelet-8x-20261030",
+        "name": "骑士手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-knight-bracelet-8x-20261030-source.png",
+        "sourceSha256": "6eb49782f3c2727e3049aa6e8bc86a1ff81132fba1dcef3c900fa4d38741c010",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-knight-bracelet-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png",
+        "sha256": "1072fcf2e34ecad0942072f1144faf08fc10db1682a0ef631ae5dd7bccd61ffd",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          47,
+          466,
+          464
+        ],
+        "dropIconScale": 0.5714285714285714,
+        "legacyVisibleExtent": 240.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-knight-bracelet-8x-20261030.png",
+        "previousSha256": "2120dac311f7dfcad247eeb43a8be0b83e17fa61ebbcf7e6e2542efb382813ab"
+      }
+    },
+    {
+      "id": "bracelet-yanluo-glove-8x-20261030",
+      "name": "阎罗手套",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-yanluo-glove-8x-20261030-source.png",
+      "sourceSha256": "907521c302991c24783dcfd1f80917747b0e89c77051e00f5e4898280a6483c9",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-yanluo-glove-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-yanluo-glove-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-yanluo-glove-8x-20261030.png",
+      "sha256": "289b4ef5e7cdd4d16a377b2b6f534d740a005758d1e81b17f8cc7824007a00dc",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        90,
+        46,
+        422,
+        466
+      ],
+      "dropIconScale": 0.47619047619047616,
+      "legacyVisibleExtent": 200.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-yanluo-glove-8x-20261030.png",
+      "previousSha256": "d2ef2ea29a57973fc9b1a7163431f18bec5dbb96d00f59f93f3386beec04da18"
+    },
+    {
+      "id": "bracelet-shengzhan-bracelet-8x-20261030",
+      "name": "圣战手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/bracelets-approved-three-20261112/bracelet-shengzhan-v2-512.png",
+      "sourceSha256": "4c8a7544049533bcffafbf76d79797fef4698dd9bd8e4dd8de31ac1d3fc77964",
+      "master": "art-source/ui/bracelets-approved-three-20261112/shengzhan-runtime.png",
+      "output": "art-source/ui/bracelets-approved-three-20261112/shengzhan-runtime.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-shengzhan-bracelet-8x-20261030.png",
+      "sha256": "0c6dc11e263b738d3eb9119d6b5ea5d1547ae71344d59cd88cacd6aab19aab3b",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        56,
+        466,
+        456
+      ],
+      "dropIconScale": 0.45714285714285713,
+      "legacyVisibleExtent": 192.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-shengzhan-bracelet-8x-20261030.png",
+      "previousSha256": "7c63ac63c8598fb26786437c4dd374325eb3fbf69baa20988ab602424e835aab",
+      "normalization": "approved-bracelet-longest420",
+      "previousApprovedReceipt": {
+        "id": "bracelet-shengzhan-bracelet-8x-20261030",
+        "name": "圣战手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-shengzhan-bracelet-8x-20261030-source.png",
+        "sourceSha256": "830c230f015f7689b914504a7a613c0ebcf385701da93d6e7b10f642d3f0d630",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-shengzhan-bracelet-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-shengzhan-bracelet-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-shengzhan-bracelet-8x-20261030.png",
+        "sha256": "41e1005650089b133aa26fefb507d091d46570aea29173d0330c924843ca7562",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          71,
+          466,
+          440
+        ],
+        "dropIconScale": 0.45714285714285713,
+        "legacyVisibleExtent": 192.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-shengzhan-bracelet-8x-20261030.png",
+        "previousSha256": "7c63ac63c8598fb26786437c4dd374325eb3fbf69baa20988ab602424e835aab"
+      }
+    },
+    {
+      "id": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+      "sourceSha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+      "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+      "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+      "sha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        23,
+        0,
+        488,
+        512
+      ],
+      "dropIconScale": 0.40625,
+      "legacyVisibleExtent": 208.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+      "normalization": "approved-thunder-handpaint-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-thunder-wristguard-8x-20261030",
+        "name": "雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-thunder-wristguard-8x-20261030-source.png",
+        "sourceSha256": "bdf65d6ddfc424827035c6894975789a154a1c09b5fc812528acbe758e2318fb",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+        "sha256": "84a0d1ec953413247914ce784f82124fd18c9de1bdf65a794ec6899b5589bde0",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          63,
+          46,
+          449,
+          466
+        ],
+        "dropIconScale": 0.49523809523809526,
+        "legacyVisibleExtent": 208.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06"
+      }
+    },
+    {
+      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "sourceSha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+      "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "sha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        11,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.4375,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46",
+      "normalization": "approved-thunder-handpaint-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+        "name": "强化雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030-source.png",
+        "sourceSha256": "673c225d529b6765fea178cee2999a05e5f4a82e4dbba4fddf9dd7e14fcace26",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "sha256": "f6506ab54acdd50ad2a81b464fef19264404f6ae3e886b9041e2188f329cf585",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          66,
+          46,
+          445,
+          466
+        ],
+        "dropIconScale": 0.5333333333333333,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46"
+      }
+    },
+    {
+      "id": "bracelet-war-god-bracelet-8x-20261030",
+      "name": "战神手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/war-god-bracelet-circular-mouth-20261112/approved-original.png",
+      "sourceSha256": "98b7218461cb43454c2e4f36d8ade1b9d4e518ebbda439ac6240e6a737db058f",
+      "master": "art-source/ui/war-god-bracelet-circular-mouth-20261112/war-god-bracelet-512.png",
+      "output": "art-source/ui/war-god-bracelet-circular-mouth-20261112/war-god-bracelet-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+      "sha256": "d081f3dde19b01239fdb8a859a9cbf3ea015cac122bc056852607ad950c8dff7",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        88,
+        466,
+        423
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+      "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12",
+      "normalization": "handpaint-bracelet-longest420",
+      "revisionSource": "art-source/ui/war-god-bracelet-circular-mouth-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-war-god-bracelet-8x-20261030",
+        "name": "战神手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/war-god-bracelet-rounded-20261112/approved-original.png",
+        "sourceSha256": "841fa8e2d97c00fd590935725bec9c4acdbab4db141576e72b1c951dd751ecde",
+        "master": "art-source/ui/war-god-bracelet-rounded-20261112/war-god-bracelet-512.png",
+        "output": "art-source/ui/war-god-bracelet-rounded-20261112/war-god-bracelet-512.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+        "sha256": "76e136cc040ead4fc1876dd161331cf0a3b464d45660fd29befb09f2e6a968f7",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          86,
+          466,
+          425
+        ],
+        "dropIconScale": 0.5714285714285714,
+        "legacyVisibleExtent": 240.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+        "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12",
+        "normalization": "handpaint-bracelet-longest420",
+        "revisionSource": "art-source/ui/war-god-bracelet-rounded-20261112/registration.json",
+        "previousApprovedReceipt": {
+          "id": "bracelet-war-god-bracelet-8x-20261030",
+          "name": "战神手镯",
+          "kind": "bracelet",
+          "source": "art-source/ui/war-god-bracelet-handpaint-20261112/approved-original.png",
+          "sourceSha256": "c4b3ea132abf9c91a0b4fe70ea5912575b242ab2b4adc5f9ac66cdbef3523ed1",
+          "master": "art-source/ui/war-god-bracelet-handpaint-20261112/war-god-bracelet-512.png",
+          "output": "art-source/ui/war-god-bracelet-handpaint-20261112/war-god-bracelet-512.png",
+          "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+          "sha256": "306bc1bbefb4f71c7b225992db6bd9f2d6f044bdbe059e3563ae088861f7ea63",
+          "size": [
+            512,
+            512
+          ],
+          "alphaBounds": [
+            46,
+            86,
+            466,
+            425
+          ],
+          "dropIconScale": 0.5714285714285714,
+          "legacyVisibleExtent": 240.0,
+          "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+          "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12",
+          "normalization": "approved-handpaint-bracelet-20261112",
+          "revisionSource": "art-source/ui/war-god-bracelet-handpaint-20261112/registration.json",
+          "previousApprovedReceipt": {
+            "id": "bracelet-war-god-bracelet-8x-20261030",
+            "name": "战神手镯",
+            "kind": "bracelet",
+            "source": "art-source/ui/inventory-redesign-20261110/bracelet-war-god-bracelet-8x-20261030-source.png",
+            "sourceSha256": "68335df12970c22024a4a3f186e8f5652dd6b9f0323d1e535937dc9d33e69e3c",
+            "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+            "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-war-god-bracelet-8x-20261030.png",
+            "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-war-god-bracelet-8x-20261030.png",
+            "sha256": "45cb6dea3fc9167681890b0e74ccf47140d8dca1f3e0124b70b344c3921e0930",
+            "size": [
+              512,
+              512
+            ],
+            "alphaBounds": [
+              67,
+              46,
+              445,
+              466
+            ],
+            "dropIconScale": 0.5714285714285714,
+            "legacyVisibleExtent": 240.0,
+            "previousRuntime": "assets/resources/art/backpack/icons/bracelet-war-god-bracelet-8x-20261030.png",
+            "previousSha256": "651f111cea290b3a2990fb28861931883a03bc799d9cf2b37a14385340f4fa12"
+          }
+        }
+      }
+    },
+    {
+      "id": "bracelet-wangzhe-wristguard-20261030",
+      "name": "王者护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-wangzhe-wristguard-20261030-source.png",
+      "sourceSha256": "f235d27614613b8a28020e0f21ba41e31d41fcd4d1031731f08a91bcf27804c5",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-wangzhe-wristguard-20261030.png",
+      "sha256": "102819235ae962a9ed5619f8500214bc0a7d6d2634964e83ab0c08b45b0a3680",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        54,
+        46,
+        458,
+        466
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-wangzhe-wristguard-20261030.png",
+      "previousSha256": "9b1983c1fd1725f94f97b81fe1c541c6ef016a9243a9dc0d4bdd9827ce729ac8"
+    },
+    {
+      "id": "bracelet-tianlong-bracer-8x-20261030",
+      "name": "天龙护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/inventory-redesign-20261110/bracelet-tianlong-bracer-8x-20261030-source.png",
+      "sourceSha256": "e390304aa0bd5c0ad9f52522257968112b69c9a53158247a4577ac93487d9ac9",
+      "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-tianlong-bracer-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-tianlong-bracer-8x-20261030.png",
+      "sha256": "357183fdd37ce3b0a3d52a82c4010fa8fbe0c7b39a7634adf0256346ca4de6f8",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        60,
+        46,
+        451,
+        466
+      ],
+      "dropIconScale": 0.6285714285714286,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-tianlong-bracer-8x-20261030.png",
+      "previousSha256": "d3680cb030058d8e132c25f9601649155b9083f563958e32a2bfc18284d4558e"
+    },
+    {
+      "id": "ring-bronze-ring-8x-20261030",
+      "name": "古铜戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-bronze-ring-8x-20261030-source.png",
+      "sourceSha256": "19f7817783c21ea0bcdf0cb1fa5c5440880e5a89148a9399645136003c564fb6",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-bronze-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-bronze-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-bronze-ring-8x-20261030.png",
+      "sha256": "3c65464e8cf53afe597fb71baa2b9a80e37adf3d54c12d7a91f7c7d7abdf7b94",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        56,
+        466,
+        455
+      ],
+      "dropIconScale": 0.2857142857142857,
+      "legacyVisibleExtent": 120.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-bronze-ring-8x-20261030.png",
+      "previousSha256": "be87c9c0ed9c53cb24af364bb68b1767fa03202042fec1782b5bc682d05bfa5c"
+    },
+    {
+      "id": "ring-black-crystal-ring-8x-20261030",
+      "name": "黑色水晶戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-black-crystal-ring-8x-20261030-source.png",
+      "sourceSha256": "f20d0465f7e0fe8b586df6b8b24d0dffad6519900cdb2d97a3736274cbff6bbe",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-black-crystal-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-black-crystal-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-black-crystal-ring-8x-20261030.png",
+      "sha256": "02ddb672fa9c5339531f0e0633f2370f528ac35bed612e6a0b51714f916f4e97",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        70,
+        46,
+        441,
+        466
+      ],
+      "dropIconScale": 0.38095238095238093,
+      "legacyVisibleExtent": 160.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-black-crystal-ring-8x-20261030.png",
+      "previousSha256": "cae0a2e9ddc06c6bfde5908484be9209d0b04919ae7ad7b0b895591ab1a5a288"
+    },
+    {
+      "id": "ring-gold-ring-8x-20261030",
+      "name": "金戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-gold-ring-8x-20261030-source.png",
+      "sourceSha256": "dbf89893e42cded70952e13f54c74b70743d3c60903b555a6b346b9535ded31f",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-gold-ring-8x-20261030.png",
+      "sha256": "ce756a8485c68a6acffd3492bfd246ce456db8b5072ba1a1eada03bef3a00db7",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        49,
+        466,
+        463
+      ],
+      "dropIconScale": 0.3619047619047619,
+      "legacyVisibleExtent": 152.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-gold-ring-8x-20261030.png",
+      "previousSha256": "d1ad1cf94ce82cf50378e785e4d6b6d8e84f635488202c54a274bea23b160ea9"
+    },
+    {
+      "id": "ring-skull-ring-8x-20261030",
+      "name": "骷髅戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-skull-ring-8x-20261030-source.png",
+      "sourceSha256": "5a0bfdddb7fe48537fb6710e056a15bab892a1b1b173d823ea2c1563aeee2f54",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-skull-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-skull-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-skull-ring-8x-20261030.png",
+      "sha256": "f57fc3d3f81b4370a0b8b214412e29071cf7864e750d5231035ec730b62edbd2",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        83,
+        46,
+        429,
+        466
+      ],
+      "dropIconScale": 0.47619047619047616,
+      "legacyVisibleExtent": 200.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-skull-ring-8x-20261030.png",
+      "previousSha256": "e1728c992e32474561e7e8c3b51d3f43d1bbbfdef5b9c47000ffd69fa02cf254"
+    },
+    {
+      "id": "ring-coral-ring-8x-20261030",
+      "name": "珊瑚戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-coral-ring-8x-20261030-source.png",
+      "sourceSha256": "8fcededf546051f605e997803013ad194ac076109e51c8d5338898daa1af4490",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-coral-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-coral-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-coral-ring-8x-20261030.png",
+      "sha256": "4de65fc4dc0fd4b8b9f32c0b89f824308adca1208a433461be9d81b3595bc55c",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        76,
+        46,
+        435,
+        466
+      ],
+      "dropIconScale": 0.38095238095238093,
+      "legacyVisibleExtent": 160.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-coral-ring-8x-20261030.png",
+      "previousSha256": "57aaa18d5805726f4becf9dcc3fe4c57ec25a1799559974bee8ae506bb46ed4c"
+    },
+    {
+      "id": "ring-dragon-ring-8x-20261030",
+      "name": "龙之戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-dragon-ring-8x-20261030-source.png",
+      "sourceSha256": "ad3d779c014effa0d36e203a0b67a714d38e6dc9fa8393ee7a7093421db5814a",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-dragon-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-dragon-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-dragon-ring-8x-20261030.png",
+      "sha256": "624d495cb99d39cf5e2a0ba06b732c845b6590ce690e1983e13309b2c60201af",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        86,
+        46,
+        425,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-dragon-ring-8x-20261030.png",
+      "previousSha256": "f70eaabe2915fd3e0376eb11800c9c1f29a12b27c414ca50d0490e37ac9bd9eb"
+    },
+    {
+      "id": "ring-power-ring-8x-20261030",
+      "name": "力量戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-power-ring-8x-20261030-source.png",
+      "sourceSha256": "3f9b0e3e84bcff2d633a19fcb525ebc519e4a24f19e5ede128dc7d5211d47c53",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-power-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-power-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-power-ring-8x-20261030.png",
+      "sha256": "b9b706507c0695d3642ad8a29a8610aada2787d061128aeafd3ab29aae2ebf90",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        88,
+        46,
+        424,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-power-ring-8x-20261030.png",
+      "previousSha256": "9ab67cd526dc7299be35acfbeff0030a5eb9707b40f797d9d4d4466be057f999"
+    },
+    {
+      "id": "ring-shengzhan-ring-8x-20261030",
+      "name": "圣战戒指",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-shengzhan-ring-8x-20261030-source.png",
+      "sourceSha256": "26f3016eec71c813837778de5bb94dbebdff79172c0291319836cb9e0771a482",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-shengzhan-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-shengzhan-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-shengzhan-ring-8x-20261030.png",
+      "sha256": "24b8929903a8cd9aa9b5a00a616bbfcb9489f26ec2898b1470b3327fb0098534",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        56,
+        46,
+        456,
+        466
+      ],
+      "dropIconScale": 0.3238095238095238,
+      "legacyVisibleExtent": 136.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-shengzhan-ring-8x-20261030.png",
+      "previousSha256": "2f8d24519bcfca1be897bd0c30ac70e3ff72c617ac11bf4412649fafb6a97d5d"
+    },
+    {
+      "id": "ring-thunder-war-ring-8x-20261030",
+      "name": "雷霆战戒",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-thunder-war-ring-8x-20261030-source.png",
+      "sourceSha256": "d272e707d7934097269a2b5fed7caed9b4d4cd7fdfd1987895185d8b85f0a3e6",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-thunder-war-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-thunder-war-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-thunder-war-ring-8x-20261030.png",
+      "sha256": "84eaf2ff9947a929aa9923ee569f8022b0285bae837e5f181152e17b56793726",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        67,
+        46,
+        445,
+        466
+      ],
+      "dropIconScale": 0.41904761904761906,
+      "legacyVisibleExtent": 176.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-thunder-war-ring-8x-20261030.png",
+      "previousSha256": "cd07e587f2053bcb05cfc46bef9beb27ed0faf5e19285475d6c8792dbeba85ac"
+    },
+    {
+      "id": "ring-strengthened-thunder-war-ring-8x-20261030",
+      "name": "强化雷霆战戒",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-strengthened-thunder-war-ring-8x-20261030-source.png",
+      "sourceSha256": "dbd22416edc64881da11c571203bcb973d04b2cae920219d07d0128023d71c74",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-strengthened-thunder-war-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-strengthened-thunder-war-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-strengthened-thunder-war-ring-8x-20261030.png",
+      "sha256": "7119cf96a280cbcf56c0f1b44395397bf5c315b87ca9894bf43c81f72a79991f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        66,
+        46,
+        445,
+        466
+      ],
+      "dropIconScale": 0.45714285714285713,
+      "legacyVisibleExtent": 192.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-strengthened-thunder-war-ring-8x-20261030.png",
+      "previousSha256": "529aefee565ec25b71ea1ddc2cf6a69376236df742cdc76bf89b906026bb319b"
+    },
+    {
+      "id": "ring-war-god-ring-8x-20261030",
+      "name": "战神戒指",
+      "kind": "ring",
+      "source": "art-source/ui/war-god-ring-local-point-installed-20261112/approved-original.png",
+      "sourceSha256": "56dc9fca640e983e0cc0d50eceddcf027216b09c8dff12bb00c1390979c802fa",
+      "master": "art-source/ui/war-god-ring-local-point-installed-20261112/war-god-ring-512.png",
+      "output": "art-source/ui/war-god-ring-local-point-installed-20261112/war-god-ring-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-war-god-ring-8x-20261030.png",
+      "sha256": "eafb6dec355341f8d6661d8bfaf7ee550090baf6817bbb11a85bd32d01a29e05",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        60,
+        46,
+        451,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-war-god-ring-8x-20261030.png",
+      "previousSha256": "aea3247375c031e7033712ced2f1c02f06b8e7523849ad5d5c38590d917975c6",
+      "normalization": "approved-ring-longest420",
+      "revisionSource": "art-source/ui/war-god-ring-local-point-installed-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "ring-war-god-ring-8x-20261030",
+        "name": "战神戒指",
+        "kind": "ring",
+        "source": "art-source/ui/inventory-redesign-20261110/ring-war-god-ring-8x-20261030-source.png",
+        "sourceSha256": "9c8fb49336fd0569cbb2499c23dc66b410b0200343d8ae3878ac11e417728288",
+        "master": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/ring-war-god-ring-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/ring-war-god-ring-8x-20261030.png",
+        "sha256": "ebe2e15823c3363c02ab5fc2dafa721cfabb470c62e01fe2d02dfc65605cd7db",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          67,
+          46,
+          445,
+          466
+        ],
+        "dropIconScale": 0.5333333333333333,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/ring-war-god-ring-8x-20261030.png",
+        "previousSha256": "aea3247375c031e7033712ced2f1c02f06b8e7523849ad5d5c38590d917975c6"
+      }
+    },
+    {
+      "id": "ring-wangzhe-war-ring-approved-20261030",
+      "name": "王者战戒",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-wangzhe-war-ring-approved-20261030-source.png",
+      "sourceSha256": "48e1349803215dfaed5ee6f2fd381ae4ae337388f1ccb377e12777222f244d02",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-wangzhe-war-ring-approved-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-wangzhe-war-ring-approved-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-wangzhe-war-ring-approved-20261030.png",
+      "sha256": "22a8e9e758776f90d5086aeac1075b98bc596d81a842d0aa8f8003e27615d326",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        75,
+        46,
+        437,
+        466
+      ],
+      "dropIconScale": 0.49523809523809526,
+      "legacyVisibleExtent": 208.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-wangzhe-war-ring-approved-20261030.png",
+      "previousSha256": "cc8ab02ac9a94ea14122188cec8f4ed0b1fa4bc7088321092aee5b2b5fa6715d"
+    },
+    {
+      "id": "ring-tianlong-war-ring-8x-20261030",
+      "name": "天龙战戒",
+      "kind": "ring",
+      "source": "art-source/ui/inventory-redesign-20261110/ring-tianlong-war-ring-8x-20261030-source.png",
+      "sourceSha256": "6d3ce5e0f9c8a4e2916f7698b4d9135dcc498d4d1493cac98757a3c922fe22a6",
+      "master": "art-source/ui/inventory-redesign-20261110/final/ring-tianlong-war-ring-8x-20261030.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/ring-tianlong-war-ring-8x-20261030.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-tianlong-war-ring-8x-20261030.png",
+      "sha256": "2c74c3e666e4f7119ee2562a58041777c43781e3602bc8b818ed6bfa4e1cc5f9",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        106,
+        46,
+        405,
+        466
+      ],
+      "dropIconScale": 0.6285714285714286,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-tianlong-war-ring-8x-20261030.png",
+      "previousSha256": "6bd1692d710b63aeeddd94c4906bea6488c7442e74de4a58c5dccbee38f35699"
+    },
+    {
+      "id": "necklace-ghost-necklace-8x-20261103",
+      "name": "幽灵项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-ghost-necklace-8x-20261103-source.png",
+      "sourceSha256": "e42feb9c86c23d5d13c05b9a9f7306eab68c1efb0ceaf688fef0e005ea7e325b",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-ghost-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-ghost-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-ghost-necklace-8x-20261103.png",
+      "sha256": "5b78cb712f395163eeee6e440725f436d00aae3878b9f92c69a6432191e785fa",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        46,
+        466,
+        465
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-ghost-necklace-8x-20261103.png",
+      "previousSha256": "e19934be36d45ab55ca0f040eb2ada81b3dcee6c56c7655bd6e36da02d9d1e9c"
+    },
+    {
+      "id": "necklace-green-necklace-8x-20261103",
+      "name": "绿色项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-green-necklace-8x-20261103-source.png",
+      "sourceSha256": "6ecaadc6f26aace41e28dedd191a53788153aa815be3e347f5e56e835e4a9bdc",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-green-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-green-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-green-necklace-8x-20261103.png",
+      "sha256": "6b917f8ce5bed383b3bc5a02ffd7ac3e68f036e5c95cee12009ffc5b742e9629",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        86,
+        46,
+        425,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-green-necklace-8x-20261103.png",
+      "previousSha256": "08a45073caebef6ca4f2cc02f241735bf5c1b1b14c3b86ded63f33c52e46ac4d"
+    },
+    {
+      "id": "necklace-tianlong-necklace-8x-20261103",
+      "name": "天龙项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-tianlong-necklace-8x-20261103-source.png",
+      "sourceSha256": "6d88bfb9c19f21556f004ff9fb14926459ee18979ed190d99660bbf0906a83aa",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-tianlong-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-tianlong-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-tianlong-necklace-8x-20261103.png",
+      "sha256": "949f3ae6da8b2728898f98dc7804b16897b92c4c90ff4b832c50b7c80fc30c08",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        66,
+        46,
+        445,
+        466
+      ],
+      "dropIconScale": 0.6285714285714286,
+      "legacyVisibleExtent": 264.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-tianlong-necklace-8x-20261103.png",
+      "previousSha256": "428a5cac60e17250917b18c11aacc19c8b00b69e59c1daaf41d69c703e8af8ca"
+    },
+    {
+      "id": "necklace-gold-necklace-8x-20261103",
+      "name": "金项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-gold-necklace-8x-20261103-source.png",
+      "sourceSha256": "e454a5b50fed446679844e1e4bea29b79ebe12ca2ea3710705fc7084a24ae3da",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-gold-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-gold-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-gold-necklace-8x-20261103.png",
+      "sha256": "dbbbacf85a9a66e456b574b0b59b14fd07b796f2236487ec4352fb8c66611aa4",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        48,
+        46,
+        464,
+        466
+      ],
+      "dropIconScale": 0.45714285714285713,
+      "legacyVisibleExtent": 192.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-gold-necklace-8x-20261103.png",
+      "previousSha256": "2799a3b72f4275991bc860ded79b0f8669a7facb6a32718c537b3508023c7cef"
+    },
+    {
+      "id": "necklace-war-god-necklace-8x-20261103",
+      "name": "战神项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-war-god-necklace-8x-20261103-source.png",
+      "sourceSha256": "862bcc10e75a563822c4d41a0a1c3a0655a6cb0d2ddc86f0adbb84c2a57feca3",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-war-god-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-war-god-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-war-god-necklace-8x-20261103.png",
+      "sha256": "f102cd2cc0ace5d72ebbc3bb5a9cb66618152fad58f991187f9d9b0ecefc0955",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        74,
+        46,
+        438,
+        466
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-war-god-necklace-8x-20261103.png",
+      "previousSha256": "bd7d6229aa6a085a60365ab84fa92622cacc6051ef2622e38bf8572eaf25f401"
+    },
+    {
+      "id": "necklace-shengzhan-necklace-8x-20261103",
+      "name": "圣战项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-shengzhan-necklace-8x-20261103-source.png",
+      "sourceSha256": "446f69b87b5c8b680111ecb975c13d4417615b8ce55a0c25657a54eb59237779",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-shengzhan-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-shengzhan-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-shengzhan-necklace-8x-20261103.png",
+      "sha256": "ffa6f068381e4e23b8e9c1e4c8ec23011af1c0619deafd6483cf84ee6d33b55b",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        53,
+        46,
+        458,
+        466
+      ],
+      "dropIconScale": 0.5904761904761905,
+      "legacyVisibleExtent": 248.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-shengzhan-necklace-8x-20261103.png",
+      "previousSha256": "2a6183830ff22c4cb7d4079d7d501fee4cd372831b2a85705d06154c89c8d944"
+    },
+    {
+      "id": "necklace-thunder-necklace-8x-20261103",
+      "name": "雷霆项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-thunder-necklace-8x-20261103-source.png",
+      "sourceSha256": "6f82ea9cdb858dcaa32902998eafe6fcac3319f35cbbe9a3d1f5de793a988e3a",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-thunder-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-thunder-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-thunder-necklace-8x-20261103.png",
+      "sha256": "3d0320f31f3b457981c062f2e145ee2f2da5e064ba08ec829b633d303a4e6d29",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        62,
+        466,
+        450
+      ],
+      "dropIconScale": 0.5904761904761905,
+      "legacyVisibleExtent": 248.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-thunder-necklace-8x-20261103.png",
+      "previousSha256": "493a74951c2fea49a20b8d12cfcbeac7401b2b02a6df4fc281399521468ea74c"
+    },
+    {
+      "id": "necklace-enhanced-thunder-necklace-8x-20261103",
+      "name": "强化雷霆项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-enhanced-thunder-necklace-8x-20261103-source.png",
+      "sourceSha256": "2745301d96583eefd4ebd82aef13ebcda3a33e112c91588ed916f1243753e033",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-enhanced-thunder-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-enhanced-thunder-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-enhanced-thunder-necklace-8x-20261103.png",
+      "sha256": "7e3e6c345924877e5606401da79054ce7f077f7ed3164c25f699e8fb6406343c",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        71,
+        466,
+        441
+      ],
+      "dropIconScale": 0.6476190476190476,
+      "legacyVisibleExtent": 272.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-enhanced-thunder-necklace-8x-20261103.png",
+      "previousSha256": "d98921fc6e5a8960a5a43433c8129620dd98fdbada61071aeed75bbada6b4915"
+    },
+    {
+      "id": "necklace-blue-jade-necklace-8x-20261103",
+      "name": "蓝色翡翠项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-blue-jade-necklace-8x-20261103-source.png",
+      "sourceSha256": "b10c10eab76681b879e1008279cb8d99ad98f1223bcdd404548c8deda24d25a3",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-blue-jade-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-blue-jade-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-blue-jade-necklace-8x-20261103.png",
+      "sha256": "825706985f1da2390b7c4725329ffb159d11e17934dfaf33e06edbfd1b497c36",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        71,
+        46,
+        440,
+        466
+      ],
+      "dropIconScale": 0.6095238095238096,
+      "legacyVisibleExtent": 256.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-blue-jade-necklace-8x-20261103.png",
+      "previousSha256": "e622032f3d24beeb8acf3cfe654a6c709fb575dcaca96a3f02d516a6213973cd"
+    },
+    {
+      "id": "necklace-traditional-necklace-8x-20261103",
+      "name": "传统项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-traditional-necklace-8x-20261103-source.png",
+      "sourceSha256": "1a1ec606ac5df40ce35fc24ab44b03f3493165bc13f311fbda2572e5dd982f13",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-traditional-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-traditional-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-traditional-necklace-8x-20261103.png",
+      "sha256": "ab5ca7e166bacfaa00275593702ba78d820302dcdf9c137ff391ec85305091a7",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        56,
+        46,
+        456,
+        466
+      ],
+      "dropIconScale": 0.5333333333333333,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-traditional-necklace-8x-20261103.png",
+      "previousSha256": "24b706ec27760d67a2cf4a70ac7a830a46a3ccc11aae1a18d050770e496ff67a"
+    },
+    {
+      "id": "necklace-devil-necklace-8x-20261103",
+      "name": "魔鬼项链",
+      "kind": "necklace",
+      "source": "art-source/ui/inventory-redesign-20261110/necklace-devil-necklace-8x-20261103-source.png",
+      "sourceSha256": "7737c931600585438acc2fb4b8cd46e2d3a12a41697242258ee8ac08e517e549",
+      "master": "art-source/ui/inventory-redesign-20261110/final/necklace-devil-necklace-8x-20261103.png",
+      "output": "art-source/ui/inventory-redesign-20261110/final/necklace-devil-necklace-8x-20261103.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-devil-necklace-8x-20261103.png",
+      "sha256": "f1609c13e1085658e4f072be2b77d013ea3334f1ca624aa3ffce1b54b60c6f80",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        51,
+        466,
+        460
+      ],
+      "dropIconScale": 0.6095238095238096,
+      "legacyVisibleExtent": 256.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/necklace-devil-necklace-8x-20261103.png",
+      "previousSha256": "f120a9b60fe461e758b63c298e74b274284cb52ab5c1a68be7aaa9c97a72fa1e"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "weapon-wood-sword-192-width2-20261028",
+      "name": "木剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "sourceSha256": "7be2e2a922ac3effd64218184a57f8ecc1d52b0fdd79f8620cf5413bc5583f08",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-wood-sword-192-width2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-wood-sword-192-width2-20261028.png",
+      "sha256": "7be2e2a922ac3effd64218184a57f8ecc1d52b0fdd79f8620cf5413bc5583f08",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        7,
+        0,
+        504,
+        512
+      ],
+      "dropIconScale": 0.384765625,
+      "legacyVisibleExtent": 197.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-wood-sword-192-width2-20261028.png",
+      "previousSha256": "b1023931caca6848227bcf450057e4043f7a5e77025700f3947e86fc06c78be2",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bronze-sword-192-width16-smooth-20261028",
+      "name": "青铜剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "sourceSha256": "c900f5bdcf84475acd3201fa619f02b8707bc555928bc605158724e1b2fc7569",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "sha256": "c900f5bdcf84475acd3201fa619f02b8707bc555928bc605158724e1b2fc7569",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        5,
+        0,
+        506,
+        512
+      ],
+      "dropIconScale": 0.3515625,
+      "legacyVisibleExtent": 180.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-sword-192-width16-smooth-20261028.png",
+      "previousSha256": "8e641005295b01a3eccc3fae2be2e4369fa66aab6bf67d025d4d8f807f77ae42",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-iron-sword-238-width14-20261028",
+      "name": "铁剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "sourceSha256": "4cbe32227ff46e05c400a97876e3ebeec34e25e047b047fe68b35c558aae9b18",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-iron-sword-238-width14-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-iron-sword-238-width14-20261028.png",
+      "sha256": "4cbe32227ff46e05c400a97876e3ebeec34e25e047b047fe68b35c558aae9b18",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        5,
+        0,
+        507,
+        512
+      ],
+      "dropIconScale": 0.484375,
+      "legacyVisibleExtent": 248.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-iron-sword-238-width14-20261028.png",
+      "previousSha256": "ca88d41e1ae1c1afc2145e60fc98a8e0415454ef744d3852f4ae7994c6858210",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "name": "青铜斧",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "sourceSha256": "098554a88eb4f113eaec713020be1990d617069d3ecc3eefe00c1ea8a3640264",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "sha256": "098554a88eb4f113eaec713020be1990d617069d3ecc3eefe00c1ea8a3640264",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        11,
+        512,
+        500
+      ],
+      "dropIconScale": 0.56640625,
+      "legacyVisibleExtent": 290.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bronze-axe-210-width16-broad-root-20261029.png",
+      "previousSha256": "7431a12258e2d10a3a343e511ebe4ba14ed0babd9d0399d5acb050bf072796a0",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-bahuang-283-width125-coaxial-20261028",
+      "name": "八荒",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "sourceSha256": "4a4edc42d5ecaef0fe3b9408ed6d8c33103b3cb5f9a7c3a260e6bdbf7491c7af",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "sha256": "4a4edc42d5ecaef0fe3b9408ed6d8c33103b3cb5f9a7c3a260e6bdbf7491c7af",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        22,
+        512,
+        490
+      ],
+      "dropIconScale": 0.47656250000000006,
+      "legacyVisibleExtent": 244.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-bahuang-283-width125-coaxial-20261028.png",
+      "previousSha256": "1f7585523e213c6925f188b34b0a7e50328a829da669d8151d55601eba46cc54",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-lingfeng-332-width14-20261028",
+      "name": "凌风",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "sourceSha256": "f7fea1a07e781a8278290d65c59d98885b79c6eeddc0d78955f7eb9b9665ef66",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lingfeng-332-width14-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-lingfeng-332-width14-20261028.png",
+      "sha256": "f7fea1a07e781a8278290d65c59d98885b79c6eeddc0d78955f7eb9b9665ef66",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        4,
+        512,
+        508
+      ],
+      "dropIconScale": 0.4609375,
+      "legacyVisibleExtent": 236.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-lingfeng-332-width14-20261028.png",
+      "previousSha256": "1be5559c2def2ee241d9117ce8f1bcc1b43c9e628a3be94658fe64caac52fbfa",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "name": "斩马刀",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "sourceSha256": "efc8f4f455661874b400d15002aac7238094091f53df04cdc1d0f88a554f9a99",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "sha256": "efc8f4f455661874b400d15002aac7238094091f53df04cdc1d0f88a554f9a99",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        511,
+        512
+      ],
+      "dropIconScale": 0.47265624999999994,
+      "legacyVisibleExtent": 242.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-zhanmadao-326-width13-coaxial-v8-20261028.png",
+      "previousSha256": "4b81705ac1e4b649883cd9de57a4ac01720f4730c816ca3135cce4021847de4d",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "name": "修罗",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "sourceSha256": "7aeac15cdf67c9b0f127f3bd81ddc1c35628faba5fe65b3dea3381adfd06fe53",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "sha256": "7aeac15cdf67c9b0f127f3bd81ddc1c35628faba5fe65b3dea3381adfd06fe53",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        10,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.533203125,
+      "legacyVisibleExtent": 273.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-shura-262-width14-wide-socket-grip12-20261029.png",
+      "previousSha256": "18f11afce2a0423af7aa326ca0c08c9416de55a53b6bb679fa257f5571c06596",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-frost-sword-305-width128-20261028",
+      "name": "凝霜",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "sourceSha256": "1178d482258acf410aa08bea3855966d614c24f8f0ad5a5f5d9f33087cf9a070",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-frost-sword-305-width128-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-frost-sword-305-width128-20261028.png",
+      "sha256": "1178d482258acf410aa08bea3855966d614c24f8f0ad5a5f5d9f33087cf9a070",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        511,
+        512
+      ],
+      "dropIconScale": 0.462890625,
+      "legacyVisibleExtent": 237.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-frost-sword-305-width128-20261028.png",
+      "previousSha256": "2d17dec6d95e6678680b9c581274c81f2c8a76d7b4a8a7e3a12f059dd47689dc",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-lianyu-270-width12-shorttail-20261029",
+      "name": "炼狱",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "sourceSha256": "4efaf77c3bc4909adc6f1185fe27407e399d715c7af8c26086cccc95bdbe8635",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "sha256": "4efaf77c3bc4909adc6f1185fe27407e399d715c7af8c26086cccc95bdbe8635",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        21,
+        0,
+        491,
+        512
+      ],
+      "dropIconScale": 0.5234375,
+      "legacyVisibleExtent": 268.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-lianyu-270-width12-shorttail-20261029.png",
+      "previousSha256": "83223e446f2d13cdea90efb03d1126ddb07ebc82db67a3634f3bd7fc887cc500",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-crimson-magic-sword-405-width15-20261028",
+      "name": "赤血魔剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "sourceSha256": "83520fe7ecfc986b52ce3180e50ba1be61269cfb75d9b437c30aaf166975d500",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "sha256": "83520fe7ecfc986b52ce3180e50ba1be61269cfb75d9b437c30aaf166975d500",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        14,
+        0,
+        498,
+        512
+      ],
+      "dropIconScale": 0.47460937500000006,
+      "legacyVisibleExtent": 243.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-crimson-magic-sword-405-width15-20261028.png",
+      "previousSha256": "37d072ed284ca107ef5c7ee7570123b6d715db78a94642b8e9d96ef03aaf97eb",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-fate-blade-360-width13-revised-20261028",
+      "name": "命运之刃",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "sourceSha256": "6e1895e9a0d64156c6b5e1993fece5e22f5438104f611b0d96b592fd9d399da6",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-fate-blade-360-width13-revised-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-fate-blade-360-width13-revised-20261028.png",
+      "sha256": "6e1895e9a0d64156c6b5e1993fece5e22f5438104f611b0d96b592fd9d399da6",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        26,
+        0,
+        485,
+        512
+      ],
+      "dropIconScale": 0.4609375,
+      "legacyVisibleExtent": 236.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-fate-blade-360-width13-revised-20261028.png",
+      "previousSha256": "177b0e48faa0b7424a0f114405eaad2a51dfdacb7e79de46583c5b92af05148e",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "sourceSha256": "fa40eb1f720036de8dc546ef507517bcf4611fe79aca31edb9aebbde910445e0",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "sha256": "fa40eb1f720036de8dc546ef507517bcf4611fe79aca31edb9aebbde910445e0",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        14,
+        0,
+        500,
+        481
+      ],
+      "dropIconScale": 0.5185185185185185,
+      "legacyVisibleExtent": 252.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "previousSha256": "73b9fced92314d30f6b3597fe22bddab9ce84e90c79059547488f702ad40cfed",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-judgement-rod-192-width13-nocord-20261028",
+      "name": "裁决之杖",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "sourceSha256": "b2847031d238d2dc9f53d5226cc3745f6d202238a8e6f262289f06423829c636",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "sha256": "b2847031d238d2dc9f53d5226cc3745f6d202238a8e6f262289f06423829c636",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        11,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.5078125,
+      "legacyVisibleExtent": 260.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-judgement-rod-192-width13-nocord-20261028.png",
+      "previousSha256": "dbb0c23a77ac78e1833756621ba146c8d8a34c91b12bcc479a6c3b0d4bc8f809",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-dragon-slayer-378-width12-20261029",
+      "name": "屠龙",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "sourceSha256": "3e614f4e2cade5572fdc1bdf50ee12d95ae79f73930e6cf7b4b23fcb19ea7cf7",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-dragon-slayer-378-width12-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-dragon-slayer-378-width12-20261029.png",
+      "sha256": "3e614f4e2cade5572fdc1bdf50ee12d95ae79f73930e6cf7b4b23fcb19ea7cf7",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        19,
+        0,
+        512,
+        509
+      ],
+      "dropIconScale": 0.48330058939096265,
+      "legacyVisibleExtent": 246.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-dragon-slayer-378-width12-20261029.png",
+      "previousSha256": "103e594ba13e056bfae90eb6b2c3454ffa756f9f08008235aeb5ea868c019bbe",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-kaitian-423-width125-edge-20261029",
+      "name": "开天",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "sourceSha256": "acb9a9322af3c782469151b05325c9994b82a289f59dd4b25aaf562714df9d4f",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-kaitian-423-width125-edge-20261029.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-kaitian-423-width125-edge-20261029.png",
+      "sha256": "acb9a9322af3c782469151b05325c9994b82a289f59dd4b25aaf562714df9d4f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        8,
+        0,
+        503,
+        512
+      ],
+      "dropIconScale": 0.5,
+      "legacyVisibleExtent": 256.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-kaitian-423-width125-edge-20261029.png",
+      "previousSha256": "da688f9b680cb4e29f7f16e3356799ecc225b131e658e90fa9564877332ce877",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-king-blade-381-width12-v2-20261028",
+      "name": "王者之刃",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "sourceSha256": "514b17442bc66b6507240aaf88f9d911d1aa2daf7cd9487b34120f2e2b737ba1",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-king-blade-381-width12-v2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-king-blade-381-width12-v2-20261028.png",
+      "sha256": "514b17442bc66b6507240aaf88f9d911d1aa2daf7cd9487b34120f2e2b737ba1",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        4,
+        0,
+        507,
+        512
+      ],
+      "dropIconScale": 0.47656250000000006,
+      "legacyVisibleExtent": 244.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-king-blade-381-width12-v2-20261028.png",
+      "previousSha256": "b291855fc36e7796e4221e3e88c60955b620d5622d22610b08cbc05c4c56bb4a",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    },
+    {
+      "id": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "name": "天龙圣剑",
+      "kind": "weapon",
+      "source": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "sourceSha256": "0ade22a188dadd9ab5c06710aa9b4b760eb0765a6b9fe51cb1e78f024b023d68",
+      "master": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "output": "art-source/ui/weapon-approved-hd-20261110/final/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "sha256": "0ade22a188dadd9ab5c06710aa9b4b760eb0765a6b9fe51cb1e78f024b023d68",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        12,
+        512,
+        500
+      ],
+      "dropIconScale": 0.47265624999999994,
+      "legacyVisibleExtent": 242.0,
+      "previousRuntime": "assets/resources/art/backpack/derived-weapons/weapon-tianlong-sword-411-shortchain-r4-a2-20261028.png",
+      "previousSha256": "dd8fe5949b005ae9c8920869565ceb0c073c2664ef10c741a157c6bec383e750",
+      "normalization": "approved-hd-weapon-512-20261110",
+      "sourceMethod": "Approved existing high-resolution art and documented component assembly; no AI redraw"
+    }
+  ]
+}

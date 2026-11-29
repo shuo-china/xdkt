@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "actorRadius": 0.65,
+  "reachableCells": 6425,
+  "totalBodyPassableCells": 6425,
+  "routes": [
+    {
+      "name": "strengthen",
+      "cells": 17,
+      "ticks": 47,
+      "approach": {
+        "x": -6.75,
+        "y": -3.75
+      },
+      "approachOffset": 0.31257227220393985
+    },
+    {
+      "name": "bloodstone",
+      "cells": 27,
+      "ticks": 75,
+      "approach": {
+        "x": 3.75,
+        "y": 3.75
+      },
+      "approachOffset": 0.08475365061941209
+    },
+    {
+      "name": "membership",
+      "cells": 24,
+      "ticks": 66,
+      "approach": {
+        "x": -0.25,
+        "y": 1.25
+      },
+      "approachOffset": 0.30435688416083617
+    },
+    {
+      "name": "recycle",
+      "cells": 22,
+      "ticks": 60,
+      "approach": {
+        "x": -5.25,
+        "y": -10.75
+      },
+      "approachOffset": 0.1524632441102875
+    },
+    {
+      "name": "portal",
+      "cells": 2,
+      "ticks": 4,
+      "approach": {
+        "x": -0.25,
+        "y": -4.75
+      },
+      "approachOffset": 0.2262491578872789
+    },
+    {
+      "name": "north-grove",
+      "cells": 38,
+      "ticks": 107,
+      "approach": {
+        "x": 2.75,
+        "y": 10.25
+      },
+      "approachOffset": 0.23228232417685166
+    },
+    {
+      "name": "west-grove",
+      "cells": 44,
+      "ticks": 124,
+      "approach": {
+        "x": -20.25,
+        "y": -3.75
+      },
+      "approachOffset": 0.140625
+    },
+    {
+      "name": "south-meadow",
+      "cells": 32,
+      "ticks": 89,
+      "approach": {
+        "x": -0.25,
+        "y": -15.75
+      },
+      "approachOffset": 0.34268300311658295
+    },
+    {
+      "name": "east-bank",
+      "cells": 50,
+      "ticks": 144,
+      "approach": {
+        "x": 19.75,
+        "y": -9.75
+      },
+      "approachOffset": 0.21763106683100186
+    }
+  ],
+  "totalMovementTicks": 716,
+  "blockedGroundBases": 36,
+  "safeSimulationMs": 600000,
+  "zeroMonsters": true
+}

@@ -1,0 +1,1815 @@
+{
+  "passed": true,
+  "id": "bloodZombie",
+  "revision": "frames-batch-20261110",
+  "renderer": "whole-frame region swap; one fixed root and one fixed slot",
+  "directions": "left/right via existing runtime horizontal mirror; only one raster facing authored",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "uniqueFrameHashes": 28,
+  "nativeScale": 2.510497237569061,
+  "existingMetrics": {
+    "height": 454.4,
+    "width": 452.625,
+    "shadowX": 0,
+    "shadowWidth": 319.5,
+    "previewBounds": [
+      -514.7047691345215,
+      -116.13724842071532,
+      351.1671852111816,
+      723.1225845336913
+    ]
+  },
+  "existingMetricsFileSha256": "ced64435137d47f51ab75984f6d0969364ab912fbbc31235401500ec846409a7",
+  "firstIdleHeight": 454.4,
+  "suggestedPreviewBounds": [
+    -348.95911602209947,
+    -7.531491712707183,
+    183.26629834254143,
+    539.756906077348
+  ],
+  "referenceEvidence": {
+    "appearance": "appr-116",
+    "viewed": "original five-action contact sheet",
+    "timing": "template only, not certified official",
+    "attackContactIndex": 4,
+    "identityResolution": "appr-116 gray body and orange-red shoulder/forearm nodules matches current BloodZombie.png; appr-115 brown long-claw identity rejected"
+  },
+  "limitations": [
+    "Structural validation does not certify art quality, reference identity, action semantics, timing, or game integration.",
+    "No runtime files, catalog, metrics, character or head assets modified.",
+    "Height is preserved from monster-pixels.json; original width is recorded, not forced by stretching new art."
+  ],
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        0,
+        0,
+        229,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        109,
+        119,
+        267,
+        300
+      ],
+      "rgbaSha256": "fea1f22e63e43b47e594d4c5d1044f3bdaf8b3f76e576ce7bd75e71f85fe1801",
+      "packed": [
+        299,
+        411,
+        162,
+        185
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_00",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        107,
+        117,
+        269,
+        302
+      ]
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        229,
+        0,
+        458,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        109,
+        112,
+        269,
+        300
+      ],
+      "rgbaSha256": "d03b58a58befefb7b2156ed2ee0d57460bcaeb5a09524cebb8d1fc4e94828537",
+      "packed": [
+        0,
+        219,
+        164,
+        192
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_01",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        107,
+        110,
+        271,
+        302
+      ]
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        458,
+        0,
+        687,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        110,
+        103,
+        266,
+        300
+      ],
+      "rgbaSha256": "21aa0f1a97bf1f7adb768b792949728be06030b778df81bfc636e0f84b136aab",
+      "packed": [
+        327,
+        0,
+        160,
+        201
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_02",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        108,
+        101,
+        268,
+        302
+      ]
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        687,
+        0,
+        916,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        107,
+        119,
+        266,
+        300
+      ],
+      "rgbaSha256": "f7e1529ce139a87745115375e970d766e2487c97673b9f6dfdec4e4ff21514fa",
+      "packed": [
+        136,
+        411,
+        163,
+        185
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_03",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        105,
+        117,
+        268,
+        302
+      ]
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        0,
+        229,
+        229,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        95,
+        115,
+        277,
+        300
+      ],
+      "rgbaSha256": "ff730ec14c31eff6a6d3bb2fa6e9e8e5501e52642ac6aea8da3e31050a117651",
+      "packed": [
+        484,
+        219,
+        186,
+        189
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_00",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        93,
+        113,
+        279,
+        302
+      ]
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        229,
+        229,
+        458,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        108,
+        114,
+        266,
+        301
+      ],
+      "rgbaSha256": "2d9e7f864c5d2a358c4a7a713d87c2909c01e017fbe415039c2e685100757576",
+      "packed": [
+        164,
+        219,
+        162,
+        191
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_01",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        106,
+        112,
+        268,
+        303
+      ]
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        458,
+        229,
+        687,
+        450
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        97,
+        114,
+        264,
+        297
+      ],
+      "rgbaSha256": "8c90b3cb5e3d91dbc5359702552e07c8922dc80fc2b3075c891fac8117554113",
+      "packed": [
+        670,
+        219,
+        171,
+        187
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_02",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        95,
+        112,
+        266,
+        299
+      ]
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        687,
+        229,
+        916,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        102,
+        121,
+        263,
+        300
+      ],
+      "rgbaSha256": "831c382e9a8fccbb6be0ad00a8ab345e1276fc478919dda2e2cd55bcdb15ee5d",
+      "packed": [
+        619,
+        411,
+        165,
+        183
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_03",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        100,
+        119,
+        265,
+        302
+      ]
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        916,
+        229,
+        1145,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        120,
+        118,
+        256,
+        301
+      ],
+      "rgbaSha256": "a6d8bce90dd2ec7e820d1108cac244cbbe4a0e1f230e3e545fe53364155af0a5",
+      "packed": [
+        841,
+        219,
+        140,
+        187
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_04",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        118,
+        116,
+        258,
+        303
+      ]
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        1145,
+        229,
+        1374,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        86
+      ],
+      "alphaBounds": [
+        118,
+        118,
+        250,
+        301
+      ],
+      "rgbaSha256": "faff595bb5c6b2b807e8a502985629a723f5d7778deb6feff22774ec8c4839a9",
+      "packed": [
+        0,
+        411,
+        136,
+        187
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_05",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        116,
+        116,
+        252,
+        303
+      ]
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        0,
+        458,
+        229,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        85
+      ],
+      "alphaBounds": [
+        99,
+        132,
+        275,
+        301
+      ],
+      "rgbaSha256": "30c7e93df7cbd12b41849ca1fe5a953ffbe7b316b8968b7092c13e7e94eb754e",
+      "packed": [
+        784,
+        411,
+        180,
+        173
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_00",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        97,
+        130,
+        277,
+        303
+      ]
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        229,
+        458,
+        458,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        85
+      ],
+      "alphaBounds": [
+        103,
+        119,
+        257,
+        300
+      ],
+      "rgbaSha256": "8f0c65bd501de9feafe2cef522d5221f47a9af63e0e7dd59634387e7383b6eaa",
+      "packed": [
+        461,
+        411,
+        158,
+        185
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_01",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        101,
+        117,
+        259,
+        302
+      ]
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        458,
+        450,
+        687,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        77
+      ],
+      "alphaBounds": [
+        122,
+        85,
+        251,
+        300
+      ],
+      "rgbaSha256": "22ec26807812925ec64e7c8f0249954ee5e3af2e48045b2b9ddf95b1e43de344",
+      "packed": [
+        0,
+        0,
+        133,
+        219
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_02",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        120,
+        83,
+        253,
+        302
+      ]
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        687,
+        458,
+        916,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        85
+      ],
+      "alphaBounds": [
+        101,
+        111,
+        255,
+        298
+      ],
+      "rgbaSha256": "494f394f66cdc4a916f37047edabe5fcec25444211ae5f012f443b56371ea2ac",
+      "packed": [
+        326,
+        219,
+        158,
+        191
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_03",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        99,
+        109,
+        257,
+        300
+      ]
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        916,
+        458,
+        1145,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        85
+      ],
+      "alphaBounds": [
+        95,
+        160,
+        257,
+        298
+      ],
+      "rgbaSha256": "18e48ff0ee217b805b0bd49b57df874aa7ada5fb59100917c41e83ab6f77dfbf",
+      "packed": [
+        721,
+        598,
+        166,
+        142
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_04",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        93,
+        158,
+        259,
+        300
+      ]
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        1145,
+        458,
+        1374,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        85
+      ],
+      "alphaBounds": [
+        103,
+        135,
+        262,
+        297
+      ],
+      "rgbaSha256": "2caf0fd7a7d398cb03c38e260f595fbb9237f7709a4fb04d3cb5b3ea8fa058f3",
+      "packed": [
+        155,
+        598,
+        163,
+        166
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_05",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        101,
+        133,
+        264,
+        299
+      ]
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        916,
+        0,
+        1145,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        95,
+        109,
+        264,
+        300
+      ],
+      "rgbaSha256": "87dd604f3e3059b9aed33c237130708a84004e8901d987340d3a817e0de3d507",
+      "packed": [
+        487,
+        0,
+        173,
+        195
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_00",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        93,
+        107,
+        266,
+        302
+      ]
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        1145,
+        0,
+        1374,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        84
+      ],
+      "alphaBounds": [
+        102,
+        131,
+        253,
+        299
+      ],
+      "rgbaSha256": "c6e5410e4dc2710eef911d5d277f48b735251aad50c78b2a814695435fb8c238",
+      "packed": [
+        0,
+        598,
+        155,
+        172
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_01",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        100,
+        129,
+        255,
+        301
+      ]
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        0,
+        687,
+        229,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        95,
+        109,
+        259,
+        299
+      ],
+      "rgbaSha256": "d29b68239d9181a3488eb9690d3090e1cabe177ff1741afcb928e48a1dd51cc0",
+      "packed": [
+        660,
+        0,
+        168,
+        194
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_00",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        93,
+        107,
+        261,
+        301
+      ]
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        229,
+        687,
+        458,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        84,
+        99,
+        274,
+        299
+      ],
+      "rgbaSha256": "ed0267a54b6e2f569aa987f64f0121fdd2ce2b779645de7e07e79d5449f05456",
+      "packed": [
+        133,
+        0,
+        194,
+        204
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_01",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        82,
+        97,
+        276,
+        301
+      ]
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        458,
+        687,
+        687,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        82,
+        112,
+        269,
+        300
+      ],
+      "rgbaSha256": "a040016355b5b6727d6ebb4c9ca94bb23cfa8b67ac8661cf9ddc1bf45dfe0200",
+      "packed": [
+        828,
+        0,
+        191,
+        192
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_02",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        80,
+        110,
+        271,
+        302
+      ]
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        687,
+        687,
+        916,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        76,
+        143,
+        266,
+        300
+      ],
+      "rgbaSha256": "dba010ccfa9d1640919096b9c0c2d373d6775ea72074f10c61118de352df57d4",
+      "packed": [
+        318,
+        598,
+        194,
+        161
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_03",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        74,
+        141,
+        268,
+        302
+      ]
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        916,
+        687,
+        1145,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        73,
+        161,
+        278,
+        303
+      ],
+      "rgbaSha256": "67e6dae2c9ab72f344f5769b40633396d9a5552d07dcb288fe4e7575f3898b09",
+      "packed": [
+        512,
+        598,
+        209,
+        146
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_04",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        71,
+        159,
+        280,
+        305
+      ]
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        1145,
+        687,
+        1374,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        87
+      ],
+      "alphaBounds": [
+        71,
+        175,
+        283,
+        303
+      ],
+      "rgbaSha256": "180155d25ebe926c0072f57d108880f56010cc60a44d990851a28fd9e63adc48",
+      "packed": [
+        0,
+        770,
+        216,
+        132
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_05",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        69,
+        173,
+        285,
+        305
+      ]
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        0,
+        916,
+        229,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        88
+      ],
+      "alphaBounds": [
+        76,
+        180,
+        282,
+        300
+      ],
+      "rgbaSha256": "7fc8d02269ba558a85ffd28960c5f639b0b0f0276bca0d3a38c1ed7d0e27549a",
+      "packed": [
+        216,
+        770,
+        210,
+        124
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_06",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        74,
+        178,
+        284,
+        302
+      ]
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        229,
+        916,
+        458,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        88
+      ],
+      "alphaBounds": [
+        77,
+        192,
+        280,
+        300
+      ],
+      "rgbaSha256": "1679dfb658f45bfbf846f0a9e5bf936a72b0789c796cc4fed5d7cbc7e6b7ecb4",
+      "packed": [
+        426,
+        770,
+        207,
+        112
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_07",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        75,
+        190,
+        282,
+        302
+      ]
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        458,
+        916,
+        687,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        88
+      ],
+      "alphaBounds": [
+        75,
+        204,
+        283,
+        300
+      ],
+      "rgbaSha256": "7136251f3a8720a2e0471048f9260cefe0b33d5815a3af492424d225eb7a85f4",
+      "packed": [
+        633,
+        770,
+        212,
+        100
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_08",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        73,
+        202,
+        285,
+        302
+      ]
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\bloodZombie\\generated.png",
+      "sourceSha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+      "crop": [
+        687,
+        916,
+        916,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        65,
+        88
+      ],
+      "alphaBounds": [
+        74,
+        207,
+        281,
+        300
+      ],
+      "rgbaSha256": "b99489f3469ee78de3b2eadf041672615a78698378eb52803d9ef30381358520",
+      "packed": [
+        0,
+        902,
+        211,
+        97
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_09",
+        "x": 0,
+        "y": 225.94475138121547,
+        "width": 1054.4088397790056,
+        "height": 1054.4088397790056
+      },
+      "atlasTrimCrop": [
+        72,
+        205,
+        283,
+        302
+      ]
+    }
+  ],
+  "orientation": {
+    "authoredFacing": "left",
+    "runtimeFacing": "left",
+    "wholeCanvasMirrored": false
+  },
+  "actionAnchorCorrection": {
+    "source": "reports\\monster-frame-migration-20261110\\corrected-forest\\bloodZombie\\config.json",
+    "proof": [
+      {
+        "frame": "idle_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          109,
+          119,
+          267,
+          300
+        ],
+        "afterBounds": [
+          109,
+          119,
+          267,
+          300
+        ]
+      },
+      {
+        "frame": "idle_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          109,
+          112,
+          269,
+          300
+        ],
+        "afterBounds": [
+          109,
+          112,
+          269,
+          300
+        ]
+      },
+      {
+        "frame": "idle_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          110,
+          103,
+          266,
+          300
+        ],
+        "afterBounds": [
+          110,
+          103,
+          266,
+          300
+        ]
+      },
+      {
+        "frame": "idle_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          107,
+          119,
+          266,
+          300
+        ],
+        "afterBounds": [
+          107,
+          119,
+          266,
+          300
+        ]
+      },
+      {
+        "frame": "move_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          95,
+          115,
+          277,
+          300
+        ],
+        "afterBounds": [
+          95,
+          115,
+          277,
+          300
+        ]
+      },
+      {
+        "frame": "move_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          108,
+          114,
+          266,
+          301
+        ],
+        "afterBounds": [
+          108,
+          114,
+          266,
+          301
+        ]
+      },
+      {
+        "frame": "move_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          97,
+          114,
+          264,
+          297
+        ],
+        "afterBounds": [
+          97,
+          114,
+          264,
+          297
+        ]
+      },
+      {
+        "frame": "move_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          102,
+          121,
+          263,
+          300
+        ],
+        "afterBounds": [
+          102,
+          121,
+          263,
+          300
+        ]
+      },
+      {
+        "frame": "move_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          120,
+          118,
+          256,
+          301
+        ],
+        "afterBounds": [
+          120,
+          118,
+          256,
+          301
+        ]
+      },
+      {
+        "frame": "move_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          118,
+          118,
+          250,
+          301
+        ],
+        "afterBounds": [
+          118,
+          118,
+          250,
+          301
+        ]
+      },
+      {
+        "frame": "attack_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          99,
+          132,
+          275,
+          301
+        ],
+        "afterBounds": [
+          99,
+          132,
+          275,
+          301
+        ]
+      },
+      {
+        "frame": "attack_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          103,
+          119,
+          257,
+          300
+        ],
+        "afterBounds": [
+          103,
+          119,
+          257,
+          300
+        ]
+      },
+      {
+        "frame": "attack_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          122,
+          85,
+          251,
+          300
+        ],
+        "afterBounds": [
+          122,
+          85,
+          251,
+          300
+        ]
+      },
+      {
+        "frame": "attack_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          101,
+          111,
+          255,
+          298
+        ],
+        "afterBounds": [
+          101,
+          111,
+          255,
+          298
+        ]
+      },
+      {
+        "frame": "attack_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          95,
+          160,
+          257,
+          298
+        ],
+        "afterBounds": [
+          95,
+          160,
+          257,
+          298
+        ]
+      },
+      {
+        "frame": "attack_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          103,
+          135,
+          262,
+          297
+        ],
+        "afterBounds": [
+          103,
+          135,
+          262,
+          297
+        ]
+      },
+      {
+        "frame": "hurt_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          95,
+          109,
+          264,
+          300
+        ],
+        "afterBounds": [
+          95,
+          109,
+          264,
+          300
+        ]
+      },
+      {
+        "frame": "hurt_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          102,
+          131,
+          253,
+          299
+        ],
+        "afterBounds": [
+          102,
+          131,
+          253,
+          299
+        ]
+      },
+      {
+        "frame": "die_00",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          95,
+          109,
+          259,
+          299
+        ],
+        "afterBounds": [
+          95,
+          109,
+          259,
+          299
+        ]
+      },
+      {
+        "frame": "die_01",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          84,
+          99,
+          274,
+          299
+        ],
+        "afterBounds": [
+          84,
+          99,
+          274,
+          299
+        ]
+      },
+      {
+        "frame": "die_02",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          82,
+          112,
+          269,
+          300
+        ],
+        "afterBounds": [
+          82,
+          112,
+          269,
+          300
+        ]
+      },
+      {
+        "frame": "die_03",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          76,
+          143,
+          266,
+          300
+        ],
+        "afterBounds": [
+          76,
+          143,
+          266,
+          300
+        ]
+      },
+      {
+        "frame": "die_04",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          73,
+          161,
+          278,
+          303
+        ],
+        "afterBounds": [
+          73,
+          161,
+          278,
+          303
+        ]
+      },
+      {
+        "frame": "die_05",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          71,
+          175,
+          283,
+          303
+        ],
+        "afterBounds": [
+          71,
+          175,
+          283,
+          303
+        ]
+      },
+      {
+        "frame": "die_06",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          76,
+          180,
+          282,
+          300
+        ],
+        "afterBounds": [
+          76,
+          180,
+          282,
+          300
+        ]
+      },
+      {
+        "frame": "die_07",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          77,
+          192,
+          280,
+          300
+        ],
+        "afterBounds": [
+          77,
+          192,
+          280,
+          300
+        ]
+      },
+      {
+        "frame": "die_08",
+        "deltaY": 0,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          75,
+          204,
+          283,
+          300
+        ],
+        "afterBounds": [
+          75,
+          204,
+          283,
+          300
+        ]
+      },
+      {
+        "frame": "die_09",
+        "deltaY": 1,
+        "trimmedRgbaUnchanged": true,
+        "beforeBounds": [
+          74,
+          206,
+          281,
+          299
+        ],
+        "afterBounds": [
+          74,
+          207,
+          281,
+          300
+        ]
+      }
+    ],
+    "method": "Reviewed action/landed-pose translation only; exact trimmed pixels preserved; no scale/timing/facing change"
+  },
+  "atlasOptimization": {
+    "id": "bloodZombie",
+    "oldAtlasSize": [
+      3360,
+      1680
+    ],
+    "newAtlasSize": [
+      1024,
+      1024
+    ],
+    "oldRgbaMiB": 21.533203125,
+    "newRgbaMiB": 4.0,
+    "exactFullFrameRgbaRoundtrips": 28,
+    "maximumPixelWorldCoordinateError": 5.684341886080802e-14,
+    "padding": 2,
+    "method": "Atlas-only transparent crop; region size and center compensation; no resampling or source frame edits",
+    "applied": true
+  }
+}

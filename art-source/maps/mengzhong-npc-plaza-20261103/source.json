@@ -1,0 +1,22 @@
+{
+  "revision": "mengzhong-npc-plaza-20261103",
+  "status": "concept-only",
+  "mode": "built-in image_gen",
+  "successfulPrompt": "修改图1土城：房屋减少到6至8栋，集中在后方和左右边缘，中央留出宽阔NPC服务广场和约10个宽松站位，仅放少量小桌和摊位提示。保留一个地面传送阵，城门到传送阵的路畅通，全部平地无台阶。图2是Top Heroes原版建筑，仅参考它的手绘明暗与阴影：建筑暗面简洁，底部阴影短而柔和，地面明亮，不画长黑投影。保留沙岩城墙和橙红屋顶，无文字无UI。",
+  "failedInitialPrompt": "修改这张土城图，参考Top Heroes功能建筑分散布置的主城布局。房屋大幅减少，全城只保留6到8栋主要建筑，分别沿后方和左右外缘摆放，不要成片民居。中央扩大为开阔NPC服务广场，传送阵周围及广场两侧留约10处宽松的NPC站位空地，用少量小桌、空摊位作提示，不画一圈房子。城门通往传送阵的主路宽阔畅通。保留唯一蓝色地面传送阵。全部平地，无台阶、高台和外围独立庭院。保持沙漠土城、沙岩城墙、橙红屋顶、Top Heroes圆润卡通手绘质感。不加文字或UI。",
+  "productionCalls": 2,
+  "successfulCalls": 1,
+  "output": "concept.png",
+  "reference": "../mengzhong-flat-town-20261103/concept.png",
+  "artReference": "references/original-lumbermill.png",
+  "screenReference": "https://tsukitama-blog.com/2399/top-heroes-pk-2/",
+  "observations": {
+    "buildingCount": 7,
+    "reservedNpcCircles": 10,
+    "portalCount": 1,
+    "stairs": false,
+    "shadowEvidence": "Original famuchang_big SpriteRenderer has m_CastShadows=0 and m_ReceiveShadows=0; the source PNG includes directional shading and local ground darkening. This example alone does not establish all town render paths.",
+    "genericShadowEvidence": "SpineAvater.SetShadow finds a Shadow child SpriteRenderer and loads Material/Shadow; this is generic avatar code, not proof of all building shadows."
+  },
+  "runtimeIntegrated": false
+}

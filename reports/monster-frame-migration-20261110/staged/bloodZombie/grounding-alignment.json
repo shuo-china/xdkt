@@ -1,0 +1,47 @@
+{
+  "id": "bloodZombie",
+  "oldGroundY": 300,
+  "newGroundY": 300,
+  "uniformNativeYOffset": 0.0,
+  "method": "One constant attachment Y offset for all whole-image frames; idle alpha bottom is floor; no per-frame realignment",
+  "actionBottomOffsets": {
+    "idle": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "move": [
+      0.0,
+      -2.510497,
+      7.531492,
+      0.0,
+      -2.510497,
+      -2.510497
+    ],
+    "attack": [
+      -2.510497,
+      0.0,
+      0.0,
+      5.020994,
+      5.020994,
+      7.531492
+    ],
+    "hurt": [
+      0.0,
+      2.510497
+    ],
+    "die": [
+      2.510497,
+      2.510497,
+      0.0,
+      0.0,
+      -7.531492,
+      -7.531492,
+      0.0,
+      0.0,
+      0.0,
+      2.510497
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "file": "E:\\game\\Project\\art-source\\ui\\equipment-recycle-panel-20261105\\generated\\controls.png",
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "rects": {
+    "off": [
+      0,
+      33,
+      627,
+      594
+    ],
+    "on": [
+      628,
+      9,
+      610,
+      618
+    ],
+    "partial": [
+      0,
+      628,
+      627,
+      626
+    ],
+    "empty": [
+      627,
+      627,
+      591,
+      627
+    ]
+  },
+  "calls": 1,
+  "original": "D:\\Codex\\Home\\generated_images\\01a1a77b-b4b4-7462-aa75-b5caad3d6f0c\\exec-eded8619-2062-4c58-b0d5-5919ac7d5d91.png",
+  "visibleAlphaBoundsThreshold": 2,
+  "visibleRects": {
+    "off": [
+      94,
+      96,
+      439,
+      451
+    ],
+    "on": [
+      721,
+      96,
+      439,
+      450
+    ],
+    "partial": [
+      94,
+      723,
+      439,
+      451
+    ]
+  },
+  "suggestedUniformRects": {
+    "off": [
+      92,
+      94,
+      443,
+      455
+    ],
+    "on": [
+      719,
+      94,
+      443,
+      455
+    ],
+    "partial": [
+      92,
+      721,
+      443,
+      455
+    ]
+  },
+  "notes": [
+    "Built-in returned 1254x1254 rather than requested 512x512; original RGBA was retained without resizing or editing.",
+    "A few alpha=1 pixels exist outside main shapes; all pixels in the unused lower-right quadrant have alpha <=1. Runtime suggested rects avoid unrelated noise and retain glyph and bevel edges."
+  ]
+}

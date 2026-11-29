@@ -1,0 +1,8 @@
+世界地图未选中与底部云层 world-map-cloud-idle-20261113
+
+每次打开不自动选中地区，不显示底部详情/传送面板。点地区名称或地标才显示；点地图空白或底部空白云层取消选择，再次打开也清空。传送继续未开放。
+底部云层使用内置 image_gen 一次生成的原 RGBA PNG，无备用 API/CLI，无代码绘画像素。整幅云冠等比显示，底部取同图浓云区域等比铺满后裁切；地区名称在云上，原地图 PNG 字节不变。
+仅 MengzhongWorldMap.ts 和世界地图 JSON 两既有运行文件改，新增云 PNG 与两个 meta，共 3 文件；本任务运行无删除。既有八名、六区顺序、原地标与点击多边形、所有地图玩法/传送规则/城镇/经济保持。并发地图与装备/人物改动单列保留，不由本轮认证。
+五尺寸 390x844、320x568、320x844、1280x900、543x595 浏览器通过；40 名称/40 地标点击、每尺寸双入口、点击空白收起、重新打开/重载无选中、拖动取消/缩放/变窗/Escape/返回/暂停与全部存储保持，console error/warn 0。仅独立 Chrome 上下文，未操作正式浏览器/真实存档或实体手机/原生触摸。
+Typecheck、完整 npm、Creator+finish、当前完整 TS/JSON/6 PNG 冻结与主构建及 9579/9400 HTTP 身份通过。前两次共享主构建在复制后被并发重建，保留失败核对记录；最终 build-accepted 按复制前全文件 SHA 冻结通过。云层拉伸初稿及测试坐标/滚轮修整均留历史。
+源 art-source/ui/world-map-cloud-idle-20261113；报告 reports 同名；交付 E:/game/outputs 同名。工具 tools/world-map-cloud-idle.py verify/compiled/compiled primary/http_verify；旧 ordered/portrait verify 转当前，旧安装拒覆盖。before 与旧素材不覆盖。

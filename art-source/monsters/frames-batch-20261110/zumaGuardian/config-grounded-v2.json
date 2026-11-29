@@ -1,0 +1,464 @@
+{
+  "id": "zumaGuardian",
+  "name": "ZumaGuardianFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 256,
+  "groundY": 199,
+  "columns": 8,
+  "alphaFloor": 8,
+  "contactFrameIndex": 3,
+  "referenceEvidence": {
+    "appearance": "appr-62",
+    "visualVerified": "GIF reviewed; horned goat guardian, two-handed hammer overhead slam then forward collapse",
+    "timing": "Reference template only"
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            77,
+            89
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            71,
+            87
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            62,
+            87
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            57,
+            87
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            76,
+            89
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            72,
+            88
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            63,
+            89
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            62,
+            88
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            57,
+            89
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            53,
+            89
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            75,
+            98
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            66,
+            89
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            76,
+            64
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            42,
+            98
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            41,
+            104
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            49,
+            88
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            67,
+            83
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            52,
+            84
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            57,
+            91
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            41,
+            99
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            36,
+            114
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            29,
+            123
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            63,
+            115
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            55,
+            126
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            48,
+            137
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            40,
+            139
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            33,
+            144
+          ]
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-zuma\\latest-stage-backup\\20261110-132449\\zumaGuardian\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "trim": true,
+          "position": [
+            33,
+            143
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "left",
+  "groundingCorrection": {
+    "method": "Manually reviewed fixed action/source-row translations; no frame scaling or pose redraw; support feet/body excludes weapon tips",
+    "offsets": {
+      "idle": 0,
+      "move": 9,
+      "attack": 20,
+      "hurt": 32,
+      "die": [
+        32,
+        32,
+        32,
+        32,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53
+      ]
+    },
+    "sourceFacing": "Preserves latest installed stage facing, including prior mirror",
+    "timing": "Preserves current staged timing, not rederived from original GIF"
+  }
+}

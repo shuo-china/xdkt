@@ -1,0 +1,17 @@
+Project 魔龙与瘟疫怪物分布调整（2026-11-05）
+
+本次请求：魔龙教主放在魔龙地图；Demo 的祖玛和祖玛雕像放到瘟疫之地。
+完成：魔龙教主从火龙峡谷迁至魔龙荒原 (-76.75,-49.25)，原魔龙刀兵 (-86.75,-52.25) 保留。瘟疫之地新增祖玛卫士 (-62.25,2.75)、祖玛雕像 (-13.25,37.25)，各一只，复用原 Demo 瘟疫地图已验证出生点。
+魔龙教主 B5 的 currentDeployedMapId 随迁移更新；奖励数值、90分钟重生、每日限额规则保持。祖玛卫士原500ms、雕像400ms命中；沿当前地图经济15秒重生及奖励，不新配数值。
+
+原始接入：Demo 卫士 mesh-outline-fit-v3-20261029、雕像 broad-swing-v4-20261030 的 Pixels.skel/atlas/PNG，六资源原字节，共14运行新增；两TS与七JSON共9运行修改。无新生图、付费AI API、Demo修改或删除。三地图地表/摆件/PNG/碰撞/英雄出生保持。
+后续同期开工：祖玛雕像已被用户在其他聊天确认的 forward-stride-v3 新版替换（zuma-statue-forward-plague-20261105），原Demo资源留档。随后 fire-dragon-god-installed-20261105 与 nine-monster-map-rosters-20261105 增加了其他怪物，本次全部保留；不要据此文档清空火龙峡谷或删除其他阵容。三个本次刷新点均未被后续变更改动。
+
+验证：本次类型检查、完整npm、Creator36/finish-build、资源及完整TS源码映射通过。魔龙荒原109999与瘟疫25532身体可达格；实际输入走至刀兵/教主/卫士/雕像共1045 tick。当前祖玛动作与双向镜像、500/400ms攻击、真实经济击杀/掉落/冷却存储及重生通过。
+Chrome/Edge × 桌面1280、390、320六组通过，error/warn=0；包含实际地图加载、原生键盘和地图菜单、全部已注册动作与镜像、受击恢复/闪色、两次真实死亡及重生、死亡淡出和刷新保留冷却。测试使用独立浏览器存储及固定构建，未动用户正式存档和装备；未测实体手机或原生触摸。QA固定构建含新版雕像，早于后续火龙神/九怪阵容。主9400另烟测三张当前地图、三个目标怪物及魔龙B5配置，通过error0，已观察同期新增怪物保留；不称其动作与完整经济工作均在本次回归范围内。
+历史测试问题已留档：路径测试最初撞到站立怪物，改为仅隔离怪物测真实地图碰撞；动画队列改逐帧推进；两种怪物先后加速时钟后，首只冷却可能已结束，按真实存储到期校验；共享重建404改固定构建，Python HTTP/1.0大量短连接造成端口耗尽后改Node持久连接并续跑，最终六组通过。
+
+权威本次记录：art-source/monsters/dragon-plague-rosters-20261105/registration.json。
+后续外观与阵容以相应active的最新指针为准。当前本次检查工具 tools/dragon-plague-final.py verify/compiled/scope，compiled仍对完整当前源码严格核对。原tools/dragon-plague-rosters.py保留初次装配与后续保护，禁止重跑旧install覆盖当前内容。
+报告：reports/dragon-plague-rosters-20261105；browser-validation.json、main-smoke-validation.json、logic-validation.json、final-import-validation.json、compiled-validation.json、scope-validation.json。validated-build与validated-build-source冻结浏览器测试版本，晚期差异见late-concurrent.json。
+入口：http://127.0.0.1:9400/?map=demonDragonWasteland 和 http://127.0.0.1:9400/?map=plagueLand。

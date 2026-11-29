@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "id": "blackJawSpider",
+  "artSource": "built-in image_gen death; MiniMax H3 Lite video idle/move/attack",
+  "frameCounts": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "bodyHeightLegend": 31,
+  "bodyHeightTexture": 62,
+  "noHurt": true,
+  "defaultRosterChanged": false,
+  "build": true,
+  "typecheck": true,
+  "npmTest": true,
+  "frameGuard": true,
+  "runtimeQA": true,
+  "gameplayDeathRespawnQA": true,
+  "controlMouse": false
+}

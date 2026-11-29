@@ -1,0 +1,15 @@
+--- before/PickupFeed.ts
++++ after/PickupFeed.ts
+@@ -6,9 +6,9 @@
+ type Row={root:Node;icon:Sprite;label:Label;opacity:UIOpacity;serial:number};
+ export const PICKUP_ART={experience:'art/pickup-feed-transparent/experience/spriteFrame',
+     gold:'art/pickup-feed-transparent/gold/spriteFrame',yuanbao:'art/pickup-feed-transparent/yuanbao/spriteFrame'} as const;
+-// Top Heroes ItemIconTemplate is 50 high on its 750-wide UI. Match that screen
+-// proportion on our 720-wide UI after the newest feed row's .9 scale.
+-const RESOURCE_ICON_HEIGHT=50*720/750/PICKUP_FEED.scales[0];
++// Let's Go Legends uses a 61-high pickup icon on its 1080-wide UI. Both feeds
++// apply the same .9 newest-row scale, so only convert our 720-wide UI units.
++const RESOURCE_ICON_HEIGHT=61*720/1080;
+ // Exact non-transparent bounds in the original PNGs; discard padding without repainting the art.
+ const RESOURCE_ICON_RECTS={experience:[1,3,1032,442],gold:[5,2,109,104],yuanbao:[7,6,143,94]} as const;
+ const RESOURCE_ICON_LEFT=10;

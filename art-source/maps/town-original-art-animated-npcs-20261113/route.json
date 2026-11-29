@@ -1,0 +1,9 @@
+{
+  "art_source": "host_image",
+  "route": "builtin-imagegen",
+  "nativeVideoTool": false,
+  "userConstraint": "Only built-in imagegen; no external API/CLI",
+  "animationMethod": "Individually generated transparent pose PNGs, not character sprite-sheet generation; existing accepted five masters retained",
+  "scope": "Current town scene and its NPC entry artwork; existing player and unrelated game pages unchanged",
+  "wallDirection": "Great Wall-inspired grey brick crenellations and flat square beacon towers; wall line/corners/collision fixed"
+}

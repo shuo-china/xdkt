@@ -1,0 +1,16 @@
+{
+  "revision": "membership-redesign-20261115",
+  "previousSource": {
+    "revision": "membership-upgrade-panel-20261105",
+    "source": "art-source/ui/membership-upgrade-panel-20261105/source.json"
+  },
+  "runtime": {
+    "assets/scripts/MembershipUpgradePanel.ts": "f3395a928260cc7b3ab3c3855d7e3d91e0d887e3cda4d010399fa6153bd47863",
+    "assets/scripts/PopupManager.ts": "1cca962a88eec0780df11ca954d4cf60db46008f22d89af356c1b1aeaf181387",
+    "assets/scripts/PopupSkin.ts": "12087919419769dec8deb9495e0887cf361315dcbf8a9f9cdd59c6c877d5584d"
+  },
+  "generationCalls": 0,
+  "newImages": 0,
+  "resourceStyle": "ResourceSummary.resourceHeading/resourceAmount, same purple frame and currency sprites as WorldMapTravelModal",
+  "scope": "Membership presentation only: tier card, comparison table, shared cost summary, blue action. Existing EconomyStore transactions, configuration and save keys retained."
+}

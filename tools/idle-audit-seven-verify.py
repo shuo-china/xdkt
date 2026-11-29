@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,hashlib
+P=Path(r'E:\game\Project');Q=P/'reports/idle-audit-20261113';read=lambda p:json.loads(p.read_text('utf-8-sig'));rs=read(Q/'receipt-qa.json');out=[]
+for r in rs:
+ rel=r['runtime'];f=P/rel;b=P/'art-source/monsters'/('idle-audit-three-20261113' if r['id'] in ['womaGuard','huangquanLeader','womaWarlord'] else 'idle-audit-extra-four-20261113')/'before';old=read(b/rel);new=read(f);assert old['animations']==new['animations'];oa=old['skins'][0]['attachments']['frame'];na=new['skins'][0]['attachments']['frame'];assert all(oa[k]==na[k] for k in oa if not k.startswith('idle_'));assert all({k:v for k,v in oa[n].items() if k not in ['x','y']}=={k:v for k,v in na[n].items() if k not in ['x','y']} for n in oa);a=read(b/'art-source/monsters/frame-animation-active.json')['monsters'][r['id']]['files'];assert all(hashlib.sha256((P/k).read_bytes()).hexdigest()==h for k,h in a.items() if k!=rel);out.append({'id':r['id'],'nonIdleAndTimelinesPreserved':True,'onlyXYChanged':True,'imageAtlasMetaBytesPreserved':True})
+(Q/'source-validation.json').write_text(json.dumps({'passed':True,'results':out},indent=2),'utf-8');print('PASS 7 source audits; nonidle, timing, pixels, atlas, meta all unchanged')

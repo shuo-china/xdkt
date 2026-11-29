@@ -1,0 +1,18 @@
+祖玛教主外观修订：zuma-leader-topheroes-20261105
+
+用户要求：Project 祖玛教主过于 Q，和其他怪物不一致；用户进一步否定偏写实候选，明确参考 Top Heroes 美术风格。
+最终采用：直接以原版 Top Heroes Troll / Ogre 的完整渲染图为画风参考，以传奇图鉴 appr-63 为身份参考的新完整原画。干净色块、简洁阴影、柔和轮廓；缩小头部占比，明确胸腰和腿部。保留双角、肩刺、腕刺、围布、爪手与爪足。
+
+接入：原始 1254×1254 RGBA PNG 原字节使用，alpha 主体框 (173,103)-(1058,1136)。主体自然等比映射高度 500、宽约 428.36；保持人物与怪物的公共显示密度。一个连续加权网格、13 骨、4087 顶点、3658 三角形。实测新原画关节后绑定，不是 Top Heroes 原生骨骼，也不是旧 44 张动作帧逐帧保留。动作按当前行为契约重新适配：idle .8 / walk .6 / attack .8 / hurt .22，发力 .4 秒与原 400ms 命中对齐；死亡仍保持受击姿态并由既有运行时淡出，没有新增倒地死亡素材。
+
+范围：仅 3 个祖玛 Spine 美术资源与 monster-pixels 中祖玛宽度/预览范围，共 4 运行文件修改，0 运行新增删除。全部运行 TS、地图、怪物阵容、其他怪物素材和显示数据、经济配置及 Demo 保持。瘟疫之地 (47.25,-24.25) 与 B3 的 45 分钟重生、60000 金币、180–220 元宝等原规则保持。
+
+验证：typecheck、完整 npm test、4368 资源检查、Creator36 和 finish-build 成功；4 编译资源和 Battle/DemoGame/MonsterConfig 全文映射一致。Spine 3.8 WASM 对 JS 预览，516 双向姿态 / 2108892 顶点，最大误差 0.0001220703125 像素。Chrome1280、Edge390、Chrome320 三组实际 Cocos 加载、五动作双向、受击恢复、两次真实奖励/冷却重生、死亡淡出、刷新持久冷却与菜单回安全城通过，error/warn 0。未测实体手机或原生触摸；未操作用户 IAB 或正式角色存档。
+
+来源：outputs/zuma-leader-topheroes-20261105/master.png、prompt-master.txt、general-rules.txt、rig-registration.json、index.html、comparison.png。
+本次内置 image_gen 总 4 次：前三次偏写实完整图和两次不合格拆件保存在 zuma-leader-proportions-20261105，用户否定、未安装；第四次 Top Heroes 风格完整图为最终版。0 单独计费 AI API。原画未通过代码调色、描边、重绘或拉伸。
+
+权威：art-source/monsters/zuma-leader-active.json，保留 placementRevision/placementSource 最新指针。
+复验：python -X utf8 tools/zuma-topheroes.py verify / compiled；node tools/zuma-topheroes-native.cjs；node tools/zuma-topheroes-browser-test.cjs。
+预览：http://127.0.0.1:9400/zuma-leader-preview.html
+游戏：http://127.0.0.1:9400/?map=plagueLand&rev=zuma-leader-topheroes-20261105

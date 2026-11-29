@@ -1,0 +1,124 @@
+{
+  "idle": {
+    "indices": [
+      9,
+      13,
+      17,
+      22,
+      26,
+      30,
+      34,
+      39,
+      43,
+      47,
+      52,
+      56
+    ],
+    "times": [
+      0.0,
+      0.177083,
+      0.354167,
+      0.53125,
+      0.708333,
+      0.885417,
+      1.0625,
+      1.239583,
+      1.416667,
+      1.59375,
+      1.770833,
+      1.947917
+    ],
+    "duration": 2.125,
+    "scale": 0.19262295081967212,
+    "fixedSourceAnchor": [
+      727.0,
+      660
+    ],
+    "count": 12
+  },
+  "move": {
+    "indices": [
+      75,
+      77,
+      79,
+      81,
+      83,
+      85,
+      87,
+      89,
+      91,
+      93,
+      95,
+      97
+    ],
+    "times": [
+      0.0,
+      0.083333,
+      0.166667,
+      0.25,
+      0.333333,
+      0.416667,
+      0.5,
+      0.583333,
+      0.666667,
+      0.75,
+      0.833333,
+      0.916667
+    ],
+    "duration": 1.0,
+    "scale": 0.18951612903225806,
+    "fixedSourceAnchor": [
+      727.0,
+      662
+    ],
+    "count": 12
+  },
+  "attack": {
+    "indices": [
+      38,
+      41,
+      44,
+      47,
+      59,
+      62,
+      65,
+      68,
+      81,
+      84,
+      87,
+      90
+    ],
+    "times": [
+      0,
+      0.08,
+      0.16,
+      0.24,
+      0.32,
+      0.36,
+      0.4,
+      0.46,
+      0.54,
+      0.62,
+      0.7,
+      0.78
+    ],
+    "duration": 0.8,
+    "scale": 0.1910569105691057,
+    "fixedSourceAnchor": [
+      728.0,
+      662
+    ],
+    "count": 12
+  },
+  "deathPreserved": true,
+  "noHurt": true,
+  "pixelToWorld": 2,
+  "referenceHeight": 47,
+  "textureStandingHeight": 94,
+  "worldStandingHeight": 188,
+  "sourceHashes": {
+    "SheepFrames.png": "2f6d8138b7cdb15a73aa3150c9cf91c5d0d08763fd0027282b123148f2ace5d8",
+    "SheepFramesPixels.atlas": "73382f45f0c8a64e880d9da7a04f01064d1b5740a320f7f7e30152071a3335d7",
+    "SheepFramesPixels.json": "c4875deeccca270a9ed07586708182185cace99501bcee13dc630f19a84963b2"
+  }
+}

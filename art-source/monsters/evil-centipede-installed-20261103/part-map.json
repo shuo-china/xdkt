@@ -1,0 +1,338 @@
+[
+  {
+    "id": "fang-L",
+    "file": "parts/fang-L.png",
+    "crop": [
+      133,
+      216,
+      317,
+      481
+    ],
+    "size": [
+      184,
+      265
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "x": -109.88,
+      "y": 412.8,
+      "scale": 0.44,
+      "pivot": [
+        152,
+        55
+      ]
+    },
+    "parent": "thorax",
+    "depth": 9
+  },
+  {
+    "id": "abdomen",
+    "file": "parts/abdomen.png",
+    "crop": [
+      529,
+      13,
+      787,
+      526
+    ],
+    "size": [
+      258,
+      513
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "x": -121.25999999999999,
+      "y": 0,
+      "scale": 0.94,
+      "pivot": [
+        129.0,
+        359.09999999999997
+      ]
+    },
+    "parent": "root",
+    "depth": 8
+  },
+  {
+    "id": "fang-R",
+    "file": "parts/fang-R.png",
+    "crop": [
+      994,
+      216,
+      1178,
+      481
+    ],
+    "size": [
+      184,
+      265
+    ],
+    "source": "parts-generated.png",
+    "placement": {
+      "x": 27.6,
+      "y": 412.8,
+      "scale": 0.44,
+      "pivot": [
+        35,
+        55
+      ]
+    },
+    "parent": "thorax",
+    "depth": 10
+  },
+  {
+    "id": "leg-L0",
+    "file": "parts/leg-L0.png",
+    "crop": [
+      86,
+      533,
+      388,
+      825
+    ],
+    "size": [
+      302,
+      292
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      283,
+      135
+    ],
+    "knee": [
+      172,
+      45
+    ],
+    "toe": [
+      6,
+      284
+    ],
+    "anchor": [
+      -58,
+      297
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 0.0,
+    "parent": "thorax",
+    "depth": 0,
+    "displaySize": [
+      196.3,
+      189.8
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-left",
+    "order": "rear-to-front index 0..2"
+  },
+  {
+    "id": "leg-L1",
+    "file": "parts/leg-L1.png",
+    "crop": [
+      509,
+      591,
+      821,
+      829
+    ],
+    "size": [
+      312,
+      238
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      290,
+      91
+    ],
+    "knee": [
+      157,
+      39
+    ],
+    "toe": [
+      6,
+      231
+    ],
+    "anchor": [
+      -65,
+      367
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 0.5,
+    "parent": "thorax",
+    "depth": 1,
+    "displaySize": [
+      202.8,
+      154.7
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-left",
+    "order": "rear-to-front index 0..2"
+  },
+  {
+    "id": "leg-L2",
+    "file": "parts/leg-L2.png",
+    "crop": [
+      931,
+      624,
+      1228,
+      829
+    ],
+    "size": [
+      297,
+      205
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      275,
+      48
+    ],
+    "knee": [
+      152,
+      41
+    ],
+    "toe": [
+      5,
+      195
+    ],
+    "anchor": [
+      -63,
+      430
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 0.0,
+    "parent": "thorax",
+    "depth": 2,
+    "displaySize": [
+      193.05,
+      133.25
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-left",
+    "order": "rear-to-front index 0..2"
+  },
+  {
+    "id": "leg-R0",
+    "file": "parts/leg-R0.png",
+    "crop": [
+      78,
+      865,
+      387,
+      1151
+    ],
+    "size": [
+      309,
+      286
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      22,
+      129
+    ],
+    "knee": [
+      130,
+      47
+    ],
+    "toe": [
+      307,
+      280
+    ],
+    "anchor": [
+      58,
+      297
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 0.5,
+    "parent": "thorax",
+    "depth": 3,
+    "displaySize": [
+      200.85,
+      185.9
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-right",
+    "order": "rear-to-front index 0..2"
+  },
+  {
+    "id": "leg-R1",
+    "file": "parts/leg-R1.png",
+    "crop": [
+      501,
+      921,
+      808,
+      1153
+    ],
+    "size": [
+      307,
+      232
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      23,
+      95
+    ],
+    "knee": [
+      140,
+      40
+    ],
+    "toe": [
+      303,
+      225
+    ],
+    "anchor": [
+      65,
+      367
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 1.0,
+    "parent": "thorax",
+    "depth": 4,
+    "displaySize": [
+      199.55,
+      150.8
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-right",
+    "order": "rear-to-front index 0..2"
+  },
+  {
+    "id": "leg-R2",
+    "file": "parts/leg-R2.png",
+    "crop": [
+      949,
+      957,
+      1245,
+      1154
+    ],
+    "size": [
+      296,
+      197
+    ],
+    "source": "parts-generated.png",
+    "root": [
+      26,
+      49
+    ],
+    "knee": [
+      157,
+      45
+    ],
+    "toe": [
+      294,
+      190
+    ],
+    "anchor": [
+      63,
+      430
+    ],
+    "scale": 0.65,
+    "rotation": 0,
+    "phase": 0.5,
+    "parent": "thorax",
+    "depth": 5,
+    "displaySize": [
+      192.4,
+      128.05
+    ],
+    "jointSource": "manually inspected actual generated part, continuous two-bone skinning",
+    "side": "image-right",
+    "order": "rear-to-front index 0..2"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "redSnake",
+  "generator": "built-in image_gen",
+  "authoredFacing": "left",
+  "originalReference": "appr-36",
+  "originalActionInspection": "All five GIFs rendered as ordered contact rows and viewed; indexed timings are reference templates, not verified official timings.",
+  "sourceContactSheet": "reports/monster-frame-migration-20261110/redSnake-appr-36-reference.jpg",
+  "style": "Chunky painted Top Heroes interpretation; accepted orc style input used directly for chicken, textual style thereafter.",
+  "directImageInputs": "original five-action contact",
+  "notUsed": "No old Project skeletal motion captures, no deer frame reuse, no code-painted anatomy.",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "attackContactIndex": 4,
+  "attackSecondsPerFrame": 0.1,
+  "limitations": "Generated raster interpretation, not literal original frame repaint. Small silhouette/placement drift possible. Runtime mirrored-facing and native playback QA belongs to integrator.",
+  "technicalProcessing": "AlphaFloor8, source cell cropping with reviewed custom boundaries, constant source scale, per-row baseline offsets. No per-frame resizing or deformation.",
+  "sha256": "3f1aa3789e00a6e396d68e8f6fdbd17f5144bca7ea07f454c3821928ab83dd19",
+  "staged": "reports/monster-frame-migration-20261110/staged/redSnake"
+}

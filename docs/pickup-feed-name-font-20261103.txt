@@ -1,0 +1,6 @@
+Project 左侧装备名称字号微调
+按用户“字再小一点，其他保持不变”：仅PickupFeed.ts绑定条目时增加一行字号选择，装备名称29→25（约-13.79%），经验/金币/元宝仍29；复用行时明确恢复资源字号。
+行位置、字号以外字体样式、品级文字和底纹颜色、底纹尺寸、图标、1.25秒动画、2.2秒掉落、地面名称隐藏、战斗和存档保持。没有本任务Demo写入。
+Creator构建及finish-build通过，最终typecheck通过；Chrome1280×900、390×844、320×568三组全部63装备共189名称、资源字号复位、地面名称隐藏与页面零错误检查通过，截图chrome-390.png。本次未重跑完整npm/Edge/物理手机。
+scope.json精确核验本任务只有一行PickupFeed改动；同期怪物目录、DemoGame与赤练蛇新增资源单列保留，不恢复快照。首次typecheck遇同期DemoGame羊类型判断错误，同期代码更新后最终typecheck通过。
+源art-source/ui/pickup-feed-name-font-20261103/source.json；pickup-feed-active指向本版，ground-nameplate-active继续沿用上一版隐藏状态。报告reports/pickup-feed-name-font-20261103。

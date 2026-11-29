@@ -1,0 +1,55 @@
+{
+  "revision": "demon-dragon-bladesman-installed-20261105",
+  "approvedSource": "E:\\game\\outputs\\demon-dragon-bladesman-srbb-20261105",
+  "sourceRevision": "body-fit-v3",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesman.png",
+      "master": "art-source/monsters/demon-dragon-bladesman-installed-20261105/approved-source/DemonDragonBladesman.png",
+      "sha256": "5df6c79cc18fe419d0bf5319c566474260fd84338785b4bdc8b945390da4043c"
+    },
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.atlas",
+      "master": "art-source/monsters/demon-dragon-bladesman-installed-20261105/approved-source/DemonDragonBladesman.atlas",
+      "sha256": "0bfa8e8d5fec0b4932477c02ad7d17c1bc7ed5104f9390df0ee44358dff46a36"
+    },
+    {
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "master": "art-source/monsters/demon-dragon-bladesman-installed-20261105/approved-source/DemonDragonBladesman.json",
+      "sha256": "4f871ac82bb6dd7bb1092323f9c5b3f915a8bf76fb5e168356f145d3bdba27cb"
+    }
+  ],
+  "body": [
+    475,
+    437
+  ],
+  "trainerBase": 320,
+  "jointNodes": 32,
+  "slots": 15,
+  "legIK": 2,
+  "transformConstraints": 2,
+  "rgbaParts": 9,
+  "conversion": "None: JSON/atlas/PNG copied byte-for-byte; filenames only adapted to Project Pixels loader.",
+  "map": "demonDragonWasteland",
+  "spawns": [
+    {
+      "x": -86.75,
+      "y": -52.25
+    }
+  ],
+  "unitId": 610213,
+  "combat": {
+    "hp": 150,
+    "attack": 8,
+    "speed": 1.55,
+    "hitDelayMs": 400,
+    "respawnMs": 5000,
+    "attackTimeScale": 1,
+    "move": "walk",
+    "hurt": "Existing flash only; stun is dizziness, not hurt.",
+    "special": "skill0/stun/run retained without new skill rules.",
+    "death": "Native alpha completes at 1.833333s; root/shadow fade from1.8333334 to2.5333334s."
+  },
+  "newImageGenerationCalls": 0,
+  "separatelyBilledApiCalls": 0
+}

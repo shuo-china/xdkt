@@ -1,0 +1,1199 @@
+{
+  "revision": "zuma-leader-unified-actions-20261105",
+  "previousRevision": "zuma-leader-actions-20261105",
+  "rejectedReason": "User observed detached shoulders, sideways crab walk, assembled limbs and unnatural fall. Replaced all assembled deformation with complete drawn body poses.",
+  "appearanceReference": "zuma-leader-topheroes-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "master": "art-source/monsters/zuma-leader-unified-actions-20261105/masters/ZumaLeader.png",
+      "sha256": "5a3c60a650b5ef5dd65d06f7f0dfcbc9c2da2650675ea3f2e43c64b0a220f3a4"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+      "master": "art-source/monsters/zuma-leader-unified-actions-20261105/masters/ZumaLeaderPixels.atlas",
+      "sha256": "c6b18fd34831b4340b1f83f3bbc4c0eeeed750cf86f0ef9a8ec2d88f00623f0d"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "master": "art-source/monsters/zuma-leader-unified-actions-20261105/masters/ZumaLeaderPixels.json",
+      "sha256": "7b46a80c409e9879671202d0efff8ae3893aa30fb041122f0510ce37656f2796"
+    }
+  ],
+  "animation": {
+    "revision": "zuma-leader-unified-actions-20261105",
+    "frames": {
+      "walk_00": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          0,
+          0,
+          362,
+          362
+        ],
+        "visibleBox": [
+          90,
+          17,
+          307,
+          341
+        ],
+        "anchor": [
+          196.0,
+          341
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          2713,
+          908,
+          362,
+          362
+        ]
+      },
+      "walk_01": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          362,
+          0,
+          724,
+          362
+        ],
+        "visibleBox": [
+          88,
+          18,
+          313,
+          338
+        ],
+        "anchor": [
+          190.0,
+          338
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          3083,
+          908,
+          362,
+          362
+        ]
+      },
+      "walk_02": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          724,
+          0,
+          1086,
+          362
+        ],
+        "visibleBox": [
+          80,
+          18,
+          330,
+          341
+        ],
+        "anchor": [
+          188.5,
+          341
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          3453,
+          908,
+          362,
+          362
+        ]
+      },
+      "walk_03": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          1086,
+          0,
+          1448,
+          362
+        ],
+        "visibleBox": [
+          79,
+          19,
+          331,
+          339
+        ],
+        "anchor": [
+          191.5,
+          339
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          4,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_04": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          0,
+          362,
+          362,
+          724
+        ],
+        "visibleBox": [
+          72,
+          19,
+          333,
+          336
+        ],
+        "anchor": [
+          192.5,
+          336
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          374,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_05": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          362,
+          362,
+          724,
+          724
+        ],
+        "visibleBox": [
+          78,
+          20,
+          339,
+          328
+        ],
+        "anchor": [
+          191.5,
+          328
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          744,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_06": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          724,
+          362,
+          1086,
+          724
+        ],
+        "visibleBox": [
+          86,
+          20,
+          337,
+          337
+        ],
+        "anchor": [
+          193.0,
+          337
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          1114,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_07": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          1086,
+          362,
+          1448,
+          724
+        ],
+        "visibleBox": [
+          85,
+          19,
+          338,
+          338
+        ],
+        "anchor": [
+          198.0,
+          338
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          1484,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_08": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          0,
+          724,
+          362,
+          1086
+        ],
+        "visibleBox": [
+          89,
+          20,
+          332,
+          341
+        ],
+        "anchor": [
+          198.5,
+          341
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          1854,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_09": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          362,
+          724,
+          724,
+          1086
+        ],
+        "visibleBox": [
+          95,
+          20,
+          328,
+          339
+        ],
+        "anchor": [
+          196.0,
+          339
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          2224,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_10": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          724,
+          724,
+          1086,
+          1086
+        ],
+        "visibleBox": [
+          100,
+          21,
+          313,
+          338
+        ],
+        "anchor": [
+          199.5,
+          338
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          2594,
+          1359,
+          362,
+          362
+        ]
+      },
+      "walk_11": {
+        "source": "generated/walk.png",
+        "sourceSha256": "1a5445293c9083a1f1558144f26f6d593735898bb81ed3d422c145639434333f",
+        "cell": [
+          1086,
+          724,
+          1448,
+          1086
+        ],
+        "visibleBox": [
+          101,
+          21,
+          297,
+          338
+        ],
+        "anchor": [
+          193.0,
+          338
+        ],
+        "scale": 1.5432098765432098,
+        "atlas": [
+          2964,
+          1359,
+          362,
+          362
+        ]
+      },
+      "attack_00": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "visibleBox": [
+          128,
+          96,
+          323,
+          368
+        ],
+        "anchor": [
+          222.5,
+          368
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          1359,
+          456,
+          443,
+          443
+        ]
+      },
+      "attack_01": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          443,
+          0,
+          887,
+          443
+        ],
+        "visibleBox": [
+          107,
+          111,
+          325,
+          368
+        ],
+        "anchor": [
+          212.0,
+          368
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          1810,
+          456,
+          444,
+          443
+        ]
+      },
+      "attack_02": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          887,
+          0,
+          1330,
+          443
+        ],
+        "visibleBox": [
+          98,
+          102,
+          344,
+          368
+        ],
+        "anchor": [
+          204.0,
+          368
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          2262,
+          456,
+          443,
+          443
+        ]
+      },
+      "attack_03": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          1330,
+          0,
+          1774,
+          443
+        ],
+        "visibleBox": [
+          73,
+          102,
+          368,
+          368
+        ],
+        "anchor": [
+          203.5,
+          368
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          2713,
+          456,
+          444,
+          443
+        ]
+      },
+      "attack_04": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          0,
+          443,
+          443,
+          887
+        ],
+        "visibleBox": [
+          78,
+          103,
+          393,
+          369
+        ],
+        "anchor": [
+          203.5,
+          369
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          4,
+          4,
+          443,
+          444
+        ]
+      },
+      "attack_05": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          443,
+          443,
+          887,
+          887
+        ],
+        "visibleBox": [
+          97,
+          107,
+          402,
+          369
+        ],
+        "anchor": [
+          202.5,
+          369
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          455,
+          4,
+          444,
+          444
+        ]
+      },
+      "attack_06": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          887,
+          443,
+          1330,
+          887
+        ],
+        "visibleBox": [
+          103,
+          99,
+          357,
+          369
+        ],
+        "anchor": [
+          212.0,
+          369
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          907,
+          4,
+          443,
+          444
+        ]
+      },
+      "attack_07": {
+        "source": "generated/attack.png",
+        "sourceSha256": "9dcc795c07234a888be96fbc6ed6c5ec06ef96919418c926890576a9bfc25b50",
+        "cell": [
+          1330,
+          443,
+          1774,
+          887
+        ],
+        "visibleBox": [
+          129,
+          96,
+          324,
+          369
+        ],
+        "anchor": [
+          223.5,
+          369
+        ],
+        "scale": 1.838235294117647,
+        "atlas": [
+          1358,
+          4,
+          444,
+          444
+        ]
+      },
+      "hurt_00": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "visibleBox": [
+          96,
+          29,
+          374,
+          417
+        ],
+        "anchor": [
+          233.5,
+          417
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          3165,
+          456,
+          443,
+          443
+        ]
+      },
+      "hurt_01": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          443,
+          0,
+          887,
+          443
+        ],
+        "visibleBox": [
+          82,
+          41,
+          391,
+          417
+        ],
+        "anchor": [
+          231.5,
+          417
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          3616,
+          456,
+          444,
+          443
+        ]
+      },
+      "hurt_02": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          887,
+          0,
+          1330,
+          443
+        ],
+        "visibleBox": [
+          61,
+          33,
+          397,
+          417
+        ],
+        "anchor": [
+          222.5,
+          417
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          4,
+          908,
+          443,
+          443
+        ]
+      },
+      "hurt_03": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          1330,
+          0,
+          1774,
+          443
+        ],
+        "visibleBox": [
+          28,
+          28,
+          363,
+          415
+        ],
+        "anchor": [
+          208.0,
+          415
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          455,
+          908,
+          444,
+          443
+        ]
+      },
+      "hurt_04": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          0,
+          443,
+          443,
+          887
+        ],
+        "visibleBox": [
+          75,
+          26,
+          413,
+          415
+        ],
+        "anchor": [
+          248.0,
+          415
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          1810,
+          4,
+          443,
+          444
+        ]
+      },
+      "hurt_05": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          443,
+          443,
+          887,
+          887
+        ],
+        "visibleBox": [
+          62,
+          32,
+          412,
+          416
+        ],
+        "anchor": [
+          225.5,
+          416
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          2261,
+          4,
+          444,
+          444
+        ]
+      },
+      "hurt_06": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          887,
+          443,
+          1330,
+          887
+        ],
+        "visibleBox": [
+          66,
+          32,
+          394,
+          416
+        ],
+        "anchor": [
+          216.5,
+          416
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          2713,
+          4,
+          443,
+          444
+        ]
+      },
+      "hurt_07": {
+        "source": "generated/hurt.png",
+        "sourceSha256": "dc55f44273dbe51c6a4cd14acb7fcc9e07914c503e0833d79a33fb94fe3915ba",
+        "cell": [
+          1330,
+          443,
+          1774,
+          887
+        ],
+        "visibleBox": [
+          74,
+          30,
+          360,
+          416
+        ],
+        "anchor": [
+          217.0,
+          416
+        ],
+        "scale": 1.288659793814433,
+        "atlas": [
+          3164,
+          4,
+          444,
+          444
+        ]
+      },
+      "die_00": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "visibleBox": [
+          97,
+          29,
+          371,
+          419
+        ],
+        "anchor": [
+          230.36,
+          419
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          907,
+          908,
+          443,
+          443
+        ]
+      },
+      "die_01": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          443,
+          0,
+          887,
+          443
+        ],
+        "visibleBox": [
+          70,
+          44,
+          382,
+          420
+        ],
+        "anchor": [
+          230.88,
+          419
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          1358,
+          908,
+          444,
+          443
+        ]
+      },
+      "die_02": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          887,
+          0,
+          1330,
+          443
+        ],
+        "visibleBox": [
+          81,
+          96,
+          392,
+          422
+        ],
+        "anchor": [
+          230.36,
+          419
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          1810,
+          908,
+          443,
+          443
+        ]
+      },
+      "die_03": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          1330,
+          0,
+          1774,
+          443
+        ],
+        "visibleBox": [
+          74,
+          149,
+          397,
+          429
+        ],
+        "anchor": [
+          230.88,
+          419
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          2261,
+          908,
+          444,
+          443
+        ]
+      },
+      "die_04": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          0,
+          443,
+          443,
+          887
+        ],
+        "visibleBox": [
+          45,
+          171,
+          424,
+          404
+        ],
+        "anchor": [
+          230.36,
+          408
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          3616,
+          4,
+          443,
+          444
+        ]
+      },
+      "die_05": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          443,
+          443,
+          887,
+          887
+        ],
+        "visibleBox": [
+          28,
+          211,
+          420,
+          409
+        ],
+        "anchor": [
+          230.88,
+          408
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          4,
+          456,
+          444,
+          444
+        ]
+      },
+      "die_06": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          887,
+          443,
+          1330,
+          887
+        ],
+        "visibleBox": [
+          31,
+          234,
+          416,
+          408
+        ],
+        "anchor": [
+          230.36,
+          408
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          456,
+          456,
+          443,
+          444
+        ]
+      },
+      "die_07": {
+        "source": "generated/die.png",
+        "sourceSha256": "7fa19a8d46f095b2be912f4ce15ab1b0fc8845bc4cde96ccb19e98839d33ad0d",
+        "cell": [
+          1330,
+          443,
+          1774,
+          887
+        ],
+        "visibleBox": [
+          32,
+          234,
+          415,
+          408
+        ],
+        "anchor": [
+          230.88,
+          408
+        ],
+        "scale": 1.2820512820512822,
+        "atlas": [
+          907,
+          456,
+          444,
+          444
+        ]
+      }
+    },
+    "sequences": {
+      "idle": [
+        [
+          0,
+          "attack_00"
+        ],
+        [
+          1.2,
+          "attack_00"
+        ]
+      ],
+      "walk": [
+        [
+          0.0,
+          "walk_00"
+        ],
+        [
+          0.06666666666666667,
+          "walk_01"
+        ],
+        [
+          0.13333333333333333,
+          "walk_02"
+        ],
+        [
+          0.20000000000000004,
+          "walk_03"
+        ],
+        [
+          0.26666666666666666,
+          "walk_04"
+        ],
+        [
+          0.3333333333333333,
+          "walk_05"
+        ],
+        [
+          0.4000000000000001,
+          "walk_06"
+        ],
+        [
+          0.46666666666666673,
+          "walk_07"
+        ],
+        [
+          0.5333333333333333,
+          "walk_08"
+        ],
+        [
+          0.6,
+          "walk_09"
+        ],
+        [
+          0.6666666666666666,
+          "walk_10"
+        ],
+        [
+          0.7333333333333334,
+          "walk_11"
+        ],
+        [
+          0.8,
+          "walk_00"
+        ]
+      ],
+      "attack": [
+        [
+          0,
+          "attack_00"
+        ],
+        [
+          0.06,
+          "attack_01"
+        ],
+        [
+          0.14,
+          "attack_02"
+        ],
+        [
+          0.25,
+          "attack_03"
+        ],
+        [
+          0.4,
+          "attack_04"
+        ],
+        [
+          0.48,
+          "attack_05"
+        ],
+        [
+          0.62,
+          "attack_06"
+        ],
+        [
+          0.76,
+          "attack_00"
+        ],
+        [
+          0.8,
+          "attack_00"
+        ]
+      ],
+      "hurt": [
+        [
+          0,
+          "attack_00"
+        ],
+        [
+          0.0333333,
+          "hurt_01"
+        ],
+        [
+          0.0666667,
+          "hurt_02"
+        ],
+        [
+          0.1,
+          "hurt_03"
+        ],
+        [
+          0.14,
+          "hurt_04"
+        ],
+        [
+          0.2,
+          "hurt_05"
+        ],
+        [
+          0.28,
+          "hurt_06"
+        ],
+        [
+          0.36,
+          "attack_00"
+        ],
+        [
+          0.4,
+          "attack_00"
+        ]
+      ],
+      "die": [
+        [
+          0,
+          "attack_00"
+        ],
+        [
+          0.12,
+          "die_01"
+        ],
+        [
+          0.28,
+          "die_02"
+        ],
+        [
+          0.46,
+          "die_03"
+        ],
+        [
+          0.67,
+          "die_04"
+        ],
+        [
+          0.9,
+          "die_05"
+        ],
+        [
+          1.12,
+          "die_06"
+        ],
+        [
+          1.35,
+          "die_07"
+        ],
+        [
+          1.5,
+          "die_07"
+        ]
+      ]
+    },
+    "durations": {
+      "idle": 1.2,
+      "walk": 0.8,
+      "attack": 0.8,
+      "hurt": 0.4,
+      "die": 1.5
+    },
+    "atlasSize": [
+      4096,
+      2048
+    ],
+    "bodyHeight": 500,
+    "bodyWidth": 358.45588235294116,
+    "frameCount": 36,
+    "imageGenerationCalls": 7,
+    "paidApiCalls": 0,
+    "method": "Whole drawn poses in a single attachment slot; no skeletal limb assembly; raw cropped source RGBA unmodified"
+  },
+  "death": "complete drawn recoil/buckle/support/side fall; final 1.5s; hold to 1.8s and fade to 2.5s",
+  "gameplay": "unchanged 400ms hit, B3 rewards/45min respawn, map placement"
+}

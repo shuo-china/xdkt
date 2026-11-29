@@ -1,0 +1,21 @@
+{
+  "revision": "claw-feet-shoulders-v4",
+  "target": "祖玛教主",
+  "builtinImagegenCalls": 3,
+  "separatelyBilledApiCalls": 0,
+  "baseTextures": 4,
+  "attackCorrectiveTextures": 8,
+  "frames": 44,
+  "runtimeProjectDemoWrites": 0,
+  "prompts": [
+    "prompt-shoulders.txt",
+    "prompt-feet.txt",
+    "prompt-attack-corrections.txt"
+  ],
+  "originals": [
+    "shoulders-generated.png",
+    "feet-generated.png",
+    "attack-corrections-generated.png"
+  ],
+  "attackPlayback": "8 painted poses, 100ms each; reconstructed joint alignment"
+}

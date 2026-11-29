@@ -1,0 +1,9 @@
+Project 左侧装备名称提示试用版
+
+按本聊天用户要求：地面装备名称牌隐藏；正式拾取完成后，左侧原+1改为装备名称。文字和透明底纹共用品级颜色，使用EquipmentPresentation现有色板，未标品级沿用普通色，不猜品质。
+装备图标、左侧五条/旧条缩小上移/1.25秒淡入淡出、暂停、弹窗隐藏、去重和输入穿透保持。文字保持原29设计字号，长名扩展底纹及文字区域并限制在HUD宽度内、单行显示。经验/金币/元宝数量和原颜色恢复逻辑保持。
+装备仍在原2.2秒吸收完成时通知，不新增库存或奖励结算。掉落PNG、几何、特效、战斗、存档保持。原版拾取对照预览保持。旧下方名称牌代码和素材保留供试用回退，目前全部隐藏。
+本次仅PickupFeed.ts、EquipmentDropEffects.ts两个既有运行文件修改，913基线911保持，无新增删除运行资产。本任务未写Demo；3410既有Demo资产哈希全保持，单列保留同期新增resources/maps/forest-approved-v4.meta，不恢复快照。
+Creator构建/finish-build/typecheck/完整npm/840资源核验通过；Chrome、Edge各1280×900、390×844、320×568六组，共378装备图标/名称/品级色/地面隐藏及拾取生命周期通过；12次真实同ID击杀/重生、去重上限、暂停弹窗、预览隔离、资源样式复位、实际鼠标/CDP模拟触屏穿透通过，页面错误0。固定完整编译快照隔离同期构建。主9400另通过63件隐藏与左侧名称校验及实际截图，无错误。未测物理手机。
+权威art-source/ui/pickup-feed-active.json与ground-nameplate-active.json均指向本版source.json。源/当前之前两TS和测试存档：art-source/ui/pickup-feed-equipment-names-20261103。报告reports/pickup-feed-equipment-names-20261103/{summary,scope,validation,main-9400}.json和final-390.png。
+测试npm run test:pickup-feed；旧ground-nameplate-browser-test转发当前。入口9400/?rev=pickup-feed-equipment-names-20261103；调试→拾取提示预览可选装备查看。

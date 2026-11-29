@@ -1,0 +1,48 @@
+{
+  "revision": "zuma-native-tile-scale-20261114",
+  "request": "Rebuild the approved map one native-size tile at a time; fix oversized rocks/trees and proportions relative to the unchanged hero. Generate only missing art.",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sceneSourcePixelsPerWorld": 64,
+  "sceneSourceSize": [
+    16384,
+    16384
+  ],
+  "actorAndCamera": "unchanged",
+  "nativeReferenceMaps": [
+    "squareForest",
+    "lostDesert"
+  ],
+  "nativeTreeReferenceWorld": {
+    "width": [
+      2.625,
+      2.765625
+    ],
+    "height": 3.96875
+  },
+  "nativeRockReferenceWorld": {
+    "smallWidth": [
+      1,
+      1.453125
+    ],
+    "boundaryWidth": 2,
+    "boundaryHeight": 2.84375
+  },
+  "policy": "Native-size placements and tile repetition define coverage; concept image coordinates define region centres only, never object sizes.",
+  "floor": "512px native material tiles cover 8x8 world units, shared and edge-composited in data. No 4096 painting enlarged over 256 world.",
+  "landmarks": "individually calibrated existing generated assets, with a compact realistically spaced northeast precinct; main deity remains on earth without stairs",
+  "kept": [
+    "map identity and total extent",
+    "three lakes",
+    "two cleared passages",
+    "no stairs beneath deity",
+    "rear marked pillar",
+    "altar/guardian breathing room",
+    "all original spawns and economy keys",
+    "all other maps and saves"
+  ],
+  "baselineAssets": 7762,
+  "beforeImmutable": true
+}

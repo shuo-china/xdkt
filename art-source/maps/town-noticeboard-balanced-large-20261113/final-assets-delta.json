@@ -1,0 +1,37 @@
+{
+  "ownChanged": {
+    "assets/resources/data/maps/mengzhong.json": {
+      "before": "554ded22ddaaec64bc6bb9f33ed02412be07cbbc340d5c30e5f30641a1a7d02f",
+      "after": "03bf4f647ff4e317816b8d7942feabaa1018252c16bf94254eefd0b222f3fba8"
+    },
+    "assets/resources/maps/town-ranking-board-20261113/noticeboard.png": {
+      "before": "ed750082a2e8252eea9a0d5031ca169288802b07ae0a404d03a68aae8dc1652d",
+      "after": "ecaf2d9ad9e31667e1311b30c4af07435fea298b857e72e239af7965a73c07e2"
+    }
+  },
+  "foreignChanged": {
+    "assets/resources/data/equipment-detail-faithful.json": {
+      "before": "eadc6b5737bd3838c01ff0ba2151bd1dd45270a77d9763615c11fc349dabf7be",
+      "after": "5a509a11e325803a5fdf528fc1b9a115c826f379d580e6c0dcc18504e874dc60"
+    },
+    "assets/scripts/EquipmentDetailFaithful.ts": {
+      "before": "d96620251ca9f1c15624db8f34f82e1db1811dc4bea6dbe2b8daf86d0623c8c1",
+      "after": "1fdb4a9f8b6b7b4e10e57c628dee9dfc64f579db3e6fe666edad3ba1b8fabe79"
+    },
+    "assets/scripts/EquipmentDetailModel.ts": {
+      "before": "5764ab91ac91bbc7e73830efc053ddf7bf1e9ce638d8335717af46d30b307e23",
+      "after": "072453d6cc46a5b9fa3b6d13c3bbb3df4602018474ad1db730231ba8af9d1764"
+    },
+    "assets/scripts/PopupManager.ts": {
+      "before": "2aaa9ebf6383634fea24bd6ce505071347a162e915113c5a8ef7367eb7b2e22d",
+      "after": "5c82d26f4685aababb528c44281b8944363e8ef122fe2e5bb0b1da065bc510ba"
+    }
+  },
+  "foreignAdded": [
+    "assets/resources/art/equipment-detail-third-installed-20261113.meta",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png.meta"
+  ],
+  "foreignRemoved": [],
+  "unchangedExistingAssets": 5718
+}

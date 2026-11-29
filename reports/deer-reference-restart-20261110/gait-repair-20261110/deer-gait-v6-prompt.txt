@@ -1,0 +1,7 @@
+Edit this ONE deer walking frame. Preserve the exact character, head, antlers, body, spots, tail, and orange FRONT leg bent under shoulder. Preserve the 512x512 framing and proportions.
+Adjust three legs to their next walking phases:
+- Dark far FRONT leg currently stretches forward-left. It should be straight under the shoulder, hoof planted near x205 y375, about 45 pixels RIGHT of current hoof. It bears weight, no knee raised.
+- Orange near HIND leg currently nearly vertical under rump. Its planted bright cream sock hoof should be slightly BACK toward RIGHT at x345 y380, about 25 pixels right of current hoof, leaving the leg slanting back just a little.
+- Dark far HIND leg currently stretches backward-right behind the orange hind leg. It must FOLD and swing FORWARD to LEFT, with its lifted dark hoof approximately x345 y340, above the planted orange hind hoof. Its dark bent hock should be seen behind the belly, not trail far to the right. Keep dark leg behind orange near hind leg.
+These are two planted feet (far front and near hind), two lifted feet (near front and far hind). Exactly four legs, no duplicates. Orange visible/front leg identity never switches with dark far leg.
+Keep transparent alpha, remove background glow completely but preserve dark outline. Do not move/crop/recenter or rescale the whole deer. Output transparent RGBA with same full-canvas registration.

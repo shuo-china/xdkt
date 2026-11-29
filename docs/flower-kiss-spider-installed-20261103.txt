@@ -1,0 +1,31 @@
+花吻蜘蛛接入 Project，2026-11-03
+
+入口：http://127.0.0.1:9400/?monster=flowerKissSpider&spawn=all
+全部动作：http://127.0.0.1:9400/monster-actions-preview.html#flowerKissSpider
+也可从调试面板“怪物阵容”选择花吻蜘蛛；使用当前营地总数量与出生位置。默认混合阵容保持。
+
+沿用已生成的12个RGBA部件和五个已展示动作，本轮0生图。
+图鉴appr-117，练功师原主体高71，按320基准目标550×451；正式Spine原生GPU主体543×454。
+12网格、25个关节标记骨骼；将现有连续网格按30fps转换为Spine 3.8 deform时间轴。
+M为Lets-Go-Legends 1014逐帧蜘蛛，无可提取的原生骨骼；关节依据新部件像素重建，死亡为补制倒伏。
+待机1.6s、移动0.8s、攻击0.8s、受击0.55s、死亡1.4s，出生直接待机。
+复用Project公共人物像素密度768/3250，不增逐怪物运行倍率。原图与部件姿态保持。
+
+独立unit/skill 610117、bullet 61011701；沿用既有怪物战斗基线HP150、攻击8、速度1.55、碰撞.52、受击.56，不声称原版图鉴战斗数值。
+咬击命中400ms；受击完整播放后回位，死亡共用当前掉落与5秒重生。
+伤害文字245、命中特效110局部单位乘原公共特效密度，使位置对应花吻蜘蛛主体。
+当前掉落0.5/1.2/0.5秒、原光柱/名称牌/拾取提示、全部装备大小位置和既有怪物图集保持。
+
+权威：art-source/monsters/flower-kiss-spider-active.json；source指向同名版本registration.json。
+完整Prompt、原RGBA、部件、参考M、关节、采样网格、原生母版与验证记录在同名art-source目录。
+独立预览和制作脚本：../outputs/flower-kiss-spider-20261102/。
+验证：python tools/flower-kiss-spider-verify.py；node tools/flower-kiss-spider-combat-test.cjs；node tools/flower-kiss-spider-browser-test.cjs；node tools/flower-kiss-spider-preview-test.cjs。
+
+已通过Creator构建(exit36)+finish-build、typecheck、完整npm test、678资源核验。
+Spine WASM 160姿态对原连续网格顶点最大误差0.000061像素，3个编译资产与母版一致。
+Chrome/Edge各1280×900、390×844：真实调试选择、五动作、受击恢复、击杀/掉落、同ID300ms死亡/5300ms重生/5600ms再次死亡、刷新保持，页面错误0。
+独立战斗检查：新怪物向英雄造成正伤害，命中相对攻击开始400ms，阵容转换不修改原地图。
+动作展示Chrome/Edge各210姿态（5动作×21时点×2朝向），逐帧/放大/翻转/速度/重播检查通过。
+手机尺寸为浏览器模拟，未测物理手机。
+742个原运行文件中737保持、5变（Battle/DemoGame/MonsterConfig和两目录JSON），新增7个花吻蜘蛛资源，无删除。钢牙蜘蛛、邪恶钳虫等原PNG/骨骼保持，Demo无本任务写入。
+报告：reports/flower-kiss-spider-installed-20261103/。

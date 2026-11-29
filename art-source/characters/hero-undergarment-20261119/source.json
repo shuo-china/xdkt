@@ -1,0 +1,76 @@
+{
+  "revision": "hero-undergarment-20261119",
+  "art_source": "host_image",
+  "generation": "built-in image_gen",
+  "model": "host-managed",
+  "output": "generated.png",
+  "originalSha256": "0382dd8d9eebcbfdf78b07d6149788175560633b9b9f4039cc0855ea12c1ed57",
+  "generationSize": [
+    1536,
+    1024
+  ],
+  "prompt": "prompt.txt",
+  "fit": "fit.json",
+  "estimateUsd": 0,
+  "backAccessory": null,
+  "references": [
+    {
+      "path": "Demo/art-source/outfits/cloth-male-r2-20261028/parts-light.png",
+      "sha256": "80358e59ada4cbc0a63c7d60bede9186c6bdac987eb247670222d4683998ffba"
+    },
+    {
+      "path": "Demo/art-source/outfits/cloth-male-r2-20261028/feet-collar-v2-20261028/hero-preview.png",
+      "sha256": "4ea2b18fa6b23d9ad1fa0ae7975d6a32dac94520460d1c5311aa0baa26a70c1c"
+    },
+    {
+      "path": "Project/assets/resources/spine/outfits/cloth-male-r2-20261028/human.png",
+      "sha256": "aab005f51140169bfc5cc06ddc397a487a4ae58d812c9f52f2ed08bdf128b936"
+    },
+    {
+      "path": "prompts/references/original-outfit-parts.png",
+      "sha256": "9b0261d75719046e5ee643719daaaf3dba1533c6e11f5da5e1612a9a103a6f68"
+    },
+    {
+      "path": "Demo/art-source/outfits/cloth-male-r2-20261028/references/original-wearing-reference.png",
+      "sha256": "1f543bb1d537b7e4ab4fd3387bee10d5cfc39870beb675abff9504f34dfac513"
+    }
+  ],
+  "topHeroesComparison": {
+    "human.png": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\textures\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human_9211415510496717697.png",
+      "sha256": "d6016a3f7beb1958b721ac0411f24244b46b09e2a6d32492342fc4d150720440"
+    },
+    "human.atlas": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\texts\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human.atlas_-1725596183534990932.txt",
+      "sha256": "46259f832340a7b98c591baa85815981cb830dd2dd260f4b6536b46df099c8e5"
+    },
+    "human.skel": {
+      "source": "E:\\game\\Top-Heroes-Original\\resources\\texts\\DragonTrainPreHeat.prefab(40d80bbe5b0bc41df7f172d9c03d43aa)@_bbfab40afdf2\\human.skel_-6575153463135691628.bytes",
+      "sha256": "7499bc9d81498e1022c718e97a5aeba8fb122076707c478ef37b3f53d46068b7"
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/outfits/hero-undergarment-20261119/human.png",
+      "master": "art-source/characters/hero-undergarment-20261119/packed/human.png",
+      "sha256": "ceae1c477b95de07aec55045f2f90225daf91f55e992f7c67769eae4fe6ab35b"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-undergarment-20261119/human.atlas",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.atlas",
+      "sha256": "d5ee190533bd16f06c0535c25c65e84e20403c6f253e5a615401a85495eb7b74"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-undergarment-20261119/human.skel",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/human.skel",
+      "sha256": "2daf5874c872b68715bcd225357f51724bd8ffdfdf940f94295dbb99e58206ba"
+    },
+    {
+      "runtime": "assets/resources/spine/outfits/hero-undergarment-20261119/weapon.png",
+      "master": "assets/resources/spine/outfits/cloth-male-r2-20261028/weapon.png",
+      "sha256": "aec1e225387a114f12a481c7f1f689dd5c2556cdbe8cd3f09ee7d5d9f9dea657"
+    }
+  ],
+  "supersededBy": "art-source/characters/hero-basic-wear-20261119/source.json",
+  "archive": "art-source/characters/hero-undergarment-20261119/superseded-runtime"
+}

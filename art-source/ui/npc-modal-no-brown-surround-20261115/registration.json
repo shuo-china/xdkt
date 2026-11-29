@@ -1,0 +1,41 @@
+{
+  "revision": "npc-modal-no-brown-surround-20261115",
+  "request": "标出的棕色区域不需要，而且很突兀。",
+  "reference": "user-marked-brown-area.png",
+  "inherits": "art-source/ui/npc-modal-reference-20261114/registration.json",
+  "supersedes": "art-source/ui/npc-modal-card-margin-20261115/registration.json",
+  "implementation": "Removed the brown surround and extended the existing #efe3d5 paper to the original frame interior. Kept the inset fine contour and white space inside the card. Header, gold outer frame, detached close, content geometry and source PNG bytes unchanged.",
+  "paper": [
+    239,
+    227,
+    213
+  ],
+  "geometryAt928Width": {
+    "paperLeftRight": 12,
+    "paperBelowHeader": 0,
+    "paperBottom": 17,
+    "contourLeftRight": 51,
+    "contourBottom": 59
+  },
+  "ownChanged": {
+    "assets/scripts/ModalTemplate.ts": "a11b537667b59efb98ee7722602751b3084a99fd0f3392392b4cac94d249e19a"
+  },
+  "ownAdded": [],
+  "ownDeleted": [],
+  "pngChanges": [],
+  "generationCalls": 0,
+  "concurrentChangesPreserved": {
+    "assets/scripts/EquipmentRecyclePanel.ts": "1b99a5adf42164f332008b3a9f79b5f257f5d607c11a4ccf271a767e520ba870",
+    "assets/scripts/SkillListPanel.ts": "726579794c8f45de8851cb4ef3df611ae3720c13303f063355c58090c44d3752"
+  },
+  "concurrentScopeNotCertified": true,
+  "validation": {
+    "typecheck": "pass",
+    "npmTest": "pass",
+    "creator": "36 + finish-build; pass",
+    "compiledHttp": "reports/npc-modal-no-brown-surround-20261115/compiled-http.json",
+    "browser": "reports/npc-modal-no-brown-surround-20261115/browser-final.json",
+    "formerBrownArea": "112 pixel samples across 28 NPC popups; exact #efe3d5"
+  },
+  "limitations": "Isolated installed Chrome; no physical phone/native touch test; no user browser or real save access."
+}

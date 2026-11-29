@@ -1,0 +1,24 @@
+{
+  "id": "chicken",
+  "generator": "built-in image_gen",
+  "authoredFacing": "left",
+  "originalReference": "appr-160",
+  "originalActionInspection": "All five GIFs rendered as ordered contact rows and viewed; indexed timings are reference templates, not verified official timings.",
+  "sourceContactSheet": "reports/monster-frame-migration-20261110/chicken-appr-160-reference.jpg",
+  "style": "Chunky painted Top Heroes interpretation; accepted orc style input used directly for chicken, textual style thereafter.",
+  "directImageInputs": "original five-action contact + accepted orc style",
+  "notUsed": "No old Project skeletal motion captures, no deer frame reuse, no code-painted anatomy.",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "attackContactIndex": 4,
+  "attackSecondsPerFrame": 0.1,
+  "limitations": "Generated raster interpretation, not literal original frame repaint. Small silhouette/placement drift possible. Runtime mirrored-facing and native playback QA belongs to integrator.",
+  "technicalProcessing": "AlphaFloor8, source cell cropping with reviewed custom boundaries, constant source scale, per-row baseline offsets. No per-frame resizing or deformation.",
+  "sha256": "5d2e5bb1a6b4e43467c16fd27bd5b38f572b07b971c9ab5e279cfeab0b16e8c1",
+  "staged": "reports/monster-frame-migration-20261110/staged/chicken"
+}

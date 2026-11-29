@@ -1,0 +1,75 @@
+{
+  "revision": "bloodstone-upgrade-reference-sizing-20261105",
+  "parentRevision": "bloodstone-upgrade-bottom-20261105",
+  "mode": "ui-only",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin.png",
+      "master": "art-source/ui/bloodstone-upgrade-panel-20261104/generated/blank-skin.png",
+      "sha256": "b9cd2356ff69813f86a949c1c7abc14b83817cb5d1bd913bf1147110bdfa3aec"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin-clean-labels-20261105.png",
+      "master": "art-source/ui/bloodstone-upgrade-clean-labels-20261105/skin-clean.png",
+      "sha256": "4d1d4212226097b3ae552236dd286c13922ef11e5f2257b1f08c17bb00df1720"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/skin-reference-sizing-20261105.png",
+      "master": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/skin-button-free.png",
+      "sha256": "f273d990858e3f3054c9269745e666ca3c5c01deaf317ccb1ac3e73f87a0dbd1"
+    },
+    {
+      "runtime": "assets/resources/art/bloodstone-upgrade-panel/button-reference-20261105.png",
+      "master": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/references/common_btn1_blue.png",
+      "sha256": "323e1b6cf54e6f17c376527d9a03b97c5a3d448aa684ae82167986fa074e15a8"
+    }
+  ],
+  "rules": {
+    "enhancement": "unconfigured",
+    "cost": "unconfigured",
+    "probability": "unconfigured",
+    "attributeSource": "CharacterAttributes.itemAttributeBonus for active map profile",
+    "iconSource": "currently equipped bloodstone",
+    "levelSource": "current catalog rank; no maximum displayed",
+    "writesEquipment": false,
+    "writesCurrency": false
+  },
+  "removedUI": [
+    "CurrentAttributeHeading",
+    "CurrentBloodstoneAttribute",
+    "EnhancedAttributeHeading",
+    "cream title badge and ornaments",
+    "inset heading ornaments",
+    "BloodstoneName",
+    "RecoveryUnit parenthesized unit",
+    "BloodstoneUpgradeClose"
+  ],
+  "referenceMetrics": "references/source-metrics.json",
+  "fonts": {
+    "title": 40,
+    "level": 30,
+    "attributeLabelsAndValues": 26,
+    "currencyName": 26,
+    "currencyValue": 30,
+    "enhanceButton": 30,
+    "notice": 26
+  },
+  "referenceWindowWidth": 732.27490234375,
+  "referenceButtonSize": [
+    251.041015625,
+    100
+  ],
+  "designWidth": 1161,
+  "nativeSkin": [
+    1091,
+    1442
+  ],
+  "nativeSkinCropBottom": 1399,
+  "designPanelHeight": 1109.624133148405,
+  "bottomInset": 96,
+  "gapAboveNavigation": 0,
+  "prompt": "art-source/ui/bloodstone-upgrade-reference-sizing-20261105/prompt.txt",
+  "tool": "built-in imagegen (background button removal only); original Top Heroes blue button copied unchanged",
+  "builtInImageCalls": 1,
+  "originalGeneratedPath": "D:/Codex/Home/generated_images/01a1a72e-1260-7eb3-8d15-d0625afe8de3/exec-3fbd8f47-b9bd-4fa6-80e6-6515e6c62a21.png"
+}

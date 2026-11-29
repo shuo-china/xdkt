@@ -1,0 +1,31 @@
+{
+  "changed": [
+    "assets/resources/spine/deer/Deer.skel",
+    "assets/resources/spine/deer/DeerPixels.skel",
+    "assets/scripts/MonsterConfig.ts"
+  ],
+  "stats": [
+    {
+      "name": "Deer",
+      "samples": 193,
+      "minSupport": 3,
+      "maxReach": 0.0000012805462874089409,
+      "rearThighInversions": 0,
+      "bodyVerticalRange": 1.9142855816601099,
+      "maxFootLift": 11.99999983241224,
+      "loopSeam": 0,
+      "oldClipsPreserved": 6
+    },
+    {
+      "name": "DeerPixels",
+      "samples": 193,
+      "minSupport": 3,
+      "maxReach": 0.0000012805462874089409,
+      "rearThighInversions": 0,
+      "bodyVerticalRange": 1.9142855816601099,
+      "maxFootLift": 11.99999983241224,
+      "loopSeam": 0,
+      "oldClipsPreserved": 6
+    }
+  ]
+}

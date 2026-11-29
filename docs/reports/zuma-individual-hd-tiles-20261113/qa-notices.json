@@ -1,0 +1,99 @@
+{
+  "publishedNavNoticesVerbatim": [
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 16
+      },
+      "threshold": "reported"
+    },
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav-accepted/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 38
+      },
+      "threshold": "reported"
+    },
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav-closed/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 38
+      },
+      "threshold": "reported"
+    },
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav-final/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 38
+      },
+      "threshold": "reported"
+    },
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav-masonry-final/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 10
+      },
+      "threshold": "reported"
+    },
+    {
+      "file": "reports/zuma-individual-hd-tiles-20261113/nav-release/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 10
+      },
+      "threshold": "reported"
+    }
+  ],
+  "finalNativeNavigation": {
+    "passed": true,
+    "world": [
+      144,
+      144
+    ],
+    "actualHeroRadius": 0.54,
+    "standableCells": 341273,
+    "connectedCells": 341273,
+    "isolatedStandableCells": 0,
+    "landmarks": 17,
+    "physicalTicks": 7149,
+    "walkedDistance": 750.6450000000748,
+    "baseEnemies": 0,
+    "approvedEnemies": 0,
+    "newIndependentMap": true,
+    "newMapSpawnsEmpty": true,
+    "heroCombatValuesPreserved": true
+  },
+  "finalStandardNotice": {
+    "file": "reports/zuma-individual-hd-tiles-20261113/nav-masonry-final/nav-report.json",
+    "id": "unreachable_walkable_area",
+    "status": "warn",
+    "value": {
+      "pockets": 10,
+      "cells": 10
+    },
+    "threshold": "reported"
+  },
+  "interpretation": "The standard four-neighbour centre sampler reports 10 one-cell pockets. Native eight-direction movement has 341273 standable positions, all connected; all 17 routes complete. These are different algorithms, not a claim of zero standard warnings.",
+  "initialPreviewVerifier": "SKIPPED: downloaded Chromium missing. Installed Chrome ran the final scene-preview-masonry-final and all 17 routes passed.",
+  "doctor": "python.path WARN (alternate WindowsApps python.exe), optional resvg and unused providers/CLI missing; actual interpreter C:/Python311/python.exe, built-in image_gen succeeded.",
+  "creator": "Exit 36, build finished and finish-build completed. Logs retain two trackTimeEnd diagnostics and a build-script worker SIGTERM debug line after script success; compiled source/texture and HTTP checks passed.",
+  "devices": "Three desktop Chrome viewport sizes and CDP touch simulation; no physical phone or native touch testing.",
+  "otherConcurrentChanges": "Recorded in scope.json, preserved; this task does not certify their complete behavior."
+}

@@ -1,0 +1,43 @@
+{
+  "version": "enhanced-thunder-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-enhanced-thunder-necklace-8x-20261103",
+    "name": "强化雷霆项链",
+    "kind": "necklace",
+    "equipId": "enhanced-thunder-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-enhanced-thunder-necklace-8x-20261103",
+    "width": 272,
+    "height": 240,
+    "displayRotation": 0,
+    "rank": 3,
+    "tier": "名器",
+    "attack": null
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/06_共享与待确认素材/items/frames/000776.png",
+  "sourceSubject": [
+    34,
+    30
+  ],
+  "scale": 8,
+  "outputSize": [
+    272,
+    240
+  ],
+  "attackSource": {
+    "attack": null,
+    "status": "unverified",
+    "description": "图鉴未提供已核实属性；空值表示待确认，不设为0或推断数值。"
+  },
+  "tier": "名器",
+  "tierPolicy": "Project presentation grade requested by user; follows existing ring/bracelet progression. Not a claim of original-game rarity. Attack and all other item fields unchanged.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-enhanced-thunder-necklace-8x-20261103.png",
+      "master": "art-source/accessories/enhanced-thunder-necklace-installed-20261103/强化雷霆项链.png",
+      "sha256": "d98921fc6e5a8960a5a43433c8129620dd98fdbada61071aeed75bbada6b4915"
+    }
+  ],
+  "tierSource": "art-source/accessories/necklace-tiers-20261103/source.json"
+}

@@ -1,0 +1,102 @@
+{
+  "version": "gold-ring-old-bracelet-20261112",
+  "itemId": "ring-gold-ring-8x-20261030",
+  "name": "金戒指",
+  "authorization": "User explicitly requested the old gallery #03 gold-bracelet artwork replace the in-game gold-ring artwork.",
+  "approvedGallery": "E:\\game\\outputs\\project-bracelets-before-20261111-12\\原PNG\\03-金手镯.png",
+  "approvedGalleryItem": {
+    "index": 3,
+    "name": "金手镯",
+    "id": "bracelet-gold-bracelet-8x-20261030",
+    "source": "E:\\game\\Project\\art-source\\ui\\inventory-redesign-20261110\\final\\bracelet-gold-bracelet-8x-20261030.png",
+    "copy": "原PNG/03-金手镯.png",
+    "sha256": "6a5fd20e847a923ea1ab2e4335c134f50404a455682fd04f5f40bc649df6cf7d",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "generationCalls": 0,
+  "billedApiCalls": 0,
+  "normalization": "Exact copy of approved 512x512 RGBA PNG; no repainting, resizing, rotation or re-encoding.",
+  "previousReceipt": {
+    "id": "ring-gold-ring-8x-20261030",
+    "name": "金戒指",
+    "kind": "ring",
+    "source": "art-source/ui/inventory-redesign-20261110/ring-gold-ring-8x-20261030-source.png",
+    "sourceSha256": "dbf89893e42cded70952e13f54c74b70743d3c60903b555a6b346b9535ded31f",
+    "master": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+    "output": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/ring-gold-ring-8x-20261030.png",
+    "sha256": "ce756a8485c68a6acffd3492bfd246ce456db8b5072ba1a1eada03bef3a00db7",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      46,
+      49,
+      466,
+      463
+    ],
+    "dropIconScale": 0.3619047619047619,
+    "legacyVisibleExtent": 152.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/ring-gold-ring-8x-20261030.png",
+    "previousSha256": "d1ad1cf94ce82cf50378e785e4d6b6d8e84f635488202c54a274bea23b160ea9"
+  },
+  "receipts": [
+    {
+      "id": "ring-gold-ring-8x-20261030",
+      "name": "金戒指",
+      "kind": "ring",
+      "source": "art-source/ui/gold-ring-old-bracelet-20261112/approved-gold-bracelet-512.png",
+      "sourceSha256": "6a5fd20e847a923ea1ab2e4335c134f50404a455682fd04f5f40bc649df6cf7d",
+      "master": "art-source/ui/gold-ring-old-bracelet-20261112/approved-gold-bracelet-512.png",
+      "output": "art-source/ui/gold-ring-old-bracelet-20261112/approved-gold-bracelet-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-gold-ring-8x-20261030.png",
+      "sha256": "6a5fd20e847a923ea1ab2e4335c134f50404a455682fd04f5f40bc649df6cf7d",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        46,
+        66,
+        466,
+        446
+      ],
+      "dropIconScale": 0.3619047619047619,
+      "legacyVisibleExtent": 152.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/ring-gold-ring-8x-20261030.png",
+      "previousSha256": "d1ad1cf94ce82cf50378e785e4d6b6d8e84f635488202c54a274bea23b160ea9",
+      "normalization": "approved-existing-icon-byte-copy",
+      "revisionSource": "art-source/ui/gold-ring-old-bracelet-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "ring-gold-ring-8x-20261030",
+        "name": "金戒指",
+        "kind": "ring",
+        "source": "art-source/ui/inventory-redesign-20261110/ring-gold-ring-8x-20261030-source.png",
+        "sourceSha256": "dbf89893e42cded70952e13f54c74b70743d3c60903b555a6b346b9535ded31f",
+        "master": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/ring-gold-ring-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/ring-gold-ring-8x-20261030.png",
+        "sha256": "ce756a8485c68a6acffd3492bfd246ce456db8b5072ba1a1eada03bef3a00db7",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          49,
+          466,
+          463
+        ],
+        "dropIconScale": 0.3619047619047619,
+        "legacyVisibleExtent": 152.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/ring-gold-ring-8x-20261030.png",
+        "previousSha256": "d1ad1cf94ce82cf50378e785e4d6b6d8e84f635488202c54a274bea23b160ea9"
+      }
+    }
+  ],
+  "preserved": "Gold-ring name, stable ID, ring category, attack 1-1, tier/rank, catalog bytes, display and drop scales, PNG meta/UUID, other equipment and game logic."
+}

@@ -1,0 +1,265 @@
+{
+  "status": "pass",
+  "browser": "Independent headless Chrome, no user browser connection",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "info": {
+        "map": "mengzhong",
+        "revision": "town-native-terrain-edges-20261112",
+        "world": [
+          96,
+          96
+        ],
+        "safe": "safe",
+        "units": 1,
+        "frames": 83,
+        "props": 178,
+        "actorScale": 0.2363076923076923,
+        "npcTargets": [
+          {
+            "id": "north",
+            "function": "strengthen",
+            "assetId": "subject-smith-building"
+          },
+          {
+            "id": "west",
+            "function": "bloodstone",
+            "assetId": "subject-bloodstone-npc"
+          },
+          {
+            "id": "east",
+            "function": "membership",
+            "assetId": "subject-vip-npc"
+          },
+          {
+            "id": "south",
+            "function": "recycle",
+            "assetId": "subject-recycle-npc"
+          }
+        ],
+        "spawn": {
+          "x": -0.140625,
+          "y": -5.28125
+        }
+      },
+      "entries": [
+        {
+          "id": "north",
+          "function": "strengthen",
+          "panel": "enhancement",
+          "hitArea": "NpcFunctionBubble-north"
+        },
+        {
+          "id": "west",
+          "function": "bloodstone",
+          "panel": "bloodstoneUpgrade",
+          "hitArea": "NpcFunctionBubble-west"
+        },
+        {
+          "id": "east",
+          "function": "membership",
+          "panel": "membershipUpgrade",
+          "hitArea": "NpcFunctionBubble-east"
+        },
+        {
+          "id": "south",
+          "function": "recycle",
+          "panel": "recycle",
+          "hitArea": "NpcFunctionBubble-south"
+        }
+      ],
+      "depth": [
+        {
+          "side": -1,
+          "actorIndex": 1,
+          "treeIndex": 8
+        },
+        {
+          "side": 1,
+          "actorIndex": 11,
+          "treeIndex": 7
+        }
+      ],
+      "actualKeyboardMovement": true,
+      "storagePreserved": true,
+      "reload": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "info": {
+        "map": "mengzhong",
+        "revision": "town-native-terrain-edges-20261112",
+        "world": [
+          96,
+          96
+        ],
+        "safe": "safe",
+        "units": 1,
+        "frames": 83,
+        "props": 178,
+        "actorScale": 0.2363076923076923,
+        "npcTargets": [
+          {
+            "id": "north",
+            "function": "strengthen",
+            "assetId": "subject-smith-building"
+          },
+          {
+            "id": "west",
+            "function": "bloodstone",
+            "assetId": "subject-bloodstone-npc"
+          },
+          {
+            "id": "east",
+            "function": "membership",
+            "assetId": "subject-vip-npc"
+          },
+          {
+            "id": "south",
+            "function": "recycle",
+            "assetId": "subject-recycle-npc"
+          }
+        ],
+        "spawn": {
+          "x": -0.140625,
+          "y": -5.28125
+        }
+      },
+      "entries": [
+        {
+          "id": "north",
+          "function": "strengthen",
+          "panel": "enhancement",
+          "hitArea": "NpcFunctionBubble-north"
+        },
+        {
+          "id": "west",
+          "function": "bloodstone",
+          "panel": "bloodstoneUpgrade",
+          "hitArea": "NpcFunctionBubble-west"
+        },
+        {
+          "id": "east",
+          "function": "membership",
+          "panel": "membershipUpgrade",
+          "hitArea": "NpcFunctionBubble-east"
+        },
+        {
+          "id": "south",
+          "function": "recycle",
+          "panel": "recycle",
+          "hitArea": "NpcFunctionBubble-south"
+        }
+      ],
+      "depth": [
+        {
+          "side": -1,
+          "actorIndex": 1,
+          "treeIndex": 8
+        },
+        {
+          "side": 1,
+          "actorIndex": 11,
+          "treeIndex": 7
+        }
+      ],
+      "actualKeyboardMovement": true,
+      "storagePreserved": true,
+      "reload": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "info": {
+        "map": "mengzhong",
+        "revision": "town-native-terrain-edges-20261112",
+        "world": [
+          96,
+          96
+        ],
+        "safe": "safe",
+        "units": 1,
+        "frames": 83,
+        "props": 178,
+        "actorScale": 0.2363076923076923,
+        "npcTargets": [
+          {
+            "id": "north",
+            "function": "strengthen",
+            "assetId": "subject-smith-building"
+          },
+          {
+            "id": "west",
+            "function": "bloodstone",
+            "assetId": "subject-bloodstone-npc"
+          },
+          {
+            "id": "east",
+            "function": "membership",
+            "assetId": "subject-vip-npc"
+          },
+          {
+            "id": "south",
+            "function": "recycle",
+            "assetId": "subject-recycle-npc"
+          }
+        ],
+        "spawn": {
+          "x": -0.140625,
+          "y": -5.28125
+        }
+      },
+      "entries": [
+        {
+          "id": "north",
+          "function": "strengthen",
+          "panel": "enhancement",
+          "hitArea": "NpcTap-north"
+        },
+        {
+          "id": "west",
+          "function": "bloodstone",
+          "panel": "bloodstoneUpgrade",
+          "hitArea": "NpcFunctionBubble-west"
+        },
+        {
+          "id": "east",
+          "function": "membership",
+          "panel": "membershipUpgrade",
+          "hitArea": "NpcFunctionBubble-east"
+        },
+        {
+          "id": "south",
+          "function": "recycle",
+          "panel": "recycle",
+          "hitArea": "NpcFunctionBubble-south"
+        }
+      ],
+      "depth": [
+        {
+          "side": -1,
+          "actorIndex": 1,
+          "treeIndex": 8
+        },
+        {
+          "side": 1,
+          "actorIndex": 11,
+          "treeIndex": 7
+        }
+      ],
+      "actualKeyboardMovement": true,
+      "storagePreserved": true,
+      "reload": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "returnFromForest": true
+}

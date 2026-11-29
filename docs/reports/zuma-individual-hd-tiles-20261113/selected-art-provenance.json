@@ -1,0 +1,105 @@
+{
+  "route": "host_image: built-in image_gen",
+  "calls": 24,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "selectedMasters": [
+    "earth",
+    "fern",
+    "grass-muted",
+    "paving",
+    "pillar",
+    "pillar-broken",
+    "rock-large",
+    "rock-small",
+    "sapling-clean",
+    "shore",
+    "tree-cloud",
+    "wall-curve",
+    "wall-down",
+    "wall-up",
+    "water"
+  ],
+  "originalsUnmodified": true,
+  "nativeArtDimensions": {
+    "earth": [
+      1254,
+      1254
+    ],
+    "water": [
+      1254,
+      1254
+    ],
+    "shore": [
+      1254,
+      1254
+    ],
+    "sapling-clean": [
+      1254,
+      1254
+    ],
+    "rock-large": [
+      1254,
+      1254
+    ],
+    "rock-small": [
+      1254,
+      1254
+    ],
+    "wall-up": [
+      1254,
+      1254
+    ],
+    "wall-down": [
+      1254,
+      1254
+    ],
+    "wall-curve": [
+      1254,
+      1254
+    ],
+    "pillar": [
+      1254,
+      1254
+    ],
+    "pillar-broken": [
+      1254,
+      1254
+    ],
+    "paving": [
+      1254,
+      1254
+    ],
+    "fern": [
+      1254,
+      1254
+    ],
+    "tree-cloud": [
+      1199,
+      1312
+    ],
+    "grass-muted": [
+      1536,
+      1024
+    ]
+  },
+  "types": 16,
+  "distinctSelectedMasters": 15,
+  "treeSlotReuse": "tree-a and tree-b intentionally share the selected rounded-crown master. All original trials retained.",
+  "rejectedLatestTrial": "sapling-canopy has a visible pale backdrop and is not used; sapling-clean selected instead.",
+  "runtimeDesignPixelsPerNativePixel": {
+    "ground": 0.7692307692307693,
+    "maximumProp": 0.5582034065006202
+  },
+  "rgbFromOldDesign": 0,
+  "oldDesignUse": "layout coordinates, pond outline and semantic ground masks only",
+  "highResolutionFlattenedExport": {
+    "path": "E:\\game\\Project\\reports\\zuma-individual-hd-tiles-20261113\\woma-temple-hd-overview.png",
+    "dimensions": [
+      9216,
+      9216
+    ],
+    "sha256": "c6ed738f7b845dc8d81c114774986c61100e099147dcb3aef088553030de9ba8",
+    "runtimeUsed": false
+  }
+}

@@ -1,0 +1,1347 @@
+{
+  "revision": "field-monster-native-height-20261129",
+  "artSource": "existing approved native atlas frames",
+  "renderDensityUnchanged": 0.28,
+  "requestedPercent": {
+    "blackJawSpider": 105,
+    "sheep": 95,
+    "steelFangSpiderNew": 95,
+    "deer": 90,
+    "scorpionSnake": 103,
+    "redBoar": 103,
+    "scorpion": 98,
+    "whiteBoar": 103,
+    "niumoGuard": 110,
+    "womaGuard": 105,
+    "niutoumo": 107,
+    "womaWarlord": 104,
+    "orc": 95,
+    "zumaStatue": 102,
+    "zumaGuardian": 102,
+    "demonDragonBladesman": 100,
+    "demonDragonBruiser": 100,
+    "bloodZombie": 100,
+    "evilCentipede": 95,
+    "corpseKing": 105,
+    "niumoKing": 112,
+    "womaLeader": 100,
+    "huangquanLeader": 103,
+    "magicDragonLord": 100
+  },
+  "retired": [
+    "chicken",
+    "redSnake",
+    "flowerKissSpider",
+    "giantWorm",
+    "blackBoar",
+    "zumaLeader",
+    "fireDragonGod",
+    "wolf",
+    "hookCat",
+    "scarecrow",
+    "womaWarrior",
+    "hongmoPigGuard",
+    "centipede"
+  ],
+  "resized": {
+    "blackJawSpider": {
+      "percent": 105,
+      "geometry": {
+        "beforeW": 360.0,
+        "afterW": 376.4764625317942,
+        "beforeH": 216.0,
+        "afterH": 226.80000000000004
+      },
+      "calibratedGeometryRatio": 1.046546052631579,
+      "texturePages": {
+        "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png": [
+          [
+            1040,
+            2156
+          ],
+          [
+            1092,
+            2264
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "ad420e0e52b599e30c949af6075f3b1d2a721cafd932f2c8c25a69de4eaa0855",
+      "runtimeScaleChanged": false
+    },
+    "sheep": {
+      "percent": 95,
+      "geometry": {
+        "beforeW": 284.0,
+        "afterW": 268.69041019955654,
+        "beforeH": 258.0,
+        "afterH": 245.1
+      },
+      "calibratedGeometryRatio": 0.9453921840354766,
+      "texturePages": {
+        "assets/resources/spine/sheep-frames/SheepFrames.png": [
+          [
+            2016,
+            1620
+          ],
+          [
+            1915,
+            1539
+          ]
+        ]
+      },
+      "frameCount": 83,
+      "clipTimelineSha256": "be43379ae3dc4fce3b76d9d447967a12a1132f1986c5224194edfc738abce4be",
+      "runtimeScaleChanged": false
+    },
+    "steelFangSpiderNew": {
+      "percent": 95,
+      "geometry": {
+        "beforeW": 452.0,
+        "afterW": 427.7554945054944,
+        "beforeH": 272.0,
+        "afterH": 258.4
+      },
+      "calibratedGeometryRatio": 0.9450412087912087,
+      "texturePages": {
+        "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png": [
+          [
+            2048,
+            2052
+          ],
+          [
+            1946,
+            1949
+          ]
+        ]
+      },
+      "frameCount": 42,
+      "clipTimelineSha256": "ca6d3cc216934adc2ebacd038c49c4897bfb1a70493b7194740db27e3aded73f",
+      "runtimeScaleChanged": false
+    },
+    "deer": {
+      "percent": 90,
+      "geometry": {
+        "beforeW": 292.0,
+        "afterW": 261.3414436334144,
+        "beforeH": 302.0,
+        "afterH": 271.8
+      },
+      "calibratedGeometryRatio": 0.8909367396593674,
+      "texturePages": {
+        "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": [
+          [
+            1372,
+            1980
+          ],
+          [
+            1235,
+            1782
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "6a1a28f78b694647a4772036d60e7bb6f5154c7cbb1e3c6422b1f9bb99857f3c",
+      "runtimeScaleChanged": false
+    },
+    "scorpionSnake": {
+      "percent": 103,
+      "geometry": {
+        "beforeW": 430.0,
+        "afterW": 442.8579738107289,
+        "beforeH": 303.0,
+        "afterH": 312.0900000000001
+      },
+      "calibratedGeometryRatio": 1.0299022646761136,
+      "texturePages": {
+        "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": [
+          [
+            2048,
+            3168
+          ],
+          [
+            2109,
+            3263
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "9ee61481f6c84c7dd44d1203d8e925edded24b9d00a24ad3f95019a718b0fc56",
+      "runtimeScaleChanged": false
+    },
+    "redBoar": {
+      "percent": 103,
+      "geometry": {
+        "beforeW": 252.0,
+        "afterW": 259.796178343949,
+        "beforeH": 304.0,
+        "afterH": 313.11999999999995
+      },
+      "calibratedGeometryRatio": 1.0283598726114649,
+      "texturePages": {
+        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": [
+          [
+            1996,
+            520
+          ],
+          [
+            2056,
+            536
+          ]
+        ]
+      },
+      "frameCount": 42,
+      "clipTimelineSha256": "e68b46b0e11cf14ff72de7a67338a400f6c882fb45db708f5987283e67ca426a",
+      "runtimeScaleChanged": false
+    },
+    "scorpion": {
+      "percent": 98,
+      "geometry": {
+        "beforeW": 436.0,
+        "afterW": 428.0849502430203,
+        "beforeH": 318.0,
+        "afterH": 311.64
+      },
+      "calibratedGeometryRatio": 0.9867880467049277,
+      "texturePages": {
+        "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png": [
+          [
+            1024,
+            2048
+          ],
+          [
+            1004,
+            2007
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "b4d2a8c82acf7b0335875025a73d6d960512cdab53b4e6205f7b42e47597d479",
+      "runtimeScaleChanged": false
+    },
+    "whiteBoar": {
+      "percent": 103,
+      "geometry": {
+        "beforeW": 304.300395256917,
+        "afterW": 312.50035125599214,
+        "beforeH": 324.0,
+        "afterH": 333.72
+      },
+      "calibratedGeometryRatio": 1.0302774382031785,
+      "texturePages": {
+        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": [
+          [
+            2012,
+            664
+          ],
+          [
+            2072,
+            684
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "e0ad1ba911f35635dd5302d73fbfdbf88e7cccee77a234e6fca682b6c86d3d86",
+      "runtimeScaleChanged": false
+    },
+    "niumoGuard": {
+      "percent": 110,
+      "geometry": {
+        "beforeW": 318.0,
+        "afterW": 349.8,
+        "beforeH": 332.0,
+        "afterH": 365.20000000000005
+      },
+      "calibratedGeometryRatio": 1.1,
+      "texturePages": {
+        "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png": [
+          [
+            992,
+            1356
+          ],
+          [
+            1091,
+            1492
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "0b788a7d5e4b2bc79c19deab64759b5279b14b9c9c487ec09a6c3f17f6877d27",
+      "runtimeScaleChanged": false
+    },
+    "womaGuard": {
+      "percent": 105,
+      "geometry": {
+        "beforeW": 380.39256198347107,
+        "afterW": 399.6798687524065,
+        "beforeH": 336.0,
+        "afterH": 352.79999999999995
+      },
+      "calibratedGeometryRatio": 1.0529291106005907,
+      "texturePages": {
+        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": [
+          [
+            2004,
+            868
+          ],
+          [
+            2104,
+            911
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "5b853ea4db53b8e6f3d0479b0bff8ca1dad0d673af7f917682fbe34f003d8018",
+      "runtimeScaleChanged": false
+    },
+    "niutoumo": {
+      "percent": 107,
+      "geometry": {
+        "beforeW": 252.0,
+        "afterW": 267.83490560669867,
+        "beforeH": 336.0,
+        "afterH": 359.52
+      },
+      "calibratedGeometryRatio": 1.0665067805123054,
+      "texturePages": {
+        "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": [
+          [
+            1024,
+            2048
+          ],
+          [
+            1096,
+            2191
+          ]
+        ]
+      },
+      "frameCount": 42,
+      "clipTimelineSha256": "72b7a36cd76ebf4eb554a7b5d11ed2435293a212315ce94d43ed8833c05880ac",
+      "runtimeScaleChanged": false
+    },
+    "womaWarlord": {
+      "percent": 104,
+      "geometry": {
+        "beforeW": 386.3600746268657,
+        "afterW": 402.1194065433161,
+        "beforeH": 344.562091503268,
+        "afterH": 358.34457516339864
+      },
+      "calibratedGeometryRatio": 1.0385190053675102,
+      "texturePages": {
+        "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png": [
+          [
+            2004,
+            740
+          ],
+          [
+            2084,
+            770
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "975a73024074a679e524078d70750031b5b7c83cd68f6c48e94b41208f2b50b1",
+      "runtimeScaleChanged": false
+    },
+    "orc": {
+      "percent": 95,
+      "geometry": {
+        "beforeW": 240.0,
+        "afterW": 228.71834452199883,
+        "beforeH": 346.0,
+        "afterH": 328.7
+      },
+      "calibratedGeometryRatio": 0.9535878555152333,
+      "texturePages": {
+        "assets/resources/spine/orc-frames/OrcFrames.png": [
+          [
+            1948,
+            636
+          ],
+          [
+            1851,
+            604
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "67d188837b6b81e56c80e20f72dc8b187839e0aa388319e83fe17eb6c67a146f",
+      "runtimeScaleChanged": false
+    },
+    "zumaStatue": {
+      "percent": 102,
+      "geometry": {
+        "beforeW": 400.0,
+        "afterW": 406.6021182345583,
+        "beforeH": 354.0,
+        "afterH": 361.0799999999999
+      },
+      "calibratedGeometryRatio": 1.0162195396525744,
+      "texturePages": {
+        "assets/resources/spine/zuma-statue-frames/ZumaStatueFrames.png": [
+          [
+            1992,
+            1092
+          ],
+          [
+            2032,
+            1114
+          ]
+        ]
+      },
+      "frameCount": 46,
+      "clipTimelineSha256": "8afe5860d33f5e3c51bbe90990c9cb4a73e71e2b80bf7ad3aca6ef71d2190eb0",
+      "runtimeScaleChanged": false
+    },
+    "zumaGuardian": {
+      "percent": 102,
+      "geometry": {
+        "beforeW": 400.0,
+        "afterW": 409.95248839958987,
+        "beforeH": 360.5421686746988,
+        "afterH": 367.75301204819283
+      },
+      "calibratedGeometryRatio": 1.024432154848904,
+      "texturePages": {
+        "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png": [
+          [
+            2040,
+            936
+          ],
+          [
+            2081,
+            955
+          ]
+        ]
+      },
+      "frameCount": 42,
+      "clipTimelineSha256": "20110b0da40b7dbce6c2d533daaaa0ba268da9202ee8b6fa1b48cfe2cc8d1e79",
+      "runtimeScaleChanged": false
+    },
+    "evilCentipede": {
+      "percent": 95,
+      "geometry": {
+        "beforeW": 558.7859154929577,
+        "afterW": 531.3713836900533,
+        "beforeH": 292.3867549668874,
+        "afterH": 277.7674172185431
+      },
+      "calibratedGeometryRatio": 0.9518235915155006,
+      "texturePages": {
+        "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": [
+          [
+            1460,
+            1341
+          ],
+          [
+            1387,
+            1274
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "0278acb7d94ad57936c5ab6107359b88b222dc24deec0d52c4f937206c50c573",
+      "runtimeScaleChanged": false
+    },
+    "corpseKing": {
+      "percent": 105,
+      "geometry": {
+        "beforeW": 316.0,
+        "afterW": 331.827414500684,
+        "beforeH": 328.0,
+        "afterH": 344.40000000000003
+      },
+      "calibratedGeometryRatio": 1.0488372093023255,
+      "texturePages": {
+        "assets/resources/spine/corpse-king-frames/CorpseKingFrames.png": [
+          [
+            1024,
+            2048
+          ],
+          [
+            1075,
+            2150
+          ]
+        ]
+      },
+      "frameCount": 42,
+      "clipTimelineSha256": "5d888004577969dd108feebdd54d5d96051466fc8161b90b027d68de9bee3b45",
+      "runtimeScaleChanged": false
+    },
+    "niumoKing": {
+      "percent": 112,
+      "geometry": {
+        "beforeW": 571.8477334955886,
+        "afterW": 639.8626553480476,
+        "beforeH": 462.52192982456137,
+        "afterH": 518.0245614035088
+      },
+      "calibratedGeometryRatio": 1.12,
+      "texturePages": {
+        "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png": [
+          [
+            2012,
+            2044
+          ],
+          [
+            2253,
+            2289
+          ]
+        ]
+      },
+      "frameCount": 44,
+      "clipTimelineSha256": "fb32412f7c632adb3dffd8a15935b33e6a2704323dbb6a0c738dc58a7b64cda9",
+      "runtimeScaleChanged": false
+    },
+    "huangquanLeader": {
+      "percent": 103,
+      "geometry": {
+        "beforeW": 620.0,
+        "afterW": 639.1739601352249,
+        "beforeH": 588.0,
+        "afterH": 605.6400000000002
+      },
+      "calibratedGeometryRatio": 1.031938262222705,
+      "texturePages": {
+        "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png": [
+          [
+            2000,
+            1896
+          ],
+          [
+            2060,
+            1953
+          ]
+        ],
+        "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels-half-1.png": [
+          [
+            648,
+            156
+          ],
+          [
+            667,
+            161
+          ]
+        ]
+      },
+      "frameCount": 38,
+      "clipTimelineSha256": "59603c4ca2cdcd9526f2d4761f05cb52a967d778e010df4e44e00b892c03c511",
+      "runtimeScaleChanged": false
+    }
+  },
+  "before": {
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png": "05d0339e51902161e8a0e22847c117a373b8b9b014738154ceaccbb271e38246",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas": "017d34ee8e5df47d381e6e84c22acd7b042d9b4d335e512253ea718ac086f913",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json": "f57e9034ba03e343b2542d439ff93b80a09535c238343e328a8b1930a325688a",
+    "assets/resources/spine/sheep-frames/SheepFrames.png": "0309fb7ea120990ff84fd25df5b93c2ff6ae0b3a65ebf21c087386fc821bd388",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": "f7d562110800c49a2ede618e2e19ae8e6cca412c5468256f9b0e3aa06a393c8b",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.json": "c007621be7817d600115b2b0c6e6024d2144b8396acca37435ff9352c27658ce",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png": "f70643583930ed1cf9d722b7010138c95db99d763de625065b8544edf1dbb164",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas": "238a7228c81ac6e1da95d748b3c40496214740b56c38fa1e54bada02173a3b45",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json": "f21aed46fa746db5a86be13d2eb4fafbc3ccca45d82ef3334ab742b0c91429f6",
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": "be7647379eb6affb9141febbe6642a24b246f2dbbacfa52f9b3a8672eaa6083c",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "455a3f6d528a1f7e7a7090686ae74fd856c5bf83f38f9fc6ec08d29a2bd596fd",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "9b5afae01004c0a6d564612245fb446bc5c2fb9f89222e29ec0bfdc904bd6a6f",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": "dd893944bf944c48d9f1da6b43945a34d8ed15df33e88cbae06a070704743f5b",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.atlas": "274c8cd199ee482f1354e85afcde8ef48d218ac60e767d4ffd7c98c28d781811",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.json": "b61f4ff00a38d7b5219269bb3aa8ca0a34c244bfa47074a35a6d18e38ac35917",
+    "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "e067c67b3f6c2df4985f3f3501a3b2e26f048a085ed27fb0f10c7b93cc50083b",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "176862d2f79eb082f3886ea7aa58e19af2f8a3bba9a7c6fa00c991260874000b",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "13eda62d75730a1e7595575b7fab3ae136b3910646604d0992d533b89de476eb",
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png": "cb1ccf67fcb39b089216a5458295ca0319c8346d36aea588fbd5d4b55b4c708d",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas": "862c2a3b01cd14e30ed6492b61acc183cc786b83a504864d064ae6988f56af99",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json": "7bcd4e4663cf0964626df29fb37d65f48138c31f82f2b4ed6ad44bc6770c2c69",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "34c000be5ad281e97a08ec73cbaef8cf8e044f04e0c463d9eaa66169e0614706",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "417a32635ecdce574252da24186320315d91d4d800c9e5218673f030b0fed4df",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "0629312768cc72e0952301629256fc910f50ea2299b56619c322ac414dcd4886",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png": "77356d88c452f6a7f43f1b3c0a07899a8c78e011125c86f9d1b1183465c1db66",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.atlas": "8d4ff8d3f8529d53f73a88f9921676d4d78d66a060368891b9a7a1b1742d759c",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.json": "36d794e70b0a89b59d96efd716efeadff2a24e3d0a547c95d2803d176af38bc3",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "b2155946c14a8f77b0793d08632f7c5407d8e0874b002f6ef808f95c6aa7f98c",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "d6667ec4c27b5a7af3d637c4a010e76bc7147391a978f1d3d25e7f1ac8710255",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "ffb44a88dc790be4da904db9993d2f95adddfb25036c9af94ddf381f8c93a0e4",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "732a67e0b45a42cb75d61026f23bf4c651148fcd4bb952b4538f1d4a4ec28703",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "94e3711610c6cb4dd55baefbf9b27336af535a13e4fabf9947cd952ec9ae5082",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "eb9adf71191367e2605459cf397864da57e842d8bb9874c347262da4c7d0db7e",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png": "070c1edc65b7e2cd1f781757f557b0292e9b52e39cdf5689b932c23ffc35ec64",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.atlas": "9d1362f700d1aa68f112c0652cdbcd8e0c66609e48e97ff6ff3f19e4dc81ab91",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.json": "2f0e173a0f653e94b4152ba3a7b254140b6f86ba8b54b591878f6311c0fb7adc",
+    "assets/resources/spine/orc-frames/OrcFrames.png": "d3d4c47aeb4b77e8ff57d5ce2f85b72265a8fed2c115178e1e1bb988b07455bd",
+    "assets/resources/spine/orc-frames/OrcFramesPixels.atlas": "cb5143b368205c736fe417f13cb118e03c531a651875a0ee8c557d28267deb80",
+    "assets/resources/spine/orc-frames/OrcFramesPixels.json": "27f98bb32569312372191e1ac54371f35908e7e44024fd389ce8ddbd4efa5a72",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFrames.png": "1802ad4bc942c59d7ffad8bd3f2d1e3b360b7fdca3ddb9a57f1dffacf895e5f6",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFramesPixels.atlas": "3733cc7c1d5b7cbe8b7fec157d7a44add62d71c1d26033f97acb75e64f63859f",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFramesPixels.json": "7713353ae1c22051e136423a5b5251fd9b1c1b533c030c9c418eea2ee8472767",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png": "ede2bf7c32ab94c2ee96dfa96dc1142f3b6e26647dd3d96380699b6039509bc7",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.atlas": "6e110d0a80508a0dce4a582e3135c6d6fbae6cde3f41d29fdead92122f7ed227",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json": "2e39885cb04ec6bd8231b14751d0667b83a4f4656323eff47c00ee8ff3a4213d",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": "7c5fda1f460adbb1ae7c8a29d030be1fb9f0cbbf1933201baef00f5a20b710cb",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas": "924d07af3dfea0242306867b0f1fbccdc3b327359d854bc14127849e57be8936",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json": "7f7b73372e1824af3a2ae649d9a0a53173fc76ed928dbda413b1135626770702",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFrames.png": "73054baec4ec5075c731128065cf3627f511b6c338adb7644a5761a2a8ce4d58",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.atlas": "47d55abb2da195be33bbbeb6c4d0a4083b6b7f715fa692344ed1e31f4267d5db",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.json": "ebaf53916b49bcca89f6390ed199432a264d62742291f8d581303f66cb3ffdbf",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png": "5b73703e1822f3223cca93b3e13091e6b57a91a715da3edf15b1a59d65329c3c",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.atlas": "f6a6b5785cffa76656eb2003778e70bfa381d2c483d93eadfbc924755715c902",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json": "7dbc7fb88a09c9fdc1aa0e1cf257b43520858a3152d3a44e1918e3afd3a713e8",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png": "c43cfbf8412d5e0727abac2cf26248af8ec2bc0e6eef74f86063e929c36ab555",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels-half-1.png": "0c81f85b461fba82e8393798f2b69d79fcb59a3d463547dd0e8ba95d1ff8ac65",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.atlas": "afe03bf2ad8564c23122bffe0149b37530e65c51a64d0616bb84602d05d76793",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.json": "f49dfda241e3ca910527743603b98213cc4c7b3f84e80479d8f30881034d69ba",
+    "assets/resources/spine/chicken/Chicken.atlas": "8ea2fe79e88f57d42f4e804227319c6ece97175d2da8408914363cbe000a6b73",
+    "assets/resources/spine/chicken/Chicken.atlas.meta": "a7dd3fe0e0eccf5f632915074c1336324ad949beec35a450e819d4c6e49c6aa1",
+    "assets/resources/spine/chicken/Chicken.json": "d405f553aa220647248d2c6cc5f3a1566c7497ae4a47f3097ecbaefcbb009b05",
+    "assets/resources/spine/chicken/Chicken.json.meta": "04b88bea61bcf7be97ca6f20143487f18628927ce037b6d35cb705f0c2333fe3",
+    "assets/resources/spine/chicken/Chicken.png": "be3c91556720d138df837dde419ec544f36fc1348f389d9dfbf94c0608eff3dc",
+    "assets/resources/spine/chicken/Chicken.png.meta": "b79584d1ff225573f8710372ec3472ecb854ab8bf4c5df4f75a3c37a37de88d8",
+    "assets/resources/spine/chicken/ChickenPixels.atlas": "8ea2fe79e88f57d42f4e804227319c6ece97175d2da8408914363cbe000a6b73",
+    "assets/resources/spine/chicken/ChickenPixels.atlas.meta": "4b3f1404ba6406a30121c4bb09bb2cd885df3bfb66c4ef1c7207280e5802d8b1",
+    "assets/resources/spine/chicken/ChickenPixels.json": "61df26be8eb18e2a6e159d49e8f58a7599c7f8fde7ea4d1f012e88d28bff72d9",
+    "assets/resources/spine/chicken/ChickenPixels.json.meta": "1cadb696ef407e6c2fc81dc4e2a79199fdf24b3b2198265a784a853a5b8f41e8",
+    "assets/resources/spine/chicken.meta": "c08d42df329e923ad90962f689ada6f293471b168b4c1601beac94f81aa83e80",
+    "assets/resources/spine/chicken-frames/ChickenFrames.png": "9c7ca2b03814482bbeacf174dc34ef20c0e5c1029e991be1646bc28deccbdffd",
+    "assets/resources/spine/chicken-frames/ChickenFrames.png.meta": "36c000e09facee08661d7bf43e789907779b717b76a6c912c7bbb8958b0af77d",
+    "assets/resources/spine/chicken-frames/ChickenFramesPixels.atlas": "4bea3f5d9e660759431c16b4c072f22e5395ee1b4bd3a0efc43dc695d919a857",
+    "assets/resources/spine/chicken-frames/ChickenFramesPixels.atlas.meta": "566f22126d05a5ea2a52fe6c0c32a35f8985dee18d27d3510df23169038f91cf",
+    "assets/resources/spine/chicken-frames/ChickenFramesPixels.json": "43a61cc0015950d2741347afae6fb6d3ee6c08a6fec895862fa93b8eb6f30372",
+    "assets/resources/spine/chicken-frames/ChickenFramesPixels.json.meta": "1b261d76eff02a9839e386f39ecdbdf12c656b2ba81ed535c0a06296d3fb6bf5",
+    "assets/resources/spine/chicken-frames.meta": "55c923c76bdb558cc3af219eced84d791088084e0e5ab6f06697a892b57f4ba3",
+    "assets/resources/spine/red-snake/RedSnake.atlas": "df859bd219f85053f54fc93f43775317ab27f6a3ae230b4045a7116e3e870f6b",
+    "assets/resources/spine/red-snake/RedSnake.atlas.meta": "f5571131e38087089611a9aa0d3e926b4e0e544de99ca1d31d2c9c34163e8c65",
+    "assets/resources/spine/red-snake/RedSnake.png": "ddb5a4218a02b1caafdb8015a94d63c91124ba956e9275798b1c7cda01a8267d",
+    "assets/resources/spine/red-snake/RedSnake.png.meta": "65ea670421305155b87bae5c97599aaa094710ba1af8d0139d76a3545262639e",
+    "assets/resources/spine/red-snake/RedSnake.skel": "0cc87665e4c69fd765b9e2ec6f20ef047b93581d2dc5927d1e7a5d296d873aee",
+    "assets/resources/spine/red-snake/RedSnake.skel.meta": "23c602762181eb568ca2a85c0e5c65c5c40dac454968cb1a48e284011235c07f",
+    "assets/resources/spine/red-snake/RedSnakePixels.atlas": "df859bd219f85053f54fc93f43775317ab27f6a3ae230b4045a7116e3e870f6b",
+    "assets/resources/spine/red-snake/RedSnakePixels.atlas.meta": "cc20ecaf01430fbcb667089f830880121884f511d437f1c40caa8fce29fd8f7f",
+    "assets/resources/spine/red-snake/RedSnakePixels.skel": "7a4bec9a0f092862642f30b619c22e9b86188d025944596eff4bb0334c9fba9b",
+    "assets/resources/spine/red-snake/RedSnakePixels.skel.meta": "4f927c0629c642dd6189556cd9a751ca02618dd908ebaf4ad8b3d4f3124d5323",
+    "assets/resources/spine/red-snake.meta": "114c82f17db2b81135c2e7d2abd3d22f4c491398414682340828dd4dc026086d",
+    "assets/resources/spine/red-snake-frames/RedSnakeFrames.png": "48e9e060f97f6e4bcfe5a03384aefc67731e3f29b87078f943906271467b9ce7",
+    "assets/resources/spine/red-snake-frames/RedSnakeFrames.png.meta": "92af6db94ee07678ea9584f0375671d5835e7fcc3bb19c1f9cfa764c221a60f1",
+    "assets/resources/spine/red-snake-frames/RedSnakeFramesPixels.atlas": "c698aed27a001ce16771f7867f0796154ca3dca74eca2048a855dfbf1ee32f6e",
+    "assets/resources/spine/red-snake-frames/RedSnakeFramesPixels.atlas.meta": "b9180693eac12c074dcd22d95fb776edfb569c71f6c6eb2533dc2b050577185d",
+    "assets/resources/spine/red-snake-frames/RedSnakeFramesPixels.json": "a1eefc019753fd017db301f1dd020590de82ba49e091b8738dce7ea74f56395e",
+    "assets/resources/spine/red-snake-frames/RedSnakeFramesPixels.json.meta": "e1377f59b21f3d0e6464a93742ac41ebd1240f57d0f06e6fa4dfefec5d5cf5ec",
+    "assets/resources/spine/red-snake-frames.meta": "f0e7ea0b69ab94f5388e9e333ee755d5c9219c19373a45f282d5d44b72b73c2c",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnake.png": "2c980f419eaadbe2431bc7083866f08a14ce600cf60439c5e2d2f175e6dbc4f3",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnake.png.meta": "79e06ab4d568bbde9620435f011628f7b8d67f892da01e9b755034e59a38757f",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.atlas": "61654551af64ada08195482fcfceed8d3e071bf81065cd89e4bf6ada660df45b",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.atlas.meta": "74b9beb887bf4f4f9cc10d106c693c03ddaa29d74d3bc59f77683b9acfc421b4",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.json": "32da8a1a67f3284769cf62a49a4714f59f234217879b3d489df510e5b35ce624",
+    "assets/resources/spine/red-snake-approved-20261103/RedSnakePixels.json.meta": "545dec1d0f49bf9b61b35429c9b6febfb0b4ba688509912af4e41e70657b3c5a",
+    "assets/resources/spine/red-snake-approved-20261103.meta": "18043d50fd05ca23210208619d9841724a2858ce48ecb6406d3a6012b1741633",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompact.png": "42d57c0b2c15b833af4ced55f0ffd7a13f3bfe7e7e202c01ca86eb0e307e1bcd",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompact.png.meta": "d200192ca43f60ec5f23ec5ef8e41cbd73c873da6ba8583eec14917c421a5869",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.atlas": "b03701eef2e1b1754a2866f6fdd8df8965429124a675598c2c7c9ee6a0150699",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.atlas.meta": "271d454b3c2d97db4750b84e5648f5f5d78392257a58fbad7ddd513965c04526",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.skel": "c48c866eb9f9c96f83285655c3c3971e34246be60dfb553e7b182e98139e1707",
+    "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.skel.meta": "554d2748a4d851e068bb7eaad497d91a81071acb8111f2a0884e52926f2c73ed",
+    "assets/resources/spine/red-snake-compact-20261104.meta": "834e23a2670c5b67984f8bb1cb1e500ed8aba0a45159b546d974e3d40751b27f",
+    "assets/resources/spine/red-snake-flat-face/RedSnake.png": "2bfe7d836d98f2e44c71f8a1f21cbeffa4538dd5ffbf1d1df53dc6921a51149a",
+    "assets/resources/spine/red-snake-flat-face/RedSnake.png.meta": "025927c379999c95a0d47fcbfac77d23610d8d4bb77d19870b66dd3bd0bd6cde",
+    "assets/resources/spine/red-snake-flat-face/RedSnakePixels.atlas": "df859bd219f85053f54fc93f43775317ab27f6a3ae230b4045a7116e3e870f6b",
+    "assets/resources/spine/red-snake-flat-face/RedSnakePixels.atlas.meta": "b0de10796944341d064e4ec19229464b95112d0d003f95bfc01d4fe32b0e0f64",
+    "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel": "4fa46fcf718d3f058731801f89c5554c11bad5f2b1270df0e44c43d896162aa3",
+    "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel.meta": "e8da92549aa7dae9b70e1ad12094a67f02712a950c828c49c13897ee7c5ebe0d",
+    "assets/resources/spine/red-snake-flat-face.meta": "c0e5205e52483337b5e2d17a403649b6c80835a9726df1ef4cd6b9b3eda19118",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpider.png": "83999b67fcfc249fca1e5bf7933201ee26103eb9765cf1689d04c7fe5fbb9190",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpider.png.meta": "117634c68bda7faab2b63a21413042dcf29fab717866d959f8fb43d875f59382",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.atlas": "b844eb8ceb59a3526e155aa47c6d71fb9cebe970f3379af4b77b7e136f3f8c3d",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.atlas.meta": "d150b30140101b0362e9f15a11d6daa0bbad59774ae6e946c23c482a2d233a6b",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.json": "6bdc81d8e9b8ac5f09bc9472c236818a87aded1330e41d4f334e029633bd056c",
+    "assets/resources/spine/flower-kiss-spider/FlowerKissSpiderPixels.json.meta": "bc289c7abb267bf9e8fff6cc4e92c49b79a3c970673fe5b760591031db6fe3e8",
+    "assets/resources/spine/flower-kiss-spider.meta": "05b5ab4ad4582b6378d5c52a60311dddfd6ff1822cd1a89dd4f0b85263d34511",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFrames.png": "d45ac2499afb3575026526ae86fbcf0ce97e3b96d53e3ff7588c066ce48cbaa5",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFrames.png.meta": "e459f1092a275b0565b286b960f6c17d6ddddf10396585169992b61b7418ccc2",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFramesPixels.atlas": "4e61670c53592305fe3608eefeeadb10578a1672e132291c55ead32da7f4ad2c",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFramesPixels.atlas.meta": "9f699bc6eafdb6bbb03e78f83ae3cf8aeb16cb92e2dc0dcda97622503242ce0b",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFramesPixels.json": "ea637ba392448a395974dda08e8bad73d3385185e6e8ad23f7b69de4661f9793",
+    "assets/resources/spine/flower-kiss-spider-frames/FlowerKissSpiderFramesPixels.json.meta": "ae83b8b3c059e6af57567684aa0977ab80bf38824d52e4dfdc0c5fd1c38ff139",
+    "assets/resources/spine/flower-kiss-spider-frames.meta": "a5e2d78ae9d10cbf27c037806d359b319718df457e481b09755778ab20ea2c32",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png": "ee5b9c7f8df178f1e43fb05625d3871f6ae8b6154d584375d32a36873c6877b1",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png.meta": "da8575e495f76488c98016502a7ab9d215638197145b58707169ee438c427327",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.atlas": "db419f7d54f696ed95f95b4506731cc1589f1ac93560bab03bfea7a50d28b1e0",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.atlas.meta": "ff802036132bf8a1c31bdd46f69fe2c4f0c89e48918240648ed7b671b068d4ed",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json": "c8b8f033ef7aa4e398c90ccfbf25d888dab5ceed747b497ad45b74c37e7e96a5",
+    "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json.meta": "f4b60392b2c870a9c7e1533aeaaeb6b8bee6536587047b5edf549db1a3afe634",
+    "assets/resources/spine/flower-kiss-spider-sideview.meta": "70c59e54c9ee195332fa86c8a0f5bbb694c7916feaff92a9fc009dd4b2608792",
+    "assets/resources/spine/giant-worm/GiantWorm.png": "a3afaa02213389e70e09c12838cf2bc08181a29caba4cd08f862f553e60e4471",
+    "assets/resources/spine/giant-worm/GiantWorm.png.meta": "7cf323c2c324c3e7a28762758ef2bd68f42c8091792fae1834ea8633a520dd71",
+    "assets/resources/spine/giant-worm/GiantWormPixels.atlas": "6c42cbc002494ed654b42f4433a52b4e7796af99ea4108bfa8373446bce9b310",
+    "assets/resources/spine/giant-worm/GiantWormPixels.atlas.meta": "f5c80ef3ee654aab62b47f22fa233aff6ba36b93795259b51a5634b3898d1b2b",
+    "assets/resources/spine/giant-worm/GiantWormPixels.json": "5a1c22c8818114fc0ddfb910c85e0c98135498c2990c550ccf0ebcd0537c6ded",
+    "assets/resources/spine/giant-worm/GiantWormPixels.json.meta": "f1a0d7d1991285db472772d00b1d43d55a4e37acd8ac2982212b513b74d72830",
+    "assets/resources/spine/giant-worm.meta": "534cdf03c4af9ca75326c1ad7be12879c2af6d0d4e32d587f378e7522316d743",
+    "assets/resources/spine/giant-worm-frames/GiantWormFrames.png": "b41edfc69ece46239131809d19aa070e6b37515549a800d67b09198f03c1a94e",
+    "assets/resources/spine/giant-worm-frames/GiantWormFrames.png.meta": "f0fe3711ffa1f1fa79845223056936b159ad476e2a25f5ae58d00e963b8a4d17",
+    "assets/resources/spine/giant-worm-frames/GiantWormFramesPixels.atlas": "76b63b6dbea54404baa51783804deaed946be7f30d9083f8ec59fc1003fe70b5",
+    "assets/resources/spine/giant-worm-frames/GiantWormFramesPixels.atlas.meta": "8d38cb06b744b6a72ea5761bcaaec82b517f2b2c289fe176558a39dcdc345080",
+    "assets/resources/spine/giant-worm-frames/GiantWormFramesPixels.json": "ff892cd7492a67dee3eba01c1e0705a434092e0cdba5c4122e180358e44c2157",
+    "assets/resources/spine/giant-worm-frames/GiantWormFramesPixels.json.meta": "172125702c048d1107df1f5f336a7eb0108eefdaf661b0db1bc9c4564af69b1c",
+    "assets/resources/spine/giant-worm-frames.meta": "c0eef2a7930221586f6c5871ea21aa2697daae2acbba6d39539a27145570c3a5",
+    "assets/resources/spine/black-boar/BlackBoar.png": "4bebc6afa82bc9ca8bc571c62f441cbb721c6be4d2e484889006c725dfbc4d78",
+    "assets/resources/spine/black-boar/BlackBoar.png.meta": "8ed44133cbdf4064b9c186e9ba1bb4b95e47d81df7d20ff804339b32c13a86e4",
+    "assets/resources/spine/black-boar/BlackBoarPixels.atlas": "1dd7264e7cd2e73b79add1f707f68f42f8c690ce6e80bf1f23ba007a3e5ae522",
+    "assets/resources/spine/black-boar/BlackBoarPixels.atlas.meta": "93fac1cf53004c5048ceefb40f572badc107a13d7a5bc9093b82048a23b92c0b",
+    "assets/resources/spine/black-boar/BlackBoarPixels.json": "27e850b12f6017b6ef9598e3f778b9010e730bf195263052b6a21ec4e88b0218",
+    "assets/resources/spine/black-boar/BlackBoarPixels.json.meta": "fd4b375398dea2ce4014d57e1f6caf814e0623a25450d5b00b6924ebd2794b5c",
+    "assets/resources/spine/black-boar.meta": "f85f42a3dddab853c1269942b75aac10116770660a9fdb8e5ba5acabedf671a4",
+    "assets/resources/spine/black-boar-frames/BlackBoarFrames.png": "7618325067eddee95776fa16a7d8f3670b18e05795bc865fe062144f45be8e68",
+    "assets/resources/spine/black-boar-frames/BlackBoarFrames.png.meta": "8e45fd473d0bef333c77a64429db05c6c7170f0eef0588ceb4397d2681ce259e",
+    "assets/resources/spine/black-boar-frames/BlackBoarFramesPixels.atlas": "254348913bf42f2be21790b8c31237f8f2055bb755b01129dff52de91f7c10c4",
+    "assets/resources/spine/black-boar-frames/BlackBoarFramesPixels.atlas.meta": "58633e1562897d31398f0f83dee4c4c77553d36c2f23ead6121784cc66f429ef",
+    "assets/resources/spine/black-boar-frames/BlackBoarFramesPixels.json": "31706754393b82c380558c71e909b996370966eadd97620b963e7d7fe47512ee",
+    "assets/resources/spine/black-boar-frames/BlackBoarFramesPixels.json.meta": "f1377572b0d590a1d022457163c5f645681e13c205dc2d411c7ecd2d2a437c40",
+    "assets/resources/spine/black-boar-frames.meta": "7da89e2eee1ea0a8ae3153c9e5a820addea9a6bff197dda98833e6cb4357dd05",
+    "assets/resources/spine/zuma-leader/ZumaLeader.png": "e533a9a2cbb6ebef01ea111fae3c012f249ac2a5b64b57c345cf00900ca232ca",
+    "assets/resources/spine/zuma-leader/ZumaLeader.png.meta": "57511a277147d2d4cf707422e557bc74e2a136b171822a9ef9f77d0652729144",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas": "c6b18fd34831b4340b1f83f3bbc4c0eeeed750cf86f0ef9a8ec2d88f00623f0d",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas.meta": "7f53eb0c601504d8d1177d02c9d268cd1636760fd14df161af2cd662c789a2c2",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json": "60f636ece7c4b4b5c6ebc24d7a3c348e0c98673e8d8003a563374db9fdedd1f4",
+    "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json.meta": "faa21c33a18e515d16d712ae7837aeec39e98c7cb9ebcbc86b520859e797dc7a",
+    "assets/resources/spine/zuma-leader.meta": "9dbdb380e1d29d914a3d4d7f43def57596059ba1752694478132bea735c4a658",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFrames.png": "553252dd9ea98070b794f011c6f990454d4dc2fa8f24c61163a7f22a96e52e1b",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFrames.png.meta": "ba8d2f41decb6b2c4266556c7df707e744c165c53c402e5adf03c3e2dc598bc3",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFramesPixels.atlas": "cc8f8766e6db8470803e8d04e8f714910474d8fdd6eee2a13ad2a370de34d626",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFramesPixels.atlas.meta": "82d35ffb9ff08d0c6be5aca2e07e91eafa82ae12cccafa0968f316caa5364848",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFramesPixels.json": "b8b743192df090849b859cd75adfe88a73f2b0a1bb1268793090169709fa8f62",
+    "assets/resources/spine/zuma-leader-frames/ZumaLeaderFramesPixels.json.meta": "25fae6cbfe2fa88317cb85964f92fc55829e6b3fd8cfaa98cb18c37762d8e92e",
+    "assets/resources/spine/zuma-leader-frames.meta": "5270321034a68ce2b9a8114be7cf97ef9544a0b80b9074f96fd5f27bc062b764",
+    "assets/resources/spine/fire-dragon-god/FireDragonGod.png": "2b3e10f013961adac2efd1aa70fb9aecd156539d31fd3e413d57a1a3991daec3",
+    "assets/resources/spine/fire-dragon-god/FireDragonGod.png.meta": "0f0908e3f446d30b84cbd7498f44405b47b2fb94bb00039209cc0f710814a815",
+    "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas": "0b311779a1309b10e916a9ddff534cf8ec7600c14b1fb22dca191c2f36b9f142",
+    "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas.meta": "be82d878de07b69397cf473268ae8998454769d00ceb9fe39671b8f8a44268b0",
+    "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json": "e1bd19213fbe86766754cead4874dfd269500b4b6719505db02cf5b5492bed40",
+    "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json.meta": "fa19fc283464178ab7ae285b7d4cbccaceab31162500a880cb5278c68313eb86",
+    "assets/resources/spine/fire-dragon-god.meta": "e6aca4495233d416ba42c602737207473f94119eb471c430e013c83f1196b981",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFrames.png": "9bf5ae483e1b82e96df4a19df04032ddc52b87f34846896595686d99a4debde8",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFrames.png.meta": "8c33a8c41dbc4c5fede71161b847bf6d558a32533bc9f9896956fd3606db0eb9",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFramesPixels.atlas": "0d8a6860743e923845ace6560e206ae7b05c5bb5915e3fc294dd978969fb4690",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFramesPixels.atlas.meta": "c7157cff8c59160269e657f52af6d15ea82f6ab81bd23e249ef0e087e0502acf",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFramesPixels.json": "d3fae6e120ad0bab5191afcaebc5de4875f46cffab8967c1948cb46d1a3320ce",
+    "assets/resources/spine/fire-dragon-god-frames/FireDragonGodFramesPixels.json.meta": "951c650d2408ffc84d746a3f7376f167c930c81ac60a369e9c7440e060ee01bd",
+    "assets/resources/spine/fire-dragon-god-frames.meta": "bfbdca80615286ba269744f2b3e1aa7853cd4ac3eb233542291f4e5949be2aa5",
+    "assets/resources/spine/mir-wolf/MirWolf.png": "c30763511ba2c253bdb65de46fb89b85dbd73abadc214084eb24b2c4fc2b37d6",
+    "assets/resources/spine/mir-wolf/MirWolf.png.meta": "f8c243909f495de5b018f3bb6825651464da6d123c09be901a199f10050a48fa",
+    "assets/resources/spine/mir-wolf/MirWolfPixels.atlas": "fb6410c638d48db371d19f4ccda871bc372cff987397ca1f00d35d21f1f7ee0a",
+    "assets/resources/spine/mir-wolf/MirWolfPixels.atlas.meta": "99069313ecabbba05b607bd25f2135b613c7684c62686e1799855b4beac8ed31",
+    "assets/resources/spine/mir-wolf/MirWolfPixels.skel": "4ca08d71f3b177555f4803fafb30bb81a64a4e1931287c722c6808739070962d",
+    "assets/resources/spine/mir-wolf/MirWolfPixels.skel.meta": "5582e6f47fb9ea4b35bbd80b61a96c3909b85efd2baf9fde25e1706a9eb2d526",
+    "assets/resources/spine/mir-wolf.meta": "864ac1c5155a76bc2dd42d7cbd6ada3f11e43df06daa92b999c0194b2d148f3b",
+    "assets/resources/spine/wolf-frames/WolfFrames.png": "fe43689fd2320a1ff4ed91ff64169e987c143a64fb016909c2857208a2ee9ad1",
+    "assets/resources/spine/wolf-frames/WolfFrames.png.meta": "2eaf343d35430b227bce35ca3f2adf9c5782b06315869191e33e9635dc0e507a",
+    "assets/resources/spine/wolf-frames/WolfFramesPixels.atlas": "0110f3ad21cabd8e24d24fbe068e84eb407ff8c7aa69f70af91493808e2ef46d",
+    "assets/resources/spine/wolf-frames/WolfFramesPixels.atlas.meta": "e10255b748dc45ba4c3f2fc889ba7926b6e3187184155a560034359cf2590249",
+    "assets/resources/spine/wolf-frames/WolfFramesPixels.json": "be424007a5bf4b8c632626b16780bf83de0c443b903ca58e0e7aa26ca012f428",
+    "assets/resources/spine/wolf-frames/WolfFramesPixels.json.meta": "c002fd4fca5ca00e04f3a64f6bcf60910754c1e42b213e9711a1792946c3927b",
+    "assets/resources/spine/wolf-frames.meta": "c579c5b7adf189395b0b7da1484997cf10329eaf3471890540b0b333ee32d640",
+    "assets/resources/spine/hook-cat/HookCat.png": "20c021e9a9a6934cb4a42bf6f59f834f6b8e4bf3f7bd6dded4036a96d880c5ae",
+    "assets/resources/spine/hook-cat/HookCat.png.meta": "539bc6464237faff47484eb2f8873d90f369ed0d99ff60e2e544d42a3506e2ca",
+    "assets/resources/spine/hook-cat/HookCatPixels.atlas": "6c422c8a84c19508e32f04edb187909e32842515de065506cb09249793fea5a1",
+    "assets/resources/spine/hook-cat/HookCatPixels.atlas.meta": "86370f288894a8d86699d9dda29016707ba0b486df47bc0980ed9b037e1e7e43",
+    "assets/resources/spine/hook-cat/HookCatPixels.skel": "cab7f5690e216effac367bda6d726a6778270f3c9e69c9bae4da315e1c673e96",
+    "assets/resources/spine/hook-cat/HookCatPixels.skel.meta": "f4575839a5c54a5e838df10618a868e9a1852ae16c3f7cb84ea997402eb18d0d",
+    "assets/resources/spine/hook-cat.meta": "25a1726b009114abdb9ada9a97fee0b909f29bb0ed0f7ea081d1ede99d18663e",
+    "assets/resources/spine/hook-cat-frames/HookCatFrames.png": "c5b27faa1389e794470a91473c44092c17abc15bdaeca8239c2dbe37c3d67ae8",
+    "assets/resources/spine/hook-cat-frames/HookCatFrames.png.meta": "71540a4425f809d0d280ab937db4c313e3fe9e62357668afd364e6a0ad49a9a2",
+    "assets/resources/spine/hook-cat-frames/HookCatFramesPixels.atlas": "fba0991dba875ba7a029cd8ef74fcc68da80dbc4be8fad58d19fb6f25922cf8d",
+    "assets/resources/spine/hook-cat-frames/HookCatFramesPixels.atlas.meta": "4d99176fd9d667a87204e760214e8d149982823a0a0528f793b65f07c356caaf",
+    "assets/resources/spine/hook-cat-frames/HookCatFramesPixels.json": "a959583bf53e3a819f37d9990c99221be614c656b92f20d9e74ed4d7f71d5004",
+    "assets/resources/spine/hook-cat-frames/HookCatFramesPixels.json.meta": "d1ca28d7b193e9b4119164fc470cf60ad73f5d75a2dab3a3efb8c84c7b543bc5",
+    "assets/resources/spine/hook-cat-frames.meta": "a31a709576cdc4a2a75db0d3b55cdef4e6be4091307c50dc923c11fcc73eb443",
+    "assets/resources/spine/scarecrow/Scarecrow.png": "f527c8956e68d680f22eb7b2a7b9ec8e3d97b8936be58ecf3f7be385a64f6fdb",
+    "assets/resources/spine/scarecrow/Scarecrow.png.meta": "3b36574339decbe54603f4c562e1b372a872c037b394444e45fc1d18274fe17c",
+    "assets/resources/spine/scarecrow/ScarecrowPixels.atlas": "f7038b928e28aba4034a0ee35d6a03a47484a609873ca80603b93b064b0f0733",
+    "assets/resources/spine/scarecrow/ScarecrowPixels.atlas.meta": "abb30d764c9731ebf891febcb6fb806a5db603161d196a8f2a187d142692965d",
+    "assets/resources/spine/scarecrow/ScarecrowPixels.skel": "855360ea439db9db746730e43b229bee080370e8fc48452f9313c07f6f2e051d",
+    "assets/resources/spine/scarecrow/ScarecrowPixels.skel.meta": "758d11042e93f6ac3909bac70125dd31ad2f710cb20c55454b3746e45c2deefe",
+    "assets/resources/spine/scarecrow.meta": "10ad11afcef9096e3f547af365b8a307a4a8be6ad1516074546733db573772bc",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFrames.png": "71ba0d757dac6483ce6d68e69231beedefee6074fb72cffb77a34751d0bd24bb",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFrames.png.meta": "4b6cdcb3e73fceaa9ad885e72c2855a5f07d880c21e1a5398b2bf6962077c05b",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFramesPixels.atlas": "ba78fc89a8032d0b9c1c66b2f7e34032aedb73aa204b8591a62a16791993b599",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFramesPixels.atlas.meta": "e41264e1c050dd62dfe84fe67f7b9418cbf3a7ad9829854d3da2b8ef2bfda979",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFramesPixels.json": "2e425526a3bf66128a605a24da2e623bb68f28d956947560bec7c88e92b141e6",
+    "assets/resources/spine/scarecrow-frames/ScarecrowFramesPixels.json.meta": "312ce5a0fa71b23202f6af3089667f0507f7dffdf6f44a9c7a376385eec78f63",
+    "assets/resources/spine/scarecrow-frames.meta": "f214c182c16db37fdb6a16eb3b4c31ef31bb6691c6a97d58a609702b9a27f03e",
+    "assets/resources/spine/woma-warrior/WomaWarrior.png": "a3f0a060d06d634655ca2e09c3dc1a3c64d5c694b3b9ca0ce9a062042a7c1a11",
+    "assets/resources/spine/woma-warrior/WomaWarrior.png.meta": "1924bd790f52da844096cdd914d0df9eca101f6c9a039ca142ba9e13799f5e44",
+    "assets/resources/spine/woma-warrior/WomaWarriorPixels.atlas": "27da358d13d82190caf01c76cb04203e5545b92cb9d2768c116f4e15c595ba24",
+    "assets/resources/spine/woma-warrior/WomaWarriorPixels.atlas.meta": "48470e0c9dba8b39319d4d2ec3f70abdbf87c716e7ae6355544c5aca30bbbb41",
+    "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel": "8836af900ffb6994929613c0679c360c0c1369fce6dab72a66f2c2d8ea3a1ef1",
+    "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel.meta": "468145294fa7e0d60be4bb0cf84b308b80eca416aa5f10277fe34a92b1011116",
+    "assets/resources/spine/woma-warrior.meta": "f9ccb593ca07453d5a4e866cd63a3e83c439079f18bc532a11cbce0782ef3158",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFrames.png": "177f3005cbed9975f678c327a938d068594977a6868e613f5aa66d9e8881cc10",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFrames.png.meta": "5b0233d8be596253e285c8c966646ff8c87c887b24c03dfb93e21cd6a04a861c",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFramesPixels.atlas": "7b8a4ee84031a33de1688007aa11528d2426f807ec8c084f39d260aae4d99fe6",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFramesPixels.atlas.meta": "b720ddb5b725e1fb19e9cdada917c394b23a0e0de70e2f2101c742a6a0f401c9",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFramesPixels.json": "557c4fb61466360f6a29a490492ff0b55143e1b34333350ba999f8c10767582a",
+    "assets/resources/spine/woma-warrior-frames/WomaWarriorFramesPixels.json.meta": "1534004d8683c2aa4421b5475085dc812dfbdd7120fe8c45f0165790a503b748",
+    "assets/resources/spine/woma-warrior-frames.meta": "24d85d666d92495ec88ed7a6adce12527c47aa31e3fd9c1cd4321470d5b026b8",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png": "2bf769b50527dc506e9754b00828a1468b85674f02f711e2ddafd146b7547424",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuard.png.meta": "95e9de6e3c65fb4d91599faac43b337bf3115e5c9b1ae1189177f5acfa4339fa",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.atlas": "a92305934cbf6b00920f301661740e69dd0636b07bd9825904022f277dbb9308",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.atlas.meta": "88d7713e04bd73cd3ff00ba1522d1a5690f2dc6e550cf2e77bf5c1d1dda45436",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel": "9c964b3a179a9d027fd64108bcccca5f9a15d61b7afa34b7e95b2db7e5bba918",
+    "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel.meta": "2c0bbcd4c4e9a799f6ff1c3fbc1b7343c003f624d217811fbbf974933c0145d0",
+    "assets/resources/spine/hongmo-pig-guard.meta": "47494abf6757aecdbd36eea2956f23c1e2e0f6742174866eb6041f21facf95d2",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFrames.png": "2ca5ff357bd4747e61869e006ca71884d6df2b7c0641cc86cb772a7198001d85",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFrames.png.meta": "699f88d86211aba7a89d1b73e27c6c9ce160520f2ee4e544b75a4229376cd45e",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFramesPixels.atlas": "a16d68e6da5f9cd2903950067fe47fb3bbdd60a6394db68f2af98223bcf81ad2",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFramesPixels.atlas.meta": "c9530509f383862a3303157898efcc682df69b667373738420969ec17dc965a0",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFramesPixels.json": "bb88d5246c3fc05d6f08aa740f3a3c0c02a2d4282e3e3ca20873dee642cc4419",
+    "assets/resources/spine/hongmo-pig-guard-frames/HongmoPigGuardFramesPixels.json.meta": "6780e37f2fe545c59e37a89a4008e9f3ef4dd49d46b5bbea267902b1c342d08b",
+    "assets/resources/spine/hongmo-pig-guard-frames.meta": "ea44722ebe8f3ae66a5aa7cde004b136d28b6bf77f999d28e2c46070927f70ea",
+    "assets/resources/spine/centipede/Centipede.png": "613ec0c5d091f992c08d2555c23e3ec596be2c6523d40265ea613e1dc892a705",
+    "assets/resources/spine/centipede/Centipede.png.meta": "aad90635f1207b2fcb448fcbbf57a5b069c1fc9a3045bdc3bb98efefe99494a3",
+    "assets/resources/spine/centipede/CentipedePixels.atlas": "7f4cd95e35f28e9a2a57280c53ab79c05dbfefb7ff09a474cfb25ffb8b98cd97",
+    "assets/resources/spine/centipede/CentipedePixels.atlas.meta": "ef45bbd308fde5f56369d105b5dab60a0b4e7738cf580e6e059a73de359e3c87",
+    "assets/resources/spine/centipede/CentipedePixels.json": "52f7edb2272982eeba99bda30eae751f565e06ee0bd56d3befb436b2fd2d8a7e",
+    "assets/resources/spine/centipede/CentipedePixels.json.meta": "849ebec424194e9f95c2be8a0d145cc365fa17fd3648299ec92e68019b0456cf",
+    "assets/resources/spine/centipede.meta": "30bfe7af41b3e6d14ecefad742b9b2cf96da8903e126451cfe117da180cc8dd1",
+    "assets/resources/spine/centipede-frames/CentipedeFrames.png": "ac185afacb334d21098b24c681b1d807ef31783219ef4f921c0242f15b5dd145",
+    "assets/resources/spine/centipede-frames/CentipedeFrames.png.meta": "23a909470ed67801ff8b74da6b5326a548b6320261a42dd0d02d40cd591de191",
+    "assets/resources/spine/centipede-frames/CentipedeFramesPixels.atlas": "6593251c75c210e6e54ea71243d678810b69904349e485ac76933ae6221c3297",
+    "assets/resources/spine/centipede-frames/CentipedeFramesPixels.atlas.meta": "84e14a76f4a5e8229f28677a559f950e9023d89426cea5d98ad750fe8962cab3",
+    "assets/resources/spine/centipede-frames/CentipedeFramesPixels.json": "83cb7badebee8394cb54e4e2eb9affa22f970d0d46c14d3a29ef63d6b1492944",
+    "assets/resources/spine/centipede-frames/CentipedeFramesPixels.json.meta": "3ae548f9cba7a0c24b24859ce0c62453545be86e30746043de1982e3ec689118",
+    "assets/resources/spine/centipede-frames.meta": "78cd2cb18a62aec3b10a6bf6ed8541ea26ef652615156d2c649753aa219b8c79",
+    "assets/resources/data/monster-catalog.json": "65dfaac033722b03d8822ea07ecf7ee84a8e2017944c2414c427fded8c95b9d5",
+    "assets/resources/data/monster-pixels.json": "dd0ec0d8a0953b9384229f861d97c9da89f1888eeeb34dc401f82fa08fb407a0",
+    "art-source/monsters/frame-animation-active.json": "6cd7c7fd45d58eeff58c7460b3974e4d765def5a5eede1f4d52f55397bff280d",
+    "resource-manifest.json": "abf077d6b84fb1cca97498a598cb5e90f1ba852fb6ea12fa5a1e70113117e255"
+  },
+  "writes": {
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFrames.png": "1acc8ea040826cd0f4d160c46acab8b76d23024afd5f84e373113b8b6afbdcf7",
+    "art-source/monsters/frame-runtime-masters/1acc8ea040826cd0f4d160c46acab8b76d23024afd5f84e373113b8b6afbdcf7/BlackJawSpiderFrames.png": "1acc8ea040826cd0f4d160c46acab8b76d23024afd5f84e373113b8b6afbdcf7",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.atlas": "9d6dbbb351e3b304071d89176d38ece8acbf1fc0f0be88a82f92bb8c0b1ee363",
+    "art-source/monsters/frame-runtime-masters/9d6dbbb351e3b304071d89176d38ece8acbf1fc0f0be88a82f92bb8c0b1ee363/BlackJawSpiderFramesPixels.atlas": "9d6dbbb351e3b304071d89176d38ece8acbf1fc0f0be88a82f92bb8c0b1ee363",
+    "assets/resources/spine/black-jaw-spider-frames/BlackJawSpiderFramesPixels.json": "cd84d6fcdd91571af79dcc76052c4698164b7fced21d2bcb2939ece0db5476b2",
+    "art-source/monsters/frame-runtime-masters/cd84d6fcdd91571af79dcc76052c4698164b7fced21d2bcb2939ece0db5476b2/BlackJawSpiderFramesPixels.json": "cd84d6fcdd91571af79dcc76052c4698164b7fced21d2bcb2939ece0db5476b2",
+    "assets/resources/spine/sheep-frames/SheepFrames.png": "460cdb37090883cc0e0258ad8e705e0b7ac2df46885e67b3643430ecc11fe225",
+    "art-source/monsters/frame-runtime-masters/460cdb37090883cc0e0258ad8e705e0b7ac2df46885e67b3643430ecc11fe225/SheepFrames.png": "460cdb37090883cc0e0258ad8e705e0b7ac2df46885e67b3643430ecc11fe225",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.atlas": "41930069f3aef0b9bef9851084b994031a043328b783a49f9ac67dbfe29502ef",
+    "art-source/monsters/frame-runtime-masters/41930069f3aef0b9bef9851084b994031a043328b783a49f9ac67dbfe29502ef/SheepFramesPixels.atlas": "41930069f3aef0b9bef9851084b994031a043328b783a49f9ac67dbfe29502ef",
+    "assets/resources/spine/sheep-frames/SheepFramesPixels.json": "35e137af5d33f97f9dd83d6b24d7c820dd60ea0743752b3466052871f6015035",
+    "art-source/monsters/frame-runtime-masters/35e137af5d33f97f9dd83d6b24d7c820dd60ea0743752b3466052871f6015035/SheepFramesPixels.json": "35e137af5d33f97f9dd83d6b24d7c820dd60ea0743752b3466052871f6015035",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png": "e7d3a98f343174e68a8c04f0614b904c7949937889944cd798f0624fde249721",
+    "art-source/monsters/frame-runtime-masters/e7d3a98f343174e68a8c04f0614b904c7949937889944cd798f0624fde249721/SteelFangSpiderNewFrames.png": "e7d3a98f343174e68a8c04f0614b904c7949937889944cd798f0624fde249721",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas": "a796afecafad00f255b79079b218b2773b507a207c27f8f5e504cb59168f5192",
+    "art-source/monsters/frame-runtime-masters/a796afecafad00f255b79079b218b2773b507a207c27f8f5e504cb59168f5192/SteelFangSpiderNewFramesPixels.atlas": "a796afecafad00f255b79079b218b2773b507a207c27f8f5e504cb59168f5192",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json": "ad6d69e183401e9f24421bfe31d22839430d03bdc03d389f79716d330eca4ee5",
+    "art-source/monsters/frame-runtime-masters/ad6d69e183401e9f24421bfe31d22839430d03bdc03d389f79716d330eca4ee5/SteelFangSpiderNewFramesPixels.json": "ad6d69e183401e9f24421bfe31d22839430d03bdc03d389f79716d330eca4ee5",
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": "17df5e2b45c5f815371e8ca2779536f0eeafaf974d11492cc2697d2f8468c502",
+    "art-source/monsters/frame-runtime-masters/17df5e2b45c5f815371e8ca2779536f0eeafaf974d11492cc2697d2f8468c502/DeerFrames-h4-p000.png": "17df5e2b45c5f815371e8ca2779536f0eeafaf974d11492cc2697d2f8468c502",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "8be80c22db9420287f2ffd8185a074b98ec0c6b9214c2f0f228e5bf534b9f6d9",
+    "art-source/monsters/frame-runtime-masters/8be80c22db9420287f2ffd8185a074b98ec0c6b9214c2f0f228e5bf534b9f6d9/DeerFramesPixels.atlas": "8be80c22db9420287f2ffd8185a074b98ec0c6b9214c2f0f228e5bf534b9f6d9",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "9f2702f7a163005e48e516937aacd116679bf7aa0fbdae9b188999f0af41b758",
+    "art-source/monsters/frame-runtime-masters/9f2702f7a163005e48e516937aacd116679bf7aa0fbdae9b188999f0af41b758/DeerFramesPixels.json": "9f2702f7a163005e48e516937aacd116679bf7aa0fbdae9b188999f0af41b758",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": "0bff1d435d6fd0ab46ef8ff3052b00c16d0844bf8149c7dbd9063d03e9a2e13e",
+    "art-source/monsters/frame-runtime-masters/0bff1d435d6fd0ab46ef8ff3052b00c16d0844bf8149c7dbd9063d03e9a2e13e/ScorpionSnakeFrames.png": "0bff1d435d6fd0ab46ef8ff3052b00c16d0844bf8149c7dbd9063d03e9a2e13e",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.atlas": "1c660308985c3c9fc90891114ae858a59d8798e8d3d86ee1bd6786af2e471653",
+    "art-source/monsters/frame-runtime-masters/1c660308985c3c9fc90891114ae858a59d8798e8d3d86ee1bd6786af2e471653/ScorpionSnakeFramesPixels.atlas": "1c660308985c3c9fc90891114ae858a59d8798e8d3d86ee1bd6786af2e471653",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.json": "f79da632fc114902dd48388ab9d890b8c221b8cb2a2ccf491c6e6b11600bcee3",
+    "art-source/monsters/frame-runtime-masters/f79da632fc114902dd48388ab9d890b8c221b8cb2a2ccf491c6e6b11600bcee3/ScorpionSnakeFramesPixels.json": "f79da632fc114902dd48388ab9d890b8c221b8cb2a2ccf491c6e6b11600bcee3",
+    "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "13511930b2d9d84e4c0bcd9bf86c08d9d132ceef4dda843243784e2bbb6041cf",
+    "art-source/monsters/frame-runtime-masters/13511930b2d9d84e4c0bcd9bf86c08d9d132ceef4dda843243784e2bbb6041cf/RedBoarFrames-h4-p000.png": "13511930b2d9d84e4c0bcd9bf86c08d9d132ceef4dda843243784e2bbb6041cf",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "9c695f69e1f24506d68db3b402353a53f01908711428671ff5ba09a6c88ac1c4",
+    "art-source/monsters/frame-runtime-masters/9c695f69e1f24506d68db3b402353a53f01908711428671ff5ba09a6c88ac1c4/RedBoarFramesPixels.atlas": "9c695f69e1f24506d68db3b402353a53f01908711428671ff5ba09a6c88ac1c4",
+    "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "5e2f21538303087d91341189bf4bb5811cfc51509d69645359d52e7538efafdb",
+    "art-source/monsters/frame-runtime-masters/5e2f21538303087d91341189bf4bb5811cfc51509d69645359d52e7538efafdb/RedBoarFramesPixels.json": "5e2f21538303087d91341189bf4bb5811cfc51509d69645359d52e7538efafdb",
+    "assets/resources/spine/scorpion-frames/ScorpionFrames-h4-p000.png": "5a8f2ee9186596579bd5ed7e7a3986f852d09afef9d1a7713facdfc5930d8653",
+    "art-source/monsters/frame-runtime-masters/5a8f2ee9186596579bd5ed7e7a3986f852d09afef9d1a7713facdfc5930d8653/ScorpionFrames-h4-p000.png": "5a8f2ee9186596579bd5ed7e7a3986f852d09afef9d1a7713facdfc5930d8653",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.atlas": "12506c17c9957bcc9583fa9aa9862797d27f262a72fb5b5e5996826a619caccc",
+    "art-source/monsters/frame-runtime-masters/12506c17c9957bcc9583fa9aa9862797d27f262a72fb5b5e5996826a619caccc/ScorpionFramesPixels.atlas": "12506c17c9957bcc9583fa9aa9862797d27f262a72fb5b5e5996826a619caccc",
+    "assets/resources/spine/scorpion-frames/ScorpionFramesPixels.json": "930e6de8ad8c4e120a387b63ab27f112531fff6c97e82b9983bdcd1c4f813733",
+    "art-source/monsters/frame-runtime-masters/930e6de8ad8c4e120a387b63ab27f112531fff6c97e82b9983bdcd1c4f813733/ScorpionFramesPixels.json": "930e6de8ad8c4e120a387b63ab27f112531fff6c97e82b9983bdcd1c4f813733",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "763ef88164ac571b78be1e23a8e91cb7e921da990ac80e89a3088c5bd72c30cf",
+    "art-source/monsters/frame-runtime-masters/763ef88164ac571b78be1e23a8e91cb7e921da990ac80e89a3088c5bd72c30cf/WhiteBoarFrames-h4-p000.png": "763ef88164ac571b78be1e23a8e91cb7e921da990ac80e89a3088c5bd72c30cf",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "d70b6eb258a6ee7e0a04a29215e971e2171aff6242dbdd17743cb39de63c0389",
+    "art-source/monsters/frame-runtime-masters/d70b6eb258a6ee7e0a04a29215e971e2171aff6242dbdd17743cb39de63c0389/WhiteBoarFramesPixels.atlas": "d70b6eb258a6ee7e0a04a29215e971e2171aff6242dbdd17743cb39de63c0389",
+    "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "4987cd2be993f0b56316a55d44baca88c771b399d629328bb44c1409a5ed8e4d",
+    "art-source/monsters/frame-runtime-masters/4987cd2be993f0b56316a55d44baca88c771b399d629328bb44c1409a5ed8e4d/WhiteBoarFramesPixels.json": "4987cd2be993f0b56316a55d44baca88c771b399d629328bb44c1409a5ed8e4d",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFrames.png": "20bcbe5ca6fb2aa21e7ec2fc828e092c3fcf90f06346e554c21ff103361bf36d",
+    "art-source/monsters/frame-runtime-masters/20bcbe5ca6fb2aa21e7ec2fc828e092c3fcf90f06346e554c21ff103361bf36d/NiumoGuardFrames.png": "20bcbe5ca6fb2aa21e7ec2fc828e092c3fcf90f06346e554c21ff103361bf36d",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.atlas": "79e0a35ce6196658fc72d1d323c73298c39781a5a5db6f825d134583a9f46543",
+    "art-source/monsters/frame-runtime-masters/79e0a35ce6196658fc72d1d323c73298c39781a5a5db6f825d134583a9f46543/NiumoGuardFramesPixels.atlas": "79e0a35ce6196658fc72d1d323c73298c39781a5a5db6f825d134583a9f46543",
+    "assets/resources/spine/niumo-guard-frames/NiumoGuardFramesPixels.json": "5a60f10d042bf798e8cee351d1ccbcfcff6761e4394828d86c8b4574159bb6c9",
+    "art-source/monsters/frame-runtime-masters/5a60f10d042bf798e8cee351d1ccbcfcff6761e4394828d86c8b4574159bb6c9/NiumoGuardFramesPixels.json": "5a60f10d042bf798e8cee351d1ccbcfcff6761e4394828d86c8b4574159bb6c9",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "df89cea68ba3e099b8dcb83ba9c852c8524ae8203cfb9ee7f69a3c8a2c238dd5",
+    "art-source/monsters/frame-runtime-masters/df89cea68ba3e099b8dcb83ba9c852c8524ae8203cfb9ee7f69a3c8a2c238dd5/WomaGuardFrames-h4-p000.png": "df89cea68ba3e099b8dcb83ba9c852c8524ae8203cfb9ee7f69a3c8a2c238dd5",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "6cc65ea3ac7147945e2581bb35b51e7eaba0c59f9d72b426cb200f96511c8c68",
+    "art-source/monsters/frame-runtime-masters/6cc65ea3ac7147945e2581bb35b51e7eaba0c59f9d72b426cb200f96511c8c68/WomaGuardFramesPixels.atlas": "6cc65ea3ac7147945e2581bb35b51e7eaba0c59f9d72b426cb200f96511c8c68",
+    "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "8f2b632a070d5cfce0541bc8fa24cc7d17e44bc08c43ef84f179f7f1ffbaaa17",
+    "art-source/monsters/frame-runtime-masters/8f2b632a070d5cfce0541bc8fa24cc7d17e44bc08c43ef84f179f7f1ffbaaa17/WomaGuardFramesPixels.json": "8f2b632a070d5cfce0541bc8fa24cc7d17e44bc08c43ef84f179f7f1ffbaaa17",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b",
+    "art-source/monsters/frame-runtime-masters/f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b/NiutoumoFrames.png": "f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e",
+    "art-source/monsters/frame-runtime-masters/28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e/NiutoumoFramesPixels.atlas": "28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69",
+    "art-source/monsters/frame-runtime-masters/99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69/NiutoumoFramesPixels.json": "99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFrames-h4-p000.png": "16daeefb20de6276c00062c64adaf7cfa35f46b98c43d13d289d928008620fd4",
+    "art-source/monsters/frame-runtime-masters/16daeefb20de6276c00062c64adaf7cfa35f46b98c43d13d289d928008620fd4/WomaWarlordFrames-h4-p000.png": "16daeefb20de6276c00062c64adaf7cfa35f46b98c43d13d289d928008620fd4",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.atlas": "cb55fbbce75a90a8dee6de56811ca9b924d3b566d1dd0164e654314955362c1f",
+    "art-source/monsters/frame-runtime-masters/cb55fbbce75a90a8dee6de56811ca9b924d3b566d1dd0164e654314955362c1f/WomaWarlordFramesPixels.atlas": "cb55fbbce75a90a8dee6de56811ca9b924d3b566d1dd0164e654314955362c1f",
+    "assets/resources/spine/woma-warlord-frames/WomaWarlordFramesPixels.json": "7f7d544d3eb8d778c0a269dbbd3195ec2a7b6fc8e273a616d23e74cddbdddd28",
+    "art-source/monsters/frame-runtime-masters/7f7d544d3eb8d778c0a269dbbd3195ec2a7b6fc8e273a616d23e74cddbdddd28/WomaWarlordFramesPixels.json": "7f7d544d3eb8d778c0a269dbbd3195ec2a7b6fc8e273a616d23e74cddbdddd28",
+    "assets/resources/spine/orc-frames/OrcFrames.png": "630b3d6a9ff20587803a9fbf6997a38881fc28754d5c6f5b442a58d71e482d0b",
+    "art-source/monsters/frame-runtime-masters/630b3d6a9ff20587803a9fbf6997a38881fc28754d5c6f5b442a58d71e482d0b/OrcFrames.png": "630b3d6a9ff20587803a9fbf6997a38881fc28754d5c6f5b442a58d71e482d0b",
+    "assets/resources/spine/orc-frames/OrcFramesPixels.atlas": "7d6433d15d7ce13c88bf5d62629e2eef1ee537a19016af89bdb9ab8c96907d2a",
+    "art-source/monsters/frame-runtime-masters/7d6433d15d7ce13c88bf5d62629e2eef1ee537a19016af89bdb9ab8c96907d2a/OrcFramesPixels.atlas": "7d6433d15d7ce13c88bf5d62629e2eef1ee537a19016af89bdb9ab8c96907d2a",
+    "assets/resources/spine/orc-frames/OrcFramesPixels.json": "faebb123a9410cc98ec271f8609781f1dbd61f2466a43ff833780985710907f0",
+    "art-source/monsters/frame-runtime-masters/faebb123a9410cc98ec271f8609781f1dbd61f2466a43ff833780985710907f0/OrcFramesPixels.json": "faebb123a9410cc98ec271f8609781f1dbd61f2466a43ff833780985710907f0",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFrames.png": "72f604010c54bcaceb00caa6237e8d70e1d7a785fe31beda949d6f3e342351ab",
+    "art-source/monsters/frame-runtime-masters/72f604010c54bcaceb00caa6237e8d70e1d7a785fe31beda949d6f3e342351ab/ZumaStatueFrames.png": "72f604010c54bcaceb00caa6237e8d70e1d7a785fe31beda949d6f3e342351ab",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFramesPixels.atlas": "9992cb468d599fb3e6eac3c27e412ab003424653d08f185ad7a935341d6efddd",
+    "art-source/monsters/frame-runtime-masters/9992cb468d599fb3e6eac3c27e412ab003424653d08f185ad7a935341d6efddd/ZumaStatueFramesPixels.atlas": "9992cb468d599fb3e6eac3c27e412ab003424653d08f185ad7a935341d6efddd",
+    "assets/resources/spine/zuma-statue-frames/ZumaStatueFramesPixels.json": "44dfb72b09fd983e29057d361f5b6a6806a9e0f807435a38aa595ef92c042351",
+    "art-source/monsters/frame-runtime-masters/44dfb72b09fd983e29057d361f5b6a6806a9e0f807435a38aa595ef92c042351/ZumaStatueFramesPixels.json": "44dfb72b09fd983e29057d361f5b6a6806a9e0f807435a38aa595ef92c042351",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFrames-h4-p000.png": "2e371e499b48808cac6b2f037ec931643522818514e68671a5abe2bd4478a123",
+    "art-source/monsters/frame-runtime-masters/2e371e499b48808cac6b2f037ec931643522818514e68671a5abe2bd4478a123/ZumaGuardianFrames-h4-p000.png": "2e371e499b48808cac6b2f037ec931643522818514e68671a5abe2bd4478a123",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.atlas": "83464008b5018613b19ff728c8b69210429ada24a989add7db24c9f39f102d7a",
+    "art-source/monsters/frame-runtime-masters/83464008b5018613b19ff728c8b69210429ada24a989add7db24c9f39f102d7a/ZumaGuardianFramesPixels.atlas": "83464008b5018613b19ff728c8b69210429ada24a989add7db24c9f39f102d7a",
+    "assets/resources/spine/zuma-guardian-frames/ZumaGuardianFramesPixels.json": "f2b14978fe5a1d35e319b324bacfe18506058f3409b076c67d28e128efca7c95",
+    "art-source/monsters/frame-runtime-masters/f2b14978fe5a1d35e319b324bacfe18506058f3409b076c67d28e128efca7c95/ZumaGuardianFramesPixels.json": "f2b14978fe5a1d35e319b324bacfe18506058f3409b076c67d28e128efca7c95",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": "56763cff617be142347d1e8e83b19e94d78addc5a6d71af986026d54709a00f6",
+    "art-source/monsters/frame-runtime-masters/56763cff617be142347d1e8e83b19e94d78addc5a6d71af986026d54709a00f6/EvilCentipedeFrames-h4-p000.png": "56763cff617be142347d1e8e83b19e94d78addc5a6d71af986026d54709a00f6",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas": "9ef6f779bf4700d8fd1c39a0daf28dbafa1563745a0644785cc002bce352fcb6",
+    "art-source/monsters/frame-runtime-masters/9ef6f779bf4700d8fd1c39a0daf28dbafa1563745a0644785cc002bce352fcb6/EvilCentipedeFramesPixels.atlas": "9ef6f779bf4700d8fd1c39a0daf28dbafa1563745a0644785cc002bce352fcb6",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json": "bebfdb48ddeb14cb85b2caa83f363e0ee58ede695feb6ba23d03b6355e9f0af7",
+    "art-source/monsters/frame-runtime-masters/bebfdb48ddeb14cb85b2caa83f363e0ee58ede695feb6ba23d03b6355e9f0af7/EvilCentipedeFramesPixels.json": "bebfdb48ddeb14cb85b2caa83f363e0ee58ede695feb6ba23d03b6355e9f0af7",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFrames.png": "ddb5a25c267c2b66f68db8dfed48320bc9d49c1a44342288f395bd354593fccb",
+    "art-source/monsters/frame-runtime-masters/ddb5a25c267c2b66f68db8dfed48320bc9d49c1a44342288f395bd354593fccb/CorpseKingFrames.png": "ddb5a25c267c2b66f68db8dfed48320bc9d49c1a44342288f395bd354593fccb",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.atlas": "38a0ad29922ca40d54f5db3650d991b7557d7c87defe376ee9aa1fbfa4db59bd",
+    "art-source/monsters/frame-runtime-masters/38a0ad29922ca40d54f5db3650d991b7557d7c87defe376ee9aa1fbfa4db59bd/CorpseKingFramesPixels.atlas": "38a0ad29922ca40d54f5db3650d991b7557d7c87defe376ee9aa1fbfa4db59bd",
+    "assets/resources/spine/corpse-king-frames/CorpseKingFramesPixels.json": "2d80ff4a56f3cba41486598e522f2c79167569791f363b3d045239ec2ca40797",
+    "art-source/monsters/frame-runtime-masters/2d80ff4a56f3cba41486598e522f2c79167569791f363b3d045239ec2ca40797/CorpseKingFramesPixels.json": "2d80ff4a56f3cba41486598e522f2c79167569791f363b3d045239ec2ca40797",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFrames-h4-p000.png": "966ee5169246f1db3af40928b30857899b3108b7b6fb9f438f1da70de9561df0",
+    "art-source/monsters/frame-runtime-masters/966ee5169246f1db3af40928b30857899b3108b7b6fb9f438f1da70de9561df0/NiumoKingFrames-h4-p000.png": "966ee5169246f1db3af40928b30857899b3108b7b6fb9f438f1da70de9561df0",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.atlas": "8b2e862f03516478b3a675f06a2bb51a20fad5289f542bf63d6915781389200c",
+    "art-source/monsters/frame-runtime-masters/8b2e862f03516478b3a675f06a2bb51a20fad5289f542bf63d6915781389200c/NiumoKingFramesPixels.atlas": "8b2e862f03516478b3a675f06a2bb51a20fad5289f542bf63d6915781389200c",
+    "assets/resources/spine/niumo-king-frames/NiumoKingFramesPixels.json": "e7771e3a706910050ebf9083a894df34ad430accdaf4ab3cf3aa14a01335025a",
+    "art-source/monsters/frame-runtime-masters/e7771e3a706910050ebf9083a894df34ad430accdaf4ab3cf3aa14a01335025a/NiumoKingFramesPixels.json": "e7771e3a706910050ebf9083a894df34ad430accdaf4ab3cf3aa14a01335025a",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFrames-h4-p000.png": "34c0e2893d99b230fac75c2409f55a6d816440be3c2d73da8c79828a75374e95",
+    "art-source/monsters/frame-runtime-masters/34c0e2893d99b230fac75c2409f55a6d816440be3c2d73da8c79828a75374e95/HuangquanLeaderFrames-h4-p000.png": "34c0e2893d99b230fac75c2409f55a6d816440be3c2d73da8c79828a75374e95",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels-half-1.png": "8ed78056613d9ff4190ac4617d336b7239f7546e204b7a324a6753f2c5e31044",
+    "art-source/monsters/frame-runtime-masters/8ed78056613d9ff4190ac4617d336b7239f7546e204b7a324a6753f2c5e31044/HuangquanLeaderFramesPixels-half-1.png": "8ed78056613d9ff4190ac4617d336b7239f7546e204b7a324a6753f2c5e31044",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.atlas": "a9632ed7c3e4ee3d1c7d651c373867022d2b322ddf8db58f3f0c2c9888e0e00b",
+    "art-source/monsters/frame-runtime-masters/a9632ed7c3e4ee3d1c7d651c373867022d2b322ddf8db58f3f0c2c9888e0e00b/HuangquanLeaderFramesPixels.atlas": "a9632ed7c3e4ee3d1c7d651c373867022d2b322ddf8db58f3f0c2c9888e0e00b",
+    "assets/resources/spine/huangquan-leader-frames/HuangquanLeaderFramesPixels.json": "9712fdc21abf79574ce24253b39c18edce25a8ef71daeecab7ff2443be46b31b",
+    "art-source/monsters/frame-runtime-masters/9712fdc21abf79574ce24253b39c18edce25a8ef71daeecab7ff2443be46b31b/HuangquanLeaderFramesPixels.json": "9712fdc21abf79574ce24253b39c18edce25a8ef71daeecab7ff2443be46b31b",
+    "assets/resources/data/monster-catalog.json": "87ef7c62413a7ec0a724fa662cb9908e7ddef19be7dfd04b8415a6de0e90dd9c",
+    "assets/resources/data/monster-pixels.json": "981329cc843407475fdaa04e1afc2935e0cafcc8b9c20c2149e5f4a55a24d309",
+    "art-source/monsters/frame-runtime-masters/87ef7c62413a7ec0a724fa662cb9908e7ddef19be7dfd04b8415a6de0e90dd9c/monster-catalog.json": "87ef7c62413a7ec0a724fa662cb9908e7ddef19be7dfd04b8415a6de0e90dd9c",
+    "art-source/monsters/frame-runtime-masters/981329cc843407475fdaa04e1afc2935e0cafcc8b9c20c2149e5f4a55a24d309/monster-pixels.json": "981329cc843407475fdaa04e1afc2935e0cafcc8b9c20c2149e5f4a55a24d309",
+    "art-source/monsters/frame-animation-active.json": "46c876eab47680d1d6bcf0a8729fbdc5253bd27063d0c3282e0346b18c8f97f1",
+    "resource-manifest.json": "e7ce7977671b9fe2e6daca9852ae00b740c4dba0543b2f14168b72d413a3ceeb"
+  },
+  "archive": {
+    "assets/resources/spine/chicken": [
+      "Chicken.atlas",
+      "Chicken.atlas.meta",
+      "Chicken.json",
+      "Chicken.json.meta",
+      "Chicken.png",
+      "Chicken.png.meta",
+      "ChickenPixels.atlas",
+      "ChickenPixels.atlas.meta",
+      "ChickenPixels.json",
+      "ChickenPixels.json.meta"
+    ],
+    "assets/resources/spine/chicken-frames": [
+      "ChickenFrames.png",
+      "ChickenFrames.png.meta",
+      "ChickenFramesPixels.atlas",
+      "ChickenFramesPixels.atlas.meta",
+      "ChickenFramesPixels.json",
+      "ChickenFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/red-snake": [
+      "RedSnake.atlas",
+      "RedSnake.atlas.meta",
+      "RedSnake.png",
+      "RedSnake.png.meta",
+      "RedSnake.skel",
+      "RedSnake.skel.meta",
+      "RedSnakePixels.atlas",
+      "RedSnakePixels.atlas.meta",
+      "RedSnakePixels.skel",
+      "RedSnakePixels.skel.meta"
+    ],
+    "assets/resources/spine/red-snake-frames": [
+      "RedSnakeFrames.png",
+      "RedSnakeFrames.png.meta",
+      "RedSnakeFramesPixels.atlas",
+      "RedSnakeFramesPixels.atlas.meta",
+      "RedSnakeFramesPixels.json",
+      "RedSnakeFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/red-snake-approved-20261103": [
+      "RedSnake.png",
+      "RedSnake.png.meta",
+      "RedSnakePixels.atlas",
+      "RedSnakePixels.atlas.meta",
+      "RedSnakePixels.json",
+      "RedSnakePixels.json.meta"
+    ],
+    "assets/resources/spine/red-snake-compact-20261104": [
+      "RedSnakeCompact.png",
+      "RedSnakeCompact.png.meta",
+      "RedSnakeCompactPixels.atlas",
+      "RedSnakeCompactPixels.atlas.meta",
+      "RedSnakeCompactPixels.skel",
+      "RedSnakeCompactPixels.skel.meta"
+    ],
+    "assets/resources/spine/red-snake-flat-face": [
+      "RedSnake.png",
+      "RedSnake.png.meta",
+      "RedSnakePixels.atlas",
+      "RedSnakePixels.atlas.meta",
+      "RedSnakePixels.skel",
+      "RedSnakePixels.skel.meta"
+    ],
+    "assets/resources/spine/flower-kiss-spider": [
+      "FlowerKissSpider.png",
+      "FlowerKissSpider.png.meta",
+      "FlowerKissSpiderPixels.atlas",
+      "FlowerKissSpiderPixels.atlas.meta",
+      "FlowerKissSpiderPixels.json",
+      "FlowerKissSpiderPixels.json.meta"
+    ],
+    "assets/resources/spine/flower-kiss-spider-frames": [
+      "FlowerKissSpiderFrames.png",
+      "FlowerKissSpiderFrames.png.meta",
+      "FlowerKissSpiderFramesPixels.atlas",
+      "FlowerKissSpiderFramesPixels.atlas.meta",
+      "FlowerKissSpiderFramesPixels.json",
+      "FlowerKissSpiderFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/flower-kiss-spider-sideview": [
+      "FlowerKissSpider.png",
+      "FlowerKissSpider.png.meta",
+      "FlowerKissSpiderPixels.atlas",
+      "FlowerKissSpiderPixels.atlas.meta",
+      "FlowerKissSpiderPixels.json",
+      "FlowerKissSpiderPixels.json.meta"
+    ],
+    "assets/resources/spine/giant-worm": [
+      "GiantWorm.png",
+      "GiantWorm.png.meta",
+      "GiantWormPixels.atlas",
+      "GiantWormPixels.atlas.meta",
+      "GiantWormPixels.json",
+      "GiantWormPixels.json.meta"
+    ],
+    "assets/resources/spine/giant-worm-frames": [
+      "GiantWormFrames.png",
+      "GiantWormFrames.png.meta",
+      "GiantWormFramesPixels.atlas",
+      "GiantWormFramesPixels.atlas.meta",
+      "GiantWormFramesPixels.json",
+      "GiantWormFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/black-boar": [
+      "BlackBoar.png",
+      "BlackBoar.png.meta",
+      "BlackBoarPixels.atlas",
+      "BlackBoarPixels.atlas.meta",
+      "BlackBoarPixels.json",
+      "BlackBoarPixels.json.meta"
+    ],
+    "assets/resources/spine/black-boar-frames": [
+      "BlackBoarFrames.png",
+      "BlackBoarFrames.png.meta",
+      "BlackBoarFramesPixels.atlas",
+      "BlackBoarFramesPixels.atlas.meta",
+      "BlackBoarFramesPixels.json",
+      "BlackBoarFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/zuma-leader": [
+      "ZumaLeader.png",
+      "ZumaLeader.png.meta",
+      "ZumaLeaderPixels.atlas",
+      "ZumaLeaderPixels.atlas.meta",
+      "ZumaLeaderPixels.json",
+      "ZumaLeaderPixels.json.meta"
+    ],
+    "assets/resources/spine/zuma-leader-frames": [
+      "ZumaLeaderFrames.png",
+      "ZumaLeaderFrames.png.meta",
+      "ZumaLeaderFramesPixels.atlas",
+      "ZumaLeaderFramesPixels.atlas.meta",
+      "ZumaLeaderFramesPixels.json",
+      "ZumaLeaderFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/fire-dragon-god": [
+      "FireDragonGod.png",
+      "FireDragonGod.png.meta",
+      "FireDragonGodPixels.atlas",
+      "FireDragonGodPixels.atlas.meta",
+      "FireDragonGodPixels.json",
+      "FireDragonGodPixels.json.meta"
+    ],
+    "assets/resources/spine/fire-dragon-god-frames": [
+      "FireDragonGodFrames.png",
+      "FireDragonGodFrames.png.meta",
+      "FireDragonGodFramesPixels.atlas",
+      "FireDragonGodFramesPixels.atlas.meta",
+      "FireDragonGodFramesPixels.json",
+      "FireDragonGodFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/mir-wolf": [
+      "MirWolf.png",
+      "MirWolf.png.meta",
+      "MirWolfPixels.atlas",
+      "MirWolfPixels.atlas.meta",
+      "MirWolfPixels.skel",
+      "MirWolfPixels.skel.meta"
+    ],
+    "assets/resources/spine/wolf-frames": [
+      "WolfFrames.png",
+      "WolfFrames.png.meta",
+      "WolfFramesPixels.atlas",
+      "WolfFramesPixels.atlas.meta",
+      "WolfFramesPixels.json",
+      "WolfFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/hook-cat": [
+      "HookCat.png",
+      "HookCat.png.meta",
+      "HookCatPixels.atlas",
+      "HookCatPixels.atlas.meta",
+      "HookCatPixels.skel",
+      "HookCatPixels.skel.meta"
+    ],
+    "assets/resources/spine/hook-cat-frames": [
+      "HookCatFrames.png",
+      "HookCatFrames.png.meta",
+      "HookCatFramesPixels.atlas",
+      "HookCatFramesPixels.atlas.meta",
+      "HookCatFramesPixels.json",
+      "HookCatFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/scarecrow": [
+      "Scarecrow.png",
+      "Scarecrow.png.meta",
+      "ScarecrowPixels.atlas",
+      "ScarecrowPixels.atlas.meta",
+      "ScarecrowPixels.skel",
+      "ScarecrowPixels.skel.meta"
+    ],
+    "assets/resources/spine/scarecrow-frames": [
+      "ScarecrowFrames.png",
+      "ScarecrowFrames.png.meta",
+      "ScarecrowFramesPixels.atlas",
+      "ScarecrowFramesPixels.atlas.meta",
+      "ScarecrowFramesPixels.json",
+      "ScarecrowFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/woma-warrior": [
+      "WomaWarrior.png",
+      "WomaWarrior.png.meta",
+      "WomaWarriorPixels.atlas",
+      "WomaWarriorPixels.atlas.meta",
+      "WomaWarriorPixels.skel",
+      "WomaWarriorPixels.skel.meta"
+    ],
+    "assets/resources/spine/woma-warrior-frames": [
+      "WomaWarriorFrames.png",
+      "WomaWarriorFrames.png.meta",
+      "WomaWarriorFramesPixels.atlas",
+      "WomaWarriorFramesPixels.atlas.meta",
+      "WomaWarriorFramesPixels.json",
+      "WomaWarriorFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/hongmo-pig-guard": [
+      "HongmoPigGuard.png",
+      "HongmoPigGuard.png.meta",
+      "HongmoPigGuardPixels.atlas",
+      "HongmoPigGuardPixels.atlas.meta",
+      "HongmoPigGuardPixels.skel",
+      "HongmoPigGuardPixels.skel.meta"
+    ],
+    "assets/resources/spine/hongmo-pig-guard-frames": [
+      "HongmoPigGuardFrames.png",
+      "HongmoPigGuardFrames.png.meta",
+      "HongmoPigGuardFramesPixels.atlas",
+      "HongmoPigGuardFramesPixels.atlas.meta",
+      "HongmoPigGuardFramesPixels.json",
+      "HongmoPigGuardFramesPixels.json.meta"
+    ],
+    "assets/resources/spine/centipede": [
+      "Centipede.png",
+      "Centipede.png.meta",
+      "CentipedePixels.atlas",
+      "CentipedePixels.atlas.meta",
+      "CentipedePixels.json",
+      "CentipedePixels.json.meta"
+    ],
+    "assets/resources/spine/centipede-frames": [
+      "CentipedeFrames.png",
+      "CentipedeFrames.png.meta",
+      "CentipedeFramesPixels.atlas",
+      "CentipedeFramesPixels.atlas.meta",
+      "CentipedeFramesPixels.json",
+      "CentipedeFramesPixels.json.meta"
+    ]
+  },
+  "removedFiles": 218,
+  "removedBytes": 92623271,
+  "removedAssetUuids": [
+    "0eebb8ad-e752-5452-be05-5e72f0fdefaf",
+    "d96f1d55-1a44-5cd3-84ea-ca030f868ab8",
+    "5ea10f1d-899e-544f-bdd0-7c5b1475888a",
+    "5ea10f1d-899e-544f-bdd0-7c5b1475888a@6c48a",
+    "388dbf71-4d48-5ba9-af2c-745d47bc561a",
+    "3b19262b-de05-5f91-a8cb-14d27243efed",
+    "0db6a4a4-4479-5f68-8677-de0ce849ad6f",
+    "09d16028-3dc5-5416-8d1c-47c0ee1f1c23",
+    "09d16028-3dc5-5416-8d1c-47c0ee1f1c23@6c48a",
+    "19b39f9c-72af-5278-83c7-2b1310f8ed35",
+    "cc957d44-20c1-5d15-af52-b0b5dbd485d5",
+    "f972aff9-e376-55db-a5e5-1a8b1b716b5a",
+    "f8a6b031-918e-5d8f-8482-426332529d4e",
+    "ba62fd6e-db09-56fa-8a85-6e39abbd981f",
+    "ba62fd6e-db09-56fa-8a85-6e39abbd981f@6c48a",
+    "e3cda163-e1de-50b8-947e-cea4969bbb15",
+    "0133c03f-5b68-5fa4-a9ba-982c0458ad31",
+    "2127c653-aa65-575f-af36-2434dcae548c",
+    "c88a55eb-0b1e-586b-92bc-66c4f0e0b95c",
+    "f82adce3-2fe1-58a3-84c8-0eca42b6a42d",
+    "f82adce3-2fe1-58a3-84c8-0eca42b6a42d@6c48a",
+    "05ece7e7-f35e-5d45-8817-163b31ea377a",
+    "8edd6bdd-8728-5947-ab8c-998eff68443e",
+    "d70e5fa8-ea4a-5a3a-8f7d-2e8f71d1fa09",
+    "1a84cddd-14ea-5e6a-b890-60557db227c8",
+    "1a84cddd-14ea-5e6a-b890-60557db227c8@6c48a",
+    "03aa3fb8-8b0c-525e-a15a-e2fe1f5bdcd5",
+    "170398e8-377d-5d90-b7b2-3433477f794a",
+    "aeca1ca9-511c-57a1-b739-3b94435ca686",
+    "8fb3fade-2c77-5772-88a5-b065109fd861",
+    "8fb3fade-2c77-5772-88a5-b065109fd861@6c48a",
+    "16e4e221-bb1d-5977-bf9c-d20b8125137f",
+    "cfcf68cb-cc69-5805-9f6f-6242fa99fd23",
+    "43b81192-51f9-5f99-929d-1608a5d6518c",
+    "fa2982d2-91ab-59a7-a1e0-2729b1605398",
+    "fa2982d2-91ab-59a7-a1e0-2729b1605398@6c48a",
+    "328c79b7-d658-52c4-9d8d-ea6e23d6b7bb",
+    "4aef2c1f-f93d-5f74-8cd9-c59471e2d9b2",
+    "8d9878d2-0de7-548f-a3a0-26a361e10879",
+    "da3558b6-249a-5b61-9ce8-8a3338afc9ab",
+    "da3558b6-249a-5b61-9ce8-8a3338afc9ab@6c48a",
+    "346af994-d380-582f-bfb5-7d3bedab8e80",
+    "f7c960ce-4174-591a-990e-0a132a8ada9d",
+    "4f8fd2da-fa5c-562f-8058-479ea213a0e7",
+    "d9169103-818f-5300-bf13-c4f5ae6fd6e6",
+    "d9169103-818f-5300-bf13-c4f5ae6fd6e6@6c48a",
+    "c37d010a-5432-5b62-a615-594cbc35d178",
+    "0a359081-4f82-58dc-98a7-cb02b57b3a7f",
+    "4c7623c9-3d08-51da-98a9-6ddc798f673a",
+    "9d74d4ec-354d-5021-baae-f10b874f2d96",
+    "9d74d4ec-354d-5021-baae-f10b874f2d96@6c48a",
+    "ec8879e5-f9f2-57bd-9d8a-76e36bd2ef38",
+    "aaded5af-20f5-53d5-bf19-598f83ab8405",
+    "9755ba35-80c2-50b9-b98b-6e0cd4dcf083",
+    "0e23b013-5069-5236-822b-2135e3877b49",
+    "0e23b013-5069-5236-822b-2135e3877b49@6c48a",
+    "04439688-20f6-5d1b-a111-cd18f25a45d8",
+    "c54caab6-552b-53b7-bee2-14bf83a4a34b",
+    "9d914f69-14f0-5912-822e-df93ec5c5e09",
+    "624b9cc4-679d-5021-9bd3-80e074411cd4",
+    "624b9cc4-679d-5021-9bd3-80e074411cd4@6c48a",
+    "23e65d4a-c72b-5d8c-96b3-fb8ea5b189a9",
+    "bf1b0a16-7b88-5e5e-966d-3b992bcdfe08",
+    "78d14926-9094-5422-8079-97a459f4e873",
+    "662dc099-2a48-5bdc-b0e7-8bab05dd3e7d",
+    "662dc099-2a48-5bdc-b0e7-8bab05dd3e7d@6c48a",
+    "44c34b33-dfb9-54f4-a25c-154c63b26214",
+    "763b97cd-2123-5320-ad17-03283297eae3",
+    "dd6f277f-9c60-5b3a-ad8e-79bd7bd0dccd",
+    "557250a8-b422-55b4-9da5-4d6fd0ded6cb",
+    "557250a8-b422-55b4-9da5-4d6fd0ded6cb@6c48a",
+    "73febbef-7945-5ec2-a23f-b0a4e4c50694",
+    "e8ffbf7a-784d-507b-bae7-122c9bb71c4f",
+    "3034f0c4-1758-5fe0-869b-ff728a768571",
+    "ff06ccb6-8320-5cf1-962c-ce477a82722a",
+    "ff06ccb6-8320-5cf1-962c-ce477a82722a@6c48a",
+    "db62a155-3647-5672-a0e3-959d6b0f3aef",
+    "5c67abff-7878-544b-bc24-6318a474c421",
+    "38b5056a-8efe-5a9a-b3e7-a9237265bb46",
+    "80b31985-96d5-5d24-b458-26e767ef3064",
+    "80b31985-96d5-5d24-b458-26e767ef3064@6c48a",
+    "fb7b80a1-9475-5dd2-a500-336bfaa68ac1",
+    "06e19aba-afa6-5f48-bd7a-54143351bb88",
+    "5f10a39a-41b5-5cda-9f27-70ea58032620",
+    "f075f638-1569-5990-a025-5b0a3c213c1d",
+    "f075f638-1569-5990-a025-5b0a3c213c1d@6c48a",
+    "cdd57bdd-35b0-5ed0-a7ae-466ea6a337da",
+    "fe4e2e97-6c72-572c-94f8-1a89eebf237f",
+    "4887d782-cfeb-552b-a3d7-836ba123dd5d",
+    "6447d4ab-5bf0-5071-a3bd-e58bbc0a02c0",
+    "6447d4ab-5bf0-5071-a3bd-e58bbc0a02c0@6c48a",
+    "adb0cc36-d546-505f-aa12-7815e426d302",
+    "3d35b299-96d7-52e5-bdf9-afd0105624cf",
+    "e739f20e-a73a-5082-b3b5-be7632c45afd",
+    "44e7dbf2-2e38-59af-8331-fdd9ee695b70",
+    "44e7dbf2-2e38-59af-8331-fdd9ee695b70@6c48a",
+    "297cee0d-a362-5f9e-8368-40a9bed7cdef",
+    "a5ae311c-b135-50bd-9278-5e5ba3ef329b",
+    "dfc3cbd9-1e41-53a5-9100-b3487e12954e",
+    "738cd061-e55d-5d98-94ad-6148dd905b5d",
+    "738cd061-e55d-5d98-94ad-6148dd905b5d@6c48a",
+    "52576263-3f06-5ab4-b0f7-eb80632535d3",
+    "27af0eb7-6b13-5376-b3cf-9d46019c2ffa",
+    "5fabe37f-9f5f-5855-8e0e-dbba66e50a98",
+    "6ddd84c6-0e7a-5521-ad9e-da12e8efbf3f",
+    "6ddd84c6-0e7a-5521-ad9e-da12e8efbf3f@6c48a",
+    "09fa64f3-fe2c-5dbf-af5e-d497afd11b37",
+    "c0540dae-7f84-5f01-b852-e709d1fc179f",
+    "517ba6da-81c8-58c3-9ed0-51943e0fe0c8",
+    "32c91565-b483-50ec-84ff-7356ffa4a15d",
+    "32c91565-b483-50ec-84ff-7356ffa4a15d@6c48a",
+    "8ef9e8a3-468e-5205-bea3-ad938a342d0d",
+    "9aee9c4d-5801-5d75-ab7e-7ba56d82ab9c",
+    "1d3e2334-f6f1-5971-8bcb-d7f9dff954ec",
+    "fb510612-8840-569c-b9c1-208ef8da163d",
+    "fb510612-8840-569c-b9c1-208ef8da163d@6c48a",
+    "c32d472e-4a8b-50f5-bdec-175716f9a0a9",
+    "d628335b-a84d-53d2-8586-9f9125a80d18",
+    "ff63dcd8-8a3f-5e72-9f46-0007756ac389",
+    "db8035e3-91fb-5ebd-9640-996f47efde0f",
+    "db8035e3-91fb-5ebd-9640-996f47efde0f@6c48a",
+    "58ea7c0f-8563-59dc-ba29-612f7255af11",
+    "e0700377-fe8e-55fb-a05a-7925946e81f2",
+    "d64e2d4d-c29b-563f-8522-d6a4b4552bdd",
+    "04526e33-4449-5d42-9791-4fe22b6d5209",
+    "04526e33-4449-5d42-9791-4fe22b6d5209@6c48a",
+    "ad4b6400-2808-5c49-87a2-6c60b026a740",
+    "ee33e137-e125-58d7-a444-70766fd9418d",
+    "f7f53d4a-67d2-5517-9d6f-f8e334b988e0",
+    "d4301cad-fdc0-57d4-ae83-86859e7f9346",
+    "d4301cad-fdc0-57d4-ae83-86859e7f9346@6c48a",
+    "aa493366-245c-57eb-912a-3111c179afd2",
+    "827d3053-2f3c-54a1-bbac-fd61d49d7535",
+    "2294c665-6f0c-5c45-bc38-3cc1f108cf32",
+    "6c201504-6455-5100-9b0f-deae2fae22bf",
+    "6c201504-6455-5100-9b0f-deae2fae22bf@6c48a",
+    "8e521fa9-80d5-517d-82fe-59f529d1cf0c",
+    "d5d69e9b-4945-5064-9e1d-7b2f6d0125a9",
+    "e0b9654f-db76-5af5-ab14-b27066396439",
+    "026ad22b-9702-559a-8e6a-27da73f8435b",
+    "026ad22b-9702-559a-8e6a-27da73f8435b@6c48a",
+    "cb5fd2d9-d76f-59fa-bd4c-ab1dec82b9ad",
+    "18667ca5-83b0-5509-94b9-a8a9d4522d99",
+    "cf45f87c-383c-5534-8d21-d76ce7400aae",
+    "2eea13d4-d56a-5c1a-b97b-42abc50d9060",
+    "2eea13d4-d56a-5c1a-b97b-42abc50d9060@6c48a",
+    "f74b9393-1474-5657-bb7f-ab3b85836f16",
+    "b16e4d31-f994-5fe9-bd82-121e9cb2879a",
+    "5505e631-545f-5cbc-ab80-f2eb9daa620c",
+    "bc4204b6-393f-5807-a55b-696277af6f2d",
+    "bc4204b6-393f-5807-a55b-696277af6f2d@6c48a",
+    "a020af84-ba2e-5a8e-9c2e-14ec46aea0e8",
+    "2b9ff5a1-8456-5381-9501-13302212ab95",
+    "2bd60ecd-36ec-52ca-9581-f5d174054d55"
+  ]
+}

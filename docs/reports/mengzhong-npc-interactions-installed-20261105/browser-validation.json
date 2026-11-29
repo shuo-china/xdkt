@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "browser": "IAB",
+  "viewports": [
+    [
+      640,
+      360
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "nativeNpcRoutes": [
+    "north:strengthen",
+    "west:bloodstone",
+    "east:membership",
+    "south:berserk"
+  ],
+  "nativeWorldSelections": [
+    "newborn-forest",
+    "mengzhong",
+    "centipede-cave",
+    "woma",
+    "zuma",
+    "demon-dragon",
+    "stone-tomb",
+    "fire-dragon"
+  ],
+  "dragCancel": true,
+  "loadFailureRetry": true,
+  "asyncCancel": true,
+  "pauseRestore": true,
+  "finalStageStyleRestore": true,
+  "singleRunStorageUnchanged": true,
+  "concurrentProductionEconomyChangesPreserved": true,
+  "finalLogs": [],
+  "nativeTouch": false
+}

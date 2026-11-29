@@ -1,0 +1,1206 @@
+[
+  {
+    "object_id": -8223445630834258224,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6883747917268370042
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": -14.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 6563436217660795856
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 571553915405527146
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7550918021110247644
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -2085570526733125865
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6033335311201269962
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 2016864208467812583
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": 3796646204317096494
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": -14.0
+      },
+      "m_SizeDelta": {
+        "x": 118.0,
+        "y": 122.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "object_id": 6883747917268370042,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -8223445630834258224
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -5718068804450097201
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 1646010253946018176
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -5732707309092672122
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "HeroBtn",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": -5718068804450097201,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6883747917268370042
+      },
+      "m_CullTransparentMesh": false
+    }
+  },
+  {
+    "object_id": 1646010253946018176,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6883747917268370042
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 4885030312738703818
+      },
+      "m_Name": "",
+      "m_Navigation": {
+        "m_Mode": 3,
+        "m_SelectOnUp": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_SelectOnDown": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_SelectOnLeft": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_SelectOnRight": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      "m_Transition": 1,
+      "m_Colors": {
+        "m_NormalColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "m_HighlightedColor": {
+          "r": 0.9607843160629272,
+          "g": 0.9607843160629272,
+          "b": 0.9607843160629272,
+          "a": 1.0
+        },
+        "m_PressedColor": {
+          "r": 0.7843137383460999,
+          "g": 0.7843137383460999,
+          "b": 0.7843137383460999,
+          "a": 1.0
+        },
+        "m_SelectedColor": {
+          "r": 0.9607843160629272,
+          "g": 0.9607843160629272,
+          "b": 0.9607843160629272,
+          "a": 1.0
+        },
+        "m_DisabledColor": {
+          "r": 0.7843137383460999,
+          "g": 0.7843137383460999,
+          "b": 0.7843137383460999,
+          "a": 0.501960813999176
+        },
+        "m_ColorMultiplier": 1.0,
+        "m_FadeDuration": 0.10000000149011612
+      },
+      "m_SpriteState": {
+        "m_HighlightedSprite": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_PressedSprite": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_SelectedSprite": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_DisabledSprite": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      "m_AnimationTriggers": {
+        "m_NormalTrigger": "Normal",
+        "m_HighlightedTrigger": "Highlighted",
+        "m_PressedTrigger": "Pressed",
+        "m_SelectedTrigger": "Selected",
+        "m_DisabledTrigger": "Disabled"
+      },
+      "m_Interactable": 1,
+      "m_TargetGraphic": {
+        "m_FileID": 0,
+        "m_PathID": -5732707309092672122
+      },
+      "m_OnClick": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "clickInterval": 0.10000000149011612,
+      "messageDisabled": 0,
+      "mute": 0,
+      "clickAudioName": "UI_button_click",
+      "scaleTweemTarget": {
+        "m_FileID": 0,
+        "m_PathID": 6563436217660795856
+      },
+      "pressScale": {
+        "x": 0.949999988079071,
+        "y": 0.949999988079071,
+        "z": 0.949999988079071
+      },
+      "normalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "colorTweenTarget": {
+        "m_FileID": 0,
+        "m_PathID": 4069574709470636664
+      },
+      "pressColor": {
+        "r": 0.800000011920929,
+        "g": 0.800000011920929,
+        "b": 0.800000011920929,
+        "a": 1.0
+      },
+      "normalColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "animMode": 1,
+      "pressSprite": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    }
+  },
+  {
+    "object_id": -5732707309092672122,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6883747917268370042
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 4028583628033782119
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1
+    }
+  },
+  {
+    "object_id": 3796646204317096494,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6236012145012243911
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -497027629899726891
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -8223445630834258224
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -4857260559000997529
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "object_id": -6236012145012243911,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 3796646204317096494
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "City_Ani",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": -4857260559000997529,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5204509550132582610
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": -58.0,
+        "y": 200.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 3796646204317096494
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -2957770564932490754
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchoredPosition": {
+        "x": 59.707763671875,
+        "y": -1044.2498779296875
+      },
+      "m_SizeDelta": {
+        "x": 120.0,
+        "y": 128.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "object_id": -5204509550132582610,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -4857260559000997529
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -168050759907318064
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 4668116360670014809
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "Entra_City",
+      "m_Tag": 0,
+      "m_IsActive": false
+    }
+  },
+  {
+    "object_id": -168050759907318064,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5204509550132582610
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6423315821286412285
+      },
+      "m_Name": "",
+      "singlePropList": [
+        {
+          "propName": "HolidayDec",
+          "propVal": {
+            "m_FileID": 0,
+            "m_PathID": 423410354550004351
+          }
+        }
+      ],
+      "multiplePropList": []
+    }
+  },
+  {
+    "object_id": 4668116360670014809,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5204509550132582610
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 425168875757824589
+      },
+      "m_Name": "",
+      "m_IgnoreLayout": 0,
+      "m_MinWidth": 100.0,
+      "m_MinHeight": 90.0,
+      "m_PreferredWidth": -1.0,
+      "m_PreferredHeight": -1.0,
+      "m_FlexibleWidth": -1.0,
+      "m_FlexibleHeight": -1.0,
+      "m_LayoutPriority": 1
+    }
+  },
+  {
+    "object_id": -2957770564932490754,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4196541830941782409
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": -10.7000732421875,
+        "y": -1.6100000143051147,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -599291663349124721
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6338248098215959631
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -5846569965121191816
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7640768795573117846
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7354642501640490209
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 4469290440768374634
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -4857260559000997529
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6169863480370015767
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6824955222895420368
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 7842147474891548740
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -4839670496797442470
+      },
+      "m_AnchorMin": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "m_AnchoredPosition": {
+        "x": -10.7000732421875,
+        "y": -1.6100000143051147
+      },
+      "m_SizeDelta": {
+        "x": 117.707763671875,
+        "y": 1244.2498779296875
+      },
+      "m_Pivot": {
+        "x": 1.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "object_id": -4196541830941782409,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -2957770564932490754
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -8557855905125886226
+          }
+        }
+      ],
+      "m_Layer": 5,
+      "m_Name": "Function_BotR",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": -8557855905125886226,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4196541830941782409
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 348253180598357110
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 7
+      },
+      "m_ChildAlignment": 7,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 0,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 1,
+      "m_ChildScaleHeight": 1
+    }
+  },
+  {
+    "object_id": -4839670496797442470,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6771272017550413679
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 38.300048828125,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 5256661411163050574
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -8123169260117139453
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -5533922815626951630
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 2757919975299863988
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -2957770564932490754
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6752113949251713074
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -2336204597325075755
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -5129595977224354449
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -4430539797137002723
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -1650808163592579678
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -940568540889244574
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 38.300048828125
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 120.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "object_id": 6771272017550413679,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -4839670496797442470
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -393239880734606104
+          }
+        }
+      ],
+      "m_Layer": 5,
+      "m_Name": "Bot",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": -393239880734606104,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6771272017550413679
+      },
+      "m_CullTransparentMesh": false
+    }
+  },
+  {
+    "object_id": -6033335311201269962,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2411556989298959292
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": -34.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -8223445630834258224
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": -34.0
+      },
+      "m_SizeDelta": {
+        "x": 100.0,
+        "y": 40.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "object_id": -2411556989298959292,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -6033335311201269962
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -5482600458892666190
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -7916654259368621341
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -6833530306365594599
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "Text",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": -5482600458892666190,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2411556989298959292
+      },
+      "m_CullTransparentMesh": false
+    }
+  },
+  {
+    "object_id": -7916654259368621341,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2411556989298959292
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -3264452916683796967
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 0,
+      "m_Maskable": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "m_text": "",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 1,
+        "m_PathID": -1463710360730455923
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 9,
+        "m_PathID": -7234645971401053506
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4293065727
+      },
+      "m_fontColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_colorMode": 3,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_spriteAsset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_StyleSheet": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TextStyleHashCode": -1183493901,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_fontSize": 30.0,
+      "m_fontSizeBase": 30.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 1,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 30.0,
+      "m_fontStyle": 0,
+      "m_HorizontalAlignment": 2,
+      "m_VerticalAlignment": 8192,
+      "m_textAlignment": 65535,
+      "m_characterSpacing": 0.0,
+      "m_wordSpacing": 0.0,
+      "m_lineSpacing": -30.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 1,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_overflowMode": 0,
+      "m_linkedTextComponent": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "parentLinkedComponent": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_enableKerning": 0,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 1,
+      "m_isCullingEnabled": 0,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_uvLineOffset": 0.0,
+      "m_geometrySortingOrder": 0,
+      "m_IsTextObjectScaleStatic": 0,
+      "m_VertexBufferAutoSizeReduction": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_hasFontAssetChanged": 0,
+      "m_baseMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_maskOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "key": "UI_Func_003"
+    }
+  },
+  {
+    "object_id": -6833530306365594599,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2411556989298959292
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1860732215434027434
+      },
+      "m_Name": ""
+    }
+  },
+  {
+    "object_id": 6563436217660795856,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2761814865851225532
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -7488297786953879970
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -8223445630834258224
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 118.0,
+        "y": 122.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "object_id": 2761814865851225532,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 6563436217660795856
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 8466930234734403026
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 4069574709470636664
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "Icon",
+      "m_Tag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "object_id": 8466930234734403026,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2761814865851225532
+      },
+      "m_CullTransparentMesh": false
+    }
+  },
+  {
+    "object_id": 4069574709470636664,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2761814865851225532
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7030229213176759517
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 0,
+      "m_Maskable": 0,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "m_Sprite": {
+        "m_FileID": 0,
+        "m_PathID": 9126230706706097070
+      },
+      "m_Type": 0,
+      "m_PreserveAspect": 0,
+      "m_FillCenter": 1,
+      "m_FillMethod": 4,
+      "m_FillAmount": 1.0,
+      "m_FillClockwise": 1,
+      "m_FillOrigin": 0,
+      "m_UseSpriteMesh": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  }
+]

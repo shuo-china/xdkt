@@ -1,0 +1,176 @@
+{
+  "route": "builtin-imagegen",
+  "method": "individual PNG key poses because user restricts generation to built-in image tool",
+  "jobs": [
+    {
+      "key": "smith-raise",
+      "npc": "smith",
+      "phase": "raise",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the near right forearm lifts the hammer to around shoulder/cheek height for the preparatory blacksmith stroke. Elbow bends naturally. Far hand and tongs remain on the same small metal piece, head and torso barely tilt toward the anvil. Anvil and oak block are exactly stationary. Eyes focused on the work.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "smith-strike",
+      "npc": "smith",
+      "phase": "strike",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the near right arm reaches downward so the flat hammer face touches the small metal piece on the anvil. Natural bent elbow and small working lean, eyes focused. Do not bend the anvil, block or boots. No sparks or motion blur.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "smith-recover",
+      "npc": "smith",
+      "phase": "recover",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: hammer hand is halfway raised back from the metal, just above waist height, body returns toward the master pose. Boots, far hand, tongs, steel piece, anvil and wood block stay planted.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "smith-blink",
+      "npc": "smith",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: eyelids are gently closed in a natural quick blink. Every other element, including arms, hammer, feet, anvil and block, is unchanged from the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\smith\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "weapons-inspect",
+      "npc": "weapons",
+      "phase": "inspect",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: his near right wrist tilts the same short silver blade slightly toward his face as he inspects it, head tips a few degrees toward the blade. Left hand, feet, bench, sharpening stone and leather roll remain at exact master coordinates.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\weapons\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "weapons-show",
+      "npc": "weapons",
+      "phase": "show",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: his near right forearm extends the same short blade forward a little toward the down-right customer, as a friendly sales demonstration. Keep the torso, left hand and table completely steady; no new weapon.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\weapons\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "weapons-blink",
+      "npc": "weapons",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: eyelids softly closed for a quick blink, all other master details and the blade position exactly unchanged.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\weapons\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "membership-breathe",
+      "npc": "membership",
+      "phase": "breathe",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: a subtle relaxed inhalation: shoulders and upper chest rise a very small amount, with a barely lifted scarf/cape/apron fold. Keep the head, hands, accessories, skirt hem and boot contact positions unchanged; movement is under 2 percent of body height.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\membership\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "membership-blink",
+      "npc": "membership",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the eyes close gently for one natural blink. Every other part of the character, clothing, hands, staff/scroll, feet and silhouette remains exactly as the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\membership\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "recycle-breathe",
+      "npc": "recycle",
+      "phase": "breathe",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: a subtle relaxed inhalation: shoulders and upper chest rise a very small amount, with a barely lifted scarf/cape/apron fold. Keep the head, hands, accessories, skirt hem and boot contact positions unchanged; movement is under 2 percent of body height.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\recycle\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "recycle-blink",
+      "npc": "recycle",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the eyes close gently for one natural blink. Every other part of the character, clothing, hands, staff/scroll, feet and silhouette remains exactly as the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\recycle\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "bloodstone-breathe",
+      "npc": "bloodstone",
+      "phase": "breathe",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: a subtle relaxed inhalation: shoulders and upper chest rise a very small amount, with a barely lifted scarf/cape/apron fold. Keep the head, hands, accessories, skirt hem and boot contact positions unchanged; movement is under 2 percent of body height.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\bloodstone\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "bloodstone-blink",
+      "npc": "bloodstone",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the eyes close gently for one natural blink. Every other part of the character, clothing, hands, staff/scroll, feet and silhouette remains exactly as the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\bloodstone\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "tailor-breathe",
+      "npc": "tailor",
+      "phase": "breathe",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: a subtle relaxed inhalation: shoulders and upper chest rise a very small amount, with a barely lifted scarf/cape/apron fold. Keep the head, hands, accessories, skirt hem and boot contact positions unchanged; movement is under 2 percent of body height.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\tailor\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "tailor-blink",
+      "npc": "tailor",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the eyes close gently for one natural blink. Every other part of the character, clothing, hands, staff/scroll, feet and silhouette remains exactly as the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\tailor\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "jeweller-breathe",
+      "npc": "jeweller",
+      "phase": "breathe",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: a subtle relaxed inhalation: shoulders and upper chest rise a very small amount, with a barely lifted scarf/cape/apron fold. Keep the head, hands, accessories, skirt hem and boot contact positions unchanged; movement is under 2 percent of body height.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\jeweller\\reference.png"
+      ],
+      "transparent": true
+    },
+    {
+      "key": "jeweller-blink",
+      "npc": "jeweller",
+      "phase": "blink",
+      "prompt": "Use case: precise-object-edit. This is ONE pose of the EXACT character and props in the supplied accepted master. Preserve identity, face, costume, materials, colors, camera, down-right facing, full composition, subject size and the SAME transparent portrait canvas. Keep both boots and every stationary prop at the exact same image coordinates; do not zoom, recrop, move, turn, mirror or redesign. Keep the master framing: 1024x1536 portrait, grounded anchor at (512,1330), generous transparent space at top and bottom. Native alpha, no new background, shadow, text, border, effects or extra props. Render a single character pose, not a sheet. All unmentioned details stay unchanged. ONLY CHANGE: the eyes close gently for one natural blink. Every other part of the character, clothing, hands, staff/scroll, feet and silhouette remains exactly as the master.",
+      "references": [
+        "E:\\game\\Project\\art-source\\maps\\town-original-art-animated-npcs-20261113\\masters\\jeweller\\reference.png"
+      ],
+      "transparent": true
+    }
+  ]
+}

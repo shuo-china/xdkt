@@ -1,0 +1,26 @@
+{
+  "route": "builtin-imagegen",
+  "jobs": [
+    {
+      "key": "market-stall",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-editor-footprint-centered-20261113/references/all-final-assets.jpg"
+      ],
+      "prompt": "Create a standalone transparent PNG game sprite of one compact warm fantasy town market stall, matching the reference art. A red and cream striped canvas canopy supported on four golden-brown timber posts, compact front counter displaying a few silver hand tools and rolled parchment, one small crate tucked INSIDE the stall footprint, a short string of colorful festival pennants along the canopy edge. No people, no NPC head behind counter, no buildings around it. Warm rounded high-quality mobile strategy game rendering, top-left lighting, gold timber, cream cloth and terracotta red. Exact orthographic isometric camera, projected ground axes U=(1,0.61147), V=(-1,0.61147), both edge families at +/-31.44 degrees, vertical posts vertical. The FRONT open counter is the RIGHT visible side, faces down-right U+, with counter beam following V. Compact balanced complete silhouette to fit wholly inside a 3-by-3 tile diamond, not cut off. No ground patch or pedestal, no grid, no captions, no letters, no outer glow or backdrop. True clean transparent alpha."
+    },
+    {
+      "key": "fruit-cart",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-reference-interior-20261112/generated/assets/fruit-cart.png"
+      ],
+      "prompt": "Edit this fruit cart into a compact clean standalone transparent PNG game sprite with the same warm rounded gold timber, red and cream striped canopy, red apples and green pears. Match the high orthographic isometric camera of a town grid: ground axes U=(1,0.61147), V=(-1,0.61147), edge families +/-31.44 degrees, canopy supports vertical. Front open display faces down-right along U, front beam runs along V. Keep the two wheels and short compact hand grips fully within a compact balanced silhouette. No person, shop or ground patch. Full asset with margin, true transparent alpha, no text, no drawn tile/grid/arrows, no exterior glow or haze."
+    },
+    {
+      "key": "flower-planter",
+      "refs": [
+        "E:/game/Project/art-source/maps/town-editor-footprint-centered-20261113/references/all-final-assets.jpg"
+      ],
+      "prompt": "Create one standalone low rectangular wooden flower planter for a warm chibi fantasy town, matching the reference gold-brown timber and rounded clean game art. A simple low golden wood box with four short vertical corners, dark soil just visible, five SMALL pink and white blossoms with green leaves, a few yellow centers. Compact broad low shape, not a tall bush, not oversized individual flowers. Exact orthographic isometric ground axes U=(1,0.61147), V=(-1,0.61147), both long and short box edges aligned to these axes, vertical corners vertical. Front long edge follows V and faces down-right U. Complete balanced silhouette intended to fit wholly inside one grid diamond. True transparent PNG with no ground patch, backdrop, grid, lettering, glow, people or extra furnishings."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+金项链接入 Project：gold-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=gold-necklace-installed-20261103
+底栏“装备” → 项链分类（或右侧项链槽） → 金项链。
+
+直接采用本聊天已完成的透明 PNG，接入新增生图 0 次。
+图鉴原始背包 items/frames/000222.png，非透明主体 24×21，固定 8 倍为 192×168，四周无透明外边距。
+认可稿、Project 美术源、运行 PNG、编译 PNG 与主 9400 HTTP PNG 的 SHA256：
+2799a3b72f4275991bc860ded79b0f8669a7facb6a32718c537b3508023c7cef
+
+独立 ID：necklace-gold-necklace-8x-20261103。
+权威清单：art-source/accessories/necklaces-active.json（sources 保留全部同期项链登记）。
+本件登记：art-source/accessories/gold-necklace-installed-20261103/registration.json。
+同目录保存确认稿、生成原图、完整 Prompt、原始 items、两张画风参考、来源与导出脚本。
+
+沿用项链已有分类、穿戴槽、详情、卸下、调试选装与 localStorage 恢复；不默认穿戴。
+沿用全部装备共用 400×400 源图基准、0° 朝向、Sprite.trim=false 与 y=-2，无新增单件倍率或偏移。
+背包图标 53.76×47.04、穿戴槽 59.52×52.08、详情 100.8×88.2（局部设计单位）。
+掉落沿用非武器密度 .38，图标 72.96×63.84；共享视觉挂点、名称牌与 2.2 秒时序保持。
+普通表现掉落已有项链轮换自然包含本件，仍不新增库存、经济或奖励存档结算。
+
+攻击 0–1，引用图鉴归档 classic-accessories.txt 中金项链等级 2 行。
+等级 2 / 持久 8 / 重量 1 / 敏捷 +1 留档，不新增这些属性的运行结算。
+品质未指定，tier 留空，沿用普通框，不创建品质光柱。rank 为追加显示顺序，非等级或品质。
+
+本任务运行变更仅目录追加一条，以及新增本件 PNG/meta 两文件；未修改运行 TS。
+接入时 55 条既有记录逐字段保持。同期新增其他项链及其未知属性支持等运行 TS 修改完整保留，见 scope.json 的 concurrentChanged 与 concurrentRegisteredAdditions。
+本任务未向 Demo 写入，不声明同期 Demo 全目录没有变化。
+
+工具：python -X utf8 tools/gold-necklace.py prepare|install|verify|compiled|scope（每次一个操作，prepare 仅首次）。
+浏览器核验复用 tools/ghost-necklace-browser-test.cjs，NECKLACE_ID=necklace-gold-necklace-8x-20261103，NECKLACE_VERSION=gold-necklace-installed-20261103。
+报告：reports/gold-necklace-installed-20261103/；最终验证结果见 summary.json。
+Creator exit36/finish-build、typecheck、完整 npm test、834 资源、源/运行/编译/主 HTTP PNG 字节一致与安装幂等全部通过。
+Chrome/Edge 各 1280×900、390×844、320×568 共 6 组真实浏览器输入检查通过，360 件装备掉落显示/生命周期与 12 次真实死亡/重生检查通过，最终页面错误 0。
+最终浏览器核验使用完整编译快照与本地 Node 服务隔离同期构建。初次主入口测试被同期构建临时 404 打断，Python 临时服务尝试出现资源缓冲错误；最终六组没有忽略或过滤这些错误。
+未测物理手机；触屏证据为浏览器模拟。

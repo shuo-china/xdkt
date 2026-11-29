@@ -1,0 +1,179 @@
+{
+  "installed": true,
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "choices": {
+    "idle": {
+      "indices": [
+        0,
+        22,
+        30,
+        37,
+        44,
+        54,
+        64,
+        74,
+        84,
+        91,
+        98,
+        106
+      ],
+      "times": [
+        0.0,
+        0.916667,
+        1.25,
+        1.541667,
+        1.833333,
+        2.25,
+        2.666667,
+        3.083333,
+        3.5,
+        3.791667,
+        4.083333,
+        4.416667
+      ],
+      "duration": 4.458333333333333
+    },
+    "move": {
+      "indices": [
+        10,
+        12,
+        15,
+        17,
+        20,
+        22,
+        25,
+        27,
+        30,
+        32,
+        35,
+        37
+      ],
+      "times": [
+        0.0,
+        0.100694,
+        0.201389,
+        0.302083,
+        0.402778,
+        0.503472,
+        0.604167,
+        0.704861,
+        0.805556,
+        0.90625,
+        1.006944,
+        1.107639
+      ],
+      "duration": 1.2083333333333333
+    },
+    "attack": {
+      "indices": [
+        0,
+        25,
+        31,
+        38,
+        46,
+        53,
+        63,
+        74,
+        83,
+        91,
+        98,
+        106
+      ],
+      "times": [
+        0,
+        0.08,
+        0.16,
+        0.24,
+        0.32,
+        0.4,
+        0.47,
+        0.55,
+        0.62,
+        0.69,
+        0.75,
+        0.79
+      ],
+      "duration": 0.8
+    },
+    "die": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "times": [
+        0.0,
+        0.12,
+        0.24,
+        0.36,
+        0.48,
+        0.6,
+        0.72,
+        0.84
+      ],
+      "duration": 0.96
+    }
+  },
+  "oldMetrics": {
+    "height": 244,
+    "width": 171.57423076923075,
+    "shadowX": 0.0,
+    "shadowWidth": 116.60384615384615,
+    "previewBounds": [
+      -192.3846153846154,
+      -39.41538461538462,
+      130.44615384615383,
+      247.75384615384615
+    ]
+  },
+  "metrics": {
+    "height": 224,
+    "width": 218,
+    "shadowX": 0,
+    "shadowWidth": 128,
+    "previewBounds": [
+      -200,
+      -32,
+      200,
+      288
+    ]
+  },
+  "bodyHeightLegend": 48,
+  "bodyHeightTexture": 96,
+  "excludesAntlers": true,
+  "textureToWorld": 2,
+  "sameScaleAcrossDeath": true,
+  "noHurt": true,
+  "changed": [
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json",
+    "assets/resources/data/monster-pixels.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts"
+  ],
+  "hashes": {
+    "assets/resources/spine/deer-frames/DeerFrames-h4-p000.png": "ba21484d5372177dbf211f500f56f5d1a435ef811caafe820e1bff186cc7809f",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.atlas": "1bcda2494550ea7926793b17f2b41fc49689c50dd2c1674c294ebb63f53678f8",
+    "assets/resources/spine/deer-frames/DeerFramesPixels.json": "513f4a7efdab2157a017e90631a82e9468405731e02ba0f530cb2f0bbc8dfb6d"
+  },
+  "defaultRosterChanged": false,
+  "sourceVideos": {
+    "idle": "34b2b9c756806fcf6a0f3d9331f5e0527c3108923f224e139b478dcdfb253991",
+    "move": "8b414b962649010ef2f07fd76e8126730355dc57d9a750542210067db1c8a022",
+    "attack": "6738d51eb32165c34c4f79ac3a891594bd86647582b359e2ac67afa214ef206e"
+  },
+  "nativeFacing": "right",
+  "orientationFix": "deer added to right-facing source list; no scaling change"
+}

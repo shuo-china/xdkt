@@ -1,0 +1,52 @@
+{
+  "version": "black-maggot-20261103",
+  "completedLocalDate": "2026-11-04",
+  "target": "黑色恶蛆",
+  "catalogEntry": "appr-74",
+  "catalogEntrypoint": "E:/game/传奇图鉴.html",
+  "tool": "built-in image_gen",
+  "successfulGenerations": 2,
+  "generated": [
+    "full-generated.png",
+    "parts-generated.png"
+  ],
+  "promptFiles": [
+    "prompt-full.txt",
+    "prompt-parts.txt"
+  ],
+  "M": 1014,
+  "partCount": 9,
+  "authoredBones": 22,
+  "nativeBonesExtracted": false,
+  "sourceAnimationFormat": "Sprite frame animation",
+  "animation": "M1014 four original action references; reconstructed articulated continuous limb meshes with planted foot IK; death authored",
+  "frames": 160,
+  "targetSize": [
+    202,
+    193
+  ],
+  "assembledIdleSize": [
+    203,
+    194
+  ],
+  "nativeSpineSize": [
+    202,
+    194
+  ],
+  "exportNormalization": "Independent axis registration to target dimensions; original generated whole and parts preserved without repainting.",
+  "runtimeGameIntegration": false,
+  "originalGameModified": false,
+  "scope": "Only outputs/black-maggot-20261103 created. Project/Demo and original source assets not written.",
+  "validation": {
+    "browserSampledPoses": 620,
+    "browsers": [
+      "chrome",
+      "msedge"
+    ],
+    "pageErrors": 0,
+    "recoveryError": 0,
+    "nativeFrames": 160,
+    "nativeMaxVertexError": 1.68457031293201e-05,
+    "physicalPhoneTest": false
+  }
+}

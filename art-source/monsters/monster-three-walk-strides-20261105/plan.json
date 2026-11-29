@@ -1,0 +1,36 @@
+{
+  "revision": "monster-three-walk-strides-20261105",
+  "previousMovementSource": "art-source/monsters/monster-five-moves-restored-20261105/registration.json",
+  "items": [
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "skeleton": "spine/zuma-statue-forward/ZumaStatue",
+      "spawnKey": "zumaStatueSpawns",
+      "base": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "ext": ".json",
+      "sha256": "aa055781357222eb3678d9a2d58b200d24957716a8ec899014f3ecb70d688bd8"
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "skeleton": "spine/woma-leader/WomaLeader",
+      "spawnKey": "womaLeaderSpawns",
+      "base": "assets/resources/spine/woma-leader/WomaLeaderPixels",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "ext": ".json",
+      "sha256": "b73b4653f84635b791b43de6320d74a9a65e293203ac32dce7540540800b18ca"
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "skeleton": "spine/niumo-king/NiumoKing",
+      "spawnKey": "niumoKingSpawns",
+      "base": "assets/resources/spine/niumo-king/NiumoKingPixels",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "ext": ".json",
+      "sha256": "81d39088f43bc9610e47d92d6765f2ad5a4bcba0b9a7e7b46e8f006bb6247d05"
+    }
+  ]
+}

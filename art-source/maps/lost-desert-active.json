@@ -1,0 +1,18 @@
+{
+  "revision": "lost-desert-individual-installed-20261114",
+  "source": "art-source/maps/lost-desert-individual-installed-20261114/registration.json",
+  "recipe": "art-source/maps/lost-desert-individual-installed-20261114/candidate-map.json",
+  "catalog": "assets/resources/data/map-catalog.json",
+  "tool": "tools/lost-desert-individual.py",
+  "supersedes": "lost-desert-ground-details-20261104",
+  "rosterRevision": "zuma-spiders-map-rosters-20261105",
+  "rosterSource": "art-source/monsters/zuma-spiders-map-rosters-20261105/registration.json",
+  "worldSize": [
+    160,
+    160
+  ],
+  "artPolicy": "Only newly generated independent desert art, zero old Top Heroes or concept RGB reuse.",
+  "acceptanceSource": "art-source/maps/lost-desert-individual-installed-20261114/registration.json",
+  "passageRevision": "lost-desert-west-passage-20261129",
+  "passageSource": "art-source/maps/lost-desert-west-passage-20261129/registration.json"
+}

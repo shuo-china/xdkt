@@ -1,0 +1,35 @@
+{
+  "revision": "return-to-town-smaller-lower-right-20261105",
+  "previousRevision": "return-to-mengzhong-installed-20261105",
+  "runtime": "assets/scripts/ReturnToTown.ts",
+  "runtimeSHA256": "ceb3010f32adba98bb36a9723d0134b6c8d945b33766f03fc1763faebdb032c2",
+  "change": "User requested smaller and further lower-right; 80 percent of previous uniform size.",
+  "layout": {
+    "factorFromPrevious": 0.8,
+    "hit": [
+      90.624,
+      93.696
+    ],
+    "icon": [
+      90.624,
+      90.624
+    ],
+    "font": 23.04,
+    "right": 4,
+    "bottom": 112,
+    "gapAboveVisibleNavbar": 16,
+    "gapAboveNavbarTouchArea": 8,
+    "centerMovement": {
+      "right": 16.6400703125,
+      "down": 54.9344468613
+    }
+  },
+  "assetsChanged": false,
+  "generationCalls": 0,
+  "apiCalls": 0,
+  "scopeReport": "reports/return-to-town-smaller-lower-right-20261105/scope.json",
+  "screenshots": [
+    "reports/return-to-town-smaller-lower-right-20261105/iab-390.png",
+    "reports/return-to-town-smaller-lower-right-20261105/iab-320.png"
+  ]
+}

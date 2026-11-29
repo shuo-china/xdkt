@@ -1,0 +1,115 @@
+{
+  "revision": "lost-desert-native-new-design-20261113",
+  "status": "fresh native-sprite layout design, not installed",
+  "request": "还是基于贴片元素重新设计，先出设计图",
+  "constraints": [
+    "160x160 proposed world",
+    "original native game sprite kit and view",
+    "no narrow paths",
+    "one sphinx only",
+    "avoid straight-cut shore ends"
+  ],
+  "runtimeWorld": [
+    256,
+    256
+  ],
+  "proposedWorld": [
+    160,
+    160
+  ],
+  "art_source": "existing",
+  "route": "Original native PNG kit composed from new map-layout data",
+  "generationCallsThisRevision": 0,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "runtimeWrites": [],
+  "runtimeActiveChanged": false,
+  "artifact": "E:\\game\\outputs\\lost-desert-native-new-design-20261113\\desert-native-new-design.png",
+  "sha256": "9b8706fba95f0cab391704836ca9f71c76e30cac47b3540e5de4b8f4220b8503",
+  "pixels": [
+    2000,
+    2000
+  ],
+  "props": 2149,
+  "nativeTypeIdsRetained": 48,
+  "usedNativeTypesWithDust": 50,
+  "nativePNGCountVerified": 330,
+  "sourceTool": "source-tool.py",
+  "layout": "scene-layout.json",
+  "sourceReference": "references/user-native-map.png",
+  "sourceReferenceSHA256": "5a33107fb26a6eab6869996b7e69a5d77324a50f53b913c51ad4ee725ab89bb7",
+  "layoutRegions": [
+    {
+      "id": "pyramids",
+      "label": "西北金字塔群",
+      "world": [
+        -41,
+        43
+      ]
+    },
+    {
+      "id": "northeast-oasis",
+      "label": "东北绿洲",
+      "world": [
+        39,
+        40
+      ]
+    },
+    {
+      "id": "central-ruins",
+      "label": "中央独像与断门遗迹",
+      "world": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "camp",
+      "label": "西侧矮屋营地",
+      "world": [
+        -37,
+        -10
+      ]
+    },
+    {
+      "id": "southwest-oasis",
+      "label": "西南绿洲",
+      "world": [
+        -41,
+        -35
+      ]
+    },
+    {
+      "id": "obelisks",
+      "label": "东南方尖碑",
+      "world": [
+        38,
+        -40
+      ]
+    },
+    {
+      "id": "east-pool",
+      "label": "东侧小水洼",
+      "world": [
+        55,
+        -13
+      ]
+    },
+    {
+      "id": "south-open",
+      "label": "南侧开阔沙地",
+      "world": [
+        -2,
+        -40
+      ]
+    }
+  ],
+  "previousDesign": "art-source/maps/lost-desert-native-compact-layout-20261113/registration.json",
+  "supersedesPendingIntermediate": "lost-desert-native-shore-sphinx-20261113 (comparison/shore work interrupted before finalization)",
+  "designReview": "reports/lost-desert-native-new-design-20261113/design-review.json",
+  "limits": [
+    "Design preview only; no game installation, production collision, navigation or spawn relocation.",
+    "Water bodies use curved map-data outlines and original sand/water tile samples; final water-detail art can be reviewed separately.",
+    "2000x2000 is the preview image size, not a world-unit calibration or actual-device test."
+  ]
+}

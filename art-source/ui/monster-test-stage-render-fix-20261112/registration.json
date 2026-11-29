@@ -1,0 +1,13 @@
+{
+  "version": "monster-test-stage-render-fix-20261112",
+  "runtime": "assets/scripts/MonsterTestViewer.ts",
+  "beforeSha256": "caba8e5d47f08c0ecb29a88b9b357556535537a00c3a8524abf4d07472c2872c",
+  "sha256": "b863787f3ba5dda0a3816724dda012e7393d29c197d4c0d3fd47a81f9fc41484",
+  "cause": "The Cocos frame loop can remain paused after browser background/focus lifecycle events. DOM controls and resource loading keep working, so stage/actor state updates while the canvas retains the town frame.",
+  "fix": "On preview open and visible preview input, resume only the engine frame loop if paused. Existing PauseController continues to pause combat. Hidden pages stay paused.",
+  "unchangedAssets": 4995,
+  "assetAdditions": 0,
+  "assetDeletions": 0,
+  "preserved": "All PNG/atlas/animation JSON/meta UUIDs, 13-monster roster, timing, geometry, gameplay and storage; prior PNG compression bytes retained.",
+  "inheritedCompressionSource": "art-source/monsters/monster-frames-lossless-png-20261112/registration.json"
+}

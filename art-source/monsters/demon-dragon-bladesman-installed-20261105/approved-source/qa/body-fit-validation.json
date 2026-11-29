@@ -1,0 +1,36 @@
+{
+  "revision": "body-fit-v3",
+  "poseSamplesPerRevision": 215,
+  "criticalPairsHavePositiveOverlapAtEverySample": true,
+  "criticalPairs": {
+    "head / torso": {
+      "beforeMinimum": 398,
+      "afterMinimum": 1527
+    },
+    "near_shoulder / torso": {
+      "beforeMinimum": 118,
+      "afterMinimum": 796
+    },
+    "far_shoulder / torso": {
+      "beforeMinimum": 0,
+      "afterMinimum": 69
+    },
+    "near_shoulder / near_arm": {
+      "beforeMinimum": 163,
+      "afterMinimum": 581
+    }
+  },
+  "farArmNote": "Far arm passes behind torso during native attack/skill lunge. Direct shoulder-to-arm overlap is not required while occluded; overall silhouette continuity and close-ups inspected.",
+  "artworkPngUnchanged": true,
+  "noNewImageGeneration": true,
+  "visualCloseups": [
+    "idle 0",
+    "run 0.1",
+    "stun 0.6",
+    "attack 0.2",
+    "attack 0.53",
+    "skill0 1.1",
+    "die 0.8"
+  ],
+  "passed": true
+}

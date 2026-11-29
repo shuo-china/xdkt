@@ -1,0 +1,37 @@
+Project 人物页紧凑布局与三图标：character-panel-compact-20261104
+
+用户要求：经验轴变细、轴中文字变小；去掉“基础属性”标题；人物占的空间小一点；重做生命恢复、暴击伤害、装备爆率加成图标；属性文字整体缩小以排得开。
+
+现用布局
+经验条高度54→34 UI源单位，内填充34→18，经验文字35→25。人物展示背景裁切高度649→520（约减少20%），保持横向尺寸，没有纵向压扁场景；原生Spine展示倍率1.48→1.24（约缩小16%），脚点上移。保留原庭院底部边线，重新排列经验条。原背景裁到烘焙经验条/属性标题之前，下部使用原图空白纸面，所以旧字与旧条不会叠在新布局下面。
+去掉“基础属性”字及两侧饰线；八项仍为四行双列：生命值/生命恢复、攻击/防御、暴击率/暴击伤害、攻击速度/装备爆率加成。标签统一25；一般数值29，较长的攻速24、回复22。每列有固定的图标、标签与数值位置，各标签框与数值框不相交。
+人物页仍704 UI单位宽，共用固定底栏；内容总长度由1420缩至1180源坐标，必要时在原固定标题/外框内滚动，长屏延展原空白纸面。人物装备预览仍随实际穿戴，游戏数值、战斗、移动、存档和各地图未调整。
+
+三张新图标
+使用内置image_gen，三次调用均成功，0单独计费API。没有使用CLI/API回退。生命恢复为红心/治疗十字/绿色回复箭头；暴击伤害为剑刃/红金冲击；装备爆率为装备从宝箱掉出，图中无金币。均为真正透明背景，1254×1254原始生成PNG；保留原文件字节与alpha，未重采样写入PNG。Cocos用登记的alpha边界加留白裁取SpriteFrame，在线性mip采样下显示到小图标，避免高分辨率原图直接缩小带来的锯齿。
+项目保存位置：
+assets/resources/art/character-stats-compact/hp-regen.png
+assets/resources/art/character-stats-compact/critical-damage.png
+assets/resources/art/character-stats-compact/equipment-drop.png
+完整生成提示词：art-source/ui/character-panel-compact-20261104/prompts.json
+生成原RGBA留档：art-source/ui/character-panel-compact-20261104/generated/
+来源路径、SHA256、尺寸、透明像素、采样矩形：同目录icon-receipts.json与icon-frames.json。
+
+实施范围
+仅两个既有运行TS更新：CharacterPanelFaithful.ts、PopupSkin.ts；新增三PNG/meta、目录meta、图标裁片JSON/meta共九运行文件，无本任务运行删除。Project2372基线中2370保持，共2381运行文件；旧PNG、JSON、meta、战斗代码全保持。本任务0 Demo写入；同期Demo改动和删除在demo-scope.json单列保留。
+规则revision仍character-eight-attributes-20261104，character-panel-active.json的appearanceRevision/source指本版。源快照包含两个TS与九个新资源文件；旧父版与four-rows版快照保持。属性验证器合并当前外观登记，资源检查器登记三张Project自身图标来源，不能把它们当作Demo迁入文件。
+
+验收
+最终Creator exit36/finish-build、typecheck、test:character、完整npm通过。2294资源来源验证、1058编译PNG与源字节一致通过，三个新图标实际mip层数为11。首轮发现新图标小尺寸直接线性采样边缘较粗，改mip采样后重新构建并完整重跑本轮浏览器验证。Creator将新JSON的meta importer版本规范为2.0.1，已记录最终原生meta，不涉及内容或UUID变化。
+Chrome/Edge各1280×900、390×844、320×568六组试验场：四行双列、全部文字/数值框不相交、25字号、34高度经验条/25经验字、520庭院与缩小人物、标题不存在、三个独立新纹理及mip层级、八项真实数值、704宽度、底栏稳定、实际滚轮和窄屏模拟触摸、装备详情、暂停、刷新/重开通过；另两组主图legacy人物页通过，页面error0。
+用户当前IAB已导航刷新到本版并实际点击人物；加载完成后检查revision并观察截图，保留面板打开。IAB viewport651×622、DPR3，截图iab-character.jpg。未改视口，没有临时测试改值留在该页；未测物理手机，本轮没有重跑掉落/战斗浏览器套件。
+
+权威和入口
+art-source/ui/character-panel-active.json
+art-source/ui/character-panel-compact-20261104/source.json
+reports/character-panel-compact-20261104/browser-validation.json / acceptance.json / runtime.patch / project-scope.json / compiled-validation.json
+python -X utf8 tools/character-attributes.py verify / compiled / scope
+python -X utf8 tools/verify-resources.py
+设置PROJECT_TEST_REPORT为本版报告目录后，node tools/character-attributes-browser-test.cjs。
+http://127.0.0.1:9400/?map=attributeTrial&rev=character-panel-compact-20261104
+低数值只在试验场启用，正式主图需等待怪物与掉落一起配表的既定边界保持。

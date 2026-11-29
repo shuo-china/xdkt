@@ -1,0 +1,60 @@
+{
+  "ik": [
+    {
+      "name": "archer7",
+      "order": 0,
+      "bones": [
+        "archer5",
+        "archer6"
+      ],
+      "target": "archer7",
+      "mix": 1,
+      "bendDirection": -1,
+      "softness": 0,
+      "compress": false,
+      "stretch": false,
+      "uniform": false
+    },
+    {
+      "name": "archer10",
+      "order": 1,
+      "bones": [
+        "archer8",
+        "archer9"
+      ],
+      "target": "archer10",
+      "mix": 1,
+      "bendDirection": -1,
+      "softness": 0,
+      "compress": false,
+      "stretch": false,
+      "uniform": false
+    }
+  ],
+  "transform": [
+    {
+      "name": "archer88",
+      "order": 2,
+      "bones": [
+        "archer85"
+      ],
+      "target": "archer88",
+      "rotateMix": 0,
+      "translateMix": -1,
+      "scaleMix": 0,
+      "shearMix": 0
+    },
+    {
+      "name": "archer90",
+      "order": 3,
+      "bones": [
+        "archer89"
+      ],
+      "target": "archer90",
+      "rotateMix": 0,
+      "translateMix": -1,
+      "scaleMix": 0,
+      "shearMix": 0
+    }
+  ]
+}

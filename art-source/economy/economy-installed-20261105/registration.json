@@ -1,0 +1,26 @@
+{
+  "revision": "economy-installed-20261105",
+  "status": "installed",
+  "approvedDesign": "economy-design-draft-20261105-v1.1",
+  "config": "assets/resources/data/economy-config.json",
+  "owner": "assets/scripts/EconomyStore.ts",
+  "storageKey": "project.economy.v1",
+  "qaStorageKey": "project.qa.economy.v1",
+  "activeBosses": [
+    "womaLeader",
+    "magicDragonLord"
+  ],
+  "precisionOverride": {
+    "userRequest": "攻击力的强化不要出现小数点 装备的数值都不要存在小数点",
+    "rounding": "nearest integer, half up; shared preview/details/combat"
+  },
+  "scope": "reports/economy-installed-20261105/scope.json",
+  "tests": [
+    "tools/economy-test.cjs",
+    "tools/economy-browser-test.cjs",
+    "tools/economy-verify.py"
+  ],
+  "newImageCalls": 0,
+  "paidApiCalls": 0,
+  "serverAuthoritative": false
+}

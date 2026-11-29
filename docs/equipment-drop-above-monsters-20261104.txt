@@ -1,0 +1,4 @@
+Project 掉落装备显示在怪物上方。
+EquipmentDropEffects创建独立世界层EquipmentDrops，位于DepthSorted之后、WorldEffects之前。装备图标、光柱、粒子整体高于所有怪物；名称和HUD继续在上方。掉落不再参加角色脚点排序，位置尺寸、2.2秒时序、素材、战斗、地图保持。销毁时释放专用层，重置时清空掉落。
+仅EquipmentDropEffects.ts一个运行文件改变，无新运行文件。Creator36/finish-build/typecheck/npm通过。Chrome/Edge各1280与390，63装备×9时点/高度=每组567排序检查，共2268；四组真实羊同ID300/5600ms击杀重生掉落、拾取、重置清理通过，页面错误0。8张重叠前后截图；未测物理手机。
+来源art-source/effects/equipment-drop-above-monsters-20261104/source.json；测试tools/equipment-drop-layer-browser-test.cjs；报告同名reports。

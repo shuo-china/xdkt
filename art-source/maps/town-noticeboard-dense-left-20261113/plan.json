@@ -1,0 +1,21 @@
+{
+  "scope": "Move existing generic board to new red rectangle left/below bloodstone; dense tiny illegible ink and substantially thicker/broader board; strict grid facing; no click response",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "actorRadius": 0.54,
+  "viewportWidths": [
+    1280,
+    390,
+    320
+  ],
+  "preserve": "Original 93 props, current native soft-road/double-pond floor and wall art, 7 NPC six-frame cap and pure icons, services/spawn/portal centre, saves/economy",
+  "artRoute": "builtin imagegen only",
+  "packing": "uniform scaling with alpha guard, whole artwork centred in 2x2 grid diamond, no arbitrary yaw",
+  "collision": "Restore original old board cells from immutable pre-board map, then regenerate only new shallow ground contact band"
+}

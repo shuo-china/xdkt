@@ -1,0 +1,54 @@
+{
+  "trainer": {
+    "bodyBox": [
+      0,
+      0,
+      36,
+      71
+    ],
+    "height": 71
+  },
+  "target": {
+    "bodyBox": [
+      0,
+      0,
+      93,
+      115
+    ],
+    "width": 93,
+    "height": 115
+  },
+  "method": "Source alpha > 8 and maximum RGB >=20 excludes baked near-black shadow; visual check confirmed. Generated artwork uses alpha > 8 only.",
+  "baseline": 320,
+  "h": 1.619718309859155,
+  "w": 1.3098591549295775,
+  "targetWidth": 419,
+  "targetHeight": 518,
+  "tolerance": 0.05,
+  "masterSourceBox": [
+    21,
+    23,
+    1109,
+    1378
+  ],
+  "masterSize": [
+    416,
+    518
+  ],
+  "masterScale": 0.38228782287822877,
+  "masterWidthError": 0.007159904534606206,
+  "masterHeightError": 0,
+  "style": "moderate chibi: reduced head and longer robust limbs, latest user correction",
+  "assembledBounds": [
+    248,
+    186,
+    676,
+    695
+  ],
+  "assembledSize": [
+    428,
+    509
+  ],
+  "assembledWidthError": 0.021479713603818614,
+  "assembledHeightError": 0.017374517374517374
+}

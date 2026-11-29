@@ -1,0 +1,119 @@
+{
+  "successful_image_count": 4,
+  "request_count": 6,
+  "calls": [
+    {
+      "attempt": 1,
+      "tool": "built-in image_gen",
+      "prompt_file": "prompt-a1.txt",
+      "prompt_sha256": "06b75b3626bd746d87788c6c187db9955d735b1a24006650aa820fc03120ff79",
+      "referenced_images": [
+        {
+          "path": "E:\\game\\outputs\\修罗-木剑192-主体1.4-宽斧根-20261029\\references\\木剑与修罗-原始同尺度12倍.png",
+          "sha256": "748acf06aac02a947353187927e717cf84ac67474782322ddc5187d36f63d6fd"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\重剑.png",
+          "sha256": "59f896bcc81c5e73220cf35b9d1d6dc6bf92782880b25566b0c878ef6f3b32af"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\轻剑.png",
+          "sha256": "4cf7c4f7bb9d9211fc333032680b71c22fc95af588b0279d1d479fab312a746b"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\赤红重剑.png",
+          "sha256": "b79794699ee249ed77079ff795be11b25fda8e42584c1bfdb04f00b6741b0a6a"
+        },
+        {
+          "path": "E:\\game\\outputs\\木剑-木剑192-主体2-20261028\\木剑.png",
+          "sha256": "9c8ab8a28d9a93f195c31e84ec04cfa2b42978da7c45e565b00c484aa23beccb"
+        }
+      ],
+      "output": "generated-a1.png",
+      "output_sha256": "30eba0b60c4d5a2a51fa79ec83f8e82a6dd58be4e78735670924aa51b66053a2",
+      "transparent_background": true
+    },
+    {
+      "attempt": 2,
+      "tool": "built-in image_gen",
+      "prompt_file": "prompt-a2.txt",
+      "prompt_sha256": "054ea23940838427bfec187f400b11d5afa64b0643668c29e2b1d7dfd5e64a61",
+      "referenced_images": [
+        {
+          "path": "E:\\game\\outputs\\修罗-木剑192-主体1.4-宽斧根-20261029\\generated-a1.png",
+          "sha256": "30eba0b60c4d5a2a51fa79ec83f8e82a6dd58be4e78735670924aa51b66053a2"
+        },
+        {
+          "path": "E:\\game\\outputs\\修罗-木剑192-主体1.4-宽斧根-20261029\\references\\木剑与修罗-原始同尺度12倍.png",
+          "sha256": "748acf06aac02a947353187927e717cf84ac67474782322ddc5187d36f63d6fd"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\重剑.png",
+          "sha256": "59f896bcc81c5e73220cf35b9d1d6dc6bf92782880b25566b0c878ef6f3b32af"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\轻剑.png",
+          "sha256": "4cf7c4f7bb9d9211fc333032680b71c22fc95af588b0279d1d479fab312a746b"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\赤红重剑.png",
+          "sha256": "b79794699ee249ed77079ff795be11b25fda8e42584c1bfdb04f00b6741b0a6a"
+        }
+      ],
+      "output": "generated-a2.png",
+      "output_sha256": "88444172e27aba6bba9d31b31fc9f9c56f5c3f59a3d0874b9c981eadead97e7d",
+      "transparent_background": true
+    },
+    {
+      "attempt": 4,
+      "tool": "built-in image_gen",
+      "prompt_file": "prompt-a4.txt",
+      "prompt_sha256": "1c8a9b05d21e5f6d50c469d04e44f2bed841c51ca8bcece55d352d9c6358b3da",
+      "referenced_images": [
+        {
+          "path": "E:\\game\\outputs\\修罗-木剑192-主体1.4-宽斧根-20261029\\generated-a2.png",
+          "sha256": "88444172e27aba6bba9d31b31fc9f9c56f5c3f59a3d0874b9c981eadead97e7d"
+        },
+        {
+          "path": "E:\\game\\outputs\\top-heroes-warrior-weapons\\重剑.png",
+          "sha256": "59f896bcc81c5e73220cf35b9d1d6dc6bf92782880b25566b0c878ef6f3b32af"
+        }
+      ],
+      "output": "generated-a4.png",
+      "output_sha256": "33aadd84ab9058d324f2b7508a0f6dfb0a22c95387ec750a2003f0ab072bd480",
+      "transparent_background": true
+    },
+    {
+      "attempt": 6,
+      "tool": "built-in image_gen",
+      "prompt_file": "prompt-grip-a1.txt",
+      "prompt_sha256": "7dde6b1341d015683ea7d55280a225f63e9b6b03852275889330601def9eaf95",
+      "referenced_images": [],
+      "output": "generated-grip-a1.png",
+      "output_sha256": "ca6c6c4f3e99285fd80017f4b0bd105b3229e37a494a486e83b054ba4cee017a",
+      "transparent_background": true
+    }
+  ],
+  "failed_requests": [
+    {
+      "attempt": 3,
+      "produced_image": false,
+      "prompt_file": "prompt-a3.txt",
+      "error": "moderation_blocked",
+      "request_id": "878f1d65-251f-40f4-ae20-f13430e7636a",
+      "reported_category": "violence",
+      "task": "benign fantasy game equipment illustration"
+    },
+    {
+      "attempt": 5,
+      "produced_image": false,
+      "prompt_file": "prompt-a5.txt",
+      "error": "moderation_blocked",
+      "reported_category": "violence"
+    }
+  ],
+  "selected_sources": [
+    "generated-a4.png",
+    "generated-grip-a1.png"
+  ]
+}

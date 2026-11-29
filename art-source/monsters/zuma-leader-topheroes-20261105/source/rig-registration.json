@@ -1,0 +1,134 @@
+{
+  "source": "master.png",
+  "sourceSha256": "b9f343ea97527243bac2d56344a67120df99ce18b6249d4cb07d6d0c45d23f7e",
+  "alphaBounds": [
+    173,
+    103,
+    1058,
+    1136
+  ],
+  "uniformScale": 0.484027105517909,
+  "bodyHeight": 500,
+  "bodyWidth": 428.364,
+  "origin": [
+    615,
+    1136
+  ],
+  "bones": [
+    [
+      "root",
+      null,
+      [
+        615,
+        1136
+      ]
+    ],
+    [
+      "torso",
+      "root",
+      [
+        620,
+        690
+      ]
+    ],
+    [
+      "head",
+      "torso",
+      [
+        665,
+        440
+      ]
+    ],
+    [
+      "near_upper_arm",
+      "torso",
+      [
+        400,
+        485
+      ]
+    ],
+    [
+      "near_forearm",
+      "near_upper_arm",
+      [
+        285,
+        655
+      ]
+    ],
+    [
+      "far_upper_arm",
+      "torso",
+      [
+        850,
+        485
+      ]
+    ],
+    [
+      "far_forearm",
+      "far_upper_arm",
+      [
+        935,
+        650
+      ]
+    ],
+    [
+      "near_hip",
+      "torso",
+      [
+        490,
+        790
+      ]
+    ],
+    [
+      "near_knee",
+      "root",
+      [
+        445,
+        950
+      ]
+    ],
+    [
+      "near_foot",
+      "root",
+      [
+        420,
+        1080
+      ]
+    ],
+    [
+      "far_hip",
+      "torso",
+      [
+        745,
+        790
+      ]
+    ],
+    [
+      "far_knee",
+      "root",
+      [
+        780,
+        950
+      ]
+    ],
+    [
+      "far_foot",
+      "root",
+      [
+        800,
+        1045
+      ]
+    ]
+  ],
+  "vertices": 4087,
+  "triangles": 3658,
+  "method": "Continuous weighted mesh over original unmodified RGBA. New measured landmarks; no image stretching or separately composited cutouts.",
+  "timings": {
+    "idle": 0.8,
+    "walk": 0.6,
+    "attack": 0.8,
+    "hurt": 0.22,
+    "die": 1.8
+  },
+  "death": "Retained prior contract: static hurt pose followed by existing runtime fade; no authored fall/death."
+}

@@ -1,0 +1,15 @@
+Project 怪物测试与外观修订 — monster-review-sideview-20261105
+
+操作：场景右上角点击“怪物测试”。下拉列表/上一只/下一只查看全部28种怪物；动作、暂停/重播、左右朝向、受击闪色和缩放可单独操作。关闭或Esc返回原场景。测试使用独立Cocos Spine演员，战斗暂停，不改阵容或存档。
+
+本次修订：红蛇头脸横向90%、纵向68%，颈部连续过渡，原PNG、19骨和动画字节保持。钢牙蜘蛛、邪恶钳虫、花吻蜘蛛按原传奇身份与Top Heroes原生蝎子画风重新生成清晰右向略俯视的四分之三侧面，12原RGBA拆件、21新建骨骼、连续加权腿网格；不是原游戏原生骨骼。每只idle/move/attack/hurt/die五动作，400ms咬击对齐原逻辑；原HP、攻速、伤害、掉落及重生规则保持。内置image_gen共7次，采用3完整图+3拆件图，1次钢牙透明清理稿弃用；0单独计费API。原始参考、提示词、部件定位、生成历史及未采用稿留档。
+
+黑色恶蛆和蜈蚣从当前目录与洞穴两个出生点移除，地图说明同步。邪恶钳虫保留。两种旧URL回落当前混合阵容；历史素材保留供回溯。全部怪物只提供一个“移动”，有walk的适配沿当前walk，仅有run的原素材作为唯一移动；不增加独立奔跑状态或速度。动作测试和独立动作页已统一，未物理破坏历史原素材。
+
+范围：自身7既有运行文件修改、30新增、0物理删除。八图地形/碰撞/英雄出生与其余阵容逐项一致；Battle与经济JSON字节保持。同期祖玛教主Top Heroes版三资源和monster-pixels祖玛条目保留，并单独记录于verification.concurrentPixelsPreserved，非本次美术工作。
+
+验证：typecheck、完整npm、4396资源检查、Creator退出36及finish-build通过；16编译资源与6完整TS源映射一致。3新骨骼各284256采样顶点有限，12拆件裁切RGBA与生成原图逐字节一致。IAB390×844全部28种/159动作与双向检查、四修订怪320×568动作与布局、暂停/重播/缩放/循环前后/关闭恢复通过，error/warn0。独立安全图预览过程中战斗快照及localStorage完全一致。未测实体手机或原生触屏，不冒称完整战斗经济回归。
+
+保留的初轮问题：资源验证器未遍历旧sources导致归档旧素材识别失败，已补来源历史并通过；验证脚本将同期祖玛误判为本次改动，改为明确记录；Cocos将skel导出bin，编译校验已按实际格式识别。旧红蛇run选项测试超时，读取当前菜单后使用实际walk通过。原任务早期195px视口及30怪旧版记录保留于monster-test-viewer-20261105，不作为当前版的最终证据。当前28怪截图与检查JSON在reports/monster-review-sideview-20261105。
+
+复核：python -X utf8 tools/monster-review-verify.py；npm run verify:resources。美术重建：tools/monster-sideview-build.py、monster-sideview-sample.cjs；红蛇：red-snake-flat-face.cjs。不要按旧洞穴五怪或旧正面三虫注册覆盖当前版本。

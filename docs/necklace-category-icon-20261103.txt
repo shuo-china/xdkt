@@ -1,0 +1,10 @@
+Project 通用项链分类标识 necklace-category-icon-20261103
+用户指出项链空槽和页签不应使用幽灵项链装备图，要求参考手镯、戒指、衣服的通用类别标识。
+内置imagegen生成1次，以现有popup-skin图集的outfit/bracelet/ring精确裁切为样式参考，采用米白/暖金、棕色轮廓的简洁椭圆项圈和下方吊坠。使用原始1254×1254透明PNG，未重绘其他图集。
+PopupSkin.frames.necklace加载独立art/necklace-category-icon/spriteFrame，不再从items找第一条项链。EquipmentViews移除项链空槽专用暗色半透明覆盖，沿用与其他槽位相同的配色。保留38页签/124*.42空槽布局规则。
+运行仅2TS改，新增PNG/meta各1；925既有Project运行文件保持、3411 Demo运行文件保持，无删除。原有popup-skin图集/清单、全部装备PNG和catalog（含上一轮分级）、尺寸、显示顺序、战斗/掉落/存档保持。
+资源校验工具支持equipment-category-icons-active登记。active指向同名source.json，原图/实际prompt/参考裁片/用户截图/修改前源码均在同名art-source目录。
+Creator预期36及finish-build/typecheck/完整npm/856资源校验通过。生成/源/运行/编译/9400 HTTP PNG SHA256一致。
+Chrome/Edge各1280×900、390×844、320×568共6组：通用图标独立于所有装备PNG、空槽/页签共享、白色不透明、实际鼠标/模拟触屏点击分类与空槽、穿戴真实装备图、卸下恢复通用图、刷新恢复通过。
+已有popup-browser-test以隔离报告路径完整重跑Chrome/Edge各1280×900、390×844、320×844、320×568共8组186装备操作，以及滚动/详情/穿脱/刷新存档/技能商店/暂停/加载失败重试通过，页面错误0；未测物理手机。
+报告同名reports；主9400预览已更新，装备→项链。截图chrome-390-empty-necklace.png。

@@ -1,0 +1,414 @@
+{
+  "id": "giantWorm",
+  "name": "GiantWormFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 249,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-82",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Green segmented caterpillar, tan underside red face ivory fangs. Crawl contraction wave, upright rear and forward bite, limp curved death. Slight contour drift."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            229,
+            229,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            229,
+            458,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            229,
+            687,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            229,
+            916,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            916,
+            229,
+            1145,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            450
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            450,
+            229,
+            687
+          ],
+          "position": [
+            29,
+            21
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            450,
+            458,
+            687
+          ],
+          "position": [
+            29,
+            21
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            450,
+            687,
+            687
+          ],
+          "position": [
+            29,
+            21
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            450,
+            904,
+            687
+          ],
+          "position": [
+            29,
+            21
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            904,
+            450,
+            1145,
+            687
+          ],
+          "position": [
+            17,
+            21
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            450,
+            1374,
+            687
+          ],
+          "position": [
+            29,
+            21
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            916,
+            0,
+            1145,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            0,
+            1374,
+            229
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            687,
+            916,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            916,
+            687,
+            1145,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            1145,
+            687,
+            1374,
+            916
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        },
+        {
+          "file": "generated-sheet.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ],
+          "position": [
+            29,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

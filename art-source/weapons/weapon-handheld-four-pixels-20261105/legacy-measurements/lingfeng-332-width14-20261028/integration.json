@@ -1,0 +1,78 @@
+{
+  "weaponId": "lingfeng-332-width14-20261028",
+  "name": "凌风·1.4",
+  "sourceOutput": "E:\\game\\outputs\\凌风-木剑192-主体1.4-20261028",
+  "source": "E:\\game\\Demo\\art-source\\weapons\\lingfeng-332-width14-20261028\\凌风.png",
+  "sourceSize": [
+    36,
+    332
+  ],
+  "sourceSha256": "da78830a9a7ea12ae79ae974ceae1740559b2f2c97c9356a164ae67531360cfc",
+  "sourceGrip": [
+    18.5,
+    290.3705722070845
+  ],
+  "sourceGripNormalized": [
+    0.5138888888888888,
+    0.8746101572502545
+  ],
+  "rotationCCW": -78,
+  "scale": [
+    1,
+    1
+  ],
+  "sharedCanvas": [
+    896,
+    448
+  ],
+  "sharedGrip": [
+    176,
+    256
+  ],
+  "packedSprite": "art-source/weapons/catalog/lingfeng-332-width14-20261028.png",
+  "packedSha256": "b14a5560c2e770f7e87add99d2400e00ad6a83eac1bbf68eab29e1c258ce21d0",
+  "packedAlphaBounds": [
+    135,
+    185,
+    460,
+    275
+  ],
+  "retainedIds": [
+    "wood-sword-192-width2-20261028",
+    "bronze-sword-192-width16-smooth-20261028",
+    "dragon-slayer-378-width11-first-20261028",
+    "judgement-rod-192-width13-nocord-20261028",
+    "lianyu-326-width14-candidate-20261028",
+    "fate-blade-360-width13-20261028",
+    "iron-sword-238-width14-20261028",
+    "shura-262-width15-candidate-20261028",
+    "bronze-axe-210-width2-fullhead-20261028",
+    "blood-warblade-506-width11-v2-20261028",
+    "premium-legendary-sword-515-width11-singlepass-20261028",
+    "jingzhongyue-335-wideface-v4-20261028",
+    "king-blade-381-width12-v2-20261028",
+    "tianlong-sword-411-width14-20261028",
+    "radiance-warblade-430-width11-20261028",
+    "crimson-magic-sword-405-width15-20261028",
+    "shenlong-warblade-741-width11-20261028"
+  ],
+  "preservedDefaultId": "judgement-rod-192-width13-nocord-20261028",
+  "protectedFileCount": 151,
+  "gameURL": "http://127.0.0.1:9317/?weapon=lingfeng-332-width14-20261028",
+  "validation": {
+    "build": "passed",
+    "typescript": "passed",
+    "assetVerification": "passed",
+    "switching": "passed",
+    "poseAndGrip": "passed",
+    "weaponCountAtTest": 19,
+    "poseOutfitFacingCombinations": 456,
+    "renderPoseCount": 8,
+    "protectedFilesUnchanged": true,
+    "priorWeaponEntriesUnchanged": true,
+    "defaultPreserved": true,
+    "visualReview": "已检查待机右向、跑动左向、挥击左右向；握点对齐，轮廓完整。",
+    "switchReport": "E:\\game\\Demo\\reports\\lingfeng-332-width14-20261028\\switch\\switch-tests.json",
+    "posesReport": "E:\\game\\Demo\\reports\\lingfeng-332-width14-20261028\\poses\\poses.json"
+  }
+}

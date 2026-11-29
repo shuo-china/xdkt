@@ -1,0 +1,27 @@
+{
+  "revision": "scorching-canyon-empty-installed-20261104",
+  "sourceRevision": "scorching-canyon-no-road-20261104",
+  "sourceMap": "Demo/assets/resources/data/maps/scorching-canyon.json",
+  "sourceSha256": "61f4f08c9429b0ad4160c877cc29ce85833fa449635398387de48824d13488a5",
+  "runtimeMap": "assets/resources/data/maps/scorching-canyon.json",
+  "worldSize": [
+    360,
+    216
+  ],
+  "groundChunks": 237,
+  "props": 4209,
+  "pngCount": 346,
+  "heroSpawn": {
+    "x": -127.75,
+    "y": 6.25
+  },
+  "monsters": 0,
+  "mode": "safe",
+  "roadVisible": false,
+  "layoutRevision": "scorching-canyon-grid-right-angle-20261104",
+  "boundaryArtRevision": "scorching-canyon-lava-stalagmite-edge-20261104",
+  "generationCalls": 0,
+  "separatelyBilledAiApiCalls": 0,
+  "runtimeTSChanges": 0,
+  "limitations": "Inherited static lava and fire; no new boss, quest, lava damage or portal mechanics."
+}

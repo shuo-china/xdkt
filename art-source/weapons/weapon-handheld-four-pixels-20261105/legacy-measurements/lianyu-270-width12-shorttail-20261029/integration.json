@@ -1,0 +1,50 @@
+{
+  "id": "lianyu-270-width12-shorttail-20261029",
+  "name": "炼狱·1.2",
+  "replacedId": "lianyu-270-width125-shorttail-20261029",
+  "entry": {
+    "id": "lianyu-270-width12-shorttail-20261029",
+    "name": "炼狱·1.2",
+    "sprite": "art-source/weapons/catalog/lianyu-270-width12-shorttail-20261029.png",
+    "sha256": "2b03b8de5ec2a14c4c181695247c69050526906226950ec7539d9368f51a8fc5",
+    "source": "E:\\game\\Demo\\art-source\\weapons\\lianyu-270-width12-shorttail-20261029\\炼狱.png",
+    "sourceSha256": "83f0f1720aa2fbae8adb89f45143fde8dbea979553242ab4af563c1e22a8a00c",
+    "sourceGrip": [
+      72.87740029542097,
+      222.8238596491228
+    ],
+    "rotation": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "alphaBounds": [
+      128,
+      181,
+      395,
+      330
+    ],
+    "straightAlphaPackedSha256": "98ee31d762a0c182e094db433d8376db4e3710a286323c3bce2c3827d9588615",
+    "alphaEncoding": "premultiplied",
+    "alphaEncodingReason": "Existing hero Spine uses premultipliedAlpha=true. Packed RGB*=alpha only; source, alpha and opaque pixels remain unchanged."
+  },
+  "sourceSize": [
+    145,
+    270
+  ],
+  "sourceGrip": [
+    72.87740029542097,
+    222.8238596491228
+  ],
+  "publicCanvas": [
+    896,
+    480
+  ],
+  "publicGrip": [
+    176,
+    288
+  ],
+  "defaultId": "judgement-rod-192-width13-nocord-20261028",
+  "weaponCount": 27,
+  "status": "installed; Creator36, TypeScript, npm test, Chrome/Edge and pose checks passed"
+}

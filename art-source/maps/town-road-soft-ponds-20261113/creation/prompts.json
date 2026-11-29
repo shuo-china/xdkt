@@ -1,0 +1,15 @@
+{
+  "route": "builtin imagegen only",
+  "jobs": [
+    {
+      "key": "south-pond",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Create ONE ORIGINAL small pond cutout for the supplied polished hand-painted isometric fantasy village. The first reference is STYLE ONLY (water, sand and daylight), NOT a silhouette to copy; the second is the current grass palette. Design a NEW broad flattened oval pond, visibly organic and asymmetric: one side slightly fuller, a shallow inward bank on the far-right side, 2 or 3 very gentle uneven bulges, not a perfect ellipse, circle, bean, figure-eight, dumbbell or two connected pools. Isometric orthographic ground surface, approximately 2.2 times wider than tall in the image, not a raised bowl. Calm clear blue/turquoise water, darker blue centre softly blending to shallower cyan by the shore, a very narrow warm sand/soil bank with gently irregular edge. Soft upper-left daylight, friendly rounded readable forms. Add only two tiny groups of small lily pads and at most one tiny cream water-lily near a bank, leave most water calm. Entire cutout on TRUE TRANSPARENT ALPHA outside the sand edge. Critically: NO grass carpet, green oval mat, grassy halo, surrounding meadow, raised stone rim, wall, rocks, reeds, tree, building, bridge, characters, shadow, white foam ring, white wave line, border, text or grid. The transparent outside allows the existing game grass to meet the sand naturally; never paint a green background. Generous clear margins, high-quality game-ready asset."
+    },
+    {
+      "key": "edge-grunge",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Generate an ORIGINAL grayscale seamless texture MASK for softly weathered dirt-to-grass ROAD EDGES in a polished hand-painted 2D fantasy game. One opaque square, filled edge to edge. The mask is irregular natural soil mottling: medium gray overall, broad calm cloudy areas mixed with sparse tiny rounded clustered flecks and small soft irregular chips. Organic gentle low-frequency variation, restrained fine breakup, not random high-frequency TV noise, no stripes, no repeated grid, no diagonal strokes, no hard tile border or vignette. Mostly mid-gray, a few dark gray small soft islands and lighter gray small soft islands, no pure black or white large fields. Think of compacted earth gradually breaking into sparse meadow blades; abstract mask only, no visible objects, road outlines, blades, flowers, silhouettes, lettering, symbols or actual coloured scene. Flat directly overhead material map with no lighting, bevel or cast shadow. It must read as subtle natural wear rather than gravel or rough rock."
+    }
+  ]
+}

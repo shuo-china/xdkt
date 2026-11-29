@@ -1,0 +1,37 @@
+{
+  "revision": "skill-upgrade-badge-removed-20261105",
+  "runtime": "assets/scripts/SkillListPanel.ts",
+  "sha256": "cba9376465366657301612a26359afbbd4c077b3e7e9309781bf4586d19884a7",
+  "removed": [
+    "SkillUpgradeBadge",
+    "SkillUpgradeBadgeText"
+  ],
+  "preserved": [
+    "upgrade action",
+    "body collapse fix",
+    "all existing positions and resources"
+  ],
+  "imageGenerationCalls": 0,
+  "runtimeAdded": 0,
+  "runtimeDeleted": 0,
+  "validation": {
+    "typecheck": "passed",
+    "build": "Creator 36 and finish-build passed",
+    "compiled": "skill atlas PNGs and four source maps matched",
+    "browser": {
+      "state": {
+        "expanded": "cisha",
+        "badgeNodes": 0,
+        "upgradeAction": true,
+        "viewport": [
+          651,
+          622
+        ]
+      },
+      "bodyCollapsePreserved": true,
+      "headerReopens": true,
+      "logs": [],
+      "viewportChanged": false
+    }
+  }
+}

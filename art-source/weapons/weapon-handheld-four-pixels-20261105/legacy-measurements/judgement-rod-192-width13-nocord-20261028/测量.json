@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "name": "木剑",
+      "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\木剑_stateitem_30.png",
+      "source_size": [
+        28,
+        57
+      ],
+      "sha256": "8c64d5103100527423b1f6b844d9636ae13a6a37b4846d2c35195c7b49532925",
+      "mirror_count": 1,
+      "rotation_ccw_degrees": 24.21184180962124,
+      "axis_fit_source_rows": [
+        3,
+        40
+      ],
+      "common_reference_scale": 8,
+      "crop_box": [
+        141,
+        0,
+        235,
+        508
+      ],
+      "prepared_size": [
+        94,
+        508
+      ],
+      "length_reference_px": 508,
+      "body_rows": [
+        0,
+        369
+      ],
+      "body_sample_rows": [
+        123,
+        246
+      ],
+      "body_width_reference_px": 27
+    },
+    {
+      "name": "裁决之杖",
+      "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\裁决之杖_stateitem_55.png",
+      "source_size": [
+        44,
+        145
+      ],
+      "sha256": "f3c7c908006afa6507e83fb74a933bea580004f382e14bfad55e1c45de9978c1",
+      "mirror_count": 1,
+      "rotation_ccw_degrees": 12.379025467700057,
+      "axis_fit_source_rows": [
+        27,
+        82
+      ],
+      "common_reference_scale": 8,
+      "crop_box": [
+        210,
+        13,
+        362,
+        1199
+      ],
+      "prepared_size": [
+        152,
+        1186
+      ],
+      "length_reference_px": 1186,
+      "body_rows": [
+        0,
+        699
+      ],
+      "body_sample_rows": [
+        233,
+        466
+      ],
+      "body_width_reference_px": 106
+    }
+  ],
+  "source_scale": "两图均来自同一stateitem原生像素尺度，统一放大8倍后镜像归正。没有分别缩放到同高。",
+  "length_definition": "完整纵向武器轮廓，含裁决柄尾垂绳；手部不参与主体宽度、握段几何或成品绘制。",
+  "body_width_definition": "主体中间三分之一截面外轮廓宽度中位数，alpha>=128；排除手部、护手、柄、垂绳。",
+  "targets": {
+    "wood_length_px": 192,
+    "r": 2.3346456692913384,
+    "length_px": 448,
+    "body_multiplier": 1.3,
+    "body_width_exact_px": 52.052613827993255,
+    "body_width_rounded_px": 52
+  },
+  "grip_basis": {
+    "source": "E:\\game\\outputs\\木剑-木剑192-主体2-20261028\\尺寸与握点.json",
+    "type": "现有192px木剑实际接触段",
+    "width_px": 11,
+    "usable_length_px": 31.25885558583107,
+    "raster_length_px": 31,
+    "note": "采用已存在木剑成品的实际宽度和可握长度，而非被手部遮挡的原型估测值。仅统一掌部接触段，护手、柄尾与额外杆身不限。"
+  },
+  "coordinate_system": "左上原点，x向右、y向下；裁后握点=裁前握点-裁切偏移；归一化=(x/W,y/H)",
+  "latest_user_revision": "移除两根尾绳，保留金属柄尾；原448px是含绳总长标定，去绳后仅裁切透明尾部，主体及掌部几何不因裁切而拉长。",
+  "source_scale_after_tail_removal": "沿用含绳生成稿的相同完整参考高度1463px → 448px缩放；无绳可见高度另记，不将无绳稿重新归一到448px。",
+  "art_reference": {
+    "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-28\\e-game-html-192-r-round\\work\\裁决-首稿.png",
+    "sha256": "0fc6e4be6d0b6eb79a4cc1b523890411232ccf9f2af0880b5c30500604efaa98",
+    "role": "本轮第一张生成稿，1.3版重新生成后根据追加指令去掉尾绳。"
+  }
+}

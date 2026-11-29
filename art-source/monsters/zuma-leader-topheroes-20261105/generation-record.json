@@ -1,0 +1,32 @@
+{
+  "revision": "zuma-leader-topheroes-20261105",
+  "mode": "built-in image_gen",
+  "selectedOutput": "master.png",
+  "selectedGeneratedOriginal": "D:/Codex/Home/generated_images/01a1aa6a-f1ab-7073-99ef-ecad1d683a90/exec-3ba43a59-90d6-4a6b-82c2-b1b31c91761a.png",
+  "finalPrompt": "prompt-master.txt",
+  "referenceImages": [
+    {
+      "role": "style-primary",
+      "source": "E:\\game\\Demo\\reports\\zuma-troll-native-r2-20261029\\template-study\\Troll\\preview\\idle-0.png",
+      "copy": "references\\style-primary.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    },
+    {
+      "role": "style-secondary",
+      "source": "E:\\game\\Demo\\art-source\\monsters\\red-boar\\reference\\ogre-study\\preview\\idle-0.png",
+      "copy": "references\\style-secondary.png",
+      "sha256": "cb56c24550371f390e8f850802d62fb3da7606fc05d93ec8d6f6a195ba7b259b"
+    },
+    {
+      "role": "identity",
+      "source": "E:\\game\\outputs\\zuma-bear-structure-20261105\\reference\\zuma-enlarged.png",
+      "copy": "references\\identity.png",
+      "sha256": "2bcf29fcc548d6f8b64c7d2a462729b2f04610dd7ee445476566bd08e9bdd323"
+    }
+  ],
+  "totalSessionCalls": 4,
+  "selectedRevisionCalls": 1,
+  "separatelyBilledApiCalls": 0,
+  "priorThreeOutputs": "../zuma-leader-proportions-20261105/REJECTED.txt",
+  "runtimeImageBytesUnchanged": true
+}

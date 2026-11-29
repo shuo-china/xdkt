@@ -1,0 +1,87 @@
+{
+  "revision": "equipment-detail-third-installed-20261113",
+  "parent": {
+    "revision": "equipment-detail-actions-20261105",
+    "appearanceRevision": "equipment-detail-actions-20261105",
+    "source": "art-source/ui/equipment-detail-actions-20261105/source.json",
+    "tool": "tools/equipment-detail-actions.py",
+    "equipmentFrameLayoutSource": "art-source/ui/equipment-frame-size-124-20261113/registration.json"
+  },
+  "selectedImage": "selected/displayed-3.png",
+  "selectedImageSha256": "7c2d8a1911c29565886673734b8d3611617bc8fb05c351e2bedaf52fdcfecfb5",
+  "requestedOverrides": [
+    "Remove selected-design title/header and top-right X",
+    "Mount content in the existing public modal",
+    "Keep the public modal return control"
+  ],
+  "generation": {
+    "builtInCalls": 1,
+    "apiCalls": 0,
+    "cliCalls": 0,
+    "purpose": "Text-free attribute-row background and section accent only"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/layout-reference.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/reference/accepted-layout.png",
+      "sha256": "54a56016e93981525f9ade19553ff1acf30603aaa73e1114983f8afc13f27394",
+      "size": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/panel.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/panel-raw.png",
+      "sha256": "0f4ce4936f419416a22f51d1cb9086f9c06a6d80dbf9402de0fd69bd12ea0281",
+      "size": [
+        1072,
+        1467
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/information.png",
+      "master": "art-source/ui/equipment-detail-faithful-20261104/creation/info-button-raw.png",
+      "sha256": "263a0b59194a8136b36fddeccd0ca7e98a04b11fa8dfa20f842de4020241cb00",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-blue.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-blue.png",
+      "sha256": "323e1b6cf54e6f17c376527d9a03b97c5a3d448aa684ae82167986fa074e15a8",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-actions-20261105/button-red.png",
+      "master": "art-source/ui/equipment-detail-actions-20261105/references/button-red.png",
+      "sha256": "86bae78b1fdc86b7e6c34c3f81157568dfed761679a1f76c68c37d21b4fefc8d",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png",
+      "master": "art-source/ui/equipment-detail-third-installed-20261113/creation/detail-elements-generated.png",
+      "sha256": "398ab4dfb7fa05721f665537d57b0ce8913a3773db562b638e726875e493ecf3",
+      "originalBytes": true
+    }
+  ],
+  "runtime": {
+    "assets/scripts/EquipmentDetailFaithful.ts": "fd98a8bdb9075a982b9d89cf32aa5c06edafc7c11065f4c8357ae5aeaa52fd74",
+    "assets/scripts/EquipmentDetailModel.ts": "072453d6cc46a5b9fa3b6d13c3bbb3df4602018474ad1db730231ba8af9d1764",
+    "assets/scripts/PopupManager.ts": "5c82d26f4685aababb528c44281b8944363e8ef122fe2e5bb0b1da065bc510ba",
+    "assets/resources/data/equipment-detail-faithful.json": "5a509a11e325803a5fdf528fc1b9a115c826f379d580e6c0dcc18504e874dc60",
+    "assets/resources/art/equipment-detail-third-installed-20261113.meta": "22e3f2f6fe2e48f8286fc3506a9c123001c420f85d7a1ea8ceb64ecfd9d59650",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png": "398ab4dfb7fa05721f665537d57b0ce8913a3773db562b638e726875e493ecf3",
+    "assets/resources/art/equipment-detail-third-installed-20261113/detail-elements.png.meta": "295d30234bb026ced2a34d1a1db48cc449de0426e2fc3dfbf64a283ca10892d4"
+  },
+  "rules": "Render authoritative current attributes; split only validated exceptional receipts; requiredLevel is display-only and missing values stay unconfigured. No catalog, combat or economy change.",
+  "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json"
+}

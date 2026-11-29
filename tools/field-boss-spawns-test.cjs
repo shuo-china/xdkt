@@ -1,0 +1,223 @@
+const assert = require('node:assert/strict');
+const {Battle, distance} = require('../assets/scripts/Battle.ts');
+const {applyConfiguredMonsterSpawns, MAP_MONSTER_SPAWNS} = require('../assets/scripts/MapMonsterSpawns.ts');
+const {MONSTER_TEMPLATES} = require('../assets/scripts/MonsterTemplates.ts');
+const {approvedDisplayMap} = require('../assets/scripts/MonsterRoster.ts');
+const {EconomyStore, ECONOMY_KEY} = require('../assets/scripts/EconomyStore.ts');
+const {reachableGround} = require('../assets/scripts/MapTerrain.ts');
+const catalog = require('../assets/resources/data/map-catalog.json');
+const config = require('../assets/resources/data/economy-config.json');
+const items = require('../assets/resources/data/backpack-catalog.json').items;
+const stones = require('../assets/resources/data/recovery-stones.json').items;
+const data = require('../assets/resources/data/original.json');
+const previous = require('./fixtures/field-spawn-ids-before-expansion.json');
+
+const fields = catalog.maps.filter(m => m.mode === 'field');
+const legacyKeys = new Set(previous);
+const encounters = {
+    squareForest:{kind:'evilCentipede',count:2,minutes:5,oldMinutes:10,normals:12},
+    centipedeCave:{kind:'corpseKing',count:3,minutes:10,oldMinutes:10,normals:28},
+    lostDesert:{kind:'niumoKing',count:4,minutes:15,oldMinutes:10,normals:85},
+    womaForestTemple:{kind:'womaLeader',count:4,minutes:20,oldMinutes:30,normals:84},
+    womaTemple:{kind:'huangquanLeader',count:6,minutes:25,oldMinutes:45,normals:250},
+    demonDragonWasteland:{kind:'magicDragonLord',count:5,minutes:22,oldMinutes:90,normals:128},
+};
+const isBossRow = row => MONSTER_TEMPLATES[row.monsterId].category === 'boss';
+// These keys were written by the release before the two species changed maps.
+const priorBossKeys = {
+    squareForest:['squareForest|corpseKing|23.875|21.125','squareForest|corpseKing|-23.375|-23.125'],
+    centipedeCave:['centipedeCave|evilCentipede|25.625|22.375','centipedeCave|evilCentipede|6.875|21.125'],
+    lostDesert:['lostDesert|corpseKing|-40.875|10.875','lostDesert|corpseKing|-21.875|8.875'],
+    womaForestTemple:['womaForestTemple|womaLeader|40.650718|-21.358852','womaForestTemple|womaLeader|28.019139|-8.038278'],
+    womaTemple:['womaTemple|huangquanLeader|31.125|1.875','womaTemple|huangquanLeader|44.875|16.125'],
+    demonDragonWasteland:['demonDragonWasteland|magicDragonLord|-136.25|-2.25','demonDragonWasteland|magicDragonLord|-117.25|11.25'],
+};
+assert.equal(legacyKeys.size, 54);
+const allRows = Object.values(MAP_MONSTER_SPAWNS).flat();
+assert.equal(new Set(allRows.map(r=>r.spawnId)).size, allRows.length);
+for (const key of legacyKeys) {
+    const row = allRows.find(r=>r.spawnId===key);
+    if(key==='scorchingCanyon|niumoKing|-88.25|-45.25'){
+        assert.equal(row,undefined,'Closed fire canyon slot must be retired');
+        continue;
+    }
+    assert(row, 'Lost prior saved identity ' + key);
+    const [map, kind] = key.split('|');
+    const expectedKind = priorBossKeys[map]?.includes(key) ? encounters[map].kind : kind;
+    assert.deepEqual([row.mapId,row.monsterId], [map,expectedKind]);
+}
+
+for (const field of fields) {
+    const rows = MAP_MONSTER_SPAWNS[field.id];
+    const additions = rows.filter(r=>!legacyKeys.has(r.spawnId));
+    const bossRows = rows.filter(isBossRow);
+    const source = require('../assets/resources/' + field.resource + '.json');
+    const map = approvedDisplayMap(applyConfiguredMonsterSpawns(source));
+    if(field.id==='scorchingCanyon'){
+        assert.equal(field.enabled,false);
+        assert.deepEqual(rows,[]);
+        assert.equal(new Battle(data,source).enemyCount,0);
+        assert.equal(new Battle(data,map).enemyCount,0);
+        continue;
+    }
+    const encounter=encounters[field.id],delay=encounter.minutes*60000;
+    assert.equal(bossRows.length,encounter.count,field.id);
+    assert(bossRows.every(r=>r.monsterId===encounter.kind&&r.respawn.delayMs===delay),field.id);
+    const otherNormals = additions.filter(r=>!isBossRow(r) && !['niutoumo','niumoGuard'].includes(r.monsterId));
+    assert.equal(otherNormals.length,1,field.id);
+    for(const kind of ['niutoumo','niumoGuard']){
+        assert.equal(additions.filter(r=>r.monsterId===kind).length,field.id==='womaForestTemple'?2:0,field.id);
+    }
+    let raw = null, now = 1700000000000;
+    const storage = {getItem:()=>raw, setItem:(_key,value)=>{raw=value;}};
+    let store, battle;
+    function reload() {
+        store = new EconomyStore(config,items,stones,storage,{},ECONOMY_KEY,()=>now);
+        battle = new Battle(data,map);
+        battle.attachEconomy(store,map);
+        const liveBosses=battle.units.filter(u=>MONSTER_TEMPLATES[u.kind]?.category==='boss');
+        assert.deepEqual(liveBosses.map(u=>u.economyKey).sort(),bossRows.map(r=>r.spawnId).sort(),field.id+' approved bosses');
+    }
+    reload();
+    const ground=reachableGround(map,Math.max(battle.hero.radius,MONSTER_TEMPLATES[encounter.kind].radius));
+    assert.equal(battle.enemyCount,encounter.count+encounter.normals,field.id+' normal population');
+    for(const row of bossRows)assert(ground.contains(row.location,MONSTER_TEMPLATES[encounter.kind].radius),row.spawnId+' unreachable');
+    const byKey = key=>battle.units.find(u=>u.economyKey===key);
+    const savedKeys = priorBossKeys[field.id];
+    if (savedKeys) {
+        assert(savedKeys.every(key=>byKey(key)?.kind===encounter.kind),field.id+' lost historical slot');
+        for (const key of savedKeys) {
+            const boss=byKey(key);
+            assert.equal(boss.origin.spawnId,key);
+            assert(ground.contains(boss,boss.radius),key+' reachable random home');
+            assert.equal(distance(boss,boss.origin),0);
+        }
+        const [pending, expired] = savedKeys;
+        const killedAt = now-60000, oldDelay = encounter.oldMinutes*60000, due = killedAt+delay;
+        const saved = store.snapshot;
+        saved.spawns[pending]={generation:8,availableAt:killedAt+oldDelay};
+        saved.spawns[expired]={generation:6,availableAt:now-1};
+        raw=JSON.stringify(saved);
+        reload();
+        assert.deepEqual(store.spawnState(pending),{generation:8,availableAt:due});
+        if(delay!==oldDelay)assert.equal(store.snapshot.spawns[pending].respawnMs,delay);
+        assert.equal(battle.nextBossRespawnMs,due-now);
+        assert.equal(byKey(pending).hp,0);
+        assert.equal(byKey(expired).hp,byKey(expired).maxHp);
+        assert.equal(byKey(expired).economyGeneration,6);
+        for (const row of bossRows.filter(row=>!savedKeys.includes(row.spawnId))){
+            assert.equal(byKey(row.spawnId).hp,byKey(row.spawnId).maxHp);
+            assert.equal(byKey(row.spawnId).economyGeneration,0);
+        }
+        assert.equal(store.claimKill(pending,8,field.id,encounter.kind),null);
+        const migrated=store.snapshot;
+        reload();
+        assert.deepEqual(store.snapshot,migrated,'Old boss deadline converted twice');
+        now=due-1;battle.step();assert.equal(byKey(pending).hp,0);
+        now=due;battle.step();
+        assert.equal(byKey(pending).hp,byKey(pending).maxHp);
+        assert.equal(byKey(pending).economyGeneration,8);
+        assert.deepEqual(store.wallet,{gold:saved.gold,yuanbao:saved.yuanbao});
+        if(oldDelay>delay){
+            // The historical timer is still running, but the revised wait has already elapsed.
+            saved.spawns[pending]={generation:9,availableAt:now+oldDelay-delay-1000};
+            raw=JSON.stringify(saved);
+            reload();
+            assert(store.spawnState(pending).availableAt<=now);
+            assert.equal(byKey(pending).hp,byKey(pending).maxHp);
+            assert.equal(byKey(pending).economyGeneration,9);
+        }
+        raw=null;reload();
+    }
+    if (field.id==='demonDragonWasteland') {
+        const saved=store.snapshot, oldDelay=30*60000;
+        const kills=bossRows.map((row,i)=>({key:row.spawnId,at:now-[25,18,12,4,1][i]*60000,generation:3+i}));
+        for (const {key,at,generation} of kills)
+            saved.spawns[key]={generation,availableAt:at+oldDelay,respawnMs:oldDelay};
+        raw=JSON.stringify(saved);reload();
+        for (const {key,at,generation} of kills) {
+            assert.deepEqual(store.snapshot.spawns[key],{generation,availableAt:at+delay,respawnMs:delay});
+            assert.equal(battle.respawnRemainingMs(byKey(key)),Math.max(0,at+delay-now));
+            assert.equal(byKey(key).hp>0,at+delay<=now);
+            assert.equal(store.claimKill(key,generation-1,field.id,encounter.kind),null);
+        }
+        const migrated=store.snapshot;
+        reload();assert.deepEqual(store.snapshot,migrated);
+        raw=null;reload();
+    }
+    for (const row of additions) {
+        const unit = byKey(row.spawnId);
+        assert(unit && battle.canOccupy(unit.x,unit.y,unit.radius),row.spawnId+' placement');
+    }
+    const [first, second] = bossRows.sort((a,b)=>a.respawn.delayMs-b.respawn.delayMs).map(r=>r.spawnId);
+    if (field.id==='squareForest') {
+        for (const key of [first,second]) {
+            const boss = byKey(key);
+            assert(distance(boss,map.heroSpawn)>boss.alert,'Forest boss within alert range of the starter spawn');
+            const plan = store.rewardPlan(field.id,boss.kind,key), desert = store.rewardPlan('lostDesert','niumoKing');
+            assert(plan.reward.experience < desert.reward.experience);
+            assert(plan.reward.goldMax < desert.reward.goldMin);
+            assert(plan.reward.yuanbaoMax < desert.reward.yuanbaoMin);
+            assert.equal(plan.reward.lootTableId,'boss:squareForest:evilCentipede');
+            assert.equal(desert.reward.lootTableId,'boss:lostDesert:niumoKing');
+            assert.equal(plan.drop.chanceBps,2500);
+            assert.equal(desert.drop.chanceBps,1250);
+            assert.equal(plan.respawnMs,delay);
+        }
+    }
+    function kill(key) {
+        const unit=byKey(key);
+        assert(unit.hp>0,key);
+        battle.events=[];
+        battle.applyHit({...battle.hero,attrs:{...battle.hero.attrs,3:1000000}},unit,{dmg:10000});
+        const receipt=battle.events.find(event=>event.type==='death'&&event.unit===unit.id)?.reward;
+        assert(receipt?.boss,key+' real boss reward');
+        assert.equal(receipt.respawnMs,delay);
+        assert.equal(receipt.eventId,key+':0');
+        assert.equal(store.claimKill(key,0,field.id,unit.kind),null,key+' duplicate');
+        return receipt;
+    }
+    const initialWallet=store.wallet, initialItems=store.ownedItems.length, firstReceipt=kill(first);
+    const firstDue=now+firstReceipt.respawnMs;
+    reload();
+    assert.equal(byKey(first).hp,0);
+    assert(byKey(second).hp>0);
+    assert.equal(battle.respawnRemainingMs(byKey(first)),delay);
+    assert.equal(battle.respawnRemainingMs(byKey(second)),0);
+    now+=1500;
+    const secondReceipt=kill(second), secondDue=now+secondReceipt.respawnMs;
+    reload();
+    assert.equal(store.totalExperience,firstReceipt.experience+secondReceipt.experience);
+    assert.equal(store.wallet.gold,initialWallet.gold+firstReceipt.gold+secondReceipt.gold);
+    assert.equal(store.wallet.yuanbao,initialWallet.yuanbao+firstReceipt.yuanbao+secondReceipt.yuanbao);
+    assert.equal(store.ownedItems.length,initialItems+firstReceipt.items.length+secondReceipt.items.length);
+    assert.deepEqual(store.spawnState(first),{generation:1,availableAt:firstDue});
+    assert.equal(store.snapshot.spawns[first].respawnMs,delay);
+    assert.deepEqual(store.spawnState(second),{generation:1,availableAt:secondDue});
+    assert.equal(store.snapshot.spawns[second].respawnMs,delay);
+    const camp=byKey(first).origin;
+    battle.hero.x=camp.x;battle.hero.y=camp.y;
+    now=firstDue-1;battle.step();assert.equal(byKey(first).hp,0);assert.equal(byKey(second).hp,0);
+    assert.equal(battle.respawnRemainingMs(byKey(first)),1);
+    assert.equal(battle.respawnRemainingMs(byKey(second)),secondDue-now);
+    now=firstDue;battle.step();assert(byKey(first).hp>0);assert.equal(byKey(second).hp,0);
+    assert(distance(byKey(first),battle.hero)>=byKey(first).radius+battle.hero.radius);
+    assert(distance(byKey(first),camp)>4);
+    assert(ground.contains(byKey(first),byKey(first).radius));
+    assert.equal(battle.respawnRemainingMs(byKey(first)),0);
+    assert.equal(battle.nextBossRespawnMs,secondDue-firstDue);
+    now=secondDue;battle.step();assert(byKey(first).hp>0);assert(byKey(second).hp>0);
+    const otherKeys=bossRows.map(row=>row.spawnId).filter(key=>key!==first&&key!==second);
+    if(otherKeys.length){
+        for(const key of otherKeys)kill(key);
+        reload();
+        assert(byKey(first).hp>0&&byKey(second).hp>0);
+        for(const key of otherKeys){
+            assert.equal(byKey(key).hp,0);
+            assert.deepEqual(store.spawnState(key),{generation:1,availableAt:now+delay});
+        }
+        now+=delay;battle.step();
+        for(const key of otherKeys)assert.equal(byKey(key).hp,byKey(key).maxHp);
+    }
+}
+console.log('PASS six active map populations, reachable bosses, preserved save identities, regional deadlines, staggered respawns and empty closed fire canyon');

@@ -1,0 +1,26 @@
+{
+  "character": {
+    "widthFractionBefore": 0.76,
+    "widthFractionAfter": 0.88,
+    "experienceCenterBefore": 588,
+    "experienceCenterAfter": 516,
+    "reason": "Match XP bar directly beneath platform rather than below empty background margin",
+    "rowStep": 112
+  },
+  "equipment": {
+    "approvedReference": "libfile_fde3_f-4d044058940081919c93376e8993c260_c3eb1d9e49c081918eb6e6fe9b0f4f91",
+    "rowSource": "Original approved pixels sliced at runtime, source image unchanged",
+    "basicHeadingToFirstRowBefore": 54,
+    "basicHeadingToFirstRowAfter": 64,
+    "rowStepBefore": 55.5,
+    "rowStepAfter": 66,
+    "rowHeight": 54,
+    "labelSize": 34,
+    "valueSize": 36,
+    "data": "Only actual equipment fields; no example accuracy or additional stats injected"
+  },
+  "limitations": [
+    "Font rasterization differs from generated image",
+    "Responsive layout grows only for real attribute count"
+  ]
+}

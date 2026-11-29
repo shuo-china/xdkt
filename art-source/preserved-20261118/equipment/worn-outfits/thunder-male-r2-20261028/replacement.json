@@ -1,0 +1,241 @@
+{
+  "enabled": true,
+  "outfitId": "thunder-male-r2-20261028",
+  "name": "雷霆战甲·男·新稿",
+  "tool": "image_gen built-in",
+  "master": "art-source/outfits/thunder-male-r2-20261028/master-final.png",
+  "prompt": "art-source/outfits/thunder-male-r2-20261028/prompt.txt",
+  "alphaFloor": 4,
+  "atlasPixelFormat": "premultiplied-rgba",
+  "packedRotation": 90,
+  "patches": [
+    {
+      "region": "archer23",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer23.png",
+      "rect": [
+        943,
+        89,
+        188,
+        102
+      ],
+      "rotated": false,
+      "sheetRect": [
+        8,
+        8,
+        188,
+        102
+      ]
+    },
+    {
+      "region": "archer18",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer18.png",
+      "rect": [
+        1592,
+        66,
+        91,
+        125
+      ],
+      "rotated": true,
+      "sheetRect": [
+        212,
+        8,
+        125,
+        91
+      ]
+    },
+    {
+      "region": "archer15",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer15.png",
+      "rect": [
+        1548,
+        14,
+        129,
+        51
+      ],
+      "rotated": false,
+      "sheetRect": [
+        353,
+        8,
+        129,
+        51
+      ]
+    },
+    {
+      "region": "archer19",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer19.png",
+      "rect": [
+        1321,
+        99,
+        100,
+        92
+      ],
+      "rotated": true,
+      "sheetRect": [
+        8,
+        126,
+        92,
+        100
+      ]
+    },
+    {
+      "region": "archer20",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer20.png",
+      "rect": [
+        1321,
+        14,
+        96,
+        84
+      ],
+      "rotated": true,
+      "sheetRect": [
+        116,
+        126,
+        84,
+        96
+      ]
+    },
+    {
+      "region": "zuojiao",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/zuojiao.png",
+      "rect": [
+        446,
+        15,
+        78,
+        49
+      ],
+      "rotated": false,
+      "sheetRect": [
+        216,
+        126,
+        78,
+        49
+      ]
+    },
+    {
+      "region": "archer21",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer21.png",
+      "rect": [
+        605,
+        2,
+        68,
+        65
+      ],
+      "rotated": true,
+      "sheetRect": [
+        310,
+        126,
+        65,
+        68
+      ]
+    },
+    {
+      "region": "archer16",
+      "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/archer16.png",
+      "rect": [
+        800,
+        2,
+        69,
+        68
+      ],
+      "rotated": true,
+      "sheetRect": [
+        397,
+        126,
+        68,
+        69
+      ]
+    }
+  ],
+  "backAccessory": {
+    "sprite": "art-source/outfits/thunder-male-r2-20261028/parts/back-accessory.png",
+    "config": "art-source/outfits/thunder-male-r2-20261028/back-config.json"
+  },
+  "extraSources": [
+    "art-source/outfits/thunder-male-r2-20261028/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/packing.json",
+    "art-source/outfits/thunder-male-r2-20261028/variables.json",
+    "art-source/outfits/thunder-male-r2-20261028/reference-source.json",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/master-a2.png",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/references/layout.json",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/prompt-a2.txt",
+    "art-source/outfits/thunder-male-r2-20261028/feet-view-v3-20261028/master-a1.png",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/anchor-measurement.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/reference-source.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/generated-a1.png",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/generated-a2.png",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/outline-a2-prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-view-v4-20261028/references/actual-camera-and-mount.png",
+    "art-source/outfits/thunder-male-r2-20261028/grip-outer-panels-v5-20261028/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/grip-outer-panels-v5-20261028/selection.json",
+    "art-source/outfits/thunder-male-r2-20261028/grip-outer-panels-v5-20261028/hand-prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/grip-outer-panels-v5-20261028/panels-prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-mild-angle-v6-20261029/prompt.txt",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-mild-angle-v6-20261029/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-mild-angle-v6-20261029/anchor-measurement.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-mild-angle-v6-20261029/input-references.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-original-size-v7-20261029/back-config.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-original-size-v7-20261029/layout-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-user-choice-v9-20261029/anchor-measurement.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-user-choice-v9-20261029/input-references.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-user-choice-v9-20261029/user-choice-proof.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-user-choice-v9-20261029/selection-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-user-choice-v9-20261029/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-mild-angle-v6-20261029/prompt-a2.txt",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-oblique-v11-20261029/scope.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-oblique-v11-20261029/latest-direction.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-oblique-v11-20261029/selection.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-oblique-v11-20261029/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/lightwing-oblique-v11-20261029/back-config.json",
+    "art-source/outfits/thunder-male-r2-20261028/back-reference-unified-v3-20261029/scope.json",
+    "art-source/outfits/thunder-male-r2-20261028/back-reference-unified-v3-20261029/selection.json",
+    "art-source/outfits/thunder-male-r2-20261028/back-reference-unified-v3-20261029/generation-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/back-reference-unified-v3-20261029/back-config.json",
+    "art-source/outfits/thunder-male-r2-20261028/halo-visible-v4-20261029/scope.json",
+    "art-source/outfits/thunder-male-r2-20261028/halo-visible-v4-20261029/selection.json",
+    "art-source/outfits/thunder-male-r2-20261028/halo-visible-v4-20261029/display-record.json",
+    "art-source/outfits/thunder-male-r2-20261028/halo-visible-v4-20261029/back-config.json"
+  ],
+  "feetRevision": {
+    "id": "feet-view-v3-20261028",
+    "regions": [
+      "archer19",
+      "archer20",
+      "zuojiao"
+    ],
+    "poseReference": "cloth-male-r2-20261028 latest parts",
+    "scope": "Boot viewing direction and ankle joint projection only; same Thunder armor design."
+  },
+  "backRevision": {
+    "id": "halo-visible-v4-20261029",
+    "scope": "Exact approved Thunder gold/white halo and lightwing artwork, uniformly enlarged 35% around the original upper-back mount so the halo upper arch is exposed above the hair. Original geometry, perspective, wing spread and layering preserved.",
+    "sourceRevision": "back-reference-unified-v3-20261029"
+  },
+  "gripOuterRevision": {
+    "id": "grip-outer-panels-v5-20261028",
+    "regions": [
+      "archer21",
+      "archer19",
+      "archer20"
+    ],
+    "gripReference": "Original archer21 topology in the real game",
+    "outerPanels": "Each panel belongs to its own anatomical lateral leg; near left, far right with perspective occlusion."
+  },
+  "handRevision": {
+    "id": "grip-outer-panels-v5-20261028",
+    "region": "archer21",
+    "reference": "Original palm/thumb opposition and worn grip"
+  },
+  "outerPanelRevision": {
+    "id": "grip-outer-panels-v5-20261028",
+    "regions": [
+      "archer19",
+      "archer20"
+    ],
+    "footPoseReference": "feet-view-v3-20261028",
+    "request": "Both blue patterned skirt panels belong to the outside of their own legs."
+  }
+}

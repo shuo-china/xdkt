@@ -1,0 +1,18 @@
+Project 背包装备基准框 — equipment-independent-scale-20261102
+
+当前权威：使用Project自己独立的400×400正方形基准框，优先于equipment-actual-size-20261101旧换算。所有装备共享同一基准；不逐件适配到相同大小，不按类别独立缩放。
+
+配置：assets/resources/data/backpack-catalog.json → equipmentDisplay.baseWidth=400、baseHeight=400。
+尺寸比例：装备宽度/400、装备高度/400。目标框边长为S时，显示宽高分别为原图宽高×S/400；角度保持。实现以min(S/baseWidth,S/baseHeight)保证统一等比。112背包框倍率0.28、124穿戴槽0.31、210详情0.525均由同一基准计算，无三份独立倍率。
+示例：264×208的布衣在基准中占66%×52%，112框显示73.92×58.24，210详情显示138.6×109.2。
+
+18把武器角度保持，displayOffset改为原图像素单位（基准框单位）。每把均从旋转后的完整alpha轮廓重新计算中心，显示时偏移×S/400。所有装备仍有公共Y=-2的界面居中微调。旧0.37偏移单位不再有效。数据中的历史layout仍仅供旧未启用BackpackPanel留档，当前Popup界面不读取；当前代码与尺寸测试不读取其它项目配置。
+
+工具：tools/equipment-icon-layout.py install/verify测量并记录各武器当前角度、原图尺寸、原图像素偏移、实际背包轮廓尺寸与PNG SHA。统一倍率保留长短宽窄关系；校验全部当前武器在背包/穿戴/详情框内，运行时没有逐件自动撑满或限幅。
+
+本任务只改运行EquipmentViews.ts、PopupSkin.ts、backpack-catalog.json；所有装备原图、Battle、人物动作、技能和属性保持，PopupManager也与本轮开始时逐字节相同。同期外部popup-courtyard.png更新保留，单独记录前后SHA，未由本任务编辑。
+
+构建：Creator正常exit36 + finish-build通过；typecheck、npm test、596资源核验通过。
+实机测试：npm run test:equipment-size；Chrome/Edge各1280×900、390×844、320×568；每尺寸52件格子；每浏览器桌面52详情和52穿戴、两手机尺寸各8详情与8穿戴，合计312格子、136详情、136穿戴，检查统一比例、居中、完整轮廓边界、原宽高比、真实点选/穿戴/返回与暂停及页面异常。
+入口：http://127.0.0.1:9400/
+报告：reports/equipment-independent-scale-20261102/，before含本次开始前源码和目录；size-validation.json、weapon-layout-validation.json、scope-validation.json和各实机截图为最终依据。

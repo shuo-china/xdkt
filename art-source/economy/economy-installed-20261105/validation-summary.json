@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "revision": "economy-installed-20261105",
+  "typecheck": true,
+  "completeNpmTests": true,
+  "creatorExitCode": 36,
+  "finishBuild": true,
+  "sourceResourceVerification": {
+    "passed": true,
+    "count": 4244
+  },
+  "fullBrowserFlows": {
+    "cases": 6,
+    "chromeAndEdge": true,
+    "viewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "actualButtonInput": true,
+    "report": "browser-validation.json"
+  },
+  "finalIntegerAndEntryLayerValidation": {
+    "cases": 6,
+    "report": "integer-browser-validation.json",
+    "allEquipmentLevelsChecked": 693
+  },
+  "compiledSources": {
+    "passed": true,
+    "fullSourceMaps": [
+      "Battle.ts",
+      "BloodstoneUpgradePanel.ts",
+      "CharacterAttributes.ts",
+      "CharacterStats.ts",
+      "DemoGame.ts",
+      "EconomyStore.ts",
+      "EquipmentEnhancementModel.ts",
+      "EquipmentEnhancementPanel.ts",
+      "EquipmentRecycleModel.ts",
+      "EquipmentRecyclePanel.ts",
+      "EquipmentReplacementPanel.ts",
+      "EquipmentViews.ts",
+      "MapCatalog.ts",
+      "MembershipUpgradePanel.ts",
+      "PopupManager.ts",
+      "PopupSkin.ts",
+      "ProjectDebug.ts",
+      "ProjectUIState.ts",
+      "SkillListPanel.ts",
+      "SkillListPreview.ts",
+      "TopHud.ts"
+    ],
+    "config": "be330244-32a4-4ff8-a498-b2f33aa651fe"
+  },
+  "scope": {
+    "ownChanged": [
+      "assets/scripts/Battle.ts",
+      "assets/scripts/BloodstoneUpgradePanel.ts",
+      "assets/scripts/CharacterAttributes.ts",
+      "assets/scripts/CharacterStats.ts",
+      "assets/scripts/DemoGame.ts",
+      "assets/scripts/EquipmentEnhancementModel.ts",
+      "assets/scripts/EquipmentEnhancementPanel.ts",
+      "assets/scripts/EquipmentRecycleModel.ts",
+      "assets/scripts/EquipmentRecyclePanel.ts",
+      "assets/scripts/EquipmentReplacementPanel.ts",
+      "assets/scripts/EquipmentViews.ts",
+      "assets/scripts/MapCatalog.ts",
+      "assets/scripts/MembershipUpgradePanel.ts",
+      "assets/scripts/PopupManager.ts",
+      "assets/scripts/PopupSkin.ts",
+      "assets/scripts/ProjectDebug.ts",
+      "assets/scripts/ProjectUIState.ts",
+      "assets/scripts/SkillListPanel.ts",
+      "assets/scripts/SkillListPreview.ts",
+      "assets/scripts/TopHud.ts"
+    ],
+    "ownAdded": [
+      "assets/resources/data/economy-config.json",
+      "assets/resources/data/economy-config.json.meta",
+      "assets/scripts/EconomyStore.ts",
+      "assets/scripts/EconomyStore.ts.meta"
+    ],
+    "concurrentChanged": [],
+    "concurrentAdded": [],
+    "removed": [],
+    "preserved": 4345,
+    "baselineCount": 4365,
+    "currentCount": 4369
+  },
+  "formalIab": {
+    "observed": true,
+    "map": "mengzhong",
+    "viewport": [
+      651,
+      622,
+      3
+    ],
+    "gearNamesPreserved": [
+      "井中月",
+      "战神盔甲",
+      "幽灵项链",
+      "天龙护腕",
+      "天龙战戒"
+    ],
+    "migratedWornInstances": 7,
+    "wallet": {
+      "gold": 100000,
+      "yuanbao": 100
+    },
+    "walletAndEquipmentUnchangedDuringQa": true,
+    "oldEquipmentSavePreserved": true,
+    "opened": "井中月 +0 → +1 integer enhancement preview",
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  "correctionsDuringValidation": [
+    "Recovery unit test initially included an attacking enemy; isolated to empty arena",
+    "Native formal-page inspection exposed enhancement/recycle entries below the courtyard; fixed sibling order and repeated six viewport checks"
+  ],
+  "limitations": [
+    "Client-local storage and clock, not server-authoritative multiplayer economy",
+    "Physical phones and native device touch not tested; mobile input is browser simulation",
+    "7-day and 30-day targets are design budgets, not measured operating data"
+  ]
+}

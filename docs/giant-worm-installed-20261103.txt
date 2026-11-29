@@ -1,0 +1,36 @@
+巨型蠕虫接入 Project · 2026-11-03
+
+游戏入口：http://127.0.0.1:9400/?monster=giantWorm&spawn=all
+游戏内：调试 → 怪物阵容 → 巨型蠕虫。
+原生动作预览：http://127.0.0.1:9400/monster-actions-preview.html#giantWorm
+
+直接使用本聊天生成的九件素材，接入阶段没有新生图。
+同侧向练功师原高73、蠕虫100×57，基准320，公式目标438×250。
+批准的独立预览与最终原生Spine主体均为436×250；共用Project人物像素密度768/3250，没有额外放大。
+连续躯干、头部、口器与八短足实例，共用9张源贴图；Spine3.8、27骨骼/关节标记、约30fps形变轨道。
+idle1.6s / walk0.8s / attack0.8s / hurt0.55s / die1.4s。
+M1007为原版逐帧精灵，没有原生骨骼；关节是本聊天重建，死亡为补制。未冒充提取原生骨骼。
+
+独立怪物/技能610082、子弹61008201。沿用现有普通怪物基线HP150、攻击8、速度1.55、命中延迟400ms、攻击周期800ms。
+调试选择替换现有六个出生位置；默认混合阵容及地图不变。
+复用现有2.2秒掉落表现、同ID去重及5秒重生；没有新增库存或奖励结算。
+
+权威登记：art-source/monsters/giant-worm-active.json
+原图、提示词、九件素材、源参考、尺寸登记和原生资源：art-source/monsters/giant-worm-installed-20261103/
+运行：assets/resources/spine/giant-worm/
+源制作及复现工具：E:/game/outputs/giant-worm-20261103/
+复现顺序：node export-spine.cjs → python build-native.py → node check-native.cjs → python install-project.py。
+接入钩子和怪物登记已在Project中，以上脚本只重放已批准资源。复现后npm run build。
+
+验证：
+- Creator返回36，finish-build完成，typecheck及完整npm test通过。
+- 685资源核验通过；3件原生编译资源与权威源完全一致。
+- 原生Spine160姿态，最大顶点误差0.00003064px，GPU主体436×250。
+- Chrome/Edge各桌面1280×900与390×844：阵容选择、五动作、刷新、受击恢复、击杀/掉落/重生通过，无页面错误。
+- 同一怪物300ms死亡、5300ms重生、5600ms再死亡，掉落两次正常。
+- Chrome/Edge原生动作预览各210姿态，放大、镜像、慢放与重播通过。
+- 未测物理手机。
+
+改动范围：5份既有运行文件修改，新增7份Spine资源/meta，其余744份既有运行文件保持，无删除。
+Demo1497运行文件哈希保持。保留当前花吻蜘蛛、邪恶钳虫及其它独立制作内容。
+详见reports/giant-worm-installed-20261103/。

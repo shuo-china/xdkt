@@ -1,0 +1,1131 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "channel": "chrome",
+      "width": 1280,
+      "height": 900,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.04999999999987,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 1858,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 2114,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "chrome",
+      "width": 390,
+      "height": 844,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.224999999999866,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 2220,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 1721,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "chrome",
+      "width": 320,
+      "height": 568,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.04999999999987,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 2258,
+            "yuanbao": 0,
+            "items": [
+              "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028"
+            ],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 2218,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "msedge",
+      "width": 1280,
+      "height": 900,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.04999999999987,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 2175,
+            "yuanbao": 0,
+            "items": [
+              "necklace-shengzhan-necklace-8x-20261103"
+            ],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 1924,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "msedge",
+      "width": 390,
+      "height": 844,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.04999999999987,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 1827,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 1944,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "channel": "msedge",
+      "width": 320,
+      "height": 568,
+      "loaded": {
+        "count": 1,
+        "kind": "fireDragonGod",
+        "label": "火龙神",
+        "pma": false,
+        "height": 1119,
+        "clips": [
+          "idle",
+          "walk",
+          "attack",
+          "hurt",
+          "die"
+        ],
+        "scale": 0.2363076923076923,
+        "heroScale": 0.2363076923076923
+      },
+      "movement": 8.04999999999987,
+      "poses": [
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": 1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": 1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": 1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": 1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": 0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "idle",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "idle",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "walk",
+          "time": 0.3,
+          "facing": -1,
+          "animation": "walk",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.2,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "attack",
+          "time": 0.42,
+          "facing": -1,
+          "animation": "attack",
+          "timeScale": 2,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 1
+        },
+        {
+          "clip": "hurt",
+          "time": 0.24,
+          "facing": -1,
+          "animation": "hurt",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        },
+        {
+          "clip": "die",
+          "time": 2,
+          "facing": -1,
+          "animation": "die",
+          "timeScale": 1,
+          "scaleX": -0.2363076923076923,
+          "slots": 9,
+          "alpha": 0
+        }
+      ],
+      "mechanics": {
+        "hurt": "hurt",
+        "recovered": "idle",
+        "deathClip": "die",
+        "end": 255,
+        "hold": 255,
+        "fade": 0
+      },
+      "economy": {
+        "deaths": [
+          {
+            "gold": 1761,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:0"
+          },
+          {
+            "gold": 1773,
+            "yuanbao": 0,
+            "items": [],
+            "experience": 5,
+            "boss": false,
+            "limited": false,
+            "respawnMs": 20000,
+            "eventId": "scorchingCanyon|fireDragonGod|-118.25|6.25:1"
+          }
+        ],
+        "spawns": [
+          true,
+          true
+        ],
+        "clips": [
+          "die",
+          "die"
+        ],
+        "respawnMs": 20000
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

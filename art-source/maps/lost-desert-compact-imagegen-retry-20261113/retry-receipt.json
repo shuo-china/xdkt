@@ -1,0 +1,41 @@
+{
+  "revision": "lost-desert-compact-imagegen-retry-20261113",
+  "previousDesign": "lost-desert-compact-redesign-20261113",
+  "userInstruction": "重试",
+  "status": "builtin image generation retry failed; no new image produced",
+  "requestedWorld": [
+    160,
+    160
+  ],
+  "scope": "Design only; not installed",
+  "attemptInThisFollowup": 1,
+  "totalAttemptsAcrossBothTurns": 4,
+  "totalSuccessfulImages": 0,
+  "route": "built-in image_gen",
+  "reference": "art-source/maps/lost-desert-compact-redesign-20261113/references/current-desert-overview.jpg",
+  "prompt": "prompt.txt",
+  "error": "image generation failed: network error: error sending request",
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "fallbackUsed": false,
+  "runtimeWrites": [],
+  "runtimeChecks": [
+    {
+      "path": "assets/resources/data/maps/lost-desert.json",
+      "unchanged": true,
+      "currentSHA256": "1538821ac3e4284950258a7db394f6bdcd96f9aaaa8fee74040d11be541b45a2"
+    },
+    {
+      "path": "assets/resources/data/map-catalog.json",
+      "unchanged": true,
+      "currentSHA256": "b69f5fbe95a539dfb5465306c15bfd3abcde88a1263b0c376dd27c248cd5edf2"
+    },
+    {
+      "path": "art-source/maps/lost-desert-active.json",
+      "unchanged": true,
+      "currentSHA256": "f447d9ae915e8ff9c7b66ac647079b3c90c28839be39236d7915dd7e6f70d2b8"
+    }
+  ],
+  "previousPreviewPreserved": "outputs/lost-desert-compact-redesign-20261113/desert-compact-design.png",
+  "note": "Do not claim that an AI-redrawn compact map was generated or installed."
+}

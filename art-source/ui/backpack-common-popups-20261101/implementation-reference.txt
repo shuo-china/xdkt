@@ -1,0 +1,49 @@
+Project 背包 / 公共弹窗：技术参考与素材来源
+
+视觉权威：../equipment-layout-topheroes-20261101/equipment-layout-concept-v5.png。
+按最终接入计划取布局、暖色面板和盾牌关闭按钮；顶部改用 Project 已接入的经验/金币/元宝，底部沿用现有导航。
+真实人物、装备图、数值来自 Project，设计稿头像、钻石、强化数字、额外装备不进入运行目录。
+
+素材
+production-atlas.png：内置 imagegen 生成，实际1122×1402，RGBA透明。
+production-background.png：内置 imagegen 生成，实际1086×1448，完整庭院背景。
+本轮生产素材共2次生成。两个 production-*-prompt.txt 保留完整提示词。
+source.json 保存默认原始输出路径、实际尺寸、SHA256、运行路径、20个SpriteFrame矩形和九宫格边距。
+tools/popup-art.py 仅复制PNG字节并计算/导出矩形；alpha阈值只用于找到框选边界，绝不修改源像素。
+运行 popup-skin.png / popup-courtyard.png 与原生成输出逐字节相同；不去底、不重画RGB、不修改alpha。
+真实物品图继续从 backpack-catalog 中52条 texture 路径加载。
+
+Lets-Go-Legends-Original 参考
+reference/sources.json 保存12份原路径、SHA和副本。它们是 Il2CppInspector 恢复类型声明及 Ghidra 伪代码，不能冒称可编译Unity源码。
+
+1. PanelBase：IsInitPanel、IsLoading、IsShow、PrevPanel、releaseWhenHide / destroyWhenHide 生命周期职责。
+   Project：PopupManager.ensureSkin / build一次初始化；open显示时订阅，close隐藏取消订阅并停止滚动；destroy销毁自建Frame/节点。
+   PopupState.revision拒绝加载完成后的过期显示；加载失败允许重试/退出，不保留暂停所有权。
+2. PanelManager.BackPressForce 0x03b384f4：对当前列表最后一个面板执行返回；空列表才走默认面板分支。
+   Project：root page + optional detail 两层返回状态。Esc、遮罩、关闭按钮都调用back。主面板切换复用一个popup暂停所有者。
+3. PanelMain_Equipment_Equipment.OnShow 0x04027770、UpdateScrollDat 0x040284cc：显示刷新与GScroll.SetData / UpdateAll。
+   ClickClose 0x04028220 调用SubPanelBase.Hide。
+   Project：同一个EquipmentStore驱动穿戴位、格子、独立人物；关闭只隐藏面板，目录和分类偏移保留在当前会话。
+4. GScroll：_cellPoolList / _cellList / _prevTopData / gridCount / SetData职责。
+   Project：EquipmentGrid使用原生ScrollView + Mask，按可见行与缓冲行更新稳定池；切换分类不销毁整批格子。
+5. CellEquipment / PopupEquipmentInfo：装备图块与详情职责。
+   Project：EquipmentCell共用图标等比适配、品阶框、选中框、已穿戴标记；详情读取原攻击区间，实际穿戴走共享状态服务。
+6. PartWorldPlayerImage：OnEnable / OnDisable / OnDeSpawn、Set、ChangeWeapon、ChangeCostume、PlayAnimation。
+   Project：CharacterPreview单独Spine实例，复用现有人物SkeletonData和纹理；不会移动战斗节点、注册战斗单位或更改实机附件比例。
+
+实现位置
+assets/scripts/ProjectUIState.ts：EquipmentStore、CombatSettingsStore、PauseController、PopupState。
+assets/scripts/PopupSkin.ts：PopupShell、SpriteFrame、共享按钮/遮罩/点击处理。
+assets/scripts/EquipmentViews.ts：EquipmentCell、EquipmentGrid、CharacterPreview。
+assets/scripts/PopupManager.ts：页面装载、详情、交互、技能编辑与商店占位。
+BottomNavigation.setOverride：仅隐藏当前入口原图，借用关闭Frame，恢复时还原；底栏原PNG不改。
+ProjectDebug：仍是原调试工具界面，调用相同状态服务，取消每帧HUD可见性白名单。
+
+尺寸与当前资源适配
+720宽，主面板宽704；上边避让HUD146、下边贴底栏96。
+穿戴格124×124、行距8、上内边距16、左右中心x=±268；两列之间容纳实际最大武器与翅膀。
+人物预览全组合固定0.58等比，中心x=-14、脚底y=-430；位置与缩放对所有18武器×8衣服相同。
+这是对实际资源的统一适配，不按照物品各自缩放，不改游戏角色/附件UV或实机比例。
+分类Tab四个；背包固定5列，112×112，间距14，原生滚动视口填满剩余高度。
+短屏露出下一行提示滚动；长屏增加可见行，目录不足时自然留白，没有固定空白占位节点。
+调试工具收起时仍top96、打开top12；游戏弹窗期间暂时隐藏收起的调试按钮，避免挡住右上穿戴格，退出恢复。

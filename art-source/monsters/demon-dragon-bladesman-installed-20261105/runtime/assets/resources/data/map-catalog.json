@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "defaultId": "noviceCamp",
+  "maps": [
+    {
+      "id": "noviceCamp",
+      "name": "新手森林",
+      "resource": "data/maps/novice-camp",
+      "mode": "field",
+      "description": "湖泊与林间道路相连，栖息着鸡、鹿、红蛇和羊。"
+    },
+    {
+      "id": "centipedeCave",
+      "name": "蜈蚣洞",
+      "resource": "data/maps/centipede-cave",
+      "mode": "field",
+      "description": "石笋洞壁与地下积水之间，栖息着黑色恶蛆、巨型蠕虫、蜈蚣、邪恶钳虫和蝎蛇。"
+    },
+    {
+      "id": "lostDesert",
+      "name": "迷失沙漠",
+      "resource": "data/maps/lost-desert",
+      "mode": "field",
+      "description": "沙地、水岸、岩群与古老遗迹之间，栖息着红野猪、黑野猪、白野猪和黑色恶蛆。"
+    },
+    {
+      "id": "scorchingCanyon",
+      "name": "火龙峡谷",
+      "resource": "data/maps/scorching-canyon",
+      "mode": "field",
+      "description": "熔岩尖岩环绕暗红峡谷，魔龙教主盘踞其中。"
+    },
+    {
+      "id": "mengzhong",
+      "name": "盟重土城",
+      "resource": "data/maps/mengzhong",
+      "mode": "safe",
+      "description": "盟重安全主城，可自由探索；回城目的地。"
+    },
+    {
+      "id": "demonDragonWasteland",
+      "name": "魔龙荒原",
+      "resource": "data/maps/demon-dragon-wasteland",
+      "mode": "field",
+      "description": "厚岩带围住两片荒地，中央通路与东南回路联通；魔龙刀兵在荒原巡守。",
+      "background": [
+        34,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "plagueLand",
+      "name": "瘟疫之地",
+      "resource": "data/maps/plague-land",
+      "mode": "safe",
+      "description": "厚岩壁、枯林与河池围绕古老遗迹；当前无怪物，可自由探索。",
+      "background": [
+        42,
+        43,
+        45
+      ]
+    },
+    {
+      "id": "womaTemple",
+      "name": "沃玛寺庙",
+      "resource": "data/maps/woma-temple",
+      "mode": "field",
+      "description": "折廊与柱厅通向祭台，沃玛教主盘踞在祭台大厅。",
+      "background": [
+        31,
+        36,
+        38
+      ]
+    }
+  ]
+}

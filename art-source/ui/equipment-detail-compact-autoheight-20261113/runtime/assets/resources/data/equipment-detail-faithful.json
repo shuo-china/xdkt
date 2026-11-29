@@ -1,0 +1,566 @@
+{
+  "revision": "equipment-detail-compact-autoheight-20261113",
+  "design": {
+    "width": 541,
+    "height": "content",
+    "referenceOrigin": [
+      0,
+      0
+    ],
+    "maxCanvasWidth": 0.72
+  },
+  "font": "art/equipment-detail-pixel-faithful-20261113/detail-bold",
+  "textures": {
+    "blue": "art/equipment-detail-actions-20261105/button-blue/texture",
+    "red": "art/equipment-detail-actions-20261105/button-red/texture",
+    "reference": "art/equipment-detail-pixel-faithful-20261113/reference-atlas/texture",
+    "compact": "art/equipment-detail-compact-autoheight-20261113/reference/texture"
+  },
+  "frames": {
+    "button-blue": {
+      "texture": "blue",
+      "rect": [
+        0,
+        0,
+        51,
+        55
+      ],
+      "insets": [
+        12,
+        12,
+        12,
+        16
+      ]
+    },
+    "button-red": {
+      "texture": "red",
+      "rect": [
+        0,
+        0,
+        51,
+        55
+      ],
+      "insets": [
+        12,
+        12,
+        12,
+        16
+      ]
+    },
+    "hero-center": {
+      "texture": "reference",
+      "rect": [
+        120,
+        327,
+        5,
+        258
+      ]
+    },
+    "hero-tl": {
+      "texture": "reference",
+      "rect": [
+        102,
+        303,
+        24,
+        24
+      ]
+    },
+    "hero-tr": {
+      "texture": "reference",
+      "rect": [
+        392,
+        303,
+        24,
+        24
+      ]
+    },
+    "hero-bl": {
+      "texture": "reference",
+      "rect": [
+        102,
+        585,
+        24,
+        24
+      ]
+    },
+    "hero-br": {
+      "texture": "reference",
+      "rect": [
+        392,
+        585,
+        24,
+        24
+      ]
+    },
+    "hero-top": {
+      "texture": "reference",
+      "rect": [
+        150,
+        303,
+        60,
+        24
+      ]
+    },
+    "hero-bottom": {
+      "texture": "reference",
+      "rect": [
+        240,
+        585,
+        60,
+        24
+      ]
+    },
+    "hero-left": {
+      "texture": "reference",
+      "rect": [
+        102,
+        327,
+        24,
+        258
+      ]
+    },
+    "hero-right": {
+      "texture": "reference",
+      "rect": [
+        392,
+        327,
+        24,
+        258
+      ]
+    },
+    "divider": {
+      "texture": "compact",
+      "rect": [
+        30,
+        233,
+        482,
+        4
+      ]
+    },
+    "section-accent": {
+      "texture": "compact",
+      "rect": [
+        29,
+        260,
+        11,
+        38
+      ]
+    },
+    "row-left": {
+      "texture": "compact",
+      "rect": [
+        26,
+        307,
+        20,
+        50
+      ]
+    },
+    "row-middle": {
+      "texture": "compact",
+      "rect": [
+        200,
+        307,
+        205,
+        50
+      ]
+    },
+    "row-right": {
+      "texture": "compact",
+      "rect": [
+        501,
+        307,
+        14,
+        50
+      ]
+    },
+    "detail-button-left": {
+      "texture": "compact",
+      "rect": [
+        130,
+        640,
+        26,
+        84
+      ]
+    },
+    "detail-button-middle": {
+      "texture": "compact",
+      "rect": [
+        175,
+        640,
+        24,
+        84
+      ]
+    },
+    "detail-button-right": {
+      "texture": "compact",
+      "rect": [
+        383,
+        640,
+        27,
+        84
+      ]
+    },
+    "hero-tianlong": {
+      "texture": "reference",
+      "rect": [
+        102,
+        303,
+        314,
+        306
+      ]
+    },
+    "hero-tianlong-compact": {
+      "texture": "compact",
+      "rect": [
+        33,
+        20,
+        192,
+        190
+      ]
+    }
+  },
+  "buttonMask": [
+    [
+      13,
+      0
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      1,
+      24
+    ],
+    [
+      1,
+      26
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      30
+    ],
+    [
+      1,
+      32
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      36
+    ],
+    [
+      1,
+      38
+    ],
+    [
+      1,
+      40
+    ],
+    [
+      1,
+      42
+    ],
+    [
+      1,
+      44
+    ],
+    [
+      1,
+      46
+    ],
+    [
+      1,
+      48
+    ],
+    [
+      1,
+      50
+    ],
+    [
+      1,
+      52
+    ],
+    [
+      1,
+      54
+    ],
+    [
+      1,
+      56
+    ],
+    [
+      1,
+      58
+    ],
+    [
+      1,
+      60
+    ],
+    [
+      1,
+      62
+    ],
+    [
+      1,
+      64
+    ],
+    [
+      1,
+      66
+    ],
+    [
+      1,
+      68
+    ],
+    [
+      2,
+      70
+    ],
+    [
+      3,
+      72
+    ],
+    [
+      4,
+      74
+    ],
+    [
+      6,
+      76
+    ],
+    [
+      8,
+      78
+    ],
+    [
+      12,
+      80
+    ],
+    [
+      267,
+      80
+    ],
+    [
+      271,
+      78
+    ],
+    [
+      273,
+      76
+    ],
+    [
+      275,
+      74
+    ],
+    [
+      276,
+      72
+    ],
+    [
+      277,
+      70
+    ],
+    [
+      278,
+      68
+    ],
+    [
+      278,
+      66
+    ],
+    [
+      278,
+      64
+    ],
+    [
+      278,
+      62
+    ],
+    [
+      278,
+      60
+    ],
+    [
+      278,
+      58
+    ],
+    [
+      278,
+      56
+    ],
+    [
+      278,
+      54
+    ],
+    [
+      278,
+      52
+    ],
+    [
+      278,
+      50
+    ],
+    [
+      278,
+      48
+    ],
+    [
+      278,
+      46
+    ],
+    [
+      278,
+      44
+    ],
+    [
+      278,
+      42
+    ],
+    [
+      278,
+      40
+    ],
+    [
+      278,
+      38
+    ],
+    [
+      278,
+      36
+    ],
+    [
+      278,
+      34
+    ],
+    [
+      278,
+      32
+    ],
+    [
+      278,
+      30
+    ],
+    [
+      278,
+      28
+    ],
+    [
+      278,
+      26
+    ],
+    [
+      278,
+      24
+    ],
+    [
+      278,
+      22
+    ],
+    [
+      278,
+      20
+    ],
+    [
+      278,
+      18
+    ],
+    [
+      278,
+      16
+    ],
+    [
+      278,
+      14
+    ],
+    [
+      278,
+      12
+    ],
+    [
+      277,
+      10
+    ],
+    [
+      276,
+      8
+    ],
+    [
+      275,
+      6
+    ],
+    [
+      273,
+      4
+    ],
+    [
+      270,
+      2
+    ],
+    [
+      266,
+      0
+    ]
+  ],
+  "portraits": {
+    "weapon-tianlong-sword-411-shortchain-r4-a2-20261028": "hero-tianlong-compact"
+  },
+  "displayLevels": {
+    "weapon-tianlong-sword-411-shortchain-r4-a2-20261028": 60
+  },
+  "buttonSize": [
+    280,
+    84
+  ],
+  "buttonInsets": [
+    26,
+    27
+  ]
+}

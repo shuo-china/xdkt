@@ -1,0 +1,19 @@
+{
+  "weapon": "凌风",
+  "body_width_multiplier": 1.4,
+  "reference_scale": "Both stateitem sources at native 1:1 scale; horizontal mirror once before upright rotation",
+  "source_wood_length_px": 63,
+  "source_target_length_px": 109,
+  "length_ratio": 1.7301587301587302,
+  "defined_wood_length_px": 192,
+  "output_target_length_px": 332,
+  "source_body_width_px": 8,
+  "source_body_width_method": "Alpha>=128 outer-contour median over prepared target rows 20..74, excludes tip, collar and human hand",
+  "output_body_width_formula": "332 / 109 * 8 * 1.4",
+  "output_body_width_exact_px": 34.11376146788991,
+  "output_body_width_rounded_px": 34,
+  "actual_grip_target_width_px": 11,
+  "actual_grip_target_length_px": 31.25885558583107,
+  "actual_grip_basis": "Existing accepted 192px wooden sword, dimensions and grip record copied into references",
+  "source_binding_status": "原有参考绑定；开源参考图号，需以本客户端画面核对，不代表服务器属性"
+}

@@ -1,0 +1,27 @@
+{
+  "revision": "scorpion-snake-four-actions-imagegen-20261112",
+  "id": "scorpionSnake",
+  "expectedActions": [
+    "idle",
+    "move",
+    "attack",
+    "die"
+  ],
+  "maxFramesPerAction": 12,
+  "targetVisiblePixels": 148,
+  "catalogReference": {
+    "library": "mon14",
+    "direction": 2,
+    "frame": 20,
+    "bodyVisibleHeight": 74,
+    "scale": 2,
+    "excludeShadowMaxRGB": 28,
+    "source": "传奇图鉴/07_怪物/原始图像/mon14/frames/000020.png"
+  },
+  "deathArtSource": "built-in image_gen, one generation, 12 poses",
+  "otherActionsSource": "Previously user-requested MiniMax H3 videos; no new video generation",
+  "runtimeFacing": "left; user source right is mirrored once to honor existing actor orientation",
+  "nativeScale": 1,
+  "sourceScalePolicy": "One scale per action from its ready/rest pose, no per-frame normalization",
+  "scope": "Five existing runtime files: scorpion snake PNG/atlas/JSON, its metrics row, and one display-roster append. No combat or economy TS edits; other monsters remain unchanged."
+}

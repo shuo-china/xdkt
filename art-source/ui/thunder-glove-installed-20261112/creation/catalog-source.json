@@ -1,0 +1,67 @@
+{
+  "id": "bracelets-0225",
+  "name": "雷霆护腕",
+  "kind": "bracelets",
+  "variants": [
+    {
+      "name": "雷霆护腕",
+      "category": "手镯／护腕",
+      "source_type": "首饰类",
+      "role": "战士相关",
+      "basis": "名称标识或经典名称参考分类",
+      "sources": [
+        "data/DefaultItemFilter.dat:369",
+        "data/DefaultItemFilter2.dat:344",
+        "mir100/data/DefaultItemFilter.dat:369",
+        "mir100/data/DefaultItemFilter2.txt:316"
+      ],
+      "image": "06_共享与待确认素材/stateitem/frames/000766.png",
+      "image_mapping": "按公开名称—Looks 对照定位本地 mir100/stateitem.wzl 零基图号 766；像素来自本地图鉴，非当前服务器属性。",
+      "shape": null,
+      "icon_index": 766,
+      "stateitem": "06_共享与待确认素材/stateitem/frames/000766.png",
+      "items": "06_共享与待确认素材/items/frames/000766.png",
+      "dnitems": "06_共享与待确认素材/dnitems/frames/000766.png",
+      "gallery_page": "06_共享与待确认素材/stateitem/图鉴_004.png",
+      "image_binding_status": "图号对照",
+      "mapping_sources": [
+        "https://www.biuem2.com/help/ask/3219.html",
+        "https://bbs.ttjbk.com/thread-1048-1-1.html",
+        "https://www.tayewan.com/thread-3907-1-1.html"
+      ],
+      "mapping_source": "https://www.biuem2.com/help/ask/3219.html",
+      "mapping_records": [
+        {
+          "reference_name": "雷霆护腕",
+          "index": 766,
+          "source": "https://www.biuem2.com/help/ask/3219.html"
+        },
+        {
+          "reference_name": "雷霆护腕",
+          "index": 766,
+          "source": "https://bbs.ttjbk.com/thread-1048-1-1.html"
+        },
+        {
+          "reference_name": "雷霆护腕",
+          "index": 766,
+          "source": "https://www.tayewan.com/thread-3907-1-1.html"
+        }
+      ],
+      "binding_updated": "2026-10-27",
+      "kind": "bracelets",
+      "requirement": null,
+      "source_order": 225,
+      "visible": true,
+      "appearances": []
+    }
+  ],
+  "source_order": 225,
+  "requirement": null,
+  "group": "later",
+  "visible": true,
+  "sort": [
+    2,
+    225,
+    225
+  ]
+}

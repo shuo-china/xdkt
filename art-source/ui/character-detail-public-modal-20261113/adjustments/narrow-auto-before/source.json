@@ -1,0 +1,83 @@
+{
+  "revision": "character-detail-public-modal-20261113",
+  "selectedImage": "selected/revised-design.png",
+  "selectedSha256": "2cebb12ee57e4b2d0ee02c1ae83f261ce1602b755ea80cfc03f9029cc7b66d57",
+  "parent": {
+    "revision": "warrior-formulas-trial-20261104",
+    "source": "art-source/ui/warrior-formulas-trial-20261104/source.json",
+    "tool": "tools/warrior-formulas.py",
+    "appearanceRevision": "character-detail-first-installed-20261113",
+    "appearanceSource": "art-source/ui/character-detail-first-installed-20261113/source.json",
+    "appearanceTool": "tools/character-detail-first.py"
+  },
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterPanelFaithful.ts": "3e7f05ec1efa0bc114af25a928eed9ed1bc54bedcf02254ff86d665cf6e1440a",
+    "assets/scripts/PopupSkin.ts": "2211a00255b65264499ca50a0c6179aa864dd8049e28acc5a8966bf767ef2b42",
+    "assets/scripts/PopupManager.ts": "3dbb6b4d1b44bef043d1d5e28e3e1a58ff24ab12c26d78b100accaf90116368e"
+  },
+  "runtime": {
+    "assets/scripts/CharacterPanelFaithful.ts": "3e7f05ec1efa0bc114af25a928eed9ed1bc54bedcf02254ff86d665cf6e1440a",
+    "assets/scripts/PopupSkin.ts": "2211a00255b65264499ca50a0c6179aa864dd8049e28acc5a8966bf767ef2b42",
+    "assets/scripts/PopupManager.ts": "3dbb6b4d1b44bef043d1d5e28e3e1a58ff24ab12c26d78b100accaf90116368e",
+    "assets/resources/data/character-detail-public.json": "c325b1182b1fe4c0436f8645ea7d3fd6afa325307ad208ed91d89f357d79fb87",
+    "assets/resources/data/character-detail-public.json.meta": "6a885dbf9d42c90848452d56ea4758d9e79c01a0b5bfa730a93c0d0e8ff3d561",
+    "assets/resources/art/character-detail-public-modal-20261113.meta": "014d43665794209c93ae9970b0e4794cccb6275cb769b2f023a699686a6191a9",
+    "assets/resources/art/character-detail-public-modal-20261113/stat-icons.png": "78b99d2037b821b0b21635ca4dbb39e40a266361ba2353332b60868a39f27f75",
+    "assets/resources/art/character-detail-public-modal-20261113/stat-icons.png.meta": "dd1ae522499ea3475b59b712189c88f5ede17c98abec0c0a0ccff778586b2299"
+  },
+  "protected": {
+    "assets/scripts/CharacterStats.ts": "cd6a43971e94491ce29d210e19a0ca34956d331564af0c48a2bf7b782e28fcfa",
+    "assets/scripts/CharacterAttributes.ts": "098f2982ebc9fa55bb59124a00fdbcb4cfc6b1c454debe94db3d821770324956",
+    "assets/scripts/EquipmentViews.ts": "1c034e0f2f7d921a476c1d366b13b7bc6e4d36660d30f683253f316a498eae06",
+    "assets/scripts/ReferencePopup.ts": "14054808bd8a30284bd781595db76fa18ba5e3b03a496bfe01b23be412df251f",
+    "assets/scripts/BottomNavigation.ts": "f30071a4670f20b172c61e5e47a26eb6170f63144617700d0c1f092482770f48",
+    "assets/scripts/Battle.ts": "48b7cb2d3f713a2a8ab91e58f6d91de3b6c17bca9a14eaa1e0061687337478bc",
+    "assets/scripts/PopupPresentation.ts": "8fbab1db49ef765828c848a3513efb096cad7422e94258237b672607da36fd50",
+    "assets/scripts/ModalTemplate.ts": "3dd3a70117c67ec85719c3f84ad9fcc65582b670ef56734f3c71e51e9f5dc3f3",
+    "assets/scripts/EconomyStore.ts": "17df896b1dee162adf83b6084c3bb026324fdf832ce76e30794358efbd3f5684",
+    "assets/scripts/WarriorProgression.ts": "65c8f00f92b37b0e570edf45756a73e31b062926e26e12f7d57bd0325a080c8d",
+    "assets/scripts/ProjectUIState.ts": "e876b53eb981f1a3884c6bdd6ffe0eb53369fb7823c353ad5ec9686bca5c1df4"
+  },
+  "concurrentPreserved": {},
+  "generation": {
+    "builtInCalls": 2,
+    "cliCalls": 0,
+    "apiCalls": 0,
+    "purpose": "One revised public-modal concept, one transparent 8-icon sheet; existing generated courtyard reused"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/character-detail-first-installed-20261113/character-clean.png",
+      "master": "art-source/ui/character-detail-first-installed-20261113/creation/character-clean-generated.png",
+      "sha256": "0b013e024873ee95d42f866827357c99160524f9e00c94a73bb27a918b711e47",
+      "originalBytes": true
+    },
+    {
+      "runtime": "assets/resources/art/character-detail-public-modal-20261113/stat-icons.png",
+      "master": "art-source/ui/character-detail-public-modal-20261113/creation/stat-icons-generated.png",
+      "sha256": "78b99d2037b821b0b21635ca4dbb39e40a266361ba2353332b60868a39f27f75",
+      "originalBytes": true
+    }
+  ],
+  "dataPolicy": "Visible identity is LV only; no character title/class. All level/experience/8 values come from existing CharacterStats. Avatar is the existing CharacterPreview bound to current actual hero, outfit, weapon and back accessory. Existing combat, economy, saves, item data and bottom navigation are unchanged.",
+  "publicModalSource": {
+    "revision": "scene-modal-template-topheroes-20261113",
+    "source": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+    "tool": "tools/scene-modal-template.py",
+    "paperColorSource": "art-source/ui/public-modal-paper-direct-20261113/registration.json"
+  },
+  "publicModalSha256": "3dd3a70117c67ec85719c3f84ad9fcc65582b670ef56734f3c71e51e9f5dc3f3",
+  "requestedOverrides": [
+    "Use the existing shared public modal",
+    "Remove 人物 and 战士 headings; show real LV only",
+    "Reduce interior artwork size and retain legible 14px minimum text"
+  ],
+  "sharedOriginalAssets": {
+    "assets/resources/art/character-detail-first-installed-20261113/character-clean.png": "0b013e024873ee95d42f866827357c99160524f9e00c94a73bb27a918b711e47",
+    "assets/resources/art/character-detail-first-installed-20261113/character-clean.png.meta": "ef4429175188ad245432dea06d6034a1346852ebc1abb830fa838614533d12e7",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png": "1e84643712bc44fdefd47e00ab36f028ddc6559a534cc0db79738c2a7f8a549c",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/panel.png.meta": "a25f632f29fd34f434aa0cffe33f7e8803d64149daedd7d0bc5aa263c6cdc794",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/close.png": "2a257b7333df5405fe8979af8541c7811a2452fa44817c730a07a12317856610",
+    "assets/resources/art/scene-modal-template-topheroes-20261113/close.png.meta": "be3e472070a817b60c07edbd47732ff4cb50f7d66a33b0c6ba827dd86aaed909"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "weapon": "铁剑",
+  "generator": "built-in image_gen",
+  "selected": "铁剑.png",
+  "status": "长度与主体宽度已校准；握持宽度仍有约1像素偏差，最终握柄微调被图像服务拒绝",
+  "reference_lengths": {
+    "wood": 63,
+    "iron": 78
+  },
+  "ratio": 1.2380952380952381,
+  "defined_wood_length": 192,
+  "target_length": 238,
+  "body_multiplier": 1.4,
+  "source_body_width": 8,
+  "source_body_rows": [
+    20,
+    45
+  ],
+  "body_width_target_exact": 34.17435897435897,
+  "body_width_target_rounded": 34,
+  "source_bindings": {
+    "wood": "原有参考绑定；开源参考图号；非服务器属性",
+    "iron": "图号对照：本地图鉴 mir100/stateitem.wzl 零基图号36；非服务器属性"
+  },
+  "shared_grip": {
+    "target_width": 9,
+    "target_usable_length": 34,
+    "basis": "木剑同一原始像素尺度：握段宽约3、可握长度约11，乘192/63后取整。原图手部遮挡，属于重建估测，约±1原像素。"
+  },
+  "images": [
+    {
+      "file": "铁剑-生成原图.png",
+      "size": [
+        1070,
+        1470
+      ],
+      "grip_before_crop": [
+        537,
+        1254
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        537,
+        1254
+      ],
+      "grip_normalized": [
+        0.5018691588785047,
+        0.8530612244897959
+      ],
+      "contact_y": [
+        1151,
+        1357
+      ]
+    },
+    {
+      "file": "铁剑-高清裁切.png",
+      "size": [
+        279,
+        1424
+      ],
+      "grip_before_crop": [
+        537,
+        1254
+      ],
+      "crop_offset": [
+        397,
+        21
+      ],
+      "grip_center_px": [
+        140,
+        1233
+      ],
+      "grip_normalized": [
+        0.5017921146953405,
+        0.8658707865168539
+      ],
+      "crop_box": [
+        397,
+        21,
+        676,
+        1445
+      ],
+      "contact_y": [
+        1130,
+        1336
+      ]
+    },
+    {
+      "file": "铁剑.png",
+      "size": [
+        46,
+        238
+      ],
+      "grip_before_crop": [
+        23.08243727598566,
+        206.07724719101122
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        23.08243727598566,
+        206.07724719101122
+      ],
+      "grip_normalized": [
+        0.5017921146953405,
+        0.8658707865168539
+      ],
+      "contact_y": [
+        188.8623595505618,
+        223.2921348314607
+      ],
+      "contact_length_px": 34.42977528089887,
+      "body_width": {
+        "median": 34,
+        "min": 30,
+        "max": 38,
+        "rows": [
+          61,
+          137
+        ],
+        "alpha_threshold": 128,
+        "bounds": [
+          0,
+          0,
+          46,
+          238
+        ]
+      },
+      "grip_width": {
+        "median": 10,
+        "min": 10,
+        "max": 10,
+        "rows": [
+          194,
+          218
+        ],
+        "alpha_threshold": 128,
+        "bounds": [
+          0,
+          0,
+          46,
+          238
+        ]
+      },
+      "length_px": 238
+    },
+    {
+      "file": "铁剑-4倍预览.png",
+      "size": [
+        184,
+        952
+      ],
+      "grip_before_crop": [
+        92.32974910394265,
+        824.3089887640449
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        92.32974910394265,
+        824.3089887640449
+      ],
+      "grip_normalized": [
+        0.5017921146953405,
+        0.8658707865168539
+      ],
+      "scale_from_final": 4
+    }
+  ],
+  "coordinate_system": "左上角为原点，x向右、y向下。裁后握点=裁前握点-裁切偏移；归一化=(x/图宽,y/图高)。连续坐标采用像素边界单位。",
+  "grip_measurement_method": "逐图人工定位实际棕色掌接触段；成品原稿范围y=1151..1357，中心(537,1254)。原稿边界约±3px，不用整图中心或护手中心。",
+  "export": {
+    "source_crop_box": [
+      397,
+      21,
+      676,
+      1445
+    ],
+    "scale_x": 0.16487455197132617,
+    "scale_y": 0.16713483146067415,
+    "method": "透明留白裁切、alpha<8近透明噪点清理和整体缩小；横向整图按主体宽度校准至46px画布，纵向按总长238px校准；横纵倍率相差约1.35%。未对握柄局部拉伸。",
+    "width_selection": "47px画布主体中位数35px，46px画布更接近34.174px目标",
+    "detached_alpha_specks_removed": 8,
+    "note": "只移除与主体不相连的零散像素；不改变握柄几何。"
+  },
+  "last_revision": {
+    "status": "blocked_by_image_service",
+    "action": "仅将握段外宽60px收窄至54px",
+    "category": "violence",
+    "request_id": "9a6a9204-be07-493f-a054-ad95fbcd047e"
+  },
+  "generated_drafts": [
+    {
+      "file": "exec-19456d27-954a-4acd-8ff0-afa95cf5d4c1.png",
+      "size": [
+        1073,
+        1466
+      ],
+      "grip_center_px": [
+        537,
+        1231
+      ],
+      "grip_normalized": [
+        0.5004659832246039,
+        0.839699863574352
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "contact_y": [
+        1120,
+        1342
+      ],
+      "status": "未选用；剑身窄、握柄宽"
+    },
+    {
+      "file": "exec-17bf9920-3963-48f5-a8ff-536407f8add6.png",
+      "size": [
+        1070,
+        1470
+      ],
+      "grip_center_px": [
+        535,
+        1252
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8517006802721089
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "contact_y": [
+        1153,
+        1351
+      ],
+      "status": "未选用；宽度仍待校正"
+    }
+  ],
+  "source_sha256": "be05f1007bf306eacc1725f418c6fed16174342abb92b23f537e29ba2c371a6e"
+}

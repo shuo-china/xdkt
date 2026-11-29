@@ -1,0 +1,535 @@
+{
+  "schema": "top-heroes-town-editor.v1",
+  "title": "城镇摆放编辑器",
+  "width": 6144,
+  "height": 6144,
+  "background": "assets/background.png",
+  "foreground": "assets/foreground.png",
+  "foregroundOrigin": [
+    314,
+    2919
+  ],
+  "projection": {
+    "top": [
+      3072,
+      1520
+    ],
+    "uAxis": [
+      2700,
+      1650.974025974026
+    ],
+    "vAxis": [
+      -2700,
+      1650.974025974026
+    ]
+  },
+  "entities": [
+    {
+      "id": "smith-building",
+      "label": "铁匠铺",
+      "kind": "building",
+      "group": "smith",
+      "x": 2358.9354171187933,
+      "y": 3005.3657434307056,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/smith-workshop.png",
+          "width": 350,
+          "height": 323,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "smith-npc",
+      "label": "铁匠",
+      "kind": "npc",
+      "group": "smith",
+      "x": 2607.0499624797258,
+      "y": 2985.7286025985336,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/npc-shadow.png",
+          "width": 90,
+          "height": 23,
+          "dx": 0.0,
+          "dy": 3.0,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "flip": false,
+          "opacity": 0.23,
+          "shadow": true
+        },
+        {
+          "src": "assets/iron-npc.png",
+          "width": 128,
+          "height": 108,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "vip-npc",
+      "label": "VIP 升级使者",
+      "kind": "npc",
+      "group": "vip",
+      "x": 3464.7048688959917,
+      "y": 2831.787607222689,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/npc-shadow.png",
+          "width": 90,
+          "height": 23,
+          "dx": 0.0,
+          "dy": 3.0,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "flip": false,
+          "opacity": 0.23,
+          "shadow": true
+        },
+        {
+          "src": "assets/vip-npc.png",
+          "width": 93,
+          "height": 112,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "merchant-building",
+      "label": "回收商人小屋",
+      "kind": "building",
+      "group": "recycle",
+      "x": 2768.729656971211,
+      "y": 3625.179030201414,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/merchant-house.png",
+          "width": 340,
+          "height": 260,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": true,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "recycle-npc",
+      "label": "装备回收商人",
+      "kind": "npc",
+      "group": "recycle",
+      "x": 2937.0,
+      "y": 3352.5811688311687,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/npc-shadow.png",
+          "width": 90,
+          "height": 23,
+          "dx": 0.0,
+          "dy": 3.0,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "flip": false,
+          "opacity": 0.23,
+          "shadow": true
+        },
+        {
+          "src": "assets/recycle-npc.png",
+          "width": 139,
+          "height": 108,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bloodstone-building",
+      "label": "血石祭台",
+      "kind": "building",
+      "group": "bloodstone",
+      "x": 3726.0789067855735,
+      "y": 3304.2392843943157,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/blood-crystals.png",
+          "width": 200,
+          "height": 170,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        },
+        {
+          "src": "assets/altar-base.png",
+          "width": 305,
+          "height": 137,
+          "dx": 0.0,
+          "dy": 68.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "bloodstone-npc",
+      "label": "血石升级师",
+      "kind": "npc",
+      "group": "bloodstone",
+      "x": 3494.1094523134484,
+      "y": 3330.0236369665568,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/npc-shadow.png",
+          "width": 90,
+          "height": 23,
+          "dx": 0.0,
+          "dy": 3.0,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "flip": false,
+          "opacity": 0.23,
+          "shadow": true
+        },
+        {
+          "src": "assets/bloodstone-npc.png",
+          "width": 100,
+          "height": 108,
+          "dx": 0.0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "id": "portal",
+      "label": "中央传送石",
+      "kind": "landmark",
+      "group": "portal",
+      "x": 3072,
+      "y": 3200.974025974026,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "sprites": [
+        {
+          "src": "assets/portal-crystal.png",
+          "width": 330,
+          "height": 359,
+          "dx": 0,
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            1
+          ],
+          "flip": false,
+          "opacity": 1,
+          "shadow": false
+        }
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "reference_xy": [
+        681.5,
+        361.5
+      ],
+      "full_xy": [
+        2789.1622694012894,
+        2672.932147697058
+      ],
+      "uv": [
+        0.29678990058466415,
+        0.40154461562122357
+      ],
+      "area": 332,
+      "id": "N1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        899.5,
+        395.5
+      ],
+      "full_xy": [
+        3347.203029323259,
+        2759.938538652782
+      ],
+      "uv": [
+        0.42648080015824713,
+        0.32455375226074373
+      ],
+      "area": 332,
+      "id": "N2",
+      "use": "vip"
+    },
+    {
+      "reference_xy": [
+        798.1666666666666,
+        430.1340579710145
+      ],
+      "full_xy": [
+        3087.814145090414,
+        2848.607302305977
+      ],
+      "uv": [
+        0.40529929180819624,
+        0.39944220103396877
+      ],
+      "area": 276,
+      "id": "N3",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        513.4233128834355,
+        491.3588957055215
+      ],
+      "full_xy": [
+        2358.9354171187933,
+        3005.3657434307056
+      ],
+      "uv": [
+        0.31779628239989843,
+        0.5818942760596046
+      ],
+      "area": 326,
+      "id": "W1",
+      "use": "smith"
+    },
+    {
+      "reference_xy": [
+        575.5,
+        549.5
+      ],
+      "full_xy": [
+        2517.8465277663367,
+        3154.1877469613332
+      ],
+      "uv": [
+        0.39229523644059394,
+        0.5975372631938025
+      ],
+      "area": 332,
+      "id": "W2",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        983.5,
+        559.5
+      ],
+      "full_xy": [
+        3562.246485283336,
+        3179.735529317192
+      ],
+      "uv": [
+        0.5934398208043821,
+        0.41186704847722067
+      ],
+      "area": 332,
+      "id": "E1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        509.5,
+        599.5
+      ],
+      "full_xy": [
+        2348.905830054505,
+        3282.185911710063
+      ],
+      "uv": [
+        0.39977436132444877,
+        0.6675870168598174
+      ],
+      "area": 332,
+      "id": "W3",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        1047.5,
+        601.5
+      ],
+      "full_xy": [
+        3726.0789067855735,
+        3287.2392843943157
+      ],
+      "uv": [
+        0.6563368341901661,
+        0.4140853872325463
+      ],
+      "area": 332,
+      "id": "E2",
+      "use": "bloodstone"
+    },
+    {
+      "reference_xy": [
+        775.5762195121952,
+        669.439024390244
+      ],
+      "full_xy": [
+        3030.0165593245765,
+        3461.183127777263
+      ],
+      "uv": [
+        0.5801155575498449,
+        0.595664980022224
+      ],
+      "area": 328,
+      "id": "S1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        879.5,
+        713.5
+      ],
+      "full_xy": [
+        3296.0461597783137,
+        3573.9576551692967
+      ],
+      "uv": [
+        0.66353423587387,
+        0.5805541766967167
+      ],
+      "area": 332,
+      "id": "S2",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        673.5,
+        733.5
+      ],
+      "full_xy": [
+        2768.729656971211,
+        3625.179030201414
+      ],
+      "uv": [
+        0.5813955031448184,
+        0.6937178524147403
+      ],
+      "area": 332,
+      "id": "S3",
+      "use": "recycle"
+    }
+  ],
+  "roads": [
+    {
+      "id": "main-u-street",
+      "points": [
+        [
+          0.01,
+          0.5
+        ],
+        [
+          0.99,
+          0.5
+        ]
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "main-v-street",
+      "points": [
+        [
+          0.5,
+          0.01
+        ],
+        [
+          0.5,
+          0.99
+        ]
+      ],
+      "width": 0.085
+    }
+  ],
+  "artSource": "original Top Heroes PNG composition; zero generation/API calls",
+  "sourceLayout": "layout.json"
+}

@@ -1,0 +1,1433 @@
+{
+  "revision": "town-layout-editor-20261112",
+  "previous_revision": "town-roadside-user-slots-20261112",
+  "canvas": [
+    6144,
+    6144
+  ],
+  "deliverable": "static-design-only",
+  "projection": {
+    "top": [
+      3072,
+      1520
+    ],
+    "u_axis": [
+      2700,
+      1650.974025974026
+    ],
+    "v_axis": [
+      -2700,
+      1650.974025974026
+    ],
+    "logical_ground": "square [0,2] x [0,2], placements normalized in [0,1]",
+    "screen_footprint": "diamond",
+    "native_oblique_building_sprites": true
+  },
+  "city_boundary": [
+    [
+      3072,
+      1520.0
+    ],
+    [
+      5772,
+      3170.974025974026
+    ],
+    [
+      3072,
+      4821.948051948052
+    ],
+    [
+      372,
+      3170.974025974026
+    ]
+  ],
+  "gates": [],
+  "outside_roads": [],
+  "roads": [
+    {
+      "id": "main-u-street",
+      "points": [
+        [
+          0.01,
+          0.5
+        ],
+        [
+          0.99,
+          0.5
+        ]
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "main-v-street",
+      "points": [
+        [
+          0.5,
+          0.01
+        ],
+        [
+          0.5,
+          0.99
+        ]
+      ],
+      "width": 0.085
+    }
+  ],
+  "courts": {},
+  "plaza": {
+    "type": "intersection-of-two-main-streets",
+    "separate_paving": false
+  },
+  "paving_material": {
+    "all_walkable_areas": "Top Heroes original Common Tile_Road_12-17 earth",
+    "includes_central_plaza": true,
+    "recolor": false,
+    "alternate_plaza_material": false
+  },
+  "road_inner_corners": {
+    "method": "Native Tile_Road_1_2 convex rounded alpha tip, reprojected to four grass corners.",
+    "corners": [
+      {
+        "corner": "west",
+        "source": "original-road-rounded-corner",
+        "ground_uv": [
+          0.4575,
+          0.5425
+        ],
+        "projection_matrix": [
+          [
+            4.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.0
+          ]
+        ],
+        "mask": "parts\\native-convex-road-corner-cap.png",
+        "offset": [
+          2688,
+          3072
+        ]
+      },
+      {
+        "corner": "east",
+        "source": "original-road-rounded-corner",
+        "ground_uv": [
+          0.5425,
+          0.4575
+        ],
+        "projection_matrix": [
+          [
+            -4.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.0
+          ]
+        ],
+        "mask": "parts\\native-convex-road-corner-cap.png",
+        "offset": [
+          3289,
+          3072
+        ]
+      },
+      {
+        "corner": "north",
+        "source": "original-road-rounded-corner",
+        "ground_uv": [
+          0.4575,
+          0.4575
+        ],
+        "projection_matrix": [
+          [
+            0.0,
+            6.541592920353982
+          ],
+          [
+            2.445887445887446,
+            0.0
+          ]
+        ],
+        "mask": "parts\\native-convex-road-corner-cap.png",
+        "offset": [
+          2913,
+          2935
+        ]
+      },
+      {
+        "corner": "south",
+        "source": "original-road-rounded-corner",
+        "ground_uv": [
+          0.5425,
+          0.5425
+        ],
+        "projection_matrix": [
+          [
+            0.0,
+            6.541592920353982
+          ],
+          [
+            -2.445887445887446,
+            0.0
+          ]
+        ],
+        "mask": "parts\\native-convex-road-corner-cap.png",
+        "offset": [
+          2913,
+          3303
+        ]
+      }
+    ],
+    "source_tile": "original-road-rounded-corner"
+  },
+  "wall_calibration": {
+    "source": "native-wall-a",
+    "a": [
+      52,
+      145
+    ],
+    "b": [
+      976,
+      710
+    ],
+    "segments_per_side": 4,
+    "uniform_scale": 0.7305194805194806
+  },
+  "placements": [
+    {
+      "asset": "npc-shadow",
+      "x": 3464.7048688959917,
+      "y": 2834.787607222689,
+      "width": 90,
+      "height": 23,
+      "role": "contact-shadow",
+      "layer": "ground-detail",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "opacity": 0.23,
+      "district": null,
+      "bounds": [
+        3420,
+        2823,
+        3510,
+        2846
+      ],
+      "scale": 0.4891304347826087,
+      "ground_uv": [
+        0.4709085545722714,
+        0.3254623068330152
+      ]
+    },
+    {
+      "asset": "npc-shadow",
+      "x": 2607.0499624797258,
+      "y": 2988.7286025985336,
+      "width": 90,
+      "height": 23,
+      "role": "contact-shadow",
+      "layer": "ground-detail",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "opacity": 0.23,
+      "district": null,
+      "bounds": [
+        2562,
+        2977,
+        2652,
+        3000
+      ],
+      "scale": 0.4891304347826087,
+      "ground_uv": [
+        0.3587048369721698,
+        0.5309085545722714
+      ]
+    },
+    {
+      "asset": "npc-shadow",
+      "x": 3494.1094523134484,
+      "y": 3333.0236369665568,
+      "width": 90,
+      "height": 23,
+      "role": "contact-shadow",
+      "layer": "ground-detail",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "opacity": 0.23,
+      "district": null,
+      "bounds": [
+        3449,
+        3322,
+        3539,
+        3345
+      ],
+      "scale": 0.4891304347826087,
+      "ground_uv": [
+        0.6272453887624375,
+        0.47090855457227143
+      ]
+    },
+    {
+      "asset": "npc-shadow",
+      "x": 2937.0,
+      "y": 3355.5811688311687,
+      "width": 90,
+      "height": 23,
+      "role": "contact-shadow",
+      "layer": "ground-detail",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "opacity": 0.23,
+      "district": null,
+      "bounds": [
+        2892,
+        3344,
+        2982,
+        3367
+      ],
+      "scale": 0.4891304347826087,
+      "ground_uv": [
+        0.5309085545722713,
+        0.5809085545722713
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 3072.0,
+      "y": 1520.0,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3034,
+        1413,
+        3782,
+        1951
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 3072.0,
+      "y": 1520.0,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        2362,
+        1413,
+        3110,
+        1951
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asset": "blue-watchtower",
+      "x": 3072,
+      "y": 1520.0,
+      "width": 116,
+      "height": 252,
+      "role": "corner-watchtower",
+      "layer": "back-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3014,
+        1268,
+        3130,
+        1520
+      ],
+      "scale": 0.7945205479452054,
+      "ground_uv": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 3747.0,
+      "y": 1932.7435064935066,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3709,
+        1826,
+        4457,
+        2364
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.25,
+        2.7755575615628914e-17
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 2397.0,
+      "y": 1932.7435064935066,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        1687,
+        1826,
+        2435,
+        2364
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        2.7755575615628914e-17,
+        0.25
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 4422.0,
+      "y": 2345.4870129870133,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        4384,
+        2239,
+        5132,
+        2777
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.5,
+        5.551115123125783e-17
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 1722.0,
+      "y": 2345.4870129870133,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        1012,
+        2239,
+        1760,
+        2777
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        5.551115123125783e-17,
+        0.5
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 5097.0,
+      "y": 2758.2305194805194,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        5059,
+        2652,
+        5807,
+        3190
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.75,
+        -5.551115123125783e-17
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 1047.0,
+      "y": 2758.2305194805194,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "back-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        337,
+        2652,
+        1085,
+        3190
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        -5.551115123125783e-17,
+        0.75
+      ]
+    },
+    {
+      "asset": "vip-npc",
+      "x": 3464.7048688959917,
+      "y": 2831.787607222689,
+      "width": 93,
+      "height": 112,
+      "role": "service-npc",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "N2",
+      "bounds": [
+        3418,
+        2720,
+        3511,
+        2832
+      ],
+      "scale": 0.9789473684210527,
+      "ground_uv": [
+        0.47,
+        0.3245537522607438
+      ]
+    },
+    {
+      "asset": "iron-npc",
+      "x": 2607.0499624797258,
+      "y": 2985.7286025985336,
+      "width": 128,
+      "height": 108,
+      "role": "service-npc",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "W1",
+      "bounds": [
+        2543,
+        2878,
+        2671,
+        2986
+      ],
+      "scale": 0.8767123287671232,
+      "ground_uv": [
+        0.3577962823998984,
+        0.53
+      ]
+    },
+    {
+      "asset": "smith-workshop",
+      "x": 2358.9354171187933,
+      "y": 3005.3657434307056,
+      "width": 350,
+      "height": 323,
+      "role": "smith-workshop",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "W1",
+      "bounds": [
+        2184,
+        2682,
+        2534,
+        3005
+      ],
+      "scale": 0.8997429305912596,
+      "ground_uv": [
+        0.31779628239989843,
+        0.5818942760596046
+      ]
+    },
+    {
+      "asset": "portal-crystal",
+      "x": 3072,
+      "y": 3200.974025974026,
+      "width": 330,
+      "height": 359,
+      "role": "central-teleport-stone",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        2907,
+        2842,
+        3237,
+        3201
+      ],
+      "scale": 0.7801418439716312,
+      "ground_uv": [
+        0.5090855457227139,
+        0.5090855457227139
+      ]
+    },
+    {
+      "asset": "blood-crystals",
+      "x": 3726.0789067855735,
+      "y": 3304.2392843943157,
+      "width": 200,
+      "height": 170,
+      "role": "bloodstone-crystals",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "E2",
+      "bounds": [
+        3626,
+        3134,
+        3826,
+        3304
+      ],
+      "scale": 1.2987012987012987,
+      "ground_uv": [
+        0.6614853100997039,
+        0.4192338631420841
+      ]
+    },
+    {
+      "asset": "bloodstone-npc",
+      "x": 3494.1094523134484,
+      "y": 3330.0236369665568,
+      "width": 100,
+      "height": 108,
+      "role": "service-npc",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "E2",
+      "bounds": [
+        3444,
+        3222,
+        3544,
+        3330
+      ],
+      "scale": 1.25,
+      "ground_uv": [
+        0.6263368341901661,
+        0.47
+      ]
+    },
+    {
+      "asset": "recycle-npc",
+      "x": 2937.0,
+      "y": 3352.5811688311687,
+      "width": 139,
+      "height": 108,
+      "role": "service-npc",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "S3",
+      "bounds": [
+        2868,
+        3245,
+        3007,
+        3353
+      ],
+      "scale": 1.2410714285714286,
+      "ground_uv": [
+        0.5299999999999999,
+        0.58
+      ]
+    },
+    {
+      "asset": "altar-base",
+      "x": 3726.0789067855735,
+      "y": 3372.2392843943157,
+      "width": 305,
+      "height": 137,
+      "role": "bloodstone-altar",
+      "layer": "objects",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "E2",
+      "bounds": [
+        3574,
+        3235,
+        3879,
+        3372
+      ],
+      "scale": 0.7210401891252955,
+      "ground_uv": [
+        0.6820792137378553,
+        0.4398277667802355
+      ]
+    },
+    {
+      "asset": "merchant-house",
+      "x": 2768.729656971211,
+      "y": 3625.179030201414,
+      "width": 340,
+      "height": 260,
+      "role": "merchant-house",
+      "layer": "objects",
+      "flip_x": true,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": "S3",
+      "bounds": [
+        2599,
+        3365,
+        2939,
+        3625
+      ],
+      "scale": 1.328125,
+      "ground_uv": [
+        0.5813955031448184,
+        0.6937178524147403
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 372.0,
+      "y": 3170.974025974026,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        334,
+        3064,
+        1082,
+        3602
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 5772.0,
+      "y": 3170.974025974026,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        5062,
+        3064,
+        5810,
+        3602
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "asset": "blue-watchtower",
+      "x": 5772,
+      "y": 3170.974025974026,
+      "width": 116,
+      "height": 252,
+      "role": "corner-watchtower",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        5714,
+        2919,
+        5830,
+        3171
+      ],
+      "scale": 0.7945205479452054,
+      "ground_uv": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "asset": "blue-watchtower",
+      "x": 372,
+      "y": 3170.974025974026,
+      "width": 116,
+      "height": 252,
+      "role": "corner-watchtower",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        314,
+        2919,
+        430,
+        3171
+      ],
+      "scale": 0.7945205479452054,
+      "ground_uv": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 1047.0,
+      "y": 3583.7175324675327,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        1009,
+        3477,
+        1757,
+        4015
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 5097.0,
+      "y": 3583.7175324675327,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        4387,
+        3477,
+        5135,
+        4015
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        1.0,
+        0.25
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 1722.0,
+      "y": 3996.461038961039,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        1684,
+        3890,
+        2432,
+        4428
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.4999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 4422.0,
+      "y": 3996.461038961039,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3712,
+        3890,
+        4460,
+        4428
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.9999999999999999,
+        0.4999999999999999
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 2397.0,
+      "y": 4409.204545454546,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.05078125,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        2359,
+        4303,
+        3107,
+        4841
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        0.7500000000000001,
+        1.0
+      ]
+    },
+    {
+      "asset": "native-wall-a",
+      "x": 3747.0,
+      "y": 4409.204545454546,
+      "width": 748,
+      "height": 538,
+      "role": "continuous-wall-strip",
+      "layer": "front-boundary",
+      "flip_x": true,
+      "anchor": [
+        0.94921875,
+        0.19808743169398907
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3037,
+        4303,
+        3785,
+        4841
+      ],
+      "scale": 0.7347740667976425,
+      "ground_uv": [
+        1.0,
+        0.7500000000000001
+      ]
+    },
+    {
+      "asset": "blue-watchtower",
+      "x": 3072,
+      "y": 4821.948051948052,
+      "width": 116,
+      "height": 252,
+      "role": "corner-watchtower",
+      "layer": "front-boundary",
+      "flip_x": false,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "opacity": 1,
+      "district": null,
+      "bounds": [
+        3014,
+        4570,
+        3130,
+        4822
+      ],
+      "scale": 0.7945205479452054,
+      "ground_uv": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "smith",
+      "title": "W1 铁匠 · 装备强化",
+      "box": [
+        1760,
+        3110,
+        2470,
+        3234
+      ],
+      "target": [
+        2607.0499624797258,
+        2985.7286025985336
+      ]
+    },
+    {
+      "id": "vip",
+      "title": "N2 VIP 升级使者",
+      "box": [
+        3420,
+        2910,
+        4080,
+        3034
+      ],
+      "target": [
+        3464.7048688959917,
+        2831.787607222689
+      ]
+    },
+    {
+      "id": "portal",
+      "title": "中央传送石",
+      "box": [
+        2812,
+        2490,
+        3332,
+        2614
+      ],
+      "target": [
+        3072,
+        2833.974025974026
+      ]
+    },
+    {
+      "id": "recycle",
+      "title": "S3 装备回收商人",
+      "box": [
+        2700,
+        3820,
+        3400,
+        3944
+      ],
+      "target": [
+        2937.0,
+        3352.5811688311687
+      ]
+    },
+    {
+      "id": "bloodstone",
+      "title": "E2 血石升级师",
+      "box": [
+        3540,
+        3500,
+        4140,
+        3624
+      ],
+      "target": [
+        3494.1094523134484,
+        3330.0236369665568
+      ]
+    }
+  ],
+  "npc_positions": {
+    "iron-npc": [
+      2607.0499624797258,
+      2985.7286025985336
+    ],
+    "vip-npc": [
+      3464.7048688959917,
+      2831.787607222689
+    ],
+    "recycle-npc": [
+      2937.0,
+      3352.5811688311687
+    ],
+    "bloodstone-npc": [
+      3494.1094523134484,
+      3330.0236369665568
+    ]
+  },
+  "portal_position": [
+    3072,
+    3200.974025974026
+  ],
+  "district_buildings": [],
+  "building_blocks": {},
+  "npc_approaches": {
+    "iron-npc": [
+      2647.5499624797258,
+      2960.9639922089236
+    ],
+    "vip-npc": [
+      3505.2048688959917,
+      2856.5522176122995
+    ],
+    "recycle-npc": [
+      2896.5,
+      3327.8165584415583
+    ],
+    "bloodstone-npc": [
+      3453.6094523134484,
+      3354.7882473561667
+    ]
+  },
+  "roadside_slots": [
+    {
+      "reference_xy": [
+        681.5,
+        361.5
+      ],
+      "full_xy": [
+        2789.1622694012894,
+        2672.932147697058
+      ],
+      "uv": [
+        0.29678990058466415,
+        0.40154461562122357
+      ],
+      "area": 332,
+      "id": "N1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        899.5,
+        395.5
+      ],
+      "full_xy": [
+        3347.203029323259,
+        2759.938538652782
+      ],
+      "uv": [
+        0.42648080015824713,
+        0.32455375226074373
+      ],
+      "area": 332,
+      "id": "N2",
+      "use": "vip"
+    },
+    {
+      "reference_xy": [
+        798.1666666666666,
+        430.1340579710145
+      ],
+      "full_xy": [
+        3087.814145090414,
+        2848.607302305977
+      ],
+      "uv": [
+        0.40529929180819624,
+        0.39944220103396877
+      ],
+      "area": 276,
+      "id": "N3",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        513.4233128834355,
+        491.3588957055215
+      ],
+      "full_xy": [
+        2358.9354171187933,
+        3005.3657434307056
+      ],
+      "uv": [
+        0.31779628239989843,
+        0.5818942760596046
+      ],
+      "area": 326,
+      "id": "W1",
+      "use": "smith"
+    },
+    {
+      "reference_xy": [
+        575.5,
+        549.5
+      ],
+      "full_xy": [
+        2517.8465277663367,
+        3154.1877469613332
+      ],
+      "uv": [
+        0.39229523644059394,
+        0.5975372631938025
+      ],
+      "area": 332,
+      "id": "W2",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        983.5,
+        559.5
+      ],
+      "full_xy": [
+        3562.246485283336,
+        3179.735529317192
+      ],
+      "uv": [
+        0.5934398208043821,
+        0.41186704847722067
+      ],
+      "area": 332,
+      "id": "E1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        509.5,
+        599.5
+      ],
+      "full_xy": [
+        2348.905830054505,
+        3282.185911710063
+      ],
+      "uv": [
+        0.39977436132444877,
+        0.6675870168598174
+      ],
+      "area": 332,
+      "id": "W3",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        1047.5,
+        601.5
+      ],
+      "full_xy": [
+        3726.0789067855735,
+        3287.2392843943157
+      ],
+      "uv": [
+        0.6563368341901661,
+        0.4140853872325463
+      ],
+      "area": 332,
+      "id": "E2",
+      "use": "bloodstone"
+    },
+    {
+      "reference_xy": [
+        775.5762195121952,
+        669.439024390244
+      ],
+      "full_xy": [
+        3030.0165593245765,
+        3461.183127777263
+      ],
+      "uv": [
+        0.5801155575498449,
+        0.595664980022224
+      ],
+      "area": 328,
+      "id": "S1",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        879.5,
+        713.5
+      ],
+      "full_xy": [
+        3296.0461597783137,
+        3573.9576551692967
+      ],
+      "uv": [
+        0.66353423587387,
+        0.5805541766967167
+      ],
+      "area": 332,
+      "id": "S2",
+      "use": "future-reserved"
+    },
+    {
+      "reference_xy": [
+        673.5,
+        733.5
+      ],
+      "full_xy": [
+        2768.729656971211,
+        3625.179030201414
+      ],
+      "uv": [
+        0.5813955031448184,
+        0.6937178524147403
+      ],
+      "area": 332,
+      "id": "S3",
+      "use": "recycle"
+    }
+  ],
+  "scale_change": {
+    "ground_length_factor": 2,
+    "ground_width_factor": 2,
+    "ground_area_factor": 4,
+    "object_pixel_scale_factor": 1,
+    "road_pixel_width_factor": 1,
+    "same_native_tile_density": true,
+    "uniform_image_resize": false
+  },
+  "npc_alignment": {
+    "logical_positions": {
+      "iron-npc": [
+        0.3577962823998984,
+        0.53
+      ],
+      "vip-npc": [
+        0.47,
+        0.32455375226074373
+      ],
+      "recycle-npc": [
+        0.53,
+        0.58
+      ],
+      "bloodstone-npc": [
+        0.6263368341901661,
+        0.47
+      ]
+    },
+    "rule": "Current four services assigned to user-marked street lots; actors on existing paving, buildings outside it."
+  },
+  "user_corrections": [
+    "Latest eleven brown-dot anchors take priority over previous repeated building rows.",
+    "Remove every auxiliary building, quarry/crystal production row, stone/crate/cart/barrel, hedge, tree, lamp and placed lawn detail.",
+    "Keep only four established NPC services with their required structures; seven other lots remain empty for future functions.",
+    "Replace stone paving with original Tile_Road dirt texture; identical cross mask and dimensions. Closed walls and doubled ground extent retained.",
+    "VIP open-air; blacksmith beside forge; recycler above/right of shop; bloodstone NPC above/left of altar."
+  ],
+  "runtime_integrated": false,
+  "seed": 2026111205
+}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "result": {
+    "events": [
+      {
+        "type": "death",
+        "time": 300
+      },
+      {
+        "type": "spawn",
+        "time": 5300
+      },
+      {
+        "type": "death",
+        "time": 5600
+      }
+    ],
+    "deathClip": true,
+    "last": "die_07",
+    "actions": [
+      "idle",
+      "move",
+      "attack",
+      "die"
+    ],
+    "temporaryTestRoster": true
+  },
+  "errors": []
+}

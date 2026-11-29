@@ -1,0 +1,40 @@
+{
+  "generatedCalls": 4,
+  "selectedGeneratedOriginals": 3,
+  "art_source": "host_image + existing generated art",
+  "route": "built-in image_gen only; no API/CLI",
+  "changedFloorPNG": 8,
+  "flatStamps": 170,
+  "byKind": {
+    "scuff-refined": 0,
+    "pebbles": 30,
+    "leaves": 16,
+    "grass": 12,
+    "dust": 8,
+    "scuff-piece-0": 10,
+    "scuff-piece-1": 12,
+    "scuff-piece-2": 6,
+    "scuff-piece-3": 10,
+    "scuff-piece-4": 11,
+    "scuff-piece-5": 14,
+    "scuff-piece-6": 10,
+    "scuff-piece-7": 9,
+    "scuff-piece-8": 6,
+    "scuff-piece-9": 16
+  },
+  "roadCorePixels": 1452269,
+  "eligibleInteriorPixels": 1086954,
+  "changedPixels": 121876,
+  "changedRoadFraction": 0.08392109175366272,
+  "changedOutsideRoadInterior": 0,
+  "protectedSoftShoulderSourcePx": 22,
+  "calmCrossroadsEllipse": [
+    3072,
+    3170.974025974026,
+    145,
+    115
+  ],
+  "all242IndependentPropsAndCollisionExact": true,
+  "nativeTopHeroesRGBInstalled": 0,
+  "composition": "Full-map coordinate composite then original 1024px chunk recut; no runtime stamp nodes; all source PNGs and dimensions retained."
+}

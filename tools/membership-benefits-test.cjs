@@ -1,0 +1,5 @@
+const fs=require('fs'),ts=require('typescript'),assert=require('assert/strict');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,f);
+const {Battle}=require('../assets/scripts/Battle.ts'),data=require('../assets/resources/data/original.json');
+const map={id:'test',width:40,height:40,heroSpawn:{x:0,y:0},wolfSpawns:[],obstacles:[],seed:1};
+for(const profile of ['legacy','classic']){const b=new Battle(data,map,profile);b.economy={membershipBonus:{attackSpeedBonusBps:0,equipmentDropBonusBps:0}};b.applyEquipment([]);const before=structuredClone(b.characterAttributes);b.economy.membershipBonus.attackSpeedBonusBps=1000;b.applyEquipment([]);const after=b.characterAttributes;assert.deepEqual(after.attackRange,before.attackRange);assert.deepEqual(after.defenseRange,before.defenseRange);assert(Math.abs(after.attackSpeedBps/before.attackSpeedBps-1.1)<1e-9);if(profile==='classic')assert(Math.abs(after.attackIntervalMs/before.attackIntervalMs-1/1.1)<1e-9);}
+console.log('PASS membership attack speed and unchanged attack/defense');

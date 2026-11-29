@@ -1,0 +1,43 @@
+[
+  {
+    "id": "concurrent-shared-template",
+    "detail": "Another task changed ModalTemplate.ts after this task baseline; inherited current template without overwriting it. Source and active pointer preserved."
+  },
+  {
+    "id": "concurrent-world-and-ui",
+    "detail": "Concurrent world-map JSON, SkillListPanel and other UI updates retained. Their full workflows are outside this task; required bloodstone sources and economy/stone data are verified separately."
+  },
+  {
+    "id": "shared-preview-not-found",
+    "detail": "Other task rebuilt shared web-desktop during a persistence reload; isolated test origin temporarily returned Not found. Kept initial success receipt. Final validation uses a dedicated Creator output directory."
+  },
+  {
+    "id": "shared-copy-interrupted",
+    "detail": "Copy of changing shared build missed application.js and failed source verification. Partial build-accepted is retained as rejected evidence and is never served as accepted."
+  },
+  {
+    "id": "browser-zoom-calibration",
+    "detail": "IAB browser has existing 200% zoom. Initial requested 390x844 rendered 195x422 CSS; final requested physical dimensions are doubled and actual innerWidth/innerHeight explicitly verified. Before screenshot is 195x422; final screenshots match requested CSS sizes."
+  },
+  {
+    "id": "dynamic-atlas-identity",
+    "detail": "Initial icon test incorrectly compared texture._uuid, empty for dynamically batched textures. Corrected to native SpriteFrame identity/UUID and expected skin icon binding."
+  },
+  {
+    "id": "short-screen-font-integer-rounding",
+    "detail": "320x568 actual Cocos font rounded down to 13.9633 CSSpx despite higher requested font. Expanded label boxes and rounded requested font sizes upward; rechecked actual rendered font size."
+  },
+  {
+    "id": "creator-existing-config-notices",
+    "detail": "Creator reports missing web-desktop plugin config version and invalid existing mainBundleCompressionType, then uses default merge_dep. Creator exit36 and finish are checked."
+  },
+  {
+    "id": "concurrent-world-preview-code-data-window",
+    "detail": "A later read found concurrent MengzhongWorldMap code expected appearance.regionPreviews but the earlier isolated build had the previous catalog; the data was added by its owner after that build. This caused worldMap initialization to fail and an existing DemoGame catch to mask the original error with message.node null. No world/economy code reverted or modified by this task. Rebuild consistent current code/data and verify __demoReady/economyReady before final acceptance.",
+    "resolution": "Current isolated and primary builds both match all 78 full TypeScript sources and 31 complete JSON resources. Browser confirms __demoReady=true, economyReady=true and worldMap exists. Final clean four-size operations report page/console errors and warnings 0."
+  },
+  {
+    "id": "pre-ready-cdp-probes",
+    "detail": "Early developer probes waited on __project/ui rather than full __demoReady. Some CDP evaluations timed out or accessed a destroyed/reloading execution context. Corrected final gating to complete game initialization; these probe failures are retained, not reported as successful game checks."
+  }
+]

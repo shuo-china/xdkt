@@ -1,0 +1,135 @@
+{
+  "revision": "character-panel-compact-20261104",
+  "baseRevision": "character-eight-attributes-20261104",
+  "previousAppearance": "character-attributes-four-rows-20261104",
+  "layoutRevision": "character-panel-layout-fixed-20261104",
+  "runtimeSourceSha256": {
+    "assets/scripts/CharacterPanelFaithful.ts": "826ef70b97968365d15159742585bbea722cedf56bfccea339bbf9ff7f47c870",
+    "assets/scripts/PopupSkin.ts": "2e1992a41553f3e83d533fe746d56636cdca174eb694119a860831e9fbcf0178",
+    "assets/resources/art/character-stats-compact.meta": "4a7318e044cd6fcfe852e00b9235d8bca97e6215724d0ab40ecdfa724c2a6619",
+    "assets/resources/data/character-stats-compact.json": "1885c6cd7fe0b9b25623c4495e9b23d0cc1ed3489077f6d1a487620efb9fc7a5",
+    "assets/resources/data/character-stats-compact.json.meta": "2edad0c15e4fc68c204af8211541afaa1323c860cc61c81dfe204484501ba7bb",
+    "assets/resources/art/character-stats-compact/critical-damage.png": "f6ab903fabbdb136844d3e179512bfbafb21a4ee529ab8cf35272604633e7545",
+    "assets/resources/art/character-stats-compact/critical-damage.png.meta": "723e350d25058967c744d68536f92d6ae62c391e293b2bea7b9a72af31d1cb7f",
+    "assets/resources/art/character-stats-compact/equipment-drop.png": "af62d0033cc0d8f4ce067bacfc158ea3fd68cdb1d9f241d3e87c5accb3f4ba66",
+    "assets/resources/art/character-stats-compact/equipment-drop.png.meta": "0daec090a1f63dfa48289c385d1a6aa03ae2f76229d57571ea9a444ffd966ed3",
+    "assets/resources/art/character-stats-compact/hp-regen.png": "c0c85fbb53a0adcf8af1267d35f1a51ba76e3512bdba94f0e3487343b6743332",
+    "assets/resources/art/character-stats-compact/hp-regen.png.meta": "a459428de9ffdfe0e3159744b7b1193b230241fe6dbf45facd7bad1e29e65620"
+  },
+  "rows": [
+    [
+      "生命值",
+      "生命恢复"
+    ],
+    [
+      "攻击",
+      "防御"
+    ],
+    [
+      "暴击率",
+      "暴击伤害"
+    ],
+    [
+      "攻击速度",
+      "装备爆率加成"
+    ]
+  ],
+  "appearance": {
+    "attributeTitle": false,
+    "experienceHeight": 34,
+    "experienceFont": 25,
+    "courtyardHeight": 520,
+    "avatarScaleBefore": 1.48,
+    "avatarScaleAfter": 1.24,
+    "attributeLabelSize": 25,
+    "attributeValueSize": 29,
+    "longValueSizes": {
+      "hpRegen": 22,
+      "attackSpeed": 24
+    },
+    "contentEnd": 1180
+  },
+  "iconReceipts": [
+    {
+      "name": "hp-regen",
+      "runtime": "assets/resources/art/character-stats-compact/hp-regen.png",
+      "master": "art-source/ui/character-panel-compact-20261104/generated/hp-regen.png",
+      "sha256": "c0c85fbb53a0adcf8af1267d35f1a51ba76e3512bdba94f0e3487343b6743332",
+      "originalGeneratedPath": "D:\\Codex\\Home\\generated_images\\01a1a5cf-8468-7932-adb6-50a538e4dd4a\\exec-c727a3e0-46e3-45b1-a622-2a3c9fa6931a.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        172,
+        225,
+        1057,
+        1057
+      ],
+      "samplingRect": [
+        154,
+        207,
+        921,
+        868
+      ],
+      "transparentPixels": 987276
+    },
+    {
+      "name": "critical-damage",
+      "runtime": "assets/resources/art/character-stats-compact/critical-damage.png",
+      "master": "art-source/ui/character-panel-compact-20261104/generated/critical-damage.png",
+      "sha256": "f6ab903fabbdb136844d3e179512bfbafb21a4ee529ab8cf35272604633e7545",
+      "originalGeneratedPath": "D:\\Codex\\Home\\generated_images\\01a1a5cf-8468-7932-adb6-50a538e4dd4a\\exec-d0d96640-662a-41c2-bb00-9d44a7770f74.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        104,
+        141,
+        1129,
+        1099
+      ],
+      "samplingRect": [
+        84,
+        121,
+        1065,
+        998
+      ],
+      "transparentPixels": 989305
+    },
+    {
+      "name": "equipment-drop",
+      "runtime": "assets/resources/art/character-stats-compact/equipment-drop.png",
+      "master": "art-source/ui/character-panel-compact-20261104/generated/equipment-drop.png",
+      "sha256": "af62d0033cc0d8f4ce067bacfc158ea3fd68cdb1d9f241d3e87c5accb3f4ba66",
+      "originalGeneratedPath": "D:\\Codex\\Home\\generated_images\\01a1a5cf-8468-7932-adb6-50a538e4dd4a\\exec-1e893fd9-1a29-414e-bc58-3695aa749fc8.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        58,
+        71,
+        1152,
+        1211
+      ],
+      "samplingRect": [
+        35,
+        48,
+        1140,
+        1186
+      ],
+      "transparentPixels": 755857
+    }
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "successfulCalls": 3,
+    "totalCalls": 3,
+    "separatelyBilledApiCalls": 0,
+    "prompts": "prompts.json"
+  },
+  "textureSampling": "Linear mip filtering for generated icons; Cocos keeps linear fallback for WebGL1 NPOT textures. PNG bytes and alpha remain unchanged.",
+  "importMetadata": "Creator normalized the new JSON importer version from 2.0.2 to 2.0.1; UUID and content unchanged."
+}

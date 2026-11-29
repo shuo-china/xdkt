@@ -1,0 +1,29 @@
+Project 人物面板：character-panel-installed-20261104
+
+入口：9400 游戏底部第一个「人物」按钮；打开后该按钮显示关闭盾牌。
+沿用本聊天确认的第二张设计稿，基础属性标题两侧的装饰剑按最终要求移除。
+没有「勇者」「更换装备」「属性来源」或设计示例脚注；最大生命值只显示上限，不显示当前值、分数或血条。
+
+使用 Cocos 原生独立节点、独立 Spine 人物预览与动态文字，不把整张设计图铺成界面。
+人物服装、武器和背饰与当前装备同步，游戏世界人物保持原挂点和公共密度。
+当前配置等级为 1，最大生命值为 200；具体攻击范围读取已穿装备，不固定写示例 25 级/150 血/32 攻击。
+经验条只显示既有 TopHud 的百分比。正式升级和经验奖励规则尚未实现，本次未新增这些规则。
+攻击显示 battle.attackRange，防御用 attrs[22]，暴击率用 attrs[8]，暴伤用 attrs[10]，攻速为普通攻击配置周期的标称每秒次数，移动速度相对已有等级移动配置显示百分比。
+不修改战斗、装备数值、掉落、回血石机制或地图。
+
+素材：内置 image_gen 1 次透明图集；0 单独计费 AI API。标题牌/7 属性图标/导航头像/分隔线/经验槽/填充共 12 模块；原 RGBA 精确裁切留档，运行图集与导航 PNG 保持原字节。院落、主框、其余导航复用已有 Project 素材。
+权威：art-source/ui/character-panel-active.json → 同名目录 source.json。
+工具：python -X utf8 tools/character-panel.py install / verify / compiled / scope。
+安装器不覆盖更高版本或被改过的运行素材，重复安装保持运行文件字节。
+
+验证：Creator 返回36，finish-build，typecheck，完整 npm test，npm run test:character，1617资源校验及两张编译 PNG 与源字节一致通过。
+IAB 390×844、320×568、320×844、1280×900 四组点击验证：首次加载/取消/失败重试、装备详情真实穿戴后属性同步、人物/技能/装备/商店切换、暂停、Esc/底部关闭/外部关闭、拖动取消和独立暂停所有者。
+144种衣服/武器独立预览、武器/背饰宽度、世界人物父节点与缩放保持通过；森林与蜈蚣洞入口通过。页面 warn/error 日志为空。
+IAB 不支持模拟触屏派发；本轮没有物理手机、独立 Chrome/Edge 验证，不把鼠标点击称为触屏测试。
+初次多尺寸控制在全部旧案例保存后超过60秒控制时限，恢复后核对原存档，最终视觉修正后分两次完整重测四组并通过。
+图像比对发现属性行过疏与标题过大，收紧为确认稿节奏并缩小标题后重新捕获；design-qa.md 最终 passed。
+
+运行范围：1685基线中1680保持，5既有TS修改，新增11运行文件，无删除。总1696。
+本任务0写入Demo；同期Demo盟重独立更新按 reports 同名 demo-scope.json 记录并保留。
+验证截图与报告：reports/character-panel-installed-20261104/，主图 iab-390x844-character.png，对照 qa-comparison.png。
+CUA复跑：在已绑定且读过说明的IAB中，导入 tools/character-panel-browser-test.mjs，向 characterPanelBrowserTest 传入 cdp、viewport、fs、tab、report 和不超过两组的 sizes；人物组合检查用 character-panel-preview-test.mjs。测试会恢复原装备存档。

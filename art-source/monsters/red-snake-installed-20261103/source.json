@@ -1,0 +1,61 @@
+{
+  "version": "red-snake-20261103",
+  "requestedName": "蛇",
+  "confirmedTarget": "红蛇",
+  "catalogEntry": "appr-36",
+  "catalogRoot": "E:/game/传奇图鉴.html",
+  "M": 1007,
+  "tool": "built-in image_gen",
+  "successfulGenerations": 4,
+  "generations": [
+    "full-generated-v1.png",
+    "full-generated.png",
+    "parts-generated-v1.png",
+    "full-ratio-generated.png"
+  ],
+  "selected": [
+    "full-ratio-generated.png",
+    "parts-generated-v1.png"
+  ],
+  "promptFiles": [
+    "prompt-full.txt",
+    "prompt-ratio.txt",
+    "prompt-parts.txt",
+    "prompt-ratio-final.txt"
+  ],
+  "masterExport": "uniform scale only, balanced relative width/height error; transparent alpha retained",
+  "parts": "Four rectangular tight crops retaining generated RGBA: continuous body, upper head, lower jaw, tongue. Individually generated proportions registered against master.",
+  "targetSize": [
+    386,
+    193
+  ],
+  "masterSize": [
+    404,
+    184
+  ],
+  "assembledIdleSize": [
+    390,
+    188
+  ],
+  "nativeBones": false,
+  "authoredBones": 37,
+  "animation": "33-control continuous body mesh with three articulated attachment controls. M four sprite actions adapted; death authored.",
+  "frames": 163,
+  "fps": "approximately 30fps source frames; 20fps all-actions GIF",
+  "runtimeGameIntegration": false,
+  "originalGameModified": false,
+  "scope": "Only E:/game/outputs/red-snake-20261103 created. Project/Demo runtime and original resources not edited.",
+  "validation": {
+    "browserSampledPoses": 620,
+    "browsers": [
+      "chrome",
+      "msedge"
+    ],
+    "pageErrors": 0,
+    "recoveryError": 0,
+    "jointSamples": 205,
+    "minNeckOverlapPixels": 530,
+    "minJawOverlapPixels": 146,
+    "physicalPhoneTest": false
+  }
+}

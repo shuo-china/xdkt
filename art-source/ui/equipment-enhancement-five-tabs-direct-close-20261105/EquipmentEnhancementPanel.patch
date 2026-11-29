@@ -1,0 +1,88 @@
+--- before
++++ current
+@@ -6,6 +6,7 @@
+ import { hitArea, PopupSkin, resizeShade, shade, tap, uiNode, uiText } from './PopupSkin';
+ import { KIND_NAMES } from './EquipmentViews';
+ import { EquipmentEnhancementAssets } from './EquipmentEnhancementAssets';
++import { successChanceText } from './EquipmentEnhancementRules';
+ import { EnhancementCategory, ENHANCEMENT_KINDS, ENHANCEMENT_REVISION, EquipmentEnhancementModel } from './EquipmentEnhancementModel';
+ 
+ const GW=1039,GH=1514,DW=1093,DH=1439,LEFT=86,TOP=340,CELL=160,COL=174,ROW=167,GRID_W=856,GRID_H=995;
+@@ -20,6 +21,7 @@
+     private cells:Cell[]=[];private thumb:Node;private empty:Label;private identity:Cell;
+     private name:Label;private level:Label;private kind:Label;private before:Label;private after:Label;
+     private currentRows:Label[]=[];private nextRows:Label[]=[];private gold:Label;private yuanbao:Label;private notice:Label;
++    private chance:Label;private risk:Label;private growth:Label;
+     private offsets:Partial<Record<EnhancementCategory,number>>={};private timer:ReturnType<typeof setTimeout>|null=null;
+     constructor(parent:Node,private skin:PopupSkin,private art:EquipmentEnhancementAssets,private store:EquipmentStore,
+         private profile:()=>AttributeProfile,private currencies:()=>{gold:number;yuanbao:number},private onExit:()=>void){
+@@ -28,11 +30,9 @@
+         this.gridPanel=art.image('EnhancementGridPanel',this.root,'grid',0,0,GW,GH);this.gridPanel.addComponent(BlockInputEvents);
+         this.detailPanel=art.image('EnhancementDetailPanel',this.root,'detail',0,0,DW,DH);this.detailPanel.addComponent(BlockInputEvents);
+         art.image('EnhancementCleanHeader',this.detailPanel,'detail-header-blank',212.5-DW/2,DH/2-139,223,96).setScale(-1,1,1);
+-        const kinds:EnhancementCategory[]=['all',...ENHANCEMENT_KINDS];
+-        kinds.forEach((kind,i)=>{
+-            const tab=art.image('EnhancementCategory-'+kind,this.gridPanel,'tab',155+i*149-GW/2,GH/2-215,145,67);
+-            if(kind==='all')this.label('EnhancementAll',tab,'全部',0,0,37,128,INK);
+-            else skin.icon('CategoryIcon-'+kind,tab,kind,0,0,52);
++        ENHANCEMENT_KINDS.forEach((kind,i)=>{
++            const tab=art.image('EnhancementCategory-'+kind,this.gridPanel,'tab',LEFT+CELL/2+i*COL-GW/2,GH/2-215,145,67);
++            skin.icon('CategoryIcon-'+kind,tab,kind,0,0,52);
+             tap(tab,()=>this.setCategory(kind));this.tabs.push(tab);
+         });
+         this.viewport=uiNode('EnhancementGridViewport',this.gridPanel,LEFT+GRID_W/2-GW/2,GH/2-TOP-GRID_H/2,GRID_W,GRID_H);
+@@ -51,6 +51,9 @@
+         this.name=this.text('EnhancementItemName','',400,315,59,500,INK);this.name.horizontalAlign=Label.HorizontalAlign.LEFT;
+         this.level=this.text('EnhancementItemLevel','',930,315,59,140,BLUE);
+         this.kind=this.text('EnhancementItemKind','',400,390,42,500,BROWN);this.kind.horizontalAlign=Label.HorizontalAlign.LEFT;
++        this.chance=this.text('EnhancementChance','',547,443,38,920,BLUE);
++        this.risk=this.text('EnhancementRisk','',547,481,29,920,BROWN);
++        this.growth=this.text('EnhancementGrowth','',547,783,28,940,BROWN);
+         this.before=this.text('EnhancementBeforeLevel','',303,627,70,350,BLUE);
+         this.after=this.text('EnhancementAfterLevel','待配置',790,627,44,350,BLUE);
+         this.text('EnhancementGoldCost','待配置',357,963,39,160,INK).horizontalAlign=Label.HorizontalAlign.LEFT;
+@@ -89,7 +92,7 @@
+     show(){
+         this.hide();this.model.reset();this.offsets={};this.model.setItems(this.store.ownedItems);
+         this.root.active=true;this.root.setSiblingIndex(this.root.parent.children.length-1);
+-        this.renderState();this.resizeContent();this.scroll.scrollToTop(0);this.setCategory('all');
++        this.renderState();this.resizeContent();this.scroll.scrollToTop(0);this.setCategory(this.model.category);
+     }
+     refresh(){
+         const id=this.model.selectedId;this.model.setItems(this.store.ownedItems);
+@@ -101,7 +104,7 @@
+         this.offsets[this.model.category]=this.scroll.getScrollOffset().y;this.scroll.stopAutoScroll();
+         if(!this.model.setCategory(kind))return;
+         this.resizeContent();this.scroll.scrollToOffset(new Vec2(0,this.offsets[kind]||0),0);
+-        ['all',...ENHANCEMENT_KINDS].forEach((k,i)=>this.tabs[i].getComponent(Sprite).spriteFrame=this.art.frames[k===kind?'tabSelected':'tab']);
++        ENHANCEMENT_KINDS.forEach((k,i)=>this.tabs[i].getComponent(Sprite).spriteFrame=this.art.frames[k===kind?'tabSelected':'tab']);
+         this.renderState();this.renderCells();
+     }
+     private resizeContent(){this.content.getComponent(UITransform).height=Math.max(GRID_H,Math.ceil(this.model.visible.length/5)*ROW-(ROW-CELL));}
+@@ -128,9 +131,12 @@
+         this.bindCell(this.identity,item,230);this.name.string=item.name;this.level.string='+'+p.currentLevel;this.kind.string=KIND_NAMES[item.kind];
+         this.level.node.setPosition(400-DW/2+Math.min(item.name.length*59,500)+65,DH/2-315);
+         this.before.string='+'+p.currentLevel;
+-        if(this.store.economy){this.after.string=p.nextLevel?'+'+p.nextLevel:p.error?'待确认':'已满级';
++        if(this.store.economy){this.after.string=p.nextLevel!==null?'+'+p.nextLevel:'—';
+             this.detailPanel.getChildByName('EnhancementGoldCost').getComponent(Label).string=p.goldCost===null?'—':this.money(p.goldCost);
+-            this.detailPanel.getChildByName('EnhancementYuanbaoCost').getComponent(Label).string=p.yuanbaoCost===null?'—':this.money(p.yuanbaoCost);}
++            this.detailPanel.getChildByName('EnhancementYuanbaoCost').getComponent(Label).string=p.yuanbaoCost===null?'—':this.money(p.yuanbaoCost);
++            this.chance.string=p.successChance===null?p.error:'成功率 '+successChanceText(p.successChance)+(p.successChance===1?' · 本次必成':' · 失败退至 +'+p.failureLevel);
++            this.risk.string=p.successChance===null?'':p.successChance===1?'成功 +1 · 强化等级无上限':'失败仍消耗本次资源 · 最低 +0';
++            this.growth.string=p.attributeBonusBpsPerLevel===null?'':'每级基础属性 +'+p.attributeBonusBpsPerLevel/100+'% · 属性向下取整';}
+         for(const label of [...this.currentRows,...this.nextRows]){label.node.active=false;label.node.destroy();}this.currentRows=[];this.nextRows=[];
+         const count=p.current.length,size=count===1?48:count===2?34:Math.max(21,32-(count-3)*3),step=count===1?0:Math.min(33,92/count);
+         const top=count===1?704:682;
+@@ -143,7 +149,10 @@
+     }
+     private money(value:number){return Number.isFinite(value)?Math.max(0,Math.floor(value)).toLocaleString('en-US'):'待配置';}
+     enhance(){if(!this.detailOpen)return;this.clearNotice();
+-        if(this.store.economy)try{const level=this.store.economy.enhance(this.model.selectedId,detailEnhancementLevel(this.model.selected));this.refresh();this.notice.string='强化成功，当前 +'+level;}catch(error){this.notice.string=error.message;}
++        if(this.store.economy)try{const result=this.store.economy.enhance(this.model.selectedId,detailEnhancementLevel(this.model.selected));this.refresh();
++            this.notice.string=(result.success?'强化成功：':'强化失败：')+'+'+result.fromLevel+' → +'+result.toLevel+(result.success?'':'（资源已消耗）');
++            this.notice.color=result.success?GREEN:new Color(176,39,25);
++        }catch(error){this.notice.string=error.message;this.notice.color=new Color(176,39,25);}
+         this.renderDetail();this.notice.node.active=true;this.timer=setTimeout(()=>this.clearNotice(),2400);}
+     private clearNotice(){if(this.timer){clearTimeout(this.timer);this.timer=null;}this.notice.node.active=false;}
+     back(){

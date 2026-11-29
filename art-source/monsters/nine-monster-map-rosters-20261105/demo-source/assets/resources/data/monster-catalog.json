@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "defaultId": "mixed",
+  "monsters": [
+    {
+      "id": "mixed",
+      "name": "混合营地"
+    },
+    {
+      "id": "scorpionSnake",
+      "name": "蝎蛇",
+      "skeleton": "spine/scorpion-snake/ScorpionSnake",
+      "spawnKey": "scorpionSnakeSpawns"
+    },
+    {
+      "id": "wolf",
+      "name": "狼",
+      "skeleton": "spine/mir-wolf/MirWolf",
+      "spawnKey": "wolfSpawns"
+    },
+    {
+      "id": "hookCat",
+      "name": "多钩猫",
+      "skeleton": "spine/hook-cat/HookCat",
+      "spawnKey": "hookCatSpawns"
+    },
+    {
+      "id": "scarecrow",
+      "name": "稻草人",
+      "skeleton": "spine/scarecrow/Scarecrow",
+      "spawnKey": "scarecrowSpawns"
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "skeleton": "spine/red-boar/RedBoar",
+      "spawnKey": "redBoarSpawns"
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "skeleton": "spine/white-boar/WhiteBoar",
+      "spawnKey": "whiteBoarSpawns"
+    },
+    {
+      "id": "blackBoar",
+      "name": "黑野猪",
+      "skeleton": "spine/black-boar/BlackBoar",
+      "spawnKey": "blackBoarSpawns"
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "skeleton": "spine/zuma-guardian/ZumaGuardian",
+      "spawnKey": "zumaGuardianSpawns"
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "skeleton": "spine/niumo-king/NiumoKing",
+      "spawnKey": "niumoKingSpawns"
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "skeleton": "spine/hongmo-pig-guard/HongmoPigGuard",
+      "spawnKey": "hongmoPigGuardSpawns"
+    },
+    {
+      "id": "hongmoLeader",
+      "name": "虹魔教主",
+      "skeleton": "spine/hongmo-leader/HongmoLeader",
+      "spawnKey": "hongmoLeaderSpawns"
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "skeleton": "spine/blood-zombie/BloodZombie",
+      "spawnKey": "bloodZombieSpawns"
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "skeleton": "spine/demon-dragon-bruiser/DemonDragonBruiser",
+      "spawnKey": "demonDragonBruiserSpawns"
+    },
+    {
+      "id": "womaWarrior",
+      "name": "沃玛战士",
+      "skeleton": "spine/woma-warrior/WomaWarrior",
+      "spawnKey": "womaWarriorSpawns"
+    },
+    {
+      "id": "orc",
+      "name": "半兽人",
+      "skeleton": "spine/orc/Orc",
+      "spawnKey": "orcSpawns"
+    },
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "skeleton": "spine/zuma-statue/ZumaStatue",
+      "spawnKey": "zumaStatueSpawns"
+    },
+    {
+      "id": "deer",
+      "name": "鹿",
+      "skeleton": "spine/deer/Deer",
+      "spawnKey": "deerSpawns"
+    },
+    {
+      "id": "chicken",
+      "name": "鸡",
+      "skeleton": "spine/chicken/Chicken",
+      "spawnKey": "chickenSpawns"
+    },
+    {
+      "id": "redSnake",
+      "name": "红蛇",
+      "skeleton": "spine/red-snake/RedSnake",
+      "spawnKey": "redSnakeSpawns"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+--- before
++++ current
+@@ -127,8 +127,6 @@
+         const f=skin.frames.courtyard,scale=Math.max(656/f.rect.width,532/f.rect.height);
+         skin.image('Courtyard',backdrop,'courtyard',0,(532-f.rect.height*scale)/2,f.rect.width*scale,f.rect.height*scale);
+         this.preview=new CharacterPreview(this.equipmentPage,this.game);
+-        skin.button('EquipmentEnhancementEntry',this.equipmentPage,'强化装备',-100,-46,188,()=>void this.showEquipmentEnhancement(),58);
+-        skin.button('EquipmentRecycleEntry',this.equipmentPage,'装备回收',100,-46,188,()=>void this.showEquipmentRecycle(),58);
+         const slots:({slot?:Slot;kind?:ItemKind})[][]=[
+             [{slot:'weapon'},{slot:'bloodstone'},{slot:'braceletLeft'},{slot:'ringLeft'}],
+             [{slot:'outfit'},{slot:'necklace'},{slot:'braceletRight'},{slot:'ringRight'}]];
+@@ -308,7 +306,7 @@
+             this.enhancementPanel.show();this.enhancementPanel.layout(this.width||720,this.height||1280);
+         }catch(error){if(!this.disposed&&this.state.current(revision))this.notify('强化界面加载失败，请重试');}
+     }
+-    private closeEquipmentEnhancement(){this.enhancementPanel?.hide();if(this.main)this.main.root.active=true;}
++    private closeEquipmentEnhancement(){this.close();}
+     back(){
+         if(this.replacement?.active){this.replacement.hide();return;}
+         if(this.enhancementPanel?.active){this.enhancementPanel.back();return;}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "defaultId": "mixed",
+  "monsters": [
+    {
+      "id": "mixed",
+      "name": "混合营地"
+    },
+    {
+      "id": "deer",
+      "name": "鹿",
+      "skeleton": "spine/deer/Deer",
+      "spawnKey": "deerSpawns"
+    },
+    {
+      "id": "chicken",
+      "name": "鸡",
+      "skeleton": "spine/chicken/Chicken",
+      "spawnKey": "chickenSpawns"
+    },
+    {
+      "id": "redSnake",
+      "name": "红蛇",
+      "skeleton": "spine/red-snake/RedSnake",
+      "spawnKey": "redSnakeSpawns"
+    },
+    {
+      "id": "steelFangSpider",
+      "name": "钢牙蜘蛛",
+      "skeleton": "spine/steel-fang-spider/SteelFangSpider",
+      "spawnKey": "steelFangSpiderSpawns"
+    },
+    {
+      "id": "evilCentipede",
+      "name": "邪恶钳虫",
+      "skeleton": "spine/evil-centipede/EvilCentipede",
+      "spawnKey": "evilCentipedeSpawns"
+    },
+    {
+      "id": "flowerKissSpider",
+      "name": "花吻蜘蛛",
+      "skeleton": "spine/flower-kiss-spider/FlowerKissSpider",
+      "spawnKey": "flowerKissSpiderSpawns"
+    },
+    {
+      "id": "giantWorm",
+      "name": "巨型蠕虫",
+      "skeleton": "spine/giant-worm/GiantWorm",
+      "spawnKey": "giantWormSpawns"
+    },
+    {
+      "id": "sheep",
+      "name": "羊",
+      "skeleton": "spine/sheep/Sheep",
+      "spawnKey": "sheepSpawns"
+    },
+    {
+      "id": "blackMaggot",
+      "name": "黑色恶蛆",
+      "skeleton": "spine/black-maggot/BlackMaggot",
+      "spawnKey": "blackMaggotSpawns"
+    },
+    {
+      "id": "centipede",
+      "name": "蜈蚣",
+      "skeleton": "spine/centipede/Centipede",
+      "spawnKey": "centipedeSpawns"
+    },
+    {
+      "id": "scorpionSnake",
+      "name": "蝎蛇",
+      "skeleton": "spine/scorpion-snake/ScorpionSnake",
+      "spawnKey": "scorpionSnakeSpawns"
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "skeleton": "spine/red-boar/RedBoar",
+      "spawnKey": "redBoarSpawns"
+    },
+    {
+      "id": "blackBoar",
+      "name": "黑野猪",
+      "skeleton": "spine/black-boar/BlackBoar",
+      "spawnKey": "blackBoarSpawns"
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "skeleton": "spine/white-boar/WhiteBoar",
+      "spawnKey": "whiteBoarSpawns"
+    }
+  ]
+}

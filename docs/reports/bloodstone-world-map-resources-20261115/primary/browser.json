@@ -1,0 +1,664 @@
+{
+  "status": "pass",
+  "base": "http://127.0.0.1:9400/",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "visual": {
+        "revision": "bloodstone-world-map-resources-20261115",
+        "heading": "消耗资源",
+        "value": "80/100",
+        "frame": {
+          "size": [
+            92,
+            92
+          ],
+          "rect": [
+            12,
+            450,
+            214,
+            213
+          ],
+          "original": [
+            214,
+            213
+          ],
+          "type": 0,
+          "trim": true
+        },
+        "icon": {
+          "size": [
+            66,
+            45.42857142857142
+          ],
+          "rect": [
+            0,
+            0,
+            154,
+            106
+          ],
+          "original": [
+            154,
+            106
+          ],
+          "type": 0,
+          "trim": false
+        },
+        "headingFont": {
+          "family": "Microsoft YaHei",
+          "bold": true,
+          "color": "7d4923"
+        },
+        "dividers": [
+          "be7d3d",
+          "be7d3d"
+        ],
+        "valueColor": "64371c",
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 22.669101360298544
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 18.369789033345373
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 18.369789033345373
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 17.588095882990253
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 17.97894245816781
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 18.369789033345373
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 18.369789033345373
+          },
+          {
+            "name": "BloodstoneResourcesHeading",
+            "text": "消耗资源",
+            "fontCSS": 18.369789033345373
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80/100",
+            "fontCSS": 16.024709582280003
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 28.53179998796196
+          }
+        ],
+        "bounds": {
+          "panel": {
+            "x": 13.647189117611626,
+            "y": 106.98591549295779,
+            "w": 362.70562176477677,
+            "h": 562.819068255688
+          },
+          "heading": {
+            "x": 144.18994522691705,
+            "y": 476.4531830083062,
+            "w": 101.6201095461659,
+            "h": 30.251524918743257
+          },
+          "frame": {
+            "x": 131.29200824605755,
+            "y": 519.7198988804623,
+            "w": 35.957884916335615,
+            "h": 35.957884916335615
+          },
+          "value": {
+            "x": 176.63021096665463,
+            "y": 524.6836503852172,
+            "w": 82.07778078728788,
+            "h": 26.030381906825596
+          },
+          "button": {
+            "x": 91.42565757794632,
+            "y": 578.3468851570964,
+            "w": 207.14868484410735,
+            "h": 50.02836162272786
+          },
+          "close": {
+            "x": 169,
+            "y": 683.8049837486457,
+            "w": 52,
+            "h": 52.00000000000003
+          }
+        },
+        "oldProbabilityNode": false,
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-world-map-resources-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "behind": [
+          false,
+          false
+        ]
+      },
+      "reference": {
+        "revision": null,
+        "heading": "消耗资源",
+        "value": "—/100",
+        "frame": {
+          "size": [
+            92,
+            92
+          ],
+          "rect": [
+            12,
+            450,
+            214,
+            213
+          ],
+          "original": [
+            214,
+            213
+          ],
+          "type": 0,
+          "trim": true
+        },
+        "icon": {
+          "size": [
+            66,
+            45.42857142857142
+          ],
+          "rect": [
+            0,
+            0,
+            154,
+            106
+          ],
+          "original": [
+            154,
+            106
+          ],
+          "type": 0,
+          "trim": false
+        },
+        "headingFont": {
+          "family": "Microsoft YaHei",
+          "bold": true,
+          "color": "7d4923"
+        },
+        "dividers": [
+          "be7d3d",
+          "be7d3d"
+        ],
+        "valueColor": "613718",
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "地图传送",
+            "fontCSS": 31.93965517241379
+          },
+          {
+            "name": "TravelMapName",
+            "text": "森林试炼场",
+            "fontCSS": 32.259051724137926
+          },
+          {
+            "name": "TravelResourcesHeading",
+            "text": "消耗资源",
+            "fontCSS": 27.787499999999998
+          },
+          {
+            "name": "TravelGoldValue",
+            "text": "—/100000",
+            "fontCSS": 23.95474137931034
+          },
+          {
+            "name": "TravelYuanbaoValue",
+            "text": "—/100",
+            "fontCSS": 23.95474137931034
+          },
+          {
+            "name": "TravelAvailability",
+            "text": "传送未开放 · 费用未配置",
+            "fontCSS": 23.6353448275862
+          },
+          {
+            "name": "ConfirmLabel",
+            "text": "确认",
+            "fontCSS": 32.259051724137926
+          }
+        ],
+        "bounds": {
+          "panel": {
+            "x": 46.8,
+            "y": 210.1379310344828,
+            "w": 296.4,
+            "h": 357.7241379310344
+          },
+          "heading": {
+            "x": 153.47844827586206,
+            "y": 414.9669396551724,
+            "w": 83.04310344827587,
+            "h": 24.721293103448318
+          },
+          "frame": {
+            "x": 206.49827586206894,
+            "y": 446.17198275862063,
+            "w": 29.384482758620692,
+            "h": 29.384482758620777
+          },
+          "value": {
+            "x": 234.92456896551727,
+            "y": 450.2283189655173,
+            "w": 67.07327586206895,
+            "h": 21.271810344827543
+          },
+          "button": null,
+          "close": {
+            "x": 169,
+            "y": 581.8620689655172,
+            "w": 52,
+            "h": 52
+          }
+        },
+        "oldProbabilityNode": false,
+        "snapshot": null,
+        "behind": null
+      },
+      "storagePreservedAndRestored": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "visual": {
+        "revision": "bloodstone-world-map-resources-20261115",
+        "heading": "消耗资源",
+        "value": "80/100",
+        "frame": {
+          "size": [
+            92,
+            92
+          ],
+          "rect": [
+            12,
+            450,
+            214,
+            213
+          ],
+          "original": [
+            214,
+            213
+          ],
+          "type": 0,
+          "trim": true
+        },
+        "icon": {
+          "size": [
+            66,
+            45.42857142857142
+          ],
+          "rect": [
+            0,
+            0,
+            154,
+            106
+          ],
+          "original": [
+            154,
+            106
+          ],
+          "type": 0,
+          "trim": false
+        },
+        "headingFont": {
+          "family": "Microsoft YaHei",
+          "bold": true,
+          "color": "7d4923"
+        },
+        "dividers": [
+          "be7d3d",
+          "be7d3d"
+        ],
+        "valueColor": "64371c",
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "魔血石升级",
+            "fontCSS": 22.089314734561214
+          },
+          {
+            "name": "BloodstoneCurrentCaption",
+            "text": "当前",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneNextCaption",
+            "text": "升级后",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneCurrentName",
+            "text": "原生血晶",
+            "fontCSS": 18.338299024918744
+          },
+          {
+            "name": "BloodstoneNextName",
+            "text": "铜托血石",
+            "fontCSS": 18.338299024918744
+          },
+          {
+            "name": "BloodstoneLevel",
+            "text": "1级",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneNextLevel",
+            "text": "2级",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneAttributeHeading",
+            "text": "属性",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneCurrentHeading",
+            "text": "当前",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "BloodstoneNextHeading",
+            "text": "升级后",
+            "fontCSS": 17.50473997833153
+          },
+          {
+            "name": "RecoveryUnit",
+            "text": "生命恢复",
+            "fontCSS": 17.921519501625134
+          },
+          {
+            "name": "CurrentRecoveryValue",
+            "text": "1点/秒",
+            "fontCSS": 18.338299024918744
+          },
+          {
+            "name": "NextRecoveryValue",
+            "text": "2点/秒",
+            "fontCSS": 18.338299024918744
+          },
+          {
+            "name": "BloodstoneResourcesHeading",
+            "text": "消耗资源",
+            "fontCSS": 18.338299024918744
+          },
+          {
+            "name": "YuanbaoCost",
+            "text": "80/100",
+            "fontCSS": 15.837621885157098
+          },
+          {
+            "name": "EnhanceButtonLabel",
+            "text": "升级",
+            "fontCSS": 28.34100758396533
+          }
+        ],
+        "bounds": {
+          "panel": {
+            "x": 446.51875489788836,
+            "y": 114.08450704225356,
+            "w": 386.9624902042233,
+            "h": 600.1625135427952
+          },
+          "heading": {
+            "x": 585.7918925360464,
+            "y": 508.06619041170103,
+            "w": 108.41621492790745,
+            "h": 32.258735102925186
+          },
+          "frame": {
+            "x": 572.0313729490426,
+            "y": 554.2036836403033,
+            "w": 38.36266066679801,
+            "h": 38.343716143011875
+          },
+          "value": {
+            "x": 620.4016842245705,
+            "y": 559.4967835861321,
+            "w": 87.56694282638676,
+            "h": 27.757516251354332
+          },
+          "button": {
+            "x": 529.4988578619406,
+            "y": 616.7206121343445,
+            "w": 221.00228427611884,
+            "h": 53.3477789815818
+          },
+          "close": {
+            "x": 613.9871541501976,
+            "y": 728.2470205850487,
+            "w": 52.02569169960477,
+            "h": 51.99999999999994
+          }
+        },
+        "oldProbabilityNode": false,
+        "snapshot": {
+          "open": true,
+          "revision": "bloodstone-world-map-resources-20261115",
+          "itemId": "recovery-stone-tier-01-20261104",
+          "nextItemId": "recovery-stone-tier-02-20261104",
+          "level": "等级：1",
+          "currentRank": 1,
+          "currentName": "原生血晶",
+          "nextName": "铜托血石",
+          "nextRank": 2,
+          "recoveryPerSecond": 1,
+          "nextRecoveryPerSecond": 2,
+          "probability": 1,
+          "yuanbaoCost": 80,
+          "configured": true,
+          "noticeVisible": false,
+          "notice": "",
+          "maxLevel": false,
+          "publicModal": true
+        },
+        "behind": [
+          false,
+          false
+        ]
+      },
+      "reference": {
+        "revision": null,
+        "heading": "消耗资源",
+        "value": "—/100",
+        "frame": {
+          "size": [
+            92,
+            92
+          ],
+          "rect": [
+            12,
+            450,
+            214,
+            213
+          ],
+          "original": [
+            214,
+            213
+          ],
+          "type": 0,
+          "trim": true
+        },
+        "icon": {
+          "size": [
+            66,
+            45.42857142857142
+          ],
+          "rect": [
+            0,
+            0,
+            154,
+            106
+          ],
+          "original": [
+            154,
+            106
+          ],
+          "type": 0,
+          "trim": false
+        },
+        "headingFont": {
+          "family": "Microsoft YaHei",
+          "bold": true,
+          "color": "7d4923"
+        },
+        "dividers": [
+          "be7d3d",
+          "be7d3d"
+        ],
+        "valueColor": "613718",
+        "texts": [
+          {
+            "name": "ModalTitle",
+            "text": "地图传送",
+            "fontCSS": 20.560344827586206
+          },
+          {
+            "name": "TravelMapName",
+            "text": "森林试炼场",
+            "fontCSS": 30.646551724137932
+          },
+          {
+            "name": "TravelResourcesHeading",
+            "text": "消耗资源",
+            "fontCSS": 17.06896551724138
+          },
+          {
+            "name": "TravelGoldValue",
+            "text": "—/100000",
+            "fontCSS": 14.741379310344827
+          },
+          {
+            "name": "TravelYuanbaoValue",
+            "text": "—/100",
+            "fontCSS": 14.741379310344827
+          },
+          {
+            "name": "TravelAvailability",
+            "text": "传送未开放 · 费用未配置",
+            "fontCSS": 12.025862068965518
+          },
+          {
+            "name": "ConfirmLabel",
+            "text": "确认",
+            "fontCSS": 24.439655172413794
+          }
+        ],
+        "bounds": {
+          "panel": {
+            "x": 460,
+            "y": 199.7586206896551,
+            "w": 360,
+            "h": 434.4827586206897
+          },
+          "heading": {
+            "x": 589.5689655172414,
+            "y": 448.5387931034483,
+            "w": 100.86206896551721,
+            "h": 30.025862068965463
+          },
+          "frame": {
+            "x": 653.9655172413793,
+            "y": 486.43965517241384,
+            "w": 35.68965517241372,
+            "h": 35.689655172413836
+          },
+          "value": {
+            "x": 688.4913793103448,
+            "y": 491.3663793103448,
+            "w": 81.46551724137942,
+            "h": 25.836206896551744
+          },
+          "button": null,
+          "close": {
+            "x": 614,
+            "y": 648.2413793103449,
+            "w": 52.000000000000114,
+            "h": 52
+          }
+        },
+        "oldProbabilityNode": false,
+        "snapshot": null,
+        "behind": null
+      },
+      "storagePreservedAndRestored": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "isolatedBrowser": true,
+  "realUserStorageAccessed": false
+}

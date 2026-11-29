@@ -1,0 +1,23 @@
+魔鬼项链接入 Project（2026-11-03）
+
+入口：http://127.0.0.1:9400/?rev=devil-necklace-installed-20261103
+装备 → 项链 → 魔鬼项链。支持详情、穿戴/卸下、刷新恢复、调试选择及五类装备轮换掉落。
+
+本聊天确认的 outputs/devil-necklace-8x-20261103/魔鬼项链.png 原字节接入，无新生图、无重编码。
+items_235 主体32×27，固定8倍，透明紧裁256×216。
+SHA256：f120a9b60fe461e758b63c298e74b274284cb52ab5c1a68be7aaa9c97a72fa1e
+ID：necklace-devil-necklace-8x-20261103
+
+攻击按已归档classic-accessories表魔鬼项链17级行照录2–0，不擅自反转端点。现有Equipment.range对合计攻击端点排序的行为保持。等级17、持久8、重量1仅存档，不新增属性机制；品质未指定，普通框、无品级特效。rank仅用于现有分类排序。
+沿用400公共基准、0°、背包y=-2、非武器掉落密度.38、2.2秒自动拾取，无运行TS修改。
+
+本任务运行范围：仅backpack-catalog.json追加一项，新增对应PNG/meta两份。原60条装备记录逐项保持，906个既有运行文件保持，无删除。同期蓝翡翠/传统项链两份登记与四份新增PNG/meta保留，当前63件、11条项链。Demo assets/tools/docs/art-source共26341文件哈希一致。
+
+权威登记：art-source/accessories/necklaces-active.json；sources中多登记并存。
+源PNG、原始生成图、完整Prompt、原items、两张画风参考和数值快照在art-source/accessories/devil-necklace-installed-20261103/。
+工具：python -X utf8 tools/devil-necklace.py install / verify / compiled / scope。prepare仅首次保存基线，不得重复。
+
+验证：Creator成功码36及finish-build；typecheck、完整npm test、840资源校验、11条项链编译PNG字节一致、重复安装幂等、运行范围通过。
+Chrome/Edge各1280×900、390×844、320×568共六组真实鼠标点击/浏览器模拟触屏、详情/穿戴卸下/攻击范围/刷新恢复/调试同步/掉落通过；全部63件共378生命周期、12次同ID真实击杀重生，页面错误0。未测物理手机。
+验收使用完整编译副本隔离同期重建，主9400另外完成HTTP SHA256及390尺寸落地名称牌/普通品质烟测。首次主入口烟测脚本读取不存在的catalog字段而失败，移除该测试代码后重跑通过，无运行代码更改。
+报告：reports/devil-necklace-installed-20261103/summary.json、scope.json、browser-validation.json、main-http.json、main-smoke.json及截图。

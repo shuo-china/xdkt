@@ -1,0 +1,37 @@
+{
+  "revision": "topheroes-original-layout-20261103",
+  "status": "redraw-not-generated",
+  "reference": {
+    "file": "references/official-main-town.jpg",
+    "source": "https://store.steampowered.com/app/4007740/Top_Heroes/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4007740/efcdf9e55c956c91ec79da03d1ff31cb894c8e29/ss_efcdf9e55c956c91ec79da03d1ff31cb894c8e29.1920x1080.jpg",
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "confirmedIntent": "Use Top Heroes original main town arrangement, not Legend of Mir Tucheng; preserve original building placement and region relationships.",
+  "layout": [
+    "central castle",
+    "crossing dirt roads",
+    "diamond-oriented stone walls and four gates",
+    "upper red crystal mines",
+    "left stone quarry",
+    "right lumber production",
+    "lower livestock fields"
+  ],
+  "attempts": [
+    {
+      "mode": "built-in image_gen",
+      "prompt": "按输入的Top Heroes官方主城截图，制作同构图、同布局的干净主城美术重绘图。严格保留中央城堡的位置、大小与朝向，交叉土路、菱形城墙、四侧蓝顶城门；上方红色矿区、左侧采石区、右侧伐木区、下方畜牧区的地块轮廓和物件摆放都按参考，不重新安排。保持原版Top Heroes的绿色草地、蓝色建筑点缀、圆润卡通手绘材质和短柔阴影。仅去掉顶部资源栏、等级文字、进度条、锤子升级特效、所有漂浮气泡与图标，补全被它们挡住的地形。保留小工人和动物。原画幅和相机视角，无任何文字或UI。",
+      "result": "network error: error sending request"
+    },
+    {
+      "mode": "built-in image_gen",
+      "prompt": "按原图建筑位置、道路和地块布局重绘这张Top Heroes主城，保留原版卡通手绘风格。只去掉所有游戏界面、文字、气泡和升级光效，补全遮挡处。不要改变地图构图。",
+      "result": "network error: error sending request"
+    }
+  ],
+  "output": null,
+  "runtimeIntegrated": false
+}

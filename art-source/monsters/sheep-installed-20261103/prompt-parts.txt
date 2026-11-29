@@ -1,0 +1,16 @@
+Use case: precise-object-edit. Asset type: transparent 2D cutout animation PARTS ATLAS derived from the supplied NEW sheep complete character (reference 1). This is a NEW parts-generation stage; no complete character on the sheet.
+Preserve EXACTLY the identity, rendering, view, contour treatment, light, gray-white warm fleece, narrow taupe face, two backward sweeping dark ridged horns, horizontal ears, little goatee, dark cloven hooves. The complete character is the proportion and anatomy master; do not redesign it.
+Reference 2 is M=1038 from Lets Go Legends: quad anatomy, hidden leg roots beneath body fleece and flexing neck with lowered headbutt. It is a frame sprite without native bones; do not draw joints. We will build continuous knee/hock mesh deformation, so each leg is ONE continuous upper-to-hoof limb. Shoulder and hip roots must be paint-complete beneath overlap.
+Output exactly EIGHT separate islands in TWO ROWS of FOUR, with generous transparent gutters, no labels or guides:
+TOP row left to right:
+1) TRUNK: continuous oval wool torso AND its short wool neck rising on upper-right to meet jaw. Includes shoulder/hip cover fleece. NO legs, NO hooves, NO head, NO horns, NO tail. Body volume and neck contour match the master; neck ends in a soft complete paint overlap that will be hidden beneath the head, no black cut-line cap.
+2) HEAD: complete face, both ears, both horns, forehead wool, goatee. Open eyes, same three-quarter view facing right, neutral master pose. Bottom-left cheek/neck overlap naturally painted, no sawn cross-section.
+3) HEAD-CLOSED: identical head size/angle/horns/ears/anchor as item2; only the eyelids closed for hit/death. Do not change pose or facial proportions.
+4) TAIL: short woolly cream tail from master's left rear, complete naturally overlapping root.
+BOTTOM row left to right, each limb isolated and drawn ONCE:
+5) HIND-FAR LEG: slightly smaller/perspective-shortened rear leg, dark soft-shaded lower leg and split hoof pointing image-right, natural backward hock.
+6) FORE-FAR LEG: far front leg, perspective-shortened, dark slender lower foreleg and rightward hoof.
+7) HIND-NEAR LEG: near hind leg, matching master's rear image-left leg, wool upper root, backward hock, dark slender lower leg, split hoof.
+8) FORE-NEAR LEG: near front leg, matching master's foremost center-bottom leg, wool upper root flowing into dark straight foreleg, split hoof right-front facing. Correct shoulder→elbow→carpus chain, not a duplicate hind leg.
+Use sensible natural overlaps, not visible round ball-joint caps, no duplicated limb roots baked into trunk. Keep leg shafts long enough to preserve master stance. These eight parts must reconstruct the master complete sheep without missing anatomy. All at a consistent camera, natural proportions and proportional atlas scaling; trunk around 1.4 times width of horned head, legs around 55% of full body-to-horn height.
+Canvas landscape about 2:1, exactly two rows four clear separated items. True RGBA alpha-zero background; no floor, checkerboard, shadow, detached debris, text, labels, arrows, skeleton or extra assembled sheep. Clean Top Heroes style.

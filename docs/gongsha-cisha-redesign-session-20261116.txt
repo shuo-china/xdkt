@@ -1,0 +1,11 @@
+攻杀、刺杀视觉改造（2026-11-16，已撤回）
+
+用户要求恢复原来的游戏样子。本次重做已撤回：运行图集恢复为下述 before 文件，刺杀视觉缩放也恢复原值。以下为被撤回方案的历史记录，不是当前运行状态。
+
+攻杀使用工作区已有的同题未安装候选图集；刺杀使用同题候选原图，重新按三帧和原命中线定位并扩大画面。左向逐帧由右向镜像。刺杀的显示缩放为1.6；时序、武器动作、命中判定及战斗数值不变。攻杀图集其他六列保留原字节像素。
+
+攻杀候选来源：outputs/gongsha-redesign-20261116/generation，job.json记录codex-cli image_gen（host_image，estimate 0 USD），提示词同目录。刺杀母图为本次开始前工作区已有的 cisha-original.png，其生成收据未找到，来源不做更具体推断。旧运行图保存于 art-source/skills/gongsha-cisha-redesign-20261116/*-before.png。
+
+输出预览与质量检查：outputs/gongsha-cisha-review-session/。刺杀图集 spill 检查无跨格、边缘裁切和空格，但 faint_specks 警告：floor_px 27320、detached_components 0，阈值0；属于低透明度边缘，未声称通过全部图像检查。
+
+项目 typecheck 通过。完整 npm test 在 warrior-formulas-test.cjs:95 失败（期望60，实际20），本次未改战士公式；不得将完整测试记为通过。实际画面使用隔离浏览器测试地图，不操作真实存档。

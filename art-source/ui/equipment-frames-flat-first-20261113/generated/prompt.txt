@@ -1,0 +1,15 @@
+Use case: ui-mockup. Asset type: one production-ready fantasy equipment-frame sprite atlas on a truly transparent RGBA background. The attached approved image is the reference for the exact frame design ONLY, especially the two EMPTY frames in its lower row.
+
+Create a 1024 x 1536 portrait sprite sheet, TWO columns by FOUR equally spaced rows. Cell centers x=256,768 and y=192,576,960,1344. Exactly SEVEN matching rounded SQUARE frames, about 300x300 each, leaving generous fully transparent gutters. Last bottom-right cell stays entirely empty transparent. Every frame must have identical geometry, with straight horizontal/vertical sides and soft corner radius ~13% of square width. Match the approved first design's NARROW DOUBLE BORDER: thin warm dark-brown outer contour, a narrow pale cream / softly quality-tinted band, fine dark-quality inner separator and thin pastel inner highlight. Total rim approximately 7% of frame width. Do NOT change to a thick puffy copper/metal bezel.
+
+Order by row:
+top-left brown: interior uniform solid #9C7258.
+top-right green: interior uniform solid #39AD40.
+second-left blue: interior uniform solid #367CC5.
+second-right purple: interior uniform solid #973AE5.
+third-left gold: interior uniform solid #D99C25.
+third-right empty neutral gray-taupe: interior uniform solid #8F8178.
+bottom-left selection: matching rounded-square DOUBLE BORDER in bright warm gold; the entire center is FULLY TRANSPARENT, not dark, not colored. This is an overlay selection ring.
+bottom-right no object, fully transparent.
+
+Hard constraints: the six filled interiors must be completely flat solid colors, no gradient, diagonal stripe, clouds, mottling, paper grain, glow, hotspot, vignette or texture. All shading/highlight confined strictly to narrow border. Absolutely NO text, Chinese 普通 label or its badge backplate, digits, icons, equipment, swords, bows, arrows, locks, notification dots, decorative ornaments, corner hardware, stars or surrounding presentation background. No labels identifying colors. No cast shadow outside frame; transparent exterior with clean antialiased edges. Top Heroes friendly simple polished cartoon UI. Front facing, no perspective. Seven separated same-size components only.

@@ -1,0 +1,56 @@
+{
+  "revision": "sideview-attack-amplitude-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "master": "art-source/monsters/sideview-attack-amplitude-20261105/masters/steel-fang-spider/SteelFangSpiderPixels.json",
+      "sha256": "37d03e041fb69b65ed25870953d940684b069792b10b3fef4f3351c42a133d63"
+    },
+    {
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "master": "art-source/monsters/sideview-attack-amplitude-20261105/masters/evil-centipede/EvilCentipedePixels.json",
+      "sha256": "9d204e1834a5e1759b6d162a6b1da444da0b93517838683d48a4ee91f77338f8"
+    },
+    {
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "master": "art-source/monsters/sideview-attack-amplitude-20261105/masters/flower-kiss-spider/FlowerKissSpiderPixels.json",
+      "sha256": "97cb9a6c47dae1c0d7bd3bffbf3284805dfc6ca20dd7bcbcb656ab099e07f126"
+    }
+  ],
+  "attackAmplitude": 1.3,
+  "contactMs": 400,
+  "clipSeconds": 1.2,
+  "change": "Body lunge, head reach and mandible opening +30%; legs re-solved against planted toes. Only attack tracks change.",
+  "imageGenerationCalls": 0,
+  "validation": {
+    "resourceCheck": 4396,
+    "creatorExit": 36,
+    "finishBuild": true,
+    "compiledSkeletons": 3,
+    "completeCompiledSourceCheck": "tools/monster-review-verify.py",
+    "sampledVerticesPerMonster": 284256,
+    "browser": "Chrome via Playwright; Browser plugin not available after tool update",
+    "viewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "attackPoses": 60,
+    "bothFacings": true,
+    "playReplayCloseReload": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "previewBattleStorageUnchanged": true,
+    "browserEvidence": "D:/Codex/Home/visualizations/2026/11/05/sideview-attack-amplitude-20261105/checks.json",
+    "scope": "Only 3 runtime skeleton JSONs changed. PNG, atlas, other clips, timing, game source, maps and economy preserve the task-start baseline.",
+    "preservedConcurrentRevision": "zuma-leader-unified-actions-20261105",
+    "limitations": "No physical mobile/touch test or full combat-economy regression; existing user IAB tab not reloaded because its control tool became unavailable.",
+    "initialChecks": "First build stopped during tool/environment transition; clean rebuild passed. Import-JSON wrapper comparison and before-draw mirror timing assertions corrected; complete rerun passed.",
+    "lateConcurrentChange": "PickupFeed.ts changed after the animation QA matrix. Preserved and separately recorded in reports/sideview-attack-amplitude-20261105/scope.json; not claimed to be browser-tested by this animation revision."
+  }
+}

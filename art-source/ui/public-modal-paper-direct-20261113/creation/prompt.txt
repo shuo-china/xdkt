@@ -1,0 +1,5 @@
+Built-in image_gen edit, one call, 2026-11-13. No CLI or API fallback.
+
+Edit target: the attached existing game public modal PNG. Change ONLY the large continuous inner golden/yellow paper surface to a perfectly flat solid pale peach, exact sRGB hex #F7DFCE (247,223,206), including its bottom area. Remove the yellow mottled paper texture within that interior. Preserve the original dark brown/gold outer rounded frame, its edge highlights, edge shadows, corner geometry, dimensions/aspect, and all pixels outside the paper as exactly as possible. No inset, no second frame, no added layer-like rectangle or visible seam, no text, no buttons, no redesign. This is a direct recoloring of the existing asset's paper, not a mockup.
+
+Generated master retained unchanged as generated-edit.png. Production finishing uses the original connected paper silhouette, snaps all paper pixels to the user's exact opaque #f7dfce, and preserves all pixels outside that paper silhouette from the original PNG. The production master is master/panel.png; paper-mask.png records the exact source-pixel selection. No runtime paper fill or recoloring remains.

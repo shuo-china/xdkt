@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "revision": "world-map-proportional-footer-20261115",
+  "runtimeChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/scripts/WorldMapTravelModal.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "runtimeAdded": [],
+  "runtimeRemoved": [],
+  "pngsModified": 0,
+  "generationCalls": 0,
+  "nativeCloudTailSourcePixels": 90,
+  "mapColumnMaxCssPx": 480,
+  "footerSharesMapWidth": true,
+  "tallWindowCardCentered": true,
+  "modalMaxCssPx": 360,
+  "modalMaxViewportWidthRatio": 0.76,
+  "modal390CssPx": 296.4,
+  "closeCssPx": 52,
+  "validation": [
+    "typecheck",
+    "complete npm test",
+    "Creator exit 36 and finish-build",
+    "compiled own complete TS/complete JSON/exact PNG identities",
+    "HTTP JS/JSON/PNG identities on 9400 and isolated 9599",
+    "9 viewport/DPR cases and 72 real region taps",
+    "live resize, drag/zoom, confirm, close/Escape, reopen, reload, unchanged storage",
+    "9400 independent desktop/mobile smoke"
+  ],
+  "originalPngCountUnchanged": 4225,
+  "userBrowserOrRealSaveAccessed": false,
+  "physicalPhoneTested": false,
+  "concurrentWork": "Other UI TS changes preserved and recorded, outside this task certification.",
+  "screenshots": [
+    "primary-map-390.png",
+    "primary-modal-390.png",
+    "primary-map-2560.png",
+    "primary-modal-2560.png"
+  ]
+}

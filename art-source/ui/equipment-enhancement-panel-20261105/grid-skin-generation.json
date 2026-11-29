@@ -1,0 +1,63 @@
+{
+  "source": "D:\\Codex\\Home\\generated_images\\01a1a797-095a-72d1-830b-e375d92b3625\\exec-657599a2-d9bf-40fd-b52e-165db9608aff.png",
+  "output": "E:\\game\\Project\\art-source\\ui\\equipment-enhancement-panel-20261105\\grid-skin-original.png",
+  "generator": "built-in image_gen",
+  "mode": "RGBA",
+  "dimensions": [
+    1039,
+    1514
+  ],
+  "alpha_bbox": [
+    22,
+    0,
+    1015,
+    1514
+  ],
+  "transparent_pixels": 225370,
+  "partly_transparent_pixels": 1345792,
+  "opaque_pixels": 1884,
+  "corner_alpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "sha256": "24b945ee9caa288441105f1208d4b98d80f1e408684c7bfa9526de0dbc29149b",
+  "prompt": "grid-skin.prompt.txt",
+  "reference": "E:/game/output/imagegen/equipment-enhancement-backpack-tabs-20261105/01-equipment-grid.png",
+  "byte_identical_to_generated": true,
+  "notes": [
+    "All 30 entire grid cells removed; category buttons removed; scrollbar thumb removed.",
+    "Title, instruction/ornaments, wood/cream frame, scroll track and red X retained.",
+    "Generated dimensions differ from original: use design-scaled SpriteFrame, no raster resize performed."
+  ],
+  "approximate_geometry_px": {
+    "frame_bounds": [
+      29,
+      10,
+      1009,
+      1391
+    ],
+    "title_center": [
+      520,
+      100
+    ],
+    "hint_center_y": 295,
+    "empty_tabs_band_y": [
+      180,
+      250
+    ],
+    "scroll_track_bounds": [
+      958,
+      333,
+      979,
+      1334
+    ],
+    "close_center": [
+      520,
+      1450
+    ],
+    "close_diameter": 112
+  },
+  "alpha_note": "Parchment/wood body is near-opaque alpha 253-254 in the returned original; original alpha is preserved without post-processing."
+}

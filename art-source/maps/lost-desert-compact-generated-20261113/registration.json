@@ -1,0 +1,43 @@
+{
+  "revision": "lost-desert-compact-generated-20261113",
+  "status": "generated design ready for user visual review; not installed",
+  "userIntent": "重试内置生图",
+  "requestedWorld": [
+    160,
+    160
+  ],
+  "currentRuntimeWorld": [
+    256,
+    256
+  ],
+  "proposedEdgeRatio": 0.625,
+  "proposedAreaRatio": 0.390625,
+  "sourcePixelPolicy": "Image pixels are not world units. Preserve original PNG bytes, calibrate world/actor scale separately before implementation.",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": "not exposed by tool",
+  "estimateUsd": null,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "generationAttemptsThisTurn": 1,
+  "generationSuccessesThisTurn": 1,
+  "totalAttemptsAcrossDesertConversation": 5,
+  "totalSuccesses": 1,
+  "previousNetworkFailures": 4,
+  "generationReferenceMode": "text only; based on original map environment inventory inspected earlier",
+  "sourceOriginal": "D:\\Codex\\Home\\generated_images\\01a1d53d-1fe7-7751-b355-9180847b3c8f\\exec-df56374b-7e0f-4dd9-9625-de508d6d7b2c.png",
+  "artifact": "E:\\game\\outputs\\lost-desert-compact-generated-20261113\\desert-compact-generated.png",
+  "sha256": "5930f278d482030fab8288efd0aa99ea03709e6583a90193c7523fa4a84215e6",
+  "pixels": [
+    1254,
+    1254
+  ],
+  "prompt": "prompt.txt",
+  "promptSHA256": "81fc2a81562a34ebcc362ef8bb0f05e4b27d8a99799ac36b0f4bf18ce729b758",
+  "previousExistingArtDesign": "art-source/maps/lost-desert-compact-redesign-20261113/registration.json",
+  "previousFailureReceipt": "art-source/maps/lost-desert-compact-imagegen-retry-20261113/retry-receipt.json",
+  "visualReview": "reports/lost-desert-compact-generated-20261113/visual-review.json",
+  "runtimeWrites": [],
+  "runtimeActiveChanged": false,
+  "scopeLimit": "Design image only, no runtime map/assets/roster/economy/save/UI changes; all previous art and before history preserved."
+}

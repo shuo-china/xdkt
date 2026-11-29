@@ -1,0 +1,56 @@
+{
+  "version": "large-bracelet-user-upload-20261112",
+  "receipts": [
+    {
+      "id": "bracelet-large-bracelet-20261030",
+      "name": "大手镯",
+      "kind": "bracelet",
+      "source": "art-source/ui/large-bracelet-user-upload-20261112/approved-user-upload.png",
+      "sourceSha256": "b30de4bb632947bac79dd84520025b5de5faa2a57cd7c03172b363e760aa11ff",
+      "master": "art-source/ui/large-bracelet-user-upload-20261112/large-runtime-512.png",
+      "output": "art-source/ui/large-bracelet-user-upload-20261112/large-runtime-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-large-bracelet-20261030.png",
+      "sha256": "10a50b68f52efc60afb72339c7dde065dd3f4be852daa361c006e57073000a0f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        90,
+        46,
+        421,
+        466
+      ],
+      "dropIconScale": 0.3238095238095238,
+      "legacyVisibleExtent": 136.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-large-bracelet-20261030.png",
+      "previousSha256": "9ce4c260190f3a06e2b87a6de6984ee7233877f9cc5b9a7d1dbc3e0be58a45b6",
+      "normalization": "approved-bracelet-longest420",
+      "previousApprovedReceipt": {
+        "id": "bracelet-large-bracelet-20261030",
+        "name": "大手镯",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-large-bracelet-20261030-source.png",
+        "sourceSha256": "af7a91b6aa828733850f6d75f924e26376bc3f7a0efcfea1f019dcb4d53d86f2",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-large-bracelet-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-large-bracelet-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-large-bracelet-20261030.png",
+        "sha256": "4cb2538e8107121ff512ab1b12fdf9fea1e34603918d5a087bb3e9a393e9fbc9",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          46,
+          68,
+          466,
+          443
+        ],
+        "dropIconScale": 0.3238095238095238,
+        "legacyVisibleExtent": 136.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-large-bracelet-20261030.png",
+        "previousSha256": "9ce4c260190f3a06e2b87a6de6984ee7233877f9cc5b9a7d1dbc3e0be58a45b6"
+      }
+    }
+  ]
+}

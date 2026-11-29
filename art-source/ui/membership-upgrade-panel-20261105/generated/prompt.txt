@@ -1,0 +1,17 @@
+Use case: precise-object-edit / game UI skin extraction.
+Image 1 is the exact approved complete UI. Preserve its actual original 1091 x 1442 canvas size, framing and every non-text element at exactly the same pixel position and scale. This is a production UI skin, not a redesign.
+
+Remove ALL overlaid UI text and numbers from the image, inpaint each removed area seamlessly with its existing underlying material. Specifically remove:
+- top title 会员升级
+- membership line 会员 5级 and 6级 (KEEP the gold arrow)
+- table headers 属性 当前 升级后
+- all four table row labels 攻击加成 防御加成 打怪经验 装备爆率
+- ALL table percentages +5%, +6%, +10%, +12%, and all + and % signs
+- entire sentence 升级成功率：100%
+- 元宝 and 5,000/1,000
+- the button label 升级会员.
+These areas must become perfectly clean orange header, cream parchment, dark brown row backgrounds or blue button surface respectively, with NO ghost letters, strokes, dark remnants, highlights shaped like text or placeholder text.
+
+Keep exactly unchanged: the outer orange/gold frame, cream parchment, the single emerald crown near the upper left of the membership row, the large gold arrow next to it, the brown table and all fine divider lines, the four original item illustrations (sword, shield, book, chest), the four small gold table arrows, purple square ingot icon, blue rounded button shape/highlight/bevel/shadow. The tiny lettering already physically painted on the purple book illustration may remain as part of its icon. Keep every asset at its original position and size. Do not introduce extra icons, X close buttons, labels or decorations. Preserve the large whitespace.
+
+Erase ONLY the dark exterior background OUTSIDE the orange outer frame, replacing that exterior with true transparent alpha. Keep the frame, interior cream parchment, brown table and every other interior pixel fully opaque. The transparent exterior should follow the original outer rounded frame silhouette accurately, not erase any interior. Do not crop, resize, stretch, move, reorganize, redraw or simplify retained elements. Output one complete RGBA PNG skin.

@@ -1,0 +1,15 @@
+状态：已按用户“改回之前”撤回。本文件为历史实验记录，当前恢复说明见equipment-showcase-restored-20261104.txt。
+
+Project 装备上方展示区缩小 — equipment-showcase-compact-20261104
+
+按用户截图要求，将装备页上方人物与两侧装备栏缩小四分之一，庭院展示高度从532降至399；原背景等比裁切，原PNG保持。装备槽124→93，左右仍贴展示区两侧；人物预览独立根节点等比0.75，人物页预览与世界人物不受影响。
+
+分类页签和背包起点上移133 UI单位（632→499），背包每格112、行距126保持，增加约一行可视空间。弹窗704宽、外框、共用底栏、详情/穿戴/卸下/暂停/分类滚动记忆均保持。
+
+仅assets/scripts/PopupManager.ts一份运行源码改变，2383运行基线中2382文件保持，无运行新增删除或美术、数值、存档格式改动。Demo同期改动另见demo-scope.json，本任务未写Demo。
+
+来源：art-source/ui/equipment-layout-active.json。原人物rules/appearance登记保持；warrior-formulas.py仅对登记且带父版哈希证明的PopupManager布局覆写作兼容校验，保留旧源码快照。
+
+验证：Creator 36及finish-build、typecheck、npm test、test:character通过；1058编译PNG字节一致，PopupManager编译source map与当前源码一致。Chrome/Edge四尺寸1280x900、390x844、320x844、320x568八组，共186装备操作、详情/双侧饰品/切分类/滚动/加载取消重试/刷新保存通过，页面错误0。触屏为CDP/浏览器模拟，未测实体手机。IAB原游戏URL实际刷新并打开装备页，最终截图已观察，原开天武器/天魔衣服选项保持，停留装备页。
+
+截图与报告：reports/equipment-showcase-compact-20261104/。iab-after.png为应用实机，popups/chrome-320x568-equipment.png为短屏浏览器检查图。

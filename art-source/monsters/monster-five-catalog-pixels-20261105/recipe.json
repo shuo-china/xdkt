@@ -1,0 +1,347 @@
+{
+  "revision": "monster-five-catalog-pixels-20261105",
+  "previousSource": "art-source/monsters/monster-texture-four-pixels-20261105/registration.json",
+  "pixelsPerCatalogPixel": 4,
+  "policy": "Preserve artwork aspect ratio and fit the assembled alpha body into the same-direction catalogue body x4 bounding rectangle. This normalizes texture resolution only, as explicitly requested. Packed page dimensions are not catalogue body dimensions.",
+  "bodyDefinition": "Original catalogue: alpha >=32 and max stored RGB >24 to remove baked black ground shadow; include attached legs, fangs, wings. Niumo excludes weapon on both catalogue and assembled rig. Existing differences in drawing proportions and per-part density are retained.",
+  "sampling": "Measure assembled current idle alpha at native units, convert with frozen UV-area-weighted median texel density, then choose min(targetWidth/currentWidth,targetHeight/currentHeight). Round page dimensions once, resample from immutable pre-migration art, never from prior exports.",
+  "geometryPolicy": "PNG physical dimensions are independent of fixed logical atlas UVs and skeleton geometry. No automatic gameplay/display size change is claimed or introduced.",
+  "imageGenerationCalls": 0,
+  "paidApiCalls": 0,
+  "items": [
+    {
+      "id": "steelFangSpider",
+      "number": 4,
+      "name": "钢牙蜘蛛",
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+      "base": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels",
+      "master": "art-source/monsters/monster-five-catalog-pixels-20261105/masters/assets/resources/spine/steel-fang-spider-sideview/SteelFangSpider.png",
+      "masterSha256": "f4500988af91fc22a0931136bcef22e86aca4569a0600c7aebf3b511561c2dde",
+      "masterSize": [
+        2048,
+        2048
+      ],
+      "beforeSha256": "6e6f86592768d0d257f0c5c21a3604c2567debb54c6785a16e2bba5fdf85e36c",
+      "beforeSize": [
+        999,
+        999
+      ],
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "catalog": {
+        "id": "appr-114",
+        "library": "mon12",
+        "direction": 2,
+        "frame": 1460,
+        "original": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon12\\frames\\001460.png",
+        "originalSha256": "b9c560b120538ff9c3589af4a3eef0fa33c347b99c63f86c40f7654677999d1b",
+        "bodyMask": "art-source/monsters/monster-five-catalog-pixels-20261105/reference/steelFangSpider/catalog-body-mask.png",
+        "maskSha256": "f7bc14d04fcda810c58c2ab6493d5b57d81caf611369e788f119196313b6a12e",
+        "bodyBounds": [
+          1,
+          0,
+          92,
+          67
+        ],
+        "bodySize": [
+          91,
+          67
+        ],
+        "exclusions": [],
+        "targetBody4x": [
+          364,
+          268
+        ]
+      },
+      "assembly": {
+        "pose": "idle at 0",
+        "bodyNativeSize": [
+          447,
+          274
+        ],
+        "excludedSlots": [],
+        "unitsPerMasterTexel": 0.4875813871333501,
+        "beforeMedianTexturePixelsPerNativeUnit": 1.0004339411270267,
+        "beforeBodyAtMedianPixelDensity": [
+          447.19397168378094,
+          274.11889986880533
+        ]
+      },
+      "uniformFactor": 0.8139644607226304,
+      "targetSize": [
+        813,
+        813
+      ]
+    },
+    {
+      "id": "evilCentipede",
+      "number": 5,
+      "name": "邪恶钳虫",
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+      "base": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels",
+      "master": "art-source/monsters/monster-five-catalog-pixels-20261105/masters/assets/resources/spine/evil-centipede-sideview/EvilCentipede.png",
+      "masterSha256": "f28958dd55cc2b2d146b26f1ba5aa00166df06f87e8cfbd7a678d40041087bc5",
+      "masterSize": [
+        2048,
+        2048
+      ],
+      "beforeSha256": "7986e0d318eeb02d0eb18bb7c505bb768257a9edfdaeddbaa1afb8ba190f4622",
+      "beforeSize": [
+        1115,
+        1115
+      ],
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "catalog": {
+        "id": "appr-121",
+        "library": "mon13",
+        "direction": 2,
+        "frame": 380,
+        "original": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon13\\frames\\000380.png",
+        "originalSha256": "0fcfd9475baad02e37e5a87ba4648a9fed0bc1decfe23cb45c4f302a188ff216",
+        "bodyMask": "art-source/monsters/monster-five-catalog-pixels-20261105/reference/evilCentipede/catalog-body-mask.png",
+        "maskSha256": "5e597b9e9a602b3d2f865412cb807a1f02a3a394943358bd815e5cf0ec7446a9",
+        "bodyBounds": [
+          0,
+          0,
+          142,
+          86
+        ],
+        "bodySize": [
+          142,
+          86
+        ],
+        "exclusions": [],
+        "targetBody4x": [
+          568,
+          344
+        ]
+      },
+      "assembly": {
+        "pose": "idle at 0",
+        "bodyNativeSize": [
+          570,
+          361
+        ],
+        "excludedSlots": [],
+        "unitsPerMasterTexel": 0.5442834200781229,
+        "beforeMedianTexturePixelsPerNativeUnit": 1.000275910796356,
+        "beforeBodyAtMedianPixelDensity": [
+          570.1572691539229,
+          361.09960379748446
+        ]
+      },
+      "uniformFactor": 0.9526457420122941,
+      "targetSize": [
+        1062,
+        1062
+      ]
+    },
+    {
+      "id": "flowerKissSpider",
+      "number": 6,
+      "name": "花吻蜘蛛",
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+      "base": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels",
+      "master": "art-source/monsters/monster-five-catalog-pixels-20261105/masters/assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpider.png",
+      "masterSha256": "82823b0d94be3925069ddf455d929892735fd2d2c519b2eb89b5d9d009fca5de",
+      "masterSize": [
+        2048,
+        2048
+      ],
+      "beforeSha256": "5f51f7a772e32b87091662ec689748f8d20135ff1c456a8dc3aaa0eed9727abf",
+      "beforeSize": [
+        1165,
+        1165
+      ],
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "catalog": {
+        "id": "appr-117",
+        "library": "mon12",
+        "direction": 2,
+        "frame": 2540,
+        "original": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon12\\frames\\002540.png",
+        "originalSha256": "06edb895592693e82ff74a1c1b67743c9f1141fac21524cc191081f53c4f38ff",
+        "bodyMask": "art-source/monsters/monster-five-catalog-pixels-20261105/reference/flowerKissSpider/catalog-body-mask.png",
+        "maskSha256": "e2a179a411915a5ca0d742440d4f8b7faf404dec1b32f1e7f3751535af3c0919",
+        "bodyBounds": [
+          0,
+          0,
+          115,
+          98
+        ],
+        "bodySize": [
+          115,
+          98
+        ],
+        "exclusions": [],
+        "targetBody4x": [
+          460,
+          392
+        ]
+      },
+      "assembly": {
+        "pose": "idle at 0",
+        "bodyNativeSize": [
+          584,
+          330
+        ],
+        "excludedSlots": [],
+        "unitsPerMasterTexel": 0.5690569088323324,
+        "beforeMedianTexturePixelsPerNativeUnit": 0.9996322817997909,
+        "beforeBodyAtMedianPixelDensity": [
+          583.7852525710779,
+          329.878652993931
+        ]
+      },
+      "uniformFactor": 0.7879609804702858,
+      "targetSize": [
+        918,
+        918
+      ]
+    },
+    {
+      "id": "giantWorm",
+      "number": 7,
+      "name": "巨型蠕虫",
+      "runtime": "assets/resources/spine/giant-worm/GiantWorm.png",
+      "base": "assets/resources/spine/giant-worm/GiantWormPixels",
+      "master": "art-source/monsters/monster-five-catalog-pixels-20261105/masters/assets/resources/spine/giant-worm/GiantWorm.png",
+      "masterSha256": "4141ffe8a15241a4cdaa82c1ee070251187a91a99cc0e3532927d39beda6e939",
+      "masterSize": [
+        2048,
+        1024
+      ],
+      "beforeSha256": "831e9e9bc4d9a6fa6ca7e62bac304d8aed893b764d6b459260fa6cc1ff526091",
+      "beforeSize": [
+        527,
+        264
+      ],
+      "logicalAtlasSize": [
+        2048,
+        1024
+      ],
+      "catalog": {
+        "id": "appr-82",
+        "library": "mon9",
+        "direction": 6,
+        "frame": 780,
+        "original": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon9\\frames\\000780.png",
+        "originalSha256": "b92e3e3ba5137ff8636e2568a7e5a2a1762b3b4da1f7318deff5e7254ec9ca9c",
+        "bodyMask": "art-source/monsters/monster-five-catalog-pixels-20261105/reference/giantWorm/catalog-body-mask.png",
+        "maskSha256": "57d026bae3f850c2a0ddd212a0d78921fec88ffcfdf995a6d7e2643244d19950",
+        "bodyBounds": [
+          0,
+          0,
+          100,
+          57
+        ],
+        "bodySize": [
+          100,
+          57
+        ],
+        "exclusions": [],
+        "targetBody4x": [
+          400,
+          228
+        ]
+      },
+      "assembly": {
+        "pose": "idle at 0",
+        "bodyNativeSize": [
+          387,
+          221
+        ],
+        "excludedSlots": [],
+        "unitsPerMasterTexel": 0.2573749856771502,
+        "beforeMedianTexturePixelsPerNativeUnit": 0.9998027511219995,
+        "beforeBodyAtMedianPixelDensity": [
+          386.9236646842138,
+          220.9564079979619
+        ]
+      },
+      "uniformFactor": 1.031877744872206,
+      "targetSize": [
+        544,
+        272
+      ]
+    },
+    {
+      "id": "niumoKing",
+      "number": 25,
+      "name": "牛魔王",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKing.png",
+      "base": "assets/resources/spine/niumo-king/NiumoKingPixels",
+      "master": "art-source/monsters/monster-five-catalog-pixels-20261105/masters/assets/resources/spine/niumo-king/NiumoKing.png",
+      "masterSha256": "54a5e93058ca70dd44d466b0a0cdc07ba1fd6ba6924300ac5a7a27a2717cf827",
+      "masterSize": [
+        2048,
+        2048
+      ],
+      "beforeSha256": "e1a747ba9232b2ce1b992f98dbe0370636ee34ee3fd36290325cc2616aa1119d",
+      "beforeSize": [
+        812,
+        812
+      ],
+      "logicalAtlasSize": [
+        2048,
+        2048
+      ],
+      "catalog": {
+        "id": "appr-207",
+        "library": "mon21",
+        "direction": 4,
+        "frame": 3100,
+        "original": "E:\\game\\传奇图鉴\\07_怪物\\原始图像\\mon21\\frames\\003100.png",
+        "originalSha256": "7cee3fcd111b7497982759ec1c9b0e011fff78e80716758945511ce9a5f5f2e2",
+        "bodyMask": "art-source/monsters/monster-five-catalog-pixels-20261105/reference/niumoKing/catalog-body-mask.png",
+        "maskSha256": "9a2eb4c91e574f8377a66c3de87d3f1e5d09f06ca7cdb78c17ccf03749a3457a",
+        "bodyBounds": [
+          8,
+          0,
+          145,
+          153
+        ],
+        "bodySize": [
+          137,
+          153
+        ],
+        "exclusions": [
+          "left blade strip x < 8"
+        ],
+        "targetBody4x": [
+          548,
+          612
+        ]
+      },
+      "assembly": {
+        "pose": "idle at 0",
+        "bodyNativeSize": [
+          579,
+          609
+        ],
+        "excludedSlots": [
+          "polearm"
+        ],
+        "unitsPerMasterTexel": 0.3963643449482296,
+        "beforeMedianTexturePixelsPerNativeUnit": 1.0003028275708958,
+        "beforeBodyAtMedianPixelDensity": [
+          579.1753371635486,
+          609.1844219906756
+        ]
+      },
+      "uniformFactor": 0.9461728855440795,
+      "targetSize": [
+        768,
+        768
+      ]
+    }
+  ]
+}

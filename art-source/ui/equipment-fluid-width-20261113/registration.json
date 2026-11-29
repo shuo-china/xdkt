@@ -1,0 +1,170 @@
+{
+  "revision": "equipment-fluid-width-20261113",
+  "receipts": [
+    {
+      "runtime": "assets/scripts/EquipmentViews.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/EquipmentViews.ts",
+      "sha256": "1c034e0f2f7d921a476c1d366b13b7bc6e4d36660d30f683253f316a498eae06"
+    },
+    {
+      "runtime": "assets/scripts/PopupManager.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/PopupManager.ts",
+      "sha256": "b7910a1ffb5a2160ca253de1f05b4bec4970ade2c5ec1d85806a0f8c2ba959b4"
+    },
+    {
+      "runtime": "assets/scripts/BackpackIconLayout.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/BackpackIconLayout.ts",
+      "sha256": "e3604140b76dab81dca43747ddd355a598411b43677e502d6036e5c19228d2be"
+    },
+    {
+      "runtime": "assets/scripts/BackpackPanel.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/BackpackPanel.ts",
+      "sha256": "cedbc9a8f680924d2c24be0755802db50efb8e3329100800c3a3c3ccc2cc4ab3"
+    },
+    {
+      "runtime": "assets/scripts/PopupSkin.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/PopupSkin.ts",
+      "sha256": "112094207c5f77962190d367f2cc2d66615594f96a20fda365a73faf628ea660"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentReplacementPanel.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/EquipmentReplacementPanel.ts",
+      "sha256": "12e768e826cdb0b26c9e1167aeb0ac60df7bac56c0bc7ca259323fa6cfa0c80e"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentRecyclePanel.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/EquipmentRecyclePanel.ts",
+      "sha256": "e0cba968335879cd86ecfb7a243c53d3210f97c47fad57e7a332ccb75b6f428f"
+    },
+    {
+      "runtime": "assets/scripts/EquipmentEnhancementPanel.ts",
+      "master": "art-source/ui/equipment-fluid-width-20261113/runtime/assets/scripts/EquipmentEnhancementPanel.ts",
+      "sha256": "b52ab9bdaebb8505e207412d73aa7ba9bf867cc1fed859ffb942045581f3af31"
+    }
+  ],
+  "previousPreview": {
+    "revision": "equipment-compact-double-grid-20261113",
+    "source": "art-source/ui/equipment-compact-double-grid-20261113/registration.json",
+    "previousSource": "art-source/ui/equipment-preview-plain-20261113/registration.json",
+    "equipmentIconLayoutSource": "art-source/ui/inventory-worn-padding-20pct-20261113/registration.json"
+  },
+  "scope": {
+    "revision": "equipment-fluid-width-20261113",
+    "changed": [
+      "assets/scripts/BackpackIconLayout.ts",
+      "assets/scripts/BackpackPanel.ts",
+      "assets/scripts/EquipmentEnhancementPanel.ts",
+      "assets/scripts/EquipmentRecyclePanel.ts",
+      "assets/scripts/EquipmentReplacementPanel.ts",
+      "assets/scripts/EquipmentViews.ts",
+      "assets/scripts/PopupManager.ts",
+      "assets/scripts/PopupSkin.ts"
+    ],
+    "added": [],
+    "removed": [],
+    "unchangedAssets": 5415,
+    "allArtworkAndMetaUnchanged": true,
+    "subjectRatioPreserved": 0.6,
+    "allEquipmentFramesMatchBackpack": true,
+    "inventoryCellSizePreserved": 112,
+    "gridStep": 126,
+    "fixedColumns": 5,
+    "sharedBackpackLayout": true,
+    "sourceMappings": [
+      "EquipmentViews.ts",
+      "PopupManager.ts",
+      "BackpackIconLayout.ts",
+      "BackpackPanel.ts",
+      "PopupSkin.ts",
+      "EquipmentReplacementPanel.ts",
+      "EquipmentRecyclePanel.ts",
+      "EquipmentEnhancementPanel.ts",
+      "EquipmentPresentation.ts",
+      "ReferencePopup.ts",
+      "EquipmentDetailFaithful.ts"
+    ],
+    "compiledEquipmentPngs": [
+      "weapon-wood-sword-192-width2-20261028",
+      "weapon-bronze-sword-192-width16-smooth-20261028",
+      "weapon-iron-sword-238-width14-20261028",
+      "weapon-bronze-axe-210-width16-broad-root-20261029",
+      "weapon-bahuang-283-width125-coaxial-20261028",
+      "weapon-lingfeng-332-width14-20261028",
+      "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
+      "weapon-shura-262-width14-wide-socket-grip12-20261029",
+      "weapon-frost-sword-305-width128-20261028",
+      "weapon-lianyu-270-width12-shorttail-20261029",
+      "weapon-crimson-magic-sword-405-width15-20261028",
+      "weapon-fate-blade-360-width13-revised-20261028",
+      "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "weapon-judgement-rod-192-width13-nocord-20261028",
+      "weapon-dragon-slayer-378-width12-20261029",
+      "weapon-kaitian-423-width125-edge-20261029",
+      "weapon-king-blade-381-width12-v2-20261028",
+      "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+      "outfit-cloth-male-items-8x-20261030",
+      "outfit-light-armor-male-items-8x-20261030",
+      "outfit-war-god-armor-male-8x-20261030",
+      "outfit-tianmo-armor-male-8x-20261030",
+      "outfit-thunder-armor-male-8x-20261030",
+      "outfit-fengtian-armor-male-8x-20261030",
+      "outfit-wangzhe-armor-male-8x-20261030",
+      "outfit-tianlong-holy-robe-male-8x-20261030",
+      "bracelet-iron-bracelet-8x-20261030",
+      "bracelet-large-bracelet-20261030",
+      "bracelet-gold-bracelet-8x-20261030",
+      "bracelet-death-glove-8x-20261030",
+      "bracelet-ghost-glove-8x-20261030",
+      "bracelet-knight-bracelet-8x-20261030",
+      "bracelet-yanluo-glove-8x-20261030",
+      "bracelet-shengzhan-bracelet-8x-20261030",
+      "bracelet-thunder-wristguard-8x-20261030",
+      "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "bracelet-war-god-bracelet-8x-20261030",
+      "bracelet-wangzhe-wristguard-20261030",
+      "bracelet-tianlong-bracer-8x-20261030",
+      "ring-bronze-ring-8x-20261030",
+      "ring-black-crystal-ring-8x-20261030",
+      "ring-gold-ring-8x-20261030",
+      "ring-skull-ring-8x-20261030",
+      "ring-coral-ring-8x-20261030",
+      "ring-dragon-ring-8x-20261030",
+      "ring-power-ring-8x-20261030",
+      "ring-shengzhan-ring-8x-20261030",
+      "ring-thunder-war-ring-8x-20261030",
+      "ring-strengthened-thunder-war-ring-8x-20261030",
+      "ring-war-god-ring-8x-20261030",
+      "ring-wangzhe-war-ring-approved-20261030",
+      "ring-tianlong-war-ring-8x-20261030",
+      "necklace-ghost-necklace-8x-20261103",
+      "necklace-green-necklace-8x-20261103",
+      "necklace-tianlong-necklace-8x-20261103",
+      "necklace-gold-necklace-8x-20261103",
+      "necklace-war-god-necklace-8x-20261103",
+      "necklace-shengzhan-necklace-8x-20261103",
+      "necklace-thunder-necklace-8x-20261103",
+      "necklace-enhanced-thunder-necklace-8x-20261103",
+      "necklace-blue-jade-necklace-8x-20261103",
+      "necklace-traditional-necklace-8x-20261103",
+      "necklace-devil-necklace-8x-20261103",
+      "recovery-stone-tier-01-20261104",
+      "recovery-stone-tier-02-20261104",
+      "recovery-stone-tier-03-20261104",
+      "recovery-stone-tier-04-20261104",
+      "recovery-stone-tier-05-20261104",
+      "recovery-stone-tier-06-20261104",
+      "recovery-stone-tier-07-20261104",
+      "recovery-stone-tier-08-20261104"
+    ]
+  },
+  "browserResults": "reports/equipment-fluid-width-20261113/browser-validation.json",
+  "policy": "Latest user instructions: exactly five inventory columns; ALL equipment frames match the backpack actual on-screen size, including eight worn slots, list, backpack/detail, equipment details, replacement, recycling and enhancement grid/detail. Shared 112px reference, 126px grid step, 60% alpha-subject fit; compensate parent scale. Five main categories fill available width. Preserve item, ownership, economy and PNG/meta bytes. Design concepts uninstalled.",
+  "visualConcepts": "art-source/ui/equipment-fluid-width-20261113/concepts/unified-frames/manifest.json",
+  "previewFitPolicy": {
+    "baseScale": 0.58,
+    "ordinaryAppearanceFit": 1,
+    "extentProvenance": "art-source/ui/equipment-fluid-width-20261113/preview-extent-provenance.json",
+    "verification": "reports/equipment-fluid-width-20261113/preview-envelope-validation.json",
+    "extremeAppearanceActualGpu": "reports/equipment-fluid-width-20261113/live-extreme-appearance.json"
+  }
+}

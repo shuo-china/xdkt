@@ -1,0 +1,27 @@
+{
+  "files": {
+    "assets/resources/data/maps/woma-temple.json": {
+      "captured": "fbfc176f19ac8a49bc5f4b19ea791ebb863676390d12339046a5d29c11597d61",
+      "current": "fbfc176f19ac8a49bc5f4b19ea791ebb863676390d12339046a5d29c11597d61"
+    },
+    "art-source/maps/zuma-temple-active.json": {
+      "captured": "c2dc7476e10184e371c79db3772db9539d23317b800bc009a334a3d10e6fa5f6",
+      "current": "59fdb467f766adb06553d019e0a72b8b00bb4cdef1ff03064b62b94ba896eb54"
+    },
+    "art-source/maps/woma-temple-active.json": {
+      "captured": "1a098595deb01e3ef49293bc68783f5e9554e47f3ce792e9a28182da4ef13df1",
+      "current": "00c29306d3f265d97327ab31a2a38e6ac14e42a8cbffefa4503dd3dc91da8fef"
+    },
+    "assets/resources/data/mengzhong-world-map.json": {
+      "captured": "08fb224b7e35911ca1a44a03188fe68c517e279486a0456b088c856a91d56a9a",
+      "current": "08fb224b7e35911ca1a44a03188fe68c517e279486a0456b088c856a91d56a9a"
+    }
+  },
+  "unchanged": false,
+  "runtimeZumaAndWorldMapUnchanged": true,
+  "concurrentActivePointerUpdatesPreserved": [
+    "art-source/maps/zuma-temple-active.json",
+    "art-source/maps/woma-temple-active.json"
+  ],
+  "policy": "This task writes only the new womaForestTemple active file. The concurrent Zuma completion updated its own two active pointers; both still select zuma-open-sanctuary-installed-20261113."
+}

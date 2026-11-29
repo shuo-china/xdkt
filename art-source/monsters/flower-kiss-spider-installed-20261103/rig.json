@@ -1,0 +1,346 @@
+{
+  "name": "花吻蜘蛛",
+  "catalogId": "appr-117",
+  "trainerHeight": 320,
+  "targetSize": [
+    550,
+    451
+  ],
+  "origin": [
+    330,
+    42
+  ],
+  "canvas": [
+    660,
+    550
+  ],
+  "body": {
+    "abdomen": {
+      "x": -93,
+      "y": 0,
+      "width": 186,
+      "scale": 0.6526315789473685
+    },
+    "head": {
+      "x": -61,
+      "y": 203,
+      "width": 122,
+      "scale": 0.4357142857142857
+    },
+    "fang-L": {
+      "x": -38,
+      "y": 267,
+      "width": 34,
+      "scale": 0.3177570093457944
+    },
+    "fang-R": {
+      "x": 4,
+      "y": 267,
+      "width": 34,
+      "scale": 0.3238095238095238
+    }
+  },
+  "legs": [
+    {
+      "id": "leg-L0",
+      "sourceJoints": [
+        [
+          361,
+          128
+        ],
+        [
+          255,
+          27
+        ],
+        [
+          5,
+          302
+        ]
+      ],
+      "bindJoints": [
+        [
+          -65,
+          194
+        ],
+        [
+          -137,
+          74
+        ],
+        [
+          -262,
+          219
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.0,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-L1",
+      "sourceJoints": [
+        [
+          308,
+          101
+        ],
+        [
+          191,
+          31
+        ],
+        [
+          3,
+          285
+        ]
+      ],
+      "bindJoints": [
+        [
+          -58,
+          216
+        ],
+        [
+          -154,
+          143
+        ],
+        [
+          -269,
+          327
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.5,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-L2",
+      "sourceJoints": [
+        [
+          259,
+          91
+        ],
+        [
+          158,
+          33
+        ],
+        [
+          10,
+          276
+        ]
+      ],
+      "bindJoints": [
+        [
+          -53,
+          233
+        ],
+        [
+          -153,
+          217
+        ],
+        [
+          -234,
+          420
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.0,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-L3",
+      "sourceJoints": [
+        [
+          205,
+          74
+        ],
+        [
+          117,
+          27
+        ],
+        [
+          12,
+          275
+        ]
+      ],
+      "bindJoints": [
+        [
+          -48,
+          247
+        ],
+        [
+          -84,
+          267
+        ],
+        [
+          -127,
+          449
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.5,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-R0",
+      "sourceJoints": [
+        [
+          32,
+          130
+        ],
+        [
+          140,
+          31
+        ],
+        [
+          386,
+          314
+        ]
+      ],
+      "bindJoints": [
+        [
+          65,
+          194
+        ],
+        [
+          137,
+          74
+        ],
+        [
+          262,
+          219
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.5,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-R1",
+      "sourceJoints": [
+        [
+          31,
+          97
+        ],
+        [
+          136,
+          30
+        ],
+        [
+          339,
+          297
+        ]
+      ],
+      "bindJoints": [
+        [
+          58,
+          216
+        ],
+        [
+          154,
+          143
+        ],
+        [
+          269,
+          327
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 1.0,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-R2",
+      "sourceJoints": [
+        [
+          26,
+          90
+        ],
+        [
+          139,
+          33
+        ],
+        [
+          294,
+          292
+        ]
+      ],
+      "bindJoints": [
+        [
+          53,
+          233
+        ],
+        [
+          153,
+          217
+        ],
+        [
+          234,
+          420
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 0.5,
+      "jointBlendPixels": 14
+    },
+    {
+      "id": "leg-R3",
+      "sourceJoints": [
+        [
+          30,
+          74
+        ],
+        [
+          122,
+          31
+        ],
+        [
+          232,
+          289
+        ]
+      ],
+      "bindJoints": [
+        [
+          48,
+          247
+        ],
+        [
+          84,
+          267
+        ],
+        [
+          127,
+          449
+        ]
+      ],
+      "widthScale": 0.64,
+      "phase": 1.0,
+      "jointBlendPixels": 14
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "duration": 1.6
+    },
+    {
+      "id": "walk",
+      "label": "爬行",
+      "duration": 0.8
+    },
+    {
+      "id": "attack",
+      "label": "攻击",
+      "duration": 0.8
+    },
+    {
+      "id": "hit",
+      "label": "受击",
+      "duration": 0.55
+    },
+    {
+      "id": "die",
+      "label": "死亡",
+      "duration": 1.4
+    }
+  ],
+  "jointSource": "Measured on the newly generated component pixels; bind pose fitted to the approved full character. Continuous mesh blend at each knee. M 1014 has sprites, no original skeleton.",
+  "deathSource": "Authored collapse/foreshortening; M has no death animation."
+}

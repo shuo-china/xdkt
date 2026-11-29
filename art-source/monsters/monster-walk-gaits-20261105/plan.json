@@ -1,0 +1,75 @@
+{
+  "revision": "monster-walk-gaits-20261105",
+  "items": [
+    {
+      "id": "wolf",
+      "name": "狼",
+      "skeleton": "spine/mir-wolf/MirWolf",
+      "spawnKey": "wolfSpawns",
+      "base": "assets/resources/spine/mir-wolf/MirWolfPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "sha256": "4ca08d71f3b177555f4803fafb30bb81a64a4e1931287c722c6808739070962d"
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "skeleton": "spine/blood-zombie/BloodZombie",
+      "spawnKey": "bloodZombieSpawns",
+      "base": "assets/resources/spine/blood-zombie/BloodZombiePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "sha256": "4f14aa14ecf0499cbb368f12c2b61e0d52b756bf43462a5e5a7453b8ef569a74"
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "skeleton": "spine/hongmo-pig-guard/HongmoPigGuard",
+      "spawnKey": "hongmoPigGuardSpawns",
+      "base": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "sha256": "9c964b3a179a9d027fd64108bcccca5f9a15d61b7afa34b7e95b2db7e5bba918"
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "skeleton": "spine/demon-dragon-bruiser/DemonDragonBruiser",
+      "spawnKey": "demonDragonBruiserSpawns",
+      "base": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "sha256": "3e00e4be76c721696de563755eb327df53b7a82b38ce0af3529751659488402e"
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "skeleton": "spine/zuma-guardian/ZumaGuardian",
+      "spawnKey": "zumaGuardianSpawns",
+      "base": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "sha256": "90b79bf1cc0d7da035fd366ddd5bd71daaf5414b2e8640cf6bab77924b2f9f2b"
+    },
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "skeleton": "spine/zuma-statue-forward/ZumaStatue",
+      "spawnKey": "zumaStatueSpawns",
+      "base": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "sha256": "a62e303f8db09498b224e859915ee24f20c97d88810994b5456e283a6fb35139"
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "skeleton": "spine/woma-leader/WomaLeader",
+      "spawnKey": "womaLeaderSpawns",
+      "base": "assets/resources/spine/woma-leader/WomaLeaderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "sha256": "ce12364284419aa3660f42a5fa2a00cb8937ac084c153242e9c2566e9e1bf58a"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "image": "map-ordered.png",
+  "size": [
+    986,
+    1596
+  ],
+  "measurement": "Visual integration measurements from generated map; not pixel-identical source preservation. Plaque positions enforce the requested vertical order; landmarks represent the center of the usable region rather than the topmost roof.",
+  "combatOrderTopToBottom": [
+    "centipede-cave",
+    "stone-tomb",
+    "woma",
+    "zuma",
+    "demon-dragon",
+    "fire-dragon"
+  ],
+  "regions": [
+    {
+      "id": "newborn-forest",
+      "landmark": [
+        325,
+        200
+      ],
+      "plaqueCenter": [
+        260,
+        325
+      ],
+      "hitArea": [
+        [
+          32,
+          25
+        ],
+        [
+          500,
+          25
+        ],
+        [
+          542,
+          267
+        ],
+        [
+          454,
+          354
+        ],
+        [
+          123,
+          375
+        ],
+        [
+          22,
+          292
+        ]
+      ]
+    },
+    {
+      "id": "mengzhong",
+      "landmark": [
+        741,
+        365
+      ],
+      "plaqueCenter": [
+        753,
+        487
+      ],
+      "hitArea": [
+        [
+          510,
+          265
+        ],
+        [
+          826,
+          209
+        ],
+        [
+          984,
+          268
+        ],
+        [
+          984,
+          493
+        ],
+        [
+          806,
+          544
+        ],
+        [
+          529,
+          510
+        ],
+        [
+          449,
+          430
+        ]
+      ]
+    },
+    {
+      "id": "centipede-cave",
+      "landmark": [
+        244,
+        568
+      ],
+      "plaqueCenter": [
+        249,
+        685
+      ],
+      "hitArea": [
+        [
+          18,
+          420
+        ],
+        [
+          236,
+          399
+        ],
+        [
+          490,
+          477
+        ],
+        [
+          510,
+          624
+        ],
+        [
+          425,
+          721
+        ],
+        [
+          119,
+          740
+        ],
+        [
+          7,
+          661
+        ]
+      ]
+    },
+    {
+      "id": "stone-tomb",
+      "landmark": [
+        753,
+        649
+      ],
+      "plaqueCenter": [
+        778,
+        766
+      ],
+      "hitArea": [
+        [
+          536,
+          555
+        ],
+        [
+          765,
+          502
+        ],
+        [
+          984,
+          554
+        ],
+        [
+          984,
+          751
+        ],
+        [
+          820,
+          792
+        ],
+        [
+          544,
+          757
+        ],
+        [
+          484,
+          664
+        ]
+      ]
+    },
+    {
+      "id": "woma",
+      "landmark": [
+        212,
+        893
+      ],
+      "plaqueCenter": [
+        226,
+        1015
+      ],
+      "hitArea": [
+        [
+          6,
+          791
+        ],
+        [
+          214,
+          747
+        ],
+        [
+          410,
+          806
+        ],
+        [
+          489,
+          942
+        ],
+        [
+          419,
+          1054
+        ],
+        [
+          111,
+          1073
+        ],
+        [
+          2,
+          995
+        ]
+      ]
+    },
+    {
+      "id": "zuma",
+      "landmark": [
+        736,
+        949
+      ],
+      "plaqueCenter": [
+        747,
+        1085
+      ],
+      "hitArea": [
+        [
+          530,
+          859
+        ],
+        [
+          742,
+          777
+        ],
+        [
+          942,
+          826
+        ],
+        [
+          984,
+          926
+        ],
+        [
+          984,
+          1078
+        ],
+        [
+          786,
+          1120
+        ],
+        [
+          530,
+          1069
+        ],
+        [
+          476,
+          958
+        ]
+      ]
+    },
+    {
+      "id": "demon-dragon",
+      "landmark": [
+        303,
+        1237
+      ],
+      "plaqueCenter": [
+        281,
+        1395
+      ],
+      "hitArea": [
+        [
+          2,
+          1123
+        ],
+        [
+          230,
+          1059
+        ],
+        [
+          464,
+          1120
+        ],
+        [
+          559,
+          1261
+        ],
+        [
+          477,
+          1422
+        ],
+        [
+          133,
+          1471
+        ],
+        [
+          0,
+          1372
+        ]
+      ]
+    },
+    {
+      "id": "fire-dragon",
+      "landmark": [
+        747,
+        1326
+      ],
+      "plaqueCenter": [
+        757,
+        1507
+      ],
+      "hitArea": [
+        [
+          580,
+          1211
+        ],
+        [
+          805,
+          1175
+        ],
+        [
+          984,
+          1263
+        ],
+        [
+          984,
+          1570
+        ],
+        [
+          785,
+          1594
+        ],
+        [
+          543,
+          1510
+        ],
+        [
+          476,
+          1389
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Generated output986x1596 differs from requested949x1658. Use actual dimensions, do not stretch the raster to old aspect.",
+    "Woma and Zuma occupy the same broad third terrain band; their suggested plaques are staggered y1015 and1085, and the usable-region landmark centers are y893 and949.",
+    "Cave, Woma, Fire Dragon and upper forest/town keep original identities and broad locations, but cleanup locally regenerated architecture; no exact unchanged-pixel claim."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "frames": 275,
+  "maxVertexError": 0.0000762939453125,
+  "body": [
+    180,
+    189
+  ],
+  "idleBounds": [
+    -90,
+    0,
+    90,
+    189
+  ],
+  "previewBounds": [
+    -222.376220703125,
+    -13.989598274230957,
+    168.28843688964844,
+    259.8633728027344
+  ],
+  "bones": 19,
+  "animations": [
+    {
+      "name": "attack",
+      "duration": 0.7666666507720947
+    },
+    {
+      "name": "die",
+      "duration": 1.1666666269302368
+    },
+    {
+      "name": "idle",
+      "duration": 1
+    },
+    {
+      "name": "walk",
+      "duration": 1
+    },
+    {
+      "name": "hurt",
+      "duration": 0.550000011920929
+    }
+  ]
+}

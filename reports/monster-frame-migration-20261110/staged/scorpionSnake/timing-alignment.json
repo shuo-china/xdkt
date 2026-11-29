@@ -1,0 +1,18 @@
+{
+  "id": "scorpionSnake",
+  "contactFrameIndex": 4,
+  "hitSeconds": 0.4,
+  "existingAttackTimeScale": 1.5,
+  "sourceContactTime": 0.6000000000000001,
+  "attackDuration": 1,
+  "otherDurations": {
+    "idle": 1,
+    "move": 0.6666666865348816,
+    "attack": 1,
+    "die": 1.5,
+    "hurt": 0.4000000059604645
+  },
+  "skeletonSha256": "ca24c1d0656822a0cac9f39040fdd33304a96de7b4a1aaaae837c7dd2b04676f",
+  "method": "Reviewed contact frame maps to unchanged combat event; other clip durations preserved; no gameplay changes",
+  "moveCadenceRevision": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\scorpionSnake.json"
+}

@@ -1,0 +1,12 @@
+Use case: identity-preserve / production cutout sprite parts.
+Input image is the approved complete Steel Fang Spider design. Make an animation-ready disassembled parts atlas for THIS EXACT monster: same bronze/brown shell, jagged dorsal ridge, amber eyes, ivory steel fangs, clean handpainted Top Heroes game shading. Preserve design and proportions. This is a parts production sheet, not another complete creature.
+Transparent RGBA landscape canvas. Exactly FOUR columns by THREE rows of separate parts, twelve cells. No drawn grid, no text. Large transparent gutters, all parts isolated with no touching, no ground shadow. Allow margin for each sharp tip.
+Row1 left to right:
+1) full rear abdomen with dorsal spikes, no legs, no head;
+2) front thorax/head shield with small amber eye cluster and central mouth, NO large fangs and NO legs, smooth hidden lower mouth support;
+3) image-left ivory fang including brown chitin root;
+4) image-right ivory fang including brown chitin root.
+Row2 left to right: FOUR distinct COMPLETE IMAGE-LEFT walking legs ordered REARMOST to FRONTMOST. Each includes upper segment, bent elbow and tapered lower segment with pointed toe, as a continuous connected limb. Roots face inward toward image-right, elbow arches toward image-left, toe down and out. Rearmost is partially foreshortened, rear-middle broad and long, front-middle broad and long, frontmost more vertical. All roots are naturally rounded dark chitin with sufficient hidden overlap, no bright round socket caps.
+Row3 left to right: FOUR matching IMAGE-RIGHT walking legs ordered REARMOST to FRONTMOST. Roots face inward toward image-left, elbows toward image-right, toes down and out. Preserve corresponding perspective and light direction, do not change identity. This supplies eight walking legs, even where far legs were partly occluded in the full view.
+All limb textures should look continuous at elbows and blend at roots; draw natural joint creases without disconnected gaps. All parts use one consistent camera, top-left lighting, brown outline weight and paint treatment. Keep relative anatomical proportions to the full image; do not give every piece the same visual size just to fill its cell. Abdomen is biggest; head about 60% abdomen width, fangs each about 20% head width. Legs approximately 70-100% abdomen height depending depth.
+Do not include whole assembled spider, extra legs, extra eyes, labels, connectors, rig markers, shadows or checkerboard. Only twelve separated production parts.

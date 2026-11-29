@@ -1,0 +1,152 @@
+{
+  "weapon": "青铜斧",
+  "body_width_multiplier": 1.6,
+  "formula": "210/69*24*1.6",
+  "target_body_width_exact": 116.86956521739131,
+  "request": "Change bronze axe1.7 to1.6 while preserving the approved broad root and curved near-square face.",
+  "generation": {
+    "tool": "built-in image_gen",
+    "selected": "generated-a1.png",
+    "selected_sha256": "48acdf1960c03bb91ac15cecdc8cfe9cf1b4965b037ffce20aa0e75dd34a3499",
+    "attempts": 1
+  },
+  "headExport": {
+    "source_size": [
+      1337,
+      1176
+    ],
+    "source_alpha32_bounds": [
+      185,
+      164,
+      1126,
+      1030
+    ],
+    "source_head_width": 940,
+    "source_shaft_axis": 434,
+    "shaftAxisMethod": "Median centers of narrow shaft-stub segments in the lower18% of the component.",
+    "meaningful_crop": {
+      "left": 181,
+      "top": 160,
+      "width": 949,
+      "height": 874
+    },
+    "uniform_scale_requested": 0.12446808510638298,
+    "resized_size": [
+      119,
+      110
+    ],
+    "actual_scale": [
+      0.12539515279241306,
+      0.12585812356979406
+    ],
+    "top_crop": 0,
+    "canvas_edge_opaque_rows": 0
+  },
+  "output": {
+    "file": "青铜斧.png",
+    "size": [
+      119,
+      210
+    ],
+    "length_px": 210,
+    "body_width_px": 117,
+    "body_width_error_px": 0.13043478260868824,
+    "grip_before_crop": [
+      61.5,
+      175.5
+    ],
+    "crop_offset": [
+      30,
+      0
+    ],
+    "grip_center_px": [
+      31.5,
+      175.5
+    ],
+    "grip_normalized": [
+      0.2647058823529412,
+      0.8357142857142857
+    ],
+    "grip_width_px": 11,
+    "usable_grip_length_px": 31,
+    "contact_y": [
+      160,
+      191
+    ],
+    "sha256": "ae82d64edae9969af13723f1b8449d1c073a1a1cd699ebab964ed4606f9315ce"
+  },
+  "preservation": {
+    "reference": "before-1.7.png",
+    "reference_sha256": "2dbd17fe6128aedb3487cec32f343a932f43b940a66a66ef042ee647192aaea5",
+    "lower_handle_pixels_identical": true,
+    "source_rectangle": [
+      22,
+      83,
+      41,
+      210
+    ],
+    "integer_x_translation": 0,
+    "no_handle_resampling": true
+  },
+  "shape": {
+    "before": {
+      "rootCoverage": {
+        "sampleOffsetsFromShaft": [
+          -8,
+          8
+        ],
+        "opaqueRows": 72,
+        "longestRunPixels": 72,
+        "longestRunY": [
+          11,
+          83
+        ]
+      },
+      "mainFace": {
+        "definition": "Visible head pixels to the right of shaft+10; geometric silhouette diagnostic, not a material segmentation.",
+        "bounds": [
+          42,
+          3,
+          125,
+          94
+        ],
+        "size": [
+          83,
+          91
+        ],
+        "widthHeightRatio": 0.9120879120879121,
+        "boxFill": 0.7724083145769893
+      }
+    },
+    "after": {
+      "rootCoverage": {
+        "sampleOffsetsFromShaft": [
+          -8,
+          8
+        ],
+        "opaqueRows": 68,
+        "longestRunPixels": 68,
+        "longestRunY": [
+          11,
+          79
+        ]
+      },
+      "mainFace": {
+        "definition": "Visible head pixels to the right of shaft+10; geometric silhouette diagnostic, not a material segmentation.",
+        "bounds": [
+          42,
+          6,
+          118,
+          90
+        ],
+        "size": [
+          76,
+          84
+        ],
+        "widthHeightRatio": 0.9047619047619048,
+        "boxFill": 0.7863408521303258
+      }
+    }
+  },
+  "coordinateSystem": "Top-left origin, +x right, +y down; actual grip updated by integer placement and crop offsets."
+}

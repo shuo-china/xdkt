@@ -1,0 +1,30 @@
+{
+  "revision": "leg-outline-skin-v5-20261030",
+  "name": "半兽人",
+  "source": "E:\\game\\Demo\\art-source\\monsters\\orc\\leg-outline-skin-v5-20261030",
+  "report": "E:\\game\\Demo\\reports\\orc-leg-outline-skin-v5-20261030\\runtime-install",
+  "template": "Cannibal",
+  "approvedForRuntime": true,
+  "runtimeBuild": "build/web-desktop",
+  "runtimeAcceptanceRecord": "E:\\game\\Demo\\art-source\\monsters\\orc\\leg-outline-skin-v5-20261030\\accepted-runtime.json",
+  "entry": "?monster=orc",
+  "bodySize": [
+    243,
+    343
+  ],
+  "actions": [
+    "idle",
+    "run",
+    "attack",
+    "die",
+    "loop",
+    "skill0",
+    "skill1"
+  ],
+  "imagegenCallsThisInstallation": 0,
+  "generationRecord": "E:\\game\\Demo\\art-source\\monsters\\orc\\leg-outline-skin-v5-20261030\\generation-record.json",
+  "previewBodySize": [
+    242,
+    343
+  ]
+}

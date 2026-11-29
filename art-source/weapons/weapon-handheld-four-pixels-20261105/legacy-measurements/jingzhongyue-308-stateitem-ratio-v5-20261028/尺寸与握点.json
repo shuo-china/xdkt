@@ -1,0 +1,241 @@
+{
+  "weapon": "井中月",
+  "weapon_id": "jingzhongyue-308-stateitem-ratio-v5-20261028",
+  "user_request": "按内观图里握点到刀尖的比例改短，刀面宽度、结构和握柄不变，再替换到游戏里。",
+  "source": "E:\\game\\Demo\\art-source\\weapons\\jingzhongyue-335-wideface-v4-20261028\\井中月.png",
+  "source_sha256": "919878b948819791750fd8bac6dc92da3bf1656d282461525125d4c129aad9fc",
+  "method": "Deterministic longitudinal size calibration of the existing approved sprite. No redrawing. Blade pixels above y261 are resampled only vertically; every pixel from y261 down is retained exactly and translated upward. Horizontal coordinates and complete hilt remain unchanged.",
+  "reference_file": "E:\\game\\Demo\\reports\\jingzhongyue-height-audit-20261028\\装备内观对比记录.json",
+  "reference_ratio": 0.9119313171788724,
+  "reference_grip_uncertainty": "About+/-1 original reference pixel; goal is approximately91.2 percent, not an exact physical-world measurement.",
+  "target_judgement_id": "judgement-rod-192-width13-nocord-20261028",
+  "judgement_packed_reach_px": 312.02964602742475,
+  "target_jing_packed_reach_px": 284.54960610064677,
+  "calibration": {
+    "source_split_y": 261,
+    "vertical_shortening_px": 27,
+    "blade_y_scale": 0.896551724137931,
+    "horizontal_scale": 1,
+    "whole_output_rescale": false,
+    "final_height_is_not_normalized_to335": true,
+    "preserved_lower_block_sha256": "4bce969f33c989b42ec8ec03c5b463c27ebe1473b163e7df2cd2747cf8851e23"
+  },
+  "source_image": {
+    "file": "井中月-修改前.png",
+    "size": [
+      110,
+      335
+    ],
+    "grip_center_px": [
+      89.04234776972136,
+      299.73154537457395
+    ],
+    "grip_normalized": [
+      0.8094758888156487,
+      0.8947210309688775
+    ]
+  },
+  "output": {
+    "file": "井中月.png",
+    "size": [
+      110,
+      308
+    ],
+    "length_px": 308,
+    "sha256": "cc86e7117f180e3b32a3af5649f91b4d60c6c4895bc5802eb56eade8ffd8d07c",
+    "body_width_px": 69.0,
+    "body_sample_rows": [
+      80,
+      158
+    ],
+    "grip_center_px": [
+      89.04234776972136,
+      272.73154537457395
+    ],
+    "grip_normalized": [
+      0.8094758888156487,
+      0.8854920304369285
+    ],
+    "contact_width_px": 12.0,
+    "contact_length_px": 36.84237769264797,
+    "contact_endpoints": [
+      [
+        89.04234776972136,
+        254.31035652825
+      ],
+      [
+        89.04234776972137,
+        291.15273422089797
+      ]
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "grip_before_crop": [
+      89.04234776972136,
+      272.73154537457395
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      110,
+      308
+    ]
+  },
+  "preview": {
+    "file": "井中月-2倍预览.png",
+    "size": [
+      220,
+      616
+    ],
+    "grip_center_px": [
+      178.08469553944272,
+      545.4630907491479
+    ],
+    "grip_normalized": [
+      0.8094758888156487,
+      0.8854920304369285
+    ]
+  },
+  "verification": {
+    "hilt_lower_block_exact_pixels": true,
+    "same_canvas_width": true,
+    "grip_width_unchanged": true,
+    "grip_length_unchanged": true,
+    "grip_center_row_range_px": [
+      89.0,
+      89.0
+    ],
+    "new_packed_reach_px": 284.87979921363325,
+    "new_ratio_to_judgement": 0.9129895278879839,
+    "ratio_error": 0.0010582107091114956,
+    "packed_tip": [
+      425.5,
+      118.5
+    ],
+    "searched_shifts": [
+      {
+        "shift": 24,
+        "distance": 287.5108693597513,
+        "ratio": 0.921421643809068,
+        "target_error": 2.9612632591045553
+      },
+      {
+        "shift": 25,
+        "distance": 286.63304066349366,
+        "ratio": 0.9186083576119592,
+        "target_error": 2.0834345628468895
+      },
+      {
+        "shift": 26,
+        "distance": 285.7560148098374,
+        "ratio": 0.9157976443838348,
+        "target_error": 1.2064087091906117
+      },
+      {
+        "shift": 27,
+        "distance": 284.87979921363325,
+        "ratio": 0.9129895278879839,
+        "target_error": 0.33019311298647835
+      },
+      {
+        "shift": 28,
+        "distance": 284.0044013743449,
+        "ratio": 0.9101840321588653,
+        "target_error": 0.5452047263018471
+      },
+      {
+        "shift": 29,
+        "distance": 282.6455377323336,
+        "ratio": 0.9058291137743093,
+        "target_error": 1.904068368313176
+      },
+      {
+        "shift": 30,
+        "distance": 281.770296518281,
+        "ratio": 0.9030241200014558,
+        "target_error": 2.7793095823657836
+      }
+    ]
+  },
+  "integration": {
+    "status": "validated",
+    "rotation_ccw_degrees": -78,
+    "scale": [
+      1,
+      1
+    ],
+    "shared_grip": [
+      176,
+      256
+    ],
+    "shared_canvas": [
+      896,
+      448
+    ],
+    "replaces_id": "jingzhongyue-335-wideface-v4-20261028",
+    "registered_entry": {
+      "id": "jingzhongyue-308-stateitem-ratio-v5-20261028",
+      "name": "井中月·加宽",
+      "sprite": "art-source/weapons/catalog/jingzhongyue-308-stateitem-ratio-v5-20261028.png",
+      "sha256": "c6c3ce10a8dee3e9e41721795e4015510616af7f20a0f0209b0a1ef0be018cee",
+      "source": "E:\\game\\Demo\\art-source\\weapons\\jingzhongyue-308-stateitem-ratio-v5-20261028\\井中月.png",
+      "sourceSha256": "cc86e7117f180e3b32a3af5649f91b4d60c6c4895bc5802eb56eade8ffd8d07c",
+      "sourceGrip": [
+        89.04234776972136,
+        272.73154537457395
+      ],
+      "rotation": -78,
+      "scale": [
+        1,
+        1
+      ],
+      "alphaBounds": [
+        140,
+        117,
+        427,
+        271
+      ]
+    },
+    "replaced_entry": {
+      "id": "jingzhongyue-335-wideface-v4-20261028",
+      "name": "井中月·加宽",
+      "sprite": "art-source/weapons/catalog/jingzhongyue-335-wideface-v4-20261028.png",
+      "sha256": "c37068e8f3036c8b0416204efe953735002e573fc9fb8a32cc7fb5e6c5f473a7",
+      "source": "E:\\game\\Demo\\art-source\\weapons\\jingzhongyue-335-wideface-v4-20261028\\井中月.png",
+      "sourceSha256": "919878b948819791750fd8bac6dc92da3bf1656d282461525125d4c129aad9fc",
+      "sourceGrip": [
+        89.0423477697214,
+        299.731545374574
+      ],
+      "rotation": -78,
+      "scale": [
+        1,
+        1
+      ],
+      "alphaBounds": [
+        140,
+        111,
+        452,
+        271
+      ]
+    },
+    "source_output": "E:\\game\\outputs\\井中月-内观握点比例校准-20261028-v5",
+    "preserve_default": "judgement-rod-192-width13-nocord-20261028",
+    "replacement_method": "New immutable ID replaces the old picker entry in its existing position. Old source and packed images remain archived. All other weapons retain their entries and pixels.",
+    "validation": {
+      "build": "passed",
+      "typescript": "passed",
+      "assets": "passed",
+      "switch_tests": "E:\\game\\Demo\\reports\\jingzhongyue-308-stateitem-ratio-v5-20261028\\switch\\switch-tests.json",
+      "poses": "E:\\game\\Demo\\reports\\jingzhongyue-308-stateitem-ratio-v5-20261028\\poses\\poses.json",
+      "runtime_measurements": "E:\\game\\Demo\\reports\\jingzhongyue-308-stateitem-ratio-v5-20261028\\runtime-comparison\\runtime-measurements.json",
+      "runtime_jing_to_judgement_ratio": 0.9137352849260565,
+      "reference_ratio": 0.9119313171788724,
+      "prior_other_entries_preserved": 19,
+      "protected_files_unchanged": 116,
+      "hilt_pixels_identical": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Project 地面装备名称牌：按用户确认图显示于装备下方，后续整体缩小为5/6（可见字号24→20 CSS像素，最小宽156→130）。文字、底纹、细线和描边整体缩放，保留用户认可的名称中心位置。
+名称中心依据旋转图标下沿；密集名称向下错开，拾取时不跳位，屏幕变化重新避让。按当前相机投影及画布CSS高度补偿缩放。
+仅EquipmentDropEffects.ts一个既有运行文件修改，其他912运行资产保持；无新增删除运行资产，Demo全部资产保持。颜色、PNG、装备几何、特效、2.2秒时序、左侧拾取提示、战斗、存档保持。
+Creator构建/finish-build/typecheck/完整npm/840资源核验通过。Chrome、Edge各1280×900、390×844、320×568六组全部63装备共378名称、378掉落生命周期、1656密集配对、12次真实击杀及重生、缩放后避让通过，页面错误0。浏览器模拟触屏与DPR2，未测物理手机。
+使用固定编译快照隔离重建；初轮缩放检查暴露测试对相机投影与CSS高度的假设，已修正；最终六组全通过。保存最终截图时9400服务已停止，重启既有serve后主9400截图通过。
+源：art-source/ui/ground-nameplate-below-reference-20261103/source.json；报告reports/ground-nameplate-below-reference-20261103；测试tools/ground-nameplate-browser-test.cjs。

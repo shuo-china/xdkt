@@ -1,0 +1,29 @@
+骑士手镯·加粗狮首款接入
+版本：knight-lion-bracelet-installed-20261112
+
+用户最新要求：“替换掉骑士手镯的图片，放到游戏里”。
+采用紧邻该指令之前确认的金色狮首图，仅加粗金色椭圆开口环身的最终稿；不是银色兽头替换稿、兽头转向稿，也不是三版探索中的原细环。
+
+确认稿：outputs/knight-lion-bracelet-thicker-20261112/knight-lion-bracelet-thicker-512.png。
+确认稿 SHA256：60880c2e1b06c6ab5a2cc099b61bd6f9e10d95223e46ce7c82885a5bdf3a14c7。
+确认稿512×512 RGBA原字节归档为 art-source/ui/knight-lion-bracelet-installed-20261112/approved-original.png。
+原附图、内置生图输出、实际提示词、512导出脚本与QA记录保存在同目录creation/。
+接入阶段没有重新生图、调用付费API、重绘、旋转或镜像。
+
+游戏图沿用现有512画布与可见最长420：alpha<=3清理、紧裁、预乘等比LANCZOS到最长420并居中。
+运行文件：assets/resources/art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030.png。
+运行 SHA256：993245af8b681bc74a9373122012abde0d2d86b91f4fa12642cb0f0367bc1b64。
+运行alpha边界：[46,98,466,413]，主体420×315。
+名称骑士手镯、手镯类别、稳定ID、攻击2–2、进阶品级rank6、显示0°与原偏移、dropIconScale=0.5714285714285714、原掉落尺度240、meta UUID保持。
+
+inventory总收据只更新本行，previousApprovedReceipt保留全部历史。
+inventory-icons-active追加knightLionOverrideSource，同时保留旧knightBraceletOverrideSource和其他全部指针。
+resource-manifest仅同步本资源行；before不可覆盖。
+旧轻修饰验证器跟随本次认可版本，旧版本安装仍拒绝覆盖。
+
+复核：python -X utf8 tools/knight-lion-bracelet-approved.py verify / compiled。
+install拒绝重复安装已有revision。安装前完整assets SHA与共享登记快照在源目录before中。
+运行仅1张PNG改，其余4995项assets保持；验证结果见reports/knight-lion-bracelet-installed-20261112/summary.json。
+入口：http://127.0.0.1:9400/ → 背包或装备 → 手镯 → 骑士手镯。
+
+后续勿用旧银色兽头细环、旧星星款或未采用的兽头转向稿覆盖本次金色狮首加粗款。

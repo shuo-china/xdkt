@@ -1,0 +1,29 @@
+Project 红蛇：旧结构 + 新形象 · red-snake-compact-20261104
+
+用户选左侧旧红蛇的紧凑盘身/抬头/回卷尾结构，选右侧新红蛇的形象。本版将二者合并并接回原redSnake槽位。
+内置image_gen共2次：完整紧凑形象1次、旧atlas姿态下的头/蛇身重绘1次。完整Prompt与生成RGBA均归档。
+采用旧Project红蛇的真实19骨骼加权网格，原idle/walk/attack/die/run动画字节保留；hurt由原0.3秒动作重采样到0.55秒，以适配现有受击流程。
+只更换头与蛇身贴图，原atlas其余辅助区域保持透明。新贴图采用右版红橙底色、深红菱纹、浅奶油腹甲、琥珀眼、眉骨和小獠牙。
+图集为1936×1024（旧atlas固定4倍），区域注册保持UV对应；生成图经代码裁切注册与等比缩放，不做代码绘制替代美术。
+原骨骼root一次等比归一/整体镜像，当前角色共同显示密度保持，待机真实可见主体180×189px。旧结构的宽高关系保留，高度接近上一版188px。
+旧walk为1秒，不沿用长身版分段合成波。五个核心动作完整；旧资源额外run轨道归档保留，但游戏仍统一walk作为移动动作。
+
+现有unit610036/子弹61003601、HP150/攻击8/速1.55、400ms命中/800ms攻击、出生配置、2.2秒掉落和5秒重生保持。
+本任务既有运行只改monster-catalog与monster-pixels两JSON，新增新目录meta及PNG/atlas/skel各meta共7文件；0运行TS修改、0删除，旧/长身两版资源原字节保留。
+active新增sources并存，当前指向本版；资源核验兼顾仍存的长身修正版，避免历史资源失去归属。首次核验因旧图集归属缺失失败，补多来源登记后1061资源全部通过。
+两个旧安装器已保护当前compact版，重复运行不回退。日常python -X utf8 tools/red-snake-verify.py会转发本版校验。
+
+Creator3.8.8退出36/finish-build/typecheck/完整npm通过；3个资源源/运行/固定编译副本字节一致。
+Cocos原生275姿态，实际可见头/蛇身网格对参考实现最大误差0.0000762939px。旧透明辅助区域无可见像素，另检查所有这些区域alpha全零。
+Chrome/Edge各1280×900、390×844、320×568六组：五动作、左右朝向、0.55秒受击恢复、刷新、调试选阵容、掉落、同ID12次真实击杀重生通过，页面错误0。
+两浏览器动作预览各210姿态、形象对照各50姿态及控件/390/320无横向溢出通过；4移动上下文tap真实touchstart通过；未测物理手机。
+测试使用固定编译副本，主9400另有新骨链/1秒移动/0.55受击/HTTP PNG/atlas/bin SHA256检查。
+
+入口：http://127.0.0.1:9400/?monster=redSnake&spawn=all&map=noviceCamp&rev=red-snake-compact-20261104
+旧/当前形象：http://127.0.0.1:9400/red-snake-appearance-compare.html?rev=red-snake-compact-20261104
+动作：http://127.0.0.1:9400/monster-actions-preview.html#redSnake
+权威：art-source/monsters/red-snake-active.json -> 本版registration.json。
+源目录含完整生成图、完整Prompt、参考、原生资源、图集注册、归一参数、工具与校验；输出原始归档为outputs/red-snake-compact-20261104。
+报告reports/red-snake-compact-20261104/{summary.json,scope.json,native-validation.json,compiled-validation.json,browser-validation.json,preview-validation.json,main-smoke.json,touch-validation.json,compact-preview.png}。
+
+最终校验时出现同期装备/UI六个TS修订与18个资源追加；这些独立工作完整保留，未纳入本任务固定构建结论。最终资源核验1079通过。scope.json分别记录本任务与同期修改，本任务仍0运行TS修改。

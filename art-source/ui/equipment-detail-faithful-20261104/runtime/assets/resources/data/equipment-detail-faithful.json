@@ -1,0 +1,101 @@
+{
+  "revision": "equipment-detail-faithful-20261104",
+  "design": {
+    "width": 1066,
+    "height": 1193
+  },
+  "textures": {
+    "reference": "art/equipment-detail-faithful/layout-reference/texture",
+    "paper": "art/equipment-detail-faithful/panel/texture"
+  },
+  "frames": {
+    "top": {
+      "texture": "paper",
+      "rect": [
+        24,
+        84,
+        1025,
+        181
+      ],
+      "target": [
+        0,
+        0,
+        1066,
+        181
+      ]
+    },
+    "identity-paper": {
+      "texture": "paper",
+      "rect": [
+        24,
+        265,
+        1025,
+        303
+      ],
+      "target": [
+        0,
+        181,
+        1066,
+        279
+      ]
+    },
+    "attributes-title": {
+      "texture": "reference",
+      "rect": [
+        28,
+        542,
+        1066,
+        87
+      ],
+      "target": [
+        0,
+        460,
+        1066,
+        87
+      ]
+    },
+    "attribute-paper": {
+      "texture": "paper",
+      "rect": [
+        24,
+        656,
+        1025,
+        620
+      ],
+      "target": [
+        0,
+        547,
+        1066,
+        586
+      ]
+    },
+    "bottom": {
+      "texture": "reference",
+      "rect": [
+        28,
+        1215,
+        1066,
+        60
+      ],
+      "target": [
+        0,
+        1133,
+        1066,
+        60
+      ]
+    },
+    "exceptional-badge": {
+      "texture": "reference",
+      "rect": [675,412,148,66]
+    },
+    "reference-item": {
+      "texture": "reference",
+      "rect": [
+        103,
+        279,
+        231,
+        231
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "green-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-green-necklace-8x-20261103",
+    "name": "绿色项链",
+    "kind": "necklace",
+    "equipId": "green-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-green-necklace-8x-20261103",
+    "width": 216,
+    "height": 224,
+    "displayRotation": 0,
+    "rank": 2,
+    "tier": "",
+    "attack": [
+      2,
+      5
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/02_装备/名称参考图/绿色项链_items_240.png",
+  "sourceSubject": [
+    27,
+    28
+  ],
+  "scale": 8,
+  "outputSize": [
+    216,
+    224
+  ],
+  "attackSource": {
+    "file": "传奇图鉴/04_资料与索引/已制作装备属性-20261030/sources/classic-accessories.txt",
+    "attack": [
+      2,
+      5
+    ],
+    "description": "Archived classic accessory table; Green Necklace row."
+  },
+  "tier": null,
+  "tierPolicy": "Unspecified; use existing plain fallback, no quality effect.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-green-necklace-8x-20261103.png",
+      "master": "art-source/accessories/green-necklace-installed-20261103/绿色项链.png",
+      "sha256": "08a45073caebef6ca4f2cc02f241735bf5c1b1b14c3b86ded63f33c52e46ac4d"
+    }
+  ]
+}

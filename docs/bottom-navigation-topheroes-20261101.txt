@@ -1,0 +1,47 @@
+Project 底部导航 — bottom-navigation-topheroes-20261101
+
+接入目标为 E:\game\Project，预览 http://127.0.0.1:9400/。
+采用本聊天最终确认的红白棚顶商店稿，五格从左到右：? / 技能 / 装备 / ? / 商店。
+第1、4格保留，没有功能入口；技能、装备使用 Project 现有配置和52件装备，商店只显示尚未开放。
+本轮不改变 Battle、Equipment、SkillConfig、MonsterConfig、任何角色/怪物/装备/特效美术及动作。
+
+尺寸
+  720宽设计坐标中，画面底板高96，点击范围高104，每格宽144。
+  相对撤回的 Demo 试接124.20185高度，图标与底板高度缩小22.7065%。
+  五个图块分别统一等比缩小，按五个等宽位置居中，不把整条横向压扁。
+  390宽手机底板52 CSS px、点击高度56.33 px；320宽底板42.67、点击高度46.22 px。
+  1280×900桌面中心游戏区域中底板67.47 CSS px。
+  原1942×809 PNG完整保留，SpriteFrame只取y474..808的底部335行；示意地面不进入场景。
+  原图按五个区间[0,388,777,1165,1554,1942]取样，普通底板列(750,474,30,335)铺满浅底座。
+
+屏幕悬浮与原作源码
+  MainUIMediator.cs:414 把MainUI挂到UIContainer.uiLayer，随后设置兄弟顺序。
+  UIContainer.cs分别持有scene/ui/effect/guide/pop/top层与uiCamera。
+  UIManager.cs:181..186分别设置0/2000/4000/6000/8000/10000排序。
+  UIManager.AddLayerChild:281..305恢复局部变换并设置RectTransform锚点及零边距。
+  ScreenAdapter.cs使用750×1334参考尺寸并处理屏幕宽高变化，不直接复制该数值到Project。
+  Project对应：BottomNavigation在HUD下，World/深度排序/人物移动不影响它；Widget贴底。
+  Project的SHOW_ALL相机在长屏上显示额外区域，HUD尺寸使用相机实际orthoHeight和aspect。
+  因此导航对齐真正屏幕底部，不对齐固定1280设计框的底部；世界相机和人物比例没有改变。
+  对齐仅在可视尺寸变化时更新，EVENT_BEFORE_DRAW确保得到Canvas更新后的相机尺寸。
+  导航BlockInputEvents与pointerStart范围判断共同阻断场景拖动；移出/取消不触发入口。
+  弹出菜单复用ProjectDebug的同一个Equipment和暂停状态，按类别显示原有控件。
+  遮罩位于canvas上方，关闭按钮、Esc、点击遮罩均可返回，恢复原有战斗与动画。
+
+来源与复现
+  权威源：art-source/ui/bottom-navigation-topheroes-20261101/source.json。
+  approved-design.png、完整生图Prompt、用户布局截图及四份Top Heroes参考源码均留档。
+  运行图与确认图、编译PNG的SHA256一致：21c611ecc0786046a74c7a839eb70fa9c851ec983ec8556a7bd1bfc7e02eee71。
+  实现阶段0次生图。运行图不进行RGB重画或透明抠图；图标保持原稿RGBA与等比显示。
+  npm run build 可持久构建，npm run verify:resources保全原美术，并核验本轮独立源图。
+
+验证
+  Creator 3.8.8构建、typecheck、npm test、verify:resources通过。
+  test:browser：Chrome/Edge，各52件装备、4阵容、1280/390/320、暂停/持久化/移动通过。
+  test:skills：两浏览器各10个剑术左右状态通过。
+  test:release：两浏览器各40个释放/移动/转身/换装状态通过。
+  test:navigation：两浏览器×3尺寸；390/320使用真实触屏输入，桌面使用鼠标。
+  核验屏幕底边、紧凑高度、点击尺寸、图标比例、保留格、三个菜单、暂停、取消拖动、镜头移动独立性，0页面异常。
+  628既有运行文件仅DemoGame.ts与ProjectDebug.ts变化，626保持；新增PNG/meta、BottomNavigation.ts/meta四份。
+  Demo的1080个既有运行文件已全部恢复，并完成回退编译；试接材料仅作历史留档。
+  截图、完整数据及QA对照见reports/bottom-navigation-topheroes-20261101/与根design-qa.md。

@@ -1,0 +1,48 @@
+Project 鸡、鹿、红蛇受击动作
+后续体型修订：红蛇头部/躯干已按用户要求收细（red-snake-slender-20261101），保留全部动作字节。展示页现用共同像素比例；下文关于本轮网格不变、卡片独立放大的内容是体型修订前记录。详见“红蛇体型调整-20261101.txt”。
+版本：hurt-legend-20261101
+
+本聊天先要求参考传奇补鹿和红蛇受击，随后追加鸡。已接入 Project。
+鹿和红蛇追加独立 hurt；鸡保留其余五个动作，只调整已有 hurt。
+三只都是 0.30 秒、19 个采样关键时点；参考姿势做自然过渡，非传奇逐帧/时长复刻。
+
+参考与动作：
+鹿：图鉴 appr-161 / mon17，侧向 Struck 604–605、612–613；低头、肩背下沉、四蹄接地后恢复。
+红蛇：图鉴 appr-36 / mon4，侧向 Struck 2404–2405、2412–2413；收颈、弯身后恢复，盘身根部位置固定。
+鸡：图鉴 appr-160 / mon17，侧向 Struck 244–245、252–253；缩颈、昂头后仰后恢复，双脚位置固定。
+图鉴动作定义是原素材与参考模板的组合，不声称这些间隔是官服实机测量值。
+
+游戏触发：
+受到有效伤害、仍存活且不在攻击状态时，播放 hurt 后恢复当前移动/待机。
+攻击中保持原攻击和受击闪色，不增加攻击取消或硬直，不改变命中次数与冷却。
+死亡优先并立即改播 die。移动速度、生命、伤害、碰撞、重生时序不改。
+鹿原 birth_summon 保留。本轮不额外制作出生、慢走或其他动作。
+
+保全：
+Project 六份骨骼（每只普通版/Pixels 版）与 DemoGame.ts 共七份既有运行文件变化。
+PNG、atlas、骨骼结构、蒙皮权重、其它已有动作、人物技能/动作和 Battle.ts 保持。
+两只二进制骨骼追加 hurt，原动画块与动画前结构字节保全。
+鸡 JSON 仅替换 hurt 对象；原五动作与其它数据保全。Demo 工程未修改。
+verify-resources.py 对六份明确修订检查“原 Demo SHA + 本轮作者 SHA”，其它资源仍严格核对来源。
+
+展示：
+http://127.0.0.1:9400/monster-hurt-preview.html
+三只并排、播放/暂停、逐帧、三速、左右、制作前对比、传奇受击参考。
+各卡片独立放大看姿势，不作为怪物体型对比；游戏尺寸未变。
+独立离线页：Project/art-source/monsters/hurt-legend-20261101/preview.html
+慢放 GIF：Project/reports/monster-hurt-20261101/受击动作慢放.gif
+finish-build.cjs 持久生成展示页。
+
+复现：
+node tools/monster-hurt-build.cjs
+node tools/monster-hurt-preview.cjs
+npm run test:hurt
+
+验证：
+Creator 3.8.8 构建、typecheck、npm test、verify:resources 通过。
+原运行 633 文件对照，仅上述七份变化；其它保持。
+普通版/Pixels 版逐动作检查，0/0.3 秒回到原待机姿势，所有采样有限，脚/盘身锚点误差小于 0.001 像素。
+Chrome/Edge 合计 228 个展示姿态、48 个真实受击处理路径、6 个死亡路径，390/320 宽度与控件检查通过。
+另通过两个浏览器的完整 test:browser、test:skills、test:release，页面错误为零。
+源、修改前快照、参考帧图、参数和 SHA：Project/art-source/monsters/hurt-legend-20261101/
+自动检查与截图：Project/reports/monster-hurt-20261101/validation.json 及同目录。

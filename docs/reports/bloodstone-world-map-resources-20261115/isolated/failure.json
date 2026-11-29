@@ -1,0 +1,201 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: readable {\"name\":\"YuanbaoCost\",\"text\":\"8000/9007199254740991\",\"fontCSS\":13.151709401709402}\n    at check (E:\\game\\Project\\tools\\bloodstone-world-map-resources-browser.cjs:22:66)\n    at E:\\game\\Project\\tools\\bloodstone-world-map-resources-browser.cjs:47:68",
+  "errors": [],
+  "warnings": [],
+  "visual": {
+    "revision": "bloodstone-world-map-resources-20261115",
+    "heading": "消耗资源",
+    "value": "8000/9007199254740991",
+    "frame": {
+      "size": [
+        92,
+        92
+      ],
+      "rect": [
+        12,
+        450,
+        214,
+        213
+      ],
+      "original": [
+        214,
+        213
+      ],
+      "type": 0,
+      "trim": true
+    },
+    "icon": {
+      "size": [
+        66,
+        45.42857142857142
+      ],
+      "rect": [
+        0,
+        0,
+        154,
+        106
+      ],
+      "original": [
+        154,
+        106
+      ],
+      "type": 0,
+      "trim": false
+    },
+    "headingFont": {
+      "family": "Microsoft YaHei",
+      "bold": true,
+      "color": "7d4923"
+    },
+    "dividers": [
+      "be7d3d",
+      "be7d3d"
+    ],
+    "valueColor": "64371c",
+    "texts": [
+      {
+        "name": "ModalTitle",
+        "text": "魔血石升级",
+        "fontCSS": 15.255982905982904
+      },
+      {
+        "name": "BloodstoneCurrentCaption",
+        "text": "当前",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneNextCaption",
+        "text": "升级后",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneCurrentName",
+        "text": "王冠血石",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneNextName",
+        "text": "圣耀血石",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneLevel",
+        "text": "7级",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneNextLevel",
+        "text": "8级",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneAttributeHeading",
+        "text": "属性",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneCurrentHeading",
+        "text": "当前",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneNextHeading",
+        "text": "升级后",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "RecoveryUnit",
+        "text": "生命恢复",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "CurrentRecoveryValue",
+        "text": "18点/秒",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "NextRecoveryValue",
+        "text": "26点/秒",
+        "fontCSS": 14.46688034188034
+      },
+      {
+        "name": "BloodstoneResourcesHeading",
+        "text": "消耗资源",
+        "fontCSS": 14.729914529914529
+      },
+      {
+        "name": "YuanbaoCost",
+        "text": "8000/9007199254740991",
+        "fontCSS": 13.151709401709402
+      },
+      {
+        "name": "EnhanceButtonLabel",
+        "text": "升级",
+        "fontCSS": 19.201495726495725
+      }
+    ],
+    "bounds": {
+      "panel": {
+        "x": 38.14283653846156,
+        "y": 71.9999999999999,
+        "w": 243.71432692307684,
+        "h": 378.7692307692309
+      },
+      "heading": {
+        "x": 125.858984375,
+        "y": 317.80544871794865,
+        "w": 68.28203125000002,
+        "h": 26.040384615384596
+      },
+      "frame": {
+        "x": 60.20318509615384,
+        "y": 349.7641025641026,
+        "w": 24.161334134615394,
+        "h": 24.1991452991453
+      },
+      "value": {
+        "x": 90.66747596153847,
+        "y": 348.8434829059829,
+        "w": 169.1293389423077,
+        "h": 26.040384615384596
+      },
+      "button": {
+        "x": 90.40485276442308,
+        "y": 383.76859877211984,
+        "w": 139.19029447115383,
+        "h": 44.56964006259784
+      },
+      "close": {
+        "x": 134,
+        "y": 464.7911400024076,
+        "w": 52.00000000000004,
+        "h": 52.08137715179967
+      }
+    },
+    "oldProbabilityNode": false,
+    "snapshot": {
+      "open": true,
+      "revision": "bloodstone-world-map-resources-20261115",
+      "itemId": "recovery-stone-tier-07-20261104",
+      "nextItemId": "recovery-stone-tier-08-20261104",
+      "level": "等级：7",
+      "currentRank": 7,
+      "currentName": "王冠血石",
+      "nextName": "圣耀血石",
+      "nextRank": 8,
+      "recoveryPerSecond": 18,
+      "nextRecoveryPerSecond": 26,
+      "probability": 1,
+      "yuanbaoCost": 8000,
+      "configured": true,
+      "noticeVisible": false,
+      "notice": "",
+      "maxLevel": false,
+      "publicModal": true
+    },
+    "behind": [
+      false,
+      false
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+鹿正常行走（deer-walk-20261101）
+
+针对用户纠正“鹿还是在跑，不要只是改名”，新增原生 Spine walk 动画，并把 MONSTER_MOVE.deer 从 run 改为 walk。游戏追击/返回与预览全部使用新 walk；不是原跑动减速或改标题。
+
+从待机骨骼姿态独立编排四拍走路：近后腿→近前腿→远后腿→远前腿；每腿75%支撑、25%摆动，单周期1.6秒、97关键时点。步幅32模型单位、抬脚12；身体起伏不到2模型单位，头尾小幅随动。足部目标驱动原两节IK，至少三足支撑，无腾空阶段。沿用上一轮修好的后腿权重，不改网格、UV、贴图和其它动作。
+
+权威：tools/deer-walk.cjs，已接入 monster-hurt-build.cjs 的持久导出。原始run保留在素材历史兼容中，但鹿的移动不再选用它。
+本轮只改变2份鹿骨骼（Deer/DeerPixels追加walk）和MonsterConfig.ts；其它运行文件按baseline逐项保持。
+源、修改前快照及SHA：art-source/monsters/deer-walk-20261101/。
+展示：monster-actions-preview.html#deer。
+证明：reports/deer-walk-20261101/frames/、walk-12-phases.jpg、鹿正常行走.gif。
+
+验证：两份骨骼共386采样姿态，至少3脚接地、脚目标无地下漂移、IK端点误差小于0.001、后腿可见三角形翻折0、循环首尾误差小于0.001；所有6原动作和骨骼/网格段逐字节保持。正常速度GIF为1.6秒完整循环。
+Creator构建、typecheck、npm test、资源核验通过。旧unified-move文档中鹿使用run为历史记录，由本版取代。
+
+后续收幅：用户指出后侧内腿幅度偏大，仅 shep8 足目标与相应 shep6/shep7 IK 链调整。步幅32→17.6（减少45%），抬脚12→4.8（减少60%），脚尖旋转5→2.5度；其余三腿及身体逐采样变换保持，循环1.6秒/相位/接地节奏保持。193采样检查内后腿全部网格三角形无翻折，两份骨骼386姿态接地/IK/首尾循环通过。Creator构建、资源核验、双浏览器18实机移动检查通过。上一版素材/工具/报告保存在 revisions/before-inner-hind-reduction。

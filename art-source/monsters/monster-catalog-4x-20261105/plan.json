@@ -1,0 +1,1037 @@
+{
+  "revision": "monster-catalog-4x-20261105",
+  "scaleStandard": 4,
+  "trainer": {
+    "catalogId": "appr-72",
+    "frame": 760,
+    "bodyWidth": 36,
+    "bodyHeight": 71,
+    "targetWidth": 144,
+    "targetHeight": 284,
+    "previousHeight": 320
+  },
+  "factor": 0.8875,
+  "mode": "Preserve approved existing creature proportions and direction. Convert their old 320-unit trainer reference to 284 units. Future assets use measured same-direction catalogue body x4 directly; never apply this legacy factor twice.",
+  "items": [
+    {
+      "id": "deer",
+      "name": "鹿",
+      "skeleton": "spine/deer/Deer",
+      "spawnKey": "deerSpawns",
+      "base": "assets/resources/spine/deer/DeerPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/deer/DeerPixels.skel",
+      "before": {
+        "height": 268,
+        "width": 206,
+        "shadowX": 0,
+        "shadowWidth": 140,
+        "previewBounds": [
+          -317.80694580078125,
+          -76.47723388671875,
+          221.177001953125,
+          394.45538330078125
+        ]
+      },
+      "after": {
+        "height": 237.85,
+        "width": 182.825,
+        "shadowX": 0,
+        "shadowWidth": 124.25,
+        "previewBounds": [
+          -282.05366439819335,
+          -67.87354507446288,
+          196.29458923339843,
+          350.0791526794433
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 27897,
+      "priorSha256": "b325fd0ddab55f3c296f67dc7ba0d8a5074b317b62a956c89f9c4195f7b402d6",
+      "sha256": "e9afd6678c1865e300116d5ee183846c462db933e13478f7ea5207d41adedb38"
+    },
+    {
+      "id": "chicken",
+      "name": "鸡",
+      "skeleton": "spine/chicken/Chicken",
+      "spawnKey": "chickenSpawns",
+      "base": "assets/resources/spine/chicken/ChickenPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/chicken/ChickenPixels.json",
+      "before": {
+        "height": 127,
+        "width": 201,
+        "shadowX": -2,
+        "shadowWidth": 105,
+        "previewBounds": [
+          -115.33722686767578,
+          -12.747398376464844,
+          128.643798828125,
+          147.52413940429688
+        ]
+      },
+      "after": {
+        "height": 112.71249999999999,
+        "width": 178.3875,
+        "shadowX": -1.775,
+        "shadowWidth": 93.1875,
+        "previewBounds": [
+          -102.36178884506225,
+          -11.313316059112548,
+          114.17137145996094,
+          130.92767372131348
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "f174bb6ead5704b3c34a440f43a89071d84b364e52ab23422653649dd63278b5",
+      "sha256": "c62e736924025b694e2ea4938fcc1c1f6c6cb3f349565c55664f51feec976536"
+    },
+    {
+      "id": "redSnake",
+      "name": "红蛇",
+      "skeleton": "spine/red-snake-flat-face/RedSnake",
+      "spawnKey": "redSnakeSpawns",
+      "base": "assets/resources/spine/red-snake-flat-face/RedSnakePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "before": {
+        "height": 186.3617401123047,
+        "width": 154,
+        "shadowX": -9,
+        "shadowWidth": 123,
+        "previewBounds": [
+          -152.15536499023438,
+          -3.906050205230713,
+          173.0734405517578,
+          201.9735870361328
+        ]
+      },
+      "after": {
+        "height": 165.3960443496704,
+        "width": 136.67499999999998,
+        "shadowX": -7.9875,
+        "shadowWidth": 109.1625,
+        "previewBounds": [
+          -135.037886428833,
+          -3.4666195571422573,
+          153.60267848968505,
+          179.25155849456786
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 2391,
+      "priorSha256": "983d4e5268cac303691a1526e739283e0811156fbdc6933409fa5773f41b74a9",
+      "sha256": "d1214ce520a4748c6642fd25c4763f377130b0824e76d321998f56cc3bec0739"
+    },
+    {
+      "id": "steelFangSpider",
+      "name": "钢牙蜘蛛",
+      "skeleton": "spine/steel-fang-spider-sideview/SteelFangSpider",
+      "spawnKey": "steelFangSpiderSpawns",
+      "base": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "before": {
+        "width": 505,
+        "height": 310,
+        "shadowX": 0,
+        "shadowWidth": 288,
+        "previewBounds": [
+          -264.6319274902344,
+          -29.866321563720703,
+          278.5053405761719,
+          311.6661682128906
+        ]
+      },
+      "after": {
+        "width": 448.1875,
+        "height": 275.125,
+        "shadowX": 0,
+        "shadowWidth": 255.6,
+        "previewBounds": [
+          -234.860835647583,
+          -26.506360387802122,
+          247.17348976135253,
+          276.60372428894044
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "37d03e041fb69b65ed25870953d940684b069792b10b3fef4f3351c42a133d63",
+      "sha256": "38db57659381a7a9bc76072e459dc26e5c7bb8387f14e24b3ba468a10e14c4c9"
+    },
+    {
+      "id": "evilCentipede",
+      "name": "邪恶钳虫",
+      "skeleton": "spine/evil-centipede-sideview/EvilCentipede",
+      "spawnKey": "evilCentipedeSpawns",
+      "base": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "before": {
+        "width": 644,
+        "height": 410,
+        "shadowX": 0,
+        "shadowWidth": 367,
+        "previewBounds": [
+          -328.83355712890625,
+          -42.65705108642578,
+          352.0541076660156,
+          411.2286376953125
+        ]
+      },
+      "after": {
+        "width": 571.55,
+        "height": 363.875,
+        "shadowX": 0,
+        "shadowWidth": 325.7125,
+        "previewBounds": [
+          -291.8397819519043,
+          -37.85813283920288,
+          312.44802055358883,
+          364.96541595458984
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "9d204e1834a5e1759b6d162a6b1da444da0b93517838683d48a4ee91f77338f8",
+      "sha256": "a76c8160f45d06c0c0f5dc519fa0637d9dc86714d5d8100cbcbaa0db38094376"
+    },
+    {
+      "id": "flowerKissSpider",
+      "name": "花吻蜘蛛",
+      "skeleton": "spine/flower-kiss-spider-sideview/FlowerKissSpider",
+      "spawnKey": "flowerKissSpiderSpawns",
+      "base": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "before": {
+        "width": 659,
+        "height": 374,
+        "shadowX": 0,
+        "shadowWidth": 376,
+        "previewBounds": [
+          -339.2960510253906,
+          -23.106441497802734,
+          351.9098815917969,
+          375.3689270019531
+        ]
+      },
+      "after": {
+        "width": 584.8625,
+        "height": 331.925,
+        "shadowX": 0,
+        "shadowWidth": 333.7,
+        "previewBounds": [
+          -301.12524528503417,
+          -20.506966829299927,
+          312.3200199127197,
+          333.13992271423336
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "97cb9a6c47dae1c0d7bd3bffbf3284805dfc6ca20dd7bcbcb656ab099e07f126",
+      "sha256": "878dceaf22500a76950be2e6309987c292171c18b4e63b56682aa9f00e55ff37"
+    },
+    {
+      "id": "giantWorm",
+      "name": "巨型蠕虫",
+      "skeleton": "spine/giant-worm/GiantWorm",
+      "spawnKey": "giantWormSpawns",
+      "base": "assets/resources/spine/giant-worm/GiantWormPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "before": {
+        "height": 250,
+        "width": 436,
+        "shadowX": 45,
+        "shadowWidth": 310,
+        "previewBounds": [
+          -277.4429931640625,
+          -76.83000183105469,
+          227.02297973632812,
+          285.2560119628906
+        ]
+      },
+      "after": {
+        "height": 221.875,
+        "width": 386.95,
+        "shadowX": 39.9375,
+        "shadowWidth": 275.125,
+        "previewBounds": [
+          -246.23065643310545,
+          -68.18662662506104,
+          201.4828945159912,
+          253.16471061706542
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "1326cf944552cb92c65c6d263b17fc20e27fd83278e970f1e2cdd3a8b3f76e42",
+      "sha256": "1beea371b7c6db94dadf90c40e43abcb39f5d6bd505b00ae2a9da88424d29789"
+    },
+    {
+      "id": "sheep",
+      "name": "羊",
+      "skeleton": "spine/sheep/Sheep",
+      "spawnKey": "sheepSpawns",
+      "base": "assets/resources/spine/sheep/SheepPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/sheep/SheepPixels.json",
+      "before": {
+        "height": 200,
+        "width": 218,
+        "shadowX": 0,
+        "shadowWidth": 140,
+        "previewBounds": [
+          -124.02600860595703,
+          -22.2760009765625,
+          149.67300415039062,
+          215.83399963378906
+        ]
+      },
+      "after": {
+        "height": 177.5,
+        "width": 193.475,
+        "shadowX": 0,
+        "shadowWidth": 124.25,
+        "previewBounds": [
+          -110.07308263778685,
+          -19.76995086669922,
+          132.83479118347168,
+          191.55267467498777
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "4b11ff75cdbbe2bfcc267814524d371390cc015cb7171647c8ec04922dfe2c46",
+      "sha256": "755b35112d440eb732552e577102ad343d35d3792a1dd4ae62f193955fe20321"
+    },
+    {
+      "id": "scorpionSnake",
+      "name": "蝎蛇",
+      "skeleton": "spine/scorpion-snake/ScorpionSnake",
+      "spawnKey": "scorpionSnakeSpawns",
+      "base": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "before": {
+        "height": 385,
+        "width": 388,
+        "shadowX": 95.31915,
+        "shadowWidth": 183,
+        "previewBounds": [
+          -562.1956176757812,
+          -196.07290649414062,
+          474.8252258300781,
+          504.7108154296875
+        ]
+      },
+      "after": {
+        "height": 341.6875,
+        "width": 344.34999999999997,
+        "shadowX": 84.59574562499999,
+        "shadowWidth": 162.4125,
+        "previewBounds": [
+          -498.94861068725584,
+          -174.0147045135498,
+          421.4073879241943,
+          447.9308486938476
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 1190,
+      "priorSha256": "f910a2e04c8f3ed4371e8c5dcb332054ec4baef14acf9f5f15ece6015e910d3a",
+      "sha256": "e825956d8730117d9beb34003a40fa17be5eeebd71ec93d8581352628a6e453e"
+    },
+    {
+      "id": "redBoar",
+      "name": "红野猪",
+      "skeleton": "spine/red-boar/RedBoar",
+      "spawnKey": "redBoarSpawns",
+      "base": "assets/resources/spine/red-boar/RedBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "before": {
+        "height": 288,
+        "width": 271,
+        "shadowX": 5.580622837370242,
+        "shadowWidth": 179,
+        "previewBounds": [
+          -383.568603515625,
+          -105.78721618652344,
+          206.3470001220703,
+          411.6551208496094
+        ]
+      },
+      "after": {
+        "height": 255.6,
+        "width": 240.5125,
+        "shadowX": 4.952802768166089,
+        "shadowWidth": 158.86249999999998,
+        "previewBounds": [
+          -340.41713562011716,
+          -93.88615436553954,
+          183.13296260833738,
+          365.3439197540283
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "579b83aa5bf86731eafe56b377c927cff980f5a44536ce64828d259499fe2321",
+      "sha256": "e2542622ad244c42be4119d8575b38af50b955687650ab132093b020523f96cd"
+    },
+    {
+      "id": "blackBoar",
+      "name": "黑野猪",
+      "skeleton": "spine/black-boar/BlackBoar",
+      "spawnKey": "blackBoarSpawns",
+      "base": "assets/resources/spine/black-boar/BlackBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "before": {
+        "height": 288,
+        "width": 271,
+        "shadowX": 5.580622837370242,
+        "shadowWidth": 179,
+        "previewBounds": [
+          -383.568603515625,
+          -105.78721618652344,
+          206.3470001220703,
+          411.6551208496094
+        ]
+      },
+      "after": {
+        "height": 255.6,
+        "width": 240.5125,
+        "shadowX": 4.952802768166089,
+        "shadowWidth": 158.86249999999998,
+        "previewBounds": [
+          -340.41713562011716,
+          -93.88615436553954,
+          183.13296260833738,
+          365.3439197540283
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "faf4dd9648554cf4fe46d8631d4003b975928bf6e42ec06da4babc44538e63aa",
+      "sha256": "3cf9b80ecd0cedf9729c585547a339af4f55034c47849859c8fbc639b195ed80"
+    },
+    {
+      "id": "whiteBoar",
+      "name": "白野猪",
+      "skeleton": "spine/white-boar/WhiteBoar",
+      "spawnKey": "whiteBoarSpawns",
+      "base": "assets/resources/spine/white-boar/WhiteBoarPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "before": {
+        "height": 325,
+        "width": 307,
+        "shadowX": 2.019977802441731,
+        "shadowWidth": 65,
+        "previewBounds": [
+          -433.867431640625,
+          -120.02023315429688,
+          233.4060516357422,
+          465.27630615234375
+        ]
+      },
+      "after": {
+        "height": 288.4375,
+        "width": 272.4625,
+        "shadowX": 1.7927302996670365,
+        "shadowWidth": 57.6875,
+        "previewBounds": [
+          -385.0573455810547,
+          -106.51795692443847,
+          207.14787082672117,
+          412.93272171020504
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "5e8615103269d2307d8b346c674c375c1c5dba5ee94dd99566c8d9a6a081586f",
+      "sha256": "85bc0bc5cfa0de9b58ef53a8f7207e76b30cb00284fd8342a70f1dab7ac3fe19"
+    },
+    {
+      "id": "zumaLeader",
+      "name": "祖玛教主",
+      "skeleton": "spine/zuma-leader/ZumaLeader",
+      "spawnKey": "zumaLeaderSpawns",
+      "base": "assets/resources/spine/zuma-leader/ZumaLeaderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "before": {
+        "height": 500,
+        "width": 455,
+        "shadowX": 0,
+        "shadowWidth": 330.0266666666667,
+        "previewBounds": [
+          -469.65333333333336,
+          -30,
+          533.12,
+          560
+        ]
+      },
+      "after": {
+        "height": 443.75,
+        "width": 403.8125,
+        "shadowX": 0,
+        "shadowWidth": 292.89866666666666,
+        "previewBounds": [
+          -416.81733333333335,
+          -26.625,
+          473.144,
+          497
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "d13220c67fc302593efd12d7b13f89380e9de08b277ec22b01f204cad80d9329",
+      "sha256": "371f250fa7b8d7ba63abea7a6437ce195085ed609ae1f22a9456e883013930c3"
+    },
+    {
+      "id": "magicDragonLord",
+      "name": "魔龙教主",
+      "skeleton": "spine/magic-dragon-lord/MagicDragonLord",
+      "spawnKey": "magicDragonLordSpawns",
+      "base": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "before": {
+        "height": 754,
+        "width": 948,
+        "shadowX": 0,
+        "shadowWidth": 380,
+        "previewBounds": [
+          -559.32273,
+          -198.00517,
+          890.72569,
+          1091.08912
+        ]
+      },
+      "after": {
+        "height": 669.175,
+        "width": 841.3499999999999,
+        "shadowX": 0,
+        "shadowWidth": 337.25,
+        "previewBounds": [
+          -496.398922875,
+          -175.729588375,
+          790.519049875,
+          968.341594
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "ac4998a7926633d6ab5140be1fdd8e0a9a0aae56497d318610423ef249e65702",
+      "sha256": "d8034f635d7c1537a3052550d695b5e790471025dd0b706df97b7fd0fa7ffe3e"
+    },
+    {
+      "id": "womaLeader",
+      "name": "沃玛教主",
+      "skeleton": "spine/woma-leader/WomaLeader",
+      "spawnKey": "womaLeaderSpawns",
+      "base": "assets/resources/spine/woma-leader/WomaLeaderPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "before": {
+        "height": 518,
+        "width": 419,
+        "shadowX": 0,
+        "shadowWidth": 260,
+        "previewBounds": [
+          -260,
+          -50,
+          590,
+          650
+        ]
+      },
+      "after": {
+        "height": 459.72499999999997,
+        "width": 371.86249999999995,
+        "shadowX": 0,
+        "shadowWidth": 230.75,
+        "previewBounds": [
+          -230.75,
+          -44.375,
+          523.625,
+          576.875
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "3ca5966e656233d25dfcd273befb135a36ec4df2c78623c350980ac317f4baab",
+      "sha256": "8820f10b97e8ee2d6762f834839a1c1b2f49085348cd6d4ba92a39927497697b"
+    },
+    {
+      "id": "demonDragonBladesman",
+      "name": "魔龙刀兵",
+      "skeleton": "spine/demon-dragon-bladesman/DemonDragonBladesman",
+      "spawnKey": "demonDragonBladesmanSpawns",
+      "base": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "before": {
+        "height": 437,
+        "width": 475,
+        "shadowX": 0,
+        "shadowWidth": 300,
+        "previewBounds": [
+          -584.62885983785,
+          -490.49627145131427,
+          700.3190453847251,
+          743.2655221621194
+        ]
+      },
+      "after": {
+        "height": 387.8375,
+        "width": 421.5625,
+        "shadowX": 0,
+        "shadowWidth": 266.25,
+        "previewBounds": [
+          -518.8581131060919,
+          -435.3154409130414,
+          621.5331527789435,
+          659.6481509188809
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "4f871ac82bb6dd7bb1092323f9c5b3f915a8bf76fb5e168356f145d3bdba27cb",
+      "sha256": "4a46c946f803a1a6255e51714550f3d8b006071406cae117e4d956f715dd57fb"
+    },
+    {
+      "id": "zumaGuardian",
+      "name": "祖玛卫士",
+      "skeleton": "spine/zuma-guardian/ZumaGuardian",
+      "spawnKey": "zumaGuardianSpawns",
+      "base": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "before": {
+        "height": 321,
+        "width": 267,
+        "shadowX": 11,
+        "shadowWidth": 213,
+        "previewBounds": [
+          -565.3217163085938,
+          -59.798377990722656,
+          342.03045654296875,
+          679.7470703125
+        ]
+      },
+      "after": {
+        "height": 284.8875,
+        "width": 236.96249999999998,
+        "shadowX": 9.7625,
+        "shadowWidth": 189.0375,
+        "previewBounds": [
+          -501.7230232238769,
+          -53.071060466766355,
+          303.55203018188473,
+          603.2755249023437
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 21025,
+      "priorSha256": "77882b9ce4720b2c2240ddc2b16df9fa78593b38aa9f7068f66ac93379de9a07",
+      "sha256": "74c1b458c72bd716456969af6feb31d0f9bc41714c02ad1b672230af63a9407f"
+    },
+    {
+      "id": "zumaStatue",
+      "name": "祖玛雕像",
+      "skeleton": "spine/zuma-statue-forward/ZumaStatue",
+      "spawnKey": "zumaStatueSpawns",
+      "base": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "before": {
+        "height": 325,
+        "width": 270,
+        "shadowX": 0,
+        "shadowWidth": 150,
+        "previewBounds": [
+          -175,
+          -22,
+          416,
+          505
+        ]
+      },
+      "after": {
+        "height": 288.4375,
+        "width": 239.625,
+        "shadowX": 0,
+        "shadowWidth": 133.125,
+        "previewBounds": [
+          -155.3125,
+          -19.525,
+          369.2,
+          448.1875
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "d2472f50877b4ced38ba38e80fa73784481ba2940e7c94cbb7d84a9e1f426a2e",
+      "sha256": "20956095d25a382ba098c74dc1aa1ac33b8c2ad3b1c1c065844b001458069a2f"
+    },
+    {
+      "id": "fireDragonGod",
+      "name": "火龙神",
+      "skeleton": "spine/fire-dragon-god/FireDragonGod",
+      "spawnKey": "fireDragonGodSpawns",
+      "base": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "before": {
+        "height": 1119,
+        "width": 995,
+        "shadowX": 0,
+        "shadowWidth": 650,
+        "previewBounds": [
+          -500.56801,
+          -90.11891,
+          930.45835,
+          1192.58821
+        ]
+      },
+      "after": {
+        "height": 993.1125,
+        "width": 883.0625,
+        "shadowX": 0,
+        "shadowWidth": 576.875,
+        "previewBounds": [
+          -444.254108875,
+          -79.980532625,
+          825.781785625,
+          1058.4220363749998
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "6763c22438548f24ba8a7b7f82ed362289f6ac1ce981961d838075a43f6a7d03",
+      "sha256": "8ca613890bac46b7453fc2cb94fb94edddbd9ce2741db225361a3243169b5d8f"
+    },
+    {
+      "id": "wolf",
+      "name": "狼",
+      "skeleton": "spine/mir-wolf/MirWolf",
+      "spawnKey": "wolfSpawns",
+      "base": "assets/resources/spine/mir-wolf/MirWolfPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "before": {
+        "height": 140,
+        "width": 267,
+        "shadowX": 0,
+        "shadowWidth": 141,
+        "previewBounds": [
+          -241.8553466796875,
+          -37.83810806274414,
+          161.31353759765625,
+          225.00408935546875
+        ]
+      },
+      "after": {
+        "height": 124.25,
+        "width": 236.96249999999998,
+        "shadowX": 0,
+        "shadowWidth": 125.13749999999999,
+        "previewBounds": [
+          -214.64662017822263,
+          -33.58132090568542,
+          143.1657646179199,
+          199.6911293029785
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 3842,
+      "priorSha256": "bc7fb9da12bab092e9062c3a07b2030696d713c5bf73598b4adb303d82c678e2",
+      "sha256": "8ac7eb6b97eb7563a0f093fd73d5dad0d76d1943dff03a1410e8746248404559"
+    },
+    {
+      "id": "hookCat",
+      "name": "多钩猫",
+      "skeleton": "spine/hook-cat/HookCat",
+      "spawnKey": "hookCatSpawns",
+      "base": "assets/resources/spine/hook-cat/HookCatPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "before": {
+        "height": 234,
+        "width": 215,
+        "shadowX": 0,
+        "shadowWidth": 69,
+        "previewBounds": [
+          -377.2256164550781,
+          -77.78324127197266,
+          246.62246704101562,
+          479.2160339355469
+        ]
+      },
+      "after": {
+        "height": 207.67499999999998,
+        "width": 190.8125,
+        "shadowX": 0,
+        "shadowWidth": 61.2375,
+        "previewBounds": [
+          -334.7877346038818,
+          -69.03262662887573,
+          218.87743949890137,
+          425.30423011779783
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 22767,
+      "priorSha256": "b848f3cfd31865faf82fbb98b12248009b8ef6c2a0f0aee3c1f8c7f75d90effc",
+      "sha256": "4c3010fd8f06ed6db1346984530e83798afcf2ffadbf8a7912281354bc1c5204"
+    },
+    {
+      "id": "orc",
+      "name": "半兽人",
+      "skeleton": "spine/orc/Orc",
+      "spawnKey": "orcSpawns",
+      "base": "assets/resources/spine/orc/OrcPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/orc/OrcPixels.skel",
+      "before": {
+        "height": 343,
+        "width": 243,
+        "shadowX": 0,
+        "shadowWidth": 155,
+        "previewBounds": [
+          -393.5127258300781,
+          -40.54558563232422,
+          240.7601776123047,
+          528.5907592773438
+        ]
+      },
+      "after": {
+        "height": 304.41249999999997,
+        "width": 215.6625,
+        "shadowX": 0,
+        "shadowWidth": 137.5625,
+        "previewBounds": [
+          -349.24254417419434,
+          -35.984207248687746,
+          213.6746576309204,
+          469.12429885864253
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 18497,
+      "priorSha256": "e19b89b5f93eada907388d120957bf0c16d3ac87fdaa5739ceb08d90ca298f6b",
+      "sha256": "755d1c09ca115531c4707a4370cdd0a61f384b0588cac74147019244c933d5ba"
+    },
+    {
+      "id": "scarecrow",
+      "name": "稻草人",
+      "skeleton": "spine/scarecrow/Scarecrow",
+      "spawnKey": "scarecrowSpawns",
+      "base": "assets/resources/spine/scarecrow/ScarecrowPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "before": {
+        "height": 309,
+        "width": 243,
+        "shadowX": 0,
+        "shadowWidth": 226,
+        "previewBounds": [
+          -230.31863403320312,
+          -142.6756134033203,
+          360.2030029296875,
+          397.62738037109375
+        ]
+      },
+      "after": {
+        "height": 274.2375,
+        "width": 215.6625,
+        "shadowX": 0,
+        "shadowWidth": 200.575,
+        "previewBounds": [
+          -204.40778770446775,
+          -126.62460689544677,
+          319.68016510009767,
+          352.89430007934567
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 9230,
+      "priorSha256": "3af0fc0bc712110a2269f28a2e1192d6558dc60327cfcb0ecf3463e4afe7ef17",
+      "sha256": "d5dba9428da3ad22a755155473e8b477e40c591f1b19d1b12298d077e49dca88"
+    },
+    {
+      "id": "womaWarrior",
+      "name": "沃玛战士",
+      "skeleton": "spine/woma-warrior/WomaWarrior",
+      "spawnKey": "womaWarriorSpawns",
+      "base": "assets/resources/spine/woma-warrior/WomaWarriorPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "before": {
+        "height": 341,
+        "width": 350,
+        "shadowX": 0,
+        "shadowWidth": 150,
+        "previewBounds": [
+          -430.7029113769531,
+          -74.29483795166016,
+          245.50526428222656,
+          529.87744140625
+        ]
+      },
+      "after": {
+        "height": 302.6375,
+        "width": 310.625,
+        "shadowX": 0,
+        "shadowWidth": 133.125,
+        "previewBounds": [
+          -382.2488338470459,
+          -65.93666868209839,
+          217.88592205047607,
+          470.26622924804684
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 1927,
+      "priorSha256": "c32a8de741d93a8e21b593a094851bcbac8599dadd1898fa627e70c0cfb98ee2",
+      "sha256": "3b6398b4c712ab424e8ed0de13034781cdaf537bf150c7f3ffd983ef1c1695ce"
+    },
+    {
+      "id": "niumoKing",
+      "name": "牛魔王",
+      "skeleton": "spine/niumo-king/NiumoKing",
+      "spawnKey": "niumoKingSpawns",
+      "base": "assets/resources/spine/niumo-king/NiumoKingPixels",
+      "ext": ".json",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "before": {
+        "height": 685,
+        "width": 653,
+        "shadowX": 0,
+        "shadowWidth": 321,
+        "previewBounds": [
+          -957.7267456054688,
+          -221.9840087890625,
+          533.031982421875,
+          1225.0369873046875
+        ]
+      },
+      "after": {
+        "height": 607.9375,
+        "width": 579.5375,
+        "shadowX": 0,
+        "shadowWidth": 284.8875,
+        "previewBounds": [
+          -849.9824867248535,
+          -197.01080780029295,
+          473.065884399414,
+          1087.22032623291
+        ]
+      },
+      "factor": 0.8875,
+      "priorSha256": "3e1a294d35c3a31e1a87b67917a45abce2530ccef21944b346925c7907875798",
+      "sha256": "2f5aea8e64e7f738e21b1d7b44f2adc32f9a6cd8e9601ebf72837a85e86642cc"
+    },
+    {
+      "id": "bloodZombie",
+      "name": "血僵尸",
+      "skeleton": "spine/blood-zombie/BloodZombie",
+      "spawnKey": "bloodZombieSpawns",
+      "base": "assets/resources/spine/blood-zombie/BloodZombiePixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "before": {
+        "height": 512,
+        "width": 510,
+        "shadowX": 0,
+        "shadowWidth": 360,
+        "previewBounds": [
+          -579.9490356445312,
+          -130.85887145996094,
+          395.68133544921875,
+          814.7860107421875
+        ]
+      },
+      "after": {
+        "height": 454.4,
+        "width": 452.625,
+        "shadowX": 0,
+        "shadowWidth": 319.5,
+        "previewBounds": [
+          -514.7047691345215,
+          -116.13724842071532,
+          351.1671852111816,
+          723.1225845336913
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 1885,
+      "priorSha256": "d8f2acdc62ade15c82d5ea9d9f50d5b192a319486097dfc8d5fbfefd28acd27b",
+      "sha256": "5cf55586319ef17778c8ea0e7f41e9928cb3d62aaa9a6f4405c4dd496453c83d"
+    },
+    {
+      "id": "demonDragonBruiser",
+      "name": "魔龙力士",
+      "skeleton": "spine/demon-dragon-bruiser/DemonDragonBruiser",
+      "spawnKey": "demonDragonBruiserSpawns",
+      "base": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "before": {
+        "height": 474,
+        "width": 476,
+        "shadowX": 0,
+        "shadowWidth": 195,
+        "previewBounds": [
+          -801.322998046875,
+          -189.2844696044922,
+          453.2586364746094,
+          817.4812622070312
+        ]
+      },
+      "after": {
+        "height": 420.67499999999995,
+        "width": 422.45,
+        "shadowX": 0,
+        "shadowWidth": 173.0625,
+        "previewBounds": [
+          -711.1741607666015,
+          -167.98996677398682,
+          402.2670398712158,
+          725.5146202087402
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 2810,
+      "priorSha256": "8f46bb4fa4a6c01a77841c7c5e9fb8b117cef2ddb7aad6235f794b08a4b1987d",
+      "sha256": "224da8486c5882b57915280c142e43d381e3500070b4c50678039f09da020018"
+    },
+    {
+      "id": "hongmoPigGuard",
+      "name": "虹魔猪卫",
+      "skeleton": "spine/hongmo-pig-guard/HongmoPigGuard",
+      "spawnKey": "hongmoPigGuardSpawns",
+      "base": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels",
+      "ext": ".skel",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "before": {
+        "height": 443,
+        "width": 377,
+        "shadowX": 0,
+        "shadowWidth": 295,
+        "previewBounds": [
+          -711.0074462890625,
+          -155.8594970703125,
+          402.533203125,
+          719.8170166015625
+        ]
+      },
+      "after": {
+        "height": 393.16249999999997,
+        "width": 334.5875,
+        "shadowX": 0,
+        "shadowWidth": 261.8125,
+        "previewBounds": [
+          -631.0191085815429,
+          -138.32530364990234,
+          357.2482177734375,
+          638.8376022338867
+        ]
+      },
+      "factor": 0.8875,
+      "binaryDimensionalFloats": 2926,
+      "priorSha256": "cc942e01415bed2d473269b5112d46559370e18a1c3e043c1c6163feb5068c47",
+      "sha256": "2768a1109b37df87a371e987f5ef3ed387b9deabbfe1a6142d29d8941b41d09f"
+    }
+  ]
+}

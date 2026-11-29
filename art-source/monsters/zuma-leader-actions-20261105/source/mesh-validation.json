@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "stats": [
+    {
+      "clip": "idle",
+      "duration": 1.2000000476837158,
+      "poses": 73
+    },
+    {
+      "clip": "walk",
+      "duration": 0.800000011920929,
+      "poses": 49
+    },
+    {
+      "clip": "attack",
+      "duration": 0.800000011920929,
+      "poses": 49
+    },
+    {
+      "clip": "hurt",
+      "duration": 0.4000000059604645,
+      "poses": 25
+    },
+    {
+      "clip": "die",
+      "duration": 1.5,
+      "poses": 91
+    }
+  ],
+  "bounds": [
+    -427.5702819824219,
+    -102.07388305664062,
+    433.85894775390625,
+    525.2716674804688
+  ],
+  "bones": 15,
+  "sourceCropsRgbaUnmodified": true
+}

@@ -1,0 +1,22 @@
+邪恶钳虫已接入 Project（2026-11-03）
+入口 http://127.0.0.1:9400/?monster=evilCentipede&spawn=all
+动作 http://127.0.0.1:9400/monster-actions-preview.html#evilCentipede
+调试→怪物阵容→邪恶钳虫；沿用营地六个位置，默认混合营地保持。
+
+直接使用本聊天已生成的九件RGBA部件，本轮0生图。整图目标491×532，部件拼装及原生GPU主体500×528。共用actorPixelDensity，无逐怪物运行倍率。
+Spine 3.8连续网格deform动画，30fps采样，19个关节标记；六足关节重建自M1014原始逐帧结构，并非原生骨骼提取。死亡为补制动作。
+待机1.6s、移动0.8s、攻击0.8s、受击0.55s、死亡1.4s。出生使用待机。
+独立ID610121/子弹61012101，沿用现有怪物战斗基线HP150/攻击8/速度1.55/碰撞.52/受击.56；400ms钳击命中。不是图鉴官方平衡数值。
+5秒重生，装备掉落共用Project当前2.2秒流程，默认地图和原怪物数值保持。
+
+权威 art-source/monsters/evil-centipede-active.json。
+同名源目录含原生成图、Prompt、M帧、部件、关节、原生母版、独立预览与转换脚本。
+outputs/evil-centipede-20261102：node export-spine.cjs → python build-native.py → node check-native.cjs → python install-project.py。
+Project验证：npm run typecheck；npm test；python tools/verify-resources.py；python tools/evil-centipede-verify.py；node tools/evil-centipede-combat-test.cjs；node tools/evil-centipede-browser-test.cjs；node tools/evil-centipede-preview-test.cjs。
+
+结果：Creator exit36+finish-build、类型检查、完整npm test及671资源通过。
+原生WASM160姿态最大顶点误差0.0000341像素；原生GPU主体500×528。
+Chrome/Edge各1280×900与390×844：阵容选择、五动作、受击恢复、真实击杀掉落、同ID300/5300/5600ms死亡/重生/再死亡、重开和刷新保持通过；错误0。
+动作预览两浏览器各210姿态（五动作/21时点/左右镜像）、放大/翻转/慢放/重播通过。
+本轮5既有运行文件修改，新增7运行文件，730既有文件保持，无删除。原美术/骨骼/装备/显示倍率保持，Demo没有修改。
+报告 reports/evil-centipede-installed-20261103。手机为浏览器模拟，未测试物理手机。

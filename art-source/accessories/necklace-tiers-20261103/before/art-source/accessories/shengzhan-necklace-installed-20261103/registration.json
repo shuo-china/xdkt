@@ -1,0 +1,52 @@
+{
+  "version": "shengzhan-necklace-installed-20261103",
+  "item": {
+    "id": "necklace-shengzhan-necklace-8x-20261103",
+    "name": "圣战项链",
+    "kind": "necklace",
+    "equipId": "shengzhan-necklace-8x-20261103",
+    "texture": "art/backpack/icons/necklace-shengzhan-necklace-8x-20261103",
+    "width": 248,
+    "height": 200,
+    "displayRotation": 0,
+    "rank": 3,
+    "tier": "",
+    "attack": [
+      3,
+      6
+    ]
+  },
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/02_装备/名称参考图/圣战项链_items_229.png",
+  "sourceSubject": [
+    31,
+    25
+  ],
+  "scale": 8,
+  "outputSize": [
+    248,
+    200
+  ],
+  "attackSource": {
+    "file": "art-source/accessories/shengzhan-necklace-installed-20261103/openmir2-holy-necklace.json",
+    "snapshot": "openmir2-holy-necklace.json",
+    "marker": "\"name\": \"圣战项链\"",
+    "format": "openmir2",
+    "url": "https://raw.githubusercontent.com/debugeek/OpenMir2/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/items/accessories/%E5%9C%A3%E6%88%98%E9%A1%B9%E9%93%BE.json",
+    "attack": [
+      3,
+      6
+    ],
+    "corroboration": "传奇图鉴/tools/reference_item_mapping.json"
+  },
+  "tier": null,
+  "tierPolicy": "Unspecified; existing plain fallback, no quality effect.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/icons/necklace-shengzhan-necklace-8x-20261103.png",
+      "master": "art-source/accessories/shengzhan-necklace-installed-20261103/圣战项链.png",
+      "sha256": "2a6183830ff22c4cb7d4079d7d501fee4cd372831b2a85705d06154c89c8d944"
+    }
+  ]
+}

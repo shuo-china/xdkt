@@ -1,0 +1,171 @@
+[
+  {
+    "id": "coil",
+    "file": "parts/coil.png",
+    "size": [
+      540,
+      403
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      8,
+      125,
+      548,
+      528
+    ],
+    "sha256": "37252176d09b9634d916b98940bf4f1d3eda2780a0f8a5981bb0e63435fe1e21",
+    "displayScale": 1.8415545590433484,
+    "renderedSize": [
+      994.439,
+      742.146
+    ]
+  },
+  {
+    "id": "neck",
+    "file": "parts/neck.png",
+    "size": [
+      335,
+      565
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      613,
+      7,
+      948,
+      572
+    ],
+    "sha256": "45541ca1875a3702f1da41a7bd18610befb5b4bd62fafb071bf3af0687b1ee94",
+    "displayScale": 1.3393124065769806,
+    "renderedSize": [
+      448.67,
+      756.712
+    ],
+    "parent": "coil/root",
+    "continuousMesh": [
+      6,
+      16
+    ],
+    "attachmentMethod": "distributed bend weights, lower neck hidden behind the front coil contour"
+  },
+  {
+    "id": "head",
+    "file": "parts/head.png",
+    "size": [
+      537,
+      338
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      995,
+      98,
+      1532,
+      436
+    ],
+    "sha256": "4e308b94de0dd2d4bd1039324a0b27d00c84716d27821eeff52603ed12c3bab3",
+    "displayScale": 1.2556053811659194,
+    "renderedSize": [
+      674.26,
+      424.395
+    ],
+    "sourcePivot": [
+      145,
+      300
+    ],
+    "parent": "neckTop",
+    "attachment": [
+      497.5,
+      450
+    ]
+  },
+  {
+    "id": "arm-near",
+    "file": "parts/arm-near.png",
+    "size": [
+      398,
+      403
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      36,
+      590,
+      434,
+      993
+    ],
+    "sha256": "022cd8368557767be6e09060d88e69eca2290ad814bce4d2c6079cd1162906d4",
+    "displayScale": 0.7533632286995516,
+    "renderedSize": [
+      299.839,
+      303.605
+    ],
+    "sourcePivot": [
+      210,
+      55
+    ],
+    "attachment": [
+      490,
+      650
+    ],
+    "anatomicalSide": "near"
+  },
+  {
+    "id": "arm-far",
+    "file": "parts/arm-far.png",
+    "size": [
+      443,
+      307
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      559,
+      627,
+      1002,
+      934
+    ],
+    "sha256": "8fa2ff13e9d1d450462c931d7b048bcbe8b3a18ec025eb08f592e09e0d4e1a38",
+    "displayScale": 0.585949177877429,
+    "renderedSize": [
+      259.575,
+      179.886
+    ],
+    "sourcePivot": [
+      60,
+      230
+    ],
+    "attachment": [
+      645,
+      675
+    ],
+    "anatomicalSide": "far"
+  },
+  {
+    "id": "jaw",
+    "file": "parts/jaw.png",
+    "size": [
+      332,
+      299
+    ],
+    "source": "parts-alpha-a2.png",
+    "sourceBox": [
+      1108,
+      679,
+      1440,
+      978
+    ],
+    "sha256": "c6804c0bfed9c07d3f768e2032bc2e459030d7782c53ecff174c2af57225bf73",
+    "displayScale": 0.7533632286995516,
+    "renderedSize": [
+      250.117,
+      225.256
+    ],
+    "sourcePivot": [
+      40,
+      35
+    ],
+    "parent": "head",
+    "attachmentInHeadRenderSpace": [
+      405,
+      337
+    ],
+    "restRotationRadians": -0.23
+  }
+]

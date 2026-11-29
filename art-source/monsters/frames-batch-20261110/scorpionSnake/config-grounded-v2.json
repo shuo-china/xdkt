@@ -1,0 +1,480 @@
+{
+  "id": "scorpionSnake",
+  "name": "ScorpionSnakeFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 234,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-130",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Brown upright serpent-scorpion cream belly and pincers; lower body undulation and claw attack, side collapse. No legs as source. Some root drift."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            65,
+            46
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            69,
+            47
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            68,
+            54
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            68,
+            46
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            55,
+            56
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            43,
+            73
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            48,
+            74
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            40,
+            80
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            72
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            55,
+            54
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            60
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            62,
+            55
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            29,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            27,
+            62
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            61,
+            60
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            44
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            64,
+            45
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            62,
+            62
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            66,
+            62
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            61,
+            63
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            74
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            37,
+            89
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            37,
+            111
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            44,
+            112
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            40,
+            132
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            45,
+            135
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\scorpionSnake\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            44,
+            150
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "left",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "No legs: visually selected lower serpentine abdomen supports body, claws are not feet. Each phase has nonuniform support drift requiring explicit tail-body anchors. Tail and claw articulation retained.",
+    "offsets": {
+      "idle": 0,
+      "move": [
+        12,
+        25,
+        24,
+        26,
+        27,
+        19
+      ],
+      "attack": [
+        11,
+        19,
+        18,
+        21,
+        20,
+        19
+      ],
+      "hurt": 5,
+      "die": [
+        25,
+        25,
+        24,
+        12,
+        16,
+        22,
+        20,
+        21,
+        19,
+        22
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

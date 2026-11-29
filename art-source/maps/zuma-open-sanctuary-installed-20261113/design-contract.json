@@ -1,0 +1,48 @@
+{
+  "revision": "zuma-open-sanctuary-installed-20261113",
+  "approvedDesignSha256": "6bd72c813c3d4653085c83269e13df868545dfe0890a33a695fb62c5c6724a83",
+  "legacyRuntimeId": "womaTemple",
+  "displayName": "祖玛寺庙",
+  "worldExtent": [
+    256,
+    256
+  ],
+  "oldWorldExtent": [
+    144,
+    144
+  ],
+  "sourcePixelsPerWorld": 16,
+  "sourceExtent": [
+    4096,
+    4096
+  ],
+  "displayScale": 3.076923076923077,
+  "viewport": "existing responsive 720-design-width game canvas; 1280x900,390x844,320x568 validation",
+  "cameraAndActors": "existing world/actor conversion and camera preserved",
+  "heroRadius": 0.54,
+  "mode": "scene_mode layered_raster with independent y-sorted sprites",
+  "invariants": [
+    "three existing lake positions",
+    "largest northeast statue directly on ground, no staircase",
+    "two front guardians separated from blue-flame altar",
+    "marked pillar moved behind largest statue",
+    "southwest tree-rock obstruction removed",
+    "two trees at east bank/northern forest tip removed",
+    "old runtime ID and battle/economy contracts retained",
+    "no other map, town, UI or save changes"
+  ],
+  "artPolicy": "reuse established image-generated standalone sprite kit where it matches; generate missing landmark sprites through the previously authorized API; never use the concept painting as the runtime background",
+  "routes": [
+    "southwest cleared approach into small shrine",
+    "northwest lake/forest gap",
+    "central exploration loop",
+    "two approaches to northeast sanctuary",
+    "altar/guardian walk spaces",
+    "east and southeast pond banks",
+    "outer loop"
+  ],
+  "renderOrder": "ground below actors, each tall prop y-sorted by ground contact; footprints block bases not crowns",
+  "beforeImmutable": true,
+  "initialAssetFiles": 7174,
+  "textureDensityPolicy": "4096-square quiet terrain assembled from generated texture masters; independent prop textures retain native HD pixels. Source coordinates and individual sprite pixel dimensions are scaled separately; no runtime concept painting."
+}

@@ -1,0 +1,43 @@
+{
+  "revision": "equipment-preview-plain-20261113",
+  "latestUserScope": "Only the center avatar and one ground shadow, showing the shared popup color; all other equipment page elements retain the original implementation.",
+  "reference": "art-source/ui/equipment-preview-plain-20261113/user-reference.png",
+  "runtime": "assets/scripts/PopupManager.ts",
+  "sha256": "a390f881abcadb553c0fb9d7ac308149b1261bbc03e0fe78bff140d3133487e5",
+  "master": "art-source/ui/equipment-preview-plain-20261113/runtime/assets/scripts/PopupManager.ts",
+  "scope": {
+    "changed": [
+      "assets/scripts/PopupManager.ts"
+    ],
+    "added": [],
+    "removed": [],
+    "unchangedAssets": 5424,
+    "onlyRemovedLines": [
+      "const backdrop=uiNode('PreviewBackdrop',this.equipmentPage,0,-282,656,532);backdrop.addComponent(Mask).type=Mask.Type.GRAPHICS_RECT;",
+      "const f=skin.frames.courtyard,scale=Math.max(656/f.rect.width,532/f.rect.height);",
+      "skin.image('Courtyard',backdrop,'courtyard',0,(532-f.rect.height*scale)/2,f.rect.width*scale,f.rect.height*scale);"
+    ],
+    "sharedPopupAndNavigationActiveUnchanged": true,
+    "resourceManifestUnchanged": true
+  },
+  "pixelComparison": {
+    "cropSize": [
+      390,
+      412
+    ],
+    "changedPixels": 56411,
+    "outsidePreviewAndWorldTopChanged": 0,
+    "note": "Live actor animation can differ; purpose is removal of the courtyard, not a static portrait replacement."
+  },
+  "browserResults": "reports/equipment-preview-plain-20261113/results.json",
+  "sharedPopupSource": {
+    "revision": "popup-light-terracotta-20261113",
+    "source": "art-source/ui/popup-light-terracotta-20261113/registration.json",
+    "previousSource": "art-source/ui/popup-ivory-field-20261113/registration.json"
+  },
+  "navigationSource": {
+    "version": "navigation-complete-edges-20261113",
+    "source": "art-source/ui/navigation-complete-edges-20261113/registration.json",
+    "previousSource": "art-source/ui/navigation-icon-spacing-20261113/registration.json"
+  }
+}

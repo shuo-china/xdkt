@@ -1,0 +1,135 @@
+Project 怪物动作整理与统一建议
+后续更新：本文件第三、四节是受击制作前的盘点快照。Project 的鹿、红蛇现已追加 hurt，鸡的 hurt 已按传奇姿势调整并接入；当前说明见同目录“怪物受击接入-20261101.txt”。Demo 素材未改。当前 inventory.json 可通过 audit-monster-actions.cjs 刷新。
+日期：2026-11-01
+状态：素材盘点和动作规范建议；尚未改动运行代码、骨骼、战斗或生成新素材。
+
+一、建议统一哪些动作
+
+每只怪物固定填写 6 个基础动作位置：
+1. 出生 spawn：刷出时的表现；有专用动作就播放，没有则直接进入待机。
+2. 待机 idle：没有移动或攻击时循环播放。
+3. 移动 move：走、跑、爬、游、飞都属于这一类；实际绑定各自合适的动作。
+4. 攻击 attack：普通攻击，区分起手、命中时点、收招；命中由战斗逻辑负责。
+5. 受击 hurt：短促受击动作或闪色反馈；不默认让所有受击都造成硬直、取消攻击。
+6. 死亡 die：倒下或死亡表现，播放一次，随后停在末姿或移除。
+
+这是统一的“动作职责”，不要求每只怪物都新增六段骨骼动画。
+出生、受击可以明确登记替代方式，不能把缺少的动画写成已经具备。
+跑步 run 作为移动中的可选第二档。有独立 walk/run 的保留两档，只有一档的照常可用。
+移动速度与动画播放速度分开配置，不能因为播放 run 就自动提高追击速度。
+
+按需要再增加：技能攻击 skill、出土/显形 appear、钻地/隐藏 hide、变身 transform、复活动作 revive。
+死亡后的尸体停留 dead、消失 despawn、眩晕 stun 属于状态或表现规则，不一定要新做独立动画。
+地图刷新后重新生成一只怪物，与原地尸体复活不是同一件事；不要一律倒放死亡动作当出生。
+石化解除、从地下钻出、召唤入场也应分别命名，不都笼统标成出生。
+
+二、传奇参考资料实际说明了什么
+
+本地图鉴中的常用五类动作是：Stand 站立、Walk 行走、Attack 攻击、Struck 受击、Die 死亡。
+图鉴使用的经典 MonsterAction 参考模板还区分特殊动作 Critical 和死亡后的 Death。
+同一来源的人物模板明确有 Run，怪物模板没有通用 Run 字段。
+所以不能把“传奇怪物都会单独跑步”当作默认规则；也不能把当前图鉴没有标 Run 当作所有版本都没有。
+
+出生/出场有特殊类型的参考实现，例如召唤物的 Appear、祖玛类石化解除的 Show，
+以及钻地怪的 Show/Hide。它们是特定怪物行为，不是所有普通怪物必备的一套出生动画。
+开源客户端中也有死亡末帧与复活的独立定义，不能把 Die、Dead、Revive 当作一个概念。
+
+证据边界：
+- 以上动作结构参考本地图鉴及开源 Mir 客户端，不宣称覆盖所有时期的热血传奇官服。
+- 图鉴里 Critical 和 slot3～slot9 尚未细分含义；不能直接认定为暴击、出生或某个技能。
+- 图鉴动画时长来自参考模板，不是本轮测得的官服实机时序。
+- 图鉴收录 294 个条目，含普通怪物、召唤物、NPC、场景物、特效和缺图记录。
+  其中 166 条带动作预览，128 条没有动作预览；不能声称已经有 294 套完整可用怪物动画。
+
+三、Project 当前三只怪物：素材和实际播放分开看
+
+鸡（chicken，图鉴 appr-160）
+已有素材：idle、walk、run、attack、hurt、die，共 6 段。
+出生：没有独立出生动画；当前直接进入 idle。
+移动：当前追击用 run，归位用 walk；两段内容不同，不只是名称不同。
+受击：已有 hurt；当前仅存活且不在攻击中时播放，同时有受击闪色。
+建议填写：spawn=直接待机；idle=idle；move=walk/run；attack=attack；hurt=hurt/闪色；die=die。
+缺项：专用出生动画不是必需；如希望所有怪物有入场提示，可另配统一特效。
+
+鹿（deer，图鉴 appr-161）
+已有素材：idle、run、attack、die、birth_summon，共 5 段。
+出生：birth_summon 约 0.667 秒，素材已存在；Project 创建和重生流程目前都直接进入 idle，未接入这段。
+移动：只有 run，没有独立 walk；当前追击和归位均使用 run。
+受击：没有 hurt 骨骼段；当前使用闪色反馈。
+建议填写：spawn=birth_summon（待接入）；idle=idle；move=run；attack=attack；hurt=闪色；die=die。
+缺项：出生需要调度接入；如要求真正的后仰受击，需要另做自然的短动作。
+注意：该出生动作来自当前已制作的 Top Heroes 适配骨骼，不能说成传奇原版鹿自带此动作。
+
+红蛇（redSnake，图鉴 appr-36）
+已有素材：idle、walk、run、attack、die，共 5 段。
+出生：没有独立出生动画；当前直接进入 idle。
+移动：已有 walk/run 两段，当前追击和归位都使用 run，walk 尚未被这套调度选中。
+受击：没有 hurt 骨骼段；当前使用闪色反馈。
+建议填写：spawn=直接待机；idle=idle；move=walk/run；attack=attack；hurt=闪色；die=die。
+缺项：如要闲走/归位与追击使用不同动作，可以接入现成 walk；没有必要为了统一名称造出“腿部跑步”。
+
+三只共同的当前行为：
+- 普通攻击的战斗命中延迟为 400ms。鸡/鹿/红蛇 attack 播放倍率分别为 0.75、5/6、1。
+- 待机、移动、攻击、死亡都已接入；受击以闪色为共同底线，鸡另有 hurt。
+- 死亡播放 die；视觉约从死亡后 1.1 秒开始淡出，到 1.8 秒透明。
+- 死亡 5 秒后尝试在原出生点重生；位置被占用会延后。重生创建新显示对象并从 idle 开始。
+- 战斗状态当前是 idle/run/attack/return/die。受击表现不等于战斗中的硬直状态。
+
+四、已有 Demo 美术的后续复用盘点
+
+这些是 Demo 已登记的 19 只素材，不代表已全部加入 Project。
+下面列出的均为读取真实 Pixels 骨骼得到的动作名；skill/loop 尚未按本轮赋予技能含义。
+
+怪物          已有动作
+蝎蛇          idle / run / attack / die
+狼            idle / walk / run / attack / die
+多钩猫        idle / run / attack / die / loop / skill0 / skill1
+稻草人        idle / run / attack / die / skill0
+红野猪        idle / run / attack / die / loop / skill0 / skill1
+白野猪        idle / run / attack / die / loop / skill0 / skill1
+黑野猪        idle / run / attack / die / loop / skill0 / skill1
+祖玛卫士      idle / run / attack / die / loop / skill0 / skill1 / skill2
+牛魔王        idle / run / attack / die / loop / skill0 / skill1 / skill2
+虹魔猪卫      idle / run / attack / die / loop / skill0 / skill1
+虹魔教主      idle / run / attack / die / loop / skill0 / skill1 / skill2
+血僵尸        idle / run / attack / die
+魔龙力士      idle / run / attack / die / loop / skill0 / skill1
+沃玛战士      idle / run / attack / die
+半兽人        idle / run / attack / die / loop / skill0 / skill1
+祖玛雕像      idle / run / attack / die / loop / skill0 / skill1 / skill2
+鹿            idle / run / attack / die / birth_summon
+鸡            idle / walk / run / attack / hurt / die
+红蛇          idle / walk / run / attack / die
+
+这 19 只的已登记动作中，专门标为出生的仅鹿的 birth_summon，专门标为受击的仅鸡的 hurt。
+其余不能仅凭一个 skill0、loop 或倒放 die 就宣布已经有出生/受击素材，需要实际看姿态再决定复用。
+新怪物仍按身体结构选模板；统一动作职责不等于所有怪物共用同一骨骼、姿势或节奏。
+
+五、后续接入规则建议
+
+每只怪物登记：稳定 ID、骨骼路径、六项动作绑定、替代方式、循环/单次、时长、攻击命中时点、移动方式。
+不直接重命名已有骨骼段；统一名称通过绑定表映射到现有名称。
+攻击仍按现有战斗时点单次结算；不把动画结束事件变成第二次伤害。
+受击默认不改变攻击冷却或造成无限硬直；攻击中可只闪色。
+死亡优先于所有活体动作；死亡后不能继续回待机或造成新的攻击伤害。
+要正式接入出生时，应避免下一帧的 idle/run 覆盖出生段，并明确出生期能否移动、攻击和被攻击。
+若只是视觉显示出生而保留当前战斗节奏，受击、死亡或攻击应能按规则中断入场表现。
+不要在整理动作时顺带改变怪物速度、血量、伤害、碰撞、5 秒重生或人物技能。
+
+建议制作顺序：先统一现有三只的绑定表和出生调度，再补确实需要的受击姿态，最后扩展 Boss 技能/变身。
+本次只完成整理，未执行上述运行接入或新增动作制作。
+
+六、数据与复核
+
+完整数据：Project/reports/monster-actions-20261101/inventory.json
+包含：Project 3 只、Demo 19 只的源/运行骨骼动作与时长；294 条图鉴参考记录；证据行号、SHA256 和建议绑定。
+复核命令（E:/game/Project）：node tools/audit-monster-actions.cjs
+读取 Spine 3.8 的实际动画数据，并核对普通版与 Pixels 版的名称、时长和轨道数。
+本轮是素材反序列化和源码静态核对；没有重新进行逐帧实机视觉验收，也不宣称特殊动作全部经过目视定性。
+
+参考来源：
+本地图鉴：传奇图鉴/07_怪物/怪物资源清单.json
+项目运行：Project/assets/scripts/DemoGame.ts、Battle.ts、MonsterConfig.ts
+https://github.com/pyq0109/mirgo/blob/8443cfb14520d1a66b22393644a290c6ef7a3a7e/cmd/client/actor.go
+https://github.com/Suprcode/Crystal/blob/master/Client/MirObjects/Frames.cs
+https://github.com/Suprcode/Crystal/blob/master/Client/MirObjects/MonsterObject.cs

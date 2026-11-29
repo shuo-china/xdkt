@@ -1,0 +1,35 @@
+{
+  "revision": "world-map-cloud-idle-20261113",
+  "previousSource": {
+    "revision": "world-map-ordered-fit-20261113",
+    "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+    "tool": "tools/world-map-ordered.py",
+    "previousSource": {
+      "revision": "world-map-portrait-continent-20261113",
+      "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+      "selectedConcept": 1,
+      "previousCatalogRevision": "world-map-single-line-clean-20261105",
+      "tool": "tools/world-map-portrait.py"
+    }
+  },
+  "runtime": {
+    "assets/scripts/MengzhongWorldMap.ts": "334ed19a7703a1e4116e0e8e151835b53b01faed687fd6f435f91a37898dae26",
+    "assets/resources/data/mengzhong-world-map.json": "08fb224b7e35911ca1a44a03188fe68c517e279486a0456b088c856a91d56a9a",
+    "assets/resources/art/world-map-cloud-idle-20261113.meta": "78ccf395fd7d6f99bb85bca02c8093b5bed08bbbccc20bf232fdb337000e2e52",
+    "assets/resources/art/world-map-cloud-idle-20261113/clouds.png": "9d65ab0bceef69082364b064ce8f9a0bcdc9be2148be6b721cd27eecc6e2fb22",
+    "assets/resources/art/world-map-cloud-idle-20261113/clouds.png.meta": "34d95a80d5e9b6ef3f9f649264b068b3b9818c346d6edd46909ad065ba2d39de"
+  },
+  "ownChanged": [
+    "assets/scripts/MengzhongWorldMap.ts",
+    "assets/resources/data/mengzhong-world-map.json"
+  ],
+  "ownAdded": [
+    "assets/resources/art/world-map-cloud-idle-20261113.meta",
+    "assets/resources/art/world-map-cloud-idle-20261113/clouds.png",
+    "assets/resources/art/world-map-cloud-idle-20261113/clouds.png.meta"
+  ],
+  "generationCalls": 1,
+  "generationRoute": "built-in image_gen",
+  "pixelProcessing": "none; original RGBA PNG; native Cocos sprites only",
+  "scope": "No automatic selection; panel hidden until a visible region is selected; clear on empty tap/reopen; lower cloud bank. Existing layout, region order, destinations, disabled travel and gameplay preserved."
+}

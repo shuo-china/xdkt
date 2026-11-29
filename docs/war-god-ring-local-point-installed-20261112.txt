@@ -1,0 +1,12 @@
+战神戒指确认稿接入 Project · war-god-ring-local-point-installed-20261112
+
+采用用户本轮附件 approved-original.png，原始字节与收据记录一致。本次接入零新生图、零付费 API。
+沿现有背包规范：512×512 RGBA、主体最长边420，alpha紧裁与等比预乘透明缩放，保持原图造型/朝向，清理近透明杂点。不重绘。
+仅1张运行PNG替换；其余4995个assets文件、目录清单/装备ID/攻击0–9/品级/显示参数/dropIconScale/meta UUID逐字节保持。旧PNG及登记留在before，当前总登记只更新战神戒指记录，并追加active来源；resource-manifest仅更新此资源行。
+
+验证：typecheck、Creator36与finish-build、63张装备源/运行/编译PNG哈希一致、不可变确认稿重导出一致。Chrome1280×900/390×844/320×568隔离上下文，背包/背包详情/装备列表/装备详情/穿戴/掉落/刷新与加载PNG SHA256通过，error/warn均0；正常背包预览不改存储。未触碰用户正式浏览器或存档，未测实体手机。无TS/玩法变化，未重复旧单元测试。
+
+已知限制：通用verify-resources.py在已有monster-pixels.json与旧frame-runtime-master来源登记不一致处失败。该文件与接入前SHA一致，未改怪物或其来源；失败及证明单独留qa-history。本次戒指与全部63件装备校验通过，不声称全资源验证通过。
+
+工具：python -X utf8 tools/war-god-ring-approved.py verify/compiled；install拒重复覆盖。
+入口：http://127.0.0.1:9400/ → 背包 → 战神戒指；装备详情和掉落使用同一新帧。

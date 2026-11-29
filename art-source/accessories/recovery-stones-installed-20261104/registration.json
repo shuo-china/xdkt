@@ -1,0 +1,265 @@
+{
+  "version": "recovery-stones-installed-20261104",
+  "approvedForRuntime": true,
+  "newImageGenerations": 0,
+  "approvedDesign": "outputs/recovery-stones-topheroes-design-20261104",
+  "exportPolicy": {
+    "longestSide": 224,
+    "sample": "median of 37 current accessories",
+    "cropAlphaThreshold": 24,
+    "resize": "uniform LANCZOS, preserve all alpha inside crop",
+    "baseWidth": 400,
+    "baseHeight": 400
+  },
+  "catalog": {
+    "version": "recovery-stones-installed-20261104",
+    "defaultId": "recovery-stone-tier-01-20261104",
+    "mode": "appearance-only",
+    "removable": false,
+    "droppable": false,
+    "items": [
+      {
+        "id": "recovery-stone-tier-01-20261104",
+        "name": "原生血晶",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-01-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-01-20261104",
+        "width": 192,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 1,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-02-20261104",
+        "name": "铜托血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-02-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-02-20261104",
+        "width": 196,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 2,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-03-20261104",
+        "name": "银爪血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-03-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-03-20261104",
+        "width": 204,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 3,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-04-20261104",
+        "name": "金叶血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-04-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-04-20261104",
+        "width": 196,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 4,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-05-20261104",
+        "name": "曜阳血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-05-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-05-20261104",
+        "width": 205,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 5,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-06-20261104",
+        "name": "灵翼血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-06-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-06-20261104",
+        "width": 224,
+        "height": 197,
+        "displayRotation": 0,
+        "rank": 6,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-07-20261104",
+        "name": "王冠血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-07-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-07-20261104",
+        "width": 206,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 7,
+        "tier": "",
+        "attack": null
+      },
+      {
+        "id": "recovery-stone-tier-08-20261104",
+        "name": "圣耀血石",
+        "kind": "bloodstone",
+        "equipId": "recovery-stone-tier-08-20261104",
+        "texture": "art/backpack/icons/recovery-stone-tier-08-20261104",
+        "width": 188,
+        "height": 224,
+        "displayRotation": 0,
+        "rank": 8,
+        "tier": "",
+        "attack": null
+      }
+    ]
+  },
+  "receipts": [
+    {
+      "tier": 1,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-01.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-01-20261104.png",
+      "approvedSha256": "56844a833ddee6f28b0aed844032e78e53d4497f148012dad16c5e9f3fc60c21",
+      "crop": [
+        266,
+        215,
+        960,
+        1025
+      ],
+      "size": [
+        192,
+        224
+      ],
+      "sha256": "2ac830052e9a757e5de6ce193b4fbc3f1f8bcc00a79336d05ee83d672b3f36df"
+    },
+    {
+      "tier": 2,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-02.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-02-20261104.png",
+      "approvedSha256": "588d17593cb53cca33eb85f8df836218a829c5fd016462bb780c26ed6dfacbf5",
+      "crop": [
+        241,
+        213,
+        989,
+        1066
+      ],
+      "size": [
+        196,
+        224
+      ],
+      "sha256": "61a831d835718ba7591f50a78e9b5574798cec5e5dc5b0abd7671603be2a3841"
+    },
+    {
+      "tier": 3,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-03.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-03-20261104.png",
+      "approvedSha256": "1e86d28b226e9b8ea9d0a2d4d1e079208b20e0be9eabce6eceba2671fd8a8ac5",
+      "crop": [
+        228,
+        210,
+        1011,
+        1071
+      ],
+      "size": [
+        204,
+        224
+      ],
+      "sha256": "c60f89cedb7740b5da0cfd36d763ad11e498bc9aae8b46566d0b8cc511e48065"
+    },
+    {
+      "tier": 4,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-04.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-04-20261104.png",
+      "approvedSha256": "38fd4a8a7b8fdfcff48e76c87ddd0b2558ed88ef0e29a5ac315e6dedba36892b",
+      "crop": [
+        202,
+        158,
+        1036,
+        1111
+      ],
+      "size": [
+        196,
+        224
+      ],
+      "sha256": "94710231271677f515c1444844dc61e05697f60c15af1e93f1ab274b3911f963"
+    },
+    {
+      "tier": 5,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-05.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-05-20261104.png",
+      "approvedSha256": "8cd5be9beffef1a4aa4e3f1e6669d7f9edc801aa73bd32a0f207e7b7cd309a39",
+      "crop": [
+        142,
+        98,
+        1093,
+        1139
+      ],
+      "size": [
+        205,
+        224
+      ],
+      "sha256": "3c0353f34904636c191b09ad9431f81ac22117b6c624c28d4346e7b554675da9"
+    },
+    {
+      "tier": 6,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-06.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-06-20261104.png",
+      "approvedSha256": "5518a074b6828c9d9d8c0cb6560bb6e11de0d5e3eba4696980ef4cc30478a069",
+      "crop": [
+        142,
+        213,
+        1112,
+        1065
+      ],
+      "size": [
+        224,
+        197
+      ],
+      "sha256": "245e671bdf184eaf7c306cfe5ebc38c48169bc7aaa9c5154779a817ae6f13260"
+    },
+    {
+      "tier": 7,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-07.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-07-20261104.png",
+      "approvedSha256": "aa5ba89e6d5c6f2dc88597da2a600d724105be9409921f5e747d1a28830f1a69",
+      "crop": [
+        135,
+        90,
+        1118,
+        1160
+      ],
+      "size": [
+        206,
+        224
+      ],
+      "sha256": "68475a3a1dbfb8c57c2c92f4b4ba5b68f3c14ab49c4c8e8925fad6c2bc2fff09"
+    },
+    {
+      "tier": 8,
+      "master": "art-source/accessories/recovery-stones-installed-20261104/tier-08.png",
+      "runtime": "assets/resources/art/backpack/icons/recovery-stone-tier-08-20261104.png",
+      "approvedSha256": "c40e1aab4f0d2a1fd119adc714db5264a6d1b3eac890242032cf600d1e0f964e",
+      "crop": [
+        189,
+        59,
+        1115,
+        1163
+      ],
+      "size": [
+        188,
+        224
+      ],
+      "sha256": "118409e0420df515c2a9de330ee1c6d6d60bcad77118c71eaf61c780cb6d27a5"
+    }
+  ]
+}

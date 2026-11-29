@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "guards": [
+    {
+      "tool": "town-terrain-edges.py",
+      "operation": "install",
+      "rejected": true,
+      "reason": "Install once"
+    },
+    {
+      "tool": "town-natural-approved.py",
+      "operation": "install",
+      "rejected": true,
+      "reason": "Already installed"
+    },
+    {
+      "tool": "mengzhong-map.py",
+      "operation": "assemble",
+      "rejected": true,
+      "reason": "Current approved town is protected"
+    },
+    {
+      "tool": "return-to-town.py",
+      "operation": "install",
+      "rejected": true,
+      "reason": "Current approved town is protected"
+    },
+    {
+      "tool": "town-interactions.py",
+      "operation": "install",
+      "rejected": true,
+      "reason": "Approved natural town is current"
+    },
+    {
+      "tool": "town-interactions.py",
+      "operation": "finish",
+      "rejected": true,
+      "reason": "Approved natural town is current"
+    }
+  ]
+}

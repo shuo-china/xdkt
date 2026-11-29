@@ -1,0 +1,11 @@
+Project 鹿后腿衔接调整 deer-thigh-20261101
+
+针对用户指出后大腿偏粗、与身体连接生硬，调整前后两条后腿的原生蒙皮顶点。
+以臀部至膝部的骨骼轴线为参照，横向收细最大参数为 38%，沿腿长平滑渐变回原形，臀部上方和膝部下方自然衔接。
+主身体网格仅作用于后腿区域；没有更改纹理、骨骼、权重、UV、动画字节或脚部挂点。
+原运行文件仅 Deer.skel / DeerPixels.skel 两份变化。红蛇、鸡及 Demo 不变。
+
+工具 tools/deer-thigh.cjs，公共 monster-hurt-build.cjs 持续调用，避免重新导出恢复旧形体。
+修改前两份骨骼、图集描述、全部动作页与 assets 哈希位于 art-source/monsters/deer-thigh-20261101/。
+前后姿态、浏览器检查位于 reports/deer-thigh-20261101/。
+完整展示继续使用 /monster-actions-preview.html，受击对照页同步最新模型。

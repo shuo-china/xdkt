@@ -1,0 +1,18 @@
+{
+  "revision": "monster-five-actions-20261105",
+  "source": "art-source/monsters/monster-five-actions-20261105/registration.json",
+  "report": "reports/monster-five-actions-20261105/verification.json",
+  "activeMonsterCount": 28,
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "die",
+    "hurt"
+  ],
+  "newHurtCount": 15,
+  "archivedOriginals": "art-source/monsters/monster-five-actions-20261105/before",
+  "documentation": "docs/monster-five-actions-20261105.txt",
+  "summary": "reports/monster-five-actions-20261105/summary.json",
+  "publicPromptVersion": "1.6"
+}

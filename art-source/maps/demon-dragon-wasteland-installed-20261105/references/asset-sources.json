@@ -1,0 +1,310 @@
+[
+  {
+    "id": "wall-a",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      125,
+      97,
+      385,
+      454
+    ],
+    "uniformScale": 1,
+    "worldWidth": 4.34,
+    "sha256": "1d93f9d2d723f3b9a67f9844a5e7b33b9337dfd4c3027c0f8b145159795e52eb",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "wall-b",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      58,
+      88,
+      450,
+      458
+    ],
+    "uniformScale": 1,
+    "worldWidth": 5.88,
+    "sha256": "ddf1a3bd56cced35cd3c908c97d3cfbbdb6f0b324a9931c2656570adb5f1c409",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "wall-c",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      128,
+      97,
+      372,
+      454
+    ],
+    "uniformScale": 1,
+    "worldWidth": 3.9199999999999995,
+    "sha256": "bdfeb18cf56582bc3d821262f85d185c9ffe1b0f9d0253a3904ed0fa659e5761",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "stones",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      100,
+      155,
+      426,
+      360
+    ],
+    "uniformScale": 1,
+    "worldWidth": 2.2399999999999998,
+    "sha256": "3d2eb798ca2954da551719e6b251b38e2259a885ab57f014b1fd7522e6a026b7",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "grass",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      110,
+      159,
+      368,
+      346
+    ],
+    "uniformScale": 1,
+    "worldWidth": 1.1199999999999999,
+    "sha256": "1f015e7b0e8fec53f7f8e62efb7fb4f32cd908065a1974449496d4220fd5277a",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "cracked",
+    "sheet": "geology-generated.png",
+    "sheetSHA256": "820217cd3c926c1140f80ac1068725a58ea8693e9ab29f70416995970f5bb0e1",
+    "cell": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      0,
+      129,
+      489,
+      400
+    ],
+    "uniformScale": 1,
+    "worldWidth": 5.6,
+    "sha256": "cc09ba01901175ad2bc32a7bc3536a23510bd42d70074a08a8ada9f9dcad76fc",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "dead-tree",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      0,
+      0,
+      384,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      108,
+      149,
+      295,
+      430
+    ],
+    "uniformScale": 1,
+    "worldWidth": 6.58,
+    "sha256": "fbb0c6144645efa5bf29a80f0812622799fc16f7dafe3abba2f73490a99440dc",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "red-tree",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      384,
+      0,
+      768,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      24,
+      76,
+      363,
+      454
+    ],
+    "uniformScale": 1,
+    "worldWidth": 13.44,
+    "sha256": "99d4fee83688cf32b8092c4436d835a258efc87b2a538c340bc75e8c71040287",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "ribs",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      768,
+      0,
+      1152,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      65,
+      247,
+      324,
+      382
+    ],
+    "uniformScale": 1,
+    "worldWidth": 6.16,
+    "sha256": "82045c7309fdf2de49b42d49132bab1fb1e194fd5c8871f7e1d2f8029fa6f72a",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "marker",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      1152,
+      0,
+      1536,
+      512
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      105,
+      187,
+      283,
+      393
+    ],
+    "uniformScale": 1,
+    "worldWidth": 2.8,
+    "sha256": "8434d1b71c13be9ed5a37722c510decdc13fd31af621fa4d9f846dae72100d08",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "ruin-up",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      0,
+      512,
+      384,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      52,
+      147,
+      340,
+      346
+    ],
+    "uniformScale": 1,
+    "worldWidth": 7.699999999999999,
+    "sha256": "d61e71cc9b5ff1d942ccc6025634a20728cf7e1929c3ad3ec30281cc168e3a2a",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "ruin-down",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      384,
+      512,
+      768,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      52,
+      145,
+      340,
+      345
+    ],
+    "uniformScale": 1,
+    "worldWidth": 7.699999999999999,
+    "sha256": "5cde69e29c5fa1445f4e217a706d38d8aa8a5486291b6cf216c260cf61ca23cd",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "stump",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      768,
+      512,
+      1152,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      55,
+      166,
+      331,
+      327
+    ],
+    "uniformScale": 1,
+    "worldWidth": 3.2199999999999998,
+    "sha256": "64c9366bd8258ad5e4255a034040a8a8bb6e65e58a5b2f75cf6c53080fcabac4",
+    "alphaPreservedWithinCrop": true
+  },
+  {
+    "id": "bone-stones",
+    "sheet": "props-generated.png",
+    "sheetSHA256": "97871046097c4c1e80146ebb2129f40742b45e205c6737b7dfb95023d3ae4ca1",
+    "cell": [
+      1152,
+      512,
+      1536,
+      1024
+    ],
+    "alphaTrimThreshold": 12,
+    "crop": [
+      83,
+      162,
+      299,
+      308
+    ],
+    "uniformScale": 1,
+    "worldWidth": 2.38,
+    "sha256": "7f70f589c553baa2929521b63377f4934f70853e82fa33b925855f608dfc5f74",
+    "alphaPreservedWithinCrop": true
+  }
+]

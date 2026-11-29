@@ -1,0 +1,30 @@
+Project 金戒指外观替换 · gold-ring-old-bracelet-20261112
+
+用户明确纠正：将旧版13件总览中的第03项金手镯形象接入游戏，作为金戒指的新外观，替换当前金戒指贴图。
+
+采用上一份旧版归档的原PNG：outputs/project-bracelets-before-20261111-12/原PNG/03-金手镯.png。
+图源为inventory-redesign-20261110的旧金手镯final，SHA256：
+6a5fd20e847a923ea1ab2e4335c134f50404a455682fd04f5f40bc649df6cf7d。
+本次直接逐字节复制已确认的512×512 RGBA，不重绘、不旋转、不缩放、不重新编码；0生图、0付费API。
+
+替换目标：assets/resources/art/backpack/redesign-20261110/ring-gold-ring-8x-20261030.png。
+金戒指仍为戒指，原名称/稳定ID/成长品级/攻击1–1/rank/显示尺度/掉落倍率保留。
+仅1张运行PNG改变；其余4995项assets文件、装备目录原字节、目标meta/UUID及其余62项收据保持。
+实际金手镯装备未修改；本次不是用新金手镯资源替换，也没有把金戒指改成手镯分类。
+
+来源和旧版在art-source/ui/gold-ring-old-bracelet-20261112保存，before不可覆盖。
+inventory-redesign登记仅更新金戒指收据并保留previousApprovedReceipt；inventory-icons-active追加goldRingOverrideSource。
+resource-manifest仅更新目标资源行。历史13件旧版导出保留，不修改。
+
+验证通过：typecheck；Creator36和finish-build；完整63件装备源/运行/编译PNG字节一致；目标PNG与旧总览原PNG逐字节相同。
+Chrome隔离上下文1280×900、390×844、320×568三组：正常背包、背包详情、装备列表、装备详情、左戒穿戴、场景掉落、关闭和刷新通过。
+实际加载PNG的SHA256与本轮来源相同，各尺寸error/warn均0；正常背包预览前后存储相同。
+实拍：reports/gold-ring-old-bracelet-20261112/chrome-390-detail.png等。
+
+未刷新或修改用户正式浏览器/存档；未测实体手机或完整经济。无TS/玩法变化，未重复未改TS单元测试。
+本次不重复此前已记录的全资源monster-pixels旧来源登记失败项，不声称全资源校验通过。
+
+复核：python -X utf8 tools/gold-ring-old-bracelet.py verify 或 compiled。
+全部装备：python -X utf8 tools/inventory-redesign.py compiled。
+浏览器：node reports/gold-ring-old-bracelet-20261112/browser-check.cjs。
+游戏入口：http://127.0.0.1:9400/；刷新后背包/装备/掉落中的金戒指共用这张新贴图。

@@ -1,0 +1,75 @@
+{
+  "version": "project-equipment-drop-pillar-20261102",
+  "source": "Demo equipment-drop-pillar-20261102",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-drop-pillar-topheroes.png",
+      "master": "art-source/effects/equipment-drop-pillar-20261102/equipment-drop-pillar-topheroes.png",
+      "sha256": "82adcfa457982e6a57ddc547ff4f4b17a16e3d01279a4d2d46a0841f3bce6898"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-drop-selected-pillar.png",
+      "master": "art-source/effects/equipment-drop-pillar-20261102/equipment-drop-selected-pillar.png",
+      "sha256": "d321f80cacb8640dc9629184b85bf4c6ed59480d488ab5e17cde90e356a59811"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-drop-flow.effect",
+      "master": "art-source/effects/equipment-drop-pillar-20261102/equipment-drop-flow.effect",
+      "sha256": "75a0171314e5715ad5332ac2f106d122fc4673bad075a909204fe7b04aa3d314"
+    }
+  ],
+  "scope": "Presentation only; purple and gold effects; no inventory economy",
+  "tierMapping": {
+    "入门": "brown/no-effects",
+    "成长": "green/no-effects",
+    "进阶": "blue/no-effects",
+    "名器": "purple",
+    "王者": "gold",
+    "天龙": "gold"
+  },
+  "inventoryGeometry": {
+    "cellSize": 112,
+    "baseFrame": [
+      400,
+      400
+    ],
+    "source": "Project EquipmentPresentation.equipmentIconLayout"
+  },
+  "timings": [
+    0.3,
+    0.5,
+    0.3
+  ],
+  "maxDrops": 24,
+  "maxParticlesPerDrop": 18,
+  "inventoryRewards": false,
+  "newImageGenerations": 0,
+  "dropGeometry": {
+    "version": "equipment-drop-derived-scale-20261102",
+    "width": "item.width * dropEquipmentPixelDensity(item.kind)",
+    "height": "item.height * dropEquipmentPixelDensity(item.kind)",
+    "worldScale": "sceneEffectDensity()",
+    "inventoryFitApplied": false,
+    "inventoryUnchanged": true,
+    "effectRelativeToDemo": 1,
+    "iconShift": 10,
+    "iconLift": 31,
+    "inventoryYOffsetApplied": false,
+    "iconY": "visualCenterY + sourceDisplayOffsetY * dropEquipmentPixelDensity(item.kind) + 31",
+    "visualCenter": [
+      1.5104895104895104,
+      5.387755102040816
+    ],
+    "iconX": "visualCenterX + sourceDisplayOffsetX * dropEquipmentPixelDensity(item.kind) + 10",
+    "visualCenterSource": "Preserved approved Project optical registration; no runtime Demo catalog dependency",
+    "displaySettings": "assets/scripts/DisplaySettings.ts",
+    "registration": "art-source/effects/equipment-drop-derived-scale-20261102/registration.json",
+    "equipmentSourceExtent": 100,
+    "equipmentDisplayExtent": 38,
+    "effectSourceExtent": 100,
+    "effectDisplayExtent": 82,
+    "weaponSourceExtent": 100,
+    "weaponDisplayExtent": 46,
+    "equipmentDensity": "dropEquipmentPixelDensity(item.kind): weapon 46/100, other kinds 38/100; common dropEquipment multiplier"
+  }
+}

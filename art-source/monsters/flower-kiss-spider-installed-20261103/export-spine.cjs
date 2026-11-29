@@ -1,0 +1,8 @@
+/** Export the approved live WebGL rig without changing its component art or poses. */
+const fs=require('fs'),path=require('path'),{chromium}=require('E:/game/Project/node_modules/playwright');const R=__dirname;
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true}),p=await b.newPage();await p.goto('file:///'+R.replaceAll('\\','/')+'/index.html');await p.waitForFunction(()=>window.__ready);
+ const model=await p.evaluate(()=>{const floor=455,fps=30,rnd=x=>Math.round(x*1000)/1000;preview.pause();const geometry={};
+ for(const id of order){const m=meshes[id],triangles=[];for(let i=0;i<m.indices.length;i+=3)triangles.push(m.indices[i],m.indices[i+2],m.indices[i+1]);geometry[id]={size:m.part.size,points:m.points,uvs:m.points.flatMap(pt=>[pt[0]/m.part.size[0],pt[1]/m.part.size[1]]),triangles};}
+ function sample(id,p){const s=state(id,p),ts=transforms(id,p,s);return Object.fromEntries(order.map(name=>[name,meshes[name].points.flatMap(pt=>{const q=ts[name](pt);return[rnd(q[0]),rnd(floor-q[1])]})]));}
+ const actions={};for(const a of rig.actions){const n=Math.ceil(a.duration*fps);actions[a.id]={duration:a.duration,frames:Array.from({length:n+1},(_,i)=>({time:rnd(i*a.duration/n),meshes:sample(a.id,i/n),joints:preview.sample(a.id,i/n).legs.map(l=>({id:l.id,points:l.joints.map(v=>[rnd(v[0]),rnd(floor-v[1])])}))}))};}
+ return {version:'3.8',floor,fps,order,meshes:geometry,setup:sample('idle',0),actions};});fs.mkdirSync(path.join(R,'native-spine'),{recursive:true});fs.writeFileSync(path.join(R,'native-spine/sampled-meshes.json'),JSON.stringify(model));await b.close();console.log('Exported five approved flower spider actions at 30 fps.');})().catch(e=>{console.error(e);process.exit(1)});

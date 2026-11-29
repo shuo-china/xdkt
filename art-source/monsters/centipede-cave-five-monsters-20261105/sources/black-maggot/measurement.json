@@ -1,0 +1,48 @@
+{
+  "basis": "D6 standing original frames, alpha>0 and RGB max>24, excludes near-black baked shadow",
+  "trainer": {
+    "frame": 780,
+    "bodyHeight": 73
+  },
+  "target": {
+    "frame": 1500,
+    "width": 46,
+    "height": 44
+  },
+  "h": 0.6027397260273972,
+  "w": 0.6301369863013698,
+  "trainerGeneratedHeight": 320,
+  "targetSize": [
+    202,
+    193
+  ],
+  "masterSize": [
+    202,
+    193
+  ],
+  "generatedRawSize": [
+    1283,
+    1226
+  ],
+  "generatedBodyBounds": [
+    88,
+    102,
+    1207,
+    1055
+  ],
+  "assembledIdleBounds": [
+    121,
+    105,
+    324,
+    299
+  ],
+  "assembledIdleSize": [
+    203,
+    194
+  ],
+  "nativeSpineSize": [
+    202,
+    194
+  ],
+  "exportNormalization": "Independent axis registration to target dimensions; original generated whole and parts preserved without repainting."
+}

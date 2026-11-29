@@ -1,0 +1,247 @@
+{
+  "weapon": "木剑",
+  "generator": "built-in image_gen",
+  "status": "长度与主体宽度达标；握段约11x31px，低分辨率原型遮挡重建估测目标9x34px；末次微调被服务拒绝",
+  "source_binding": "原有参考绑定；开源参考图号，需以本客户端核对，不代表服务器属性",
+  "baseline_and_target_same_source": true,
+  "source_measurements": {
+    "baseline_length_px": 63,
+    "target_length_px": 63,
+    "body_region_y": [
+      0,
+      48
+    ],
+    "representative_width_region_y": [
+      16,
+      32
+    ],
+    "body_width_px": 3.0,
+    "body_max_width_px": 5,
+    "rigid_axis_endpoints": [
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        63
+      ]
+    ],
+    "r": 1,
+    "defined_wood_length": 192,
+    "body_multiplier": 2,
+    "target_length": 192,
+    "target_body_width": 18.285714285714285,
+    "target_body_width_rounded": 18,
+    "grip_source_width_estimate": 3,
+    "grip_source_length_estimate": 11,
+    "grip_width_target": 9,
+    "grip_length_target": 34,
+    "grip_note": "Reference palm hides part of the grip. 3x11 source pixels is a reconstruction estimate, not an accepted generated master. The target is the wooden sword itself, so this new result establishes its own contact region."
+  },
+  "preprocessing_file": "preprocess.json",
+  "target_body_width_exact": 18.285714285714285,
+  "target_body_width_rounded": 18,
+  "generated_images": [
+    {
+      "file": "木剑-首稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        513,
+        1302.5
+      ],
+      "grip_normalized": [
+        0.5009765625,
+        0.8479817708333334
+      ],
+      "contact_y": [
+        1190,
+        1415
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "note": "Manual location of actual narrow wooden contact section; source error about +/-4px."
+    },
+    {
+      "file": "木剑-二稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        511.5,
+        1297
+      ],
+      "grip_normalized": [
+        0.49951171875,
+        0.8444010416666666
+      ],
+      "contact_y": [
+        1180,
+        1414
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "note": "Manual location of actual narrow wooden contact section; source error about +/-4px."
+    },
+    {
+      "file": "木剑-生成原图.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "grip_center_px": [
+        511,
+        1294.5
+      ],
+      "grip_normalized": [
+        0.4990234375,
+        0.8427734375
+      ],
+      "contact_y": [
+        1175,
+        1414
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "note": "Manual location of actual narrow wooden contact section; source error about +/-4px."
+    }
+  ],
+  "highres_crop": {
+    "file": "木剑-高清裁切.png",
+    "source": "木剑-生成原图.png",
+    "crop_box": [
+      432,
+      23,
+      592,
+      1491
+    ],
+    "crop_offset": [
+      432,
+      23
+    ],
+    "size": [
+      160,
+      1468
+    ],
+    "grip_before_crop": [
+      511,
+      1294.5
+    ],
+    "grip_center_px": [
+      79,
+      1271.5
+    ],
+    "grip_normalized": [
+      0.49375,
+      0.8661444141689373
+    ]
+  },
+  "output": {
+    "file": "木剑.png",
+    "size": [
+      21,
+      192
+    ],
+    "length_px": 192,
+    "body_width": {
+      "median": 18.0,
+      "min": 18,
+      "max": 19,
+      "rows": [
+        49,
+        99
+      ],
+      "alpha_threshold": 128
+    },
+    "grip_width": {
+      "median": 11,
+      "min": 11,
+      "max": 11,
+      "rows": [
+        157,
+        180
+      ],
+      "alpha_threshold": 128
+    },
+    "contact_region_y": [
+      150.67029972752042,
+      181.9291553133515
+    ],
+    "contact_length_px": 31.25885558583107,
+    "grip_before_crop": [
+      10.36875,
+      166.29972752043597
+    ],
+    "crop_offset": [
+      0,
+      0
+    ],
+    "grip_center_px": [
+      10.36875,
+      166.29972752043597
+    ],
+    "grip_normalized": [
+      0.49375,
+      0.8661444141689373
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      21,
+      192
+    ],
+    "scale_x": 0.13125,
+    "scale_y": 0.1307901907356948
+  },
+  "preview": {
+    "file": "木剑-4倍预览.png",
+    "size": [
+      84,
+      768
+    ],
+    "grip_center_px": [
+      41.475,
+      665.1989100817439
+    ],
+    "grip_normalized": [
+      0.49375,
+      0.8661444141689373
+    ],
+    "crop_offset": [
+      0,
+      0
+    ]
+  },
+  "coordinate_system": "左上原点，x向右、y向下。裁后握点=裁前握点-裁切偏移。归一化=x/图宽,y/图高。缩小时逐轴乘实际整数画布缩放倍率。",
+  "grip_basis": "原型手部遮挡；9x34px来自3x11原像素的重建估测。目标本身为木剑，此新图的实际接触段是本图握点依据；未修改全局握持标准，未宣称经过人物手部验收。",
+  "export_method": "仅透明边裁切与整图等比缩小（宽度取整导致0.35%栅格误差），原图移除alpha<8的近透明噪点，缩小后移除alpha<16的微弱采样振铃；没有分段拼接或局部拉伸。",
+  "visual_notes": [
+    "保留棕色木质长直剑身、窄木柄与简洁端头。",
+    "用大块明暗、深棕描边表现厚度。",
+    "原图手部已忽略；阶梯毛刺未转成实体缺口。",
+    "外轮廓线在最终尺寸约1px。"
+  ],
+  "last_revision": {
+    "status": "blocked_by_image_service",
+    "category": "violence",
+    "request_id": "faa60b6a-e404-4c45-9e19-180d419f95ba",
+    "action": "握段宽度80→68原稿像素、可握长度约240→264原稿像素的微调",
+    "prompt_file": "生成提示词-握段微调.txt"
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-比例修正.txt",
+    "生成提示词-握段修正.txt",
+    "生成提示词-握段微调.txt"
+  ]
+}

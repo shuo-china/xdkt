@@ -1,0 +1,25 @@
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),ts=require('typescript');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
+const {Battle}=require('../assets/scripts/Battle.ts');
+const {parseMapCatalog,loadConfiguredMap,mapUrl}=require('../assets/scripts/MapCatalog.ts');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'reports/return-to-mengzhong-installed-20261105');
+const source=require('../assets/resources/data/maps/mengzhong.json'),data=require('../assets/resources/data/original.json');
+const catalog=parseMapCatalog(require('../assets/resources/data/map-catalog.json'));
+(async()=>{
+ const loads=[];
+ const loaded=await loadConfiguredMap(catalog,'mengzhong',async resource=>{loads.push(resource);return source});
+ assert.deepEqual(loads,['data/maps/mengzhong']);assert.equal(loaded.definition.mode,'safe');
+ assert.equal(catalog.defaultId,'noviceCamp');
+ const battle=new Battle(data,loaded.map),hp=battle.hero.hp;
+ assert.deepEqual({x:battle.hero.x,y:battle.hero.y},source.heroSpawn);
+ assert.ok(battle.canOccupy(battle.hero.x,battle.hero.y,battle.hero.radius));
+ for(let i=0;i<600000/battle.stepMs;i++)battle.step();
+ assert.equal(battle.units.length,1);assert.equal(battle.kills,0);assert.equal(battle.result,'playing');assert.equal(battle.hero.hp,hp);
+ assert.equal(battle.events.filter(e=>e.type==='death'||e.type==='hit'||e.type==='end').length,0);
+ battle.restart();assert.equal(battle.units.length,1);assert.equal(battle.time,0);
+ const url=new URL(mapUrl(catalog,'mengzhong','http://127.0.0.1:9400/?map=centipedeCave&weapon=existing&outfit=existing'));
+ assert.equal(url.searchParams.get('map'),'mengzhong');assert.equal(url.searchParams.get('weapon'),'existing');
+ assert.throws(()=>mapUrl(catalog,'missing',url.href));
+ const report={passed:true,tenMinutesNoMonstersDamageVictory:true,validSpawn:true,restart:true,selectedMapOnlyLoaded:true,defaultForestPreserved:true};
+ fs.writeFileSync(path.join(out,'logic-validation.json'),JSON.stringify(report,null,2));console.log('PASS',report);
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,30 @@
+{
+  "revision": "lost-desert-empty-installed-20261104",
+  "installed": true,
+  "userRequest": "接入到Project；不要怪物。",
+  "sourceRevision": "lost-desert-native-square-20261104",
+  "sourceMap": "demo-source-map.json",
+  "assetHashes": "source-assets.json",
+  "worldSize": [
+    256,
+    256
+  ],
+  "pngs": 330,
+  "groundChunks": 256,
+  "props": 1872,
+  "heroSpawnPreserved": true,
+  "collisionPreserved": true,
+  "monsters": 0,
+  "mode": "safe",
+  "defaultMap": "noviceCamp",
+  "runtimeTSChanges": 0,
+  "runtimeChanged": [
+    "assets/resources/data/map-catalog.json"
+  ],
+  "runtimeAdded": 663,
+  "runtimeDeleted": 0,
+  "newImageGeneration": 0,
+  "separatelyBilledAiApiCalls": 0,
+  "gameUrl": "http://127.0.0.1:9400/?map=lostDesert&rev=lost-desert-empty-installed-20261104",
+  "limitations": "Static water/dust/fire inherited from Demo. No cross-map portal rules. Touch is CDP simulated; no physical phone testing. Codex open only queues a browser view and is not IAB screenshot confirmation."
+}

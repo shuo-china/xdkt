@@ -1,0 +1,452 @@
+{
+  "weapon": "斩马刀",
+  "generator": "built-in image_gen",
+  "selected": "斩马刀-共轴v8.png",
+  "source_measurements": "预处理.json",
+  "source_prompt": "生成提示词-共轴v8握段微调.txt",
+  "source_drawing": "斩马刀-共轴v8-原图.png",
+  "source_drawings_grips": "继续生成稿-逐图握点.json",
+  "original_wood_reference_length": 63,
+  "original_target_reference_length": 107,
+  "r": 1.6984126984126984,
+  "defined_wood_length_px": 192,
+  "target_rigid_length_px": 326,
+  "body_width_multiplier": 1.3,
+  "target_body_width_exact": 31.68598130841122,
+  "target_body_width_rounded": 32,
+  "shared_grip_target": {
+    "width_px": 11,
+    "usable_length_px": 31.25885558583107,
+    "basis": "Demo/art-source/weapons/wood-sword-192-width2-20261028/尺寸与握点.json"
+  },
+  "latest_user_requirement": "刀根、下半段刀身、刀柄共轴，上段保留弯尖；用户随后确认1像素偏差无所谓。",
+  "axis_tolerance_px": 1,
+  "axis_check_passed": true,
+  "actual_output": {
+    "file": "斩马刀-共轴v8.png",
+    "size": [
+      65,
+      329
+    ],
+    "grip_before_crop": [
+      113.74420190995907,
+      272.74147339699863
+    ],
+    "crop_offset": [
+      76,
+      0
+    ],
+    "grip_center_px": [
+      37.744201909959074,
+      272.74147339699863
+    ],
+    "grip_normalized": [
+      0.5806800293839858,
+      0.8290014388966523
+    ],
+    "crop_box": [
+      76,
+      0,
+      141,
+      329
+    ],
+    "alpha_bounds": [
+      0,
+      0,
+      65,
+      329
+    ],
+    "rigid_bounds_alpha128": [
+      3,
+      1,
+      62,
+      327
+    ],
+    "rigid_length_px": 326,
+    "contact_y": [
+      257.06412005457025,
+      288.418826739427
+    ],
+    "contact_length_px": 31.35470668485675,
+    "body_width": {
+      "rows": [
+        80,
+        159
+      ],
+      "alpha_threshold": 128,
+      "width_median": 33,
+      "width_min": 33,
+      "width_max": 33,
+      "center_median": 37.5,
+      "center_min": 37.5,
+      "center_max": 37.5
+    },
+    "grip_width": {
+      "rows": [
+        261,
+        285
+      ],
+      "alpha_threshold": 128,
+      "width_median": 12.0,
+      "width_min": 12,
+      "width_max": 12,
+      "center_median": 38.0,
+      "center_min": 38.0,
+      "center_max": 38.0
+    },
+    "axis_parts": {
+      "lower_blade": {
+        "rows": [
+          120,
+          208
+        ],
+        "alpha_threshold": 128,
+        "width_median": 33.0,
+        "width_min": 33,
+        "width_max": 34,
+        "center_median": 37.5,
+        "center_min": 37.5,
+        "center_max": 38.0
+      },
+      "blade_root": {
+        "rows": [
+          229,
+          237
+        ],
+        "alpha_threshold": 128,
+        "width_median": 27.0,
+        "width_min": 27,
+        "width_max": 30,
+        "center_median": 37.5,
+        "center_min": 37.5,
+        "center_max": 38.0
+      },
+      "grip": {
+        "rows": [
+          261,
+          285
+        ],
+        "alpha_threshold": 128,
+        "width_median": 12.0,
+        "width_min": 12,
+        "width_max": 12,
+        "center_median": 38.0,
+        "center_min": 38.0,
+        "center_max": 38.0
+      }
+    },
+    "common_axis_x": 37.5,
+    "axis_center_offsets_px": {
+      "lower_blade": 0.0,
+      "blade_root": 0.0,
+      "grip": 0.5
+    },
+    "axis_max_offset_px": 0.5
+  },
+  "images": [
+    {
+      "file": "斩马刀-共轴v8-原图.png",
+      "size": [
+        1044,
+        1507
+      ],
+      "grip_before_crop": [
+        538.5,
+        1240.5
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        538.5,
+        1240.5
+      ],
+      "grip_normalized": [
+        0.5158045977011494,
+        0.8231585932315859
+      ],
+      "contact_y": [
+        1170,
+        1311
+      ],
+      "contact_length_px": 141,
+      "contact_measurement_uncertainty_px": 2,
+      "alpha_bounds": [
+        27,
+        14,
+        1004,
+        1487
+      ],
+      "rigid_bounds_alpha128": [
+        381,
+        17,
+        650,
+        1483
+      ],
+      "source_sha256": "c8d44dd009404d857bea8963aea8bd3dce71c17036c442aebb1bf841e5d86f35"
+    },
+    {
+      "file": "斩马刀-共轴v8-高清裁切.png",
+      "size": [
+        977,
+        1473
+      ],
+      "grip_before_crop": [
+        538.5,
+        1240.5
+      ],
+      "crop_offset": [
+        27,
+        14
+      ],
+      "grip_center_px": [
+        511.5,
+        1226.5
+      ],
+      "grip_normalized": [
+        0.5235414534288638,
+        0.8326544467073999
+      ],
+      "crop_box": [
+        27,
+        14,
+        1004,
+        1487
+      ]
+    },
+    {
+      "file": "斩马刀-共轴v8.png",
+      "size": [
+        65,
+        329
+      ],
+      "grip_before_crop": [
+        113.74420190995907,
+        272.74147339699863
+      ],
+      "crop_offset": [
+        76,
+        0
+      ],
+      "grip_center_px": [
+        37.744201909959074,
+        272.74147339699863
+      ],
+      "grip_normalized": [
+        0.5806800293839858,
+        0.8290014388966523
+      ],
+      "crop_box": [
+        76,
+        0,
+        141,
+        329
+      ],
+      "alpha_bounds": [
+        0,
+        0,
+        65,
+        329
+      ],
+      "rigid_bounds_alpha128": [
+        3,
+        1,
+        62,
+        327
+      ],
+      "rigid_length_px": 326,
+      "contact_y": [
+        257.06412005457025,
+        288.418826739427
+      ],
+      "contact_length_px": 31.35470668485675,
+      "body_width": {
+        "rows": [
+          80,
+          159
+        ],
+        "alpha_threshold": 128,
+        "width_median": 33,
+        "width_min": 33,
+        "width_max": 33,
+        "center_median": 37.5,
+        "center_min": 37.5,
+        "center_max": 37.5
+      },
+      "grip_width": {
+        "rows": [
+          261,
+          285
+        ],
+        "alpha_threshold": 128,
+        "width_median": 12.0,
+        "width_min": 12,
+        "width_max": 12,
+        "center_median": 38.0,
+        "center_min": 38.0,
+        "center_max": 38.0
+      },
+      "axis_parts": {
+        "lower_blade": {
+          "rows": [
+            120,
+            208
+          ],
+          "alpha_threshold": 128,
+          "width_median": 33.0,
+          "width_min": 33,
+          "width_max": 34,
+          "center_median": 37.5,
+          "center_min": 37.5,
+          "center_max": 38.0
+        },
+        "blade_root": {
+          "rows": [
+            229,
+            237
+          ],
+          "alpha_threshold": 128,
+          "width_median": 27.0,
+          "width_min": 27,
+          "width_max": 30,
+          "center_median": 37.5,
+          "center_min": 37.5,
+          "center_max": 38.0
+        },
+        "grip": {
+          "rows": [
+            261,
+            285
+          ],
+          "alpha_threshold": 128,
+          "width_median": 12.0,
+          "width_min": 12,
+          "width_max": 12,
+          "center_median": 38.0,
+          "center_min": 38.0,
+          "center_max": 38.0
+        }
+      },
+      "common_axis_x": 37.5,
+      "axis_center_offsets_px": {
+        "lower_blade": 0.0,
+        "blade_root": 0.0,
+        "grip": 0.5
+      },
+      "axis_max_offset_px": 0.5
+    },
+    {
+      "file": "斩马刀-共轴v8-3倍预览.png",
+      "size": [
+        195,
+        987
+      ],
+      "grip_before_crop": [
+        113.23260572987722,
+        818.2244201909959
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        113.23260572987722,
+        818.2244201909959
+      ],
+      "grip_normalized": [
+        0.5806800293839858,
+        0.8290014388966525
+      ],
+      "display_scale": 3
+    },
+    {
+      "file": "斩马刀-共轴v8-3倍灰底预览.jpg",
+      "size": [
+        195,
+        987
+      ],
+      "grip_before_crop": [
+        113.23260572987722,
+        818.2244201909959
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        113.23260572987722,
+        818.2244201909959
+      ],
+      "grip_normalized": [
+        0.5806800293839858,
+        0.8290014388966525
+      ],
+      "display_scale": 3,
+      "purpose": "仅诊断预览，不是透明素材"
+    }
+  ],
+  "deviations": {
+    "body_width_from_exact": 1.3140186915887817,
+    "body_width_from_rounded": 1,
+    "grip_width": 1.0,
+    "contact_length": 0.09585109902567979
+  },
+  "coordinate_system": "左上角原点，x向右、y向下；裁后握点=裁前握点-裁切偏移；归一化=(x/图宽,y/图高)。连续坐标按像素边界单位记录。",
+  "measurement_note": "每张原图独立定位蓝色实际接触段；原稿边界约±2px，成品约±0.45px。轴线按alpha>=128轮廓横截面中点，比较下半直刀身、刀根、握段的中位数。",
+  "export": {
+    "source": "斩马刀-共轴v8-原图.png",
+    "source_rigid_bounds_alpha128": [
+      381,
+      17,
+      650,
+      1483
+    ],
+    "source_rigid_length_px": 1466,
+    "raw_alpha_crop_box": [
+      27,
+      14,
+      1004,
+      1487
+    ],
+    "uniform_scale": 0.22237380627557982,
+    "scale_x": 0.22237380627557982,
+    "scale_y": 0.22237380627557982,
+    "phase_y": 0,
+    "canvas_size": [
+      219,
+      329
+    ],
+    "final_crop_box": [
+      76,
+      0,
+      141,
+      329
+    ],
+    "method": "所有造型修改由内置image_gen绘制；本地仅作同一x/y倍率的仿射采样、4倍超采样缩小和全透明外行列裁切。不进行局部平移、局部缩放、非等比拉伸或alpha阈值清理。",
+    "length_note": "326px为alpha>=128实物刚性长度；文件高度另含完整抗锯齿边缘，不将二者混同。"
+  },
+  "comparison": {
+    "file": "斩马刀-共轴v8与木剑-同尺度对比.png",
+    "display_scale": 3,
+    "sprite_position": [
+      350,
+      133
+    ],
+    "weapon_grip_on_comparison": [
+      463.2326057298772,
+      951.2244201909959
+    ]
+  },
+  "retained_versions": [
+    "斩马刀.png",
+    "斩马刀-三稿.png",
+    "斩马刀-共轴v1-原图.png",
+    "斩马刀-共轴v3-原图.png",
+    "斩马刀-共轴v4-原图.png",
+    "斩马刀-共轴v5-原图.png",
+    "斩马刀-共轴v6-原图.png",
+    "斩马刀-共轴v7-原图.png"
+  ],
+  "game_integration": "已追加到游戏武器清单，ID为zhanmadao-326-width13-coaxial-v8-20261028；接入详情见同目录integration.json。"
+}

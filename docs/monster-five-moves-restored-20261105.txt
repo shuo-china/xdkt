@@ -1,0 +1,15 @@
+Project 五怪移动恢复 — 2026-11-05
+
+用户要求狼、血僵尸、虹魔猪卫（原文“红魔诸位”）、魔龙力士、祖玛卫士的走路方式改回去。
+五只恢复到上轮七怪走路修订之前的move，取monster-walk-gaits-20261105/before不可变原件，并与monster-five-actions-20261105的已安装SHA256交叉核对。这是原有奔跑素材对应的单一move，不再采用新制作的支撑式走路；没有额外新增run或walk入口。
+五只恢复后的完整骨架文件与上述原件逐字节一致。恢复前后除move以外的四条动画载荷以及骨架setup相同。原本新增的hurt保持，五动作idle/move/attack/die/hurt保持。
+祖玛雕像和沃玛教主继续使用monster-walk-gaits-20261105的走路修正，两个当前骨架SHA256完全不变。其他21只、全部PNG/atlas、模型大小、运行TS、地图阵容、移动速度、碰撞、命中、经济、武器和Demo保持。
+
+范围：仅5个现有Pixels.skel文件修改，0运行增删，0生图/API。撤回的新步态文件另存本目录before，先前源稿与报告保留。
+来源：actions-active、monster-review-active、nine-map-rosters-active的movementSource指本次registration，包含5恢复+2保留的有效来源清单；两位首领自身active保留其原走路修正来源。
+工具：monster-five-moves-restored.cjs install/verify；安装拒重复并检查基线，旧步态builder拒覆盖此次恢复，旧动作核对转发当前来源。
+
+验证：4396资源通过；Creator36与finish-build通过；84编译资源以及5份完整TS源码映射一致。独立运行时7只全部五动作共1327姿态有限，五只当前文件与旧动作原件字节相同，两首领与修正稿字节相同。只改动画资源，本轮不重复运行未改动的战斗TS单元测试。
+浏览器结果见reports同名browser-validation.json；使用隔离Chrome桌面/390与Edge320检查7只五动作、双向、暂停/重播/关闭/刷新，核对恢复后的移动时长与两首领修正。未操作用户正式页面/存档，未测实体手机/原生触摸或本轮完整经济。
+
+当前预览：http://127.0.0.1:9400/monster-actions-preview.html?rev=monster-five-moves-restored-20261105

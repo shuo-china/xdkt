@@ -1,0 +1,40 @@
+{
+  "revision": "magic-dragon-fire-map-20261105",
+  "approvedSource": "E:\\game\\outputs\\magic-dragon-lord-lgl-20261105",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLord.png",
+      "master": "art-source/monsters/magic-dragon-fire-map-20261105/masters/MagicDragonLord.png",
+      "sha256": "bc8c21a26784e3d82754cd0e652022499efa67c703e55988264e27453cd820af"
+    },
+    {
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.atlas",
+      "master": "art-source/monsters/magic-dragon-fire-map-20261105/masters/MagicDragonLordPixels.atlas",
+      "sha256": "1b52e7b8f8e33e6c52724753feb3bf3704f978fcd26b1c52d6f6aa12c640cc33"
+    },
+    {
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "master": "art-source/monsters/magic-dragon-fire-map-20261105/masters/MagicDragonLordPixels.json",
+      "sha256": "ac4998a7926633d6ab5140be1fdd8e0a9a0aae56497d318610423ef249e65702"
+    }
+  ],
+  "rgbaParts": 9,
+  "jointNodes": 25,
+  "conversion": "Spine 3.8 unweighted deform meshes sampled from the approved renderer at 30 fps; original 25 joint hierarchy retained as animated markers, not native M bones.",
+  "body": [
+    948,
+    754
+  ],
+  "trainerBase": 320,
+  "map": "scorchingCanyon",
+  "spawns": [
+    {
+      "x": -118.25,
+      "y": 6.25
+    }
+  ],
+  "combat": "Existing integration values HP150/attack8/speed1.55/400ms contact/5s respawn; special clip retained without inventing a special-skill trigger.",
+  "attackPlayback": 1.18,
+  "death": "1.4s animation, hold through2.1s, fade to2.8s",
+  "generationCalls": 0
+}

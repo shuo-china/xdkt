@@ -1,0 +1,60 @@
+{
+  "method": "Legacy weighted skeleton and mesh, reskinned with generated atlas; mirrored and uniformly calibrated in root binding. Native old walk/idle/attack/die/run payloads byte-identical. Hurt resampled from original at .55s.",
+  "rootBefore": {
+    "rotation": 0,
+    "x": 0,
+    "y": 13.918604850769043,
+    "scaleX": 0.42554304003715515,
+    "scaleY": 0.42554304003715515,
+    "shearX": 0,
+    "shearY": 0,
+    "length": 0
+  },
+  "rootAfter": {
+    "rotation": 0,
+    "x": -10.575000000000001,
+    "y": 6.954360699653626,
+    "scaleX": -0.5000130720436573,
+    "scaleY": 0.5000130720436573,
+    "shearX": 0,
+    "shearY": 0,
+    "length": 0
+  },
+  "normalization": 1.175,
+  "bodyTargetHeight": 188,
+  "originalBodySize": [
+    154,
+    160
+  ],
+  "bones": 19,
+  "retimedHurt": {
+    "from": 0.30000001192092896,
+    "to": 0.55
+  },
+  "animations": [
+    {
+      "name": "attack",
+      "duration": 0.7666666507720947
+    },
+    {
+      "name": "die",
+      "duration": 1.1666666269302368
+    },
+    {
+      "name": "idle",
+      "duration": 1
+    },
+    {
+      "name": "run",
+      "duration": 0.6666666865348816
+    },
+    {
+      "name": "walk",
+      "duration": 1
+    },
+    {
+      "name": "hurt",
+      "duration": 0.550000011920929
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "revision": "woma-forest-natural-integration-20261114",
+  "runtimeMapId": "womaForestTemple",
+  "name": "沃玛寺庙",
+  "runtimeMap": "assets/resources/data/maps/woma-forest-temple.json",
+  "world": [
+    144,
+    144
+  ],
+  "source": [
+    9216,
+    9216
+  ],
+  "pixelsPerWorld": 64,
+  "runtimeTextures": {
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-0.png": "2b426eba8cf34f47a3b727389a844182657134865e44dcea32ba97a5e27905d7",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-1.png": "b0aef65cf0534787d5a7419995924b539d6bc6497dce562652c4a95a9ac1295f",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-2.png": "53538c041cf954fb41b1533b84d87e8b8092b4aa02f744abdd2f7fc59a1b980a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-3.png": "10e9be0c00c00533fa1f998dfc43304f538721cf7ae5a25450c6e3ead6bfbdce",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-4.png": "f0e0adb1861f732615d19bb1947b600b11b44a80f69c0e7564354aec43ec3fc3",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-5.png": "240c972e4f4ccae40f7435bbc4cffceaeeaf1686651d7e5bf0b8df4a4004b1cb",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-6.png": "1d4dff199c411c663fbae4cfe9171078415de89086ba7456c8048a59f32afbf2",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-7.png": "3fd72fbec5a2e25fdaacec2727aef73934927ba194fbf20c57dc12764ea27214",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-0-8.png": "a6f0c8c598a32f92c8a8c59a91d0d6857e67ed894ed20b9d0ce5679b957f5881",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-0.png": "0b554a546d98d7ce39d90d117fd632973908693b113331dfb06eeb86657e29d6",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-1.png": "49ef60c070391b1c2cdcc98d3ff543b864cfd7757aca81af993996a761cf3cea",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-2.png": "c05a9ca5e911f3a087d818d891d10115a72ffbc201bff5016b42006f0821be1b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-3.png": "1d1c20f100803abd5fcafe271b50ed8c3210f3e348df2800ff518a5fce6a9309",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-4.png": "8d7f450b9ad734e93b3412f6a137a277cce53bdaa1bb6436cc9cb5f3dccf1e08",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-5.png": "88a233b48e89680bba86ee2efb2673cb3051bc7ada949144d23c7bd49f269d9f",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-6.png": "206ca2244427183f8e314b46d991335d6101691eb9b48ab01d2082c4543f34c4",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-7.png": "3b5e9c799e9257ba25c69694d4de72df5012833908afeaadbabff26f0599ef54",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-1-8.png": "41b93102fbfc2ef3d0dbee0c07200806e17a847528a72cf59a677e206bb02329",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-0.png": "fc8f9f8ad0dccd19fd8c8625fcec957ec23e36b24529211b7f1a1a9688f05415",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-1.png": "c2e66826cdd882eb34f710111503d4c5ba9cb179d9e9b3f6f024be08c7280551",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-2.png": "d9cb39dad981a1bcfd457d64af0c29e5df0f1d721ff751e1644e8330a901f74f",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-3.png": "f3338c90c2a40a51a5fe5b1753421b8190313ea4a08f31369785c738b6c0a95e",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-4.png": "742b4f164a4a492f8fc6286e195f782374c4e8fe41ca9fa7b2e2ea69edbd3374",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-5.png": "a19947dda4bfd2b7bcc0037a8171c14fa8110228049fe49a9df4731dff09119c",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-6.png": "7d2b20d87b2570ad07fb38378f1c5570282435e39160dd3928886ba430f39686",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-7.png": "e24cf926873ca25b90008880e7fae821a51a0c6a078970a0c4177dc77acd0637",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-2-8.png": "adeca04f5338c9097491d9b498fa2a59e8fba2cef6fcd2883df27ceb7c04bb89",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-0.png": "5bbee842e18552928815d97c6cab9fa3457134c812dd2c5d2b33cd0286224435",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-1.png": "0eef241147beb0a9f38207f862a136d450ed9592e1f544c82f7aa6582eac2de1",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-2.png": "e950fa18bda0aebbd813105e72058715b15c77445ae6e36df1f7647b29c8ee22",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-3.png": "1e9761c5331c451701ee1342e648799cd0080c626f2671849ec7be37ffecd521",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-4.png": "3a5954dfb5025ea1a1eaef7f34b9c52b1cdbccbd0de51c071bde6951beb69812",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-5.png": "a3dfc1c1dbf023791714277101e4605637c186b286b5f89e199c4d18d5423e86",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-6.png": "762edf853dc36a3bc95a3f540f34c8a3f0a377d7ab3eb06d1f17caa898e53d02",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-7.png": "7a260d10a042903c685ba2a3e39b90ceb717b7c3967b5b75795a3f4668e17b77",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-3-8.png": "fe9b149fdde7560d86150c29846eacc26073cca39fd39ca27d5fab7e92b1d640",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-0.png": "6bbd9b0e48a0fd4d5b0239fc3cd18538934dabd8eff4778b53440fff46f6b9b9",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-1.png": "8aed2ec5a4f81480474867dfc31620509cf02c08a592421e390fab8eb67f23c9",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-2.png": "a2a9de9ee8b090ee22d02402a29436bdd0d060e48b4d16460cea86463bfa572b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-3.png": "e6d4c994de61e785461f71cffa4e1bc8849367a64dc77ce33b4b8ed06475f60c",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-4.png": "36fd07ab40381bf4dddc2e3d40bfb0636d5ff30da399872da451244afa542a13",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-5.png": "8edeba51a694ffbfb301368152c4d5ca37ae5413f8966274f15c64de473dbcf1",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-6.png": "3c771610ce0f1279ca8335c9b09a3867c28361293fb9177e2e418ef4d653e8ec",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-7.png": "310a1b64999bd1cd4e66fb6d2d9170cd9d08d7791c54c3e4757ac5e528d0a6c3",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-4-8.png": "8cf5b81b7a5a48db5bfca21872c84c5ee3606815e4628b73becff902b8751968",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-0.png": "baaa5dfad6ac18a9534317688be5a078f1bc8eeaa8771818c634b015d674b120",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-1.png": "37e2d4562a601c9f531cbb706e4cf0b0c481f8e15c0a535f21d55edec04cb47b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-2.png": "6768d1fdad28408abc9637e1601a8a07873ce37d9e205f49576b8cede1bb2915",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-3.png": "8127983bcd310d5b51f4c1db2059edeb9a388c6eefa2212e83558ef99e8c66ed",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-4.png": "53ae48aed4ce09225dae6185348e5a8b0f30f7aa00303f66ee01014416800520",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-5.png": "86ef291f4dedbc5f8aaf7bfe13e39bdde3bf6b26be71c2ecc4774aab6d7f355a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-6.png": "14df83776525f025ef61f58ee1e394624c8575caa1280f2fa7fbbe54a6655fd5",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-7.png": "b1725dd30f663ee5e9879c594f6087dcd73d8bfa2c6f04e06c29769472114ce0",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-5-8.png": "02fcad3d11fc80e079971e68c3362ce1e00ec91529e8e9c10f15848720978980",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-0.png": "c5407147d0ea3f0136586babe750210af94375ca74280e96aa91e0e88886dbbc",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-1.png": "76acc3b735d988e023a734636dcd1727e0db8ea58eee4ad2a0fb733d227cd21c",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-2.png": "9741b081b016885355126567bfd006ef7f9a2d8ede9dc553226af8ad6c672666",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-3.png": "0904ebb72c12a8de780907ae89f7efdecf4615746a5096145b477de808b12bf0",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-4.png": "51ba290e5e386479f7ef03918484c64495a50bfc7f51bf484062c0adbf7afef4",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-5.png": "24588f1ac63396dae849f8e91d5550b24114519b48275cff0cb53e10e4dc5668",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-6.png": "405c2ce625cd05fedcfab069366367c0ad2c0a0b8414c0bd2d10234fc668191e",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-7.png": "80f9ba6bac136ec16b6ae47d08cf107b2b808f805438aaad082102dd82b10adf",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-6-8.png": "a0aa8cc5cf422d1ccba089e8e16afc2da0aeebd1149e9c3c8b124abc9d83012b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-0.png": "f11d44db551d693a19de21e6fe0da8d7d94ed3478e1e8ef9b15496d77e12df6b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-1.png": "7957dc03e4633b0cc213d498c39f307d3f5a8c16abe0553fc8ef270bf75e2141",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-2.png": "22c06b48187c8b1980b5da2289bb232f0bcb779c16b15712d02ce75947fa43df",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-3.png": "b87e42088b3caf2f39675b674b3a0f147d661f794f44da382dcea99f4a6f3fcf",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-4.png": "045c3daf9c5fa5353512bc5406749f9484a48057a760c230b9946843b745b7ad",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-5.png": "0b792e652d3229ed60c0b1fd8b0e58b03319581d7520055b67b7bcc7c72f7693",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-6.png": "b933bec1fe10b9ee8da4c49f6ea21fee81cc6d5a3a2b3202a04182c3c7249ffb",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-7.png": "b16ba84477a93a0bb04156ea7c601e14cb2c941b4e615651234cab669c80b819",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-7-8.png": "610f575864dcc00a7bac9e4e7a5869c6fc04678bf97e47799f667cae0ba269b3",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-0.png": "b4321b139486d931145c51468f100b973c086f7b1c0f632073b97ae278c6ab8d",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-1.png": "17ed28f70db9c39d7314a9a35aba33f492348d507e8a0285006dc33f509aa31c",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-2.png": "7df17107d87deb146106da971ce782222e08f33c320e0d4e37743258ce2fac67",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-3.png": "8dc79e4dd4c0aaddb302ab84b96e2a9bd8218733b20532774fd32acf2bdc5cdb",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-4.png": "3542ffadc8a121f3a9a2a8297e3cc114156f4d88e242725f32f0afafdb21e2f2",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-5.png": "b052dfe3247e91b15ab02a93e7a88dedd7f0c219eb3a14dec4669fbb649887c3",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-6.png": "39ee2b204e020eca1c3ce8270fa93f85f579dcb3f8a1689352861bd6c891e22b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-7.png": "da59fba2ec83a06b1036fb84174488a3f7c4edec748f713f7ef778fda6f1b0d5",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/ground-8-8.png": "0b315593f48343704730251a9cc4672e854175107cceabdc2a46a7036b17780f",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/paving-patch.png": "ea8eb1e18deb32469af958bd143f535dcdaef7aa61cef76e312597d1e4daad7b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/pillar-broken.png": "0957bb2fc867d4d00e7d63d4802eb6605542a9b68523e1748fb88cc4efe3d38a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/pillar.png": "a645ae1a2117124d02ed2b5f2fb9c918fce786ddc4847ef3dc0e60ed7ec96f3e",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/rock-large.png": "c0741c387f446c91aba18f0a6c8c34f751da9827b047783b6b90a5f0f89d6ec0",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/rock-small.png": "f3f96c4e3e9a198bb8e7871f6ebb81c05262138a0678fda5ce0715106811fd4a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/tree-a.png": "1fbff092ac92f866d37004f1e9476a719aa9d4348d88d53b080336430c00c68e",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/tree-b.png": "aa5b50af00f0cd198024b9a10e7464edef16641ec49419b5f0513858f2e50cdd",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-curve.png": "e6f820b9df8de2383839125cf95c7ae089e847cc344e68219dcce481fffb915c",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-back-0.png": "705f251fbb2e41178fcafe3984a44b99d34a832b6acee0fb5eaba25d81c6c21a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-east-down-0.png": "1de67b728e6f532abca6c4245363f145392ee918668f21f0eec35dfd96500909",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-east-down-1.png": "f48d4036dd58e2f9a5c3c4ff16d24b30037aafd459902c024a99455cc236b236",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-east-up-0.png": "fc7fa819060f341433209b16181d7a23b462319b24c68e4b335c856092ef2a34",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-front-left-0.png": "a0ec27dca5f00614ad2d773538017c47b580e3ba8400c7730fc86face26cb676",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-front-right-0.png": "b7f3a613cb26027a6f8ed31699484ce8756688ad0c77c217501caa261d6a05dd",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-front-right-1.png": "7621b6e34c2523ea0b79f5922461f57023c432af7be61c3ab65f258a8795ea86",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-nw-0.png": "a1513f0b056a7071dc1ff99308ebccef1c287c548f6862264f22ab1b9dcad96b",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-west-down-0.png": "1de67b728e6f532abca6c4245363f145392ee918668f21f0eec35dfd96500909",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-west-down-1.png": "705f251fbb2e41178fcafe3984a44b99d34a832b6acee0fb5eaba25d81c6c21a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-west-mid-0.png": "fc213e52e97889e7719b4df7e8a4e259196cfe7e710952632166eafcbf92b547",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-ne-west-up-0.png": "a594c4376322e0b7e1e6fe19b934a95a28c82c0ad53653dd8138441ead2d3c1f",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-se-back-left-0.png": "fc213e52e97889e7719b4df7e8a4e259196cfe7e710952632166eafcbf92b547",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-se-back-right-0.png": "705f251fbb2e41178fcafe3984a44b99d34a832b6acee0fb5eaba25d81c6c21a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-se-front-0.png": "61d564150be10a124188d473fbf528ba1f262029842c0b5215d555e8abe84797",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-se-right-0.png": "705f251fbb2e41178fcafe3984a44b99d34a832b6acee0fb5eaba25d81c6c21a",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-west-back-left-0.png": "1fe68344611a21ef51477cb47b3f2fb7859add6637de0fe6e041a35ad440f9d9",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-west-back-right-0.png": "8d22439526bbf3a594466a360c25d305bfe76a7fec1e88e7c56b04b41e5543e9",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-west-front-0.png": "1fe68344611a21ef51477cb47b3f2fb7859add6637de0fe6e041a35ad440f9d9",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-west-left-down-0.png": "fc213e52e97889e7719b4df7e8a4e259196cfe7e710952632166eafcbf92b547",
+    "assets/resources/maps/woma-forest-natural-integration-20261114/wall-west-left-up-0.png": "61d564150be10a124188d473fbf528ba1f262029842c0b5215d555e8abe84797"
+  },
+  "generationCalls": 19,
+  "successfulCalls": 18,
+  "networkFailures": 1,
+  "art_source": "host_image",
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "props": 736,
+  "groundChunks": 81,
+  "landmarks": [
+    {
+      "name": "centre",
+      "requested": [
+        620,
+        595
+      ],
+      "source": [
+        619.0,
+        595.0
+      ],
+      "world": {
+        "x": -0.9186602870813516,
+        "y": 3.674641148325364
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "northeast-court",
+      "requested": [
+        829,
+        383
+      ],
+      "source": [
+        829.0,
+        383.0
+      ],
+      "world": {
+        "x": 23.19617224880382,
+        "y": 28.019138755980862
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "western-court",
+      "requested": [
+        380,
+        543
+      ],
+      "source": [
+        379.0,
+        543.0
+      ],
+      "world": {
+        "x": -28.478468899521538,
+        "y": 9.645933014354071
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "southeast-court",
+      "requested": [
+        821,
+        839
+      ],
+      "source": [
+        821.0,
+        839.0
+      ],
+      "world": {
+        "x": 22.27751196172248,
+        "y": -24.344497607655498
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "northwest-clearing",
+      "requested": [
+        231,
+        143
+      ],
+      "source": [
+        231.0,
+        143.0
+      ],
+      "world": {
+        "x": -45.473684210526315,
+        "y": 55.578947368421055
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "north-loop",
+      "requested": [
+        584,
+        169
+      ],
+      "source": [
+        583.0,
+        169.0
+      ],
+      "world": {
+        "x": -5.05263157894737,
+        "y": 52.5933014354067
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "northeast-clearing",
+      "requested": [
+        1035,
+        151
+      ],
+      "source": [
+        1035.0,
+        151.0
+      ],
+      "world": {
+        "x": 46.85167464114832,
+        "y": 54.66028708133972
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "east-loop",
+      "requested": [
+        1100,
+        371
+      ],
+      "source": [
+        1099.0,
+        371.0
+      ],
+      "world": {
+        "x": 54.200956937799035,
+        "y": 29.397129186602875
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "east-water-north",
+      "requested": [
+        944,
+        567
+      ],
+      "source": [
+        943.0,
+        567.0
+      ],
+      "world": {
+        "x": 36.28708133971291,
+        "y": 6.889952153110059
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "east-water-south",
+      "requested": [
+        880,
+        714
+      ],
+      "source": [
+        879.0,
+        713.0
+      ],
+      "world": {
+        "x": 28.9377990430622,
+        "y": -9.875598086124398
+      },
+      "displacementSourcePx": 1.4142135623730951
+    },
+    {
+      "name": "southeast-clearing",
+      "requested": [
+        1065,
+        1015
+      ],
+      "source": [
+        1065.0,
+        1017.0
+      ],
+      "world": {
+        "x": 50.29665071770334,
+        "y": -44.784688995215305
+      },
+      "displacementSourcePx": 2.0
+    },
+    {
+      "name": "south-loop",
+      "requested": [
+        665,
+        1120
+      ],
+      "source": [
+        665.0,
+        1119.0
+      ],
+      "world": {
+        "x": 4.36363636363636,
+        "y": -56.49760765550238
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "southwest-clearing",
+      "requested": [
+        239,
+        1057
+      ],
+      "source": [
+        239.0,
+        1057.0
+      ],
+      "world": {
+        "x": -44.55502392344498,
+        "y": -49.377990430622006
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "west-loop",
+      "requested": [
+        135,
+        755
+      ],
+      "source": [
+        135.0,
+        755.0
+      ],
+      "world": {
+        "x": -56.49760765550239,
+        "y": -14.698564593301427
+      },
+      "displacementSourcePx": 0.0
+    },
+    {
+      "name": "west-water-west",
+      "requested": [
+        220,
+        378
+      ],
+      "source": [
+        219.0,
+        377.0
+      ],
+      "world": {
+        "x": -46.85167464114833,
+        "y": 28.708133971291872
+      },
+      "displacementSourcePx": 1.4142135623730951
+    },
+    {
+      "name": "west-water-south",
+      "requested": [
+        320,
+        447
+      ],
+      "source": [
+        319.0,
+        447.0
+      ],
+      "world": {
+        "x": -35.36842105263158,
+        "y": 20.66985645933015
+      },
+      "displacementSourcePx": 1.0
+    },
+    {
+      "name": "west-water-east",
+      "requested": [
+        392,
+        376
+      ],
+      "source": [
+        391.0,
+        375.0
+      ],
+      "world": {
+        "x": -27.100478468899524,
+        "y": 28.937799043062206
+      },
+      "displacementSourcePx": 1.4142135623730951
+    }
+  ],
+  "protectedMaps": {
+    "assets/resources/data/map-catalog.json": "f61c6f3e216a73556d2969d29d4b23147c84b50db00e1b9985a289e271d3783e",
+    "assets/resources/data/maps/woma-temple.json": "6cfb828af88ae1a17fc85a23807dbc67e2b78042acf35658aef8a307daac1dc9",
+    "assets/resources/data/maps/mengzhong.json": "03bf4f647ff4e317816b8d7942feabaa1018252c16bf94254eefd0b222f3fba8",
+    "assets/resources/data/mengzhong-world-map.json": "d75a5660f3b07967ad8cd893b8c3d31ced4c7f8d41056262513e8b6d83da936a"
+  },
+  "concurrentProtectedUpdatesSinceStart": {
+    "assets/resources/data/maps/woma-temple.json": {
+      "before": "fbfc176f19ac8a49bc5f4b19ea791ebb863676390d12339046a5d29c11597d61",
+      "current": "6cfb828af88ae1a17fc85a23807dbc67e2b78042acf35658aef8a307daac1dc9"
+    }
+  },
+  "parentRevision": "zuma-individual-hd-tiles-20261113",
+  "wholeWallEndsPreserved": true,
+  "status": "accepted: complete visual sweep, native and standard navigation, primary gameplay and source/HTTP proofs passed",
+  "acceptance": {
+    "visual": "reports/woma-forest-natural-integration-20261114/visual-review.json",
+    "nav": "reports/woma-forest-natural-integration-20261114/nav-final/nav-report.json",
+    "native": "reports/woma-forest-natural-integration-20261114/native-navigation.json",
+    "browser": "reports/woma-forest-natural-integration-20261114/browser-validation.json",
+    "normal": "reports/woma-forest-natural-integration-20261114/primary-normal-validation.json",
+    "source": "reports/woma-forest-natural-integration-20261114/primary-complete-source-validation.json",
+    "history": "reports/woma-forest-natural-integration-20261114/qa-history-notices.json"
+  }
+}

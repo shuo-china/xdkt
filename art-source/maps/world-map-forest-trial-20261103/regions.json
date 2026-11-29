@@ -1,0 +1,130 @@
+[
+  {
+    "id": "birth-village",
+    "name": "出生地·新手村",
+    "x": 0.175,
+    "y": 0.8,
+    "landmark": [
+      0.18,
+      0.724
+    ],
+    "description": "木屋、田地与溪流小桥相伴，旅程从这座安静的小村庄开始。",
+    "theme": "village",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "newborn-forest",
+    "name": "森林试炼场",
+    "x": 0.43,
+    "y": 0.7,
+    "landmark": [
+      0.43,
+      0.63
+    ],
+    "description": "溪沟、岩岸和树带围出独立林地，开阔草地与环形小路适合野外试炼，石桥连接盟重城外。",
+    "theme": "forest",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "mengzhong",
+    "name": "盟重省",
+    "x": 0.5,
+    "y": 0.518,
+    "landmark": [
+      0.505,
+      0.431
+    ],
+    "description": "沙漠中的繁盛土城。回城、整备，再从中央传送入口踏上下一段旅程。",
+    "theme": "desert",
+    "current": true,
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "centipede-cave",
+    "name": "蜈蚣洞",
+    "x": 0.185,
+    "y": 0.245,
+    "landmark": [
+      0.18,
+      0.17
+    ],
+    "description": "荒岩层层起伏，幽暗洞口通向曲折而深邃的地下世界。",
+    "theme": "cave",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "woma",
+    "name": "沃玛",
+    "x": 0.168,
+    "y": 0.512,
+    "landmark": [
+      0.155,
+      0.417
+    ],
+    "description": "古老神殿藏在深绿树林之间，苔藓石阶尽头透出幽静微光。",
+    "theme": "forest",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "zuma",
+    "name": "祖玛",
+    "x": 0.715,
+    "y": 0.27,
+    "landmark": [
+      0.721,
+      0.211
+    ],
+    "description": "沙岩高地上的古老神殿，石像守望着残破的围墙。",
+    "theme": "temple",
+    "selected": true,
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "demon-dragon",
+    "name": "魔龙",
+    "x": 0.867,
+    "y": 0.493,
+    "landmark": [
+      0.861,
+      0.435
+    ],
+    "description": "枯树与巨大的龙形遗迹横亘荒原，远处矗立着破败城堡。",
+    "theme": "dark",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "stone-tomb",
+    "name": "石墓",
+    "x": 0.658,
+    "y": 0.66,
+    "landmark": [
+      0.657,
+      0.603
+    ],
+    "description": "半埋于黄沙的陵墓入口，石棺与守墓雕像环绕着通向地下的阶梯。",
+    "theme": "tomb",
+    "targetScene": null,
+    "enabled": false
+  },
+  {
+    "id": "fire-dragon",
+    "name": "火龙",
+    "x": 0.872,
+    "y": 0.728,
+    "landmark": [
+      0.873,
+      0.655
+    ],
+    "description": "石桥通向熔岩环绕的火山半岛，玄武岩深处藏着炽热龙巢。",
+    "theme": "volcanic",
+    "targetScene": null,
+    "enabled": false
+  }
+]

@@ -1,0 +1,287 @@
+{
+  "revision": "enhancement-unlimited-20261105",
+  "userInstruction": "装备强化无上限；成功率递减；属性按百分比累计后floor；费用递增；成功+1失败-1",
+  "rules": {
+    "version": 2,
+    "maxLevel": null,
+    "attributeBonusBpsPerLevel": 1800,
+    "successBaseWeight": 10,
+    "successLevelWeight": 1,
+    "goldGrowthOffset": 10,
+    "goldRoundingUnit": 100,
+    "yuanbaoFreeTargetLevels": 3,
+    "yuanbaoGoldScale": 5000,
+    "failureLevelLoss": 1,
+    "minimumLevel": 0,
+    "failureConsumesCost": true,
+    "baseCosts": [
+      {
+        "tier": "入门",
+        "kind": "weapon",
+        "gold": 5000
+      },
+      {
+        "tier": "入门",
+        "kind": "outfit",
+        "gold": 3800
+      },
+      {
+        "tier": "入门",
+        "kind": "bracelet",
+        "gold": 2500
+      },
+      {
+        "tier": "入门",
+        "kind": "ring",
+        "gold": 2500
+      },
+      {
+        "tier": "入门",
+        "kind": "necklace",
+        "gold": 2500
+      },
+      {
+        "tier": "成长",
+        "kind": "weapon",
+        "gold": 7500
+      },
+      {
+        "tier": "成长",
+        "kind": "outfit",
+        "gold": 5700
+      },
+      {
+        "tier": "成长",
+        "kind": "bracelet",
+        "gold": 3800
+      },
+      {
+        "tier": "成长",
+        "kind": "ring",
+        "gold": 3800
+      },
+      {
+        "tier": "成长",
+        "kind": "necklace",
+        "gold": 3800
+      },
+      {
+        "tier": "进阶",
+        "kind": "weapon",
+        "gold": 10000
+      },
+      {
+        "tier": "进阶",
+        "kind": "outfit",
+        "gold": 7500
+      },
+      {
+        "tier": "进阶",
+        "kind": "bracelet",
+        "gold": 5000
+      },
+      {
+        "tier": "进阶",
+        "kind": "ring",
+        "gold": 5000
+      },
+      {
+        "tier": "进阶",
+        "kind": "necklace",
+        "gold": 5000
+      },
+      {
+        "tier": "名器",
+        "kind": "weapon",
+        "gold": 15000
+      },
+      {
+        "tier": "名器",
+        "kind": "outfit",
+        "gold": 11300
+      },
+      {
+        "tier": "名器",
+        "kind": "bracelet",
+        "gold": 7500
+      },
+      {
+        "tier": "名器",
+        "kind": "ring",
+        "gold": 7500
+      },
+      {
+        "tier": "名器",
+        "kind": "necklace",
+        "gold": 7500
+      },
+      {
+        "tier": "王者",
+        "kind": "weapon",
+        "gold": 20000
+      },
+      {
+        "tier": "王者",
+        "kind": "outfit",
+        "gold": 15000
+      },
+      {
+        "tier": "王者",
+        "kind": "bracelet",
+        "gold": 10000
+      },
+      {
+        "tier": "王者",
+        "kind": "ring",
+        "gold": 10000
+      },
+      {
+        "tier": "王者",
+        "kind": "necklace",
+        "gold": 10000
+      },
+      {
+        "tier": "天龙",
+        "kind": "weapon",
+        "gold": 30000
+      },
+      {
+        "tier": "天龙",
+        "kind": "outfit",
+        "gold": 22500
+      },
+      {
+        "tier": "天龙",
+        "kind": "bracelet",
+        "gold": 15000
+      },
+      {
+        "tier": "天龙",
+        "kind": "ring",
+        "gold": 15000
+      },
+      {
+        "tier": "天龙",
+        "kind": "necklace",
+        "gold": 15000
+      }
+    ]
+  },
+  "attributeFormula": "floor(base * (10000 + 1800 * level) / 10000); exact integer division",
+  "successFormula": "10 / (10 + currentLevel)",
+  "goldFormula": "ceil(baseGold * (10 + currentLevel)^2 / 10000) * 100",
+  "yuanbaoFormula": "ceil(baseGold * max(0, currentLevel - 2)^2 / 5000)",
+  "failure": "Consume the entire quoted cost, reduce level by one, minimum zero",
+  "samplesEntryWeapon": [
+    {
+      "targetLevel": 1,
+      "successPercent": 100.0,
+      "gold": 5000,
+      "yuanbao": 0,
+      "totalBonusPercent": 18,
+      "expectedAttemptsFromZero": 1.0,
+      "expectedGoldFromZero": 5000,
+      "expectedYuanbaoFromZero": 0
+    },
+    {
+      "targetLevel": 3,
+      "successPercent": 83.33,
+      "gold": 7200,
+      "yuanbao": 0,
+      "totalBonusPercent": 54,
+      "expectedAttemptsFromZero": 3.64,
+      "expectedGoldFromZero": 22292,
+      "expectedYuanbaoFromZero": 0
+    },
+    {
+      "targetLevel": 5,
+      "successPercent": 71.43,
+      "gold": 9800,
+      "yuanbao": 4,
+      "totalBonusPercent": 90,
+      "expectedAttemptsFromZero": 7.465,
+      "expectedGoldFromZero": 55716,
+      "expectedYuanbaoFromZero": 7
+    },
+    {
+      "targetLevel": 6,
+      "successPercent": 66.67,
+      "gold": 11300,
+      "yuanbao": 9,
+      "totalBonusPercent": 108,
+      "expectedAttemptsFromZero": 10.011,
+      "expectedGoldFromZero": 82341,
+      "expectedYuanbaoFromZero": 24
+    },
+    {
+      "targetLevel": 8,
+      "successPercent": 58.82,
+      "gold": 14500,
+      "yuanbao": 25,
+      "totalBonusPercent": 144,
+      "expectedAttemptsFromZero": 17.029,
+      "expectedGoldFromZero": 168965,
+      "expectedYuanbaoFromZero": 127
+    },
+    {
+      "targetLevel": 10,
+      "successPercent": 52.63,
+      "gold": 18100,
+      "yuanbao": 49,
+      "totalBonusPercent": 180,
+      "expectedAttemptsFromZero": 28.261,
+      "expectedGoldFromZero": 335015,
+      "expectedYuanbaoFromZero": 446
+    },
+    {
+      "targetLevel": 12,
+      "successPercent": 47.62,
+      "gold": 22100,
+      "yuanbao": 81,
+      "totalBonusPercent": 216,
+      "expectedAttemptsFromZero": 47.833,
+      "expectedGoldFromZero": 668611,
+      "expectedYuanbaoFromZero": 1304
+    },
+    {
+      "targetLevel": 15,
+      "successPercent": 41.67,
+      "gold": 28800,
+      "yuanbao": 144,
+      "totalBonusPercent": 270,
+      "expectedAttemptsFromZero": 120.45,
+      "expectedGoldFromZero": 2076541,
+      "expectedYuanbaoFromZero": 5849
+    },
+    {
+      "targetLevel": 20,
+      "successPercent": 34.48,
+      "gold": 42100,
+      "yuanbao": 289,
+      "totalBonusPercent": 360,
+      "expectedAttemptsFromZero": 1228.429,
+      "expectedGoldFromZero": 25619636,
+      "expectedYuanbaoFromZero": 93879
+    }
+  ],
+  "baseOneValuesAtLevels0To6": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "existingSavePolicy": "Keep levels/currencies/equipment. Recompute attributes from base using new rule. Lazy separate enhancementRng on first attempt. Existing paid credits remain usable on success and failure.",
+  "numericStorage": "No gameplay level cap; reject values outside safe integer storage without charging",
+  "concurrentControls": {
+    "revision": "equipment-enhancement-five-tabs-direct-close-20261105",
+    "source": "art-source/ui/equipment-enhancement-five-tabs-direct-close-20261105/source.json",
+    "sharedFiles": [
+      "assets/scripts/EquipmentEnhancementModel.ts",
+      "assets/scripts/EquipmentEnhancementPanel.ts"
+    ],
+    "preserved": "Five categories, weapon default, NPC entry, direct close to scene"
+  }
+}

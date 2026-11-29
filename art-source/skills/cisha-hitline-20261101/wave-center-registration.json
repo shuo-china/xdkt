@@ -1,0 +1,46 @@
+{
+  "version": "cisha-hitline-20261101",
+  "atlasSha256": "f3fc5c12bec9ba3acfc9c9cc631b38b601faed69b203ddf53c82a239e6e2ac91",
+  "method": "On each original right cell, alpha > 0.5 and Rec709 luminance > 170; take the forward 20% of the bright mask x-range, weight centroid by (alpha*luminance)^2. Keep old longitudinal anchor x; put anchor y on this bright-head centerline. No PNG modification.",
+  "frames": [
+    {
+      "frame": 0,
+      "core": [
+        521.9748869638025,
+        390.1966677830981
+      ],
+      "anchor": [
+        350.7449333333334,
+        390.1966677830981
+      ],
+      "mirrorRule": "Left image uses (724-x,y), same frame order",
+      "nativePerPixel": 0.22556390977443608
+    },
+    {
+      "frame": 1,
+      "core": [
+        580.4519944952682,
+        370.889292382376
+      ],
+      "anchor": [
+        248.96317757009348,
+        370.889292382376
+      ],
+      "mirrorRule": "Left image uses (724-x,y), same frame order",
+      "nativePerPixel": 0.16984126984126985
+    },
+    {
+      "frame": 2,
+      "core": [
+        620.8601700584601,
+        372.589253141994
+      ],
+      "anchor": [
+        128.35561403508774,
+        372.589253141994
+      ],
+      "mirrorRule": "Left image uses (724-x,y), same frame order",
+      "nativePerPixel": 0.19655172413793104
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "revision": "mengzhong-npc-interactions-installed-20261105",
+  "source": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json",
+  "tool": "tools/town-interactions.py",
+  "townLayoutOverrideSource": "art-source/maps/town-editor-layout-installed-20261113/registration.json",
+  "originalArtAnimatedNpcSource": "art-source/maps/town-original-art-animated-npcs-20261113/registration.json",
+  "iconOnlyBubbleSource": "art-source/ui/town-bubble-icons-20261113/registration.json",
+  "npcBubbleSizing": {
+    "referencePrefab": "BuildingBubble_Forge",
+    "artScale": 0.88,
+    "tapSize": [76, 89],
+    "pivot": "tail"
+  },
+  "teleportBadgeSizing": {
+    "artScale": 0.88,
+    "tapWidth": 92,
+    "pivot": "tail"
+  },
+  "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json"
+}

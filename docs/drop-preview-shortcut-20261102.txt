@@ -1,0 +1,1 @@
+Project新增掉落预览快捷按钮 `drop-preview-shortcut-20261102`：仅ProjectDebug.ts改，在右上调试按钮下增加“掉落预览”，默认当前已装备武器、持续展示；共用原startLoot/暂停/重播/选择装备/返回，不改掉落素材尺寸或战斗。调试展开时隐藏快捷按钮；装备等弹窗打开时两按钮一起隐藏且父区域禁用事件，避免遮挡。Creator36/finish-build/typecheck/npm通过；IAB当前页面实点入口/重播/返回/选择装备及装备弹窗隐藏检查通过，console错误0，最终保留屠龙持续预览。本轮未重跑Chrome/Edge或物理触屏矩阵。报告Project/reports/drop-preview-shortcut-20261102/。

@@ -1,0 +1,23 @@
+Built-in image_gen edit. Geometry drawing is a supporting reference only; raster artwork edited by image_gen.
+
+Use case: precise-object-edit.
+Image 1 is the most recent clean green/gold bracer. Image 2 is the user's red-axis annotation, for alignment ONLY; its checkerboard and caption are not artwork.
+
+There are TWO required corrections, both must be visible:
+1. Correct the central red/gold ornament to the red guide axis.
+2. Rebuild both gold end rings as geometrically true circular collars in 3D, not irregular ovals.
+
+用户新增纠正：“手镯两侧的圆不太规律，不符合真正的圆。”
+同时保留此前纠正：“护腕中间的装饰品，应该以我标红的为中轴线的角度对齐，歪了。”
+
+CIRCULAR GEOMETRY:
+Treat the bracer as a straight cylinder with two physically circular, parallel, coaxial ends. Model the collars with clean exact ellipse construction in the unchanged three-quarter camera. The LEFT front opening must be a PERFECT mathematical ellipse, not a hand-drawn egg or pear shape: smoothly symmetric about its own major and minor axes, no local lumps, no flat sides, no pinched bottom, no asymmetric bulge. The front-face outer circular rim and inner hole must project as clean concentric ellipses with the SAME principal directions and aspect ratio, like a precisely manufactured round pipe rim. Use uniform real ring-wall thickness around the full circumference; perspective may cause coherent apparent variation, never arbitrary swelling. Its extruded sidewall must join the front/back rim smoothly and consistently. Make the RIGHT rear collar from the SAME circular cross-section and cylinder axis, with corresponding smooth ellipse curvature and matching foreshortening, naturally occluded by the tube. Both circular ends are parallel and belong to ONE straight circular tube. No warped horseshoe rings, no teardrop opening, no squashed irregular ovals, no angular polygon borders, no uneven ring thickness. Draw the geometric curves with precision while keeping hand-painted material shading.
+
+ORNAMENT ALIGNMENT:
+The whole red flame panel PLUS gold border must follow the red guide in Image 2, whose top-to-bottom direction slopes DOWN AND RIGHT, about20 degrees to the right of image vertical. Its TOP center should lie LEFT of its BOTTOM center. The previous attempt only partially corrected it; turn the ornament approximately another10 degrees COUNTERCLOCKWISE about its lower central area, keeping it seated on the green tube. The ornament's upper center should shift left, while its lower center stays near the present location. As a visual test, the line between equivalent left and right curl tips should rise clearly from LEFT to RIGHT by about20 degrees, and the top-middle to bottom-middle centerline should be parallel to the user's red line. Keep both halves balanced around that diagonal centerline in the existing surface perspective. No red line in the final asset.
+
+PRESERVE:
+The established overall shallow left-to-right cylinder direction, LEFT-facing tall opening, viewpoint, camera angle, tube length/width and composition. Correct the ring construction WITHIN this viewpoint; do not rotate the whole bracer, flatten the opening to a circle in image space, steepen the pose, or substitute a different item.
+Keep the same simple red/gold flame motif, dark green body, warm gold collars, soft rounded bevels, broad smoothly blended hand-painted shading and dark-brown outline. No new decorations. No low-poly/angular light patches.
+
+One complete isolated item on genuine transparent alpha background. Safe margin so no outline is clipped. No checkerboard, no caption, no red guide, no text, no watermark, no scene or ground shadow.

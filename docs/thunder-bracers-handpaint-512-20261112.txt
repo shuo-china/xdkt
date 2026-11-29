@@ -1,0 +1,13 @@
+仅雷霆护腕与强化雷霆护腕已按用户最新明确指令替换为本聊天512×512透明手绘稿。
+
+采用输出：image-3-512.png、image-4-512.png，源自 E:/game/outputs/bracers-topheroes-clean-20261112/hand-painted-512/；逐字节复制，无再次生图、缩放或改绘。
+权威登记：art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json；inventory-icons-active.json追加thunderBracersOverrideSource，保留既有全部来源。
+两件原ID、属性、顺序、路径、512画布、UI布局、SpriteFrame UUID与meta保持。目录仅更新两件dropIconScale为legacyVisibleExtent/512，沿用原地面掉落可见大小。
+王者护腕、战神手镯、天龙护腕继续原图；此前五件整体替换已撤回，不能按旧五件登记重新安装。
+原图、旧登记、当前基线与完整提示词保留在同名art-source目录。运行范围为两PNG与catalog的两个dropIconScale字段；没有运行TS变更。
+工具：tools/thunder-bracers-handpaint.py install/verify/compiled/rollback；install拒绝覆盖本轮原稿。全63件图标检查支持本次明确的贴边512标准。
+浏览器核验：Chrome1280×900、390×844、320×568，独立临时上下文，检查两件装备格子、详情、背包、刷新与存储不变；不刷新用户正式浏览器。
+报告与实拍：reports/thunder-bracers-handpaint-512-20261112/。未测实体手机、原生触摸或本轮完整战斗经济；没有为图片替换重复未修改TS的单元测试。
+最终Creator及finish-build、63件编译图标字节核验通过；完整编译副本三尺寸共30项SpriteFrame/纹理/比例核对、装备点按、背包只读详情、刷新与存储不变通过，error/warn为0。9400返回的两张图片另作原字节核验通过。共享重建临时404与检查器修正保留qa-history。
+同期大手镯、金戒指更新独立保留，不按本轮before覆盖；王者护腕、战神手镯、天龙护腕已对本轮基线核对不变。当前final-summary.json记录实际范围与限制。
+

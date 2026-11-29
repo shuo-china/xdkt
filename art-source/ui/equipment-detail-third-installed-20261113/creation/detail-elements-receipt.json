@@ -1,0 +1,50 @@
+{
+  "generationMode": "built-in image_gen only; one call; no CLI/API",
+  "reference": "E:/game/outputs/equipment-detail-three-styles-20261113/displayed-3.png",
+  "originalGeneratedPath": "D:/Codex/Home/generated_images/01a1d4f5-a1dd-75b2-9866-defd3e70bec0/exec-ff8b2323-53c3-4258-8702-f1363bc9cb94.png",
+  "savedPath": "E:/game/outputs/equipment-detail-third-installed-20261113/creation/detail-elements-generated.png",
+  "promptPath": "E:/game/outputs/equipment-detail-third-installed-20261113/creation/detail-elements-prompt.txt",
+  "mode": "RGBA",
+  "width": 1774,
+  "height": 887,
+  "sha256": "398ab4dfb7fa05721f665537d57b0ce8913a3773db562b638e726875e493ecf3",
+  "pixelsModified": false,
+  "elements": {
+    "row": {
+      "rect": [
+        116,
+        215,
+        1545,
+        147
+      ],
+      "alphaAbove3Rect": [
+        118,
+        222,
+        1538,
+        132
+      ],
+      "suggestedInsets": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    "accent": {
+      "rect": [
+        865,
+        516,
+        44,
+        140
+      ],
+      "alphaAbove3Rect": [
+        869,
+        519,
+        37,
+        132
+      ]
+    }
+  },
+  "analysisNote": "Actual source dimensions differ from requested nominal dimensions. Low-alpha isolated speckles outside these two regions are excluded by runtime SpriteFrame rectangles; original pixels are unmodified. The row is 11.8:1 at alpha >3; display target 860x84 gives close natural proportions, with rounded corners preserved by nine-slice."
+}
+

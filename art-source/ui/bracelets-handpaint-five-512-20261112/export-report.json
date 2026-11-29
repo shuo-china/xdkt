@@ -1,0 +1,173 @@
+{
+  "method": "Alpha tight crop, preserve aspect ratio, premultiplied-alpha Lanczos resize, centered transparent 512x512 canvas.",
+  "alphaCutoff": 8,
+  "originalsPreserved": true,
+  "imageGenerationCalls": 0,
+  "images": [
+    {
+      "file": "image-1-512.png",
+      "source": "E:\\game\\outputs\\bracers-topheroes-clean-20261112\\hand-painted-v3\\image-1-handpainted.png",
+      "sourceSha256": "a411d780efd522551e711dd83c91f976c392e91b7bb38a3ea37fa0e117d3724c",
+      "canvas": [
+        512,
+        512
+      ],
+      "sourceAlphaCrop": [
+        224,
+        31,
+        1164,
+        1094
+      ],
+      "resizedSubject": [
+        453,
+        512
+      ],
+      "offset": [
+        29,
+        0
+      ],
+      "visibleAlphaBounds": [
+        29,
+        0,
+        482,
+        512
+      ],
+      "widthTouchesBothEdges": false,
+      "heightTouchesBothEdges": true,
+      "scaleAspectRoundingErrorPixels": 0.24365004703668092,
+      "sha256": "fc0f8ceae08210c848a1f8d3abafae06fd3284ee377dd9b8270fb004715306a8"
+    },
+    {
+      "file": "image-2-512.png",
+      "source": "E:\\game\\outputs\\bracers-topheroes-clean-20261112\\hand-painted-v3\\image-2-handpainted.png",
+      "sourceSha256": "56f7d3f0af905c60171d286993fcd600cc8a6d0472528cd2374683c5dadf2629",
+      "canvas": [
+        512,
+        512
+      ],
+      "sourceAlphaCrop": [
+        17,
+        27,
+        1357,
+        1115
+      ],
+      "resizedSubject": [
+        512,
+        416
+      ],
+      "offset": [
+        0,
+        48
+      ],
+      "visibleAlphaBounds": [
+        0,
+        48,
+        512,
+        464
+      ],
+      "widthTouchesBothEdges": true,
+      "heightTouchesBothEdges": false,
+      "scaleAspectRoundingErrorPixels": 0.3529411764706083,
+      "sha256": "f11c0b5c2af31c67d797214f4dda58c5d7b68e396f882072d07d08bcfa04657f"
+    },
+    {
+      "file": "image-3-512.png",
+      "source": "E:\\game\\outputs\\bracers-topheroes-clean-20261112\\hand-painted-v3\\image-3-handpainted.png",
+      "sourceSha256": "df197af650476f4177f8c65355bdfe34c1e79418c43b670506d6facd47d00055",
+      "canvas": [
+        512,
+        512
+      ],
+      "sourceAlphaCrop": [
+        97,
+        24,
+        1186,
+        1224
+      ],
+      "resizedSubject": [
+        465,
+        512
+      ],
+      "offset": [
+        23,
+        0
+      ],
+      "visibleAlphaBounds": [
+        23,
+        0,
+        488,
+        512
+      ],
+      "widthTouchesBothEdges": false,
+      "heightTouchesBothEdges": true,
+      "scaleAspectRoundingErrorPixels": 0.36000000000001364,
+      "sha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e"
+    },
+    {
+      "file": "image-4-512.png",
+      "source": "E:\\game\\outputs\\bracers-topheroes-clean-20261112\\hand-painted-v3\\image-4-handpainted.png",
+      "sourceSha256": "80fede8f2e57629f54ea4c179ec1409c0ae695eea4958826099634bebbe85803",
+      "canvas": [
+        512,
+        512
+      ],
+      "sourceAlphaCrop": [
+        70,
+        47,
+        1206,
+        1233
+      ],
+      "resizedSubject": [
+        490,
+        512
+      ],
+      "offset": [
+        11,
+        0
+      ],
+      "visibleAlphaBounds": [
+        11,
+        0,
+        501,
+        512
+      ],
+      "widthTouchesBothEdges": false,
+      "heightTouchesBothEdges": true,
+      "scaleAspectRoundingErrorPixels": 0.41483979763910384,
+      "sha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35"
+    },
+    {
+      "file": "image-5-512.png",
+      "source": "E:\\game\\outputs\\bracers-topheroes-clean-20261112\\hand-painted-v3\\image-5-handpainted.png",
+      "sourceSha256": "f7e210d287550a1d266adab275b0c6a2ce1cfa928e5c15a17d77bf3f4c1786ca",
+      "canvas": [
+        512,
+        512
+      ],
+      "sourceAlphaCrop": [
+        248,
+        23,
+        1206,
+        1068
+      ],
+      "resizedSubject": [
+        469,
+        512
+      ],
+      "offset": [
+        21,
+        0
+      ],
+      "visibleAlphaBounds": [
+        21,
+        0,
+        490,
+        512
+      ],
+      "widthTouchesBothEdges": false,
+      "heightTouchesBothEdges": true,
+      "scaleAspectRoundingErrorPixels": 0.374162679425865,
+      "sha256": "54c96e0b8313ccc42c6db2dd615b9fe660689851ef969299dc8acaa7ca807010"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "reference": "user-reference.png",
+  "projection": {
+    "referenceTop": [
+      724.0,
+      100.0
+    ],
+    "referenceU": [
+      687.0,
+      475.0
+    ],
+    "referenceV": [
+      -687.0,
+      475.0
+    ],
+    "targetTop": [
+      3072.0,
+      1520.0
+    ],
+    "targetU": [
+      2700.0,
+      1650.974025974026
+    ],
+    "targetV": [
+      -2700.0,
+      1650.974025974026
+    ]
+  },
+  "entities": [
+    {
+      "id": "tavern",
+      "x": 3083.7903930131006,
+      "y": 2312.4675324675322,
+      "scale": 0.7195857185577581,
+      "flip": false,
+      "hidden": false,
+      "label": "tavern",
+      "kind": "building"
+    },
+    {
+      "id": "cottage-west",
+      "x": 2489.8324239367207,
+      "y": 2383.993701813585,
+      "scale": 0.5142887484376225,
+      "flip": false,
+      "hidden": false,
+      "label": "cottage-west",
+      "kind": "building"
+    },
+    {
+      "id": "cottage-east",
+      "x": 3624.830699381487,
+      "y": 2439.3104384746107,
+      "scale": 0.5142887484376225,
+      "flip": false,
+      "hidden": false,
+      "label": "cottage-east",
+      "kind": "building"
+    },
+    {
+      "id": "tailor",
+      "x": 1810.8830452972863,
+      "y": 3119.51090844917,
+      "scale": 0.8043632532402228,
+      "flip": false,
+      "hidden": false,
+      "label": "tailor",
+      "kind": "building"
+    },
+    {
+      "id": "smith-building",
+      "x": 4329.078555229903,
+      "y": 3184.245004009627,
+      "scale": 0.882510786910458,
+      "flip": false,
+      "hidden": false,
+      "label": "smith-building",
+      "kind": "building"
+    },
+    {
+      "id": "gemshop",
+      "x": 1895.0350146340077,
+      "y": 3691.2237914158163,
+      "scale": 0.7173324995273485,
+      "flip": false,
+      "hidden": false,
+      "label": "gemshop",
+      "kind": "building"
+    },
+    {
+      "id": "merchant-building",
+      "x": 3818.7248908296942,
+      "y": 3254.3916609706084,
+      "scale": 1.0222749386836074,
+      "flip": false,
+      "hidden": false,
+      "label": "merchant-building",
+      "kind": "building"
+    },
+    {
+      "id": "portal",
+      "x": 3072.0,
+      "y": 3282.1975393028024,
+      "scale": 1.0158723816563615,
+      "flip": false,
+      "hidden": false,
+      "label": "portal",
+      "kind": "landmark"
+    },
+    {
+      "id": "bloodstone-building",
+      "x": 3083.7903930131,
+      "y": 3713.1886534518117,
+      "scale": 0.9340080276783268,
+      "flip": false,
+      "hidden": false,
+      "label": "bloodstone-building",
+      "kind": "landmark"
+    },
+    {
+      "id": "market-stall",
+      "x": 3700.82096069869,
+      "y": 4060.762132604238,
+      "scale": 0.7363316075401496,
+      "flip": false,
+      "hidden": false,
+      "label": "market-stall",
+      "kind": "decoration"
+    },
+    {
+      "id": "smith-npc",
+      "x": 4269.078555229903,
+      "y": 3304.245004009627,
+      "scale": 0.34154619338677755,
+      "flip": false,
+      "hidden": false,
+      "label": "smith-npc",
+      "kind": "npc"
+    },
+    {
+      "id": "bloodstone-npc",
+      "x": 3288.1572052401743,
+      "y": 3734.0430622009567,
+      "scale": 0.4445707291484525,
+      "flip": false,
+      "hidden": false,
+      "label": "bloodstone-npc",
+      "kind": "npc"
+    },
+    {
+      "id": "vip-npc",
+      "x": 3327.4585152838426,
+      "y": 2799.07040328093,
+      "scale": 0.33102236109754907,
+      "flip": false,
+      "hidden": false,
+      "label": "vip-npc",
+      "kind": "npc"
+    },
+    {
+      "id": "recycle-npc",
+      "x": 3700.82096069869,
+      "y": 3925.762132604238,
+      "scale": 0.40415520831677504,
+      "flip": false,
+      "hidden": false,
+      "label": "recycle-npc",
+      "kind": "npc"
+    },
+    {
+      "id": "tree-0",
+      "x": 2702.3140834270625,
+      "y": 2079.615306129556,
+      "scale": 0.8461526646032856,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-0",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-1",
+      "x": 2868.16847139199,
+      "y": 1995.607482319833,
+      "scale": 0.883863830147064,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-1",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-2",
+      "x": 3075.4946902654865,
+      "y": 1861.2348484848485,
+      "scale": 0.8721881312064635,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-2",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-3",
+      "x": 3218.806902898937,
+      "y": 1969.8408010150426,
+      "scale": 0.9372767977144086,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-3",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-4",
+      "x": 3435.607388394083,
+      "y": 2072.904950695516,
+      "scale": 0.8461526646032856,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-4",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-5",
+      "x": 897.4623691430922,
+      "y": 3165.1101314222433,
+      "scale": 0.7763668778318806,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-5",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-6",
+      "x": 1039.4425596394278,
+      "y": 3096.4144521685316,
+      "scale": 0.8461526646032856,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-6",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-7",
+      "x": 1083.353711790393,
+      "y": 3310.0034176349964,
+      "scale": 0.8852058645080526,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-7",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-8",
+      "x": 1248.4192139737988,
+      "y": 3316.9548872180453,
+      "scale": 0.8591703979048746,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-8",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-9",
+      "x": 1145.8259637190508,
+      "y": 3013.2427819250393,
+      "scale": 0.7763668778318806,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-9",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-10",
+      "x": 2482.480349344978,
+      "y": 2576.6233766233768,
+      "scale": 0.8591703979048746,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-10",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-11",
+      "x": 3634.008733624454,
+      "y": 2524.487354750513,
+      "scale": 0.8721881312064635,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-11",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-12",
+      "x": 5069.580058495351,
+      "y": 3101.536507629733,
+      "scale": 0.9372767977144086,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-12",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-13",
+      "x": 5333.9158298468665,
+      "y": 3233.291064787316,
+      "scale": 0.8002550894574769,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-13",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-14",
+      "x": 5194.270742358079,
+      "y": 3344.7607655502397,
+      "scale": 0.8982235978096416,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-14",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-15",
+      "x": 5088.157205240174,
+      "y": 3480.314422419686,
+      "scale": 0.8461526646032856,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-15",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-16",
+      "x": 2077.6768558951962,
+      "y": 3584.5864661654136,
+      "scale": 0.8461526646032856,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-16",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-17",
+      "x": 2490.340611353712,
+      "y": 4161.558441558442,
+      "scale": 0.8599756185214676,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-17",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-18",
+      "x": 2887.28384279476,
+      "y": 4046.859193438141,
+      "scale": 0.8591703979048746,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-18",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-19",
+      "x": 2773.3100436681225,
+      "y": 4317.966507177033,
+      "scale": 0.9372767977144086,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-19",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-20",
+      "x": 3115.2314410480353,
+      "y": 4251.927546138073,
+      "scale": 0.9763299976191756,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-20",
+      "kind": "tree"
+    },
+    {
+      "id": "tree-21",
+      "x": 3390.3406113537117,
+      "y": 4363.151059466849,
+      "scale": 0.7883109836446787,
+      "flip": false,
+      "hidden": false,
+      "label": "tree-21",
+      "kind": "tree"
+    },
+    {
+      "id": "pond-bench-east",
+      "x": 4832.698689956332,
+      "y": 3619.3438140806566,
+      "scale": 0.6354528981734113,
+      "flip": false,
+      "hidden": false,
+      "label": "pond-bench-east",
+      "kind": "bench"
+    },
+    {
+      "id": "pond-rest-bench",
+      "x": 4099.078555229903,
+      "y": 3459.245004009627,
+      "scale": 0.5488002302406735,
+      "flip": false,
+      "hidden": false,
+      "label": "pond-rest-bench",
+      "kind": "bench"
+    }
+  ],
+  "smithHidden": false
+}

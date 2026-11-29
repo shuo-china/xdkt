@@ -1,0 +1,205 @@
+{
+  "revision": "boar-trio-installed-20261029",
+  "time": "2026-10-29T12:03:31.540343+08:00",
+  "generatedImageCalls": 0,
+  "removedKinds": [
+    "deer"
+  ],
+  "boars": {
+    "blackBoar": {
+      "revision": "shoulder-root-v3-20261029",
+      "sourceDirectory": "art-source\\monsters\\black-boar\\body-ratio-r3-20261029\\rigged-parts-v1\\hand-joint-outline-v2-20261029\\shoulder-root-v3-20261029",
+      "runtimePath": "spine/black-boar/BlackBoar",
+      "normalizedBody": [
+        273,
+        288
+      ],
+      "sourceJsonSha256": "4b6922c4dbb737a77087c3fdc578bd1a2d102bcd0bd0472e315873d5e76d82a2",
+      "runtimeJsonSha256": "7f4cd2f7ee4bf9950b733fbf8cd6de02fd7d8cfa68ca05526e2df78a89248b3a",
+      "textureSha256": "091cb6295e1333a8778499233d57099591348f32694064b376619b970a8105fa",
+      "atlasSha256": "1dd7264e7cd2e73b79add1f707f68f42f8c690ce6e80bf1f23ba007a3e5ae522",
+      "rootScale": 0.32,
+      "skeletonUuid": "2dee546e-3e50-52e0-afd2-a4a50d493715",
+      "pixelsRuntimePath": "spine/black-boar/BlackBoarPixels",
+      "pixelsJsonSha256": "faf4dd9648554cf4fe46d8631d4003b975928bf6e42ec06da4babc44538e63aa",
+      "measuredPixels": {
+        "height": 288,
+        "width": 271,
+        "shadowX": 5.580622837370242,
+        "shadowWidth": 179,
+        "previewBounds": [
+          -383.568603515625,
+          -105.78721618652344,
+          206.3470001220703,
+          411.6551208496094
+        ]
+      }
+    },
+    "redBoar": {
+      "revision": "black-match-r1-20261029",
+      "sourceDirectory": "art-source\\monsters\\red-boar\\black-match-r1-20261029",
+      "runtimePath": "spine/red-boar/RedBoar",
+      "normalizedBody": [
+        273,
+        288
+      ],
+      "sourceJsonSha256": "4b6922c4dbb737a77087c3fdc578bd1a2d102bcd0bd0472e315873d5e76d82a2",
+      "runtimeJsonSha256": "7583b80f0073a372e2bdb23d742fb0d76d7946e0f9db90e72fcda9812a4ec908",
+      "textureSha256": "5d0f800fa2196768a367a1312bdf36c11d412177f9d3cd89de77b491b862223e",
+      "atlasSha256": "6dc8264264809774266b9a398034c6e03b1cab5d1513ad9b52e677485ad33927",
+      "rootScale": 0.32,
+      "skeletonUuid": "2611f4d0-7072-5a0f-81d8-c24c02d5d409",
+      "pixelsRuntimePath": "spine/red-boar/RedBoarPixels",
+      "pixelsJsonSha256": "579b83aa5bf86731eafe56b377c927cff980f5a44536ce64828d259499fe2321",
+      "measuredPixels": {
+        "height": 288,
+        "width": 271,
+        "shadowX": 5.580622837370242,
+        "shadowWidth": 179,
+        "previewBounds": [
+          -383.568603515625,
+          -105.78721618652344,
+          206.3470001220703,
+          411.6551208496094
+        ]
+      }
+    },
+    "whiteBoar": {
+      "revision": "red-black-structure-v4-20261029",
+      "sourceDirectory": "art-source/monsters/white-boar/red-black-structure-v4-20261029",
+      "runtimePath": "spine/white-boar/WhiteBoar",
+      "normalizedBody": [
+        307,
+        325
+      ],
+      "sourceJsonSha256": "db20d155a5e48c35ad5188d7791ec5fb604760acd3998acc5375bf3b33368cf9",
+      "runtimeJsonSha256": "db20d155a5e48c35ad5188d7791ec5fb604760acd3998acc5375bf3b33368cf9",
+      "textureSha256": "f52559e5b439cf061c05d74778ba7ed1a74589a65da6b24a35b9e9ae85d5af8e",
+      "atlasSha256": "a7eadf0406ccec2e0bb81b9b91ee9ad38d28f4be6abb623b357eff13d3a83290",
+      "rootScale": 0.32,
+      "skeletonUuid": "0fba21c3-3c1b-5f1c-9f42-5275757e0402",
+      "pixelsRuntimePath": "spine/white-boar/WhiteBoarPixels",
+      "jointRevision": "joint-cohesion-v2-20261029",
+      "pixelsJsonSha256": "5e8615103269d2307d8b346c674c375c1c5dba5ee94dd99566c8d9a6a081586f",
+      "measuredPixels": {
+        "height": 325,
+        "width": 307,
+        "shadowX": 2.019977802441731,
+        "shadowWidth": 65,
+        "previewBounds": [
+          -433.867431640625,
+          -120.02023315429688,
+          233.4060516357422,
+          465.27630615234375
+        ]
+      },
+      "artRevision": "red-black-structure-v4-20261029",
+      "imagegenCallsThisArtRevision": 2,
+      "structure": "exact current red/black rig/meshes/outline",
+      "renderRevision": "outline-preserve-v1-20261030"
+    }
+  },
+  "displayPolicy": "Keep the live common ACTOR_DISPLAY_SCALE=0.6 and loadMonster Pixels-asset pipeline. No per-boar runtime multiplier.",
+  "retiredThisInstall": [
+    {
+      "from": "E:\\game\\Demo\\assets\\resources\\spine\\deer",
+      "to": "E:\\game\\Demo\\reports\\boar-trio-installed-20261029\\removed-runtime\\assets\\resources\\spine\\deer"
+    },
+    {
+      "from": "E:\\game\\Demo\\assets\\resources\\spine\\deer.meta",
+      "to": "E:\\game\\Demo\\reports\\boar-trio-installed-20261029\\removed-runtime\\assets\\resources\\spine\\deer.meta"
+    },
+    {
+      "from": "E:\\game\\Demo\\deer-preview.html",
+      "to": "E:\\game\\Demo\\reports\\boar-trio-installed-20261029\\removed-runtime\\deer-preview.html"
+    }
+  ],
+  "defaultSpawns": {
+    "wolfSpawns": [
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": -5,
+        "y": 5
+      },
+      {
+        "x": -2,
+        "y": 15
+      }
+    ],
+    "redBoarSpawns": [
+      {
+        "x": 3,
+        "y": 11
+      }
+    ],
+    "whiteBoarSpawns": [
+      {
+        "x": -2,
+        "y": -5
+      }
+    ],
+    "zumaGuardianSpawns": [
+      {
+        "x": 5,
+        "y": -5
+      }
+    ],
+    "scarecrowSpawns": [
+      {
+        "x": 2,
+        "y": -8
+      }
+    ],
+    "hookCatSpawns": [
+      {
+        "x": 3,
+        "y": 4
+      }
+    ],
+    "womaWarriorSpawns": [
+      {
+        "x": 0,
+        "y": 9
+      }
+    ],
+    "blackBoarSpawns": [
+      {
+        "x": 0,
+        "y": 12
+      }
+    ]
+  },
+  "defaultEnemyCount": 10,
+  "spawnChoice": "Black boar at (0,12), avoiding blocked/crowded early camp; normal-input default-camp victory verified, with no combat-value changes.",
+  "published": {
+    "time": "2026-10-29T14:02:15.527337+08:00",
+    "stage": "E:\\game\\Demo\\build\\boar-trio-20261029",
+    "published": "E:\\game\\Demo\\build\\web-desktop",
+    "previousBuild": "E:\\game\\Demo\\reports\\boar-trio-installed-20261029\\previous-web-desktop",
+    "sourceHashCount": 280,
+    "sourceDrift": [],
+    "game": "http://127.0.0.1:9317/?monster=mixed",
+    "preview": "http://127.0.0.1:9317/boar-trio-preview.html"
+  },
+  "completedAt": "2026-10-29T14:03:26.318752+08:00",
+  "validation": {
+    "nativePosesPerBrowser": 126,
+    "browsers": [
+      "chrome",
+      "msedge"
+    ],
+    "defaultCampEnemies": 10,
+    "defaultCampVictory": true,
+    "wardrobe": {
+      "outfits": 18,
+      "weapons": 27
+    },
+    "mobile": true,
+    "npmTestExitCode": 0,
+    "creatorExitCode": 36,
+    "newImageGenerationCalls": 0
+  }
+}

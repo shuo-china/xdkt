@@ -1,0 +1,214 @@
+{
+  "enabled": true,
+  "outfitId": "war-god-male-r2-20261028",
+  "name": "战神盔甲·男·新稿2",
+  "tool": "image_gen built-in",
+  "master": "art-source/outfits/war-god-male-r2-20261028/master-final.png",
+  "prompt": "art-source/outfits/war-god-male-r2-20261028/prompt.txt",
+  "alphaFloor": 4,
+  "atlasPixelFormat": "premultiplied-rgba",
+  "packedRotation": 90,
+  "patches": [
+    {
+      "region": "archer23",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/parts/archer23.png",
+      "rect": [
+        943,
+        89,
+        188,
+        102
+      ],
+      "rotated": false,
+      "sheetRect": [
+        8,
+        8,
+        188,
+        102
+      ]
+    },
+    {
+      "region": "archer18",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/parts/archer18.png",
+      "rect": [
+        1592,
+        66,
+        91,
+        125
+      ],
+      "rotated": true,
+      "sheetRect": [
+        212,
+        8,
+        125,
+        91
+      ]
+    },
+    {
+      "region": "archer15",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/parts/archer15.png",
+      "rect": [
+        1548,
+        14,
+        129,
+        51
+      ],
+      "rotated": false,
+      "sheetRect": [
+        353,
+        8,
+        129,
+        51
+      ]
+    },
+    {
+      "region": "archer19",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/parts/archer19.png",
+      "rect": [
+        1321,
+        99,
+        100,
+        92
+      ],
+      "rotated": true,
+      "sheetRect": [
+        8,
+        126,
+        92,
+        100
+      ]
+    },
+    {
+      "region": "archer20",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/parts/archer20.png",
+      "rect": [
+        1321,
+        14,
+        96,
+        84
+      ],
+      "rotated": true,
+      "sheetRect": [
+        116,
+        126,
+        84,
+        96
+      ]
+    },
+    {
+      "region": "zuojiao",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/parts/zuojiao.png",
+      "rect": [
+        446,
+        15,
+        78,
+        49
+      ],
+      "rotated": false,
+      "sheetRect": [
+        216,
+        126,
+        78,
+        49
+      ]
+    },
+    {
+      "region": "archer21",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/parts/archer21.png",
+      "rect": [
+        605,
+        2,
+        68,
+        65
+      ],
+      "rotated": true,
+      "sheetRect": [
+        310,
+        126,
+        65,
+        68
+      ]
+    },
+    {
+      "region": "archer16",
+      "sprite": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/parts/archer16.png",
+      "rect": [
+        800,
+        2,
+        69,
+        68
+      ],
+      "rotated": true,
+      "sheetRect": [
+        397,
+        126,
+        68,
+        69
+      ]
+    }
+  ],
+  "backAccessory": {
+    "sprite": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/back-accessory.png",
+    "config": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/back-config.json"
+  },
+  "extraSources": [
+    "art-source/outfits/war-god-male-r2-20261028/proportion-correction.png",
+    "art-source/outfits/war-god-male-r2-20261028/proportion-correction-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-correction.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-correction-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/generation-record.json",
+    "art-source/outfits/war-god-male-r2-20261028/cape-view-v2-20261028/prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/cape-view-v2-20261028/generated-a1.png",
+    "art-source/outfits/war-god-male-r2-20261028/cape-view-v2-20261028/anchor-measurement.json",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/generated-a1.png",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/generated-a2.png",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/refinement-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/final-measurements.json",
+    "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/generation-record.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v4-20261028/generated-a1.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v4-20261028/prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v4-20261028/packing.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v4-20261028/reference-sources.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v4-20261028/generation-record.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/generated-a1.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/packing.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/reference-sources.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/generation-record.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/generated-a2.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/lineweight-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/selection.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-cloth-r2-v5-20261028/source-rects.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/generated-a1.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/packing.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/reference-sources.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/generation-record.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/generated-a2.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/generated-a3.png",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/lineweight-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/refine-prompt.txt",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/selection.json",
+    "art-source/outfits/war-god-male-r2-20261028/feet-original-v6-20261029/source-rects.json"
+  ],
+  "capeRevision": {
+    "id": "cape-view-v2-20261028",
+    "scope": "cape projection and visible surface only"
+  },
+  "lineweightRevision": {
+    "id": "lineweight-v3-20261028",
+    "method": "Original-game line weight checked at equal native display scale.",
+    "sources": "art-source/outfits/war-god-male-r2-20261028/lineweight-v3-20261028/final-measurements.json"
+  },
+  "feetRevision": {
+    "id": "feet-original-v6-20261029",
+    "directionReference": "Top-Heroes-Original:original-archer19-archer20-zuojiao",
+    "modifiedRegions": [
+      "archer19",
+      "archer20",
+      "zuojiao"
+    ],
+    "nearFootRetained": false,
+    "directions": "Match the selected reference individual foot projections, visible shoe planes, heel/toe positions and ankle angle."
+  }
+}

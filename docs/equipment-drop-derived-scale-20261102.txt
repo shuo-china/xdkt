@@ -1,0 +1,8 @@
+Project派生武器掉落尺寸最新为 `equipment-drop-derived-scale-20261102`：用户指出新图标掉落偏小，要求参考Demo武器和光柱。背包所有类型统一PNG×槽位/400，EquipmentPresentation去掉offset类型分支，所有52件显示数值保持。场景武器固定密度由38/100改46/100（+21.0526%），衣服饰品仍38/100；DisplaySettings新增固定dropWeapon源/显示跨度100→46，共用既有dropEquipment可调倍率1.0，无逐武器运行配置。特效.82/光柱444.4/场景128/325/视觉中心/10,31保持，源偏移随所属密度；同场景倍率可见最长边相对Demo：屠龙99.96%、开天104.03%、王者99.15%、天龙98.34%，木剑80.05%/青铜73.14%，保留用户派生图相对比例，不宣称全18等大。原PNG/图标目录/手持/Shader/Battle/饰品衣服/Demo保持；702运行文件699保持，仅Presentation/DisplaySettings/DropEffects三TS改，无新增删除。Creator36/finish-build/typecheck/npm/637资源通过；Chrome/Edge三尺寸179520显示数值按新掉落预期验证（背包/144换装/技能/光柱保持），四组52掉落生命周期/重生击杀通过，console错误0；IAB当前屠龙预览目视通过，未测物理手机。源art-source/effects/equipment-drop-derived-scale-20261102/registration.json及active.dropGeometrySource，报告同名reports，当前页面保留屠龙持续预览。
+
+公式：
+背包/穿戴/详情：PNG尺寸×目标槽边长/400×equipmentIcons；所有类别同一算法。
+场景武器：PNG尺寸×46/100×dropEquipment×sceneEffectDensity()。
+场景衣服饰品：PNG尺寸×38/100×dropEquipment×sceneEffectDensity()。
+光柱：444.4×dropEffects×sceneEffectDensity()；特效资源、挂点与动态沿用Demo稿。
+Demo比较为离线精确旋转alpha边界计算，以同场景密度比较；GPU截图和运行检查见报告。

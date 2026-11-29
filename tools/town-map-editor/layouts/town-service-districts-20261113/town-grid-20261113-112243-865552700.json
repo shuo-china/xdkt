@@ -1,0 +1,917 @@
+{
+  "schema": "top-heroes-town-editor.v1",
+  "savedAt": "2026-11-13T03:22:43.860Z",
+  "map": {
+    "width": 6144,
+    "height": 6144,
+    "sourceLayout": "User reference 2026-11-13; initial placements are editable",
+    "sourceRevision": "town-service-districts-20261113",
+    "presentationRevision": "town-no-lamps-rightdown-20261113",
+    "artSource": "Two built-in imagegen working NPC activity sprites; existing approved houses/nature; separate low timber shop courtyards",
+    "serviceInteractions": [
+      {
+        "id": "vip-npc",
+        "functionId": "membership",
+        "shopCategory": null
+      },
+      {
+        "id": "recycle-npc",
+        "functionId": "recycle",
+        "shopCategory": null
+      },
+      {
+        "id": "bloodstone-npc",
+        "functionId": "bloodstone",
+        "shopCategory": null
+      },
+      {
+        "id": "tailor-visitor",
+        "functionId": "shop",
+        "shopCategory": "armor"
+      },
+      {
+        "id": "gemshop-npc",
+        "functionId": "shop",
+        "shopCategory": "accessory"
+      },
+      {
+        "id": "smith-npc",
+        "functionId": "strengthen",
+        "shopCategory": null
+      },
+      {
+        "id": "weapon-seller-npc",
+        "functionId": "shop",
+        "shopCategory": "weapon"
+      }
+    ],
+    "courtyards": [
+      {
+        "id": "tailor-yard",
+        "shopId": "tailor-building",
+        "npcId": "tailor-visitor"
+      },
+      {
+        "id": "accessory-yard",
+        "shopId": "gemshop-building",
+        "npcId": "gemshop-npc"
+      }
+    ],
+    "visualPlacementPolicy": {
+      "revision": "town-service-districts-20261113",
+      "mode": "whole-alpha-footprint-center",
+      "allVisiblePixelsContained": true,
+      "alphaThreshold": 0,
+      "tileMargin": 0.07,
+      "placementScale": "uniform-after-camera-calibration",
+      "peopleUnchanged": false,
+      "logicalLayoutAndGridPolicyUnchanged": false,
+      "coherentScaleByDeclaredFootprint": true,
+      "workingNpcHumanHeight": 110
+    },
+    "renderPlacements": [
+      {
+        "id": "smith-building",
+        "hidden": false,
+        "center": {
+          "x": 3072,
+          "y": 2609.6428571428573
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/forge-u.png",
+            "x": 2920.56846762925,
+            "y": 2415.2479743392573,
+            "w": 345.0986842105263,
+            "h": 390,
+            "flip": false,
+            "depth": 2758.447974339257
+          }
+        ]
+      },
+      {
+        "id": "tailor-building",
+        "hidden": false,
+        "center": {
+          "x": 2268.75,
+          "y": 3100.80762987013
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/tailor-u.png",
+            "x": 2087.4306114239744,
+            "y": 2910.2035369933096,
+            "w": 316,
+            "h": 380,
+            "flip": false,
+            "depth": 3244.6035369933097
+          }
+        ]
+      },
+      {
+        "id": "gemshop-building",
+        "hidden": false,
+        "center": {
+          "x": 1695,
+          "y": 3451.6396103896104
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/gemshop-u.png",
+            "x": 1563.2847783247648,
+            "y": 3265.316240524745,
+            "w": 271.4954806902219,
+            "h": 370,
+            "flip": false,
+            "depth": 3590.916240524745
+          }
+        ]
+      },
+      {
+        "id": "cottage-west",
+        "hidden": false,
+        "center": {
+          "x": 3760.5,
+          "y": 3100.80762987013
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/cottage-u.png",
+            "x": 3668.7211917823292,
+            "y": 2953.153668600494,
+            "w": 220.3330373001776,
+            "h": 295,
+            "flip": true,
+            "depth": 3212.7536686004937
+          }
+        ]
+      },
+      {
+        "id": "merchant-building",
+        "hidden": false,
+        "center": {
+          "x": 4104.75,
+          "y": 3311.3068181818185
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/merchant-u.png",
+            "x": 3984.1209420273112,
+            "y": 3161.642584460796,
+            "w": 216.97127937336816,
+            "h": 300.00000000000006,
+            "flip": true,
+            "depth": 3425.642584460796
+          }
+        ]
+      },
+      {
+        "id": "cottage-east",
+        "hidden": false,
+        "center": {
+          "x": 3531,
+          "y": 2399.1436688311687
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/cottage-u.png",
+            "x": 3402.4457709174935,
+            "y": 2251.4897075615327,
+            "w": 220.3330373001776,
+            "h": 295,
+            "flip": false,
+            "depth": 2511.0897075615326
+          }
+        ]
+      },
+      {
+        "id": "portal",
+        "hidden": false,
+        "center": {
+          "x": 3072,
+          "y": 3170.974025974026
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/portal.png",
+            "x": 2955.392457425222,
+            "y": 3042.0953257782353,
+            "w": 233.52038948594617,
+            "h": 256.7817995641064,
+            "flip": false,
+            "depth": 3268.063309394649
+          }
+        ]
+      },
+      {
+        "id": "bloodstone-building",
+        "hidden": false,
+        "center": {
+          "x": 3072,
+          "y": 3521.8060064935066
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-footprint-centered-20261113/bloodstone.png",
+            "x": 2964.7543711200638,
+            "y": 3383.138076359275,
+            "w": 224.4123134328358,
+            "h": 270,
+            "flip": false,
+            "depth": 3620.738076359275
+          }
+        ]
+      },
+      {
+        "id": "vip-npc",
+        "hidden": false,
+        "center": {
+          "x": 3645.75,
+          "y": 3311.3068181818185
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-reference-axis-20261113/wizard-u.png",
+            "x": 3604.75,
+            "y": 3201.8068181818185,
+            "w": 69,
+            "h": 110,
+            "flip": true,
+            "depth": 3311.3068181818185
+          }
+        ]
+      },
+      {
+        "id": "recycle-npc",
+        "hidden": false,
+        "center": {
+          "x": 3990,
+          "y": 3521.8060064935066
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-reference-axis-20261113/merchant-npc-u.png",
+            "x": 3953.5,
+            "y": 3412.3060064935066,
+            "w": 64,
+            "h": 110,
+            "flip": true,
+            "depth": 3521.8060064935066
+          }
+        ]
+      },
+      {
+        "id": "bloodstone-npc",
+        "hidden": false,
+        "center": {
+          "x": 3645.75,
+          "y": 2609.6428571428573
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-reference-axis-20261113/cleric-u.png",
+            "x": 3613.25,
+            "y": 2500.1428571428573,
+            "w": 62,
+            "h": 110,
+            "flip": false,
+            "depth": 2609.6428571428573
+          }
+        ]
+      },
+      {
+        "id": "tailor-visitor",
+        "hidden": false,
+        "center": {
+          "x": 2268.75,
+          "y": 3311.3068181818185
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-reference-axis-20261113/woman-u.png",
+            "x": 2241.25,
+            "y": 3201.8068181818185,
+            "w": 61,
+            "h": 110,
+            "flip": false,
+            "depth": 3311.3068181818185
+          }
+        ]
+      },
+      {
+        "id": "gemshop-npc",
+        "hidden": false,
+        "center": {
+          "x": 1694.9999999999998,
+          "y": 3662.138798701299
+        },
+        "sprites": [
+          {
+            "src": "assets/town-editor-reference-axis-20261113/jewel-npc-u.png",
+            "x": 1666.4999999999998,
+            "y": 3552.638798701299,
+            "w": 57,
+            "h": 110,
+            "flip": false,
+            "depth": 3662.138798701299
+          }
+        ]
+      },
+      {
+        "id": "smith-npc",
+        "hidden": false,
+        "center": {
+          "x": 3186.75,
+          "y": 2820.1420454545455
+        },
+        "sprites": [
+          {
+            "src": "assets/town-service-districts-20261113/blacksmith-working-u.png",
+            "x": 3153.0100449081447,
+            "y": 2756.744384782751,
+            "w": 65.38309589276231,
+            "h": 125.1297180016658,
+            "flip": false,
+            "depth": 2866.858536624217
+          }
+        ]
+      },
+      {
+        "id": "weapon-seller-npc",
+        "hidden": false,
+        "center": {
+          "x": 3301.5,
+          "y": 2749.9756493506493
+        },
+        "sprites": [
+          {
+            "src": "assets/town-service-districts-20261113/weapon-seller-counter-u.png",
+            "x": 3277.375170414181,
+            "y": 2690.5586569182506,
+            "w": 62.605649551344534,
+            "h": 114.96360681024065,
+            "flip": false,
+            "depth": 2791.7266309112624
+          }
+        ]
+      },
+      {
+        "id": "tailor-yard",
+        "hidden": false,
+        "center": {
+          "x": 2268.75,
+          "y": 3170.974025974026
+        },
+        "sprites": [
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2260.886885482015,
+            "y": 2896.5904431003214,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 2996.4661823164624
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2358.4243854820147,
+            "y": 2956.2318797886333,
+            "w": 114.10047169811321,
+            "h": 131.76764150943396,
+            "flip": true,
+            "depth": 3056.107619004774
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2455.9618854820146,
+            "y": 3015.8733164769446,
+            "w": 114.10047169811328,
+            "h": 131.76764150943404,
+            "flip": true,
+            "depth": 3115.7490556930857
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2553.4993854820145,
+            "y": 3075.5147531652565,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": true,
+            "depth": 3175.3904923813975
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2162.9813194442786,
+            "y": 2896.5904431003214,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": false,
+            "depth": 2996.4661823164624
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2065.4438194442787,
+            "y": 2956.2318797886333,
+            "w": 114.10047169811321,
+            "h": 131.76764150943396,
+            "flip": false,
+            "depth": 3056.107619004774
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1967.9063194442788,
+            "y": 3015.873316476944,
+            "w": 114.10047169811331,
+            "h": 131.76764150943407,
+            "flip": false,
+            "depth": 3115.7490556930857
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1870.3688194442786,
+            "y": 3075.5147531652565,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": false,
+            "depth": 3175.3904923813975
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1870.7368854820145,
+            "y": 3135.1561898535683,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 3235.031929069709
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1968.2743854820146,
+            "y": 3194.79762654188,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 3294.6733657580207
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2065.8118854820145,
+            "y": 3254.439063230191,
+            "w": 114.1004716981133,
+            "h": 131.76764150943407,
+            "flip": true,
+            "depth": 3354.3148024463326
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2163.3493854820144,
+            "y": 3314.0804999185034,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": true,
+            "depth": 3413.9562391346444
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2559.366791142392,
+            "y": 3139.277073434273,
+            "w": 107.38867924528302,
+            "h": 124.0166037735849,
+            "flip": false,
+            "depth": 3233.2777691671117
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2326.619149632958,
+            "y": 3321.2642023767594,
+            "w": 73.82971698113212,
+            "h": 85.26141509433968,
+            "flip": false,
+            "depth": 3385.8896806930857
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 2263.506649632958,
+            "y": 3359.855720233902,
+            "w": 73.82971698113204,
+            "h": 85.26141509433958,
+            "flip": false,
+            "depth": 3424.481198550229
+          }
+        ]
+      },
+      {
+        "id": "accessory-yard",
+        "hidden": false,
+        "center": {
+          "x": 1695,
+          "y": 3521.8060064935066
+        },
+        "sprites": [
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1687.1368854820146,
+            "y": 3247.422423619802,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 3347.298162835943
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1784.6743854820147,
+            "y": 3307.063860308114,
+            "w": 114.10047169811321,
+            "h": 131.76764150943396,
+            "flip": true,
+            "depth": 3406.9395995242544
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1882.2118854820146,
+            "y": 3366.705296996425,
+            "w": 114.10047169811328,
+            "h": 131.76764150943404,
+            "flip": true,
+            "depth": 3466.5810362125662
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1979.7493854820148,
+            "y": 3426.346733684737,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": true,
+            "depth": 3526.222472900878
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1589.2313194442788,
+            "y": 3247.422423619802,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": false,
+            "depth": 3347.298162835943
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1491.6938194442787,
+            "y": 3307.063860308114,
+            "w": 114.10047169811321,
+            "h": 131.76764150943396,
+            "flip": false,
+            "depth": 3406.9395995242544
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1394.1563194442788,
+            "y": 3366.7052969964247,
+            "w": 114.10047169811331,
+            "h": 131.76764150943407,
+            "flip": false,
+            "depth": 3466.5810362125662
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1296.6188194442786,
+            "y": 3426.346733684737,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": false,
+            "depth": 3526.222472900878
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1296.9868854820145,
+            "y": 3485.988170373049,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 3585.8639095891895
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1394.5243854820146,
+            "y": 3545.6296070613607,
+            "w": 114.10047169811322,
+            "h": 131.767641509434,
+            "flip": true,
+            "depth": 3645.5053462775013
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1492.0618854820145,
+            "y": 3605.2710437496717,
+            "w": 114.1004716981133,
+            "h": 131.76764150943407,
+            "flip": true,
+            "depth": 3705.146782965813
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1589.5993854820147,
+            "y": 3664.912480437984,
+            "w": 114.10047169811317,
+            "h": 131.76764150943393,
+            "flip": true,
+            "depth": 3764.788219654125
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1985.616791142392,
+            "y": 3490.1090539537536,
+            "w": 107.38867924528302,
+            "h": 124.0166037735849,
+            "flip": false,
+            "depth": 3584.1097496865923
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1752.869149632958,
+            "y": 3672.09618289624,
+            "w": 73.82971698113212,
+            "h": 85.26141509433968,
+            "flip": false,
+            "depth": 3736.7216612125662
+          },
+          {
+            "src": "assets/town-service-districts-20261113/courtyard-fence-v.png",
+            "x": 1689.756649632958,
+            "y": 3710.6877007533826,
+            "w": 73.82971698113204,
+            "h": 85.26141509433958,
+            "flip": false,
+            "depth": 3775.3131790697093
+          }
+        ]
+      }
+    ]
+  },
+  "slots": [],
+  "gridPolicy": {
+    "version": 1,
+    "id": "town-harmony-centered-grid-v1",
+    "unit": "ground-tile",
+    "movementStep": 1,
+    "people": "cell-center",
+    "buildings": "footprint-center",
+    "allowOccupiedPlacement": true
+  },
+  "entities": [
+    {
+      "id": "smith-building",
+      "col": -6,
+      "row": -6,
+      "x": 3072,
+      "y": 2609.6428571428573,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "武器店与强化铺",
+      "kind": "building",
+      "group": "smith",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "tailor-building",
+      "col": -6,
+      "row": 1,
+      "x": 2268.75,
+      "y": 3100.80762987013,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "服装店",
+      "kind": "building",
+      "group": "tailor",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "gemshop-building",
+      "col": -6,
+      "row": 6,
+      "x": 1695,
+      "y": 3451.6396103896104,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "饰品店",
+      "kind": "building",
+      "group": "gemshop",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "cottage-west",
+      "col": 1,
+      "row": -5,
+      "x": 3760.5,
+      "y": 3100.80762987013,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "label": "会员小屋",
+      "kind": "building",
+      "group": "cottages",
+      "facingAxis": "v+",
+      "rotation": 0
+    },
+    {
+      "id": "merchant-building",
+      "col": 4,
+      "row": -5,
+      "x": 4104.75,
+      "y": 3311.3068181818185,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "label": "回收小屋",
+      "kind": "building",
+      "group": "merchant",
+      "facingAxis": "v+",
+      "rotation": 0
+    },
+    {
+      "id": "cottage-east",
+      "col": -5,
+      "row": -9,
+      "x": 3531,
+      "y": 2399.1436688311687,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "血石小屋",
+      "kind": "building",
+      "group": "cottages",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "portal",
+      "col": -1,
+      "row": -1,
+      "x": 3072,
+      "y": 3170.974025974026,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "传送水晶",
+      "kind": "landmark",
+      "group": "portal",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "bloodstone-building",
+      "col": 1,
+      "row": 1,
+      "x": 3072,
+      "y": 3521.8060064935066,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "血石祭台",
+      "kind": "landmark",
+      "group": "bloodstone",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "vip-npc",
+      "col": 3,
+      "row": -2,
+      "x": 3639.25,
+      "y": 3311.8068181818185,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "label": "会员使者",
+      "kind": "npc",
+      "group": "vip",
+      "facingAxis": "v+",
+      "rotation": 0
+    },
+    {
+      "id": "recycle-npc",
+      "col": 6,
+      "row": -2,
+      "x": 3985.5,
+      "y": 3522.3060064935066,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "label": "回收商人",
+      "kind": "npc",
+      "group": "recycle",
+      "facingAxis": "v+",
+      "rotation": 0
+    },
+    {
+      "id": "bloodstone-npc",
+      "col": -2,
+      "row": -7,
+      "x": 3644.25,
+      "y": 2610.1428571428573,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "血石升级师",
+      "kind": "npc",
+      "group": "bloodstone",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "tailor-visitor",
+      "col": -3,
+      "row": 4,
+      "x": 2271.75,
+      "y": 3311.8068181818185,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "服装商人",
+      "kind": "npc",
+      "group": "tailor",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "gemshop-npc",
+      "col": -3,
+      "row": 9,
+      "x": 1694.9999999999998,
+      "y": 3662.638798701299,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "饰品商人",
+      "kind": "npc",
+      "group": "gemshop",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "smith-npc",
+      "col": -3,
+      "row": -4,
+      "x": 3186.75,
+      "y": 2820.1420454545455,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "强化铁匠",
+      "kind": "npc",
+      "group": "smith",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "weapon-seller-npc",
+      "col": -3,
+      "row": -5,
+      "x": 3301.5,
+      "y": 2749.9756493506493,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "武器商人",
+      "kind": "npc",
+      "group": "smith",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "tailor-yard",
+      "col": -6,
+      "row": 1,
+      "x": 2268.75,
+      "y": 3170.974025974026,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "服装店独立篱笆",
+      "kind": "prop",
+      "group": "tailor",
+      "facingAxis": "u+",
+      "rotation": 0
+    },
+    {
+      "id": "accessory-yard",
+      "col": -6,
+      "row": 6,
+      "x": 1695,
+      "y": 3521.8060064935066,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "label": "饰品店独立篱笆",
+      "kind": "prop",
+      "group": "gemshop",
+      "facingAxis": "u+",
+      "rotation": 0
+    }
+  ]
+}

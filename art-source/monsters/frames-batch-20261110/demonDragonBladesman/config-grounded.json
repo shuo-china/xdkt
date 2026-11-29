@@ -1,0 +1,424 @@
+{
+  "id": "demonDragonBladesman",
+  "name": "DemonDragonBladesmanFrames",
+  "revision": "frames-batch-grounded-20261110",
+  "cellSize": 320,
+  "groundY": 250,
+  "columns": 8,
+  "alphaFloor": 8,
+  "contactFrameIndex": 3,
+  "referenceEvidence": {
+    "appearance": "appr-213",
+    "visualVerified": "Original GIF reviewed; heavily silver spiked armored demon, single saber overhead diagonal slash, backward collapse",
+    "timing": "Reference template only",
+    "technicalCrop": "One uniform 16px sheet translation in x, no per-frame alignment",
+    "rowGrounding": {
+      "sourceRowBaselines": [
+        192,
+        190,
+        186,
+        182,
+        179
+      ],
+      "targetGround": 250,
+      "method": "One fixed translation per sheet row only. Idle/walk/attack/hurt median grounded support; final corpse defines fifth row. No independent per-frame grounding or scaling."
+    }
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ],
+          "position": [
+            45,
+            58
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ],
+          "position": [
+            45,
+            58
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ],
+          "position": [
+            45,
+            58
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ],
+          "position": [
+            45,
+            58
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            229,
+            229,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            229,
+            229,
+            458,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            458,
+            229,
+            687,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            687,
+            229,
+            916,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            916,
+            229,
+            1145,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            458
+          ],
+          "position": [
+            45,
+            60
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            458,
+            229,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            229,
+            458,
+            458,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            458,
+            458,
+            687,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            687,
+            458,
+            916,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            916,
+            458,
+            1145,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1145,
+            458,
+            1374,
+            687
+          ],
+          "position": [
+            45,
+            64
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source-grid.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            687,
+            687,
+            916,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            916,
+            687,
+            1145,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1145,
+            687,
+            1374,
+            916
+          ],
+          "position": [
+            45,
+            68
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            916,
+            916,
+            1145,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        },
+        {
+          "file": "source-grid.png",
+          "crop": [
+            1145,
+            916,
+            1374,
+            1145
+          ],
+          "position": [
+            45,
+            71
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

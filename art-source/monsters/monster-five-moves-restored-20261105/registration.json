@@ -1,0 +1,97 @@
+{
+  "revision": "monster-five-moves-restored-20261105",
+  "restoredIds": [
+    "wolf",
+    "bloodZombie",
+    "hongmoPigGuard",
+    "demonDragonBruiser",
+    "zumaGuardian"
+  ],
+  "retainedWalkingIds": [
+    "zumaStatue",
+    "womaLeader"
+  ],
+  "previousSource": "art-source/monsters/monster-walk-gaits-20261105/registration.json",
+  "receipts": [
+    {
+      "id": "wolf",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "sha256": "4ca08d71f3b177555f4803fafb30bb81a64a4e1931287c722c6808739070962d",
+      "beforeSha256": "96427f932ea95886070cf40b98c31cb2e1584b9575245aab137c2420dae619ac",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "restored": true,
+      "duration": 0.5
+    },
+    {
+      "id": "bloodZombie",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "sha256": "4f14aa14ecf0499cbb368f12c2b61e0d52b756bf43462a5e5a7453b8ef569a74",
+      "beforeSha256": "200e2f31f28c477ccb8ab9ccb38449b1bfb1db0ff1b4b6c0824264e943ca95a4",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "restored": true,
+      "duration": 1
+    },
+    {
+      "id": "hongmoPigGuard",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "sha256": "9c964b3a179a9d027fd64108bcccca5f9a15d61b7afa34b7e95b2db7e5bba918",
+      "beforeSha256": "1612ec92983d2bf54b771c73585f02669c6304d7a038625f5be9a8b3b4edeb45",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "restored": true,
+      "duration": 1
+    },
+    {
+      "id": "demonDragonBruiser",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "sha256": "3e00e4be76c721696de563755eb327df53b7a82b38ce0af3529751659488402e",
+      "beforeSha256": "27abcb556e134f47b2baad152ed7d2fe68cf8b08b74201b033daca4257ccbcf5",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "restored": true,
+      "duration": 1
+    },
+    {
+      "id": "zumaGuardian",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "master": "art-source/monsters/monster-five-moves-restored-20261105/masters/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "sha256": "90b79bf1cc0d7da035fd366ddd5bd71daaf5414b2e8640cf6bab77924b2f9f2b",
+      "beforeSha256": "208db71e187e4cc7be552aa44d06e1493d4883c295750253c329568c774edcdf",
+      "original": "art-source/monsters/monster-walk-gaits-20261105/before/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "restored": true,
+      "duration": 1
+    },
+    {
+      "id": "zumaStatue",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "master": "art-source/monsters/monster-walk-gaits-20261105/generated/assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "sha256": "aa055781357222eb3678d9a2d58b200d24957716a8ec899014f3ecb70d688bd8",
+      "beforeSha256": "a62e303f8db09498b224e859915ee24f20c97d88810994b5456e283a6fb35139",
+      "duration": 1.4,
+      "supportDuty": 0.68,
+      "strideAmplitude": 9.23,
+      "footLift": 4.615,
+      "animationChanged": "move",
+      "retained": true,
+      "retainedSource": "art-source/monsters/monster-walk-gaits-20261105/registration.json"
+    },
+    {
+      "id": "womaLeader",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "master": "art-source/monsters/monster-walk-gaits-20261105/generated/assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "sha256": "b73b4653f84635b791b43de6320d74a9a65e293203ac32dce7540540800b18ca",
+      "beforeSha256": "ce12364284419aa3660f42a5fa2a00cb8937ac084c153242e9c2566e9e1bf58a",
+      "duration": 1.4,
+      "supportDuty": 0.68,
+      "strideAmplitude": 14.7112,
+      "footLift": 7.3556,
+      "animationChanged": "move",
+      "retained": true,
+      "retainedSource": "art-source/monsters/monster-walk-gaits-20261105/registration.json"
+    }
+  ],
+  "newImages": 0,
+  "paidApiCalls": 0
+}

@@ -1,0 +1,375 @@
+{
+  "version": "thunder-gloves-approved-pair-20261112",
+  "installationStatus": "installed",
+  "authorization": "User attached two images: image1 enhanced thunder, image2 ordinary thunder; replace in game.",
+  "generationDuringInstallation": 0,
+  "billedApiCalls": 0,
+  "specs": [
+    {
+      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "appearance": "强化雷霆手套-拳峰短直刺",
+      "image": 1,
+      "upload": "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-6f84be79-672c-41db-8367-86f708a179ae.png",
+      "uploadSha": "c19adbea875196573ebc3865e7a70c5e7779597936210f2db6a7d7109dfaf011",
+      "previousSha": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+      "expectedSha": "facd583d646c2f3dd258edd491c01e7adc7078f2ee21ad7ac8790ec749a2e774"
+    },
+    {
+      "id": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "appearance": "雷霆手套-银色无刺",
+      "image": 2,
+      "upload": "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-b348e38a-e8f3-4c15-a16f-2bb89743ab62.png",
+      "uploadSha": "0e9d2bd846ab537564bbff05ef8f7c9bf29c08608200b0a5099688bc0a5a3b3e",
+      "previousSha": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+      "expectedSha": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-gloves-approved-pair-20261112/approved-originals/image-1.png",
+      "sourceSha256": "c19adbea875196573ebc3865e7a70c5e7779597936210f2db6a7d7109dfaf011",
+      "master": "art-source/ui/thunder-gloves-approved-pair-20261112/final/强化雷霆手套-拳峰短直刺.png",
+      "output": "art-source/ui/thunder-gloves-approved-pair-20261112/final/强化雷霆手套-拳峰短直刺.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "sha256": "facd583d646c2f3dd258edd491c01e7adc7078f2ee21ad7ac8790ec749a2e774",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        511,
+        512
+      ],
+      "dropIconScale": 0.4375,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46",
+      "normalization": "approved-thunder-glove-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-gloves-approved-pair-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+        "name": "强化雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+        "sourceSha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+        "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+        "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "sha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          11,
+          0,
+          501,
+          512
+        ],
+        "dropIconScale": 0.4375,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46",
+        "normalization": "approved-thunder-handpaint-edge512-20261112",
+        "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+        "previousApprovedReceipt": {
+          "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+          "name": "强化雷霆护腕",
+          "kind": "bracelet",
+          "source": "art-source/ui/inventory-redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030-source.png",
+          "sourceSha256": "673c225d529b6765fea178cee2999a05e5f4a82e4dbba4fddf9dd7e14fcace26",
+          "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+          "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+          "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+          "sha256": "f6506ab54acdd50ad2a81b464fef19264404f6ae3e886b9041e2188f329cf585",
+          "size": [
+            512,
+            512
+          ],
+          "alphaBounds": [
+            66,
+            46,
+            445,
+            466
+          ],
+          "dropIconScale": 0.5333333333333333,
+          "legacyVisibleExtent": 224.0,
+          "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+          "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46"
+        }
+      }
+    },
+    {
+      "id": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-gloves-approved-pair-20261112/approved-originals/image-2.png",
+      "sourceSha256": "0e9d2bd846ab537564bbff05ef8f7c9bf29c08608200b0a5099688bc0a5a3b3e",
+      "master": "art-source/ui/thunder-gloves-approved-pair-20261112/final/雷霆手套-银色无刺.png",
+      "output": "art-source/ui/thunder-gloves-approved-pair-20261112/final/雷霆手套-银色无刺.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+      "sha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        3,
+        512,
+        508
+      ],
+      "dropIconScale": 0.40625,
+      "legacyVisibleExtent": 208.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+      "normalization": "approved-thunder-glove-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-gloves-approved-pair-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-thunder-wristguard-8x-20261030",
+        "name": "雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+        "sourceSha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+        "master": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+        "output": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+        "sha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          0,
+          3,
+          512,
+          508
+        ],
+        "dropIconScale": 0.40625,
+        "legacyVisibleExtent": 208.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+        "normalization": "approved-thunder-glove-edge512-20261112",
+        "revisionSource": "art-source/ui/thunder-glove-installed-20261112/registration.json",
+        "previousApprovedReceipt": {
+          "id": "bracelet-thunder-wristguard-8x-20261030",
+          "name": "雷霆护腕",
+          "kind": "bracelet",
+          "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+          "sourceSha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+          "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+          "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+          "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+          "sha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+          "size": [
+            512,
+            512
+          ],
+          "alphaBounds": [
+            23,
+            0,
+            488,
+            512
+          ],
+          "dropIconScale": 0.40625,
+          "legacyVisibleExtent": 208.0,
+          "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+          "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+          "normalization": "approved-thunder-handpaint-edge512-20261112",
+          "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+          "previousApprovedReceipt": {
+            "id": "bracelet-thunder-wristguard-8x-20261030",
+            "name": "雷霆护腕",
+            "kind": "bracelet",
+            "source": "art-source/ui/inventory-redesign-20261110/bracelet-thunder-wristguard-8x-20261030-source.png",
+            "sourceSha256": "bdf65d6ddfc424827035c6894975789a154a1c09b5fc812528acbe758e2318fb",
+            "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+            "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+            "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+            "sha256": "84a0d1ec953413247914ce784f82124fd18c9de1bdf65a794ec6899b5589bde0",
+            "size": [
+              512,
+              512
+            ],
+            "alphaBounds": [
+              63,
+              46,
+              449,
+              466
+            ],
+            "dropIconScale": 0.49523809523809526,
+            "legacyVisibleExtent": 208.0,
+            "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+            "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06"
+          }
+        }
+      }
+    }
+  ],
+  "runtimeChanged": [
+    "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png"
+  ],
+  "ordinaryAlreadyMatched": true,
+  "normalization": "Archive upload bytes; alpha<=8/<=3 cleanup, uniform premultiplied LANCZOS longest512, centered RGBA512. No redraw or rotation.",
+  "preserved": "Names/IDs/category/attack1-5 and1-4/tier/rank/UI transforms/dropIconScale/meta UUID; all other runtime assets.",
+  "previousActive": {
+    "version": "inventory-redesign-20261110",
+    "source": "art-source/ui/inventory-redesign-20261110/registration.json",
+    "tool": "tools/inventory-redesign.py",
+    "size": [
+      512,
+      512
+    ],
+    "count": 63,
+    "weaponOverrideSource": "art-source/ui/weapon-approved-hd-20261110/registration.json",
+    "braceletOverrideSource": "art-source/ui/war-god-bracelet-circular-mouth-20261112/registration.json",
+    "braceletsThreeOverrideSource": "art-source/ui/bracelets-approved-three-20261112/registration.json",
+    "warGodRingOverrideSource": "art-source/ui/war-god-ring-local-point-installed-20261112/registration.json",
+    "thunderBracersOverrideSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+    "goldRingOverrideSource": "art-source/ui/gold-ring-old-bracelet-20261112/registration.json",
+    "largeBraceletOverrideSource": "art-source/ui/large-bracelet-user-upload-20261112/registration.json",
+    "knightBraceletOverrideSource": "art-source/ui/knight-bracelet-subtle-decoration-20261112/registration.json",
+    "thunderGloveOverrideSource": "art-source/ui/thunder-glove-installed-20261112/registration.json",
+    "tianlongGloveOverrideSource": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/registration.json"
+  },
+  "previousReceipts": {
+    "bracelet-strengthened-thunder-wristguard-8x-20261030": {
+      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+      "name": "强化雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "sourceSha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+      "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-4-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "sha256": "f170f8f51f21cef0de90699f4f27ab880b4c5730dee752f9d1ac5d98b2eeed35",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        11,
+        0,
+        501,
+        512
+      ],
+      "dropIconScale": 0.4375,
+      "legacyVisibleExtent": 224.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46",
+      "normalization": "approved-thunder-handpaint-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
+        "name": "强化雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030-source.png",
+        "sourceSha256": "673c225d529b6765fea178cee2999a05e5f4a82e4dbba4fddf9dd7e14fcace26",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "sha256": "f6506ab54acdd50ad2a81b464fef19264404f6ae3e886b9041e2188f329cf585",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          66,
+          46,
+          445,
+          466
+        ],
+        "dropIconScale": 0.5333333333333333,
+        "legacyVisibleExtent": 224.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-strengthened-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "e7809fab55934faa52ce57d40602c5a7700c3e9d69d5a1921c7dc4f00a055b46"
+      }
+    },
+    "bracelet-thunder-wristguard-8x-20261030": {
+      "id": "bracelet-thunder-wristguard-8x-20261030",
+      "name": "雷霆护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+      "sourceSha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+      "master": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+      "output": "art-source/ui/thunder-glove-installed-20261112/雷霆手套-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+      "sha256": "904dd4e589e05da5b221e0529aa1bc567a6d2f8db5e72c201e82efe8c254a81f",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        0,
+        3,
+        512,
+        508
+      ],
+      "dropIconScale": 0.40625,
+      "legacyVisibleExtent": 208.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+      "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+      "normalization": "approved-thunder-glove-edge512-20261112",
+      "revisionSource": "art-source/ui/thunder-glove-installed-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-thunder-wristguard-8x-20261030",
+        "name": "雷霆护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+        "sourceSha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+        "master": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+        "output": "art-source/ui/thunder-bracers-handpaint-512-20261112/image-3-512.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+        "sha256": "e88d1f135525abfc962ef54c36625b21b3d9e1559895599252905e87ce265d0e",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          23,
+          0,
+          488,
+          512
+        ],
+        "dropIconScale": 0.40625,
+        "legacyVisibleExtent": 208.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+        "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06",
+        "normalization": "approved-thunder-handpaint-edge512-20261112",
+        "revisionSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+        "previousApprovedReceipt": {
+          "id": "bracelet-thunder-wristguard-8x-20261030",
+          "name": "雷霆护腕",
+          "kind": "bracelet",
+          "source": "art-source/ui/inventory-redesign-20261110/bracelet-thunder-wristguard-8x-20261030-source.png",
+          "sourceSha256": "bdf65d6ddfc424827035c6894975789a154a1c09b5fc812528acbe758e2318fb",
+          "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+          "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-thunder-wristguard-8x-20261030.png",
+          "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030.png",
+          "sha256": "84a0d1ec953413247914ce784f82124fd18c9de1bdf65a794ec6899b5589bde0",
+          "size": [
+            512,
+            512
+          ],
+          "alphaBounds": [
+            63,
+            46,
+            449,
+            466
+          ],
+          "dropIconScale": 0.49523809523809526,
+          "legacyVisibleExtent": 208.0,
+          "previousRuntime": "assets/resources/art/backpack/icons/bracelet-thunder-wristguard-8x-20261030.png",
+          "previousSha256": "ccc83a24c92657123cf740753470879a9bf13f18564080a5a02a8f8914b16c06"
+        }
+      }
+    }
+  }
+}

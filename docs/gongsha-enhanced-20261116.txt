@@ -1,0 +1,6 @@
+攻杀剑术增强版接入 2026-11-16
+
+基于本次生成的六帧蓝白刀光，替换现有攻杀图集的右向六帧和逐帧水平镜像的左向六帧；其余六列像素保持。以原帧 alpha 加权中心微调位置，保留现有武器注册、每帧85ms、材质、攻击规则与刺杀图集。
+运行资源：assets/resources/art/gongsha-frames.png；原版备份、原生成图、透明图集、偏移与SHA记录位于 E:/game/outputs/gongsha-enhanced-20261116/。游戏内已接入，供用户实看反馈。
+验证：typecheck通过；Creator构建完成，资源PNG与运行源SHA一致。隔离Chrome左右六帧运行及实战攻击六帧截屏通过；截图在上述目录 actual/。实战捕获第一次因测试时钟 pauseAt 传入过去时间失败，修正后通过。生成图集质量检查 safe_frame 和 faint_specks 警告见 spill-qc/sheet-qc.json；未测试实体手机或真实存档。
+同期有另一Creator构建重写共享发布目录，等待其完成资源输出后复核SHA及浏览器；未回写其他代码。

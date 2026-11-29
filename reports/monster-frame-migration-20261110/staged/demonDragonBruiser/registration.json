@@ -1,0 +1,1342 @@
+{
+  "passed": true,
+  "id": "demonDragonBruiser",
+  "revision": "frames-batch-grounded-v2-20261110",
+  "renderer": "whole-frame region swap; one fixed root and one fixed slot",
+  "directions": "left/right via existing runtime horizontal mirror; only one raster facing authored",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "uniqueFrameHashes": 28,
+  "nativeScale": 3.6580434782608693,
+  "existingMetrics": {
+    "height": 420.67499999999995,
+    "width": 422.45,
+    "shadowX": 0,
+    "shadowWidth": 173.0625,
+    "previewBounds": [
+      -711.1741607666015,
+      -167.98996677398682,
+      402.2670398712158,
+      725.5146202087402
+    ]
+  },
+  "existingMetricsFileSha256": "8c3cde94ffe366fdd41ffd58a608ae3d09a4e480012e929a5ffe04cc89e5b9fd",
+  "firstIdleHeight": 420.67499999999995,
+  "suggestedPreviewBounds": [
+    -354.8302173913043,
+    -29.264347826086954,
+    281.66934782608695,
+    519.4421739130435
+  ],
+  "referenceEvidence": {
+    "appearance": "appr-211",
+    "visualVerified": "Original GIF reviewed; green white-maned armored brute, chain flail overhead slam, collapse onto front",
+    "timing": "Reference template only",
+    "rowGrounding": {
+      "sourceRowSupportY": [
+        199,
+        194,
+        188,
+        180,
+        170
+      ],
+      "targetGround": 250,
+      "method": "Manual visual support point review, uniform per-row translation. Final sword/flail/glaive lowest pixel is NOT the body ground anchor. No per-frame auto grounding."
+    }
+  },
+  "limitations": [
+    "Structural validation does not certify art quality, reference identity, action semantics, timing, or game integration.",
+    "No runtime files, catalog, metrics, character or head assets modified.",
+    "Height is preserved from monster-pixels.json; original width is recorded, not forced by stretching new art."
+  ],
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        0,
+        0,
+        229,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        51
+      ],
+      "alphaBounds": [
+        107,
+        133,
+        228,
+        248
+      ],
+      "rgbaSha256": "70180990f522b679b1b39aebbc70bcf0ae441502e846cfa3c2b3bb25854f3f04",
+      "packed": [
+        491,
+        268,
+        125,
+        119
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_00",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        105,
+        131,
+        230,
+        250
+      ]
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        229,
+        0,
+        458,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        51
+      ],
+      "alphaBounds": [
+        108,
+        132,
+        229,
+        250
+      ],
+      "rgbaSha256": "9ed7bfde7a23d92d0f9a58ee44f482d5a3c17fe7a4abbe7e9f616de46458608b",
+      "packed": [
+        337,
+        146,
+        125,
+        122
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_01",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        106,
+        130,
+        231,
+        252
+      ]
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        458,
+        0,
+        687,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        51
+      ],
+      "alphaBounds": [
+        108,
+        135,
+        229,
+        250
+      ],
+      "rgbaSha256": "355615650fb1ebe38c5d87ee4d7842218147ae41c331c9638ac8e72e35f853d5",
+      "packed": [
+        616,
+        268,
+        125,
+        119
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_02",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        106,
+        133,
+        231,
+        252
+      ]
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        687,
+        0,
+        916,
+        229
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        51
+      ],
+      "alphaBounds": [
+        106,
+        133,
+        223,
+        250
+      ],
+      "rgbaSha256": "1ee1d1e5a09bdd073972ebf1840b9cc2cc94a15039d36695bdf024799a2ecab8",
+      "packed": [
+        122,
+        268,
+        121,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "idle_03",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        104,
+        131,
+        225,
+        252
+      ]
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        0,
+        229,
+        229,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        105,
+        133,
+        226,
+        250
+      ],
+      "rgbaSha256": "f67cca4742508cbb8724d38c53c1a9f346e09a2cfbea7964a07352469cb4acd0",
+      "packed": [
+        735,
+        146,
+        125,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_00",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        103,
+        131,
+        228,
+        252
+      ]
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        229,
+        229,
+        458,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        108,
+        133,
+        226,
+        250
+      ],
+      "rgbaSha256": "a863f036ec735f566418ce8700abb26d982bea9f7bac09691db60a61ce5f422c",
+      "packed": [
+        0,
+        268,
+        122,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_01",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        106,
+        131,
+        228,
+        252
+      ]
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        458,
+        229,
+        687,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        98,
+        133,
+        226,
+        250
+      ],
+      "rgbaSha256": "76071f44c6b44d903c00f78c8f361538ce2acf7d9e141a5ac5abd4101ef3afb7",
+      "packed": [
+        603,
+        146,
+        132,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_02",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        96,
+        131,
+        228,
+        252
+      ]
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        687,
+        229,
+        916,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        91,
+        132,
+        221,
+        251
+      ],
+      "rgbaSha256": "ba1c0b53e00a222f899895cd121a0518f0000aa4fd27acaed543774c0dad660b",
+      "packed": [
+        807,
+        0,
+        134,
+        123
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_03",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        89,
+        130,
+        223,
+        253
+      ]
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        916,
+        229,
+        1145,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        100,
+        133,
+        221,
+        250
+      ],
+      "rgbaSha256": "52e1ef2e37ae5e417290abaf3e3530a0bef50a75847a9730f52f01638d11c1e5",
+      "packed": [
+        860,
+        146,
+        125,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_04",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        98,
+        131,
+        223,
+        252
+      ]
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        1145,
+        229,
+        1374,
+        458
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        56
+      ],
+      "alphaBounds": [
+        103,
+        133,
+        216,
+        249
+      ],
+      "rgbaSha256": "8051a75672c63c51d273e2eda56c326f6523b370b175113bb3814c1ac9325a01",
+      "packed": [
+        243,
+        268,
+        117,
+        120
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "move_05",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        101,
+        131,
+        218,
+        251
+      ]
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        0,
+        458,
+        229,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        103,
+        136,
+        230,
+        251
+      ],
+      "rgbaSha256": "4b3cc2b660deeb59a6dca1695f426e555834262254fd69c8497936888ac583c5",
+      "packed": [
+        360,
+        268,
+        131,
+        119
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_00",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        101,
+        134,
+        232,
+        253
+      ]
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        229,
+        458,
+        458,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        95,
+        127,
+        226,
+        249
+      ],
+      "rgbaSha256": "a544ec4b55f047b889222e56145d3830a262fa271fc90746c4ca61de502e7721",
+      "packed": [
+        530,
+        0,
+        135,
+        126
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_01",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        93,
+        125,
+        228,
+        251
+      ]
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        458,
+        458,
+        687,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        113,
+        108,
+        227,
+        250
+      ],
+      "rgbaSha256": "867c1daf465893c78af8ebaf18dcc69b77bdef1fa9548f3f1d4b70f2e77239b0",
+      "packed": [
+        0,
+        0,
+        118,
+        146
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_02",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        111,
+        106,
+        229,
+        252
+      ]
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        687,
+        458,
+        916,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        72,
+        140,
+        236,
+        258
+      ],
+      "rgbaSha256": "4530291bf3cf610555ebaec4a6e116832efddfd1efef622e13ef915519623a33",
+      "packed": [
+        169,
+        146,
+        168,
+        122
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_03",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        70,
+        138,
+        238,
+        260
+      ]
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        916,
+        458,
+        1145,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        63,
+        140,
+        228,
+        258
+      ],
+      "rgbaSha256": "084c72670744205ec53a6a60d732b4b5b99c63773c5510eed0d4e4ed3039bdec",
+      "packed": [
+        0,
+        146,
+        169,
+        122
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_04",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        61,
+        138,
+        230,
+        260
+      ]
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        1145,
+        458,
+        1374,
+        687
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        62
+      ],
+      "alphaBounds": [
+        83,
+        136,
+        220,
+        253
+      ],
+      "rgbaSha256": "a804b2b4f17d8dfee8819760f992817f06c53400150d673c90a3236016cd6378",
+      "packed": [
+        462,
+        146,
+        141,
+        121
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "attack_05",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        81,
+        134,
+        222,
+        255
+      ]
+    },
+    {
+      "name": "hurt_00",
+      "action": "hurt",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        0,
+        687,
+        229,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        97,
+        124,
+        229,
+        250
+      ],
+      "rgbaSha256": "42b6dc6aa02784a637020ba8a094238fb7966c842ec3b7c6634203293c6afd6a",
+      "packed": [
+        394,
+        0,
+        136,
+        130
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_00",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        95,
+        122,
+        231,
+        252
+      ]
+    },
+    {
+      "name": "hurt_01",
+      "action": "hurt",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        229,
+        687,
+        458,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        100,
+        123,
+        230,
+        251
+      ],
+      "rgbaSha256": "30233696ce2564748956c0e1dc2c4c5b737c56f383bfa73b5c923e2e808e6162",
+      "packed": [
+        118,
+        0,
+        134,
+        132
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "hurt_01",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        98,
+        121,
+        232,
+        253
+      ]
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        458,
+        687,
+        687,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        88,
+        125,
+        226,
+        251
+      ],
+      "rgbaSha256": "af1646e86618c6fbdc3c7d45c9685907d39dea8ea469fcd6776d80c519baaa95",
+      "packed": [
+        252,
+        0,
+        142,
+        130
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_00",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        86,
+        123,
+        228,
+        253
+      ]
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        687,
+        687,
+        916,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        85,
+        130,
+        223,
+        249
+      ],
+      "rgbaSha256": "30ed7c4cbef971eadbad5f50d8c0374573d3e9fc54a11b2ea0aadba6cf2f7f04",
+      "packed": [
+        665,
+        0,
+        142,
+        123
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_01",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        83,
+        128,
+        225,
+        251
+      ]
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        916,
+        687,
+        1145,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        83,
+        137,
+        218,
+        249
+      ],
+      "rgbaSha256": "efcabe973bc92a14a86b54e9f7d60543714bc8de27fc6bed45622b502994dd39",
+      "packed": [
+        741,
+        268,
+        139,
+        116
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_02",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        81,
+        135,
+        220,
+        251
+      ]
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        1145,
+        687,
+        1374,
+        916
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        70
+      ],
+      "alphaBounds": [
+        81,
+        157,
+        223,
+        253
+      ],
+      "rgbaSha256": "9265a0a75dfe959ead69328def884503b4ff096e74d70cf12b74222a698670d5",
+      "packed": [
+        0,
+        389,
+        146,
+        100
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_03",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        79,
+        155,
+        225,
+        255
+      ]
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        0,
+        916,
+        229,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        95,
+        152,
+        234,
+        246
+      ],
+      "rgbaSha256": "55bef1fc9d00ab67978543c99b89c7684183143bca48618e26382264a8599485",
+      "packed": [
+        146,
+        389,
+        143,
+        98
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_04",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        93,
+        150,
+        236,
+        248
+      ]
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        229,
+        916,
+        458,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        94,
+        160,
+        235,
+        249
+      ],
+      "rgbaSha256": "e539febb1494cb33102359a3da0cae5121c4b3590c97334669b4a3d7f819120b",
+      "packed": [
+        289,
+        389,
+        145,
+        93
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_05",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        92,
+        158,
+        237,
+        251
+      ]
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        458,
+        916,
+        687,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        82,
+        174,
+        236,
+        250
+      ],
+      "rgbaSha256": "f28e5e8634054067e2b7bd6d0d5513558219646146357a04f4a4884a3d20e12a",
+      "packed": [
+        434,
+        389,
+        158,
+        80
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_06",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        80,
+        172,
+        238,
+        252
+      ]
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        687,
+        916,
+        916,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        81,
+        187,
+        231,
+        255
+      ],
+      "rgbaSha256": "5e6c95868070d5a77c833a568214ebee0cd281cec47979d7a22231796e6c8d67",
+      "packed": [
+        592,
+        389,
+        154,
+        72
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_07",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        79,
+        185,
+        233,
+        257
+      ]
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        916,
+        916,
+        1145,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        81,
+        194,
+        233,
+        256
+      ],
+      "rgbaSha256": "a2739d9fddda9f62cb83f0059ff27268511aab74eaf4283a7518e62a35d14570",
+      "packed": [
+        746,
+        389,
+        156,
+        66
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_08",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        79,
+        192,
+        235,
+        258
+      ]
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "source": "E:\\game\\Project\\art-source\\monsters\\frames-batch-20261110\\demonDragonBruiser\\source.png",
+      "sourceSha256": "f35a17edf3b3c61a6f2bc2b8c697deef9a7668a386044c1609812d6b908d50fb",
+      "crop": [
+        1145,
+        916,
+        1374,
+        1145
+      ],
+      "sourceScale": 1.0,
+      "position": [
+        45,
+        80
+      ],
+      "alphaBounds": [
+        81,
+        200,
+        237,
+        257
+      ],
+      "rgbaSha256": "e839d883aeec4d00137b245944751a94add8a8ba18b5d700d79ce9da6ea38070",
+      "packed": [
+        0,
+        489,
+        160,
+        61
+      ],
+      "fullFrameAttachmentBeforeTrim": {
+        "type": "region",
+        "path": "die_09",
+        "x": 0,
+        "y": 329.22391304347826,
+        "width": 1170.5739130434781,
+        "height": 1170.5739130434781
+      },
+      "atlasTrimCrop": [
+        79,
+        198,
+        239,
+        259
+      ]
+    }
+  ],
+  "orientation": {
+    "authoredFacing": "left",
+    "runtimeFacing": "left",
+    "wholeCanvasMirrored": false
+  },
+  "atlasOptimization": {
+    "id": "demonDragonBruiser",
+    "oldAtlasSize": [
+      2560,
+      1280
+    ],
+    "newAtlasSize": [
+      1024,
+      1024
+    ],
+    "oldRgbaMiB": 12.5,
+    "newRgbaMiB": 4.0,
+    "exactFullFrameRgbaRoundtrips": 28,
+    "maximumPixelWorldCoordinateError": 5.684341886080802e-14,
+    "padding": 2,
+    "method": "Atlas-only transparent crop; region size and center compensation; no resampling or source frame edits",
+    "applied": true
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "revision": "monster-five-actions-20261105",
+  "actions": [
+    "idle",
+    "move",
+    "attack",
+    "die",
+    "hurt"
+  ],
+  "method": "Retained JSON tracks / binary payloads preserved; selected locomotion renamed move; missing hurt authored from idle with planted foot IK and coherent upper-body recoil, 25 sampled keys / 0.4s.",
+  "newImageGenerationCalls": 0,
+  "paidApiCalls": 0,
+  "receipts": [
+    {
+      "id": "deer",
+      "runtime": "assets/resources/spine/deer/DeerPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/deer/DeerPixels.skel",
+      "sha256": "f7a4c4220a0d4adf93bf31399b986da35972c21a3160831f3a6abcd624608079",
+      "beforeSha256": "e9afd6678c1865e300116d5ee183846c462db933e13478f7ea5207d41adedb38",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": [
+        "birth_summon",
+        "run"
+      ]
+    },
+    {
+      "id": "chicken",
+      "runtime": "assets/resources/spine/chicken/ChickenPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/chicken/ChickenPixels.json",
+      "sha256": "61df26be8eb18e2a6e159d49e8f58a7599c7f8fde7ea4d1f012e88d28bff72d9",
+      "beforeSha256": "c62e736924025b694e2ea4938fcc1c1f6c6cb3f349565c55664f51feec976536",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": [
+        "run"
+      ]
+    },
+    {
+      "id": "redSnake",
+      "runtime": "assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/red-snake-flat-face/RedSnakePixels.skel",
+      "sha256": "4fa46fcf718d3f058731801f89c5554c11bad5f2b1270df0e44c43d896162aa3",
+      "beforeSha256": "d1214ce520a4748c6642fd25c4763f377130b0824e76d321998f56cc3bec0739",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": [
+        "run"
+      ]
+    },
+    {
+      "id": "steelFangSpider",
+      "runtime": "assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/steel-fang-spider-sideview/SteelFangSpiderPixels.json",
+      "sha256": "32a9e829cb61ea9a9f247ec1fab4b956398359d43a21da22d32920c32c7ebbe5",
+      "beforeSha256": "38db57659381a7a9bc76072e459dc26e5c7bb8387f14e24b3ba468a10e14c4c9",
+      "movementSource": "move",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "evilCentipede",
+      "runtime": "assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/evil-centipede-sideview/EvilCentipedePixels.json",
+      "sha256": "fe316b2bef64bd0051ac395c6cba2e41f04f20c83548ad1018808f15642ca460",
+      "beforeSha256": "a76c8160f45d06c0c0f5dc519fa0637d9dc86714d5d8100cbcbaa0db38094376",
+      "movementSource": "move",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "flowerKissSpider",
+      "runtime": "assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/flower-kiss-spider-sideview/FlowerKissSpiderPixels.json",
+      "sha256": "c8b8f033ef7aa4e398c90ccfbf25d888dab5ceed747b497ad45b74c37e7e96a5",
+      "beforeSha256": "878dceaf22500a76950be2e6309987c292171c18b4e63b56682aa9f00e55ff37",
+      "movementSource": "move",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "giantWorm",
+      "runtime": "assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/giant-worm/GiantWormPixels.json",
+      "sha256": "5a1c22c8818114fc0ddfb910c85e0c98135498c2990c550ccf0ebcd0537c6ded",
+      "beforeSha256": "1beea371b7c6db94dadf90c40e43abcb39f5d6bd505b00ae2a9da88424d29789",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "sheep",
+      "runtime": "assets/resources/spine/sheep/SheepPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/sheep/SheepPixels.json",
+      "sha256": "48473e41a852555c2f4e797ac14391bf4f018cddcde4f41d81d46d1f81c97710",
+      "beforeSha256": "755b35112d440eb732552e577102ad343d35d3792a1dd4ae62f193955fe20321",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "scorpionSnake",
+      "runtime": "assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/scorpion-snake/ScorpionSnakePixels.skel",
+      "sha256": "5f429488167cc55d98d653b6a536d8553dc99c5db41ad54ca6e285c9870c239a",
+      "beforeSha256": "e825956d8730117d9beb34003a40fa17be5eeebd71ec93d8581352628a6e453e",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": []
+    },
+    {
+      "id": "redBoar",
+      "runtime": "assets/resources/spine/red-boar/RedBoarPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/red-boar/RedBoarPixels.json",
+      "sha256": "81291bf8e64361b9cd2489a368f903f3af21ad17b8596ef64292aac25984c686",
+      "beforeSha256": "e2542622ad244c42be4119d8575b38af50b955687650ab132093b020523f96cd",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "blackBoar",
+      "runtime": "assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/black-boar/BlackBoarPixels.json",
+      "sha256": "27e850b12f6017b6ef9598e3f778b9010e730bf195263052b6a21ec4e88b0218",
+      "beforeSha256": "3cf9b80ecd0cedf9729c585547a339af4f55034c47849859c8fbc639b195ed80",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "whiteBoar",
+      "runtime": "assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/white-boar/WhiteBoarPixels.json",
+      "sha256": "81ee70d44ceb7d4ba4bcd0bde47946b014b9ac21fac074bd2af4258e8be6534e",
+      "beforeSha256": "85bc0bc5cfa0de9b58ef53a8f7207e76b30cb00284fd8342a70f1dab7ac3fe19",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "zumaLeader",
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "sha256": "60f636ece7c4b4b5c6ebc24d7a3c348e0c98673e8d8003a563374db9fdedd1f4",
+      "beforeSha256": "371f250fa7b8d7ba63abea7a6437ce195085ed609ae1f22a9456e883013930c3",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "magicDragonLord",
+      "runtime": "assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/magic-dragon-lord/MagicDragonLordPixels.json",
+      "sha256": "af07bbe8670be71e274317703e2dab72b9c7b2f5f26dd73c6bfd5e647414c7d2",
+      "beforeSha256": "d8034f635d7c1537a3052550d695b5e790471025dd0b706df97b7fd0fa7ffe3e",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": [
+        "special"
+      ]
+    },
+    {
+      "id": "womaLeader",
+      "runtime": "assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/woma-leader/WomaLeaderPixels.json",
+      "sha256": "ce12364284419aa3660f42a5fa2a00cb8937ac084c153242e9c2566e9e1bf58a",
+      "beforeSha256": "8820f10b97e8ee2d6762f834839a1c1b2f49085348cd6d4ba92a39927497697b",
+      "movementSource": "move",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "demonDragonBladesman",
+      "runtime": "assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/demon-dragon-bladesman/DemonDragonBladesmanPixels.json",
+      "sha256": "f6fa7ec2ea6aba0071b69dc5cbc13eee45d960e490964cedee2241c066c0017e",
+      "beforeSha256": "4a46c946f803a1a6255e51714550f3d8b006071406cae117e4d956f715dd57fb",
+      "movementSource": "walk",
+      "addedHurt": true,
+      "removed": [
+        "run",
+        "skill0",
+        "stun"
+      ]
+    },
+    {
+      "id": "zumaGuardian",
+      "runtime": "assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/zuma-guardian/ZumaGuardianPixels.skel",
+      "sha256": "90b79bf1cc0d7da035fd366ddd5bd71daaf5414b2e8640cf6bab77924b2f9f2b",
+      "beforeSha256": "74c1b458c72bd716456969af6feb31d0f9bc41714c02ad1b672230af63a9407f",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1",
+        "skill2"
+      ]
+    },
+    {
+      "id": "zumaStatue",
+      "runtime": "assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/zuma-statue-forward/ZumaStatuePixels.json",
+      "sha256": "a62e303f8db09498b224e859915ee24f20c97d88810994b5456e283a6fb35139",
+      "beforeSha256": "20956095d25a382ba098c74dc1aa1ac33b8c2ad3b1c1c065844b001458069a2f",
+      "movementSource": "move",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "fireDragonGod",
+      "runtime": "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json",
+      "sha256": "e1bd19213fbe86766754cead4874dfd269500b4b6719505db02cf5b5492bed40",
+      "beforeSha256": "8ca613890bac46b7453fc2cb94fb94edddbd9ce2741db225361a3243169b5d8f",
+      "movementSource": "walk",
+      "addedHurt": false,
+      "removed": []
+    },
+    {
+      "id": "wolf",
+      "runtime": "assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/mir-wolf/MirWolfPixels.skel",
+      "sha256": "4ca08d71f3b177555f4803fafb30bb81a64a4e1931287c722c6808739070962d",
+      "beforeSha256": "8ac7eb6b97eb7563a0f093fd73d5dad0d76d1943dff03a1410e8746248404559",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "walk"
+      ]
+    },
+    {
+      "id": "hookCat",
+      "runtime": "assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/hook-cat/HookCatPixels.skel",
+      "sha256": "cab7f5690e216effac367bda6d726a6778270f3c9e69c9bae4da315e1c673e96",
+      "beforeSha256": "4c3010fd8f06ed6db1346984530e83798afcf2ffadbf8a7912281354bc1c5204",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "orc",
+      "runtime": "assets/resources/spine/orc/OrcPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/orc/OrcPixels.skel",
+      "sha256": "b4daeb6012119542728eca0ce2f3b55271d3089e4d6ec79bd1f12ed2eabc6a07",
+      "beforeSha256": "755d1c09ca115531c4707a4370cdd0a61f384b0588cac74147019244c933d5ba",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "scarecrow",
+      "runtime": "assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/scarecrow/ScarecrowPixels.skel",
+      "sha256": "855360ea439db9db746730e43b229bee080370e8fc48452f9313c07f6f2e051d",
+      "beforeSha256": "d5dba9428da3ad22a755155473e8b477e40c591f1b19d1b12298d077e49dca88",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "skill0"
+      ]
+    },
+    {
+      "id": "womaWarrior",
+      "runtime": "assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/woma-warrior/WomaWarriorPixels.skel",
+      "sha256": "8836af900ffb6994929613c0679c360c0c1369fce6dab72a66f2c2d8ea3a1ef1",
+      "beforeSha256": "3b6398b4c712ab424e8ed0de13034781cdaf537bf150c7f3ffd983ef1c1695ce",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": []
+    },
+    {
+      "id": "niumoKing",
+      "runtime": "assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/niumo-king/NiumoKingPixels.json",
+      "sha256": "81d39088f43bc9610e47d92d6765f2ad5a4bcba0b9a7e7b46e8f006bb6247d05",
+      "beforeSha256": "2f5aea8e64e7f738e21b1d7b44f2adc32f9a6cd8e9601ebf72837a85e86642cc",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1",
+        "skill2"
+      ]
+    },
+    {
+      "id": "bloodZombie",
+      "runtime": "assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/blood-zombie/BloodZombiePixels.skel",
+      "sha256": "4f14aa14ecf0499cbb368f12c2b61e0d52b756bf43462a5e5a7453b8ef569a74",
+      "beforeSha256": "5cf55586319ef17778c8ea0e7f41e9928cb3d62aaa9a6f4405c4dd496453c83d",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": []
+    },
+    {
+      "id": "demonDragonBruiser",
+      "runtime": "assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/demon-dragon-bruiser/DemonDragonBruiserPixels.skel",
+      "sha256": "3e00e4be76c721696de563755eb327df53b7a82b38ce0af3529751659488402e",
+      "beforeSha256": "224da8486c5882b57915280c142e43d381e3500070b4c50678039f09da020018",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    },
+    {
+      "id": "hongmoPigGuard",
+      "runtime": "assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "master": "art-source/monsters/monster-five-actions-20261105/generated/assets/resources/spine/hongmo-pig-guard/HongmoPigGuardPixels.skel",
+      "sha256": "9c964b3a179a9d027fd64108bcccca5f9a15d61b7afa34b7e95b2db7e5bba918",
+      "beforeSha256": "2768a1109b37df87a371e987f5ef3ed387b9deabbfe1a6142d29d8941b41d09f",
+      "movementSource": "run",
+      "addedHurt": true,
+      "removed": [
+        "loop",
+        "skill0",
+        "skill1"
+      ]
+    }
+  ]
+}

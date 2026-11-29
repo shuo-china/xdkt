@@ -1,0 +1,256 @@
+{
+  "revision": "character-panel-installed-20261104",
+  "source": "atlas-original.png",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "sourceSha256": "51d6762af7553376f5af4a5a9da2f578b39b76c7b08726f55f78bf72fe82ae10",
+  "prompt": "atlas-prompt.txt",
+  "reference": "approved-reference.png",
+  "generation": {
+    "mode": "built-in image_gen",
+    "calls": 1,
+    "separatelyBilledApiCalls": 0,
+    "transparentBackground": true
+  },
+  "derivation": "Unscaled exact RGBA rectangles only; source RGB and alpha untouched.",
+  "frames": {
+    "title": {
+      "rect": [
+        276,
+        8,
+        984,
+        306
+      ],
+      "path": "parts/title.png",
+      "width": 984,
+      "height": 306,
+      "sha256": "7e6fed1ac72d17be795a0c3f275ec32abe5b4c132285642e25de171e2b31d2ba",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 86400,
+      "sourcePixelsPreserved": true
+    },
+    "maxHealth": {
+      "rect": [
+        87,
+        376,
+        206,
+        179
+      ],
+      "path": "parts/maxHealth.png",
+      "width": 206,
+      "height": 179,
+      "sha256": "a98358a732da8a2467557a1fa1417c654013ebca150e12483702cfc8db3dd01b",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 10985,
+      "sourcePixelsPreserved": true
+    },
+    "attack": {
+      "rect": [
+        378,
+        361,
+        196,
+        192
+      ],
+      "path": "parts/attack.png",
+      "width": 196,
+      "height": 192,
+      "sha256": "1c30beab7b24ee2c2221cfe035461b51cb480feeef4d74bbfcd3da48142362e2",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 20475,
+      "sourcePixelsPreserved": true
+    },
+    "defense": {
+      "rect": [
+        678,
+        354,
+        180,
+        200
+      ],
+      "path": "parts/defense.png",
+      "width": 180,
+      "height": 200,
+      "sha256": "b6215383122ca64c49c89e2ced02d4f27116b63318362da6674571d505781101",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 10193,
+      "sourcePixelsPreserved": true
+    },
+    "criticalChance": {
+      "rect": [
+        950,
+        372,
+        188,
+        179
+      ],
+      "path": "parts/criticalChance.png",
+      "width": 188,
+      "height": 179,
+      "sha256": "67663629b97ea24fdda6c6ec8aae8bf9c55bd42bd0e6472b00b8f6586f7f8a42",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 15218,
+      "sourcePixelsPreserved": true
+    },
+    "criticalDamage": {
+      "rect": [
+        1214,
+        358,
+        197,
+        190
+      ],
+      "path": "parts/criticalDamage.png",
+      "width": 197,
+      "height": 190,
+      "sha256": "0a6470103bd68949d42a33686693677d0bf89b48293add63447b074561f3e4d7",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 15027,
+      "sourcePixelsPreserved": true
+    },
+    "attackSpeed": {
+      "rect": [
+        80,
+        643,
+        188,
+        175
+      ],
+      "path": "parts/attackSpeed.png",
+      "width": 188,
+      "height": 175,
+      "sha256": "e89fd255eec8d86240446eae0ea5c9af2d5e70bc09ac1df731bd2f8ef56c0a64",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 14491,
+      "sourcePixelsPreserved": true
+    },
+    "moveSpeed": {
+      "rect": [
+        335,
+        640,
+        215,
+        175
+      ],
+      "path": "parts/moveSpeed.png",
+      "width": 215,
+      "height": 175,
+      "sha256": "3a19715282e9743eb7f770d3cca9b1a470657e338455152090ad66ee54ae5f97",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 14606,
+      "sourcePixelsPreserved": true
+    },
+    "character": {
+      "rect": [
+        644,
+        561,
+        245,
+        305
+      ],
+      "path": "parts/character.png",
+      "width": 245,
+      "height": 305,
+      "sha256": "f30b73c7f0f831954718f8e0dfe9d429ac35dde4c41e266254cd6f75206f98f2",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 18966,
+      "sourcePixelsPreserved": true
+    },
+    "divider": {
+      "rect": [
+        964,
+        705,
+        519,
+        24
+      ],
+      "path": "parts/divider.png",
+      "width": 519,
+      "height": 24,
+      "sha256": "2431fc4ebaf199c5c8d0eea7ed02cdee76a7e29c4623b25e128c282b421ba762",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "transparentPixels": 1122,
+      "sourcePixelsPreserved": true
+    },
+    "experienceTrack": {
+      "rect": [
+        27,
+        901,
+        747,
+        98
+      ],
+      "path": "parts/experienceTrack.png",
+      "width": 747,
+      "height": 98,
+      "sha256": "134f14861c7a6672c2532d461ec6dbe3916545d0945788052a36ecfe01ed0010",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 4168,
+      "sourcePixelsPreserved": true
+    },
+    "experienceFill": {
+      "rect": [
+        803,
+        916,
+        699,
+        69
+      ],
+      "path": "parts/experienceFill.png",
+      "width": 699,
+      "height": 69,
+      "sha256": "203513df9ac28ba255ca715b077fc176fa3202a35ded2ac67bd1b5637406d287",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "transparentPixels": 1989,
+      "sourcePixelsPreserved": true
+    }
+  },
+  "insets": {
+    "experienceTrack": [
+      58,
+      58,
+      28,
+      28
+    ],
+    "experienceFill": [
+      42,
+      42,
+      20,
+      20
+    ]
+  },
+  "constraints": [
+    "Title blank for native text",
+    "No decorative swords around basic-attributes heading",
+    "Attack icon sword only",
+    "No baked labels or sample values"
+  ]
+}

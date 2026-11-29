@@ -1,0 +1,322 @@
+{
+  "revision": "zuma-map-dressing-20261129",
+  "parent": "zuma-natural-design-installed-20261115",
+  "mapId": "womaTemple",
+  "map": "assets/resources/data/maps/woma-temple.json",
+  "beforeMapSha256": "08196421caf3f2b16554da0f2ccb64eea4945213e1ee6e8f6bf6fb8b832dcc7b",
+  "mapSha256": "5a2c4621dab4d60d3a5d965612ab6cd56189057b170ca2e9801da7161f82a387",
+  "art_source": "existing",
+  "references": [
+    "assets/resources/data/maps/woma-forest-temple.json",
+    "assets/resources/data/maps/centipede-cave.json",
+    "assets/resources/data/maps/demon-dragon-wasteland.json",
+    "assets/resources/data/maps/plague-land.json"
+  ],
+  "originalPlacements": 1634,
+  "addedPlacements": 2571,
+  "totalPlacements": 4205,
+  "propsOnExistingSolidBases": 33,
+  "changedCollisionCells": 0,
+  "floorChunks": 1024,
+  "originalLayout": "zuma-natural-design-installed-20261115",
+  "artReceipts": {
+    "dead-1": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/dead-1",
+      "width": 339,
+      "height": 410,
+      "sha256": "d1d20eb0ac6cd1daa8a2444bba15ca8f42b44ed8609a287045cda41f1c76566a"
+    },
+    "dead-3": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/dead-3",
+      "width": 356,
+      "height": 404,
+      "sha256": "7821b58715712407adaaae26c3b0b8ed9b8a64a04254387bf493c51fded86c7e"
+    },
+    "pine-1": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/pine-1",
+      "width": 334,
+      "height": 393,
+      "sha256": "8ee5cdcb45d701e566283451933584bc56b580f94992cfe753ea679253f2e603"
+    },
+    "pine-2": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/pine-2",
+      "width": 284,
+      "height": 351,
+      "sha256": "2fff131dfabf328092194824bb48900b4e9e740533328ed8600356dcafa528e6"
+    },
+    "shrub-purple-1": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/shrub-purple-1",
+      "width": 228,
+      "height": 149,
+      "sha256": "968695295a6a23b2823d4c32f8d98d6cdbecc6a25d41c78578c5ab821cbdf19e"
+    },
+    "fern": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/fern",
+      "width": 239,
+      "height": 153,
+      "sha256": "125f056ef2bbb572967ae4dd5399627f1f7ed60e3900037d01404d2ab62108c3"
+    },
+    "reeds-teal": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/reeds-teal",
+      "width": 182,
+      "height": 196,
+      "sha256": "b773eacfe9052c100c507bac605db27aeb5d83b71bf6ebaffc2b79ead7e06de3"
+    },
+    "fungi-1": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/fungi-1",
+      "width": 213,
+      "height": 156,
+      "sha256": "9321250eabdd9b344838fa02d6bb536494745cf839f2fca2d8752f0d0471ae50"
+    },
+    "moss": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/moss",
+      "width": 223,
+      "height": 111,
+      "sha256": "8a08e7f979ac876d9c0c6c8f0c02fd25b7e5bffdec323e6dde51395a063dc498"
+    },
+    "native-rock-medium": {
+      "texture": "maps/square-forest/square-3823615902232822313",
+      "width": 93,
+      "height": 77,
+      "sha256": "5b7dbeb10c34e83672b630ed07b820487a73951c6fd76acafd9f7207e7fd1b3b"
+    },
+    "native-pillar": {
+      "texture": "maps/zuma-individual-hd-tiles-20261113/pillar",
+      "width": 363,
+      "height": 1186,
+      "sha256": "0139b5d35efc69ea73f86093fc18a77cda1f0d59a0856053a8271caacb2110d2"
+    },
+    "flowers": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/flowers",
+      "width": 159,
+      "height": 123,
+      "sha256": "5804771fc65eb1b5bc206d229c4cfb8f6c3be0e492ced888eb8c05ae01218676"
+    },
+    "leaf-clump": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/leaf-clump",
+      "width": 311,
+      "height": 178,
+      "sha256": "29eb98e1fb4557322bc590ab404b69284052f2f07b9bf9785aa0a5a705ccd41a"
+    },
+    "pillar-short": {
+      "texture": "maps/zuma-open-sanctuary-installed-20261113/pillar-short",
+      "width": 265,
+      "height": 318,
+      "sha256": "84de9379b02b1ae027b501949b2a5bbf1c7755bc65d7162316f340e6325c4e22"
+    },
+    "broken-column": {
+      "texture": "maps/woma-forest-natural-integration-20261114/pillar-broken",
+      "width": 591,
+      "height": 695,
+      "sha256": "0957bb2fc867d4d00e7d63d4802eb6605542a9b68523e1748fb88cc4efe3d38a"
+    },
+    "old-paving": {
+      "texture": "maps/woma-forest-natural-integration-20261114/paving-patch",
+      "width": 1145,
+      "height": 773,
+      "sha256": "ea8eb1e18deb32469af958bd143f535dcdaef7aa61cef76e312597d1e4daad7b"
+    },
+    "fine-gravel": {
+      "texture": "maps/centipede-cave-natural-integration-20261115/gravel-fine",
+      "width": 779,
+      "height": 530,
+      "sha256": "c381e07ace700f129d0091eb384665a131b8dfabb590461adc2d6ebc6c0fce4e"
+    },
+    "cracked-earth": {
+      "texture": "maps/demon-dragon-closed-loop-20261105/cracked",
+      "width": 489,
+      "height": 271,
+      "sha256": "cc09ba01901175ad2bc32a7bc3536a23510bd42d70074a08a8ada9f9dcad76fc"
+    },
+    "bone-chips": {
+      "texture": "maps/demon-dragon-closed-loop-20261105/bone-stones",
+      "width": 216,
+      "height": 146,
+      "sha256": "7f70f589c553baa2929521b63377f4934f70853e82fa33b925855f608dfc5f74"
+    },
+    "mottled-lichen": {
+      "texture": "maps/plague-zuma-style-skin/plague-n2070246506156221888",
+      "width": 474,
+      "height": 486,
+      "sha256": "998327fa62e5e0d92bfdd72e66f95f3e8311ace8df21a0f39ee5a1ad31a1ef7d"
+    },
+    "broadleaves": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6630006412661226184",
+      "width": 474,
+      "height": 486,
+      "sha256": "89e1de084eeb94e0add4a5b9aaeaa35fc31213b6c8fb852a84de2a03dae141e6"
+    },
+    "fallen-leaves": {
+      "texture": "maps/plague-zuma-style-skin/plague-8011154707375769064",
+      "width": 400,
+      "height": 240,
+      "sha256": "e36966941eaf5ee61b24f287f538ed66919e998f56dad9acd59e0cc2b81be4af"
+    },
+    "heather": {
+      "texture": "maps/plague-zuma-style-skin/plague-1399156723027637412",
+      "width": 474,
+      "height": 486,
+      "sha256": "7331787ed6e2f562b27a982ebf75ee79835f55964eea8ba37c0726010b4a0603"
+    },
+    "split-slab": {
+      "texture": "maps/plague-zuma-style-skin/plague-3038490101213207212",
+      "width": 400,
+      "height": 240,
+      "sha256": "6095581396bcddd48c56d84f2b29a9c781f93d69f3e34777946e866be7372f4a"
+    },
+    "engraved-slab": {
+      "texture": "maps/plague-zuma-style-skin/plague-n5429619351852800985",
+      "width": 400,
+      "height": 240,
+      "sha256": "2f7ed05dd7c53035e7250ef31eff7a284c6535ac3103f2286bbfa0dfcbc4a076"
+    },
+    "horn-remains": {
+      "texture": "maps/plague-zuma-style-skin/plague-n6335630797892706799",
+      "width": 474,
+      "height": 486,
+      "sha256": "4f4a8f19cf652f5170049653dac3089df7651ea54822e26c57f852ca13ddf7c7"
+    },
+    "loose-bones": {
+      "texture": "maps/plague-zuma-style-skin/plague-6972893168120586220",
+      "width": 474,
+      "height": 486,
+      "sha256": "ae3778635a3d15031378b7898373ca8faecfab6a6a974c124dce9003f3a927d3"
+    },
+    "rune-chips": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3969933155191264809",
+      "width": 474,
+      "height": 486,
+      "sha256": "5c606dc4276c4ac6f73789b603f28c0971abe45a2824179ba88409a18d3799cb"
+    },
+    "worn-chips": {
+      "texture": "maps/plague-zuma-style-skin/plague-n4625291541520370864",
+      "width": 474,
+      "height": 486,
+      "sha256": "52599764b4fb0af76f3f8c2864a59d398bbe0f99d45a8b67b3687a8c21934206"
+    },
+    "windthrow": {
+      "texture": "maps/plague-zuma-style-skin/plague-n8133144165194353614",
+      "width": 474,
+      "height": 366,
+      "sha256": "aa3c4bbc643f662cf77954a0f154bf585a82bce0a9986eb661010776d380caf0"
+    },
+    "carved-fragment": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-fragment",
+      "width": 474,
+      "height": 486,
+      "sha256": "da9861e1a293736744d9c4e9ba2cb5c67ba8e026d6e8cc98cc5f8aa290b333e6"
+    },
+    "votive-candles": {
+      "texture": "maps/plague-zuma-style-skin/plague-3822148459063614802",
+      "width": 400,
+      "height": 358,
+      "sha256": "190e119fa611049306119e5076f4438c38994e1aab5f31bb058a8dffb509f08b"
+    },
+    "straw-grass": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3438645838106182220",
+      "width": 474,
+      "height": 486,
+      "sha256": "ed0fbc30150e129906ba632b430df314e9d6c528986f16f347a1ccaffdeb38cc"
+    },
+    "webbed-relic": {
+      "texture": "maps/plague-zuma-style-skin/plague-n7023671380333852406",
+      "width": 232,
+      "height": 168,
+      "sha256": "06078dfcbba1b10c3e0f7b5d3c55bd8bcd6b54aea35be086333c3f9005de7662"
+    },
+    "carved-wall-up": {
+      "texture": "maps/plague-zuma-style-skin/plague-n3714426221944569073",
+      "width": 474,
+      "height": 486,
+      "sha256": "70041e6d6cd34069889660cf37927500814241feb683501789a49e659eda7c43"
+    },
+    "carved-wall-down": {
+      "texture": "maps/plague-zuma-style-skin/plague-3897644451005450712",
+      "width": 474,
+      "height": 486,
+      "sha256": "0499bbb6e2614338f0228fe5a03b442e422b5446234a02aab6401b4b7aa20f07"
+    },
+    "fallen-tablets": {
+      "texture": "maps/plague-zuma-style-skin/plague-5924624731677575173",
+      "width": 474,
+      "height": 500,
+      "sha256": "933d9c26e0953dd9fc3940a8d4e1bb14608407eb170c1c7ad7a8c28d3648dc98"
+    },
+    "carved-stele": {
+      "texture": "maps/plague-zuma-style-skin/plague-ruin-hint-stele",
+      "width": 474,
+      "height": 500,
+      "sha256": "fff8f6c79cc0c2fa9ad17321c4f1e3c19412182062b1d5f4c3295e44e5f347f6"
+    }
+  },
+  "placements": "dressing.json",
+  "placementsSha256": "c5a90d080f348b8de2cd825b5c2c9e26cfe8ad3c788a93919643594a0b872d9c",
+  "combatMinimap": {
+    "runtime": "assets/resources/art/combat-minimap/woma-temple.png",
+    "source": "art-source/ui/combat-minimap-20261129/woma-temple.png",
+    "sha256": "975a513d17558c8f8416ca93f66c6fcebaa8047a9aa9cc19458986d7d154af10"
+  },
+  "coverage": {
+    "windowWorld": [
+      14,
+      20
+    ],
+    "sampleStepWorld": 2,
+    "before": {
+      "cameras": 13049,
+      "empty": 6770,
+      "median": 0,
+      "mean": 4.08,
+      "p10": 0.0,
+      "p90": 15.0
+    },
+    "after": {
+      "cameras": 13049,
+      "empty": 0,
+      "median": 15,
+      "mean": 16.4,
+      "p10": 9.0,
+      "p90": 26.0
+    }
+  },
+  "nativeNavigation": {
+    "passed": true,
+    "radius": 0.54,
+    "standable": 860883,
+    "connected": 860883,
+    "landmarks": 24,
+    "nativeUnits": 257,
+    "deployedCounts": {
+      "huangquanLeader": 6,
+      "zumaStatue": 75,
+      "zumaGuardian": 75,
+      "bloodZombie": 100
+    },
+    "configuredSpawnPositions": 17,
+    "randomArrivals": 2000,
+    "minimumRouteWidth": 6,
+    "verifiedRoutes": [
+      {
+        "samples": 737,
+        "ticks": 1728,
+        "distance": 181.43999999999645
+      },
+      {
+        "samples": 285,
+        "ticks": 667,
+        "distance": 70.03500000000071
+      },
+      {
+        "samples": 1068,
+        "ticks": 2510,
+        "distance": 263.54999999999177
+      },
+      {
+        "samples": 548,
+        "ticks": 1289,
+        "distance": 135.34500000000358
+      }
+    ],
+    "wideSamples": 2638
+  }
+}

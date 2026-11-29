@@ -1,0 +1,278 @@
+{
+  "tierExpectedRecycle": {
+    "入门": {
+      "gold": 727.2727272727273,
+      "yuanbao": 0.0,
+      "eligibleItemCount": 11
+    },
+    "成长": {
+      "gold": 2642.8571428571427,
+      "yuanbao": 0.0,
+      "eligibleItemCount": 14
+    },
+    "进阶": {
+      "gold": 11200.0,
+      "yuanbao": 2.8,
+      "eligibleItemCount": 15
+    },
+    "名器": {
+      "gold": 38076.92307692308,
+      "yuanbao": 15.23076923076923,
+      "eligibleItemCount": 13
+    },
+    "王者": {
+      "gold": 137500.0,
+      "yuanbao": 55.0,
+      "eligibleItemCount": 4
+    },
+    "天龙": {
+      "gold": 390000.0,
+      "yuanbao": 156.0,
+      "eligibleItemCount": 5
+    }
+  },
+  "scenarios": [
+    {
+      "name": "第1天",
+      "pool": "forest",
+      "normalKills": 600,
+      "bossKills": {
+        "B1": 4
+      },
+      "recyclingFraction": 0.7,
+      "vipLevel": 0,
+      "expectedEquipmentCount": 52.0,
+      "direct": {
+        "gold": 164000.0,
+        "yuanbao": 100.0
+      },
+      "recycle": {
+        "gold": 46282.90909090909,
+        "yuanbao": 1.5679999999999998
+      },
+      "total": {
+        "gold": 210282.9090909091,
+        "yuanbao": 101.568
+      },
+      "normalKillSecondsAssumed": 5,
+      "bossFightSeconds": 120.0,
+      "travelAndMenuSecondsRemaining": 4080.0
+    },
+    {
+      "name": "第2～3天",
+      "pool": "cave",
+      "normalKills": 600,
+      "bossKills": {
+        "B1": 4,
+        "B2": 2
+      },
+      "recyclingFraction": 0.8,
+      "vipLevel": 1,
+      "expectedEquipmentCount": 66.3,
+      "direct": {
+        "gold": 422000.0,
+        "yuanbao": 300.0
+      },
+      "recycle": {
+        "gold": 202369.80939060939,
+        "yuanbao": 26.702030769230767
+      },
+      "total": {
+        "gold": 624369.8093906094,
+        "yuanbao": 326.70203076923076
+      },
+      "normalKillSecondsAssumed": 5,
+      "bossFightSeconds": 235.0,
+      "travelAndMenuSecondsRemaining": 3965.0
+    },
+    {
+      "name": "第4～7天",
+      "pool": "desert",
+      "normalKills": 660,
+      "bossKills": {
+        "B1": 4,
+        "B2": 2,
+        "B3": 2
+      },
+      "recyclingFraction": 0.8,
+      "vipLevel": 3,
+      "expectedEquipmentCount": 77.472,
+      "direct": {
+        "gold": 872000.0,
+        "yuanbao": 700.0
+      },
+      "recycle": {
+        "gold": 468657.9316043956,
+        "yuanbao": 107.69251938461537
+      },
+      "total": {
+        "gold": 1340657.9316043956,
+        "yuanbao": 807.6925193846154
+      },
+      "normalKillSecondsAssumed": 5,
+      "bossFightSeconds": 385.0,
+      "travelAndMenuSecondsRemaining": 3515.0
+    },
+    {
+      "name": "第8～14天",
+      "pool": "plague",
+      "normalKills": 660,
+      "bossKills": {
+        "B2": 2,
+        "B3": 2,
+        "B4": 2
+      },
+      "recyclingFraction": 0.85,
+      "vipLevel": 5,
+      "expectedEquipmentCount": 86.028,
+      "direct": {
+        "gold": 1278000.0,
+        "yuanbao": 1400.0
+      },
+      "recycle": {
+        "gold": 866366.4865186813,
+        "yuanbao": 246.06528018461537
+      },
+      "total": {
+        "gold": 2144366.486518681,
+        "yuanbao": 1646.0652801846154
+      },
+      "normalKillSecondsAssumed": 5,
+      "bossFightSeconds": 475.0,
+      "travelAndMenuSecondsRemaining": 3425.0
+    },
+    {
+      "name": "第15～30天",
+      "pool": "dragon",
+      "normalKills": 660,
+      "bossKills": {
+        "B3": 2,
+        "B4": 2,
+        "B5": 1,
+        "B6": 1
+      },
+      "recyclingFraction": 0.9,
+      "vipLevel": 7,
+      "expectedEquipmentCount": 98.32800000000002,
+      "direct": {
+        "gold": 2056000.0,
+        "yuanbao": 3000.0
+      },
+      "recycle": {
+        "gold": 1481096.0353846157,
+        "yuanbao": 479.87822215384614
+      },
+      "total": {
+        "gold": 3537096.035384616,
+        "yuanbao": 3479.8782221538463
+      },
+      "normalKillSecondsAssumed": 5,
+      "bossFightSeconds": 630.0,
+      "travelAndMenuSecondsRemaining": 3270.0
+    }
+  ],
+  "gross30Days": {
+    "gold": 78525756.22607434,
+    "yuanbao": 71286.25065483077
+  },
+  "allSkillsLevel10": {
+    "gold": 10517750,
+    "yuanbao": 3151
+  },
+  "budgetBuilds": [
+    {
+      "day": 1,
+      "skills": {
+        "gongsha": 3,
+        "cisha": 1
+      },
+      "vip": 1,
+      "stone": 1,
+      "equipmentTier": "成长",
+      "equipmentEnhancement": 0,
+      "income": {
+        "gold": 310282.90909090906,
+        "yuanbao": 201.56799999999998
+      },
+      "cost": {
+        "gold": 17000,
+        "yuanbao": 100
+      },
+      "remainder": {
+        "gold": 293282.90909090906,
+        "yuanbao": 101.56799999999998
+      },
+      "caveat": "资源预算可达性，不代表等级、装备获取或战斗强度已实测；强化装备需实际获得。"
+    },
+    {
+      "day": 7,
+      "skills": {
+        "gongsha": 6,
+        "cisha": 6,
+        "liehuo": 5,
+        "kaitian": 3,
+        "zhuri": 3
+      },
+      "vip": 3,
+      "stone": 4,
+      "equipmentTier": "进阶",
+      "equipmentEnhancement": 4,
+      "income": {
+        "gold": 6921654.254289711,
+        "yuanbao": 4085.742139076923
+      },
+      "cost": {
+        "gold": 1457750,
+        "yuanbao": 2458
+      },
+      "remainder": {
+        "gold": 5463904.254289711,
+        "yuanbao": 1627.7421390769232
+      },
+      "caveat": "资源预算可达性，不代表等级、装备获取或战斗强度已实测；强化装备需实际获得。"
+    },
+    {
+      "day": 30,
+      "skills": {
+        "gongsha": 10,
+        "cisha": 10,
+        "liehuo": 10,
+        "kaitian": 10,
+        "zhuri": 10
+      },
+      "vip": 9,
+      "stone": 8,
+      "equipmentTier": "名器",
+      "equipmentEnhancement": 9,
+      "income": {
+        "gold": 78525756.22607434,
+        "yuanbao": 71286.25065483077
+      },
+      "cost": {
+        "gold": 38631550,
+        "yuanbao": 63182
+      },
+      "remainder": {
+        "gold": 39894206.22607434,
+        "yuanbao": 8104.250654830772
+      },
+      "caveat": "资源预算可达性，不代表等级、装备获取或战斗强度已实测；强化装备需实际获得。"
+    }
+  ],
+  "sensitivity": {
+    "slow_70pct": {
+      "gold": 54998029.35825203,
+      "yuanbao": 49930.37545838154
+    },
+    "fast_150pct": {
+      "gold": 117738634.3391115,
+      "yuanbao": 106879.37598224616
+    }
+  },
+  "method": "Analytic expected value; no game-runtime or live-player validation. All money is nonconvertible game currency.",
+  "fullGrowthWithSevenNamedTierItems": {
+    "gold": 57756550,
+    "yuanbao": 88832
+  },
+  "sensitivityNote": "70%/150%为总产出粗略缩放，未模拟技能效率、会员爆率与地图解锁的逐日反馈；不将其当作动态经济仿真。"
+}

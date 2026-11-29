@@ -1,0 +1,94 @@
+{
+  "file": "轮2-步骤2.png",
+  "size": [
+    879,
+    1790
+  ],
+  "alpha8": {
+    "threshold": 8,
+    "total_components": 15,
+    "main": {
+      "area": 415363,
+      "box": [
+        133,
+        1,
+        746,
+        1790
+      ]
+    },
+    "detached_components": 14,
+    "detached_pixels": 18,
+    "largest_detached": [
+      {
+        "area": 3,
+        "box": [
+          132,
+          1428,
+          133,
+          1431
+        ]
+      },
+      {
+        "area": 2,
+        "box": [
+          630,
+          1263,
+          631,
+          1265
+        ]
+      },
+      {
+        "area": 2,
+        "box": [
+          377,
+          1696,
+          378,
+          1698
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          566,
+          1078,
+          567,
+          1079
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          285,
+          1241,
+          286,
+          1242
+        ]
+      },
+      {
+        "area": 1,
+        "box": [
+          284,
+          1251,
+          285,
+          1252
+        ]
+      }
+    ]
+  },
+  "alpha128": {
+    "threshold": 128,
+    "total_components": 1,
+    "main": {
+      "area": 410479,
+      "box": [
+        134,
+        1,
+        745,
+        1789
+      ]
+    },
+    "detached_components": 0,
+    "detached_pixels": 0,
+    "largest_detached": []
+  }
+}

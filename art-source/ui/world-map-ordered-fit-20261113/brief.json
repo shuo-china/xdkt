@@ -1,0 +1,20 @@
+{
+  "orderTopToBottom": [
+    "centipede-cave",
+    "stone-tomb",
+    "woma",
+    "zuma",
+    "demon-dragon",
+    "fire-dragon"
+  ],
+  "forestAndTownRemainAbove": true,
+  "swapIncludesArtLabelsAndHits": true,
+  "layout": "Header, map viewport, hint and detail share the actual fitted column width at every viewport; compact text must not start with punctuation",
+  "previousSource": {
+    "revision": "world-map-portrait-continent-20261113",
+    "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+    "selectedConcept": 1,
+    "previousCatalogRevision": "world-map-single-line-clean-20261105",
+    "tool": "tools/world-map-portrait.py"
+  }
+}

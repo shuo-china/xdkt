@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "rosters": {
+    "noviceCamp": [
+      "chicken",
+      "chicken",
+      "deer",
+      "deer",
+      "redSnake",
+      "redSnake",
+      "sheep",
+      "sheep",
+      "scarecrow"
+    ],
+    "centipedeCave": [
+      "blackMaggot",
+      "centipede",
+      "scorpionSnake",
+      "evilCentipede",
+      "giantWorm"
+    ],
+    "lostDesert": [
+      "redBoar",
+      "blackBoar",
+      "whiteBoar",
+      "blackMaggot",
+      "wolf",
+      "hookCat",
+      "orc"
+    ],
+    "scorchingCanyon": [
+      "fireDragonGod"
+    ],
+    "mengzhong": [],
+    "demonDragonWasteland": [
+      "demonDragonBladesman",
+      "magicDragonLord",
+      "demonDragonBruiser",
+      "hongmoPigGuard"
+    ],
+    "plagueLand": [
+      "zumaGuardian",
+      "zumaStatue",
+      "niumoKing",
+      "bloodZombie"
+    ],
+    "womaTemple": [
+      "womaLeader",
+      "womaWarrior"
+    ]
+  },
+  "spawn": {
+    "x": -118.25,
+    "y": 6.25
+  },
+  "actualMovementTicks": 54,
+  "contactMs": 400,
+  "attackPlayback": 2,
+  "economyPlan": {
+    "normal": {
+      "id": "fire",
+      "name": "火龙峡谷（普通怪经济待配）",
+      "mapId": "scorchingCanyon",
+      "goldMin": 1700,
+      "goldMax": 2300,
+      "yuanbao": 0,
+      "equipmentChanceBps": 1200,
+      "equipmentTierWeights": [
+        0,
+        10,
+        65,
+        23,
+        2,
+        0
+      ],
+      "proposedRespawnMs": 20000,
+      "enabled": false,
+      "expectedKillSecondsRange": [
+        5,
+        12
+      ]
+    },
+    "respawnMs": 20000
+  },
+  "killReceipts": [
+    {
+      "gold": 2148,
+      "yuanbao": 0,
+      "items": [],
+      "experience": 5,
+      "boss": false,
+      "limited": false,
+      "respawnMs": 20000,
+      "eventId": "scorchingCanyon|fireDragonGod|1|0:0"
+    },
+    {
+      "gold": 1940,
+      "yuanbao": 0,
+      "items": [],
+      "experience": 5,
+      "boss": false,
+      "limited": false,
+      "respawnMs": 20000,
+      "eventId": "scorchingCanyon|fireDragonGod|1|0:1"
+    }
+  ],
+  "persistentCooldownAndRespawn": true,
+  "poses": 638,
+  "vertices": 215644,
+  "maxError": 0.0012802539062590768,
+  "alphaError": 0.001923989249445729,
+  "bones": 9,
+  "slots": 9,
+  "animations": [
+    {
+      "name": "idle",
+      "duration": 2.4000000953674316
+    },
+    {
+      "name": "walk",
+      "duration": 1.2000000476837158
+    },
+    {
+      "name": "attack",
+      "duration": 1.600000023841858
+    },
+    {
+      "name": "hurt",
+      "duration": 0.6499999761581421
+    },
+    {
+      "name": "die",
+      "duration": 2
+    }
+  ]
+}

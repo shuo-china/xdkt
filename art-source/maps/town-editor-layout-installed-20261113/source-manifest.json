@@ -1,0 +1,54 @@
+{
+  "revision": "town-editor-layout-installed-20261113",
+  "inputJson": "references/user-final-layout.json",
+  "inputJsonSha256": "5791f844fd212f2edd6631b177911125b2ae38675c7ff440c3066fa2386c197c",
+  "exactUserEntityCount": 17,
+  "explicitUserOverride": "Do not render the separate grass/curbstone parcel below tailor-building and gemshop-building; short masonry belonging to the house remains",
+  "editorSource": "art-source/maps/town-building-axis-fix-20261113/registration.json",
+  "editorRawPromptsAndOriginals": "art-source/maps/town-building-axis-fix-20261113/creation and predecessor source chain",
+  "previousRuntime": {
+    "revision": "town-reference-interior-20261112",
+    "source": "art-source/maps/town-reference-interior-20261112/registration.json",
+    "mode": "safe",
+    "tool": "tools/town-reference-interior.py",
+    "previousSource": {
+      "revision": "town-native-terrain-edges-20261112",
+      "source": "art-source/maps/town-native-terrain-edges-20261112/registration.json",
+      "mode": "safe",
+      "tool": "tools/town-terrain-edges.py",
+      "previousSource": {
+        "revision": "town-natural-approved-20261112",
+        "source": "art-source/maps/town-natural-approved-20261112/registration.json",
+        "mode": "safe",
+        "tool": "tools/town-natural-approved.py",
+        "previousSource": {
+          "revision": "return-to-mengzhong-installed-20261105",
+          "source": "art-source/ui/return-to-mengzhong-installed-20261105/source.json",
+          "sourceRevision": "mengzhong-plaza-expanded-padding-20261104",
+          "mode": "safe",
+          "tool": "tools/return-to-town.py",
+          "interactionsRevision": "mengzhong-npc-interactions-installed-20261105",
+          "interactionsSource": "art-source/ui/mengzhong-npc-interactions-installed-20261105/source.json"
+        },
+        "sourceRevision": "town-natural-approved-20261112",
+        "interactionsRevision": "town-natural-approved-20261112",
+        "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+      },
+      "sourceRevision": "town-native-terrain-edges-20261112",
+      "interactionsRevision": "town-natural-approved-20261112",
+      "interactionsSource": "art-source/maps/town-natural-approved-20261112/registration.json"
+    },
+    "sourceRevision": "town-reference-interior-20261112",
+    "interactionsRevision": "town-reference-interior-20261112",
+    "interactionsSource": "art-source/maps/town-reference-interior-20261112/registration.json"
+  },
+  "processingRecipes": "asset-receipts.json",
+  "newGenerationCalls": 0,
+  "apiCalls": 0,
+  "art_source": "existing",
+  "runtimeVersion": "registration.json",
+  "concurrentForeignFiles": "concurrent-observed.json",
+  "sharedScriptForeignHunk": "foreign-shared-script.json",
+  "friendlyNpcCollision": "Friendly service NPCs do not obstruct doors. Buildings, fence rails, roots, boulders and water retain solids.",
+  "scope": "User approved replacing formal safe town, overrides earlier editor-only limitation; no new purchase or currency rules"
+}

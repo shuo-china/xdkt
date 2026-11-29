@@ -1,0 +1,473 @@
+{
+  "id": "whiteBoar",
+  "name": "WhiteBoarFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 245,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-112",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Ivory upright boar with red handle CHAIN flail and star-spiked ball preserved. Alternating steps, overhead swing to low smash, backward supine death. Some chain/weapon contour drift."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            54,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            59,
+            56
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            55,
+            54
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            53,
+            57
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            52,
+            54
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            58,
+            53
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            60,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            63,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            66,
+            57
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            66,
+            58
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            43,
+            71
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            46,
+            64
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            49
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            39,
+            75
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            27,
+            85
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            52,
+            65
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            52,
+            53
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            67
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            60,
+            62
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            39,
+            56
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            31,
+            67
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            36,
+            90
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            29,
+            100
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            32,
+            105
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            37,
+            108
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            27,
+            124
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            27,
+            125
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\whiteBoar\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            25,
+            132
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "left",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "Previous idle alpha floor came from flail tip, not hooves. Feet-only idle +6. Attack per-phase foot anchor excludes flail. Walking fixed +7 retains lift. Death final body/hooves support +19, weapon may extend below floor.",
+    "offsets": {
+      "idle": 6,
+      "move": 7,
+      "attack": [
+        12,
+        10,
+        10,
+        14,
+        19,
+        11
+      ],
+      "hurt": 6,
+      "die": [
+        16,
+        16,
+        16,
+        15,
+        15,
+        15,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "red-snake-compact-20261104",
+  "id": "redSnake",
+  "body": [
+    180,
+    189
+  ],
+  "item": {
+    "id": "redSnake",
+    "name": "红蛇",
+    "skeleton": "spine/red-snake-compact-20261104/RedSnakeCompact",
+    "spawnKey": "redSnakeSpawns"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.skel",
+      "master": "art-source/monsters/red-snake-compact-20261104/RedSnakeCompactPixels.skel",
+      "sha256": "1eb11b7cd28dbd5b46e76144bcaacf2c8e879ac4be683cd5baa5f8168a1810c4"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompactPixels.atlas",
+      "master": "art-source/monsters/red-snake-compact-20261104/RedSnakeCompactPixels.atlas",
+      "sha256": "b03701eef2e1b1754a2866f6fdd8df8965429124a675598c2c7c9ee6a0150699"
+    },
+    {
+      "runtime": "assets/resources/spine/red-snake-compact-20261104/RedSnakeCompact.png",
+      "master": "art-source/monsters/red-snake-compact-20261104/RedSnakeCompact.png",
+      "sha256": "07d76cbe4bdb6d428351ab339c17c6aec4943fc7cbab68f91679dbed3ef414bf"
+    }
+  ],
+  "design": "User chose left legacy compact structure and right newly generated red-snake appearance. Generated compact master and registered two-part atlas repaint.",
+  "structureSource": "Project retained legacy spine/red-snake/RedSnakePixels.skel; original 19-bone weighted body and head meshes.",
+  "appearanceSource": "This chat outputs/red-snake-20261103 coral red/orange, dark-red diamonds, cream belly, amber eye and fangs.",
+  "animationMethod": "Original native idle/walk/attack/die/run byte payloads retained; original hurt sampled and retimed to0.55s. Root uniformly normalized and mirrored to retain current facing convention and shared density.",
+  "combat": "Existing redSnake unit610036/projectile61003601, HP150/attack8/speed1.55/400ms hit/800ms attack baseline, 2.2s drops/5s respawn unchanged.",
+  "sourceOutput": "E:\\game\\outputs\\red-snake-compact-20261104",
+  "successfulImageGenerations": 2,
+  "sourcePrompts": [
+    "prompt-full.txt",
+    "prompt-atlas.txt"
+  ]
+}

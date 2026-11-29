@@ -1,0 +1,54 @@
+ZumaLeader.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+torso
+  rotate: false
+  xy: 4, 4
+  size: 1160, 1197
+  orig: 1160, 1197
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1172, 4
+  size: 1157, 1140
+  orig: 1157, 1140
+  offset: 0, 0
+  index: -1
+near-arm
+  rotate: false
+  xy: 2337, 4
+  size: 1147, 1231
+  orig: 1147, 1231
+  offset: 0, 0
+  index: -1
+far-arm
+  rotate: false
+  xy: 4, 1243
+  size: 1077, 1231
+  orig: 1077, 1231
+  offset: 0, 0
+  index: -1
+near-leg
+  rotate: false
+  xy: 1089, 1243
+  size: 1095, 1078
+  orig: 1095, 1078
+  offset: 0, 0
+  index: -1
+far-leg
+  rotate: false
+  xy: 2192, 1243
+  size: 1054, 1251
+  orig: 1054, 1251
+  offset: 0, 0
+  index: -1
+corpse
+  rotate: false
+  xy: 4, 2502
+  size: 1659, 858
+  orig: 1659, 858
+  offset: 0, 0
+  index: -1

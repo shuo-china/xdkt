@@ -1,0 +1,473 @@
+{
+  "id": "evilCentipede",
+  "name": "EvilCentipedeFrames",
+  "revision": "frames-batch-20261110",
+  "cellSize": 288,
+  "groundY": 239,
+  "columns": 8,
+  "alphaFloor": 8,
+  "rejectEdgeTouch": true,
+  "referenceEvidence": {
+    "source": "appr-121",
+    "viewed": "original-actions.jpg all 28 cached reference frames",
+    "attackContactIndex": 4,
+    "timing": "Reference action template only, not certified official timings",
+    "artReview": "Viewed all original action frames. Silver articulated centipede, wave crawl, head lunge, side collapse. Slight contour drift remains."
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\idle_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            53,
+            85
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\idle_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            53,
+            74
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\idle_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            48,
+            83
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\idle_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            52,
+            62
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            50,
+            110
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            107
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            104
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            104
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            47,
+            107
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\move_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            46,
+            117
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            43,
+            87
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            66
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            45,
+            66
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            104
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            43,
+            129
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\attack_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            44,
+            101
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\hurt_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            55,
+            61
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\hurt_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            47,
+            91
+          ],
+          "trim": true
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.14,
+      "frames": [
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_00.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            51,
+            95
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_01.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            46,
+            106
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_02.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            49,
+            132
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_03.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            46,
+            130
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_04.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            125
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_05.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            41,
+            144
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_06.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            42,
+            146
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_07.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            45,
+            150
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_08.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            44,
+            163
+          ],
+          "trim": true
+        },
+        {
+          "file": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\corrected-cave\\latest-stage-backup\\20261110-132809\\evilCentipede\\frames\\die_09.png",
+          "crop": [
+            0,
+            0,
+            288,
+            288
+          ],
+          "position": [
+            45,
+            178
+          ],
+          "trim": true
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left",
+  "runtimeFacing": "right",
+  "groundingCorrection": {
+    "method": "Manually reviewed support anchors and fixed action/source-row groups; pixel translation only",
+    "reason": "Crawl/death rows floated. Fixed group offsets retain rearing and forward-lunge airborne gap, not every leg pinned.",
+    "offsets": {
+      "idle": 0,
+      "move": 12,
+      "attack": [
+        7,
+        7,
+        7,
+        12,
+        12,
+        12
+      ],
+      "hurt": 0,
+      "die": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    "sourceFacing": "Latest stage facing retained; do not mirror again"
+  }
+}

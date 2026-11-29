@@ -1,0 +1,38 @@
+{
+  "revision": "woma-temple-expanded-150pct-20261113",
+  "request": "这个沃玛的设计的有点小 长宽改为1.5倍",
+  "mode": "concept image edit / geographic outpainting",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "status": "concept only; not installed",
+  "relativeMapExtent": [
+    1.5,
+    1.5
+  ],
+  "relativeMapArea": 2.25,
+  "relativeOriginalLandmarkScaleAtSameOverviewSize": 0.6666666666666666,
+  "originalAreaInExpandedMap": 0.4444444444444444,
+  "originalBoundsWithinExpandedFrame": [
+    0.16666666666666666,
+    0.16666666666666666,
+    0.8333333333333334,
+    0.8333333333333334
+  ],
+  "worldUnits": null,
+  "worldUnitPolicy": "Previous 224x224 was an uncalibrated planning figure, not a measured game extent. Do not multiply it into 336x336 or claim a real game size. This request expands the attached concept relative to its own landmarks.",
+  "camera": "same parallel orthographic oblique projection and physical object scale; show a larger area by zooming out in the full overview",
+  "landmarks": [
+    "retain existing three temple ruins",
+    "retain existing two ponds",
+    "retain relative interior layout in central two thirds"
+  ],
+  "newTerrain": "extend calm forest floor, wide dirt routes and tree/rock groups in all four directions; move outer boundary outwards and open old boundary tree rows",
+  "interactions": "none; no monsters or new gameplay features",
+  "renderOrder": "future ground then individual depth-sorted props/actors; not implemented",
+  "runtimeChanges": [],
+  "source": "E:\\game\\outputs\\woma-temple-concept-zuma-rename-20261113\\new-woma-temple-concept.png",
+  "sourceSHA256": "3efc111448ef26acb9eb268d7b08792307606b6450e62a33524f812b86956df1",
+  "inputReference": "E:\\game\\Project\\art-source\\maps\\woma-temple-expanded-150pct-20261113\\edit-reference.jpg",
+  "inputReferenceSHA256": "873acf1ed22954fc457448809104a799a067d4e5f41be52866a66b56b34312dc",
+  "preserve": "old concept, prompts, installed Zuma scene, world map and all gameplay data"
+}

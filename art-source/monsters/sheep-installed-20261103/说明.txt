@@ -1,0 +1,60 @@
+羊 · 完整形象、8部件与六动作
+版本：sheep-lgl-20261103
+
+打开 index.html，或 http://127.0.0.1:9452/ 。
+六动作同屏，可暂停、重播、镜像、慢放、拖动阶段、叠加关节。
+all-actions.gif 是六动作同屏动图；animations/ 是六个单独GIF；spritesheets/ 为透明帧表。
+sheep.png：214×201透明整图；parts/：8张无变形裁切的透明部件。
+parts-generated.png / full-generated.png 为两次内置 image_gen 原始输出，未覆盖。
+
+图鉴身份与尺寸依据：
+E:/game/传奇图鉴.html 跳转 传奇图鉴/战士资源索引.html。
+羊 appr-43，mon5 第1110帧；练功师 appr-72，mon8 第750帧；都是站立方向3。
+排除原图烘焙阴影色RGB(16,8,8)，羊主体47×45，练功师主体高71。
+h=45/71=0.6338028169014085；w=47/71=0.6619718309859155。
+以练功师主体高320换算，目标round(320*w)×round(320*h)=212×203。
+整图统一等比导出214×201，宽+0.94%、高-0.99%；没有逐轴拉伸。
+部件待机组装约218×200，宽+2.83%、高-1.48%；运动轮廓随姿势改变。
+测量包含羊角、毛、耳、脸、胡须、尾巴、四腿蹄；不计地面阴影。
+
+结构与动作参考M：
+用户指定的原版目录在本机实际为 E:/game/Lets-Go-Legends-Original。
+查看28个怪物Idle原图，比较1002野猪与1038牛形怪物的攻击帧，选择1038。
+1038四足、角与低头前顶适合目标羊；不复制牛的红棕配色、宽鼻或方形躯干。
+原素材Idle4、Move6、Attack8、Hit1，共19帧。配置FrameType=2、AttackActionFrame=5、DeathMotion=false。
+原版M使用逐帧PNG，没有可提取的原生骨骼或拆件；本版关节依据新图实际解剖测量并重建。
+待机、移动、顶撞和受击参考M动作组织；慢速行走、奔跑节奏及闭眼倒伏为羊的适配制作。
+没有可用的M死亡图，不能把本版倒伏称为原版死亡动作复原。
+Top Heroes原版milu图集及Goat_wild头部仅作干净手绘画风参考。
+传奇羊灰白毛、细长灰褐脸、后弯双角、横耳、胡须、短尾及深色分趾蹄保留。
+
+部件与动画：
+躯干含连续毛颈、睁眼头（双角双耳胡须合并）、闭眼头、短尾、近远前腿和近远后腿。
+每条腿保持连续贴图，按实际膝/跗关节连续网格蒙皮，腿根藏入躯干毛内；头颈自然搭接。
+rig.json与part-map.json保存位置、等比尺度、裁切、关节链、解剖归属和层级。
+预览使用Canvas连续网格，3倍渲染后统一采样；不是Spine二进制、Unity动画或Cocos接入。
+六动作：待机1.6s、行走1.0s、奔跑0.66s、顶撞0.8s、受击0.4s、倒伏1.2s。
+姿态按24fps导出，450×400帧画布、原点(225,90)，模型共用1.03等比尺寸。
+采样关节坐标保存在模型空间，乘1.03并加原点后得到帧画布坐标。
+
+验证：
+Chrome与Edge各6动作×21阶段×2朝向=252姿态，共504。
+无空图、画布裁切、页面错误；1440桌面与390×844窄屏无横向溢出。
+暂停、重播、镜像、骨骼、速度和阶段滑杆已操作。
+目视检查同尺度整图/部件拼装及六动作关键阶段，见assembly-comparison.png、action-poses.jpg和rig-*.png。
+关节目标可达检查见joint-validation.json；它只用于辅助检查，不能代替外观判断。
+当前仅生成资产与独立动作展示；没有修改Demo、Project或只读原版工程，没有游戏战斗接入或物理手机测试。
+
+生成记录：
+使用内置image_gen，共2次：完整体1次，部件图集1次。没有CLI/API生成。
+全部实际提示词保存在prompt-full.txt与prompt-parts.txt。
+原始图鉴、M19帧与配置、Top Heroes样式参考及工作流副本在reference/，来源哈希在source-hashes.json。
+
+复现与交付：
+python prepare-parts.py
+python build-preview.py
+node export-check.cjs
+python package.py
+python verify-and-package.py
+需Pillow、Node及本机Chrome/Edge；浏览器检查调用E:/game/Demo/node_modules/playwright。
+sheep-kit.zip含整图、原始输出、部件、动作、帧表、独立预览、参考、提示词与验证记录。

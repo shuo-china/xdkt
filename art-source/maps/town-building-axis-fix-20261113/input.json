@@ -1,0 +1,340 @@
+{
+  "runtimeMapSha256": "9482771f5e5f90566f7bbc7f7fc2a405f3fe273ecc34dd68cc1c8975978660e1",
+  "sceneSha256": "5f7e2379fd51214d7f744040b68c607eac78d82ca256e421f7fd358fec8a29b3",
+  "layoutNamespace": "town-plot-building-style-20261113",
+  "buildingStyleRevision": "town-plot-building-style-20261113",
+  "grid": {
+    "id": "town-harmony-centered-grid-v1",
+    "version": 1,
+    "origin": [
+      3072.0,
+      3170.974025974026
+    ],
+    "u": [
+      114.75000000000001,
+      70.16639610389612
+    ],
+    "v": [
+      -114.75000000000001,
+      70.16639610389612
+    ],
+    "min": -11,
+    "max": 11,
+    "tileStep": 0.0425,
+    "blockedCells": [
+      {
+        "col": 9,
+        "row": -5,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -4,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -3,
+        "reason": "水面"
+      },
+      {
+        "col": 9,
+        "row": -2,
+        "reason": "水面"
+      },
+      {
+        "col": 10,
+        "row": -5,
+        "reason": "水面"
+      },
+      {
+        "col": 10,
+        "row": -4,
+        "reason": "水面"
+      },
+      {
+        "col": 10,
+        "row": -3,
+        "reason": "水面"
+      },
+      {
+        "col": -11,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": -10,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": -9,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": -11,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": -10,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": -9,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": -11,
+        "row": -9,
+        "reason": "tree"
+      },
+      {
+        "col": -10,
+        "row": -9,
+        "reason": "tree"
+      },
+      {
+        "col": -9,
+        "row": -9,
+        "reason": "tree"
+      },
+      {
+        "col": -7,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": -6,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": -7,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": -6,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": -11,
+        "row": -7,
+        "reason": "tree"
+      },
+      {
+        "col": -10,
+        "row": -7,
+        "reason": "tree"
+      },
+      {
+        "col": -11,
+        "row": -6,
+        "reason": "tree"
+      },
+      {
+        "col": -10,
+        "row": -6,
+        "reason": "tree"
+      },
+      {
+        "col": 1,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 2,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 1,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 2,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 5,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 6,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 5,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 6,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 9,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 10,
+        "row": -11,
+        "reason": "tree"
+      },
+      {
+        "col": 9,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 10,
+        "row": -10,
+        "reason": "tree"
+      },
+      {
+        "col": 1,
+        "row": 8,
+        "reason": "tree"
+      },
+      {
+        "col": 2,
+        "row": 8,
+        "reason": "tree"
+      },
+      {
+        "col": 3,
+        "row": 8,
+        "reason": "tree"
+      },
+      {
+        "col": 1,
+        "row": 9,
+        "reason": "tree"
+      },
+      {
+        "col": 2,
+        "row": 9,
+        "reason": "tree"
+      },
+      {
+        "col": 3,
+        "row": 9,
+        "reason": "tree"
+      },
+      {
+        "col": 1,
+        "row": 10,
+        "reason": "tree"
+      },
+      {
+        "col": 2,
+        "row": 10,
+        "reason": "tree"
+      },
+      {
+        "col": 3,
+        "row": 10,
+        "reason": "tree"
+      },
+      {
+        "col": 5,
+        "row": 4,
+        "reason": "tree"
+      },
+      {
+        "col": 6,
+        "row": 4,
+        "reason": "tree"
+      },
+      {
+        "col": 5,
+        "row": 5,
+        "reason": "tree"
+      },
+      {
+        "col": 6,
+        "row": 5,
+        "reason": "tree"
+      },
+      {
+        "col": 8,
+        "row": 1,
+        "reason": "tree"
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "reason": "tree"
+      },
+      {
+        "col": 10,
+        "row": 1,
+        "reason": "tree"
+      },
+      {
+        "col": 8,
+        "row": 2,
+        "reason": "tree"
+      },
+      {
+        "col": 9,
+        "row": 2,
+        "reason": "tree"
+      },
+      {
+        "col": 10,
+        "row": 2,
+        "reason": "tree"
+      },
+      {
+        "col": 8,
+        "row": 3,
+        "reason": "tree"
+      },
+      {
+        "col": 9,
+        "row": 3,
+        "reason": "tree"
+      },
+      {
+        "col": 10,
+        "row": 3,
+        "reason": "tree"
+      },
+      {
+        "col": -11,
+        "row": -1,
+        "reason": "boulder"
+      },
+      {
+        "col": -6,
+        "row": -9,
+        "reason": "boulder"
+      },
+      {
+        "col": -8,
+        "row": 6,
+        "reason": "boulder"
+      },
+      {
+        "col": 6,
+        "row": -10,
+        "reason": "boulder"
+      }
+    ],
+    "allowOccupiedPlacement": true
+  },
+  "builtinOnly": true,
+  "scope": "six building bodies only, all layout/collision/ground parcels unchanged"
+}

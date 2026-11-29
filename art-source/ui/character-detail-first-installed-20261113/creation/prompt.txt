@@ -1,0 +1,20 @@
+Use case: precise-object-edit.
+Asset type: runtime-ready mobile game UI art sheet, to be sliced by Cocos with live character and live numeric labels placed over it.
+
+Edit the attached selected design image directly. Keep EXACT original portrait canvas, target 852x1846 pixels, same aspect ratio and all layout geometry. Do not redesign or rearrange anything.
+
+REMOVE only:
+1. The entire central drawn warrior (hair, head, body, boots, wooden sword) and his drop shadow. Seamlessly reconstruct the empty circular stone platform, courtyard paving and castle scene behind him. There must be NO character, body part or weapon remaining.
+2. Every text glyph and numeric value across the whole image. In particular remove 人物 in the top title plaque, 战士 · Lv.1, 经验0.00%, 基础属性, all eight attribute names and values, and all top HUD/footer captions and numbers. Fill these text areas with matching original neighboring material/scene. There must be NO Chinese, Latin letters, digits, percentage signs or text remaining.
+
+KEEP precisely:
+- The whole rounded thin golden/copper outer panel, original paper colors, texture, shading and blank lower paper.
+- Blank top title plaque and its two small decorative diamond studs.
+- Original blue sky, clouds, castle walls and red flags, side courtyard pillars, all plants, and the stone platform's silhouette and position.
+- Identity-row flanking fine lines and diamond ornaments, but blank text center.
+- The original empty brown experience-bar track and its golden rim and exact position.
+- Section-heading decorative diamonds and lines, with its center now blank.
+- All EIGHT statistic icons in exactly their existing positions, shapes, sizes and colors: left red heart, right red heart with green plus; left sword, right blue shield; left orange critical burst, right sword critical burst; left orange attack-speed swoosh, right blue armor icon.
+- All original horizontal table separators and the vertical middle separators.
+
+Important: keep each icon intact and colored; do not remove them when removing label text. Preserve the original row layout and gutters, source proportions, corner shapes and sharpness. No new elements. This is an image-cleanup edit for live game UI, not a new mockup. Opaque background preserved.

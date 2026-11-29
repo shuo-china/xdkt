@@ -1,0 +1,113 @@
+{
+  "version": "king-gauntlet-installed-20261112",
+  "itemId": "bracelet-wangzhe-wristguard-20261030",
+  "name": "王者护腕",
+  "appearance": "王者手套·腕口与双星同轴",
+  "authorization": "User approved the final cuff-axis-aligned gold gauntlet generated in this chat and explicitly requested replacing the existing Wangzhe wristguard appearance.",
+  "generationDuringInstallation": 0,
+  "billedApiCalls": 0,
+  "approvedOriginalSha256": "149a917cdda0a0b77ec337511e5a5ec58b75fd445adbc2756418b34e7fd22581",
+  "approvedOriginalBytesArchived": true,
+  "normalization": "Alpha<=3 dust cleanup; tight crop; premultiplied proportional LANCZOS to the existing visible longest420, centered512 RGBA; no redraw or rotation.",
+  "previousReceipt": {
+    "id": "bracelet-wangzhe-wristguard-20261030",
+    "name": "王者护腕",
+    "kind": "bracelet",
+    "source": "art-source/ui/inventory-redesign-20261110/bracelet-wangzhe-wristguard-20261030-source.png",
+    "sourceSha256": "f235d27614613b8a28020e0f21ba41e31d41fcd4d1031731f08a91bcf27804c5",
+    "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+    "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+    "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-wangzhe-wristguard-20261030.png",
+    "sha256": "102819235ae962a9ed5619f8500214bc0a7d6d2634964e83ab0c08b45b0a3680",
+    "size": [
+      512,
+      512
+    ],
+    "alphaBounds": [
+      54,
+      46,
+      458,
+      466
+    ],
+    "dropIconScale": 0.5714285714285714,
+    "legacyVisibleExtent": 240.0,
+    "previousRuntime": "assets/resources/art/backpack/icons/bracelet-wangzhe-wristguard-20261030.png",
+    "previousSha256": "9b1983c1fd1725f94f97b81fe1c541c6ef016a9243a9dc0d4bdd9827ce729ac8"
+  },
+  "receipts": [
+    {
+      "id": "bracelet-wangzhe-wristguard-20261030",
+      "name": "王者护腕",
+      "kind": "bracelet",
+      "source": "art-source/ui/king-gauntlet-installed-20261112/approved-original.png",
+      "sourceSha256": "149a917cdda0a0b77ec337511e5a5ec58b75fd445adbc2756418b34e7fd22581",
+      "master": "art-source/ui/king-gauntlet-installed-20261112/king-gauntlet-512.png",
+      "output": "art-source/ui/king-gauntlet-installed-20261112/king-gauntlet-512.png",
+      "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-wangzhe-wristguard-20261030.png",
+      "sha256": "bc32984ca6766fdac3597be94da578a975e3483cccf923318bf898d48f3691e8",
+      "size": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        54,
+        46,
+        458,
+        466
+      ],
+      "dropIconScale": 0.5714285714285714,
+      "legacyVisibleExtent": 240.0,
+      "previousRuntime": "assets/resources/art/backpack/icons/bracelet-wangzhe-wristguard-20261030.png",
+      "previousSha256": "9b1983c1fd1725f94f97b81fe1c541c6ef016a9243a9dc0d4bdd9827ce729ac8",
+      "normalization": "approved-king-gauntlet-longest420-20261112",
+      "revisionSource": "art-source/ui/king-gauntlet-installed-20261112/registration.json",
+      "previousApprovedReceipt": {
+        "id": "bracelet-wangzhe-wristguard-20261030",
+        "name": "王者护腕",
+        "kind": "bracelet",
+        "source": "art-source/ui/inventory-redesign-20261110/bracelet-wangzhe-wristguard-20261030-source.png",
+        "sourceSha256": "f235d27614613b8a28020e0f21ba41e31d41fcd4d1031731f08a91bcf27804c5",
+        "master": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+        "output": "art-source/ui/inventory-redesign-20261110/final/bracelet-wangzhe-wristguard-20261030.png",
+        "runtime": "assets/resources/art/backpack/redesign-20261110/bracelet-wangzhe-wristguard-20261030.png",
+        "sha256": "102819235ae962a9ed5619f8500214bc0a7d6d2634964e83ab0c08b45b0a3680",
+        "size": [
+          512,
+          512
+        ],
+        "alphaBounds": [
+          54,
+          46,
+          458,
+          466
+        ],
+        "dropIconScale": 0.5714285714285714,
+        "legacyVisibleExtent": 240.0,
+        "previousRuntime": "assets/resources/art/backpack/icons/bracelet-wangzhe-wristguard-20261030.png",
+        "previousSha256": "9b1983c1fd1725f94f97b81fe1c541c6ef016a9243a9dc0d4bdd9827ce729ac8"
+      }
+    }
+  ],
+  "previousActive": {
+    "version": "inventory-redesign-20261110",
+    "source": "art-source/ui/inventory-redesign-20261110/registration.json",
+    "tool": "tools/inventory-redesign.py",
+    "size": [
+      512,
+      512
+    ],
+    "count": 63,
+    "weaponOverrideSource": "art-source/ui/weapon-approved-hd-20261110/registration.json",
+    "braceletOverrideSource": "art-source/ui/war-god-bracelet-circular-mouth-20261112/registration.json",
+    "braceletsThreeOverrideSource": "art-source/ui/bracelets-approved-three-20261112/registration.json",
+    "warGodRingOverrideSource": "art-source/ui/war-god-ring-local-point-installed-20261112/registration.json",
+    "thunderBracersOverrideSource": "art-source/ui/thunder-bracers-handpaint-512-20261112/registration.json",
+    "goldRingOverrideSource": "art-source/ui/gold-ring-old-bracelet-20261112/registration.json",
+    "largeBraceletOverrideSource": "art-source/ui/large-bracelet-user-upload-20261112/registration.json",
+    "knightBraceletOverrideSource": "art-source/ui/knight-bracelet-subtle-decoration-20261112/registration.json",
+    "thunderGloveOverrideSource": "art-source/ui/thunder-glove-installed-20261112/registration.json",
+    "tianlongGloveOverrideSource": "art-source/ui/tianlong-glove-dragon-head-installed-20261112/registration.json",
+    "thunderGlovesPairOverrideSource": "art-source/ui/thunder-gloves-approved-pair-20261112/registration.json"
+  },
+  "preserved": "Catalog bytes, ID, name, bracelet category/slots, attack1-8, rank12, Wangzhe tier, transforms, visible longest420, dropIconScale and legacy drop extent, meta UUID, all other assets."
+}

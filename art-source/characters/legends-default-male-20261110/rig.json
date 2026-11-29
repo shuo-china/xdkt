@@ -1,0 +1,1085 @@
+{
+  "bones": [
+    {
+      "name": "root",
+      "index": 0,
+      "x": 0,
+      "y": 0,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer",
+      "index": 1,
+      "parent": "root",
+      "x": -7.061279296875,
+      "y": -17.0545654296875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 0.17761732637882233,
+      "scaleY": 0.17761732637882233
+    },
+    {
+      "name": "archer2",
+      "index": 2,
+      "parent": "archer",
+      "x": 67.23979187011719,
+      "y": 516.268798828125,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer5",
+      "index": 3,
+      "parent": "archer2",
+      "x": -116.84285736083984,
+      "y": -27.19989013671875,
+      "length": 197.19532775878906,
+      "rotation": -118.68612670898438,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer6",
+      "index": 4,
+      "parent": "archer5",
+      "x": 202.05764770507812,
+      "y": 0.179962158203125,
+      "length": 157.15167236328125,
+      "rotation": 6.767894268035889,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer7",
+      "index": 5,
+      "parent": "archer",
+      "x": -208.12094116210938,
+      "y": 157.87777709960938,
+      "length": 72.60311889648438,
+      "rotation": -109.24956512451172,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer8",
+      "index": 6,
+      "parent": "archer2",
+      "x": 46.52051544189453,
+      "y": -37.131317138671875,
+      "length": 204.24278259277344,
+      "rotation": -75.81571960449219,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer9",
+      "index": 7,
+      "parent": "archer8",
+      "x": 204.24276733398438,
+      "y": 0.0000152587890625,
+      "length": 110.58259582519531,
+      "rotation": -5.692535400390625,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer10",
+      "index": 8,
+      "parent": "archer",
+      "x": 177.40272521972656,
+      "y": 164.36346435546875,
+      "length": 65.07112121582031,
+      "rotation": -66.28850555419922,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer11",
+      "index": 9,
+      "parent": "archer2",
+      "x": -6.821781158447266,
+      "y": 73.48358154296875,
+      "length": 93.0943603515625,
+      "rotation": 90.99634552001953,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer12",
+      "index": 10,
+      "parent": "archer11",
+      "x": 100.8765869140625,
+      "y": -6.233987808227539,
+      "length": 104.23249053955078,
+      "rotation": 12.894843101501465,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer13",
+      "index": 11,
+      "parent": "archer12",
+      "x": 154.59100341796875,
+      "y": -37.382568359375,
+      "length": 70.7952880859375,
+      "rotation": -11.248653411865234,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer16",
+      "index": 12,
+      "parent": "archer12",
+      "x": 125.2843017578125,
+      "y": 181.72348022460938,
+      "length": 188.32313537597656,
+      "rotation": 126.07853698730469,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer17",
+      "index": 13,
+      "parent": "archer16",
+      "x": 188.96353149414062,
+      "y": 1.4794921875,
+      "length": 168.3489990234375,
+      "rotation": 5.038247108459473,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer18",
+      "index": 14,
+      "parent": "archer17",
+      "x": 171.31765747070312,
+      "y": 1.09332275390625,
+      "length": 77.65408325195312,
+      "rotation": 13.190597534179688,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer19",
+      "index": 15,
+      "parent": "archer12",
+      "x": -3.96124267578125,
+      "y": -107.784912109375,
+      "length": 159.07687377929688,
+      "rotation": -160.689208984375,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer20",
+      "index": 16,
+      "parent": "archer19",
+      "x": 160.26715087890625,
+      "y": -0.5518798828125,
+      "length": 95.95823669433594,
+      "rotation": -2.8472366333007812,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer21",
+      "index": 17,
+      "parent": "archer20",
+      "x": 107.91517639160156,
+      "y": -2.13067626953125,
+      "length": 84.94881439208984,
+      "rotation": -3.7037062644958496,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer22",
+      "index": 18,
+      "parent": "archer21",
+      "x": 120.75009155273438,
+      "y": 47.295562744140625,
+      "length": 0,
+      "rotation": 17.799427032470703,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer29",
+      "index": 19,
+      "parent": "archer13",
+      "x": 196.6273193359375,
+      "y": 83.0257568359375,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer30",
+      "index": 20,
+      "parent": "archer13",
+      "x": 200.1922607421875,
+      "y": -171.87387084960938,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer31",
+      "index": 21,
+      "parent": "archer13",
+      "x": 113.82257080078125,
+      "y": -69.15863037109375,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer32",
+      "index": 22,
+      "parent": "archer13",
+      "x": 72.835693359375,
+      "y": 32.37261962890625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer33",
+      "index": 23,
+      "parent": "archer13",
+      "x": 615.913330078125,
+      "y": 70.97723388671875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer44",
+      "index": 24,
+      "parent": "archer33",
+      "x": -240.111328125,
+      "y": 37.80517578125,
+      "length": 136.55735778808594,
+      "rotation": -91.08028411865234,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer96",
+      "index": 25,
+      "parent": "archer44",
+      "x": 1.8775634765625,
+      "y": 0.569580078125,
+      "length": 168.14186096191406,
+      "rotation": 121.54136657714844,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer34",
+      "index": 26,
+      "parent": "archer96",
+      "x": 74.6168212890625,
+      "y": 13.6956787109375,
+      "length": 210.69891357421875,
+      "rotation": 125.227294921875,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer95",
+      "index": 27,
+      "parent": "archer44",
+      "x": 134.6795654296875,
+      "y": -0.569580078125,
+      "length": 183.8991241455078,
+      "rotation": 44.941585540771484,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer39",
+      "index": 28,
+      "parent": "archer95",
+      "x": 80.3170166015625,
+      "y": -11.55975341796875,
+      "length": 215.7200927734375,
+      "rotation": -130.09030151367188,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer103",
+      "index": 29,
+      "parent": "archer33",
+      "x": -307.91656494140625,
+      "y": -251.408935546875,
+      "length": 331.4754333496094,
+      "rotation": -12.264569282531738,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer45",
+      "index": 30,
+      "parent": "archer103",
+      "x": 57.8355712890625,
+      "y": -67.949951171875,
+      "length": 53.6338005065918,
+      "rotation": -137.4287567138672,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer46",
+      "index": 31,
+      "parent": "archer45",
+      "x": 52.91180419921875,
+      "y": 0.9283447265625,
+      "length": 199.34439086914062,
+      "rotation": -15.977495193481445,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer51",
+      "index": 32,
+      "parent": "archer103",
+      "x": 229.839111328125,
+      "y": -88.090576171875,
+      "length": 42.34407424926758,
+      "rotation": -61.827423095703125,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer52",
+      "index": 33,
+      "parent": "archer51",
+      "x": 46.5654296875,
+      "y": 0.7103271484375,
+      "length": 185.936279296875,
+      "rotation": 2.9488134384155273,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer55",
+      "index": 34,
+      "parent": "archer33",
+      "x": -328.7412109375,
+      "y": 221.15771484375,
+      "length": 36.633888244628906,
+      "rotation": 178.06301879882812,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer56",
+      "index": 35,
+      "parent": "archer55",
+      "x": 41.0748291015625,
+      "y": 0.650726318359375,
+      "length": 190.99026489257812,
+      "rotation": 20.133304595947266,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer60",
+      "index": 36,
+      "parent": "archer33",
+      "x": -249.7926025390625,
+      "y": -292.3197021484375,
+      "length": 76.04928588867188,
+      "rotation": 176.80859375,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer61",
+      "index": 37,
+      "parent": "archer60",
+      "x": 78.0772705078125,
+      "y": 2.70391845703125,
+      "length": 246.845703125,
+      "rotation": 13.66854476928711,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer64",
+      "index": 38,
+      "parent": "archer29",
+      "x": 93.22314453125,
+      "y": -28.051071166992188,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer65",
+      "index": 39,
+      "parent": "archer30",
+      "x": 79.24371337890625,
+      "y": 3.4532012939453125,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer66",
+      "index": 40,
+      "parent": "archer12",
+      "x": 123.77474975585938,
+      "y": 96.7537841796875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer67",
+      "index": 41,
+      "parent": "archer66",
+      "x": 56.6671142578125,
+      "y": 173.8182373046875,
+      "length": 125.45638275146484,
+      "rotation": 117.55133819580078,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer68",
+      "index": 42,
+      "parent": "archer67",
+      "x": 125.9063720703125,
+      "y": 3.3299560546875,
+      "length": 201.99758911132812,
+      "rotation": -2.37371826171875,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer70",
+      "index": 43,
+      "parent": "archer68",
+      "x": 210.87265014648438,
+      "y": -8.291259765625,
+      "length": 257.69390869140625,
+      "rotation": -7.997115612030029,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer72",
+      "index": 44,
+      "parent": "archer66",
+      "x": -63.1182861328125,
+      "y": -176.5694580078125,
+      "length": 100.49674224853516,
+      "rotation": 166.1275634765625,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer73",
+      "index": 45,
+      "parent": "archer72",
+      "x": 96.53643798828125,
+      "y": -3.1176910400390625,
+      "length": 158.54290771484375,
+      "rotation": -2.1557769775390625,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer75",
+      "index": 46,
+      "parent": "archer73",
+      "x": 180.2835693359375,
+      "y": -3.3705310821533203,
+      "length": 175.01812744140625,
+      "rotation": -25.889633178710938,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer77",
+      "index": 47,
+      "parent": "archer66",
+      "x": -14.0328369140625,
+      "y": 4.811248779296875,
+      "length": 80.61677551269531,
+      "rotation": 150.68661499023438,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer78",
+      "index": 48,
+      "parent": "archer77",
+      "x": 87.44004821777344,
+      "y": -0.9290924072265625,
+      "length": 154.601318359375,
+      "rotation": -3.6927337646484375,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer80",
+      "index": 49,
+      "parent": "archer78",
+      "x": 155.70742797851562,
+      "y": -0.505828857421875,
+      "length": 177.69839477539062,
+      "rotation": -2.7764663696289062,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer86",
+      "index": 50,
+      "parent": "archer12",
+      "x": 94.3485107421875,
+      "y": -4.812400817871094,
+      "length": 277.9115905761719,
+      "rotation": 59.80571365356445,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer87",
+      "index": 51,
+      "parent": "archer86",
+      "x": -7.9654693603515625,
+      "y": 0.7666015625,
+      "length": 183.52749633789062,
+      "rotation": -156.7050018310547,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer84",
+      "index": 52,
+      "parent": "archer10",
+      "x": -26.387496948242188,
+      "y": -130.73770141601562,
+      "length": 236.51483154296875,
+      "rotation": 77.88475036621094,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer85",
+      "index": 53,
+      "parent": "archer13",
+      "x": 75.892333984375,
+      "y": -462.26824951171875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer88",
+      "index": 54,
+      "parent": "archer13",
+      "x": 75.48760986328125,
+      "y": -492.88775634765625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer89",
+      "index": 55,
+      "parent": "archer2",
+      "x": 320.75518798828125,
+      "y": 194.48590087890625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer90",
+      "index": 56,
+      "parent": "archer2",
+      "x": 357.3481140136719,
+      "y": 197.249267578125,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer94",
+      "index": 57,
+      "parent": "archer21",
+      "x": 99.15081787109375,
+      "y": 17.316802978515625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer97",
+      "index": 58,
+      "parent": "archer33",
+      "x": 37.3626708984375,
+      "y": -197.2606201171875,
+      "length": 34.352508544921875,
+      "rotation": -48.91560363769531,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer98",
+      "index": 59,
+      "parent": "archer97",
+      "x": 35.03076171875,
+      "y": 3.8319435119628906,
+      "length": 88.83013916015625,
+      "rotation": 12.196060180664062,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer100",
+      "index": 60,
+      "parent": "archer103",
+      "x": 108.0228271484375,
+      "y": -123.781982421875,
+      "length": 53.6338005065918,
+      "rotation": -111.16154479980469,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer101",
+      "index": 61,
+      "parent": "archer100",
+      "x": 52.91180419921875,
+      "y": 0.9283447265625,
+      "length": 141.28826904296875,
+      "rotation": -14.264286994934082,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer14",
+      "index": 62,
+      "parent": "archer7",
+      "x": 23.309627532958984,
+      "y": -109.59107971191406,
+      "length": 236.6773681640625,
+      "rotation": 103.95948028564453,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "archer23",
+      "index": 63,
+      "parent": "archer16",
+      "x": 110.21505737304688,
+      "y": -85.239501953125,
+      "length": 95.81669616699219,
+      "rotation": -129.256591796875,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ALL714",
+      "index": 64,
+      "parent": "archer",
+      "x": 1709.5191650390625,
+      "y": 965.5274658203125,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ALL717",
+      "index": 65,
+      "parent": "ALL714",
+      "x": 320.8851318359375,
+      "y": -692.3771362304688,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ALL723",
+      "index": 66,
+      "parent": "ALL714",
+      "x": 856.08056640625,
+      "y": -304.63385009765625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ALL724",
+      "index": 67,
+      "parent": "ALL714",
+      "x": -389.7242431640625,
+      "y": -178.81451416015625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ALL726",
+      "index": 68,
+      "parent": "ALL714",
+      "x": 208.2750244140625,
+      "y": 157.0477294921875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ren",
+      "index": 69,
+      "parent": "archer",
+      "x": 39.75568771362305,
+      "y": 1765.1124267578125,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "wuti",
+      "index": 70,
+      "parent": "archer18",
+      "x": 40.24639892578125,
+      "y": -0.79931640625,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "xuetiao",
+      "index": 71,
+      "parent": "archer",
+      "x": 11.45135498046875,
+      "y": 1752.4813232421875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "hit",
+      "index": 72,
+      "parent": "archer11",
+      "x": 56.5264892578125,
+      "y": -1.11639404296875,
+      "length": 0,
+      "rotation": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    }
+  ],
+  "slots": [
+    {
+      "name": "archer11",
+      "index": 0,
+      "bone": "archer13"
+    },
+    {
+      "name": "archer24",
+      "index": 1,
+      "bone": "archer22"
+    },
+    {
+      "name": "archer23",
+      "index": 2,
+      "bone": "archer66"
+    },
+    {
+      "name": "BarbarianAxe",
+      "index": 3,
+      "bone": "archer94"
+    },
+    {
+      "name": "archer22",
+      "index": 4,
+      "bone": "archer19"
+    },
+    {
+      "name": "archer21",
+      "index": 5,
+      "bone": "archer20"
+    },
+    {
+      "name": "archer20",
+      "index": 6,
+      "bone": "archer8"
+    },
+    {
+      "name": "archer19",
+      "index": 7,
+      "bone": "archer5"
+    },
+    {
+      "name": "zuojiao",
+      "index": 8,
+      "bone": "archer7"
+    },
+    {
+      "name": "archer18",
+      "index": 9,
+      "bone": "archer2"
+    },
+    {
+      "name": "archer17",
+      "index": 10,
+      "bone": "archer16"
+    },
+    {
+      "name": "archer16",
+      "index": 11,
+      "bone": "archer17"
+    },
+    {
+      "name": "archer15",
+      "index": 12,
+      "bone": "archer12"
+    },
+    {
+      "name": "archer13",
+      "index": 13,
+      "bone": "archer60"
+    },
+    {
+      "name": "archer12",
+      "index": 14,
+      "bone": "archer13"
+    },
+    {
+      "name": "archer10",
+      "index": 15,
+      "bone": "archer13"
+    },
+    {
+      "name": "archer9",
+      "index": 16,
+      "bone": "archer32"
+    },
+    {
+      "name": "archer8",
+      "index": 17,
+      "bone": "archer30"
+    },
+    {
+      "name": "archer7",
+      "index": 18,
+      "bone": "archer65"
+    },
+    {
+      "name": "archer6",
+      "index": 19,
+      "bone": "archer31"
+    },
+    {
+      "name": "archer5",
+      "index": 20,
+      "bone": "archer29"
+    },
+    {
+      "name": "archer4",
+      "index": 21,
+      "bone": "archer64"
+    },
+    {
+      "name": "archer2",
+      "index": 22,
+      "bone": "archer33"
+    },
+    {
+      "name": "archer1",
+      "index": 23,
+      "bone": "archer44"
+    },
+    {
+      "name": "img_v2_3b71fc62-e05e-495d-9d1b-f4ce67b9a12g52",
+      "index": 24,
+      "bone": "ALL714"
+    }
+  ],
+  "animations": [
+    {
+      "name": "attack",
+      "duration": 1
+    },
+    {
+      "name": "attack_run",
+      "duration": 1
+    },
+    {
+      "name": "carry",
+      "duration": 1
+    },
+    {
+      "name": "cut",
+      "duration": 0.8333333134651184
+    },
+    {
+      "name": "cut_run",
+      "duration": 0.8333333134651184
+    },
+    {
+      "name": "die",
+      "duration": 1.2666666507720947
+    },
+    {
+      "name": "dig",
+      "duration": 0.8333333134651184
+    },
+    {
+      "name": "dig_run",
+      "duration": 0.8333333134651184
+    },
+    {
+      "name": "down",
+      "duration": 1.8333333730697632
+    },
+    {
+      "name": "fly",
+      "duration": 1.9333332777023315
+    },
+    {
+      "name": "idle",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "idle_help",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "repel",
+      "duration": 0.6000000238418579
+    },
+    {
+      "name": "run",
+      "duration": 0.5333333611488342
+    },
+    {
+      "name": "run_help",
+      "duration": 0.5333333611488342
+    },
+    {
+      "name": "skill0",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "skill1",
+      "duration": 1.4333332777023315
+    },
+    {
+      "name": "stun",
+      "duration": 2
+    },
+    {
+      "name": "village_sleep_1",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "village_sleep_2",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "village_sleep_3",
+      "duration": 1.5
+    },
+    {
+      "name": "village_sleep_4",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "walk",
+      "duration": 1
+    },
+    {
+      "name": "work",
+      "duration": 0.5333333611488342
+    },
+    {
+      "name": "basic_attack_right",
+      "duration": 0.5099999904632568
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

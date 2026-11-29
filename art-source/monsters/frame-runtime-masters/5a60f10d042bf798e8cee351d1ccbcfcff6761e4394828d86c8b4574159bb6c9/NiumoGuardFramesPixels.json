@@ -1,0 +1,607 @@
+{
+  "skeleton": {
+    "spine": "3.8.99",
+    "fps": 24,
+    "width": 1062.6,
+    "height": 607.2
+  },
+  "bones": [
+    {
+      "name": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "frame",
+      "bone": "root",
+      "attachment": "idle_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "frame": {
+          "idle_000": {
+            "type": "region",
+            "path": "idle_000",
+            "x": 41.375,
+            "y": 183.5975,
+            "width": 349.8,
+            "height": 365.2
+          },
+          "idle_001": {
+            "type": "region",
+            "path": "idle_001",
+            "x": 42.475,
+            "y": 182.4975,
+            "width": 352.0,
+            "height": 358.6
+          },
+          "idle_002": {
+            "type": "region",
+            "path": "idle_002",
+            "x": 41.375,
+            "y": 181.3975,
+            "width": 349.8,
+            "height": 356.4
+          },
+          "idle_003": {
+            "type": "region",
+            "path": "idle_003",
+            "x": 42.475,
+            "y": 184.6975,
+            "width": 356.4,
+            "height": 367.4
+          },
+          "idle_004": {
+            "type": "region",
+            "path": "idle_004",
+            "x": 42.475,
+            "y": 184.6975,
+            "width": 356.4,
+            "height": 367.4
+          },
+          "idle_005": {
+            "type": "region",
+            "path": "idle_005",
+            "x": 42.475,
+            "y": 181.3975,
+            "width": 352.0,
+            "height": 360.8
+          },
+          "idle_006": {
+            "type": "region",
+            "path": "idle_006",
+            "x": 42.475,
+            "y": 181.3975,
+            "width": 347.6,
+            "height": 356.4
+          },
+          "idle_007": {
+            "type": "region",
+            "path": "idle_007",
+            "x": 42.475,
+            "y": 184.6975,
+            "width": 352.0,
+            "height": 363.0
+          },
+          "idle_008": {
+            "type": "region",
+            "path": "idle_008",
+            "x": 42.475,
+            "y": 183.5975,
+            "width": 352.0,
+            "height": 360.8
+          },
+          "idle_009": {
+            "type": "region",
+            "path": "idle_009",
+            "x": 42.475,
+            "y": 182.4975,
+            "width": 352.0,
+            "height": 358.6
+          },
+          "idle_010": {
+            "type": "region",
+            "path": "idle_010",
+            "x": 42.475,
+            "y": 182.4975,
+            "width": 352.0,
+            "height": 358.6
+          },
+          "idle_011": {
+            "type": "region",
+            "path": "idle_011",
+            "x": 42.475,
+            "y": 182.4975,
+            "width": 352.0,
+            "height": 358.6
+          },
+          "move_000": {
+            "type": "region",
+            "path": "move_000",
+            "x": 32.575,
+            "y": 179.1975,
+            "width": 336.6,
+            "height": 365.2
+          },
+          "move_001": {
+            "type": "region",
+            "path": "move_001",
+            "x": 33.675,
+            "y": 179.1975,
+            "width": 338.8,
+            "height": 365.2
+          },
+          "move_002": {
+            "type": "region",
+            "path": "move_002",
+            "x": 35.875,
+            "y": 181.3975,
+            "width": 343.2,
+            "height": 369.6
+          },
+          "move_003": {
+            "type": "region",
+            "path": "move_003",
+            "x": 41.375,
+            "y": 183.5975,
+            "width": 349.8,
+            "height": 369.6
+          },
+          "move_004": {
+            "type": "region",
+            "path": "move_004",
+            "x": 45.775,
+            "y": 183.5975,
+            "width": 354.2,
+            "height": 365.2
+          },
+          "move_005": {
+            "type": "region",
+            "path": "move_005",
+            "x": 47.975,
+            "y": 182.4975,
+            "width": 354.2,
+            "height": 358.6
+          },
+          "move_006": {
+            "type": "region",
+            "path": "move_006",
+            "x": 47.975,
+            "y": 181.3975,
+            "width": 354.2,
+            "height": 356.4
+          },
+          "move_007": {
+            "type": "region",
+            "path": "move_007",
+            "x": 46.875,
+            "y": 181.3975,
+            "width": 356.4,
+            "height": 356.4
+          },
+          "move_008": {
+            "type": "region",
+            "path": "move_008",
+            "x": 44.675,
+            "y": 184.6975,
+            "width": 352.0,
+            "height": 358.6
+          },
+          "move_009": {
+            "type": "region",
+            "path": "move_009",
+            "x": 40.275,
+            "y": 186.8975,
+            "width": 347.6,
+            "height": 363.0
+          },
+          "move_010": {
+            "type": "region",
+            "path": "move_010",
+            "x": 36.975,
+            "y": 187.9975,
+            "width": 341.0,
+            "height": 360.8
+          },
+          "move_011": {
+            "type": "region",
+            "path": "move_011",
+            "x": 33.675,
+            "y": 184.6975,
+            "width": 338.8,
+            "height": 358.6
+          },
+          "attack_000": {
+            "type": "region",
+            "path": "attack_000",
+            "x": 45.775,
+            "y": 181.3975,
+            "width": 349.8,
+            "height": 352.0
+          },
+          "attack_001": {
+            "type": "region",
+            "path": "attack_001",
+            "x": 53.475,
+            "y": 181.3975,
+            "width": 356.4,
+            "height": 352.0
+          },
+          "attack_002": {
+            "type": "region",
+            "path": "attack_002",
+            "x": 35.875,
+            "y": 227.5975,
+            "width": 286.0,
+            "height": 444.4
+          },
+          "attack_003": {
+            "type": "region",
+            "path": "attack_003",
+            "x": -62.025,
+            "y": 250.6975,
+            "width": 327.8,
+            "height": 490.6
+          },
+          "attack_004": {
+            "type": "region",
+            "path": "attack_004",
+            "x": -77.425,
+            "y": 228.6975,
+            "width": 358.6,
+            "height": 446.6
+          },
+          "attack_005": {
+            "type": "region",
+            "path": "attack_005",
+            "x": -55.425,
+            "y": 245.1975,
+            "width": 319.0,
+            "height": 479.6
+          },
+          "attack_006": {
+            "type": "region",
+            "path": "attack_006",
+            "x": 21.575,
+            "y": 229.7975,
+            "width": 332.2,
+            "height": 448.8
+          },
+          "attack_007": {
+            "type": "region",
+            "path": "attack_007",
+            "x": 69.975,
+            "y": 176.9975,
+            "width": 442.2,
+            "height": 343.2
+          },
+          "attack_008": {
+            "type": "region",
+            "path": "attack_008",
+            "x": 74.375,
+            "y": 174.7975,
+            "width": 420.2,
+            "height": 338.8
+          },
+          "attack_009": {
+            "type": "region",
+            "path": "attack_009",
+            "x": 44.675,
+            "y": 183.5975,
+            "width": 352.0,
+            "height": 356.4
+          },
+          "attack_010": {
+            "type": "region",
+            "path": "attack_010",
+            "x": 44.675,
+            "y": 183.5975,
+            "width": 352.0,
+            "height": 356.4
+          },
+          "attack_011": {
+            "type": "region",
+            "path": "attack_011",
+            "x": 44.675,
+            "y": 183.5975,
+            "width": 352.0,
+            "height": 356.4
+          },
+          "die_000": {
+            "type": "region",
+            "path": "die_000",
+            "x": 52.375,
+            "y": 183.5975,
+            "width": 327.8,
+            "height": 369.6
+          },
+          "die_001": {
+            "type": "region",
+            "path": "die_001",
+            "x": 49.075,
+            "y": 172.5975,
+            "width": 321.2,
+            "height": 347.6
+          },
+          "die_002": {
+            "type": "region",
+            "path": "die_002",
+            "x": 43.575,
+            "y": 164.8975,
+            "width": 323.4,
+            "height": 327.8
+          },
+          "die_003": {
+            "type": "region",
+            "path": "die_003",
+            "x": 38.075,
+            "y": 149.4975,
+            "width": 334.4,
+            "height": 297.0
+          },
+          "die_004": {
+            "type": "region",
+            "path": "die_004",
+            "x": 31.475,
+            "y": 143.9975,
+            "width": 347.6,
+            "height": 286.0
+          },
+          "die_005": {
+            "type": "region",
+            "path": "die_005",
+            "x": 18.275,
+            "y": 117.5975,
+            "width": 365.2,
+            "height": 228.8
+          },
+          "die_006": {
+            "type": "region",
+            "path": "die_006",
+            "x": 19.375,
+            "y": 85.6975,
+            "width": 389.4,
+            "height": 173.8
+          },
+          "die_007": {
+            "type": "region",
+            "path": "die_007",
+            "x": 21.575,
+            "y": 69.1975,
+            "width": 389.4,
+            "height": 145.2
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "idle_000"
+            },
+            {
+              "time": 0.15,
+              "name": "idle_001"
+            },
+            {
+              "time": 0.3,
+              "name": "idle_002"
+            },
+            {
+              "time": 0.44999999999999996,
+              "name": "idle_003"
+            },
+            {
+              "time": 0.6,
+              "name": "idle_004"
+            },
+            {
+              "time": 0.75,
+              "name": "idle_005"
+            },
+            {
+              "time": 0.8999999999999999,
+              "name": "idle_006"
+            },
+            {
+              "time": 1.05,
+              "name": "idle_007"
+            },
+            {
+              "time": 1.2,
+              "name": "idle_008"
+            },
+            {
+              "time": 1.3499999999999999,
+              "name": "idle_009"
+            },
+            {
+              "time": 1.5,
+              "name": "idle_010"
+            },
+            {
+              "time": 1.65,
+              "name": "idle_011"
+            },
+            {
+              "time": 1.8,
+              "name": "idle_011"
+            }
+          ]
+        }
+      }
+    },
+    "move": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0.0,
+              "name": "move_000"
+            },
+            {
+              "time": 0.08,
+              "name": "move_001"
+            },
+            {
+              "time": 0.16,
+              "name": "move_002"
+            },
+            {
+              "time": 0.24,
+              "name": "move_003"
+            },
+            {
+              "time": 0.32,
+              "name": "move_004"
+            },
+            {
+              "time": 0.4,
+              "name": "move_005"
+            },
+            {
+              "time": 0.48,
+              "name": "move_006"
+            },
+            {
+              "time": 0.56,
+              "name": "move_007"
+            },
+            {
+              "time": 0.64,
+              "name": "move_008"
+            },
+            {
+              "time": 0.72,
+              "name": "move_009"
+            },
+            {
+              "time": 0.8,
+              "name": "move_010"
+            },
+            {
+              "time": 0.88,
+              "name": "move_011"
+            },
+            {
+              "time": 0.96,
+              "name": "move_011"
+            }
+          ]
+        }
+      }
+    },
+    "attack": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0,
+              "name": "attack_000"
+            },
+            {
+              "time": 0.07,
+              "name": "attack_001"
+            },
+            {
+              "time": 0.14,
+              "name": "attack_002"
+            },
+            {
+              "time": 0.21,
+              "name": "attack_003"
+            },
+            {
+              "time": 0.28,
+              "name": "attack_004"
+            },
+            {
+              "time": 0.33,
+              "name": "attack_005"
+            },
+            {
+              "time": 0.36,
+              "name": "attack_006"
+            },
+            {
+              "time": 0.38,
+              "name": "attack_007"
+            },
+            {
+              "time": 0.4,
+              "name": "attack_008"
+            },
+            {
+              "time": 0.55,
+              "name": "attack_009"
+            },
+            {
+              "time": 0.7,
+              "name": "attack_010"
+            },
+            {
+              "time": 0.85,
+              "name": "attack_011"
+            },
+            {
+              "time": 1.0,
+              "name": "attack_011"
+            }
+          ]
+        }
+      }
+    },
+    "die": {
+      "slots": {
+        "frame": {
+          "attachment": [
+            {
+              "time": 0,
+              "name": "die_000"
+            },
+            {
+              "time": 0.12,
+              "name": "die_001"
+            },
+            {
+              "time": 0.24,
+              "name": "die_002"
+            },
+            {
+              "time": 0.36,
+              "name": "die_003"
+            },
+            {
+              "time": 0.48,
+              "name": "die_004"
+            },
+            {
+              "time": 0.6,
+              "name": "die_005"
+            },
+            {
+              "time": 0.72,
+              "name": "die_006"
+            },
+            {
+              "time": 0.84,
+              "name": "die_007"
+            },
+            {
+              "time": 1.2,
+              "name": "die_007"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

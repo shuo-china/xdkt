@@ -1,0 +1,256 @@
+{
+  "weapon": "屠龙刀·1.1",
+  "generator": "built-in image_gen",
+  "based_on": "屠龙刀首稿",
+  "source_calibration": {
+    "wood": {
+      "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\木剑_stateitem_30.png",
+      "original_size": [
+        28,
+        57
+      ],
+      "horizontal_mirror_count": 1,
+      "rotation_ccw_degrees": 24.127567,
+      "reference_scale": 1,
+      "crop_box": [
+        18,
+        1,
+        30,
+        64
+      ],
+      "upright_size": [
+        12,
+        63
+      ]
+    },
+    "target": {
+      "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\屠龙_stateitem_57.png",
+      "original_size": [
+        52,
+        116
+      ],
+      "horizontal_mirror_count": 1,
+      "rotation_ccw_degrees": 18.4349488229,
+      "reference_scale": 1,
+      "crop_box": [
+        26,
+        1,
+        59,
+        125
+      ],
+      "upright_size": [
+        33,
+        124
+      ]
+    },
+    "reference_scale_shared": 1,
+    "wood_length_native_px": 63,
+    "target_length_native_px": 124,
+    "length_ratio": 1.9682539682539681,
+    "defined_wood_length_px": 192,
+    "output_length_px": 378,
+    "length_formula": "round(192 * 124 / 63) = 378",
+    "body_measurement": "归正后刀身y=[36,72)行跨度中位数，排除握柄、护框与手部。",
+    "target_body_width_native_px": 21.0,
+    "latest_width_instruction": "以首稿造型为基础，按原图尺度公式使用1.1倍主体宽度；外描边稍加粗。",
+    "hand_exclusion": "原始手部不用于刀身宽度，也不作为生成武器结构；图鉴原生图未做各自等高缩放。",
+    "mapping_status": "原有参考绑定；开源参考图号，需以本客户端核对，不代表服务器属性。",
+    "body_multiplier": 1.1,
+    "target_body_width_exact": 70.41774193548387,
+    "target_body_width_rounded": 70
+  },
+  "coordinate_system": "左上角为原点，x向右、y向下。裁后握点=裁前握点-裁切偏移；缩放按实际各轴倍率；归一化=(x/宽,y/高)。",
+  "wood_grip_reference": {
+    "file": "E:\\game\\Demo\\art-source\\weapons\\wood-sword-192-width2-20261028\\木剑.png",
+    "metadata": "E:\\game\\Demo\\art-source\\weapons\\wood-sword-192-width2-20261028\\尺寸与握点.json",
+    "width_px": 11,
+    "usable_length_px": 31.25885558583107
+  },
+  "generated_images": [
+    {
+      "file": "work/屠龙刀-1.1-生成原图.png",
+      "size_px": [
+        1033,
+        1522
+      ],
+      "grip_center_px": [
+        512.5,
+        1355.5
+      ],
+      "grip_normalized": [
+        0.4961277831558567,
+        0.890604467805519
+      ],
+      "crop_offset_px": [
+        0,
+        0
+      ],
+      "contact_y": [
+        1294,
+        1417
+      ],
+      "selected": false
+    },
+    {
+      "file": "work/屠龙刀-1.1-校正原图.png",
+      "size_px": [
+        1033,
+        1523
+      ],
+      "grip_center_px": [
+        518.0,
+        1356.0
+      ],
+      "grip_normalized": [
+        0.5014520813165537,
+        0.8903479973736047
+      ],
+      "crop_offset_px": [
+        0,
+        0
+      ],
+      "contact_y": [
+        1295.0,
+        1417.0
+      ],
+      "selected": true,
+      "note": "实际窄皮革握段按相邻金属箍的内侧边界标定，约±2原稿像素误差；护框不算握段。"
+    }
+  ],
+  "deliverable_images": [
+    {
+      "file": "屠龙刀-1.1-高清裁切.png",
+      "size_px": [
+        435,
+        1491
+      ],
+      "grip_center_px": [
+        228.0,
+        1349.0
+      ],
+      "grip_normalized": [
+        0.5241379310344828,
+        0.9047619047619048
+      ],
+      "crop_offset_px": [
+        290,
+        7
+      ],
+      "crop_box": [
+        290,
+        7,
+        725,
+        1498
+      ],
+      "grip_before_crop_px": [
+        518.0,
+        1356.0
+      ]
+    },
+    {
+      "file": "屠龙刀-1.1.png",
+      "size_px": [
+        108,
+        378
+      ],
+      "grip_center_px": [
+        56.606896551724134,
+        342.0
+      ],
+      "grip_normalized": [
+        0.5241379310344827,
+        0.9047619047619048
+      ],
+      "crop_offset_px": [
+        0,
+        0
+      ],
+      "scale_x": 0.2482758620689655,
+      "scale_y": 0.2535211267605634,
+      "body_width": {
+        "median_px": 70,
+        "min_px": 69,
+        "max_px": 70,
+        "rows": [
+          145,
+          220
+        ],
+        "x_range": null,
+        "alpha_threshold": 128
+      },
+      "grip_width": {
+        "median_px": 11,
+        "min_px": 11,
+        "max_px": 11,
+        "rows": [
+          332,
+          351
+        ],
+        "x_range": [
+          50,
+          64
+        ],
+        "alpha_threshold": 128
+      },
+      "contact_y": [
+        326.53521126760563,
+        357.46478873239437
+      ],
+      "contact_length_px": 30.929577464788736,
+      "alpha_bbox": [
+        0,
+        0,
+        108,
+        378
+      ]
+    },
+    {
+      "file": "屠龙刀-1.1-4倍预览.png",
+      "size_px": [
+        432,
+        1512
+      ],
+      "grip_center_px": [
+        226.42758620689654,
+        1368.0
+      ],
+      "grip_normalized": [
+        0.5241379310344827,
+        0.9047619047619048
+      ],
+      "crop_offset_px": [
+        0,
+        0
+      ],
+      "preview_only": true,
+      "scale": 4
+    }
+  ],
+  "outline": {
+    "new": {
+      "left_median_px": 5,
+      "right_median_px": 3,
+      "method": "alpha>=128, max(R,G,B)<65, consecutive outer-edge pixels",
+      "rows": [
+        145,
+        220
+      ]
+    },
+    "first_draft": {
+      "left_median_px": 4,
+      "right_median_px": 1,
+      "method": "alpha>=128, max(R,G,B)<65, consecutive outer-edge pixels",
+      "rows": [
+        145,
+        220
+      ]
+    },
+    "note": "明暗块面不是描边；以上仅统计外缘连续深色像素，辅以实际游戏截图检查。"
+  },
+  "export_method": "仅透明噪点清理、透明边裁切和整图栅格导出。自然等比宽110px，导出宽108px以使主体达到70px；整图横纵倍率差-2.069%。无分段拼接、局部握柄拉伸或运行时单件缩放。",
+  "sha256": "f0f89382bb852b34cc18a9301e06295a47399aef8b29cac707122c2001e9d4b5",
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-尺寸校正.txt"
+  ]
+}

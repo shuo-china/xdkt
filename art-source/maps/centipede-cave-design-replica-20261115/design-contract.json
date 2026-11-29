@@ -1,0 +1,23 @@
+{
+  "revision": "centipede-cave-design-replica-20261115",
+  "world": [
+    96,
+    96
+  ],
+  "source": [
+    6144,
+    6144
+  ],
+  "ppu": 64,
+  "reference": [
+    1254,
+    1254
+  ],
+  "cameraDisplayScale": 0.7692307692307693,
+  "actorRadius": 0.54,
+  "mode": "scene_mode",
+  "artRoute": "host_image built-in; no API or CLI",
+  "layout": "approved reference semantic positions; independent pieces, no concept RGB",
+  "spawns": "preserve all current counts and combat values; scale coordinates by 0.5 and nearest safe centre",
+  "scale": "96-world calibration: reference 42-pixel rock modules about 3.2 world; original normal actor/camera and scene display scale unchanged"
+}

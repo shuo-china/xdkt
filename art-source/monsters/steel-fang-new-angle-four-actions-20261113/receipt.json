@@ -1,0 +1,167 @@
+{
+  "installed": true,
+  "id": "steelFangSpiderNew",
+  "unitId": 611114,
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "choices": {
+    "idle": {
+      "indices": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44
+      ],
+      "duration": 2.0,
+      "times": [
+        0.0,
+        0.166667,
+        0.333333,
+        0.5,
+        0.666667,
+        0.833333,
+        1.0,
+        1.166667,
+        1.333333,
+        1.5,
+        1.666667,
+        1.833333
+      ]
+    },
+    "move": {
+      "indices": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "duration": 1.0,
+      "times": [
+        0.0,
+        0.083333,
+        0.166667,
+        0.25,
+        0.333333,
+        0.416667,
+        0.5,
+        0.583333,
+        0.666667,
+        0.75,
+        0.833333,
+        0.916667
+      ]
+    },
+    "attack": {
+      "indices": [
+        0,
+        29,
+        45,
+        49,
+        52,
+        58,
+        68,
+        77,
+        81,
+        85,
+        90,
+        106
+      ],
+      "times": [
+        0,
+        0.1,
+        0.2,
+        0.28,
+        0.34,
+        0.4,
+        0.46,
+        0.52,
+        0.58,
+        0.64,
+        0.72,
+        0.79
+      ],
+      "duration": 0.8
+    },
+    "die": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "times": [
+        0.0,
+        0.12,
+        0.24,
+        0.36,
+        0.48,
+        0.6
+      ],
+      "duration": 0.72
+    }
+  },
+  "metrics": {
+    "width": 452,
+    "height": 272,
+    "shadowX": 0,
+    "shadowWidth": 240,
+    "previewBounds": [
+      -340,
+      -80,
+      460,
+      368
+    ]
+  },
+  "referenceHeight": 68,
+  "textureHeight": 136,
+  "worldHeight": 272,
+  "oldSteelUnchanged": true,
+  "defaultRosterChanged": false,
+  "changed": [
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png.meta",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas.meta",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json.meta",
+    "assets/resources/spine/steel-fang-spider-new-frames.meta",
+    "assets/resources/data/monster-pixels.json",
+    "assets/resources/data/monster-catalog.json",
+    "art-source/monsters/frame-animation-active.json",
+    "resource-manifest.json",
+    "assets/scripts/DemoGame.ts",
+    "assets/scripts/Battle.ts",
+    "assets/scripts/MonsterConfig.ts"
+  ],
+  "hashes": {
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png": "f70643583930ed1cf9d722b7010138c95db99d763de625065b8544edf1dbb164",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFrames.png.meta": "962b2e3e1a7d1b5ed0df7ce7733912d73b83b4058fcd1a88436859ed247be0b4",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas": "238a7228c81ac6e1da95d748b3c40496214740b56c38fa1e54bada02173a3b45",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.atlas.meta": "a7e3b961acbe63b724fae3ccdb8f42e9e0130fd9b7f935dd525977a949c37e2d",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json": "f21aed46fa746db5a86be13d2eb4fafbc3ccca45d82ef3334ab742b0c91429f6",
+    "assets/resources/spine/steel-fang-spider-new-frames/SteelFangSpiderNewFramesPixels.json.meta": "1d2caac4143e724411969e08101f00bd022d3bfbd9f13b0e41cf97bd21762574",
+    "assets/resources/spine/steel-fang-spider-new-frames.meta": "9f5f1971f0ffd70b035eb7fc850a3955b727fe5dbd0b2819b9c9d3ca5e751d11"
+  }
+}

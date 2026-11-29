@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "source_size": [
+        28,
+        57
+      ],
+      "resampling": "nearest neighbor",
+      "source": "E:\\game\\传奇图鉴\\02_装备\\名称参考图\\木剑_stateitem_30.png",
+      "alpha_threshold": 128,
+      "crop_box": [
+        121,
+        97,
+        133,
+        160
+      ],
+      "sha256": "8C64D5103100527423B1F6B844D9636AE13A6A37B4846D2C35195C7B49532925",
+      "name": "木剑",
+      "reference_scale": 1,
+      "rotation_ccw_degrees": 24.12756746515789,
+      "mirror_count": 1,
+      "prepared_size": [
+        12,
+        63
+      ]
+    },
+    {
+      "source_size": [
+        72,
+        120
+      ],
+      "resampling": "nearest neighbor",
+      "source": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\stateitem\\frames\\001420.png",
+      "alpha_threshold": 128,
+      "crop_box": [
+        104,
+        67,
+        150,
+        192
+      ],
+      "sha256": "A19B953AD584AE6B5E1F5CE98B53E4D406CFACA4C965F295A50A9143D00EFA83",
+      "name": "王者之刃",
+      "reference_scale": 1,
+      "rotation_ccw_degrees": 18.52761472403941,
+      "mirror_count": 1,
+      "prepared_size": [
+        46,
+        125
+      ]
+    }
+  ],
+  "calibration": "Both references are native stateitem library pixels at common scale 1:1. No per-image height normalization; no independent physical-scale claim.",
+  "rotation_method": "Fit blade row-center slope on original: wood y=4..38; target y=25..64. Mirror once then rotate CCW by fitted angle."
+}

@@ -1,0 +1,109 @@
+{
+  "base": {
+    "coil": {
+      "x": 20,
+      "y": 450,
+      "s": 2.2
+    },
+    "neck": {
+      "x": 170,
+      "y": 298,
+      "s": 1.6
+    },
+    "head": {
+      "x": 280,
+      "y": 0,
+      "s": 1.5
+    },
+    "near": {
+      "px": 210,
+      "py": 55,
+      "x": 490,
+      "y": 650,
+      "s": 0.9
+    },
+    "far": {
+      "px": 60,
+      "py": 230,
+      "x": 645,
+      "y": 675,
+      "s": 0.7
+    }
+  },
+  "scale": 0.8370702541106129,
+  "actions": [
+    {
+      "id": "Idle",
+      "label": "待机 · 呼吸与须鬃摆动",
+      "duration": 2.4
+    },
+    {
+      "id": "Move",
+      "label": "移动 · 盘身游动",
+      "duration": 1.2
+    },
+    {
+      "id": "Attack",
+      "label": "攻击 · 蓄力喷火",
+      "duration": 1.6
+    },
+    {
+      "id": "Hit",
+      "label": "受击 · 后仰恢复",
+      "duration": 0.65
+    },
+    {
+      "id": "Die",
+      "label": "死亡 · 盘身倒伏",
+      "duration": 2
+    }
+  ],
+  "provenance": "Reconstructed from LGL 1007 native sprite poses; custom canvas articulated/weighted rig, not original skeleton and not Spine export",
+  "neckMesh": {
+    "columns": 6,
+    "rows": 16,
+    "weight": "clamp((1050-y)/750)",
+    "root": [
+      530,
+      1050
+    ]
+  },
+  "hierarchy": [
+    [
+      "root",
+      null
+    ],
+    [
+      "coil",
+      "root"
+    ],
+    [
+      "neckBase",
+      "root"
+    ],
+    [
+      "neckMid",
+      "neckBase"
+    ],
+    [
+      "neckTop",
+      "neckMid"
+    ],
+    [
+      "head",
+      "neckTop"
+    ],
+    [
+      "jaw",
+      "head"
+    ],
+    [
+      "armNear",
+      "neckMid"
+    ],
+    [
+      "armFar",
+      "neckMid"
+    ]
+  ]
+}

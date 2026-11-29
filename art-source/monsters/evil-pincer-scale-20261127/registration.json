@@ -1,0 +1,192 @@
+{
+  "id": "evilCentipede",
+  "art_source": "existing",
+  "artScale": 1.2,
+  "previousRelease": "2d4989bb7473454b",
+  "sourceDirectories": [
+    "~/evil-pincer-integration-20261113/idle",
+    "~/evil-pincer-integration-20261113/move",
+    "~/evil-pincer-integration-20261113/attack",
+    "art-source/monsters/evil-pincer-four-actions-20261113/sources"
+  ],
+  "exporter": "art-source/monsters/evil-pincer-scale-20261127/export.py",
+  "previousMasters": {
+    "EvilCentipedeFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/21e6fdc63bbac1541f71b67e77308144b04ed4f6d92053d62d7202ea1729b674/EvilCentipedeFrames-h4-p000.png",
+    "EvilCentipedeFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/fc34f7e8a1e26aab2888a881b63eea383cde9096b3a881124cc7f23b8d4d5ad4/EvilCentipedeFramesPixels.atlas",
+    "EvilCentipedeFramesPixels.json": "art-source/monsters/frame-runtime-masters/567e0dc67be598027aabc8f24caa74611e5f135828ffe73db7dd0cd6298ae982/EvilCentipedeFramesPixels.json"
+  },
+  "previousMetrics": {
+    "height": 242.141,
+    "width": 464.024,
+    "shadowX": 0,
+    "shadowWidth": 240,
+    "previewBounds": [
+      -256.353,
+      -11.153000000000006,
+      249.647,
+      279.446
+    ]
+  },
+  "metrics": {
+    "height": 290.5692,
+    "width": 556.8288,
+    "shadowX": 0,
+    "shadowWidth": 288.0,
+    "previewBounds": [
+      -307.6236,
+      -13.3836,
+      299.5764,
+      335.3352
+    ]
+  },
+  "previousCalibration": {
+    "metrics": {
+      "height": 242.141,
+      "width": 464.024,
+      "shadowX": 0,
+      "shadowWidth": 240,
+      "previewBounds": [
+        -256.353,
+        -11.153000000000006,
+        249.647,
+        279.446
+      ]
+    },
+    "reference": "appr121 mon13 D2 stand380",
+    "landmarks": {
+      "reference_body_x": [
+        16,
+        98
+      ],
+      "reference_body_length": 82,
+      "target_texture_body_length": 164,
+      "video_body_x": [
+        320,
+        1000
+      ],
+      "video_scale": 0.2411764705882353,
+      "uniform_all_video_frames": true,
+      "death_uniform_scale": 0.574286546301689
+    },
+    "actions": {
+      "idle": 12,
+      "move": 12,
+      "attack": 12,
+      "die": 8
+    },
+    "times": {
+      "idle": 1.92,
+      "move": 1.2000000000000002,
+      "attack": 0.8,
+      "die": 1.12
+    },
+    "attackImpactTime": 0.4,
+    "removed_second_windup": true,
+    "sourceFrames": {
+      "idle": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "move": [
+        8,
+        11,
+        14,
+        16,
+        19,
+        22,
+        24,
+        27,
+        30,
+        33,
+        36,
+        38
+      ],
+      "attack": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        69,
+        96,
+        102,
+        106
+      ]
+    },
+    "pngBytes": 1417264
+  },
+  "previousRuntimeTextureResolution": {
+    "legendRatio": "1:2",
+    "textureBodyLength": 164,
+    "worldGeometryFactor": 2
+  },
+  "runtimeTextureResolution": {
+    "legendRatio": "1:2.4",
+    "textureBodyLength": 196.8,
+    "worldGeometryFactor": 2
+  },
+  "atlasSize": [
+    1460,
+    1341
+  ],
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "times": {
+    "idle": 1.92,
+    "move": 1.2000000000000002,
+    "attack": 0.8,
+    "die": 1.12
+  },
+  "attackImpactTime": 0.4,
+  "files": {
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": "7c5fda1f460adbb1ae7c8a29d030be1fb9f0cbbf1933201baef00f5a20b710cb",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas": "924d07af3dfea0242306867b0f1fbccdc3b327359d854bc14127849e57be8936",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json": "7f7b73372e1824af3a2ae649d9a0a53173fc76ed928dbda413b1135626770702"
+  },
+  "dataReceipts": [
+    {
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/00ae032aab7f22a9306875b1e30a0f961b5c13c12519a9ef2864509c20b1d05b/monster-pixels.json",
+      "sha256": "00ae032aab7f22a9306875b1e30a0f961b5c13c12519a9ef2864509c20b1d05b"
+    },
+    {
+      "runtime": "assets/resources/data/monster-catalog.json",
+      "master": "art-source/monsters/frame-runtime-masters/f55e3c6bced5d28dc5e63dbb3b663339c90a3c40a1f02f8d31aa05671a884980/monster-catalog.json",
+      "sha256": "f55e3c6bced5d28dc5e63dbb3b663339c90a3c40a1f02f8d31aa05671a884980"
+    }
+  ],
+  "previousDataReceipts": [
+    {
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/5d72eb32913e4b07c104739a75b804f0a8c180688857a57dd695a50364fbdf0e/monster-pixels.json",
+      "sha256": "5d72eb32913e4b07c104739a75b804f0a8c180688857a57dd695a50364fbdf0e"
+    },
+    {
+      "runtime": "assets/resources/data/monster-catalog.json",
+      "master": "art-source/monsters/frame-runtime-masters/1588e7bd3a07b42d356b7615214f0a260975c08ffb2695e008e16b5c2633c2e1/monster-catalog.json",
+      "sha256": "1588e7bd3a07b42d356b7615214f0a260975c08ffb2695e008e16b5c2633c2e1"
+    }
+  ],
+  "displayName": {
+    "id": "steelFangSpiderNew",
+    "previous": "新钢牙蜘蛛",
+    "current": "钢牙蜘蛛"
+  }
+}

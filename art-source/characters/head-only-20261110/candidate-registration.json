@@ -1,0 +1,117 @@
+{
+  "status": "candidate-only",
+  "changes": [
+    {
+      "region": "archer1",
+      "part": null
+    },
+    {
+      "region": "archer2",
+      "part": null
+    },
+    {
+      "region": "archer4",
+      "part": null
+    },
+    {
+      "region": "archer5",
+      "part": null
+    },
+    {
+      "region": "archer5_1",
+      "part": null
+    },
+    {
+      "region": "archer5_2",
+      "part": null
+    },
+    {
+      "region": "archer5_3",
+      "part": null
+    },
+    {
+      "region": "archer5_4",
+      "part": null
+    },
+    {
+      "region": "archer6",
+      "part": null
+    },
+    {
+      "region": "archer7",
+      "part": null
+    },
+    {
+      "region": "archer8",
+      "part": null
+    },
+    {
+      "region": "archer8_1",
+      "part": null
+    },
+    {
+      "region": "archer8_2",
+      "part": null
+    },
+    {
+      "region": "archer8_3",
+      "part": null
+    },
+    {
+      "region": "archer8_4",
+      "part": null
+    },
+    {
+      "region": "archer9",
+      "part": null
+    },
+    {
+      "region": "zui2",
+      "part": null
+    },
+    {
+      "region": "zui3",
+      "part": null
+    },
+    {
+      "region": "archer10",
+      "part": null
+    },
+    {
+      "region": "archer12",
+      "part": null
+    },
+    {
+      "region": "archer12_1",
+      "part": null
+    },
+    {
+      "region": "archer13",
+      "part": null
+    },
+    {
+      "region": "archer11",
+      "part": "head.png"
+    }
+  ],
+  "animationsByteIdentical": true,
+  "headBindingBone": "archer13",
+  "limitations": [
+    "Combined head does not retain separate eye blinking/mouth swaps.",
+    "Not installed; visual movement and attack review required."
+  ],
+  "receipts": [
+    {
+      "file": "human.png",
+      "sha256": "bba1e454c29a1bcf45fd2a88cf4622d2a6f1a052021c7b17d3d745a1c84e0710"
+    },
+    {
+      "file": "human.atlas",
+      "sha256": "e3ece8900aba787f3f380d33270702b6af1c5823ffccddc4f9f01578dc3c6cf5"
+    },
+    {
+      "file": "human.skel",
+      "sha256": "78be572fabc4ce0f43dc940a7f1aaf3f30cdaf76de373f0f97535e4377ffa38d"
+    }
+  ]
+}

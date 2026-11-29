@@ -1,0 +1,49 @@
+{
+  "installed": true,
+  "id": "evilCentipede",
+  "replacedExisting": true,
+  "backup": "E:\\game\\Project\\art-source\\monsters\\evil-pincer-four-actions-20261113\\before",
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8
+  },
+  "timing": {
+    "idle": 1.92,
+    "move": 1.2000000000000002,
+    "attack": 0.8,
+    "die": 1.12
+  },
+  "metrics": {
+    "height": 242.141,
+    "width": 464.024,
+    "shadowX": 0,
+    "shadowWidth": 240,
+    "previewBounds": [
+      -256.353,
+      -11.153000000000006,
+      249.647,
+      279.446
+    ]
+  },
+  "runtimeHashes": {
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png": "21e6fdc63bbac1541f71b67e77308144b04ed4f6d92053d62d7202ea1729b674",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFrames-h4-p000.png.meta": "af08fecea87da0a8cad86e9ccda4c2cef3e4c3dd9225df373cd73f63020df295",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas": "fc34f7e8a1e26aab2888a881b63eea383cde9096b3a881124cc7f23b8d4d5ad4",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.atlas.meta": "4718bb5f5d1f9744ea6341e8c2b4b9fac8b3b95c6a07ef4aba21de7e7d928725",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json": "8d4d416ec0ca2c4387cd84eaf2958ca8901eb8a6746952fd132035a8519189cb",
+    "assets/resources/spine/evil-centipede-frames/EvilCentipedeFramesPixels.json.meta": "7f5b9be5fd7ad5884285fa9734f1a3f46cff316821f844cb8a6c95a63bde27b2"
+  },
+  "unchangedCode": true,
+  "unchangedCatalogAndRoster": true,
+  "noHurt": true,
+  "built": true,
+  "time": 1794570613.8387687,
+  "runtimeQAPassed": true,
+  "gameplayQAPassed": true,
+  "compiledMatch": true,
+  "typecheck": "passed",
+  "aggregateTests": "passed",
+  "frameGuard": "passed"
+}

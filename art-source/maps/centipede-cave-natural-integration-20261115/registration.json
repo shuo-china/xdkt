@@ -1,0 +1,330 @@
+{
+  "revision": "centipede-cave-natural-integration-20261115",
+  "status": "installed; source, native, portable, three browser viewports, 35-frame visual sweep and primary normal verified",
+  "runtimeMap": "assets/resources/data/maps/centipede-cave.json",
+  "worldSize": [
+    96,
+    96
+  ],
+  "sourceSize": [
+    6144,
+    6144
+  ],
+  "props": 1334,
+  "floorChunks": 36,
+  "generationCalls": 11,
+  "successfulCalls": 11,
+  "art_source": "host_image",
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "selectedMasters": 9,
+  "runtimeTextures": {
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/broken-wall.png": "7164770ba2028d2b8e9f3642ab2dffc1c0a27eea43ad3654e5f090aa9eabac86",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/double-arch.png": "e8bf9afae2ad48755a114e0dd9248fd232c78e9c7a30c7058924c0e6cb55029c",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/gravel-fine.png": "c381e07ace700f129d0091eb384665a131b8dfabb590461adc2d6ebc6c0fce4e",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-0.png": "0dbd1ccfa9dcb8f305a5523d0865c121bc059dc42119b130952e2f32717f2693",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-1.png": "13ab0bff39ccd773ece58e9a4839a4f54dbaf2f6d22cf74d4cc432563445f1df",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-2.png": "1bbf65883b61322ef3c0aa142b17a03f0fa322e6ac7cc3730bf06659126c59aa",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-3.png": "a8a9d375046d27eeee88506a81858f242e66fa60cc5ea8833aefe850c88f633f",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-4.png": "43d5012744712e0385c2f54bd06c99f45650cf366646d85f18bd1df44e23f9da",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-0-5.png": "c29d68c67b3ea0c66e4eaaf92ece8570a9f80ffdd54a90cbf53d1dc79bb37138",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-0.png": "3b719071b452d69322316b7417edd9452cca6c209d70676f6533f81146431606",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-1.png": "cabd6e9075811de52fd39cf08366e7c916c9062759b7d59d24ebeaee9ca7dd2f",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-2.png": "327e5dc6ed4ed2675e0526840c8526758a63c8d39f4408c5ab9f972deba5ba5b",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-3.png": "90da0a62f6598895fd393dd37906a4995fb472e6041d867a16c5c67955339802",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-4.png": "15de39ace69f9f35e84af64205faa0f1133d20b2d6e731a454300078e116cab0",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-1-5.png": "4f266530b4937d4ab9f499484c706bcb31b2a81b298042893586df7e1e953c3f",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-0.png": "295792e8cdf4a4455014cb18815849ff125a3938a72b91e791530ba346523df2",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-1.png": "3df999c2e6a11c7a9724ca37aeccbc1f5b3f4914067e3f53b3e8c4b4ddeb4c99",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-2.png": "ada9e75adf1d65971ff336ab54ab0e7744faac852fc71d528d63c0ac3c1d0ce5",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-3.png": "1c779a9baf7a58cdeb7e3b15bea23e0b3234284115c1c890508e823e64dba9a3",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-4.png": "b25027385b1851ec0c8739f0e80f0b5fc651b277375087057c759ccbb8d5339e",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-2-5.png": "16f4a01ba79c776d03df0f696f0c2d48ed28554071a9cb04a98b11072977c31a",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-0.png": "b7c48d1ca4a0ad9d6ed45f21aaf70c92826f013c614ca473b947d4ab52b734d8",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-1.png": "cd867af59b11d124afd17475e2146e0e0c3ca0ec95ae5931e32001b652ee5962",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-2.png": "eee31d064493a1a0d0d220cb20313825a46f5b471eb0d0e19530f5348e5eb97f",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-3.png": "84c3f4ba7080c686ca99084984e481e4e3192efee699619fd13ab3feec2413ca",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-4.png": "c568c9cd67b8732c3d285492c8ec6999583e81738f1002a374a4a3fdbc51176b",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-3-5.png": "a86fd97857dc75ca56abd9d8c774eb00c503577b79faec5a5d630937ec92e3b5",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-0.png": "641491b9a840e378d1308849c4b9d589a6ce02c9bb4d1d079078715bfd2b7cdc",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-1.png": "b4db7bbfb7ba6e6eb47f6241117892bf1e157f15b25e52595a2719d5072c06c2",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-2.png": "267fe9bf711be8412f5553cf609c59dd59d673d371694ae98310dbb5fd347c44",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-3.png": "1d31deae21d278899287cd5d338167686a06b5612d3defd76009565534921513",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-4.png": "b94be439d3917f367ddb136061da58f7db70dd7833ce1d2e7733fe84aa91974e",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-4-5.png": "272c8cdfe83f903f2be459ac068af7ac32bcd6c375e22917a4ebfeefee97321a",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-0.png": "5adb9852bd8bb2e7da59d4b4cec752e1ee8d5904d70681e17e0a5cb0a9da3db9",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-1.png": "72e14499e1fbdae0c228452c9f199489cb8b1fe0c35e14a677ddeb627c83ea3c",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-2.png": "6cf89faa50042d459509e0cdb1d9c4671ffe4ecaa80dc55f44ca1d0db848842a",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-3.png": "3c78bfa07ef579f7f0777ec301eaf314ddc60697d457039e3d44916829c0e8da",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-4.png": "0bbccf991a83c896da9f452e95c00316fcb6f617fdee54c9c56f90b0a4d4cdae",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/ground-5-5.png": "425085851cf6f14b72ae4e339f4f473f148c26f48a00d1e404d615b84bcd3f94",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/pillar.png": "a2fe07d07031300a7d58348f34d4133a29e07ab499954c111df184a77bdaffb1",
+    "assets/resources/maps/centipede-cave-natural-integration-20261115/rim-variant.png": "47635510a8c1e3476dad99aa7377f8f4f90e4251ad08674ddb89e0d96dc6358c"
+  },
+  "runtimeSHA256": "999256503435058e78b6a7c70c15068e2bda4a8031d591f2bc56a0b7aa32dcc6",
+  "landmarks": [
+    {
+      "name": "south-entry",
+      "reference": [
+        650,
+        1100
+      ],
+      "world": {
+        "x": 1.875,
+        "y": -36.125
+      }
+    },
+    {
+      "name": "southwest-fossil",
+      "reference": [
+        355,
+        1070
+      ],
+      "world": {
+        "x": -20.875,
+        "y": -33.875
+      }
+    },
+    {
+      "name": "southwest-gap",
+      "reference": [
+        165,
+        922
+      ],
+      "world": {
+        "x": -35.375,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "south-centre",
+      "reference": [
+        657,
+        922
+      ],
+      "world": {
+        "x": 2.375,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "nest-approach",
+      "reference": [
+        894,
+        883
+      ],
+      "world": {
+        "x": 20.375,
+        "y": -19.625
+      }
+    },
+    {
+      "name": "nest-inside",
+      "reference": [
+        881,
+        833
+      ],
+      "world": {
+        "x": 19.375,
+        "y": -15.875
+      }
+    },
+    {
+      "name": "east-pool-west",
+      "reference": [
+        884,
+        664
+      ],
+      "world": {
+        "x": 19.625,
+        "y": -2.875
+      }
+    },
+    {
+      "name": "east-pool-east",
+      "reference": [
+        1086,
+        633
+      ],
+      "world": {
+        "x": 35.125,
+        "y": -0.375
+      }
+    },
+    {
+      "name": "ore-front",
+      "reference": [
+        778,
+        665
+      ],
+      "world": {
+        "x": 11.625,
+        "y": -2.875
+      }
+    },
+    {
+      "name": "mine-front",
+      "reference": [
+        327,
+        646
+      ],
+      "world": {
+        "x": -22.875,
+        "y": -1.375
+      }
+    },
+    {
+      "name": "mine-cart-front",
+      "reference": [
+        430,
+        593
+      ],
+      "world": {
+        "x": -15.125,
+        "y": 2.625
+      }
+    },
+    {
+      "name": "west-pool-south",
+      "reference": [
+        301,
+        445
+      ],
+      "world": {
+        "x": -24.875,
+        "y": 13.875
+      }
+    },
+    {
+      "name": "west-pool-north",
+      "reference": [
+        302,
+        330
+      ],
+      "world": {
+        "x": -23.375,
+        "y": 21.375
+      }
+    },
+    {
+      "name": "ruin-front",
+      "reference": [
+        805,
+        451
+      ],
+      "world": {
+        "x": 13.625,
+        "y": 13.375
+      }
+    },
+    {
+      "name": "ruin-court",
+      "reference": [
+        793,
+        374
+      ],
+      "world": {
+        "x": 12.625,
+        "y": 19.375
+      }
+    },
+    {
+      "name": "double-arch-west",
+      "reference": [
+        844,
+        348
+      ],
+      "world": {
+        "x": 16.625,
+        "y": 21.375
+      }
+    },
+    {
+      "name": "double-arch-east",
+      "reference": [
+        899,
+        378
+      ],
+      "world": {
+        "x": 20.875,
+        "y": 19.125
+      }
+    },
+    {
+      "name": "northeast-fossil",
+      "reference": [
+        981,
+        191
+      ],
+      "world": {
+        "x": 27.125,
+        "y": 33.375
+      }
+    },
+    {
+      "name": "north-loop",
+      "reference": [
+        565,
+        112
+      ],
+      "world": {
+        "x": -4.625,
+        "y": 39.375
+      }
+    },
+    {
+      "name": "northwest-loop",
+      "reference": [
+        201,
+        115
+      ],
+      "world": {
+        "x": -32.625,
+        "y": 39.125
+      }
+    },
+    {
+      "name": "west-loop",
+      "reference": [
+        123,
+        434
+      ],
+      "world": {
+        "x": -38.625,
+        "y": 14.875
+      }
+    },
+    {
+      "name": "east-loop",
+      "reference": [
+        1124,
+        922
+      ],
+      "world": {
+        "x": 38.125,
+        "y": -22.625
+      }
+    },
+    {
+      "name": "center",
+      "reference": [
+        634,
+        605
+      ],
+      "world": {
+        "x": 0.625,
+        "y": 1.625
+      }
+    }
+  ],
+  "previousRevision": "centipede-cave-design-replica-20261115",
+  "TopHeroesOriginalRGBInstalled": 0,
+  "worldCollisionSpawnsIdentical": true,
+  "mapExteriorBackground": [
+    54,
+    37,
+    27
+  ],
+  "qa": "reports/centipede-cave-natural-integration-20261115/summary.json",
+  "qaHistory": "reports/centipede-cave-natural-integration-20261115/qa-history-notices.json"
+}

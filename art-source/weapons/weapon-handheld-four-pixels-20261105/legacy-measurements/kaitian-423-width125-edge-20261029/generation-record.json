@@ -1,0 +1,70 @@
+{
+  "tool": "built-in image_gen",
+  "imageCount": 3,
+  "rejectedWithoutImage": "service-rejections.json",
+  "selected": "generated-r2-a1.png",
+  "selectedRegion": {
+    "x": [
+      0,
+      54
+    ],
+    "y": [
+      0,
+      300
+    ],
+    "fullWeightRows": [
+      0,
+      300
+    ],
+    "horizontalFeather": [
+      50,
+      54
+    ],
+    "integerTranslation": [
+      2,
+      0
+    ]
+  },
+  "inputs": [
+    {
+      "file": "before.png",
+      "sha256": "8ebf40ab574d16d3147de99c363aceab59297f016b6ce2a2b1b3d933d93fc560"
+    },
+    {
+      "file": "edit-target-4x.png",
+      "sha256": "04e35162dce2290182b712105fff891b580e1b82a1bb57cdf411852828447386"
+    },
+    {
+      "file": "blade-edit-target-4x.png",
+      "sha256": "6bc07d4ef6f70cb18faca48535a321f85983343dad605c0b0603c63a1733b5a6"
+    },
+    {
+      "file": "edge-guide-only.png",
+      "sha256": "dcff08a71ba5b2ed88a06ed76eb2fa9e126cb0ffc1b908de27efafb0b12c581e"
+    },
+    {
+      "file": "user-markup.png",
+      "sha256": "4f67bed4e89d3c91960d5d8f544ef12378f849de6badf09519604b046ad4c071"
+    }
+  ],
+  "attempts": [
+    {
+      "image": "generated-r1-a1.png",
+      "sha256": "d00f8f06c3549f2e34de4e6cf3a577e0642bc8062bcefcf4437b790a3d3be6ea",
+      "actualPromptFile": "prompt-r1-a1.txt",
+      "actualPrompt": "Use case: precise-object-edit.\nAsset type: replacement transparent Kai Tian sword sprite for the existing game.\nInput image 1 is the exact current edit target, enlarged uniformly by 4 for inspection: one vertical silver, charcoal, and gold sword, tip up, hilt down, 592 x 1692 canvas (final game size 148 x 423). Input image 2 is the user's in-game annotation. The red stroke only identifies the cutting-edge side to reduce; it must never appear in the output. That upper edge in the gameplay screenshot corresponds to the LEFT silver cutting edge in the upright target.\nChange only the blade's LEFT cutting-edge side. Make the representative straight blade width 73 final pixels rather than its current 79: about a 7.6 percent reduction in blade width. Primarily REMOVE width from the long broad pale silver bevel on the left, moving its outer edge inward/right by about 6 final pixels (24 pixels in the 4x input), while the opposite right dark spine remains fixed. Keep the black central blade panel and silver flame/scroll inlay in their original positions as much as possible. Naturally redraw the silver facets and continuous black outline to suit this narrower edge. Gently reconcile the crown and blade-root transition so the contour stays continuous. Do not squeeze the complete sword or narrow the guard.\nLOCK the 423-final-pixel overall tip-to-pommel length, the original position and width of the right blade spine, the underlying coordinate frame, the red gem, curled gold-and-silver crossguard, narrow wrapped grip, both grip collars, compact round faceted pommel, handle axis, and all hilt details. The crossguard and hilt below final y=300 should look unchanged. Match the exact current clean cartoon faceted style, line weight, quiet dark panels and restrained ivory/silver/gold colors. No new ornaments, extra spikes, texture noise or redesign. Keep the upper-left short hooked crown, not a conventional point.\nOutput exactly one complete sword, upright, same composition and proportions and preferably the same 592 x 1692 transparent canvas. Genuine transparent RGBA background, no floor, no shadow, no checker pattern, no text, no watermark, no red annotations. The artwork edit must be a natural redraw of the marked edge, not an axis stretch.\n"
+    },
+    {
+      "image": "generated-r1-a2.png",
+      "sha256": "797a0b176ca3031b0c99002b29485f20063e94a2f34f3e4aa05b7a4573bcbf5c",
+      "actualPromptFile": "prompt-r1-a2.txt",
+      "actualPrompt": "Use case: precise-object-edit. Transparent production game sprite, a very small local edit.\nImage 1 is the original current upright Kai Tian BLADE crop only, uniformly enlarged 4x from the original 148 x 300 pixels to 592 x 1200. The hilt is deliberately not included in this crop. Image 2 is the user's gameplay screenshot identifying the long pale silver cutting edge with a red annotation. Do not copy any red annotation or screenshot scenery.\nMake a modest reduction ONLY to the outer left pale silver cutting edge. On the original 148 x 300 coordinate grid, the long straight blade currently extends approximately x=34 through x=112 across y=80..250. It must instead extend approximately x=40 through x=112, giving a representative blade width of 73 pixels. That means move ONLY the outer LEFT edge rightward about 6 original pixels (24 pixels in the 4x input). The silver strip currently spans about 20 original pixels: reduce its thickness to about 14 pixels, not to a hairline. Keep its inner edge and the charcoal panel at about x=54 fixed, and keep everything right of x=56 in its current exact position and width. Do not narrow the black panel, do not move or resize the right dark spine, do not squeeze the silver flame inlay, and do not change the blade length or overall scale.\nNatural redraw of the left silver facets and black contour only, keeping the original cartoon line weight and exact quiet silver/ivory/charcoal/gold appearance. Preserve the top-left hooked crown design and taper the small change smoothly into the existing crown and the gold/silver root. Keep the bottommost 12 original-pixel rows of this crop unchanged to join the original guard below. No guard, handle, pommel or new content should be invented beyond this blade crop. No centerline or annotations. No other design changes.\nReturn this same blade crop alone, tip up, exactly the same composition and aspect ratio as image 1, preferably 592 x 1200, on a genuinely transparent RGBA background. No shadows, no framing, no checker pattern, no text. The requested reduction is only 6/79 of the blade width, approximately 7.6 percent, and comes from the marked silver edge.\n"
+    },
+    {
+      "image": "generated-r2-a1.png",
+      "sha256": "117abd64c6e459d193de66562d1fa20635311e4040dedc15f30bd3706ac97c7a",
+      "actualPromptFile": "prompt-r2-a1-retry.txt",
+      "actualPrompt": "Use case: precise-object-edit. An isolated decorative fantasy game inventory item, on transparency.\nImage 1 is the original current upright item at 4x size, 592 x 1692. Image 2 is a measurement guide, with green marking the desired left boundary and blue the fixed right boundary. The colored lines, translucent red strip, and labels are measurement instructions and must not appear in the output.\nMake ONLY a small proportional revision of the pale silver vertical panel on the left. The main straight body is currently 79 pixels across at a total item height of 423 pixels; make it 73 pixels across, keeping the RIGHT boundary fixed and moving the LEFT boundary rightward by SIX final pixels. At the 4x reference size this means move the boundary from x136 to x160, keeping the opposite boundary at x452 and the inner silver-panel boundary around x216. This revision is only about 7.6 percent of the main body's current width. Keep the central dark decorative panel and silver scroll inlay exactly in their original position. Retain two thirds of the current pale silver strip thickness; it must not become a hairline.\nNaturally redraw the pale silver facets and the continuous dark outer contour, with smooth clean transitions into the original top ornament and the original gold-and-silver lower ornament. Keep the black central panel, right border, top ornament, lower curls, red gem, narrow gold-black handle, gold collars, and small round faceted bottom cap unchanged in appearance, scale and position. Keep the total height, original framing and all other proportions. Match the original clean cartoon game illustration, quiet charcoal fills, pale silver and gold material facets, and original outline weight.\nReturn exactly one complete upright item with its full original outline on a genuine transparent RGBA background, same composition as image 1, preferably 592 x 1692. No scene, figure, shadows, labels, measurement guides, colored marks, text, checker pattern or watermark. The only artistic change is the slightly narrower long pale silver panel at the left and its naturally painted end transitions.\n"
+    }
+  ]
+}

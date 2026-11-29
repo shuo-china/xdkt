@@ -1,0 +1,9 @@
+Project 蝎蛇四动作接入 scorpion-snake-four-actions-imagegen-20261112
+死亡由内置 imagegen 生成一次，12帧；待机8/移动12/攻击12使用本聊天之前的视频，没有再次调用视频生成。
+D2（mon14 #20）去地面阴影可见高74，按1:2采用148真实PNG像素基准。透明RGBA、统一尺度，死亡倒下不逐帧拉高。
+只改既有蝎蛇PNG/atlas/JSON、monster-pixels本行和MonsterRoster展示名单的一项追加；meta UUID、战斗命中/速度/碰撞/奖励规则保持。
+原13个展示名单名称保持，蝎蛇为新增一项。before与全部原稿保留。
+构建、完整测试、自有四编译资源及完整展示名单TS映射、3窗口264姿态和24GPU截图、实际HTTP PNG SHA、命中与尸体淡出/重载均通过。
+Creator原两条配置提示保留在报告；同期城镇与共享弹窗文件保留但不认证，未操作正式浏览器/存档，未测实体手机。
+权威来源 art-source/monsters/scorpion-snake-four-actions-imagegen-20261112/registration.json；frame-animation-active.scorpionSnake 指向本次，并保留 previousApprovedReceipt。
+复核：python -X utf8 tools/scorpion-snake-four-actions-imagegen.py verify 或 compiled；node tools/scorpion-snake-four-actions-browser.cjs。重复安装拒绝，旧batch retime/orient/ground拒绝覆盖蝎蛇。

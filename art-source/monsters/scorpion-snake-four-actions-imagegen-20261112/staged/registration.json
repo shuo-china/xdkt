@@ -1,0 +1,1233 @@
+{
+  "revision": "scorpion-snake-four-actions-imagegen-20261112",
+  "id": "scorpionSnake",
+  "counts": {
+    "idle": 8,
+    "move": 12,
+    "attack": 12,
+    "die": 12
+  },
+  "canvas": [
+    384,
+    256
+  ],
+  "anchor": [
+    192,
+    224
+  ],
+  "authoredFacing": "right",
+  "runtimeFacing": "left",
+  "texturePixelToNativeUnit": 1,
+  "targetVisiblePixels": 148,
+  "catalogReference": {
+    "library": "mon14",
+    "direction": 2,
+    "frame": 20,
+    "bodyVisibleHeight": 74,
+    "scale": 2,
+    "excludeShadowMaxRGB": 28,
+    "source": "传奇图鉴/07_怪物/原始图像/mon14/frames/000020.png"
+  },
+  "durations": {
+    "idle": 1.0,
+    "move": 1.0,
+    "attack": 1.0,
+    "die": 1.5
+  },
+  "attackContact": {
+    "frame": 6,
+    "nativeTime": 0.6,
+    "unchangedTrackSpeed": 1.5,
+    "combatHitSeconds": 0.4
+  },
+  "metrics": {
+    "height": 148,
+    "width": 210,
+    "shadowX": -18,
+    "shadowWidth": 126.0,
+    "previewBounds": [
+      -162,
+      -12,
+      158,
+      181
+    ]
+  },
+  "evidence": {
+    "idle": {
+      "source": "E:\\game\\outputs\\scorpion-snake-idle-move-20261112\\scorpion-snake-idle.mp4",
+      "sourceSha256": "0733ffbdb7eb4afb6055f9d77c7d66f82cbae9fd861494c8f8d389291e5972f2",
+      "fixedSourceScale": 0.2827052142488384,
+      "fixedSourceRoot": [
+        580.0,
+        666
+      ],
+      "selected": [
+        {
+          "sourceFrame": 0,
+          "seconds": 0.0,
+          "backgroundRGB": [
+            255.0,
+            2.0,
+            250.0
+          ],
+          "backgroundBorderDeviation": 4.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            212,
+            146,
+            948,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 15,
+          "seconds": 0.625,
+          "backgroundRGB": [
+            250.0,
+            100.0,
+            83.0
+          ],
+          "backgroundBorderDeviation": 5.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            190,
+            136,
+            940,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 24,
+          "seconds": 1.0,
+          "backgroundRGB": [
+            65.0,
+            251.0,
+            151.0
+          ],
+          "backgroundBorderDeviation": 6.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            142,
+            126,
+            924,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 34,
+          "seconds": 1.4166666666666667,
+          "backgroundRGB": [
+            245.0,
+            46.0,
+            234.0
+          ],
+          "backgroundBorderDeviation": 8.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            104,
+            130,
+            945,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 38,
+          "seconds": 1.5833333333333333,
+          "backgroundRGB": [
+            249.0,
+            80.0,
+            135.0
+          ],
+          "backgroundBorderDeviation": 6.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            102,
+            134,
+            950,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 49,
+          "seconds": 2.0416666666666665,
+          "backgroundRGB": [
+            248.0,
+            90.0,
+            233.0
+          ],
+          "backgroundBorderDeviation": 7.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            158,
+            146,
+            956,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 55,
+          "seconds": 2.2916666666666665,
+          "backgroundRGB": [
+            252.0,
+            20.0,
+            253.0
+          ],
+          "backgroundBorderDeviation": 8.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            192,
+            148,
+            955,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 63,
+          "seconds": 2.625,
+          "backgroundRGB": [
+            164.0,
+            251.0,
+            32.0
+          ],
+          "backgroundBorderDeviation": 7.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            212,
+            144,
+            946,
+            668
+          ]
+        }
+      ],
+      "backgroundTreatment": "Per-frame border colour measured from the supplied video; changing flat backdrops removed, not carried into the game. Orange-conflicting backdrop frames excluded.",
+      "noNewGeneration": true
+    },
+    "move": {
+      "source": "E:\\game\\outputs\\scorpion-snake-idle-move-20261112\\scorpion-snake-move.mp4",
+      "sourceSha256": "1b606735467e33592aeee0e4980cc59022643fb7f7b766ada7324287fd663a5c",
+      "fixedSourceScale": 0.2827052142488384,
+      "fixedSourceRoot": [
+        580.0,
+        666
+      ],
+      "selected": [
+        {
+          "sourceFrame": 24,
+          "seconds": 1.0,
+          "backgroundRGB": [
+            222.0,
+            218.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            128,
+            162,
+            958,
+            660
+          ]
+        },
+        {
+          "sourceFrame": 26,
+          "seconds": 1.0833333333333333,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 2.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            110,
+            156,
+            946,
+            661
+          ]
+        },
+        {
+          "sourceFrame": 28,
+          "seconds": 1.1666666666666667,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            91,
+            150,
+            930,
+            662
+          ]
+        },
+        {
+          "sourceFrame": 30,
+          "seconds": 1.25,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            66,
+            143,
+            917,
+            664
+          ]
+        },
+        {
+          "sourceFrame": 32,
+          "seconds": 1.3333333333333333,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 2.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            50,
+            138,
+            910,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 34,
+          "seconds": 1.4166666666666667,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 4.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            50,
+            134,
+            910,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 36,
+          "seconds": 1.5,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            79,
+            134,
+            914,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 37,
+          "seconds": 1.5416666666666667,
+          "backgroundRGB": [
+            221.0,
+            216.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            83,
+            134,
+            915,
+            667
+          ]
+        },
+        {
+          "sourceFrame": 39,
+          "seconds": 1.625,
+          "backgroundRGB": [
+            221.0,
+            217.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            112,
+            138,
+            926,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 41,
+          "seconds": 1.7083333333333333,
+          "backgroundRGB": [
+            221.0,
+            217.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            208,
+            142,
+            938,
+            664
+          ]
+        },
+        {
+          "sourceFrame": 43,
+          "seconds": 1.7916666666666667,
+          "backgroundRGB": [
+            221.0,
+            217.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            210,
+            148,
+            954,
+            661
+          ]
+        },
+        {
+          "sourceFrame": 45,
+          "seconds": 1.875,
+          "backgroundRGB": [
+            221.0,
+            217.0,
+            232.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            200,
+            156,
+            966,
+            658
+          ]
+        }
+      ],
+      "backgroundTreatment": "Per-frame border colour measured from the supplied video; changing flat backdrops removed, not carried into the game. Orange-conflicting backdrop frames excluded.",
+      "noNewGeneration": true
+    },
+    "attack": {
+      "source": "E:\\game\\outputs\\scorpion-snake-attack-fixed-backdrop-20261112\\scorpion-snake-attack-fixed-backdrop.mp4",
+      "sourceSha256": "e60c5eb465308a554ede1f76435a2348e048eb5129586599f8c779b3009a16cf",
+      "fixedSourceScale": 0.2827052142488384,
+      "fixedSourceRoot": [
+        580.0,
+        666
+      ],
+      "selected": [
+        {
+          "sourceFrame": 0,
+          "seconds": 0.0,
+          "backgroundRGB": [
+            254.0,
+            5.0,
+            249.0
+          ],
+          "backgroundBorderDeviation": 5.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            212,
+            146,
+            948,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 6,
+          "seconds": 0.25,
+          "backgroundRGB": [
+            249.0,
+            98.0,
+            241.0
+          ],
+          "backgroundBorderDeviation": 8.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            220,
+            150,
+            918,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 7,
+          "seconds": 0.2916666666666667,
+          "backgroundRGB": [
+            249.0,
+            112.0,
+            241.0
+          ],
+          "backgroundBorderDeviation": 8.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            221,
+            152,
+            924,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 10,
+          "seconds": 0.4166666666666667,
+          "backgroundRGB": [
+            249.0,
+            155.0,
+            242.0
+          ],
+          "backgroundBorderDeviation": 7.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            200,
+            120,
+            848,
+            666
+          ]
+        },
+        {
+          "sourceFrame": 14,
+          "seconds": 0.5833333333333334,
+          "backgroundRGB": [
+            251.0,
+            219.0,
+            248.0
+          ],
+          "backgroundBorderDeviation": 5.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            188,
+            60,
+            805,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 17,
+          "seconds": 0.7083333333333334,
+          "backgroundRGB": [
+            252.0,
+            240.0,
+            252.0
+          ],
+          "backgroundBorderDeviation": 2.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            185,
+            54,
+            796,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 24,
+          "seconds": 1.0,
+          "backgroundRGB": [
+            252.0,
+            243.0,
+            252.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            184,
+            177,
+            1054,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 29,
+          "seconds": 1.2083333333333333,
+          "backgroundRGB": [
+            252.0,
+            242.0,
+            252.0
+          ],
+          "backgroundBorderDeviation": 2.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            164,
+            263,
+            1100,
+            670
+          ]
+        },
+        {
+          "sourceFrame": 34,
+          "seconds": 1.4166666666666667,
+          "backgroundRGB": [
+            252.0,
+            241.0,
+            252.0
+          ],
+          "backgroundBorderDeviation": 3.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            161,
+            265,
+            1120,
+            677
+          ]
+        },
+        {
+          "sourceFrame": 38,
+          "seconds": 1.5833333333333333,
+          "backgroundRGB": [
+            252.0,
+            242.0,
+            250.0
+          ],
+          "backgroundBorderDeviation": 4.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            159,
+            265,
+            1053,
+            668
+          ]
+        },
+        {
+          "sourceFrame": 44,
+          "seconds": 1.8333333333333333,
+          "backgroundRGB": [
+            252.0,
+            242.0,
+            250.0
+          ],
+          "backgroundBorderDeviation": 4.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            160,
+            265,
+            1102,
+            674
+          ]
+        },
+        {
+          "sourceFrame": 50,
+          "seconds": 2.0833333333333335,
+          "backgroundRGB": [
+            252.0,
+            242.0,
+            250.0
+          ],
+          "backgroundBorderDeviation": 4.0,
+          "backgroundConflictsWithOrangeArmor": false,
+          "sourceBodyBounds": [
+            158,
+            265,
+            1053,
+            668
+          ]
+        }
+      ],
+      "backgroundTreatment": "Per-frame border colour measured from the supplied video; changing flat backdrops removed, not carried into the game. Orange-conflicting backdrop frames excluded.",
+      "noNewGeneration": true
+    },
+    "die": {
+      "source": "E:\\game\\Project\\art-source\\monsters\\scorpion-snake-four-actions-imagegen-20261112\\creation\\death-generated-original.png",
+      "sourceSha256": "9c31efb37c3f3e7602e058bcd3fa78148c9df3a3243170735ad16597463a3da1",
+      "art_source": "built-in image_gen",
+      "generationCalls": 1,
+      "frames": 12,
+      "fixedSourceScale": 0.5103448275862069,
+      "grid": [
+        4,
+        3
+      ],
+      "registration": "One scale for the entire death action; tail-coil ground contact aligned per cell to correct generated sheet-row baseline drift. No per-frame rescaling.",
+      "alphaCleanup": "Drop alpha <=12 and disconnected components below 20 source pixels; downscale premultiplied; exported alpha <=8 cleared."
+    }
+  },
+  "entries": [
+    {
+      "name": "idle_00",
+      "action": "idle",
+      "index": 0,
+      "alphaBounds": [
+        87,
+        77,
+        297,
+        225
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "736911ab032e4bbc1c6ec8275365cf6754d39ed32866fdde9108a8bb31b0f721"
+    },
+    {
+      "name": "idle_01",
+      "action": "idle",
+      "index": 1,
+      "alphaBounds": [
+        89,
+        74,
+        303,
+        225
+      ],
+      "visibleHeight": 151,
+      "rgbaSha256": "30c03a7bac6e3744731bb77c336ac4740b636cf8604b93646ce262a7f2165db8"
+    },
+    {
+      "name": "idle_02",
+      "action": "idle",
+      "index": 2,
+      "alphaBounds": [
+        94,
+        71,
+        316,
+        225
+      ],
+      "visibleHeight": 154,
+      "rgbaSha256": "530f4765f114c546df613b87640326b1384442f5d31e432f51582315d549687d"
+    },
+    {
+      "name": "idle_03",
+      "action": "idle",
+      "index": 3,
+      "alphaBounds": [
+        88,
+        72,
+        327,
+        225
+      ],
+      "visibleHeight": 153,
+      "rgbaSha256": "8d28df6f7d5a3b0fac61377e4862540c9921f2121d4ba9169e61abae49a05b87"
+    },
+    {
+      "name": "idle_04",
+      "action": "idle",
+      "index": 4,
+      "alphaBounds": [
+        87,
+        73,
+        328,
+        225
+      ],
+      "visibleHeight": 152,
+      "rgbaSha256": "caf626a8a4f74c84fc5c93d552beed71d4137e2838177f9969b2342ead715a32"
+    },
+    {
+      "name": "idle_05",
+      "action": "idle",
+      "index": 5,
+      "alphaBounds": [
+        85,
+        77,
+        312,
+        225
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "779741856527442366eb50ce33f07c1f02e3627aae950eb8d6fc9b52f8aeb2a8"
+    },
+    {
+      "name": "idle_06",
+      "action": "idle",
+      "index": 6,
+      "alphaBounds": [
+        85,
+        77,
+        302,
+        225
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "ed31a99bf3277be3c62b60f27e340532b0f92d4a07bf4c5d171e79582f7d33ec"
+    },
+    {
+      "name": "idle_07",
+      "action": "idle",
+      "index": 7,
+      "alphaBounds": [
+        88,
+        76,
+        297,
+        225
+      ],
+      "visibleHeight": 149,
+      "rgbaSha256": "de7d0c6456389419973e287c9ec5502f64f6b59365f768a29a9af56e658908c6"
+    },
+    {
+      "name": "move_00",
+      "action": "move",
+      "index": 0,
+      "alphaBounds": [
+        84,
+        81,
+        320,
+        223
+      ],
+      "visibleHeight": 142,
+      "rgbaSha256": "575d01896eb5f81197afe97126e1651d3a842bdf823e058a70cc2ff361eadfb2"
+    },
+    {
+      "name": "move_01",
+      "action": "move",
+      "index": 1,
+      "alphaBounds": [
+        88,
+        80,
+        325,
+        223
+      ],
+      "visibleHeight": 143,
+      "rgbaSha256": "7f46e659e356c9cade66e03384b3761c1bc326c92e30ec8d189d209a70a307de"
+    },
+    {
+      "name": "move_02",
+      "action": "move",
+      "index": 2,
+      "alphaBounds": [
+        92,
+        78,
+        331,
+        224
+      ],
+      "visibleHeight": 146,
+      "rgbaSha256": "ef41f2366d23f1c55789c3c8c7e43052506eabe5f21aaa3f8ae3fa854bc7e42d"
+    },
+    {
+      "name": "move_03",
+      "action": "move",
+      "index": 3,
+      "alphaBounds": [
+        96,
+        76,
+        338,
+        224
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "b0de08d1b5ee21cc3abb3ee4a10b4d1c2f28de383eea407a7dd423f6b57fbf77"
+    },
+    {
+      "name": "move_04",
+      "action": "move",
+      "index": 4,
+      "alphaBounds": [
+        98,
+        74,
+        342,
+        225
+      ],
+      "visibleHeight": 151,
+      "rgbaSha256": "3129a9a6884a33c5e68bf82e69e79e90da15902fb020eb0547116317030d6ada"
+    },
+    {
+      "name": "move_05",
+      "action": "move",
+      "index": 5,
+      "alphaBounds": [
+        98,
+        73,
+        342,
+        225
+      ],
+      "visibleHeight": 152,
+      "rgbaSha256": "c2f6912850949f686177812d038ad178ff8b57ee3ee3a84aec1a95a52274f756"
+    },
+    {
+      "name": "move_06",
+      "action": "move",
+      "index": 6,
+      "alphaBounds": [
+        97,
+        73,
+        334,
+        225
+      ],
+      "visibleHeight": 152,
+      "rgbaSha256": "c4196016912d08c11ea630fb73a7a9e74a947c093b887922fcae0f2c2867347c"
+    },
+    {
+      "name": "move_07",
+      "action": "move",
+      "index": 7,
+      "alphaBounds": [
+        97,
+        73,
+        333,
+        225
+      ],
+      "visibleHeight": 152,
+      "rgbaSha256": "080dbe7ab45138bcc70d1bdba5421bd67c868b53d4f14d43d9574db1cced1d83"
+    },
+    {
+      "name": "move_08",
+      "action": "move",
+      "index": 8,
+      "alphaBounds": [
+        93,
+        74,
+        325,
+        225
+      ],
+      "visibleHeight": 151,
+      "rgbaSha256": "c01974064d75cd2cda7e770bab5928d7f27b5c483f8470abe7fbba4ac539a6a9"
+    },
+    {
+      "name": "move_09",
+      "action": "move",
+      "index": 9,
+      "alphaBounds": [
+        90,
+        76,
+        298,
+        224
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "aa79306920bf4b52b69ab46130447438f5c09dbfad59f82748c13a5441b3b310"
+    },
+    {
+      "name": "move_10",
+      "action": "move",
+      "index": 10,
+      "alphaBounds": [
+        85,
+        77,
+        297,
+        223
+      ],
+      "visibleHeight": 146,
+      "rgbaSha256": "d8e7b5aa2500648197baf0df43ad98f95816a9769039e2cd0739207996ba7f50"
+    },
+    {
+      "name": "move_11",
+      "action": "move",
+      "index": 11,
+      "alphaBounds": [
+        82,
+        80,
+        300,
+        222
+      ],
+      "visibleHeight": 142,
+      "rgbaSha256": "c5cd5cbcb0adca664ec42106e28bc8cb68a15f0d71ab6a09ef156ad8fbe0763d"
+    },
+    {
+      "name": "attack_00",
+      "action": "attack",
+      "index": 0,
+      "alphaBounds": [
+        87,
+        77,
+        297,
+        225
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "c20a5ddb749e79edc9a21c4598bbf07dd9c4c77e0021843d9a1b3ffa594e3cd9"
+    },
+    {
+      "name": "attack_01",
+      "action": "attack",
+      "index": 1,
+      "alphaBounds": [
+        96,
+        78,
+        294,
+        225
+      ],
+      "visibleHeight": 147,
+      "rgbaSha256": "ddd15d9f8c0409d2d493e81c6adc0b452364429ad8405c3b87dbec768ac83c9b"
+    },
+    {
+      "name": "attack_02",
+      "action": "attack",
+      "index": 2,
+      "alphaBounds": [
+        94,
+        79,
+        294,
+        225
+      ],
+      "visibleHeight": 146,
+      "rgbaSha256": "f43b0b16c4e02a2782f01301c9bb38b6340e67d8e72945d36918b674cce9d344"
+    },
+    {
+      "name": "attack_03",
+      "action": "attack",
+      "index": 3,
+      "alphaBounds": [
+        116,
+        69,
+        300,
+        225
+      ],
+      "visibleHeight": 156,
+      "rgbaSha256": "480b8c8456efb928c100300897271b3f5cc72e89dc082638e2a93f687417240c"
+    },
+    {
+      "name": "attack_04",
+      "action": "attack",
+      "index": 4,
+      "alphaBounds": [
+        128,
+        52,
+        303,
+        225
+      ],
+      "visibleHeight": 173,
+      "rgbaSha256": "daee7724040982c64483fb973d8c16212f4e75a28151afea1e99d1d135cb44bd"
+    },
+    {
+      "name": "attack_05",
+      "action": "attack",
+      "index": 5,
+      "alphaBounds": [
+        130,
+        51,
+        304,
+        225
+      ],
+      "visibleHeight": 174,
+      "rgbaSha256": "33b4886151722a76e77276f883a7f1b71e3f330dcbe92437f3eb164cba2baab2"
+    },
+    {
+      "name": "attack_06",
+      "action": "attack",
+      "index": 6,
+      "alphaBounds": [
+        57,
+        85,
+        304,
+        225
+      ],
+      "visibleHeight": 140,
+      "rgbaSha256": "04178a0781e89d85ca3a760d6770c516eecfe7963dffc44bf6ed311441abedb5"
+    },
+    {
+      "name": "attack_07",
+      "action": "attack",
+      "index": 7,
+      "alphaBounds": [
+        44,
+        110,
+        310,
+        226
+      ],
+      "visibleHeight": 116,
+      "rgbaSha256": "4ccfb7b65eadbde12883e90aa67fcbf5fbb57eda4ecfd16aba42897a2d160480"
+    },
+    {
+      "name": "attack_08",
+      "action": "attack",
+      "index": 8,
+      "alphaBounds": [
+        38,
+        110,
+        311,
+        228
+      ],
+      "visibleHeight": 118,
+      "rgbaSha256": "b8c3fba6af301df81dd7ba2cbc6e77f7e0d601f06a711615c14b8ebeb6836a8f"
+    },
+    {
+      "name": "attack_09",
+      "action": "attack",
+      "index": 9,
+      "alphaBounds": [
+        57,
+        110,
+        312,
+        225
+      ],
+      "visibleHeight": 115,
+      "rgbaSha256": "a1b7683d4471d88bf3130f7c1b4f5353b5406e5284b082e8d6ca52fbbe2190fd"
+    },
+    {
+      "name": "attack_10",
+      "action": "attack",
+      "index": 10,
+      "alphaBounds": [
+        44,
+        110,
+        311,
+        227
+      ],
+      "visibleHeight": 117,
+      "rgbaSha256": "bc368edb450a864cf70e2c88f0e39413819cd5f36ca61925a571b93a764a529a"
+    },
+    {
+      "name": "attack_11",
+      "action": "attack",
+      "index": 11,
+      "alphaBounds": [
+        57,
+        110,
+        312,
+        225
+      ],
+      "visibleHeight": 115,
+      "rgbaSha256": "92103e0fad6aca2b85bbb7434f7955c353b6ad1aa1e216b37367b61a88edf4c7"
+    },
+    {
+      "name": "die_00",
+      "action": "die",
+      "index": 0,
+      "alphaBounds": [
+        101,
+        76,
+        270,
+        224
+      ],
+      "visibleHeight": 148,
+      "rgbaSha256": "1b214e221ed1fef7c797bb21fcfc8f125063fe5f6967e485b5bc1c03644de617"
+    },
+    {
+      "name": "die_01",
+      "action": "die",
+      "index": 1,
+      "alphaBounds": [
+        111,
+        74,
+        272,
+        225
+      ],
+      "visibleHeight": 151,
+      "rgbaSha256": "2a6ddca145130dcf371da2219360ab5ddc68db2700784d6fb65949fc05864a32"
+    },
+    {
+      "name": "die_02",
+      "action": "die",
+      "index": 2,
+      "alphaBounds": [
+        118,
+        78,
+        277,
+        224
+      ],
+      "visibleHeight": 146,
+      "rgbaSha256": "85ef243e5e53b40d755a4152ec51ddc756edcd1b98749c1e195f74b453c3834d"
+    },
+    {
+      "name": "die_03",
+      "action": "die",
+      "index": 3,
+      "alphaBounds": [
+        128,
+        82,
+        283,
+        225
+      ],
+      "visibleHeight": 143,
+      "rgbaSha256": "de33931af9d90b496ef0b147c0df8de08366263996038c1b473eaae4b67c660e"
+    },
+    {
+      "name": "die_04",
+      "action": "die",
+      "index": 4,
+      "alphaBounds": [
+        104,
+        82,
+        267,
+        224
+      ],
+      "visibleHeight": 142,
+      "rgbaSha256": "329c4aae53e8236c1ab479bb8e4c92584b88ab367998d6de7a2783f2722810e0"
+    },
+    {
+      "name": "die_05",
+      "action": "die",
+      "index": 5,
+      "alphaBounds": [
+        118,
+        98,
+        276,
+        225
+      ],
+      "visibleHeight": 127,
+      "rgbaSha256": "8c66b974048280155c08eed3a0754517b63850ad5b3f2cc9b11475b160954922"
+    },
+    {
+      "name": "die_06",
+      "action": "die",
+      "index": 6,
+      "alphaBounds": [
+        124,
+        119,
+        284,
+        224
+      ],
+      "visibleHeight": 105,
+      "rgbaSha256": "f40e43c6573a531a692282a64e472a4f15d08dfe6ce72a1f48a7ff93f9fdcd9d"
+    },
+    {
+      "name": "die_07",
+      "action": "die",
+      "index": 7,
+      "alphaBounds": [
+        118,
+        141,
+        284,
+        224
+      ],
+      "visibleHeight": 83,
+      "rgbaSha256": "34cbfc9ba316610854b0261c38ba4a6fab852624f56fbd941a00d5fb5675c101"
+    },
+    {
+      "name": "die_08",
+      "action": "die",
+      "index": 8,
+      "alphaBounds": [
+        102,
+        138,
+        273,
+        224
+      ],
+      "visibleHeight": 86,
+      "rgbaSha256": "dd61a473acc62caa435078d1d4e65acd1e7aeff0a5680d51c3c9a8714a2c3b9e"
+    },
+    {
+      "name": "die_09",
+      "action": "die",
+      "index": 9,
+      "alphaBounds": [
+        109,
+        147,
+        278,
+        224
+      ],
+      "visibleHeight": 77,
+      "rgbaSha256": "5e12f78b64529625adc1e3921e60bb024e91c7e66aea55352eb757fc27156c7f"
+    },
+    {
+      "name": "die_10",
+      "action": "die",
+      "index": 10,
+      "alphaBounds": [
+        113,
+        159,
+        284,
+        224
+      ],
+      "visibleHeight": 65,
+      "rgbaSha256": "8f51f81ed279f19d6aa4c61178007d19f2451f73ade9251656ae8d2215662c62"
+    },
+    {
+      "name": "die_11",
+      "action": "die",
+      "index": 11,
+      "alphaBounds": [
+        115,
+        164,
+        284,
+        224
+      ],
+      "visibleHeight": 60,
+      "rgbaSha256": "0e2a6f2ac4d0660186b280ace90bbb1689a4ddf92ca817e2b55934618a9469e6"
+    }
+  ],
+  "runtimeSha256": {
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFrames.png": "49a578bf34a5db19f21aede99ca1b349fac80bed45c254d4ef819601849f9e69",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.atlas": "26ce05fbfc553967e6551aa7dc08a61e964d979358c8558e35f17b0fb9626250",
+    "assets/resources/spine/scorpion-snake-frames/ScorpionSnakeFramesPixels.json": "f9e9a99503a55ec7e5176ea89525785ba6b21ae61e1c82c0c5adb061ce9bf82c"
+  }
+}

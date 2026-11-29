@@ -1,0 +1,60 @@
+{
+  "revision": "zuma-leader-claw-v4-installed-20261105",
+  "target": "祖玛教主",
+  "approvedSource": "E:\\game\\outputs\\zuma-bear-structure-20261105\\claw-feet-shoulders-v4",
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeader.png",
+      "master": "art-source/monsters/zuma-leader-claw-v4-installed-20261105/masters/ZumaLeader.png",
+      "sha256": "0cb6af769ab6d9a32c049b544336fefe13f04851a8a03672b2ad0dc2b4816514"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.atlas",
+      "master": "art-source/monsters/zuma-leader-claw-v4-installed-20261105/masters/ZumaLeaderPixels.atlas",
+      "sha256": "306cbcffc1b9719a5b66913789f93e02ade440602e366727b05da4fe295b7045"
+    },
+    {
+      "runtime": "assets/resources/spine/zuma-leader/ZumaLeaderPixels.json",
+      "master": "art-source/monsters/zuma-leader-claw-v4-installed-20261105/masters/ZumaLeaderPixels.json",
+      "sha256": "d741ca90b60717b7f907567678a9c2bd93f04ae658c14695ab441e6e2fec9c35"
+    }
+  ],
+  "sourceFrames": 44,
+  "rgbaPreserved": true,
+  "body": [
+    464,
+    500
+  ],
+  "referenceTrainerHeight": 320,
+  "origin": [
+    400,
+    694
+  ],
+  "animations": {
+    "Idle": {
+      "clip": "idle",
+      "duration": 0.8,
+      "frames": 20
+    },
+    "Move": {
+      "clip": "walk",
+      "duration": 0.6,
+      "frames": 15
+    },
+    "Attack": {
+      "clip": "attack",
+      "duration": 0.8,
+      "frames": 8
+    },
+    "Hit": {
+      "clip": "hurt",
+      "duration": 0.22,
+      "frames": 1
+    }
+  },
+  "death": "Hold approved Hit-000 pose; existing runtime opacity fade, not an authored death animation.",
+  "scope": "Catalog and runtime debug/preview integration; no map spawn edits.",
+  "combat": "Existing creature integration baseline, not approved boss balance: HP150/attack8/speed1.55/contact400ms/respawn5s.",
+  "conversion": "Lossless 44 full-pose region attachments in Spine3.8; reconstructed source motions baked to frames, not native M1009 bones.",
+  "imageGenerationCalls": 0
+}

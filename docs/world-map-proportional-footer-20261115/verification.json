@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "baselineFiles": 9176,
+  "ownChanged": {
+    "assets/scripts/MengzhongWorldMap.ts": {
+      "before": "736e946e0286290c44a84c52c362ab54cea5f52ef27a33d1c2b66f4de63ae718",
+      "after": "2edf93712953ff8129f79a6eb463de9bf7cbae9a117197e9d50e2d9bb52a8813"
+    },
+    "assets/scripts/WorldMapTravelModal.ts": {
+      "before": "e410f43161a82e3657692fcda58a1278796de9097477682c30773daa348f989e",
+      "after": "1fbe451ba510b0b9c66c51ecfa9280a258be5e73cdd3d0fb7e50f045b5e707af"
+    },
+    "assets/resources/data/mengzhong-world-map.json": {
+      "before": "82fd1c979023e9bbe6a95fd3bb0869ef3a730694aac25681e494e2689ee790b5",
+      "after": "275cbe88d586774f1d3b96556b632a87f18e6fa18bbbce72cc0f465c06605922"
+    }
+  },
+  "ownAdded": [],
+  "ownRemoved": [],
+  "unchangedPngCount": 4225,
+  "concurrentChangedPreservedNotCertified": {
+    "assets/scripts/EquipmentRecyclePanel.ts": {
+      "before": "7b3d52cecca212d0b23d82e9d0cb6c763bf6f37c87b285bfb641f4a61e629a0c",
+      "after": "1b99a5adf42164f332008b3a9f79b5f257f5d607c11a4ccf271a767e520ba870"
+    },
+    "assets/scripts/MembershipUpgradePanel.ts": {
+      "before": "41142d09f00294ad67cdbc1c3e236f6017397cede2d07abaa26c12cb56092348",
+      "after": "f3395a928260cc7b3ab3c3855d7e3d91e0d887e3cda4d010399fa6153bd47863"
+    },
+    "assets/scripts/ModalTemplate.ts": {
+      "before": "bfca604aa8a972a463f2c7851b9cd2d7f04b66d45e7d3fd7dc3edccb6089558f",
+      "after": "a11b537667b59efb98ee7722602751b3084a99fd0f3392392b4cac94d249e19a"
+    },
+    "assets/scripts/PopupManager.ts": {
+      "before": "923dfb4884383a9a2c2ab8dcd29502e4666181141b1fb4606dd2a744b33b082a",
+      "after": "1cca962a88eec0780df11ca954d4cf60db46008f22d89af356c1b1aeaf181387"
+    },
+    "assets/scripts/PopupSkin.ts": {
+      "before": "a98ec550017c6dc22765d2e1fd46b06e1f10e7f84912ec4940dea9c63f41254a",
+      "after": "12087919419769dec8deb9495e0887cf361315dcbf8a9f9cdd59c6c877d5584d"
+    },
+    "assets/scripts/SkillListPanel.ts": {
+      "before": "0cccfc9fb9bdec50302a95fa18b9edfcd1f8e5ace8457666d3bcaa26f0974104",
+      "after": "726579794c8f45de8851cb4ef3df611ae3720c13303f063355c58090c44d3752"
+    }
+  },
+  "concurrentAddedPreserved": []
+}

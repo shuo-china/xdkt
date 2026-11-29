@@ -1,0 +1,13 @@
+Use case: ui-mockup, PRODUCTION GAME UI SPRITE ATLAS. The supplied image is the existing navbar as a CONTENT/ORDER reference, not the final design. Redesign its visual style into polished Top Heroes-inspired chunky 2D hand-painted mobile fantasy UI: dark chestnut carved wood, warm honey-gold bevels, creamy highlights, strong readable silhouettes. More crafted, rich, cohesive than the plain tan reference; clean at small mobile size, restrained detail, no realistic textures. This is a production sprite kit, NOT a screenshot.
+Canvas 1536x1024, FOUR columns and TWO rows. Each component centered in its own 384x512 cell, isolated with at least 28 pixels fully TRANSPARENT padding. Genuine transparent alpha everywhere outside each separate element. Nothing crosses cell boundaries. Exactly EIGHT components:
+TOP ROW, left to right:
+1. A plain square dark chestnut wood navbar base panel, slim double honey-gold top edge and subtly rounded corners; center smooth and plain, suitable for nine-slicing to a very wide shallow horizontal bottom bar; NO symbols, NO divisions, NO text.
+2. A plain normal-state button bay: softly rounded square rectangular frame, deep warm brown recessed center, simple beveled gold-brown edge. NO icons or text, nine-slice friendly.
+3. The same bay in active state, richer honey-gold rim and softly glowing amber inner edge, warm brown center. NO icons or text, nine-slice friendly.
+4. An ivory-gold sculpted QUESTION MARK icon, chunky friendly readable silhouette, subtle dark brown outer outline, NO enclosing tile.
+BOTTOM ROW, left to right:
+5. Skill icon: a rich brown leather spellbook, gold corner fittings, prominent round blue gemstone/sun insignia, one small secondary blue book behind it, charming thick hand-painted shapes. NO letters, no enclosing tile.
+6. Equipment icon: a stout friendly knight's steel blue-grey closed helmet, chunky honey-gold visor bars, round gold top ring, three-quarter frontal view, NO character body, no enclosing tile.
+7. Shop icon: a small charming merchant stall with red-and-cream striped canopy, dark wood counter and large round gold coin sign, simple readable silhouette. NO lettering, no enclosing tile.
+8. Close icon: a compact rounded SHIELD with thick gold beveled rim, coral-red center and large ivory X, matching the same hand-painted family; NOT circular, NO text.
+Keep all four functional icons similarly detailed with consistent lighting and outline weight. No labels anywhere. No baked Chinese text. No background environment. No screenshot mockup. All assets keep their native proportions; they will be individually sliced and uniformly scaled in game.

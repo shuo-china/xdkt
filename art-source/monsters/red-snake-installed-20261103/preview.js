@@ -1,0 +1,49 @@
+const rig=DATA.rig,images={},parts=Object.fromEntries(DATA.parts.map(p=>[p.id,p]));
+const W=640,H=420,TAU=Math.PI*2,N=rig.sourceChain.length;
+const mix=(a,b,t)=>a+(b-a)*t,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x)},rot=(x,y,a)=>[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)];
+function keys(p,ks){for(let i=1;i<ks.length;i++)if(p<=ks[i][0]){const t=smooth((p-ks[i-1][0])/(ks[i][0]-ks[i-1][0]));return ks[i].slice(1).map((v,j)=>mix(ks[i-1][j+1],v,t))}return ks.at(-1).slice(1)}
+function pose(action,p){p=clamp(p);let dx=0,dy=0,ha=0,jaw=0,collapse=0;const t=p*TAU;
+ if(action==='attack'){[dx,dy,ha,jaw]=keys(p,[[0,0,0,0,0],[.22,12,9,-.04,.2],[.42,-12,-18,.12,.8],[.58,-40,2,-.05,.9],[.72,-18,5,-.02,.2],[1,0,0,0,0]])}
+ if(action==='hit'){[dx,dy,ha]=keys(p,[[0,0,0,0],[.18,20,-10,.15],[.42,11,-4,.06],[1,0,0,0]])}
+ if(action==='die'){collapse=smooth((p-.04)/.80);dx=-14*collapse;ha=-.18*collapse;jaw=.3*collapse}
+ const dst=rig.restChain.map((q,i)=>{const f=smooth((i/(N-1)-.56)/.44);let x=q[0]+dx*f,y=q[1]+dy*f;
+  if(action==='idle'){y+=Math.sin(t-i*.22)*.8*(.2+f);x+=Math.sin(t)*f*.7}
+  if(action==='walk'){x+=Math.sin(t-i*.46)*3.3;y+=Math.cos(t-i*.46)*3.0*(.5+f*.4)}
+  if(action==='die'){y=303+(y-303)*(1-collapse*.58);x-=14*collapse}
+  return[x,y]});
+ const angles=dst.map((q,i)=>{const n=Math.min(N-2,i),a=dst[n],b=dst[n+1],c=rig.restChain[n],d=rig.restChain[n+1];return Math.atan2(b[1]-a[1],b[0]-a[0])-Math.atan2(d[1]-c[1],d[0]-c[0])});
+ if(action==='die')angles.fill(0);return{action,p,dst,angles,ha,jaw,collapse};
+}
+function weights(x,y){let best=0,dist=Infinity,tbest=0;for(let i=0;i<N-1;i++){const a=rig.sourceChain[i],b=rig.sourceChain[i+1],vx=b[0]-a[0],vy=b[1]-a[1],t=clamp(((x-a[0])*vx+(y-a[1])*vy)/(vx*vx+vy*vy)),d=(x-a[0]-vx*t)**2+(y-a[1]-vy*t)**2;if(d<dist){dist=d;best=i;tbest=t}}return[best,tbest]}
+function skin(x,y,wt,po){const[i,t]=wt,out=[0,0],base=[115+x*rig.bodyScale*1.22,93+y*rig.bodyScale];for(const[k,w]of[[i,1-t],[i+1,t]]){const r=rig.restChain[k],d=po.dst[k],local=[base[0]-r[0],base[1]-r[1]];if(po.action==='die')local[1]*=1-po.collapse*.58;const v=rot(...local,po.angles[k]);out[0]+=(d[0]+v[0])*w;out[1]+=(d[1]+v[1])*w}return out}
+function deform(x,y,po){return skin(x,y,weights(x,y),po)}
+const gpu=document.createElement('canvas');gpu.width=W;gpu.height=H;const gl=gpu.getContext('webgl',{alpha:true,premultipliedAlpha:true,preserveDrawingBuffer:true,antialias:true});if(!gl)throw Error('WebGL required');
+function shader(type,s){const sh=gl.createShader(type);gl.shaderSource(sh,s);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh}
+const program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,'attribute vec2 pos;attribute vec2 uv;varying vec2 v;void main(){gl_Position=vec4(pos,0.,1.);v=uv;}'));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,'precision mediump float;uniform sampler2D art;varying vec2 v;void main(){gl_FragColor=texture2D(art,v);}'));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);const vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);const pa=gl.getAttribLocation(program,'pos'),ua=gl.getAttribLocation(program,'uv');gl.enableVertexAttribArray(pa);gl.enableVertexAttribArray(ua);gl.vertexAttribPointer(pa,2,gl.FLOAT,false,16,0);gl.vertexAttribPointer(ua,2,gl.FLOAT,false,16,8);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.disable(gl.BLEND);let texture;
+const mesh=[];{const part=parts.body,nx=64,ny=44;for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const corners=[[x/nx,y/ny],[(x+1)/nx,y/ny],[(x+1)/nx,(y+1)/ny],[x/nx,(y+1)/ny]];for(const k of[0,1,2,0,2,3]){const uv=corners[k],sx=part.crop[0]+uv[0]*part.size[0],sy=part.crop[1]+uv[1]*part.size[1];mesh.push({uv,sx,sy,wt:weights(sx,sy)})}}}
+function drawBody(ctx,po){if(!texture){texture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texture);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR);for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,images.body)}
+ const v=[];for(const m of mesh){const q=skin(m.sx,m.sy,m.wt,po);v.push(q[0]/(W/2)-1,1-q[1]/(H/2),...m.uv)}gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,v.length/4);ctx.drawImage(gpu,0,0)}
+function drawPart(ctx,id,pivot,anchor,scale,angle=0){const p=parts[id];ctx.save();ctx.translate(...anchor);ctx.rotate(angle);ctx.scale(scale,scale);ctx.drawImage(images[id],p.crop[0]-pivot[0],p.crop[1]-pivot[1]);ctx.restore()}
+function draw(canvas,action,p,opt={}){const ctx=canvas.getContext('2d'),po=pose(action,p);ctx.clearRect(0,0,W,H);if(!opt.transparent){ctx.fillStyle='#20292d';ctx.fillRect(0,0,W,H);ctx.strokeStyle='#34433f';ctx.beginPath();ctx.moveTo(45,312);ctx.lineTo(590,312);ctx.stroke()}
+ ctx.save();if(opt.flip){ctx.translate(W,0);ctx.scale(-1,1)}drawBody(ctx,po);
+ const anchor=deform(...rig.headAnchor,po),angle=po.ha+po.angles[N-1]*.70;
+ const jawOff=rot(...rig.jawOffset,angle),jawAnchor=[anchor[0]+jawOff[0],anchor[1]+jawOff[1]];
+ drawPart(ctx,'jaw',rig.jawPivot,jawAnchor,rig.jawScale,angle-po.jaw*.60);
+ if(po.jaw>.10){const off=rot(...rig.tongueOffset,angle);ctx.save();ctx.globalAlpha=clamp(po.jaw*1.6);drawPart(ctx,'tongue',rig.tonguePivot,[anchor[0]+off[0],anchor[1]+off[1]],rig.tongueScale,angle+Math.sin(p*TAU*3)*.08);ctx.restore()}
+ drawPart(ctx,'head',rig.headPivot,anchor,rig.headScale,angle);
+ if(opt.showBones){ctx.lineWidth=1.5;ctx.strokeStyle='#bce9e1';ctx.fillStyle='#ffe59c';ctx.beginPath();po.dst.forEach((q,i)=>i?ctx.lineTo(...q):ctx.moveTo(...q));ctx.stroke();po.dst.forEach((q,i)=>{ctx.beginPath();ctx.arc(...q,2.5,0,TAU);ctx.fill();if(i%4===0){ctx.font='10px monospace';ctx.fillText('B'+i,q[0]+4,q[1]-6)}});ctx.strokeStyle='#f5d591';ctx.beginPath();ctx.arc(...anchor,5,0,TAU);ctx.stroke();ctx.beginPath();ctx.arc(...jawAnchor,3,0,TAU);ctx.stroke()}
+ ctx.restore();return po;
+}
+let playing=true,bones=false,flip=false,speed=1,manual=null,elapsed=0,last=performance.now();const cards=[],refViews=[];
+function setPhase(p){manual=p;playing=false;document.querySelector('#play').textContent='播放';document.querySelector('#seek').value=p;render()}
+function render(){for(const o of cards){const span=o.action.duration+(o.action.id==='die'?.65:0);const p=manual===null?Math.min(1,(elapsed%span)/o.action.duration):manual;draw(o.canvas,o.action.id,p,{showBones:bones,flip});}for(const o of refViews){const fs=DATA.refs.filter(f=>f.action===o.action),p=manual===null?(elapsed/.8)%1:manual,f=fs[Math.min(fs.length-1,Math.floor(p*fs.length))],im=images['ref'+f.action+f.frame],c=o.canvas.getContext('2d');c.clearRect(0,0,200,160);c.drawImage(im,100-im.width*1.4,138-im.height*2.8,im.width*2.8,im.height*2.8)}document.querySelector('#phase').textContent=manual===null?'播放中':Math.round(manual*100)+'%'}
+Promise.all([...DATA.parts.map(p=>[p.id,p.data]),...DATA.refs.map(f=>['ref'+f.action+f.frame,f.data])].map(([id,src])=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{images[id]=i;ok()};i.onerror=no;i.src=src}))).then(()=>{
+ for(const action of rig.actions){const card=document.createElement('div');card.className='card';const c=document.createElement('canvas');c.width=W;c.height=H;card.append(c);const cap=document.createElement('div');cap.className='caption';cap.innerHTML=`<strong>${action.label}</strong><small>${action.duration.toFixed(2)} s / ${action.id==='die'?'补制':'M 动作适配'}</small>`;card.append(cap);document.querySelector('#cards').append(card);cards.push({canvas:c,action})}
+ const card=document.createElement('div');card.className='card';const c=document.createElement('canvas');c.width=W;c.height=H;const master=new Image();master.onload=()=>{const ctx=c.getContext('2d');ctx.fillStyle='#20292d';ctx.fillRect(0,0,W,H);ctx.drawImage(master,110,100)};master.src=DATA.master;card.append(c);const cap=document.createElement('div');cap.className='caption';cap.innerHTML='<strong>整图 · 比例基准</strong><small>等比导出</small>';card.append(cap);document.querySelector('#cards').append(card);
+ const labels=['连续蛇身','上颚头部','下颚','分叉舌'];DATA.parts.forEach((p,i)=>{const e=document.createElement('div');e.className='piece';e.innerHTML=`<img src="${p.data}" alt="${labels[i]}"><small>${labels[i]}</small>`;document.querySelector('#parts').append(e)});
+ for(const action of ['Idle','Move','Attack','Hit']){const e=document.createElement('div');e.className='ref';const c=document.createElement('canvas');c.width=200;c.height=160;e.append(c);e.append(document.createTextNode(action));document.querySelector('#refs').append(e);refViews.push({action,canvas:c})}
+ document.querySelector('#play').onclick=()=>{playing=!playing;if(playing){manual=null;last=performance.now()}document.querySelector('#play').textContent=playing?'暂停':'播放';if(!playing){manual=(elapsed/1.6)%1;render()}};
+ document.querySelector('#reset').onclick=()=>{elapsed=0;manual=0;render();if(playing)manual=null};document.querySelector('#bones').onclick=e=>{bones=!bones;e.target.setAttribute('aria-pressed',bones);render()};document.querySelector('#mirror').onclick=e=>{flip=!flip;e.target.setAttribute('aria-pressed',flip);render()};document.querySelector('#speed').onchange=e=>speed=+e.target.value;document.querySelector('#seek').oninput=e=>setPhase(+e.target.value);
+ window.preview={draw,pose,rig,setPhase,setBones:x=>{bones=x;render()},setMirror:x=>{flip=x;render()},deform};window.__ready=true;
+ function tick(now){if(playing)elapsed+=(now-last)/1000*speed;last=now;if(playing)render();requestAnimationFrame(tick)}render();requestAnimationFrame(tick);
+});

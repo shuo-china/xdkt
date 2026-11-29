@@ -1,0 +1,423 @@
+{
+  "id": "demonDragonBruiser",
+  "name": "DemonDragonBruiserFrames",
+  "revision": "frames-batch-grounded-20261110",
+  "cellSize": 320,
+  "groundY": 250,
+  "columns": 8,
+  "alphaFloor": 8,
+  "contactFrameIndex": 3,
+  "referenceEvidence": {
+    "appearance": "appr-211",
+    "visualVerified": "Original GIF reviewed; green white-maned armored brute, chain flail overhead slam, collapse onto front",
+    "timing": "Reference template only",
+    "rowGrounding": {
+      "sourceRowBaselines": [
+        199,
+        194,
+        190,
+        180,
+        177
+      ],
+      "targetGround": 250,
+      "method": "One fixed translation per sheet row only. Idle/walk/attack/hurt median grounded support; final corpse defines fifth row. No independent per-frame grounding or scaling."
+    }
+  },
+  "actions": {
+    "idle": {
+      "expectedCount": 4,
+      "secondsPerFrame": 0.2,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            0,
+            229,
+            229
+          ],
+          "position": [
+            45,
+            51
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            0,
+            458,
+            229
+          ],
+          "position": [
+            45,
+            51
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            0,
+            687,
+            229
+          ],
+          "position": [
+            45,
+            51
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            0,
+            916,
+            229
+          ],
+          "position": [
+            45,
+            51
+          ]
+        }
+      ]
+    },
+    "move": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            229,
+            229,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            229,
+            458,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            229,
+            687,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            229,
+            916,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            229,
+            1145,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            229,
+            1374,
+            458
+          ],
+          "position": [
+            45,
+            56
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "expectedCount": 6,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            458,
+            229,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            458,
+            458,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            458,
+            687,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            458,
+            916,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            458,
+            1145,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            458,
+            1374,
+            687
+          ],
+          "position": [
+            45,
+            60
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "expectedCount": 2,
+      "secondsPerFrame": 0.1,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            687,
+            229,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            687,
+            458,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        }
+      ]
+    },
+    "die": {
+      "expectedCount": 10,
+      "secondsPerFrame": 0.16,
+      "frames": [
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            687,
+            687,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            687,
+            916,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            687,
+            1145,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            687,
+            1374,
+            916
+          ],
+          "position": [
+            45,
+            70
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            0,
+            916,
+            229,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            229,
+            916,
+            458,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            458,
+            916,
+            687,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            687,
+            916,
+            916,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            916,
+            916,
+            1145,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        },
+        {
+          "file": "source.png",
+          "crop": [
+            1145,
+            916,
+            1374,
+            1145
+          ],
+          "position": [
+            45,
+            73
+          ]
+        }
+      ]
+    }
+  },
+  "authoredFacing": "left"
+}

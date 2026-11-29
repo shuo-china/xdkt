@@ -1,0 +1,68 @@
+{
+  "revision": "equipment-detail-third-installed-20261113",
+  "design": {
+    "width": 1066,
+    "height": 1343
+  },
+  "textures": {
+    "blue": "art/equipment-detail-actions-20261105/button-blue/texture",
+    "red": "art/equipment-detail-actions-20261105/button-red/texture",
+    "elements": "art/equipment-detail-third-installed-20261113/detail-elements/texture"
+  },
+  "frames": {
+    "button-blue": {
+      "texture": "blue",
+      "rect": [
+        0,
+        0,
+        51,
+        55
+      ],
+      "insets": [
+        12,
+        12,
+        12,
+        16
+      ]
+    },
+    "button-red": {
+      "texture": "red",
+      "rect": [
+        0,
+        0,
+        51,
+        55
+      ],
+      "insets": [
+        12,
+        12,
+        12,
+        16
+      ]
+    },
+    "attribute-row": {
+      "texture": "elements",
+      "rect": [
+        116,
+        215,
+        1545,
+        147
+      ],
+      "insets": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    "section-accent": {
+      "texture": "elements",
+      "rect": [
+        865,
+        516,
+        44,
+        140
+      ]
+    }
+  }
+}

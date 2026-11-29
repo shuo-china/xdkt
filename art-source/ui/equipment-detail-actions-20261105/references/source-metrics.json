@@ -1,0 +1,46 @@
+{
+  "prefab": "E:\\game\\Top-Heroes-Original\\resources\\structures\\CommonEquipTips.prefab(15e0141b731522fa770d009b260994d1)_2bab8bca5a5a\\objects.json",
+  "sha256": "a49dbf782aa1dbdfacdc30106a6e658c658bd1ed4873a9db5a827d548b39fd41",
+  "buttons": [
+    {
+      "name": "Btn_Equip",
+      "objectId": "-8872548662979773932",
+      "size": {
+        "x": 170.0,
+        "y": 79.0
+      },
+      "position": {
+        "x": 242.75999450683594,
+        "y": 6.119999885559082
+      },
+      "parentSize": {
+        "x": 650.0,
+        "y": 0.0
+      },
+      "fontSize": [
+        28.0
+      ]
+    },
+    {
+      "name": "Btn_TakeOff",
+      "objectId": "5128676549745752307",
+      "size": {
+        "x": 170.0,
+        "y": 79.0
+      },
+      "position": {
+        "x": -235.89999389648438,
+        "y": 6.119999885559082
+      },
+      "parentSize": {
+        "x": 650.0,
+        "y": 0.0
+      },
+      "fontSize": [
+        28.0
+      ]
+    }
+  ],
+  "behavior": "CommonEquipTipsMediator.EquipEquip sends ShowEquipReplacePanel; EquipReplaceMediator filters equipment by slot type.",
+  "adaptation": "Project keeps its existing mandatory weapon/outfit and two-handed accessory rules."
+}

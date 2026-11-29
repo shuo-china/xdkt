@@ -1,0 +1,22 @@
+Project 非盟重回城入口
+版本：return-to-mengzhong-installed-20261105
+
+非盟重地图右下角显示回城按钮，点击直接进入已注册的盟重安全主城。
+复用 Demo 当前透明 portal.png 原字节。Top Heroes 原始 ScreenAdapter 750×1334、HeroBtn 118×122、字号30，按720/750适配为113.28×117.12命中区、113.28正方图标及28.8字号。
+沿原右下锚点：右边距9.3120703125、下边距155.2224468613；距Project固定96底栏可见顶边59.2224468613。Project没有Demo技能行，不照搬该技能行上方的偏移，也不声称Unity动态布局逐像素复刻。
+
+盟重地图来源Demo的mengzhong-plaza-expanded-padding-20261104：36地表块、9物件、45张PNG原字节，场景摆放、碰撞及人物出生(-2.5,-1.5)保持。所有怪物出生配置清空，使用Project既有safe模式防止调试选项和旧monster存档刷怪。只接回城所需地图与既有Project地图选择，不跨接Demo的NPC服务和世界地图交互。
+
+回城清理monster/spawn/bag/loot URL参数。沿既有地图加载器重新初始化战斗，不能把它称为保留野外HP。装备、库存、货币、设置、普通与属性试验场的独立存档不由回城改写。无费用、无确认弹窗、无世界图中转。拖动取消点击，触摸取消不触发，锁定重复导航。装备等弹窗、设置、调试暂停期间入口隐藏，关闭后恢复。
+
+运行范围：DemoGame.ts与map-catalog.json两处既有文件修改；新增ReturnToTown.ts/meta、透明图标、盟重地图及其独立meta。已有地图、怪物、装备和其他UI保持。Demo运行文件无写入。原素材保留，无新生图或API调用。
+
+检查工具：
+python -X utf8 tools/return-to-town.py verify
+python -X utf8 tools/return-to-town.py compiled
+python -X utf8 tools/return-to-town.py scope
+node tools/return-to-town-test.cjs
+
+prepare只用于首次归档，不能重复。install只核对并补齐本版地图/素材；已存在且不一致的内容会拒绝覆盖。后续以art-source/ui/return-to-town-active.json和art-source/maps/mengzhong-active.json为准，保留已有地图catalog默认值。
+
+最终测试与浏览器证据见reports/return-to-mengzhong-installed-20261105/summary.json及browser-validation.json。

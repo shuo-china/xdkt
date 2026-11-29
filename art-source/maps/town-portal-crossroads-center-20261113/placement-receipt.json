@@ -1,0 +1,311 @@
+{
+  "roadCentre": [
+    3072.0,
+    3170.974025974026
+  ],
+  "spriteSource": "E:\\game\\Project\\assets\\resources\\maps\\mengzhong-editor-approved\\mengzhong-center-teleport-stone.png",
+  "spriteSha256": "4f97449a0cc769c71ed6a0dca2dd8235a4651ff588ede3f8eb4deddff7556c25",
+  "sourceSize": [
+    773,
+    850
+  ],
+  "footingFits": [
+    {
+      "slope": 0.6323998817792231,
+      "intercept": 609.6085143588987,
+      "rmsPx": 0.5492084619318374,
+      "range": [
+        93,
+        293
+      ]
+    },
+    {
+      "slope": -0.6323658933057491,
+      "intercept": 1097.1697029702977,
+      "rmsPx": 0.5666656438674569,
+      "range": [
+        479,
+        679
+      ]
+    }
+  ],
+  "groundCentrePx": [
+    386.0,
+    609.9282567361215
+  ],
+  "beforeProp": {
+    "assetId": "mengzhong-center-teleport-stone",
+    "x": 3072.152652168195,
+    "y": 3298.8771253423415,
+    "scale": 0.30209623478130165,
+    "width": 233.52038948594617,
+    "height": 256.7817995641064,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "rotation": 0,
+    "layer": "objects",
+    "depth": 3268.063309394649,
+    "role": "landmark",
+    "editorId": "portal",
+    "spriteIndex": 0,
+    "flipX": false
+  },
+  "afterProp": {
+    "assetId": "mengzhong-center-teleport-stone",
+    "x": 3072.1510481173905,
+    "y": 3243.498795691427,
+    "scale": 0.30209623478130165,
+    "width": 233.52038948594617,
+    "height": 256.7817995641064,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "rotation": 0,
+    "layer": "objects",
+    "depth": 3170.974025974026,
+    "role": "landmark",
+    "editorId": "portal",
+    "spriteIndex": 0,
+    "flipX": false
+  },
+  "visualTranslationSource": [
+    -0.0016040508044170565,
+    -55.378329650914566
+  ],
+  "beforeCollider": {
+    "id": "portal",
+    "kind": "circle",
+    "center": [
+      3072.152652168195,
+      3262.927673403367
+    ],
+    "radius": 65
+  },
+  "afterCollider": {
+    "id": "portal",
+    "kind": "circle",
+    "center": [
+      3072.0,
+      3170.974025974026
+    ],
+    "radius": 65
+  },
+  "changedCollisionCells": [
+    [
+      97,
+      94
+    ],
+    [
+      97,
+      95
+    ],
+    [
+      97,
+      96
+    ],
+    [
+      97,
+      97
+    ],
+    [
+      98,
+      94
+    ],
+    [
+      98,
+      95
+    ],
+    [
+      98,
+      96
+    ],
+    [
+      98,
+      97
+    ],
+    [
+      99,
+      94
+    ],
+    [
+      99,
+      95
+    ],
+    [
+      99,
+      96
+    ],
+    [
+      99,
+      97
+    ],
+    [
+      101,
+      94
+    ],
+    [
+      101,
+      95
+    ],
+    [
+      101,
+      96
+    ],
+    [
+      101,
+      97
+    ],
+    [
+      102,
+      94
+    ],
+    [
+      102,
+      95
+    ],
+    [
+      102,
+      96
+    ],
+    [
+      102,
+      97
+    ],
+    [
+      103,
+      94
+    ],
+    [
+      103,
+      95
+    ],
+    [
+      103,
+      96
+    ],
+    [
+      103,
+      97
+    ]
+  ],
+  "permittedCollisionCells": [
+    [
+      97,
+      94
+    ],
+    [
+      97,
+      95
+    ],
+    [
+      97,
+      96
+    ],
+    [
+      97,
+      97
+    ],
+    [
+      98,
+      94
+    ],
+    [
+      98,
+      95
+    ],
+    [
+      98,
+      96
+    ],
+    [
+      98,
+      97
+    ],
+    [
+      99,
+      94
+    ],
+    [
+      99,
+      95
+    ],
+    [
+      99,
+      96
+    ],
+    [
+      99,
+      97
+    ],
+    [
+      100,
+      94
+    ],
+    [
+      100,
+      95
+    ],
+    [
+      100,
+      96
+    ],
+    [
+      100,
+      97
+    ],
+    [
+      101,
+      94
+    ],
+    [
+      101,
+      95
+    ],
+    [
+      101,
+      96
+    ],
+    [
+      101,
+      97
+    ],
+    [
+      102,
+      94
+    ],
+    [
+      102,
+      95
+    ],
+    [
+      102,
+      96
+    ],
+    [
+      102,
+      97
+    ],
+    [
+      103,
+      94
+    ],
+    [
+      103,
+      95
+    ],
+    [
+      103,
+      96
+    ],
+    [
+      103,
+      97
+    ]
+  ],
+  "collisionOutsidePortalUnchanged": true,
+  "other92PropsUnchanged": true,
+  "spawnUnchanged": true
+}

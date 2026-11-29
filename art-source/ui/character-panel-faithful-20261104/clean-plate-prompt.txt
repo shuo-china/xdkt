@@ -1,0 +1,12 @@
+Use case: precise-object-edit.
+Asset type: clean background restoration donor for an existing mobile game character-panel screenshot. Edit target: the supplied 853 × 1844 portrait image.
+
+This is a strictly erase-only restoration task, not a redesign, not a new UI concept. Keep the exact full-image composition and geometry. Keep the identical castle courtyard, blue sky/clouds, flags, distant mountains, pale stone walls, paving perspective, parchment colors and golden-brown outer frame. Preserve the original title plaque with the Chinese text 人物, and preserve the top game HUD and bottom navigation. No recrop, no camera change, no new art direction, no alternative materials. Preserve every visible original background detail outside the removed foreground elements as closely as possible. Output the same full portrait aspect ratio and ideally exactly 853×1844 pixels.
+
+Remove ONLY the following foreground items and reconstruct the original background behind each:
+1. Remove the central orange-haired chibi male character entirely, including his wooden sword and his ground shadow. Fill this hole with the existing sunny courtyard stone paving/castle background in the exact same perspective and texture. No replacement character, prop, or decoration.
+2. Remove the upper identity line 战士 · Lv.25 and its tiny horizontal ornaments, leaving the same empty sky behind it.
+3. In the experience bar, remove all white text 经验 1,280 / 2,000 and remove the yellow filled-progress interior. Keep the original experience slot's outer golden frame, exact size, exact position and shape. Its entire inner cavity should be empty deep warm brown matching the original right-hand empty portion. No text or numeric values.
+4. In the entire lower parchment area, remove all text, all stat icons, and all decorative separators/lines. This includes 基础属性, the two flanking little swords, 最大生命值, 150, all six attribute labels and values, all heart/sword/shield/star/speed/boot icons, vertical and horizontal separator lines, and 数值为设计示例. Reconstruct a clean blank warm pale yellow parchment surface that retains the exact original paper shading, mottling and slight material texture, with its original outer gold frame and upper boundary intact.
+
+The result must be the existing UI's clean background layer. Preserve the title 人物 and all top/bottom game HUD artwork. Do not add placeholders, labels, cards, extra decorations, text, watermarks, borders, or new visual elements. Do not smooth or change the source rendering style. Do not move or resize anything.

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "viewport": [
+        1536,
+        1024
+      ],
+      "markers": 9,
+      "expansionSlots": 3,
+      "selectedLabelFits": true,
+      "detailCardFits": true,
+      "selectionPreview": true,
+      "teleportDisabled": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "markers": 9,
+      "expansionSlots": 3,
+      "selectedLabelFits": true,
+      "detailCardFits": true,
+      "selectionPreview": true,
+      "teleportDisabled": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "markers": 9,
+      "expansionSlots": 3,
+      "selectedLabelFits": true,
+      "detailCardFits": true,
+      "selectionPreview": true,
+      "teleportDisabled": true,
+      "errors": []
+    }
+  ],
+  "baseImageSha256": "f389853f140fb057ea8a0236167da2ce3a03f1056bb33c2b30206b3bc98e1133",
+  "scope": "Standalone visual design only; no runtime integration or teleport logic"
+}

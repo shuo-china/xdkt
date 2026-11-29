@@ -1,0 +1,4 @@
+{
+  "issue": "The existing display allow-list did not include scorpionSnake; selecting it in the live test menu timed out.",
+  "fix": "Single append to MonsterRoster.APPROVED_DISPLAY_MONSTERS under explicit installation scope; no other roster, map, combat, economy or saved data changes."
+}

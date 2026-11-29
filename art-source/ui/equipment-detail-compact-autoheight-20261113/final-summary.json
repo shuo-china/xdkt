@@ -1,0 +1,1667 @@
+{
+  "status": "pass",
+  "revision": "equipment-detail-compact-autoheight-20261113",
+  "source": "selected/reference.png",
+  "widthChange": {
+    "before": 0.84,
+    "after": 0.72,
+    "shrinkPercent": 14.2857142857
+  },
+  "autoHeight": true,
+  "hideEntireEmptyAdditionalGroup": true,
+  "sharedShellAndExistingPngsUnchanged": true,
+  "referenceDisplayLevel60": true,
+  "generationCalls": 0,
+  "scope": {
+    "status": "pass",
+    "ownChanged": [
+      "assets/scripts/EquipmentDetailFaithful.ts",
+      "assets/scripts/EquipmentDetailModel.ts",
+      "assets/resources/data/equipment-detail-faithful.json"
+    ],
+    "ownAdded": [
+      "assets/scripts/EquipmentDetailLayout.ts",
+      "assets/scripts/EquipmentDetailLayout.ts.meta",
+      "assets/resources/art/equipment-detail-compact-autoheight-20261113.meta",
+      "assets/resources/art/equipment-detail-compact-autoheight-20261113/reference.png",
+      "assets/resources/art/equipment-detail-compact-autoheight-20261113/reference.png.meta"
+    ],
+    "ownDeleted": [],
+    "otherChangedPreserved": {
+      "assets/resources/data/map-catalog.json": "f61c6f3e216a73556d2969d29d4b23147c84b50db00e1b9985a289e271d3783e",
+      "assets/resources/data/mengzhong-world-map.json": "08fb224b7e35911ca1a44a03188fe68c517e279486a0456b088c856a91d56a9a",
+      "assets/resources/data/maps/woma-temple.json": "fbfc176f19ac8a49bc5f4b19ea791ebb863676390d12339046a5d29c11597d61",
+      "assets/scripts/CharacterPanelFaithful.ts": "b74f0cc5c63d1b5f5d55fb12d93101a9b6444573fc3f8c98deab5e15be81954d",
+      "assets/scripts/MengzhongWorldMap.ts": "334ed19a7703a1e4116e0e8e151835b53b01faed687fd6f435f91a37898dae26"
+    },
+    "concurrentAddedPreserved": [
+      "assets/resources/art/world-map-cloud-idle-20261113.meta",
+      "assets/resources/art/world-map-cloud-idle-20261113/clouds.png",
+      "assets/resources/art/world-map-cloud-idle-20261113/clouds.png.meta",
+      "assets/resources/data/maps/woma-forest-temple.json",
+      "assets/resources/data/maps/woma-forest-temple.json.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-000.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-000.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-001.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-001.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-002.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-002.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-003.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-003.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-004.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-004.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-005.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-005.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-006.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-006.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-007.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-007.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-008.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-008.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-009.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-009.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-010.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-010.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-011.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-011.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-012.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-012.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-013.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-013.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-014.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-014.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-015.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-015.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-016.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-016.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-017.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-017.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-018.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-018.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-019.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-019.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-020.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-020.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-021.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-021.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-022.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-022.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-023.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-023.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-024.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-024.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-025.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-025.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-026.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-026.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-027.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-027.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-028.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-028.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-029.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-029.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-030.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-030.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-031.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-031.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-032.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-032.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-033.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-033.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-034.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-034.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-035.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-035.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-036.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-036.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-037.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-037.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-038.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-038.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-039.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-039.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-040.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-040.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-041.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-041.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-042.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-042.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-043.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-043.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-044.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-044.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-045.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-045.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-046.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-046.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-047.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-047.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-048.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-048.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-049.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-049.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-050.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-050.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-051.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-051.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-052.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-052.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-053.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-053.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-054.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-054.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-055.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-055.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-056.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-056.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-057.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-057.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-058.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-058.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-059.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-059.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-060.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-060.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-061.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-061.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-062.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-062.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-063.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-063.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-064.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-064.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-065.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-065.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-066.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-066.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-067.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-067.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-068.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-068.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-069.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-069.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-070.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-070.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-071.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/edge-071.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/fern.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/fern.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-0-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-1-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-2-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-3-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-4-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-5-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-6-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-7-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-0.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-0.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-1.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-1.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-2.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-2.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-3.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-3.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-4.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-4.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-5.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-5.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-6.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-6.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-7.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-7.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-8.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/ground-8-8.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/paving.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/paving.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar-broken.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar-broken.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/pillar.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-large.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-large.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-small.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/rock-small.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/sapling.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/sapling.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-a.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-a.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-b.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/tree-b.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-curve.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-curve.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-down.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-down.png.meta",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-up.png",
+      "assets/resources/maps/zuma-individual-hd-tiles-20261113/wall-up.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/dead-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fern.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fern.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flame-altar.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flame-altar.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flowers.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/flowers.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fungi-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/fungi-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/great-statue.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/great-statue.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-0-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-1-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-2-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-3-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-4-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-5-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-6-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-0.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-0.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-5.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-5.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-6.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-6.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-7.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/ground-7-7.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/guardian-statue.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/guardian-statue.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/leaf-clump.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/leaf-clump.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/moss.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/moss.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-short.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-short.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-tall.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pillar-tall.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/pine-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/reeds-teal.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/reeds-teal.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-2.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-2.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-3.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-3.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-4.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/rock-4.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/shrub-purple-1.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/shrub-purple-1.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/small-shrine.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/small-shrine.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/violet-pillar.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/violet-pillar.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-down.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-down.png.meta",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-up.png",
+      "assets/resources/maps/zuma-open-sanctuary-installed-20261113/wall-up.png.meta"
+    ],
+    "concurrentDeleted": [],
+    "allExistingPngsUnchanged": true,
+    "sharedShellUnchanged": true
+  },
+  "browser": {
+    "status": "pass",
+    "viewports": [
+      [
+        320,
+        568
+      ],
+      [
+        320,
+        844
+      ],
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "catalogImages": 71,
+    "emptyAdditionalHidden": true,
+    "contentHeight": true,
+    "uniformShrink": {
+      "from": 0.84,
+      "to": 0.72,
+      "factor": 0.8571428571428571
+    },
+    "sharedShellAndPngUnchanged": true,
+    "referenceDisplayLevel60": true,
+    "realPointerReplacementAndPublicReturn": true,
+    "longScroll": {
+      "max": 79.88086211189602,
+      "offset": 79.88083105594802
+    },
+    "openResize": {
+      "viewport": [
+        320,
+        568
+      ],
+      "surface": {
+        "h": 217.62365988909423,
+        "w": 230.0399999999999,
+        "x": 44.98,
+        "y": 128.11122862238363
+      },
+      "close": {
+        "h": 44.06885758998442,
+        "w": 43.999999999999986,
+        "x": 138,
+        "y": 353.40069257802134
+      },
+      "action": {
+        "h": 44.06885758998436,
+        "w": 119.0595194085028,
+        "x": 100.25763401109056,
+        "y": 293.03724345031196
+      },
+      "snapshot": {
+        "actions": [
+          {
+            "id": "DetailReplaceAction",
+            "label": "替换",
+            "variant": "blue"
+          }
+        ],
+        "design": {
+          "additionalVisible": false,
+          "height": 511,
+          "maxCanvasWidth": 0.72,
+          "naturalHeight": 511,
+          "referenceOrigin": [
+            0,
+            0
+          ],
+          "scale": 0.959725078753482,
+          "width": 541
+        },
+        "enhancementLevel": 0,
+        "hero": {
+          "height": 190,
+          "visibleExtent": 166,
+          "width": 192
+        },
+        "informationAvailable": false,
+        "itemId": "eq-1",
+        "name": "木剑",
+        "requiredLevel": null,
+        "revision": "equipment-detail-compact-autoheight-20261113",
+        "rows": [
+          {
+            "base": [
+              2,
+              5
+            ],
+            "exceptionalCurrent": [
+              0,
+              0
+            ],
+            "key": "attack",
+            "label": "攻击",
+            "natural": [
+              0,
+              0
+            ],
+            "parts": [
+              {
+                "exceptional": false,
+                "text": "2"
+              },
+              {
+                "exceptional": false,
+                "text": "-"
+              },
+              {
+                "exceptional": false,
+                "text": "5"
+              }
+            ],
+            "reinforcement": [
+              0,
+              0
+            ],
+            "total": [
+              2,
+              5
+            ],
+            "value": "2-5"
+          }
+        ],
+        "scroll": 0,
+        "sections": {
+          "additional": [],
+          "basic": [
+            {
+              "key": "attack",
+              "label": "攻击",
+              "value": "2-5"
+            }
+          ],
+          "requiredLevel": null
+        },
+        "type": "部位：武器"
+      }
+    },
+    "storageUnchanged": true,
+    "logs": [],
+    "physicalPhoneTested": false,
+    "userFormalBrowserOperated": false
+  },
+  "viewports": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "empty": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "DetailReplaceAction",
+              "label": "替换",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": false,
+            "height": 511,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 511,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.959725078753482,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "eq-1",
+          "name": "木剑",
+          "requiredLevel": null,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                2,
+                5
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "2"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "5"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                2,
+                5
+              ],
+              "value": "2-5"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "2-5"
+              }
+            ],
+            "requiredLevel": null
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 217.62365988909423,
+          "w": 230.0399999999999,
+          "x": 44.98,
+          "y": 128.11122862238363
+        },
+        "action": {
+          "h": 44.06885758998436,
+          "w": 119.0595194085028,
+          "x": 100.25763401109056,
+          "y": 293.03724345031196
+        },
+        "close": {
+          "h": 44.06885758998442,
+          "w": 43.999999999999986,
+          "x": 138,
+          "y": 353.40069257802134
+        }
+      },
+      "full": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "ReferenceWearPreview",
+              "label": "穿戴",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": true,
+            "height": 754,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 754,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.959725078753482,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+          "name": "天龙圣剑",
+          "requiredLevel": 60,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                8,
+                60
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "8"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "60"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                8,
+                60
+              ],
+              "value": "8-60"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "+5"
+              },
+              {
+                "key": "criticalRateBps",
+                "label": "准确",
+                "value": "+2"
+              },
+              {
+                "key": "dropRateBonusBps",
+                "label": "幸运",
+                "value": "+1"
+              }
+            ],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "8-60"
+              }
+            ],
+            "requiredLevel": 60
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 321.11201478743067,
+          "w": 230.0399999999999,
+          "x": 44.98,
+          "y": 76.36705117321543
+        },
+        "action": {
+          "h": 44.06885758998436,
+          "w": 119.0595194085028,
+          "x": 100.25763401109056,
+          "y": 344.78142089948017
+        },
+        "close": {
+          "h": 44.06885758998436,
+          "w": 43.999999999999986,
+          "x": 138,
+          "y": 405.14487002718954
+        }
+      }
+    },
+    {
+      "viewport": [
+        320,
+        844
+      ],
+      "empty": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "DetailReplaceAction",
+              "label": "替换",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": false,
+            "height": 511,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 511,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "eq-1",
+          "name": "木剑",
+          "requiredLevel": null,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                2,
+                5
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "2"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "5"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                2,
+                5
+              ],
+              "value": "2-5"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "2-5"
+              }
+            ],
+            "requiredLevel": null
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 217.6236598890943,
+          "w": 230.40000000000003,
+          "x": 44.8,
+          "y": 266.1456574173758
+        },
+        "action": {
+          "h": 44,
+          "w": 119.24584103512016,
+          "x": 100.1641404805915,
+          "y": 431.1061010402964
+        },
+        "close": {
+          "h": 44,
+          "w": 44,
+          "x": 138,
+          "y": 491.43512137301354
+        }
+      },
+      "full": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "ReferenceWearPreview",
+              "label": "穿戴",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": true,
+            "height": 754,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 754,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+          "name": "天龙圣剑",
+          "requiredLevel": 60,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                8,
+                60
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "8"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "60"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                8,
+                60
+              ],
+              "value": "8-60"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "+5"
+              },
+              {
+                "key": "criticalRateBps",
+                "label": "准确",
+                "value": "+2"
+              },
+              {
+                "key": "dropRateBonusBps",
+                "label": "幸运",
+                "value": "+1"
+              }
+            ],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "8-60"
+              }
+            ],
+            "requiredLevel": 60
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 321.1120147874307,
+          "w": 230.40000000000003,
+          "x": 44.8,
+          "y": 214.4014799682076
+        },
+        "action": {
+          "h": 44,
+          "w": 119.24584103512016,
+          "x": 100.1641404805915,
+          "y": 482.8502784894645
+        },
+        "close": {
+          "h": 44,
+          "w": 44,
+          "x": 138,
+          "y": 543.1792988221816
+        }
+      }
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "empty": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "DetailReplaceAction",
+              "label": "替换",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": false,
+            "height": 511,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 511,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "eq-1",
+          "name": "木剑",
+          "requiredLevel": null,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                2,
+                5
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "2"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "5"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                2,
+                5
+              ],
+              "value": "2-5"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "2-5"
+              }
+            ],
+            "requiredLevel": null
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 344.11741219963034,
+          "w": 364.50000000000006,
+          "x": 457.75,
+          "y": 211.9296207912255
+        },
+        "action": {
+          "h": 64.64828096118305,
+          "w": 188.6506469500924,
+          "x": 545.3378003696857,
+          "y": 475.2366817893771
+        },
+        "close": {
+          "h": 52.826400000000035,
+          "w": 52.852500000000006,
+          "x": 613.57375,
+          "y": 568.1685856710776
+        }
+      },
+      "full": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "ReferenceWearPreview",
+              "label": "穿戴",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": true,
+            "height": 754,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 754,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+          "name": "天龙圣剑",
+          "requiredLevel": 60,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                8,
+                60
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "8"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "60"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                8,
+                60
+              ],
+              "value": "8-60"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "+5"
+              },
+              {
+                "key": "criticalRateBps",
+                "label": "准确",
+                "value": "+2"
+              },
+              {
+                "key": "dropRateBonusBps",
+                "label": "幸运",
+                "value": "+1"
+              }
+            ],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "8-60"
+              }
+            ],
+            "requiredLevel": 60
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 507.7583733826248,
+          "w": 364.50000000000006,
+          "x": 457.75,
+          "y": 130.10914019972824
+        },
+        "action": {
+          "h": 64.64828096118293,
+          "w": 188.6506469500924,
+          "x": 545.3378003696857,
+          "y": 557.0571623808744
+        },
+        "close": {
+          "h": 52.82639999999998,
+          "w": 52.852500000000006,
+          "x": 613.57375,
+          "y": 649.9890662625749
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "empty": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "DetailReplaceAction",
+              "label": "替换",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": false,
+            "height": 511,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 511,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "eq-1",
+          "name": "木剑",
+          "requiredLevel": null,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                2,
+                5
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "2"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "5"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                2,
+                5
+              ],
+              "value": "2-5"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "2-5"
+              }
+            ],
+            "requiredLevel": null
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 265.22883548983367,
+          "w": 280.8,
+          "x": 54.60000000000001,
+          "y": 236.86501997742675
+        },
+        "action": {
+          "h": 49.82772643253236,
+          "w": 145.3308687615527,
+          "x": 122.07504621072091,
+          "y": 439.8091974265949
+        },
+        "close": {
+          "h": 44,
+          "w": 44,
+          "x": 173,
+          "y": 511.4365541733602
+        }
+      },
+      "full": {
+        "snapshot": {
+          "actions": [
+            {
+              "id": "ReferenceWearPreview",
+              "label": "穿戴",
+              "variant": "blue"
+            }
+          ],
+          "design": {
+            "additionalVisible": true,
+            "height": 754,
+            "maxCanvasWidth": 0.72,
+            "naturalHeight": 754,
+            "referenceOrigin": [
+              0,
+              0
+            ],
+            "scale": 0.9582255083179296,
+            "width": 541
+          },
+          "enhancementLevel": 0,
+          "hero": {
+            "height": 190,
+            "visibleExtent": 166,
+            "width": 192
+          },
+          "informationAvailable": false,
+          "itemId": "weapon-tianlong-sword-411-shortchain-r4-a2-20261028",
+          "name": "天龙圣剑",
+          "requiredLevel": 60,
+          "revision": "equipment-detail-compact-autoheight-20261113",
+          "rows": [
+            {
+              "base": [
+                8,
+                60
+              ],
+              "exceptionalCurrent": [
+                0,
+                0
+              ],
+              "key": "attack",
+              "label": "攻击",
+              "natural": [
+                0,
+                0
+              ],
+              "parts": [
+                {
+                  "exceptional": false,
+                  "text": "8"
+                },
+                {
+                  "exceptional": false,
+                  "text": "-"
+                },
+                {
+                  "exceptional": false,
+                  "text": "60"
+                }
+              ],
+              "reinforcement": [
+                0,
+                0
+              ],
+              "total": [
+                8,
+                60
+              ],
+              "value": "8-60"
+            }
+          ],
+          "scroll": 0,
+          "sections": {
+            "additional": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "+5"
+              },
+              {
+                "key": "criticalRateBps",
+                "label": "准确",
+                "value": "+2"
+              },
+              {
+                "key": "dropRateBonusBps",
+                "label": "幸运",
+                "value": "+1"
+              }
+            ],
+            "basic": [
+              {
+                "key": "attack",
+                "label": "攻击",
+                "value": "8-60"
+              }
+            ],
+            "requiredLevel": 60
+          },
+          "type": "部位：武器"
+        },
+        "surface": {
+          "h": 391.35526802218106,
+          "w": 280.8,
+          "x": 54.60000000000001,
+          "y": 173.80180371125311
+        },
+        "action": {
+          "h": 49.8277264325323,
+          "w": 145.3308687615527,
+          "x": 122.07504621072091,
+          "y": 502.8724136927688
+        },
+        "close": {
+          "h": 44.00000000000003,
+          "w": 44,
+          "x": 173,
+          "y": 574.499770439534
+        }
+      }
+    }
+  ],
+  "catalogImages": 71,
+  "httpChecks": 160,
+  "typecheck": "pass",
+  "npmTest": "pass",
+  "creatorExit": 36,
+  "finishBuild": "pass",
+  "frozenBuild": {
+    "path": "E:/game/outputs/equipment-detail-compact-autoheight-20261113/creator-resize-final/web-desktop",
+    "port": 9539
+  },
+  "primaryUiSourceVerified": true,
+  "publication": "Stale stage rejected due concurrent CharacterPanelFaithful/MengzhongWorldMap edits. Existing newer primary already included all nine final relevant UI modules and was adopted after compile/native/JSON and HTTP identity checks; no stale full-build promotion.",
+  "concurrentWorldMap": "The global primary check observed a newer unrelated MengzhongWorldMap source. Its work is preserved and not functionally certified here.",
+  "primaryScreenshot": "reference-item-no-extra-390.png",
+  "sameStateComparison": "reference-comparison.png",
+  "physicalPhoneTested": false,
+  "userFormalBrowserOrRealSavesOperated": false
+}

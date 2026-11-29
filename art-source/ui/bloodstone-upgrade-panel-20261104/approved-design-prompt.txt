@@ -1,0 +1,29 @@
+Use case: ui-mockup
+Asset type: a single polished Chinese mobile fantasy RPG popup design image, front-facing, ready for visual review.
+Primary request: Adapt the first reference popup into a 魔血石升级 popup, keeping its friendly hand-painted cartoon game UI style, warm orange-brown dimensional frame, cream parchment interior, centered vertical hierarchy, white outlined title and wide glossy blue bottom button. Produce one complete popup, with narrow dark blurred outer margins, no phone frame or design presentation board.
+Input images: Image 1 is the base popup layout and style reference. Image 2 is the attribute transition and probability reference. Image 3 is the CURRENT bloodstone icon from the user's project: preserve its recognizable faceted glowing ruby, chunky gold prongs and small stone base.
+Composition: Portrait close-up similar to Image 1, roughly 6:7 aspect ratio. The entire border and bottom button must fit. Balanced spacing, restrained details, large legible Simplified Chinese text. This is a finished game popup, not a wireframe.
+
+Top to bottom, exact content and hierarchy:
+1. Brown header, large cream-white title: "魔血石升级".
+2. Centered current bloodstone icon using Image 3, about the same visual footprint as the skill icon in Image 1. Do not use the sword icon. Under it a bold item name "魔血石", then one smaller warm brown line "等级：10". Show ONLY the current level; NEVER display a level limit, "/20", "/100", maximum level or stars.
+3. A clean current-attribute section directly below, with short heading "当前属性" and a centered readable sentence "生命恢复：每秒恢复10点生命". The 10 can be olive green.
+4. Beneath, a comfortably padded dark warm-brown inset panel like Image 2, integrated into the cream popup. At top of inset put "强化后属性" in light cream, then smaller label "生命恢复（点/秒）". Next row has large white outlined "10", a small golden right-pointing triangular arrow, and large bright yellow outlined "11". Under that row place exactly "强化概率：100%" in white outlined type. This panel should clearly show current versus next recovery values, not a level limit. No star unlock rows, no skill requirements or combat description.
+5. Beneath inset, a centered cost row in the same position as Image 1's material requirement: a bright gold Chinese yuanbao sycee icon in a small purple framed square, with "元宝" and "500/100" to its right. 500 in olive green, slash and 100 in brown. Use a real recognizable boat-shaped gold ingot, not a coin or a book.
+6. At bottom, a large glossy sky-blue rounded rectangular button with dark bottom shadow and white outlined text exactly "强化". Match Image 1's button style, comfortable touch target and enough bottom padding. No red notification dot.
+
+All visible text verbatim:
+"魔血石升级"
+"魔血石"
+"等级：10"
+"当前属性"
+"生命恢复：每秒恢复10点生命"
+"强化后属性"
+"生命恢复（点/秒）"
+"10"  [gold right-pointing arrow]  "11"
+"强化概率：100%"
+"元宝"
+"500/100"
+"强化"
+
+Constraints: retain the recognizable orange-brown and cream original popup styling, ruby bloodstone identity and blue button. Typography must be clean, correct and very readable. Only the above UI text; do not print design notes or placeholder disclaimers inside the popup. No added attack/defense/max-health attributes, no extra tabs, no character artwork, no star tiers, no level ceiling, no watermark. Full opaque mockup background.

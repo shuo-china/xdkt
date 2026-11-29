@@ -1,0 +1,99 @@
+{
+  "revision": "character-detail-first-installed-20261113",
+  "texture": "art/character-detail-first-installed-20261113/character-clean/texture",
+  "binding": "CharacterPreview uses the current native hero skeleton, weapon and outfit. CharacterStats supplies all values; no sample values or character pixels are loaded.",
+  "design": {
+    "width": 852,
+    "sourceHeight": 1846,
+    "pageWidth": 704,
+    "minimumTextCssPx": 14
+  },
+  "frames": {
+    "paper": {
+      "rect": [
+        0,
+        1340,
+        852,
+        381
+      ],
+      "insets": [
+        28,
+        28,
+        12,
+        40
+      ]
+    },
+    "header": {
+      "rect": [
+        208,
+        158,
+        436,
+        99
+      ]
+    },
+    "header-left": {
+      "rect": [
+        0,
+        200,
+        208,
+        42
+      ]
+    },
+    "header-right": {
+      "rect": [
+        644,
+        200,
+        208,
+        42
+      ]
+    },
+    "scene": {
+      "rect": [
+        24,
+        235,
+        804,
+        623
+      ]
+    },
+    "attribute-heading": {
+      "rect": [
+        24,
+        862,
+        804,
+        96
+      ]
+    },
+    "row-0": {
+      "rect": [
+        24,
+        950,
+        804,
+        96
+      ]
+    },
+    "row-1": {
+      "rect": [
+        24,
+        1046,
+        804,
+        96
+      ]
+    },
+    "row-2": {
+      "rect": [
+        24,
+        1142,
+        804,
+        96
+      ]
+    },
+    "row-3": {
+      "rect": [
+        24,
+        1238,
+        804,
+        96
+      ]
+    }
+  }
+}

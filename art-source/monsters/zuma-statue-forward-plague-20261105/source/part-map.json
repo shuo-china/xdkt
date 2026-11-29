@@ -1,0 +1,194 @@
+{
+  "head": {
+    "id": "head",
+    "image": "parts/head.png",
+    "sourceCrop": [
+      45,
+      47,
+      432,
+      368
+    ],
+    "width": 387,
+    "height": 321,
+    "scale": 0.34,
+    "anchor": [
+      200,
+      285
+    ],
+    "at": [
+      0,
+      228
+    ],
+    "bone": "head",
+    "alphaPreserved": true,
+    "sha256": "f53d1badca1476c48eb8831dec2eb115e464f8bc1a603b052ba33f8595b0d36b"
+  },
+  "torso": {
+    "id": "torso",
+    "image": "parts/torso.png",
+    "sourceCrop": [
+      482,
+      32,
+      853,
+      422
+    ],
+    "width": 371,
+    "height": 390,
+    "scale": 0.43,
+    "anchor": [
+      190,
+      200
+    ],
+    "at": [
+      0,
+      158
+    ],
+    "bone": "body",
+    "alphaPreserved": true,
+    "sha256": "92e463817d005c0dbcec40030bd11ccbf79868ea1694df4a6cf2fa6592a3f18e"
+  },
+  "near_arm": {
+    "id": "near_arm",
+    "image": "parts/near_arm.png",
+    "sourceCrop": [
+      949,
+      14,
+      1257,
+      420
+    ],
+    "width": 308,
+    "height": 406,
+    "scale": 0.38,
+    "anchor": [
+      200,
+      100
+    ],
+    "at": [
+      -68,
+      223
+    ],
+    "bone": "nearUpper",
+    "alphaPreserved": true,
+    "sha256": "742916b1d2e5827e8ca26bba9c79a1ae21f774c60e4a6d99b0091807ad4b0c36"
+  },
+  "far_arm": {
+    "id": "far_arm",
+    "image": "parts/far_arm.png",
+    "sourceCrop": [
+      1409,
+      29,
+      1698,
+      414
+    ],
+    "width": 289,
+    "height": 385,
+    "scale": 0.32,
+    "anchor": [
+      65,
+      85
+    ],
+    "at": [
+      58,
+      222
+    ],
+    "bone": "farUpper",
+    "alphaPreserved": true,
+    "sha256": "f84a8f6361a31f6dbae77fb2e465933b4b4bfede8f00925d9ca5d4a8345c186e"
+  },
+  "near_leg": {
+    "id": "near_leg",
+    "image": "parts/near_leg.png",
+    "sourceCrop": [
+      113,
+      490,
+      355,
+      844
+    ],
+    "width": 242,
+    "height": 354,
+    "scale": 0.3,
+    "anchor": [
+      130,
+      40
+    ],
+    "at": [
+      -55,
+      94
+    ],
+    "bone": "nearThigh",
+    "alphaPreserved": true,
+    "sha256": "7fa96ce63012fda30d90f8e92dc179b305093c5678e6421864798649a2f7762f"
+  },
+  "far_leg": {
+    "id": "far_leg",
+    "image": "parts/far_leg.png",
+    "sourceCrop": [
+      564,
+      490,
+      809,
+      832
+    ],
+    "width": 245,
+    "height": 342,
+    "scale": 0.3,
+    "anchor": [
+      85,
+      40
+    ],
+    "at": [
+      54,
+      90
+    ],
+    "bone": "farThigh",
+    "alphaPreserved": true,
+    "sha256": "55e88c3d82e6e8f8111cf8adfa35c7f85af97b0830d6037558c4f91abb706c97"
+  },
+  "weapon": {
+    "id": "weapon",
+    "image": "parts/weapon.png",
+    "sourceCrop": [
+      1064,
+      446,
+      1154,
+      874
+    ],
+    "width": 90,
+    "height": 428,
+    "scale": 0.66,
+    "anchor": [
+      40,
+      310
+    ],
+    "at": [
+      0,
+      0
+    ],
+    "bone": "weapon",
+    "alphaPreserved": true,
+    "sha256": "f494e062cd1fa3d14d71995fd1969e8c3fb791acf85d34796d4a1527ed4f9946"
+  },
+  "near_hand": {
+    "id": "near_hand",
+    "image": "parts/near_hand.png",
+    "sourceCrop": [
+      1437,
+      525,
+      1671,
+      790
+    ],
+    "width": 234,
+    "height": 265,
+    "scale": 0.22,
+    "anchor": [
+      95,
+      32
+    ],
+    "at": [
+      0,
+      0
+    ],
+    "bone": "nearWrist",
+    "alphaPreserved": true,
+    "sha256": "f7b8beb52fd471c281fc0fa90c5ec3be3d7f588eacebcc92b2e0d176807c7785"
+  }
+}

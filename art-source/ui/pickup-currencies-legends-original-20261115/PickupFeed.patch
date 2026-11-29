@@ -1,0 +1,38 @@
+--- before/PickupFeed.ts
++++ after/PickupFeed.ts
+@@ -5,15 +5,19 @@
+ 
+ type Row={root:Node;icon:Sprite;label:Label;opacity:UIOpacity;serial:number};
+ export const PICKUP_ART={experience:'art/pickup-original/experience/spriteFrame',
+-    gold:'art/pickup-feed-transparent/gold/spriteFrame',yuanbao:'art/pickup-feed-transparent/yuanbao/spriteFrame'} as const;
++    gold:'art/pickup-original/gold/spriteFrame',yuanbao:'art/pickup-original/yuanbao/spriteFrame'} as const;
+ // Let's Go Legends uses a 61-high pickup icon on its 1080-wide UI. Both feeds
+ // apply the same .9 newest-row scale, so only convert our 720-wide UI units.
+ const RESOURCE_ICON_HEIGHT=61*720/1080;
+-// Keep the Legends EXP badge's original 64x64 canvas and its subtle inset.
+-// Currency frames retain their exact non-transparent bounds.
+-const RESOURCE_ICON_RECTS={experience:[0,0,64,64],gold:[5,2,109,104],yuanbao:[7,6,143,94]} as const;
++// Keep EXP unchanged. Fit the original coin and diamond to its visible height,
++// retaining each silhouette's aspect ratio and leaving the source PNGs intact.
++const RESOURCE_VISIBLE_HEIGHT=RESOURCE_ICON_HEIGHT*58/64;
++const RESOURCE_ICON_HEIGHTS={experience:RESOURCE_ICON_HEIGHT,gold:RESOURCE_VISIBLE_HEIGHT,yuanbao:RESOURCE_VISIBLE_HEIGHT} as const;
++const RESOURCE_ICON_RECTS={experience:[0,0,64,64],gold:[6,7,115,113],yuanbao:[4,17,115,94]} as const;
+ const RESOURCE_ICON_LEFT=10;
+-const RESOURCE_LABEL_LEFT=RESOURCE_ICON_LEFT+Math.max(...Object.values(RESOURCE_ICON_RECTS).map(r=>r[2]/r[3]*RESOURCE_ICON_HEIGHT))+14;
++const RESOURCE_LABEL_LEFT=RESOURCE_ICON_LEFT+Math.max(...(Object.keys(RESOURCE_ICON_RECTS) as (keyof typeof RESOURCE_ICON_RECTS)[]).map(kind=>{
++    const r=RESOURCE_ICON_RECTS[kind];return r[2]/r[3]*RESOURCE_ICON_HEIGHTS[kind];
++}))+14;
+ 
+ /** Passive screen-space feed; no input listeners or BlockInputEvents. */
+ export class PickupFeed {
+@@ -114,8 +118,8 @@
+                 width=Math.min(this.parent.getComponent(UITransform).width-12,Math.max(244,98+Array.from(item.name).length*29));
+             }else{
+                 icon.spriteFrame=this.frames[reward.kind];icon.node.angle=0;
+-                const r=this.frames[reward.kind].rect,fit=RESOURCE_ICON_HEIGHT/r.height,iconWidth=r.width*fit;
+-                icon.node.getComponent(UITransform).setContentSize(iconWidth,RESOURCE_ICON_HEIGHT);
++                const r=this.frames[reward.kind].rect,iconHeight=RESOURCE_ICON_HEIGHTS[reward.kind],fit=iconHeight/r.height,iconWidth=r.width*fit;
++                icon.node.getComponent(UITransform).setContentSize(iconWidth,iconHeight);
+                 icon.node.setPosition(RESOURCE_ICON_LEFT+iconWidth/2,0);
+                 labelLeft=RESOURCE_LABEL_LEFT;width+=labelLeft-83;
+                 row.label.color=reward.kind==='experience'?new Color(185,255,125):new Color(255,221,112);

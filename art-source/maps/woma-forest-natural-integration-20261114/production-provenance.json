@@ -1,0 +1,57 @@
+{
+  "route": "host_image: built-in image_gen, one asset per call",
+  "successfulUniqueImages": 18,
+  "toolCalls": 19,
+  "networkFailures": 1,
+  "apiCalls": 0,
+  "cliCalls": 0,
+  "model": null,
+  "estimateUsd": null,
+  "runtimeNewMasters": [
+    "contact-shadow-dark",
+    "grass-tuft",
+    "masonry-brick",
+    "paving-patch",
+    "pillar",
+    "pillar-broken",
+    "pond-east",
+    "pond-west",
+    "rock-large",
+    "rock-small",
+    "tree-a",
+    "tree-b",
+    "wall-curve"
+  ],
+  "parentTerrainMasters": [
+    "zuma-individual-hd-tiles-20261113/generated/grass-muted.png",
+    "zuma-individual-hd-tiles-20261113/generated/earth.png"
+  ],
+  "nativeTopHeroesPixelsInstalled": 0,
+  "generationLedger": "generation-ledger.json",
+  "prompts": "prompts/",
+  "originals": "generated/",
+  "unusedTrialsRetained": true,
+  "archiveValidationOrNetworkHistory": [
+    {
+      "id": "wall-down-clean",
+      "route": "host_image",
+      "status": "failed",
+      "message": "network error: error sending request",
+      "runtimeUsed": false
+    },
+    {
+      "id": "contact-shadow",
+      "route": "host_image",
+      "status": "failed",
+      "message": "Error: Archive validation failed contact-shadow"
+    }
+  ],
+  "processing": [
+    "transparent padding trim; complete source pixels kept",
+    "premultiplied-alpha uniform scaling and native PNG packing",
+    "complete generated masonry blocks composed on authored ground axes; no stone cropped",
+    "generated dark contact decals and grass dressing composited into native ground",
+    "new generated complete pond and shore composited as one asset",
+    "semantic road mask supplies coverage only; colour from generated terrain masters"
+  ]
+}

@@ -1,0 +1,34 @@
+Project 左侧透明拾取提示 · pickup-feed-transparent-20261102
+
+最终按用户要求：Top Heroes 手绘风格，保留原版透明感；经验为 EXP 三字母图标；
+金币、元宝从 Project 当前 top-hud.png 提取复用。无木底、金框或实体面板，
+仅一层最高 54/255 透明度、左右渐隐的深色衬底帮助数字辨识。
+
+入口：http://127.0.0.1:9400/ → 调试 → 拾取提示预览。
+所选装备 +1、EXP +3,800、金币 +4,000、元宝 +20；货币和经验明确为示例数值。
+支持重播、定格查看/播放动画、选择装备、返回战斗和 Escape。
+另保留“原版拾取提示预览”供对照，采用原始金币/EXP/基础剑/底图/字体与动画曲线。
+原版对照使用 Cocos 渲染原始 TTF，未宣称与 Unity TMP SDF 逐像素一致。
+
+正式战斗只接现有装备吸取完成通知；没有增加怪物经验/金币/元宝数值、余额或存档。
+未来结算方在奖励已确定后调用 game.equipmentDrops.feed.notifyRewards(eventId,rewards)。
+rewards: {kind:'equipment',itemId:目录ID,amount:正整数} 或
+{kind:'experience'|'gold'|'yuanbao',amount:正整数}。接口只显示，不结算。
+同 eventId 去重（最近256项）；最多五条显示、64条排队。新条目在下，旧条目缩小上移，
+倍率 0.9/0.85/0.8/0.75/0.7，约1.25秒生命周期与原版平滑淡入淡出。
+正式暂停冻结；弹窗隐藏并冻结；预览独立状态；重开、销毁清空；提示不拦截输入。
+
+美术来源：art-source/ui/pickup-feed-transparent-20261102/source.json。
+内置 image_gen 本版1次，只生成 EXP。原始1254×1254 RGBA及完整Prompt保留；
+运行 EXP 为原图整数裁切，没有重采样；金币和元宝 RGB 与现有顶部图标逐字节相同，
+只按原深色轮廓提取透明蒙版，去掉原数字底板。原 top-hud.png 不改。
+复现：python -X utf8 tools/pickup-transparent-art.py。
+权威入口 art-source/ui/pickup-feed-active.json；旧木框版只留制作档案，运行已撤掉其PNG。
+
+验证：npm test / npm run typecheck / npm run build / npm run verify:resources。
+浏览器：node tools/pickup-feed-browser-test.cjs。
+Chrome/Edge 各1280×900、390×844、320×568：52图标、实际击杀/重生、队列去重/上限、
+暂停/弹窗/预览隔离/定格/重播/返回、鼠标和浏览器触屏事件穿透、原版参考曲线。
+报告与实际GPU截图 reports/pickup-feed-transparent-20261102/。未测物理手机。
+同期 equipment-scale-maintenance-20261102 的 DisplaySettings/EquipmentDropModel/
+EquipmentDropEffects 清理完整保留，未恢复本任务开始时的旧版本。

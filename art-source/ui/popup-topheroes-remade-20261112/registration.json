@@ -1,0 +1,133 @@
+{
+  "version": "popup-topheroes-remade-20261112",
+  "generator": "built-in imagegen",
+  "generationCount": 2,
+  "approvedLayout": "art-source/ui/popup-topheroes-remade-20261112/approved-layout.png",
+  "approvedSha256": "2b133262bea0d24331a7b4f95126221f52c75781cb27d1821c699f65f1fcf2a0",
+  "runtime": "assets/resources/art/bottom-navigation.png",
+  "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+  "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236",
+  "frames": {
+    "base": [
+      23,
+      129,
+      327,
+      132
+    ],
+    "normal": [
+      390,
+      129,
+      310,
+      132
+    ],
+    "active": [
+      741,
+      125,
+      326,
+      141
+    ],
+    "close": [
+      1137,
+      63,
+      254,
+      263
+    ],
+    "character": [
+      46,
+      405,
+      278,
+      284
+    ],
+    "skills": [
+      406,
+      412,
+      279,
+      278
+    ],
+    "equipment": [
+      760,
+      401,
+      283,
+      291
+    ],
+    "backpack": [
+      1118,
+      401,
+      295,
+      289
+    ],
+    "shop": [
+      36,
+      787,
+      302,
+      245
+    ],
+    "reserved": [
+      445,
+      802,
+      201,
+      216
+    ],
+    "notification": [
+      820,
+      832,
+      160,
+      163
+    ],
+    "upgrade": [
+      1160,
+      791,
+      210,
+      233
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/popup-skin.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-popup-atlas.png",
+      "sha256": "6459fdf5d8e031a0a13b36fced750cc90820e5721ba29c5f19f63b4e96be6cec"
+    },
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+      "sha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236"
+    },
+    {
+      "runtime": "assets/resources/data/popup-skin.json",
+      "master": "art-source/ui/popup-topheroes-remade-20261112/popup-skin.json",
+      "sha256": "14fa6d3db2d4755c57770bb37657947e2a7bec9daf7b21dff7a5d0037b1991f2"
+    }
+  ],
+  "previousNavigation": {
+    "version": "bottom-navigation-redesign-20261102",
+    "source": "art-source/ui/bottom-navigation-redesign-20261102/source.json"
+  },
+  "previousSharedPopup": {
+    "revision": "shared-popup-components-20261105",
+    "source": "art-source/ui/shared-popup-components-20261105/source.json"
+  },
+  "originalRgbaBytesPreserved": true,
+  "flatPanelColor": [
+    240,
+    229,
+    211
+  ],
+  "newMaterialCount": 32,
+  "gameplayChanged": false,
+  "productionBrief": "generation-brief.txt",
+  "runtimeScripts": [
+    {
+      "path": "assets/scripts/BottomNavigation.ts",
+      "sha256": "ec37b6e7eab3328b199f488c96ca54d9bfdc74ee01892ae9c1cbf51f8967787c"
+    },
+    {
+      "path": "assets/scripts/PopupSkin.ts",
+      "sha256": "f9c94d0904a93ff9ce3dbd2f24e7f8b3202a2f48c7a6ade440c4a68c2abce8cb"
+    },
+    {
+      "path": "assets/scripts/DemoGame.ts",
+      "sha256": "fcdb8ada783b6a5e66f030137d8d945b7000baeea40109ae51f1d16147ad4535"
+    }
+  ],
+  "verification": "reports/popup-topheroes-remade-20261112/checks.json"
+}

@@ -1,0 +1,20 @@
+{
+  "revision": "zuma-open-sanctuary-installed-20261113",
+  "source": "art-source/maps/zuma-open-sanctuary-installed-20261113/registration.json",
+  "displayName": "祖玛寺庙",
+  "runtimeMapId": "womaTemple",
+  "runtimeResource": "data/maps/woma-temple",
+  "runtimeMap": "assets/resources/data/maps/woma-temple.json",
+  "artAndGeometrySource": "art-source/maps/woma-temple-active.json",
+  "policy": "User explicitly replaced this existing Zuma scene with the selected expanded concept. Keep legacy womaTemple ID for compatibility; exact static plate plus independent depth cutouts and explicit collision.",
+  "previousSource": "art-source/maps/zuma-expanded-replica-20261113/registration.json",
+  "layoutRevision": "zuma-open-sanctuary-installed-20261113",
+  "tool": "tools/zuma-open-sanctuary.py",
+  "worldSize": [
+    256,
+    256
+  ],
+  "sourceRevision": "zuma-open-sanctuary-installed-20261113",
+  "placementSource": "art-source/maps/zuma-open-sanctuary-installed-20261113/registration.json",
+  "floorAppearanceRevision": "zuma-open-sanctuary-installed-20261113"
+}

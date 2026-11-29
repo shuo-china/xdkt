@@ -1,0 +1,175 @@
+{
+  "id": "appr-111",
+  "name": "黑野猪",
+  "library": "mon12",
+  "basis": "经典名称按参考库外观编号与本地图像对照；同一外观可能用于多个怪物。动作按参考模板生成。",
+  "available_frames": 224,
+  "actions": [
+    {
+      "key": "Stand",
+      "label": "站立",
+      "start": 360,
+      "count": 4,
+      "direction_stride": 10,
+      "interval_ms": 200
+    },
+    {
+      "key": "Walk",
+      "label": "行走",
+      "start": 440,
+      "count": 6,
+      "direction_stride": 10,
+      "interval_ms": 160
+    },
+    {
+      "key": "Attack",
+      "label": "攻击",
+      "start": 520,
+      "count": 6,
+      "direction_stride": 10,
+      "interval_ms": 100
+    },
+    {
+      "key": "Struck",
+      "label": "受击",
+      "start": 600,
+      "count": 2,
+      "direction_stride": 2,
+      "interval_ms": 100
+    },
+    {
+      "key": "Die",
+      "label": "死亡",
+      "start": 620,
+      "count": 10,
+      "direction_stride": 10,
+      "interval_ms": 140
+    }
+  ],
+  "folder": "E:\\game\\传奇图鉴\\07_怪物\\怪物形象\\appr-111",
+  "previews": [
+    {
+      "label": "站立",
+      "file": "07_怪物/怪物形象/appr-111/Stand.gif",
+      "first_frame": 400,
+      "frames": [
+        400,
+        401,
+        402,
+        403
+      ],
+      "direction": 4,
+      "frame_count": 4,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 4,
+        "size": [
+          106,
+          100
+        ]
+      },
+      "sha256": "2687c9b1a7143b18d28b2eaa735f95a0a78ef6e79fbe140a8620ff78c170788d"
+    },
+    {
+      "label": "行走",
+      "file": "07_怪物/怪物形象/appr-111/Walk.gif",
+      "first_frame": 480,
+      "frames": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "direction": 4,
+      "frame_count": 6,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 6,
+        "size": [
+          98,
+          98
+        ]
+      },
+      "sha256": "2e88fc2573e9a684dbe58727b34ef125cd1bea00d6a62375971107ae4e45d146"
+    },
+    {
+      "label": "攻击",
+      "file": "07_怪物/怪物形象/appr-111/Attack.gif",
+      "first_frame": 560,
+      "frames": [
+        560,
+        561,
+        562,
+        563,
+        564,
+        565
+      ],
+      "direction": 4,
+      "frame_count": 6,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 6,
+        "size": [
+          138,
+          180
+        ]
+      },
+      "sha256": "e526efdd05587b08c1123f39f697847200e8f13b8e0045a67f4db7b18a8fd0cf"
+    },
+    {
+      "label": "受击",
+      "file": "07_怪物/怪物形象/appr-111/Struck.gif",
+      "first_frame": 608,
+      "frames": [
+        608,
+        609
+      ],
+      "direction": 4,
+      "frame_count": 2,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 2,
+        "size": [
+          104,
+          101
+        ]
+      },
+      "sha256": "54a9d4db2c43a2764a449296d41ac69cb500a8c7b32fc472b702413b6879c83e"
+    },
+    {
+      "label": "死亡",
+      "file": "07_怪物/怪物形象/appr-111/Die.gif",
+      "first_frame": 660,
+      "frames": [
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669
+      ],
+      "direction": 4,
+      "frame_count": 10,
+      "reference": true,
+      "exists": true,
+      "actual": {
+        "frames": 10,
+        "size": [
+          142,
+          145
+        ]
+      },
+      "sha256": "854e670b5e4f53d53dfb74fcbb721c0aa6e85cf6023e23e13e21bd6d2f52ad5b"
+    }
+  ]
+}

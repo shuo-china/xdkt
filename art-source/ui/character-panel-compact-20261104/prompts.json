@@ -1,0 +1,34 @@
+{
+  "tool": "built-in image_gen",
+  "successfulCalls": 3,
+  "separatelyBilledApiCalls": 0,
+  "specs": [
+    {
+      "name": "hp-regen",
+      "args": {
+        "referenced_image_paths": [
+          "E:\\game\\Project\\art-source\\ui\\character-panel-faithful-20261104\\parts\\heart.png"
+        ],
+        "transparent_background": true,
+        "prompt": "Redesign this tiny fantasy RPG game HUD heart icon into a HEALTH REGENERATION icon. The attached icon is an edit target and style reference only. Keep the polished hand-painted cartoon mobile RPG style, rich red heart, warm dark brown outer contour, small cream specular highlight. Add one very clear small ivory healing plus on the heart and a short fresh green upward curl/arrow embracing its lower right edge, so it clearly means health recovery rather than maximum health. Simplify heavily for readability at 24 pixels. Single compact centered icon, square image, icon fills about 88% of the square, balanced 6% clear margin, complete silhouette. Actual transparent background, remove the beige paper completely. Crisp solid colors, modest shading; no text, numbers, watermark, badge, rectangular frame, ground shadow, loose particles or wide glow."
+      }
+    },
+    {
+      "name": "critical-damage",
+      "args": {
+        "referenced_image_paths": [
+          "E:\\game\\Project\\art-source\\ui\\character-panel-faithful-20261104\\parts\\critical-damage.png"
+        ],
+        "transparent_background": true,
+        "prompt": "Redesign this fantasy RPG damage-star icon into a distinct CRITICAL DAMAGE icon. The attached icon is an edit target and style reference. Replace the generic starburst silhouette with a single large diagonal steel sword slash striking through a compact red-orange impact burst with two bold gold slash accents. It must read as a powerful damaging strike, distinct from a plain critical-chance star. Match the original polished hand-painted cartoon mobile RPG icon: dark warm brown bold outer outline, amber and red shading, ivory highlight, thick simple shapes, readable at 24 pixels. Single centered icon in a square, fills about 88% with 6% clear margins, nothing cropped. Actual transparent background; remove beige paper completely. No letters, numbers, text, watermark, badge, rectangular frame, long trails, ground shadow, or loose specks."
+      }
+    },
+    {
+      "name": "equipment-drop",
+      "args": {
+        "transparent_background": true,
+        "prompt": "Create one EQUIPMENT DROP RATE BONUS icon for a hand-painted cartoon fantasy RPG mobile character stats panel. A compact blue steel breastplate emerging from a small warm golden open loot chest, with one simple golden plus sparkle at the upper right. Emphasize the breastplate as equipment, no coins or money, and keep the chest simple. Thick dark warm brown outer contour, crisp broad shapes, restrained polished highlights, blue steel with amber/brown chest, red-brown shadow edges; style should match classic cartoon RPG sword/shield/heart HUD icons on cream parchment. Must remain unmistakable at 24 pixels, not an elaborate illustration. Single centered icon, square image, 88% occupied with 6% clear margins, fully contained silhouette, true transparent background. No words, numbers, watermark, badge, rectangular frame, ground plane, long glow or scattered particles."
+      }
+    }
+  ]
+}

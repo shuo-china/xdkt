@@ -1,0 +1,26 @@
+{
+  "revision": "world-map-cloud-header-20261114",
+  "previousSource": {
+    "revision": "world-map-cloud-idle-20261113",
+    "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+    "tool": "tools/world-map-cloud-idle.py",
+    "previousSource": {
+      "revision": "world-map-ordered-fit-20261113",
+      "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+      "tool": "tools/world-map-ordered.py",
+      "previousSource": {
+        "revision": "world-map-portrait-continent-20261113",
+        "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+        "selectedConcept": 1,
+        "previousCatalogRevision": "world-map-single-line-clean-20261105",
+        "tool": "tools/world-map-portrait.py"
+      }
+    }
+  },
+  "before": "before/ and before-assets.json, immutable",
+  "generation": "creation/prompt.txt, ornaments.png, receipt.json; one built-in image_gen call",
+  "pixelProcessing": "None. Original 1254x1254 RGBA atlas copied byte-for-byte. Alpha >=4 plus 4px padding only chooses native SpriteFrame rectangles; alpha1-3 noise outside widget frames remains in original PNG. Both widgets scale uniformly.",
+  "runtime": "registration.json hashes and runtime/",
+  "validation": "reports/world-map-cloud-header-20261114/summary.json",
+  "limits": "Desktop Chrome mouse interactions at five window sizes. No real phone or native touch test; no user formal browser/save access."
+}

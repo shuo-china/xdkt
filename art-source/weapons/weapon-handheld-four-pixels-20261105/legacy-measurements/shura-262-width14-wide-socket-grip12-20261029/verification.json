@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "height": true,
+    "body_width": true,
+    "grip_width": true,
+    "grip_length": true,
+    "anchor_inside": true
+  },
+  "observed": {
+    "file": "修罗.png",
+    "size": [
+      164,
+      262
+    ],
+    "length_px": 262,
+    "head_width_alpha128": 162,
+    "head_width_error": -0.07441860465115724,
+    "grip_before_crop": [
+      99,
+      212.66713681241185
+    ],
+    "crop_offset": [
+      23,
+      0
+    ],
+    "grip_center_px": [
+      76,
+      212.66713681241185
+    ],
+    "grip_normalized": [
+      0.4634146341463415,
+      0.8117066290550071
+    ],
+    "contact_y": [
+      196.7771509167842,
+      228.5571227080395
+    ],
+    "usable_grip_length": 31.779971791255292,
+    "grip_width_alpha128_median": 12,
+    "sha256": "5a45ef6ed9efbbf857ae6cd56d4feebbb8bf3f300569295d1fc3126b4a341712"
+  },
+  "visual_checks_require_image_review": true
+}

@@ -1,0 +1,19 @@
+{
+  "error": "page.waitForFunction: Timeout 120000ms exceeded.\n    at ready (E:\\game\\Project\\tools\\bloodstone-world-map-resources-browser.cjs:4:18)\n    at seed (E:\\game\\Project\\tools\\bloodstone-world-map-resources-browser.cjs:32:266)\n    at async E:\\game\\Project\\tools\\bloodstone-world-map-resources-browser.cjs:45:4",
+  "errors": [
+    "404 http://127.0.0.1:9400/assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "404 http://127.0.0.1:9400/assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "404 http://127.0.0.1:9400/assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "404 http://127.0.0.1:9400/assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response) Error: download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response)\n    at xhr.onload (http://127.0.0.1:9400/cocos-js/_virtual_cc-y8x7t64p.js:32103:24)",
+    "download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response) Error: download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response)\n    at xhr.onload (http://127.0.0.1:9400/cocos-js/_virtual_cc-y8x7t64p.js:32103:24)",
+    "download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response) Error: download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response)\n    at xhr.onload (http://127.0.0.1:9400/cocos-js/_virtual_cc-y8x7t64p.js:32103:24)",
+    "Forest initialization failed Error: download failed: assets/resources/import/19/198cad40-dffe-5647-943e-5f0330d8d97f.json, status: 404(no response)\n    at xhr.onload (http://127.0.0.1:9400/cocos-js/_virtual_cc-y8x7t64p.js:32103:24)"
+  ],
+  "warnings": [],
+  "visual": null
+}

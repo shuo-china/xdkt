@@ -1,0 +1,13 @@
+{
+  "version": "ground-nameplate-topheroes-20261102",
+  "imageGenerationCalls": 0,
+  "source": "Lets-Go-Legends DropItemNameTag and DropItemSpecial prefabs; original Gradation_Long RGBA, exact bytes",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/ground-nameplate-gradation.png",
+      "master": "art-source/ui/ground-nameplate-topheroes-20261102/original-gradation.png",
+      "sha256": "4a73428ed8f6e491e1b159beb2c9e3eb48249676bab9c3deba105165128d9320"
+    }
+  ],
+  "adaptation": "Original translucent gradation, horizontal upper/lower lines, centered tier text and above-item anchor; Project warm tier palette and bold Chinese UI font; fit width to real name and keep rotated equipment silhouette clear; upward rectangle overlap avoidance. No change to item geometry, rarity or pickup timing."
+}

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "liveRunningBlinkStates": [
+    "archer5",
+    "archer5_1",
+    "archer5_3"
+  ],
+  "mouthAttackAndIdle": true,
+  "states": [
+    {
+      "label": "open",
+      "eye": "archer5",
+      "mouth": "archer9",
+      "finite": true
+    },
+    {
+      "label": "blink",
+      "eye": "archer5_3",
+      "mouth": "archer9",
+      "finite": true
+    },
+    {
+      "label": "attack",
+      "eye": "archer5",
+      "mouth": "zui2",
+      "finite": true
+    },
+    {
+      "label": "run",
+      "eye": "archer5",
+      "mouth": "archer9",
+      "finite": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,562 @@
+{
+  "master": "master.png",
+  "parts": {
+    "head": {
+      "file": "parts/head.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        29,
+        33,
+        443,
+        378
+      ],
+      "width": 414,
+      "height": 345,
+      "atlas": [
+        4,
+        4,
+        414,
+        345
+      ],
+      "sha256": "82a42e3b5445ee45fc0f6872a4f1c263e5e8818c80a322bd8f788a1f8318c2ad",
+      "registration": {
+        "matrix": {
+          "a": 0.97,
+          "b": 0,
+          "c": 0,
+          "d": 0.97,
+          "tx": 420,
+          "ty": 230
+        },
+        "bone": "archer13",
+        "slot": 7,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.97,
+        "rotation": 0
+      }
+    },
+    "near_arm": {
+      "file": "parts/near_arm.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        938,
+        23,
+        1192,
+        393
+      ],
+      "width": 254,
+      "height": 370,
+      "atlas": [
+        426,
+        4,
+        254,
+        370
+      ],
+      "sha256": "95418b4e977aadf4f7f5e062402626c1d5dee4bc2046a111471129cf12e47751",
+      "registration": {
+        "matrix": {
+          "a": 0.9083710565778593,
+          "b": -0.30811598671394336,
+          "c": 0.30811598671394336,
+          "d": 0.9083710565778593,
+          "tx": 239.31628663125588,
+          "ty": 473.44393368183535
+        },
+        "profile": [
+          [
+            "archer16",
+            0.2
+          ],
+          [
+            "archer17",
+            0.56
+          ],
+          [
+            "archer18",
+            0.84
+          ]
+        ],
+        "slots": [
+          12,
+          14
+        ],
+        "split": 0.51,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.9592045859445645,
+        "rotation": 18.736739631006238
+      }
+    },
+    "far_arm": {
+      "file": "parts/far_arm.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        134,
+        419,
+        400,
+        772
+      ],
+      "width": 266,
+      "height": 353,
+      "atlas": [
+        688,
+        4,
+        266,
+        353
+      ],
+      "sha256": "6e12e06388e3901525d2b90e12c436e28e5d3f5dedeabb02bdf89db7a2d81a95",
+      "registration": {
+        "matrix": {
+          "a": 0.8505190311418686,
+          "b": 0.11972318339100346,
+          "c": -0.11972318339100346,
+          "d": 0.8505190311418686,
+          "tx": 755.8235294117648,
+          "ty": 540.7058823529412
+        },
+        "profile": [
+          [
+            "archer19",
+            0.18
+          ],
+          [
+            "archer20",
+            0.57
+          ],
+          [
+            "archer21",
+            0.85
+          ]
+        ],
+        "slot": 0,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.8589041058091286,
+        "rotation": -8.012586106999176
+      }
+    },
+    "near_leg": {
+      "file": "parts/near_leg.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        498,
+        443,
+        770,
+        754
+      ],
+      "width": 272,
+      "height": 311,
+      "atlas": [
+        962,
+        4,
+        272,
+        311
+      ],
+      "sha256": "3eca9ae6fe2d0c453b91730ba4d6bb443fe68ccdfffe6e6873b024ef9335b2ef",
+      "registration": {
+        "matrix": {
+          "a": 0.7857142857142857,
+          "b": -0.17857142857142858,
+          "c": 0.17857142857142858,
+          "d": 0.7857142857142857,
+          "tx": 329.0357142857143,
+          "ty": 711.7857142857142
+        },
+        "profile": [
+          [
+            "archer2",
+            0.08
+          ],
+          [
+            "archer5",
+            0.48
+          ],
+          [
+            "archer6",
+            0.68
+          ],
+          [
+            "archer14",
+            0.87
+          ]
+        ],
+        "slot": 3,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.8057510123341769,
+        "rotation": 12.804266065286752
+      }
+    },
+    "far_leg": {
+      "file": "parts/far_leg.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        963,
+        471,
+        1201,
+        730
+      ],
+      "width": 238,
+      "height": 259,
+      "atlas": [
+        1242,
+        4,
+        238,
+        259
+      ],
+      "sha256": "34c0081967c4cf606593b41b0c0b3efe83ae30367e150cecf283b1be86fdbd67",
+      "registration": {
+        "matrix": {
+          "a": 0.6957452502006958,
+          "b": 0.06556061011506556,
+          "c": -0.06556061011506556,
+          "d": 0.6957452502006958,
+          "tx": 667.3200428150923,
+          "ty": 777.0698421193471
+        },
+        "profile": [
+          [
+            "archer2",
+            0.08
+          ],
+          [
+            "archer8",
+            0.45
+          ],
+          [
+            "archer9",
+            0.66
+          ],
+          [
+            "archer84",
+            0.85
+          ]
+        ],
+        "slot": 2,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.6988273368833595,
+        "rotation": -5.383129874058204
+      }
+    },
+    "near_shoulder": {
+      "file": "parts/near_shoulder.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        46,
+        798,
+        418,
+        1178
+      ],
+      "width": 372,
+      "height": 380,
+      "atlas": [
+        1488,
+        4,
+        372,
+        380
+      ],
+      "sha256": "632455b808a4106b5fada59c508d73f0d1e9bd7d2a4cbd5a2d9a53765bf8802a",
+      "registration": {
+        "matrix": {
+          "a": 0.96,
+          "b": 0,
+          "c": 0,
+          "d": 0.96,
+          "tx": 175,
+          "ty": 275
+        },
+        "bone": "archer12",
+        "slot": 13,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.96,
+        "rotation": 0
+      }
+    },
+    "far_shoulder": {
+      "file": "parts/far_shoulder.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        499,
+        863,
+        759,
+        1142
+      ],
+      "width": 260,
+      "height": 279,
+      "atlas": [
+        4,
+        392,
+        260,
+        279
+      ],
+      "sha256": "18f99080f827a14d58a831a782f4f7fe66c9588c8a9084dfddefb31c0ff85b3b",
+      "registration": {
+        "matrix": {
+          "a": 0.9,
+          "b": 0,
+          "c": 0,
+          "d": 0.9,
+          "tx": 735,
+          "ty": 325
+        },
+        "bone": "archer12",
+        "slot": 1,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.9,
+        "rotation": 0
+      }
+    },
+    "weapon": {
+      "file": "parts/weapon.png",
+      "source": "parts-generated.png",
+      "sourceCrop": [
+        834,
+        813,
+        1293,
+        1186
+      ],
+      "width": 459,
+      "height": 373,
+      "atlas": [
+        272,
+        392,
+        459,
+        373
+      ],
+      "sha256": "b0f543c508375ce9f4ec26d061707c0d051b946beaa131fadc919caacf637fac",
+      "registration": {
+        "matrix": {
+          "a": 1.4481519939382033,
+          "b": -1.3969073611539864,
+          "c": 1.3969073611539864,
+          "d": 1.4481519939382033,
+          "tx": 499.1839586899784,
+          "ty": 340.55386860494485
+        },
+        "bone": "archer22",
+        "slot": 11,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 2.0120870689891595,
+        "rotation": 43.96811160616208
+      }
+    },
+    "torso": {
+      "file": "parts/torso.png",
+      "source": "torso-generated.png",
+      "sourceCrop": [
+        231,
+        149,
+        1237,
+        935
+      ],
+      "width": 1006,
+      "height": 786,
+      "atlas": [
+        739,
+        392,
+        1006,
+        786
+      ],
+      "sha256": "6953782ad5573adffb53e00a70261e3983caba111068c5fe6a4431d32b63d3ff",
+      "registration": {
+        "matrix": {
+          "a": 0.5666003976143141,
+          "b": 0,
+          "c": 0,
+          "d": 0.5666003976143141,
+          "tx": 325,
+          "ty": 470
+        },
+        "profile": [
+          [
+            "archer12",
+            0.1
+          ],
+          [
+            "archer11",
+            0.42
+          ],
+          [
+            "archer2",
+            0.7
+          ]
+        ],
+        "slot": 4,
+        "units": "master-image pixels; converted to native coordinates at 0.24",
+        "scale": 0.5666003976143141,
+        "rotation": 0
+      }
+    }
+  },
+  "nativeTemplate": "SRBB / 60175",
+  "jointAdjustments": [
+    {
+      "bone": "archer2",
+      "offset": [
+        -27.48418577341164,
+        -24.501035411858993
+      ],
+      "desiredMasterPoint": [
+        560,
+        790
+      ]
+    },
+    {
+      "bone": "archer5",
+      "offset": [
+        -24.6083499554436,
+        14.63332548340398
+      ],
+      "desiredMasterPoint": [
+        410,
+        850
+      ]
+    },
+    {
+      "bone": "archer7",
+      "offset": [
+        -75.93316384545528,
+        18.52748458978425
+      ],
+      "desiredMasterPoint": [
+        385,
+        960
+      ]
+    },
+    {
+      "bone": "archer8",
+      "offset": [
+        85.00325017798863,
+        16.941049482427417
+      ],
+      "desiredMasterPoint": [
+        750,
+        850
+      ]
+    },
+    {
+      "bone": "archer10",
+      "offset": [
+        63.430982816906806,
+        61.09617493646118
+      ],
+      "desiredMasterPoint": [
+        780,
+        930
+      ]
+    },
+    {
+      "bone": "archer11",
+      "offset": [
+        -10.457150464675053,
+        49.139433605139615
+      ],
+      "desiredMasterPoint": [
+        590,
+        750
+      ]
+    },
+    {
+      "bone": "archer12",
+      "offset": [
+        9.93543751112135,
+        -28.99993871935715
+      ],
+      "desiredMasterPoint": [
+        610,
+        650
+      ]
+    },
+    {
+      "bone": "archer13",
+      "offset": [
+        -20.24166941278625,
+        -62.30530703653469
+      ],
+      "desiredMasterPoint": [
+        640,
+        530
+      ]
+    },
+    {
+      "bone": "archer16",
+      "offset": [
+        -109.94084702515099,
+        -41.128220423917014
+      ],
+      "desiredMasterPoint": [
+        345,
+        565
+      ]
+    },
+    {
+      "bone": "archer17",
+      "offset": [
+        -53.88587016090747,
+        9.767521293565181
+      ],
+      "desiredMasterPoint": [
+        270.1506593976427,
+        666.2217426036747
+      ]
+    },
+    {
+      "bone": "archer18",
+      "offset": [
+        -24.190048708608515,
+        1.0143650547269816
+      ],
+      "desiredMasterPoint": [
+        272.94878981962916,
+        768.4591397698765
+      ]
+    },
+    {
+      "bone": "archer19",
+      "offset": [
+        -105.76535573278576,
+        -49.954306836616695
+      ],
+      "desiredMasterPoint": [
+        825,
+        570
+      ]
+    },
+    {
+      "bone": "archer20",
+      "offset": [
+        -77.50456626825311,
+        8.024191264675554
+      ],
+      "desiredMasterPoint": [
+        889.7993079584776,
+        660.6262975778548
+      ]
+    },
+    {
+      "bone": "archer21",
+      "offset": [
+        -32.86277935349783,
+        -41.922265609248484
+      ],
+      "desiredMasterPoint": [
+        904.2034602076126,
+        744.4685121107267
+      ]
+    },
+    {
+      "bone": "archer22",
+      "offset": [
+        -29.435902862563836,
+        -36.47517094133731
+      ],
+      "desiredMasterPoint": [
+        270,
+        810
+      ]
+    }
+  ],
+  "density": 2.4010174636,
+  "sourceImageEdits": "Only transparent crops and lossless atlas placement; no bitmap deformation.",
+  "revision": "body-fit-v3",
+  "bodyFit": "Head moved 15px left and down; torso moved up 30px, enlarged uniformly from 540 to 570 master-pixel width, centered 15px left; near pauldron 30px inward / 25px down, far pauldron 15px inward / 25px down. Hidden overlap increased without changing source RGBA or arm/weapon animation.",
+  "shoulderFix": "Both rigid pauldrons bind to archer12 (chest), independent of the large upper-arm swing. Original shoulder art, setup pose and continuous arm skinning retained.",
+  "rigAdaptation": "Original 32-bone hierarchy, 15 slots, 2 leg IK and 2 transform constraints. New weighted meshes measured from generated parts. Native bone curves and timing retained except run/archer22 translation: set to zero to lock the new blade to the generated fist. Original art deformation and expression swaps removed."
+}

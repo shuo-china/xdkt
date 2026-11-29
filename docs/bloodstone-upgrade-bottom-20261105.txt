@@ -1,0 +1,13 @@
+# 魔血石升级弹窗底部显示
+
+final result: passed (scoped IAB verification)
+
+移除图标下方“魔血石”名称；等级接到原名称行。生命恢复去掉括号单位，设计Y750→694.5，属性区上边距与强化概率下边距实测均18.9设计像素。移除名称行后的空白一并收合，皮肤空白带436–640，弹窗高1150，原PNG及字体/图标/按钮尺寸保持。
+
+按用户要求底部停靠：固定底栏96+间距12，底部偏移108；从视口底部之外以0.2秒sineOut滑入。关闭/隐藏停止动画，重开从底部重启，视口变化重新计算落点。原先去掉的三个文字节点和饰线保持不显示，强化规则仍未开放。
+
+Top Heroes参考已实读：HeroSkillEnhanceUpSkin、BaseGamePopupView、ExpandPopupAnimation及HeroSkillEnhanceUp prefab。原prefab内容Window居中，独立Panel_Bot底部锚定；默认动画为0.1秒OutBack缩放。本版按用户明确要求改为底部滑入，并结合Project固定底栏，不能称原动画1:1复刻。原路径/SHA及结构摘录保存在art-source同版本references。
+
+通过：typecheck、Creator36/finish-build，最终Panel编译源码一致、原皮肤PNG字节保持。IAB主9400原生点击入口，名称/单位移除、属性上下边距相等、底部108、从屏幕外单调上滑均实测；强化提示、关闭/动画中Esc中断/重开通过，存档不变。默认651×622CSS、320×568CSS、附加160×284CSS均无溢出；临时视口已重置，默认尺寸正式弹窗保留打开。截图iab-final-bottom.jpg；手机尺寸iab-320x568-bottom.jpg。首次游戏资源等待出现工具3秒超时，随后正常就绪并完成正式检查；不是测试通过的首次尝试。
+
+自身只改BloodstoneUpgradePanel.ts，无运行PNG新增修改、无生图/API、无Demo写入；同期变化见scope.json。未跑完整npm、全局资源验证、独立Chrome/Edge和实体手机，不称触摸通过。

@@ -1,0 +1,76 @@
+魔龙教主独立新版 · magic-dragon-lord-lgl-20261105
+
+打开方式
+直接用 Chrome 或 Edge 打开 index.html 即可，无需联网或构建。
+本机已开启的预览：http://127.0.0.1:9458/index.html
+播放器有六个同步展示窗口，支持暂停、重播、进度、0.5/1/1.5倍速、整体镜像及骨骼线。
+桌面三列两行；较窄窗口为两列，390px手机宽度为一列滚动，控制栏固定在顶部。
+所有动作共用2000×1500帧尺寸及脚底原点(1000,1140)，不逐动作自动缩放。
+GIF使用展示底色；整图、部件及frames内原生PNG是真实RGBA透明。
+
+交付文件
+master.png：完整透明设计图，含武器的导出画布1094×757px。
+assembled-idle.png：由正式部件组装的透明待机图。
+parts/：9张独立PNG，覆盖头颈躯干、肩甲手臂握持手、腿足、双翼、武器。
+头颈胸腹为一张连续核心；肩甲、手掌分别保留在所属连续手臂内。它们由内部骨骼和网格变形，未人为切开所有关节。
+part-map.json：源图裁框、比例、解剖位置、关节、握点、父级和层级。
+rig.json：25节点新建骨架、装配参数、网格参数及关键姿态运动数据。
+actions.json：六动作时长、来源和循环信息。preview.js：插值、网格和播放器实现。
+data.js：嵌入的图片及数据，保证file://直接打开可用。
+animations/：六个GIF。all-actions.gif：动态总览；all-actions-poster.jpg：静态总览。
+frames/：201张2000×1500透明帧及index.json，约30fps采样。
+assembly-comparison.jpg：同尺度完整体/装配对照。parts-review.jpg：全部正式部件。
+source/：9次内置imagegen原始输出及淘汰的派生部件，未覆盖原稿。
+reference/：图鉴、M和Top Heroes参考；sources.json登记路径与SHA256。
+prompt-*.txt：完整提示词；generation-record.json逐项登记调用与原始路径。
+measurement.json、asset-validation.json、qa/：尺寸、素材、浏览器及视觉检查记录。
+manifest.json：交付文件SHA256清单。magic-dragon-lord-kit.zip：完整打包文件。
+
+比例与来源
+图鉴目标appr-218；练功师appr-72。去阴影实测练功师高71，目标主体207×168。
+h=168/71=2.3661971831；w=207/71=2.9154929577。
+320基准：round(320*w)=933，round(320*h)=757，宽高各允许±5%。
+完整体主体939×757（宽+0.64%，高0%）；装配主体948×754（宽+1.61%，高-0.40%）。
+主体包括角、翼、爪和重甲，不计算突出轮廓的武器、透明留白及阴影；测量方式和裁框见measurement.json。
+全部分件按本次选定的完整体确定比例；分件生成存在局部纹饰和肢体轮廓差异，并非整图逐像素拆片。
+
+M为Lets Go Legends 1084双翼持斧恶魔，原始资源只有逐帧精灵。
+参考Idle4帧、Move4帧、Attack8帧、Hit1帧，重建本次可编辑骨骼。
+不把新骨架称为M的原生骨架，也不是Spine工程文件。
+图鉴提供身份元素，Top Heroes原始Troll素材提供色块/明暗风格参考。
+本轮新角色生成未输入旧版魔龙教主成品。
+
+动作
+待机1.6秒；移动0.8秒；攻击0.8秒；特殊攻击1.6秒；受击0.35秒；死亡1.4秒。
+这些时长是本次设计值，不是M的原始帧率。
+特殊攻击和死亡为结合图鉴的补充创作；攻击为持戟近战。
+武器跟随实际手部握点，肩肘共同驱动，手腕仅轻微补偿。
+待机/移动首尾连续；攻击/特殊攻击/受击回到待机姿态。
+死亡1.4秒到末姿，展示额外停留0.7秒再重播，所以死亡GIF总长2.1秒。
+左右方向为整体镜像，没有生成八方向动画。
+
+验证范围
+Chrome与Edge，1440×1100桌面和390×844视口，共四组。
+每组六动作×两个方向×61个相位，合计2928个采样。
+页面错误0、警告0；无画布裁切/非有限坐标/横向页面溢出；握点最大偏差0。
+已验证暂停、进度、速度、镜像、骨骼线和重播，file://直接加载成功。
+放大检查颈肩、肘膝、翼根和武器握点；关键姿态图在qa/。
+IAB正式播放器已打开并保留，日志错误和警告均0；qa/iab-final.png为现场截图。
+390px为浏览器视口检查，未测试实体手机。
+本次仅独立输出，没有接入或修改Demo、Project及旧版资源。
+内置imagegen共9次；单独计费图像API调用0次。
+
+复现和修改
+运行环境：Python3.11 + Pillow；Node.js；已有Chrome/Edge。
+仅播放不需要这些依赖。源码中的Playwright复用E:/game/Demo/node_modules/playwright，只读依赖。
+prepare.py用于复制原始参考；正常修改不必重复。
+build_assets.py重新从本轮source原稿裁片、建立骨架并打包data.js。
+验证：node verify.cjs
+导出原生帧：node export.cjs
+生成GIF、对照图和素材验证：python package.py
+整理最终清单及ZIP：python finalize.py
+以上从本文件所在目录执行。先build_assets，再verify/export，再package，最后finalize。
+图像原始生成不是这些脚本的自动步骤；完整prompt及输入记录已保留。
+需要HTTP服务时执行：python -m http.server 9458 --bind 127.0.0.1 --directory .
+
+注意：source中的试稿及qa中initial/旧阶段证据用于追溯，正式素材以parts、rig、master和最终验证记录为准。

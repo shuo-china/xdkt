@@ -1,0 +1,18 @@
+{
+  "revision": "mengzhong-single-portal-20261103",
+  "status": "concept-only",
+  "mode": "built-in image_gen",
+  "calls": 1,
+  "prompt": "修改这张土城设计图：全城只留一个传送点，把中央蓝水晶所在的圆台改成清楚醒目的蓝色传送阵，供玩家点击打开世界地图。删除外围六处传送拱门和全部小圆形传送台，原位置分别改成普通商铺、绿化休息庭院和空地。保留城墙、正门、主街、NPC店铺和沙漠土城风格。中央传送阵周围留足走动空间。保持原卡通手绘质感和画幅，不加文字或UI。",
+  "reference": "../mengzhong-reserved-20261103/approved-concept.png",
+  "output": "concept.png",
+  "portalCount": 1,
+  "portalLocation": "Central square",
+  "interactionDesign": [
+    "Click central portal",
+    "Open world map",
+    "Select destination",
+    "Click teleport"
+  ],
+  "runtimeIntegrated": false
+}

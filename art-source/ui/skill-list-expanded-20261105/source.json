@@ -1,0 +1,61 @@
+{
+  "revision": "skill-list-expanded-20261105",
+  "receipts": [
+    {
+      "master": "art-source/ui/skill-list-expanded-20261105/creation/skill-icons/raw-sheet.png",
+      "runtime": "assets/resources/art/skill-list-expanded-20261105/icons.png",
+      "sha256": "84e8ace4fa6994ba700c0d00a6d802260ad5aff6c9d809e0ee0d8627350e5093"
+    },
+    {
+      "master": "art-source/ui/skill-list-expanded-20261105/creation/skin-kit/skin-kit-raw.png",
+      "runtime": "assets/resources/art/skill-list-expanded-20261105/skin.png",
+      "sha256": "219434c3c30d8415bc3cabdfd4f5294f824e7a50c2c898a3162db52efcaa40f2"
+    },
+    {
+      "master": "art-source/ui/skill-list-expanded-20261105/runtime-manifest.json",
+      "runtime": "assets/resources/data/skill-list-expanded.json",
+      "sha256": "9ebe0d1eb8bcd5e66b04b7cb2a49b56d477ec241c00b690fe286a5bbe720633d"
+    }
+  ],
+  "generation": {
+    "builtInCalls": 2,
+    "separatelyBilledApiCalls": 0
+  },
+  "previewOnly": true,
+  "reference": "approved-reference.png",
+  "codeSnapshots": [
+    {
+      "path": "assets/scripts/PopupManager.ts",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/assets/scripts/PopupManager.ts",
+      "sha256": "6c3d85946502400e60352cbdc7d1ff5147e91ec00e48b0577f7b624982fe5a66"
+    },
+    {
+      "path": "assets/scripts/PopupSkin.ts",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/assets/scripts/PopupSkin.ts",
+      "sha256": "ecec384f8589d4c096bdb1fbd7ec6407cc559acdbf7da34ed06370a0174473b0"
+    },
+    {
+      "path": "assets/scripts/SkillListPanel.ts",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/assets/scripts/SkillListPanel.ts",
+      "sha256": "7922b52db5f1c1f819fec655f7494a40f7b81bc66e1b4efc0c2d00d8836a5de7"
+    },
+    {
+      "path": "assets/scripts/SkillListPreview.ts",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/assets/scripts/SkillListPreview.ts",
+      "sha256": "0d7c83f5a6ca81b3f0b2ebea386d78f8746ad683ae9852986d3a6798d033d5c1"
+    },
+    {
+      "path": "tools/skill-list-assets.py",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/tools/skill-list-assets.py",
+      "sha256": "eaa5c41063b47e464fc55074ae645a6b2a1046b2c9d5a6ba37566f66b610f37a"
+    },
+    {
+      "path": "tools/verify-resources.py",
+      "snapshot": "art-source/ui/skill-list-expanded-20261105/code/tools/verify-resources.py",
+      "sha256": "69a28981f1019be5a9746cd446e3e501df01c323992f9f6f9ef353f276a8927e"
+    }
+  ],
+  "rules": "Presentation examples only; learning, upgrade, levels, costs and unlock rules await confirmed configuration. No combat/resource/save writes.",
+  "userDecision": "先接页面、展开介绍和完整状态展示，保留现有战斗；等级与消耗待配表",
+  "qa": "reports/skill-list-expanded-20261105/design-qa.md"
+}

@@ -1,0 +1,88 @@
+{
+  "finalNav": "pass; no unreachable pockets or thin gaps",
+  "finalPreview": "pass; installed Chrome all 17 routes passed",
+  "historicalNoticesPreserved": [
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-accepted/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 9,
+        "cells": 9
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-closed-1/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 13
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-closed-2/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 11
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-closed-3/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 9,
+        "cells": 9
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-final-rounded/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 1,
+        "cells": 1
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/nav-initial/nav-report.json",
+      "id": "unreachable_walkable_area",
+      "status": "warn",
+      "value": {
+        "pockets": 10,
+        "cells": 32
+      },
+      "threshold": "reported",
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/scene-preview-final/preview-qa.json",
+      "id": "browser-verify",
+      "status": "skipped",
+      "value": "chromium did not launch: browserType.launch: Executable doesn't exist at C:\\Users\\Administrator\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1194\\chrome-win\\headless_shell.exe",
+      "threshold": null,
+      "currentAcceptance": false
+    },
+    {
+      "file": "reports/woma-forest-natural-integration-20261114/scene-preview-final/preview-qa.json",
+      "id": "build-warnings",
+      "status": "warn",
+      "value": 1,
+      "threshold": 0,
+      "currentAcceptance": false
+    }
+  ]
+}

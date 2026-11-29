@@ -1,0 +1,24 @@
+{
+  "id": "bloodZombie",
+  "generator": "built-in image_gen",
+  "authoredFacing": "left",
+  "originalReference": "appr-116",
+  "originalActionInspection": "All five GIFs rendered as ordered contact rows and viewed; indexed timings are reference templates, not verified official timings.",
+  "sourceContactSheet": "reports/monster-frame-migration-20261110/bloodZombie-appr-116-reference.jpg",
+  "style": "Chunky painted Top Heroes interpretation; accepted orc style input used directly for chicken, textual style thereafter.",
+  "directImageInputs": "original five-action contact + current Project segmented atlas for identity resolution",
+  "notUsed": "No old Project skeletal motion captures, no deer frame reuse, no code-painted anatomy.",
+  "counts": {
+    "idle": 4,
+    "move": 6,
+    "attack": 6,
+    "hurt": 2,
+    "die": 10
+  },
+  "attackContactIndex": 4,
+  "attackSecondsPerFrame": 0.1,
+  "limitations": "Generated raster interpretation, not literal original frame repaint. Small silhouette/placement drift possible. Runtime mirrored-facing and native playback QA belongs to integrator.",
+  "technicalProcessing": "AlphaFloor8, source cell cropping with reviewed custom boundaries, constant source scale, per-row baseline offsets. No per-frame resizing or deformation.",
+  "sha256": "9932c423c8fdb7406840a9365fd8314fa833b1b615144c6612496b33f29b1706",
+  "staged": "reports/monster-frame-migration-20261110/staged/bloodZombie"
+}

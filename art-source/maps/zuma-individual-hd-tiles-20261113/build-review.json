@@ -1,0 +1,24 @@
+﻿{
+    "name":  "top-heroes-demo",
+    "platform":  "web-desktop",
+    "buildPath":  "project://build",
+    "outputName":  "woma-forest-hd-review",
+    "debug":  true,
+    "startScene":  "f01b4c8b-081a-43c0-8c21-20df5e761002",
+    "scenes":  [
+                   {
+                       "url":  "db://assets/scenes/Forest.scene",
+                       "uuid":  "f01b4c8b-081a-43c0-8c21-20df5e761002"
+                   }
+               ],
+    "sourceMaps":  true,
+    "md5Cache":  false,
+    "webOrientation":  "portrait",
+    "replaceSplashScreen":  true,
+    "packages":  {
+                     "web-desktop":  {
+                                         "useWebGPU":  false,
+                                         "embedWebDebugger":  false
+                                     }
+                 }
+}

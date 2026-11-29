@@ -1,0 +1,81 @@
+{
+  "route": "builtin imagegen only",
+  "generationCalls": 5,
+  "accepted": "creation/board-thicker.png",
+  "rawSha256": "123c0cfee3736af5f51c166ac5d899f8c196a2f639474dc78a6942123ce3ec9f",
+  "crop": [
+    163,
+    26,
+    1015,
+    1297
+  ],
+  "runtimeSize": [
+    515,
+    768
+  ],
+  "uniformScale": 0.234375,
+  "visibleSize": [
+    120.703125,
+    180.0
+  ],
+  "wholeSprite2x2DiamondMaxRatio": 0.8642082754930879,
+  "visibleCenter": [
+    3301.5,
+    3732.305194805195
+  ],
+  "sourceRedRect": [
+    [
+      3239.495457556257,
+      3612.71267432156
+    ],
+    [
+      3477.5662264633675,
+      3823.148446971897
+    ]
+  ],
+  "tileCenter": [
+    5,
+    3
+  ],
+  "groundContactSegment": {
+    "id": "noticeboard-base",
+    "kind": "segment",
+    "a": [
+      3253.1015625,
+      3817.992694805195
+    ],
+    "b": [
+      3349.4296875,
+      3768.164569805195
+    ],
+    "radius": 7
+  },
+  "newBlockedCells": [
+    [
+      117,
+      104
+    ],
+    [
+      118,
+      102
+    ],
+    [
+      118,
+      103
+    ],
+    [
+      118,
+      104
+    ],
+    [
+      119,
+      101
+    ],
+    [
+      119,
+      102
+    ]
+  ],
+  "purpose": "generic illegible ink; no title/trophy/medals/numbers, no click response or bubble; user chose thicker wood/posts",
+  "allOriginal93PropsAndFloorUnchanged": true
+}

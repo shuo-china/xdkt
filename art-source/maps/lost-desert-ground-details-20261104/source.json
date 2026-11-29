@@ -1,0 +1,41 @@
+{
+  "revision": "lost-desert-ground-details-20261104",
+  "userRequest": "部分区域地面太平，没有装饰；参照用户截图补景。",
+  "baseRevision": "lost-desert-empty-installed-20261104",
+  "runtimeChange": "assets/resources/data/maps/lost-desert.json only",
+  "nativeArtPolicy": "Existing native PNG bytes and foreground scale reused. Native low grasses, small cacti, sand ripples, pebbles and small bones added in irregular clusters; all old props, floors, roads, banks, collision and spawns retained.",
+  "nativePngsUnchanged": 330,
+  "originalPropsRetained": 1872,
+  "addedProps": 2897,
+  "props": 4769,
+  "rearDetails": 2222,
+  "objects": 2547,
+  "coverage": {
+    "samples": 2790,
+    "emptyViewsBefore": 260,
+    "emptyViewsAfter": 0,
+    "underTenBefore": 2246,
+    "underTenAfter": 0,
+    "minimumAfter": 10,
+    "medianBefore": 4.0,
+    "medianAfter": 22.0
+  },
+  "monsterCount": 0,
+  "generationCalls": 0,
+  "separatelyBilledAiApiCalls": 0,
+  "runtimeTSChanges": 0,
+  "newRuntimeFiles": 0,
+  "deletedRuntimeFiles": 0,
+  "demoWrites": 0,
+  "IAB": {
+    "refreshed": true,
+    "revisionConfirmed": "lost-desert-ground-details-20261104",
+    "propsConfirmed": 4769,
+    "monstersConfirmed": 0,
+    "heroPositionAndHpRetained": true,
+    "weaponAndOutfitRetained": true,
+    "screenshot": "iab-final.png"
+  },
+  "physicalPhoneTested": false,
+  "limits": "Coverage is a foot-point diagnostic over 2790 selected walkable camera centres, not a proof about every possible screenshot. Water/dust/fire remain static."
+}

@@ -1,0 +1,62 @@
+Project 背包与共用弹窗 — backpack-common-popups-20261101
+
+入口：http://127.0.0.1:9400/，底栏“装备”“技能”“商店”。
+按 equipment-layout-concept-v5.png 接入正式 Cocos UI，不再用调试下拉框充当游戏装备页面。
+
+功能与范围
+  装备：左右各四格，武器/衣服/左右手镯/左右戒指共六个可用槽；头盔、项链是锁定预留位。
+  四个分类，五列背包；点击物品只打开详情，详情按钮才执行穿戴。
+  饰品明确选择左手或右手，也能卸下对应槽；同一饰品仍可同时用于两侧。
+  武器、衣服只替换，不能卸为空。目录保持52件：18武器、8衣服、13手镯、13戒指。
+  详情显示原名称、类别、品阶、攻击上下限。背包只标已穿戴，不使用设计稿示例强化等级。
+  不显示战力、背包标题、容量/加号、强化/合成/图鉴按钮、伙伴/时装页签。
+  技能：原五开关及三主动技能CD/倍率，保留0<CD<=300秒、0<倍率<=100校验与project.combat存档。
+  商店：显示“商店尚未开放”。没有新增消费、掉落、数量、经验或经济规则。
+
+共用结构
+  ProjectUIState：单一EquipmentStore / CombatSettingsStore；兼容project.equipment与project.combat。
+  PopupManager：主面板切换、详情返回、资源初始化、业务订阅、输入拦截和加载失败重试。
+  PopupShell：九宫格奶油面板与内容节点，主面板贴底，详情居中；共用关闭/按钮皮肤。
+  EquipmentCell / EquipmentGrid：图标和标记共用，原生ScrollView+Mask，可见行格子池，分类切换不销毁整批节点。
+  CharacterPreview：独立Spine待机实例，换装同步，战斗角色不被移动或加入UI；不修改世界附件比例。
+  PauseController：popup与debug两个所有者；先取得新所有者再释放旧所有者，最后关闭才恢复战斗。
+  详情遮罩覆盖底栏，外侧点击/关闭/Esc只返回上一层；主面板时其他有效底栏可直接切换。
+  BottomNavigation.setOverride将暖金盾牌关闭按钮盖在当前入口，退出恢复原图；原底栏PNG和尺寸不变。
+  ProjectDebug保留工具外观，统一走共享状态/暂停服务，移除每帧只保留两类HUD节点的白名单。
+  游戏弹窗期间隐藏收起的调试按钮，避免遮挡右上装备格；退出恢复top96，打开仍top12。
+
+布局与真实素材
+  720设计宽，主面板宽704，上距146避让现有顶部HUD，下边96紧贴原底栏。
+  穿戴格124，行距8，上内边距16，列中心±268；预览固定等比0.58，所有144组合相同。
+  统一缩放按最长武器和最大翅膀校准，避免被两侧格子盖住；不同于设计示意人物的虚构装备比例。
+  背包112格、14间距、固定五列；视口填满剩余高度。短屏滚动，长屏多显示行，不放大格子。
+  入门棕、成长绿、进阶蓝、名器紫、王者/天龙金；名称仍用原数据。
+  顶部经验/金币/金元宝使用最新TopHud，初始依旧0。原96高底栏、104点击区保持。
+
+生产素材与来源
+  art-source/ui/backpack-common-popups-20261101/ 包含两张内置imagegen原输出、完整Prompt、source.json及技术参考说明。
+  popup-skin.png实际1122×1402，含20个框体/状态/图标；popup-courtyard.png实际1086×1448。
+  运行PNG、生成原稿、编译PNG字节一致，alpha原样保留。只用SpriteFrame矩形和九宫格，不绘制替代图标。
+  source.json记录原输出绝对路径、SHA、切片矩形、九宫格边距、Prompt和v5哈希。
+  reference/保留Lets-Go-Legends-Original的12份声明/伪代码及哈希，具体方法对应见implementation-reference.txt。
+  参考PanelBase/PanelManager生命周期与返回栈、GScroll/CellEquipment池、PartWorldPlayerImage展示职责。
+  这些是恢复的声明和伪代码，Project是Cocos职责实现，不声称直接运行原Unity工程。
+
+验证入口
+  npm run build：Creator 3.8.8返回36，随后finish-build。
+  npm run typecheck；npm test；npm run verify:resources。
+  npm run test:popups：Chrome/Edge，1280×900、390×844、320×844、320×568。
+  npm run test:popup-previews：各144武器/衣服组合，真实GPU UV、固定缩放、世界骨骼/比例和背饰边界。
+  npm run test:popup-cancel：原生触屏touchCancel、无误穿戴/移动、复用池/皮肤、隐藏取消订阅。
+  npm run test:browser；npm run test:skills；npm run test:release；npm run test:navigation；npm run test:top-hud。
+  python -X utf8 tools/popup-record.py：原运行文件变化与全部236编译PNG一致性核验。
+  报告/截图：reports/backpack-common-popups-20261101/；视觉对照：design-qa.md顶部。
+
+改动边界
+  本任务接入触及原641份运行文件中的DemoGame.ts、ProjectDebug.ts、BottomNavigation.ts三份；同期改动另计见后。
+  新增四个脚本及meta、两张生产PNG及meta、切片JSON及meta，共14份运行文件。
+  本任务未改Battle.ts、Equipment.ts、SkillConfig.ts、52项攻击值、人物/武器/衣服/怪物/技能素材或Demo。
+  同期“修正Project背包装备尺寸展示”另行修改目录显示元数据及EquipmentViews/PopupSkin：全部装备改用共同0.37原图密度，武器分别定角与居中。本任务保留该修正。
+  同期刺杀效果任务共享DemoGame.ts，其方向/命中线修改保留，不归为本任务的战斗修改。
+  因而当前合并工作区与本任务开始相比为4个既有文件变化、637个保持（含外部目录修改）；本任务自身为上列3个原文件。
+  当前目录仍是可选装备集合，不代表持有数量，不引入Demo技能等级系统。

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "wing-free",
+    "file": "parts/wing-free.png",
+    "source": "source/parts-core-generated.png",
+    "sourceBox": [
+      123,
+      18,
+      617,
+      543
+    ],
+    "anatomy": "角色右侧/画面左侧翼",
+    "parent": "back",
+    "anchor": [
+      447,
+      302
+    ],
+    "position": [
+      555,
+      420
+    ],
+    "scale": 0.92,
+    "size": [
+      494,
+      525
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "aa93bc39c38dc3f6179854891d7d499111c4d6301515fa853c9b18b4fbd42fdf",
+    "sha256": "3cdbe4759b36e2c2c64e688c59d01a30173f7a9830f84f2574ffc8d40cb294f3",
+    "mesh": "continuous wing fan mesh",
+    "joint": [
+      360,
+      50
+    ],
+    "tip": [
+      15,
+      500
+    ],
+    "blendRadius": 110
+  },
+  {
+    "id": "wing-weapon",
+    "file": "parts/wing-weapon.png",
+    "source": "source/parts-core-generated.png",
+    "sourceBox": [
+      819,
+      23,
+      1308,
+      542
+    ],
+    "anatomy": "角色左侧/画面右侧翼",
+    "parent": "back",
+    "anchor": [
+      31,
+      297
+    ],
+    "position": [
+      780,
+      430
+    ],
+    "scale": 0.92,
+    "size": [
+      489,
+      519
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "1ede05d4e21e01240cb7d7dc3de8320b3928a3587460428c42c75a95caaff1ff",
+    "sha256": "62d642a00f88309cc79438a0b7835a40a9bf7e33925ac09ab6a6dfa65ec9ac31",
+    "mesh": "continuous wing fan mesh",
+    "joint": [
+      135,
+      50
+    ],
+    "tip": [
+      470,
+      500
+    ],
+    "blendRadius": 110
+  },
+  {
+    "id": "body-core",
+    "file": "parts/body-core.png",
+    "source": "source/core-continuous-generated.png",
+    "sourceBox": [
+      218,
+      52,
+      893,
+      1354
+    ],
+    "anatomy": "连续龙首、头颈、胸腹与腰部，颈骨柔性变形",
+    "parent": "root",
+    "anchor": [
+      397,
+      833
+    ],
+    "position": [
+      710,
+      669
+    ],
+    "scale": 0.48,
+    "size": [
+      675,
+      1302
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "5f32b0d02683d147023be24cf009be1e868ee863b6cd5c646a69ce723d7a8463",
+    "sha256": "212d385a54bb4a378e785f219460da63ba90b9804fce95dc30ef50bc9f38b098",
+    "mesh": "continuous head-neck-chest mesh; smooth neck weights",
+    "neck": [
+      397,
+      403
+    ],
+    "neckBlend": 70
+  },
+  {
+    "id": "loincloth",
+    "file": "parts/loincloth.png",
+    "source": "source/core-continuous-generated.png",
+    "sourceBox": [
+      516,
+      858,
+      785,
+      1354
+    ],
+    "anatomy": "腰间垂布前层，原核心裁片",
+    "parent": "root",
+    "anchor": [
+      99,
+      27
+    ],
+    "position": [
+      710,
+      669
+    ],
+    "scale": 0.48,
+    "size": [
+      269,
+      496
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "651a9dc2b2f1db2bdf10be15969977b5db45d970806a6c30f9ba20a2ce276ca5",
+    "sha256": "370fe09bc938d54ee18445e9a35c2e1c68a716dc49d379d2a86b19b5f88a71e3"
+  },
+  {
+    "id": "arm-free",
+    "file": "parts/arm-free.png",
+    "source": "source/parts-limbs-generated.png",
+    "sourceBox": [
+      99,
+      20,
+      472,
+      706
+    ],
+    "anatomy": "角色右臂/画面左侧近臂/空手",
+    "parent": "chest",
+    "anchor": [
+      224,
+      197
+    ],
+    "position": [
+      506,
+      490
+    ],
+    "scale": 0.7,
+    "size": [
+      373,
+      686
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "2c1f050b1284ddb9d16f4532ee688ba28d2e28878d9cd06931b7aebe626975ac",
+    "sha256": "090a30072510bb8169b4e4accbb0adfa8f691c58bbcde9354d92f7b735d6f74c",
+    "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+    "joint": [
+      136,
+      345
+    ],
+    "tip": [
+      118,
+      518
+    ],
+    "blendRadius": 38
+  },
+  {
+    "id": "arm-weapon",
+    "file": "parts/arm-weapon.png",
+    "source": "source/parts-limbs-generated.png",
+    "sourceBox": [
+      605,
+      91,
+      1036,
+      548
+    ],
+    "anatomy": "角色左臂/画面右侧远臂/持戟",
+    "parent": "chest",
+    "anchor": [
+      113,
+      124
+    ],
+    "position": [
+      855,
+      491
+    ],
+    "scale": 0.72,
+    "size": [
+      431,
+      457
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "5b9810152790cd25ccc4b60fd8af7ac93156901df5735b17c30ba3739f6066fb",
+    "sha256": "285d3efbf7e866e9ccefbe1f7057d6ace3e2cede00f51474e4a3d2d09ef233a5",
+    "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+    "joint": [
+      150,
+      314
+    ],
+    "tip": [
+      325,
+      338
+    ],
+    "blendRadius": 42,
+    "grip": [
+      325,
+      338
+    ]
+  },
+  {
+    "id": "leg-near",
+    "file": "parts/leg-near.png",
+    "source": "source/parts-limbs-generated.png",
+    "sourceBox": [
+      1169,
+      84,
+      1494,
+      684
+    ],
+    "anatomy": "角色右腿/画面左侧近腿",
+    "parent": "pelvis",
+    "anchor": [
+      168,
+      80
+    ],
+    "position": [
+      603,
+      696
+    ],
+    "scale": 0.55,
+    "size": [
+      325,
+      600
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "e54ac7d58cece7ee8a12cd534b450e0be8eec0ada6743ab8bc1bdf893480a28b",
+    "sha256": "b2d9e2e65257d369db81482013f846f5822b7af04e19b83d283acd287a6421e4",
+    "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+    "joint": [
+      177,
+      268
+    ],
+    "tip": [
+      166,
+      596
+    ],
+    "blendRadius": 45
+  },
+  {
+    "id": "leg-far",
+    "file": "parts/leg-far.png",
+    "source": "source/parts-limbs-generated.png",
+    "sourceBox": [
+      1714,
+      100,
+      2089,
+      659
+    ],
+    "anatomy": "角色左腿/画面右侧远腿",
+    "parent": "pelvis",
+    "anchor": [
+      150,
+      90
+    ],
+    "position": [
+      817,
+      710
+    ],
+    "scale": 0.55,
+    "size": [
+      375,
+      559
+    ],
+    "rotation": 0,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "a109b5620677d381babbb52bcf752c51fa2a03cd47c33555ea25ea579ed1b2b1",
+    "sha256": "76a63964d79a9e5a89f7a8b1c9a637cae6531a80d7f3b2de5fad6c32ff4cfac8",
+    "mesh": "continuous 14x28 triangular mesh; two-bone skinning",
+    "joint": [
+      210,
+      235
+    ],
+    "tip": [
+      250,
+      554
+    ],
+    "blendRadius": 46
+  },
+  {
+    "id": "halberd",
+    "file": "parts/halberd.png",
+    "source": "source/weapon-a1.png",
+    "sourceBox": [
+      342,
+      39,
+      684,
+      1506
+    ],
+    "anatomy": "独立长戟，绑定左手握点",
+    "parent": "arm-weapon",
+    "anchor": [
+      168,
+      881
+    ],
+    "position": [
+      0,
+      0
+    ],
+    "scale": 0.65,
+    "size": [
+      342,
+      1467
+    ],
+    "rotation": 0.8,
+    "alphaPreserved": true,
+    "sourceRGBAsha256": "a07e0383886318af382e72e02da7ea128eea0ae278c7a529e14d06a6391aa31f",
+    "sha256": "4c806fa4b1106c6a225310805f724a1656215b2c3ae28ccd88454f78b675e745",
+    "grip": [
+      168,
+      881
+    ],
+    "shaftAxis": [
+      0,
+      -1
+    ]
+  }
+]

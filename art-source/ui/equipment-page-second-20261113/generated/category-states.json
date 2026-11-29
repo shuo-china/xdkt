@@ -1,0 +1,194 @@
+{
+  "size": [
+    1254,
+    1254
+  ],
+  "sha256": "17c7b58c96fdcf9ac8315c994e0a3515b2f21de7e386512f5585d3bb9f787b77",
+  "alphaThreshold": 3,
+  "frames": {
+    "weapon-normal": {
+      "rect": [
+        47,
+        84,
+        554,
+        198
+      ],
+      "visibleRect": [
+        50,
+        87,
+        548,
+        192
+      ],
+      "area": 99979
+    },
+    "weapon-selected": {
+      "rect": [
+        650,
+        85,
+        556,
+        198
+      ],
+      "visibleRect": [
+        653,
+        88,
+        550,
+        192
+      ],
+      "area": 100424
+    },
+    "outfit-normal": {
+      "rect": [
+        48,
+        318,
+        555,
+        198
+      ],
+      "visibleRect": [
+        51,
+        321,
+        549,
+        192
+      ],
+      "area": 100624
+    },
+    "outfit-selected": {
+      "rect": [
+        647,
+        319,
+        559,
+        197
+      ],
+      "visibleRect": [
+        650,
+        322,
+        553,
+        191
+      ],
+      "area": 100690
+    },
+    "bracelet-normal": {
+      "rect": [
+        47,
+        551,
+        554,
+        198
+      ],
+      "visibleRect": [
+        50,
+        554,
+        548,
+        192
+      ],
+      "area": 100504
+    },
+    "bracelet-selected": {
+      "rect": [
+        647,
+        552,
+        559,
+        200
+      ],
+      "visibleRect": [
+        650,
+        555,
+        553,
+        194
+      ],
+      "area": 101283
+    },
+    "ring-normal": {
+      "rect": [
+        47,
+        785,
+        555,
+        199
+      ],
+      "visibleRect": [
+        50,
+        788,
+        549,
+        193
+      ],
+      "area": 100388
+    },
+    "ring-selected": {
+      "rect": [
+        649,
+        786,
+        558,
+        198
+      ],
+      "visibleRect": [
+        652,
+        789,
+        552,
+        192
+      ],
+      "area": 100685
+    },
+    "necklace-normal": {
+      "rect": [
+        47,
+        1016,
+        555,
+        198
+      ],
+      "visibleRect": [
+        50,
+        1019,
+        549,
+        192
+      ],
+      "area": 100245
+    },
+    "necklace-selected": {
+      "rect": [
+        648,
+        1017,
+        558,
+        196
+      ],
+      "visibleRect": [
+        651,
+        1020,
+        552,
+        190
+      ],
+      "area": 99878
+    }
+  },
+  "stats": {
+    "weapon-normal": {
+      "outsideLargestAlphaGt3": 464
+    },
+    "weapon-selected": {
+      "outsideLargestAlphaGt3": 582
+    },
+    "outfit-normal": {
+      "outsideLargestAlphaGt3": 221
+    },
+    "outfit-selected": {
+      "outsideLargestAlphaGt3": 52
+    },
+    "bracelet-normal": {
+      "outsideLargestAlphaGt3": 402
+    },
+    "bracelet-selected": {
+      "outsideLargestAlphaGt3": 69
+    },
+    "ring-normal": {
+      "outsideLargestAlphaGt3": 399
+    },
+    "ring-selected": {
+      "outsideLargestAlphaGt3": 476
+    },
+    "necklace-normal": {
+      "outsideLargestAlphaGt3": 136
+    },
+    "necklace-selected": {
+      "outsideLargestAlphaGt3": 495
+    }
+  },
+  "source": "built-in image_gen; raw unmodified PNG",
+  "notes": "Largest connected component bbox with 3px protection. Alpha<=3 background dust may be cleaned in derived runtime atlas; preserve this raw PNG."
+}

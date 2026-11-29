@@ -1,0 +1,19 @@
+Project人物面板确认稿原图拆件修正：character-panel-faithful-20261104
+
+用户指出上一版未1:1复刻，故替代 character-panel-installed-20261104 的通用院落/边框/新绘近似图标做法，旧素材保留但人物页不再使用其近似皮肤。
+直接测量853×1844确认稿，生成32帧图集。原图标题、文字字形、图标、分隔线和人物页选中底栏拆件使用；主框/天空院落/纸面保留原图，只在人物/动态数值遮挡区、用户要求删去的标题剑和设计示例脚注处使用清理补片。内置image_gen仅1次背景清理供体，0单独计费API；完整提示和原始输出留档。不可声称无法看见的被遮挡背景“恢复原始纹理”。
+
+角色继续是独立原生Spine预览，随当前装备与背饰；不是把生成稿人物贴成静态画。实际等级/最大生命/攻击/防御/暴击/攻速/移动/经验百分比独立显示，不写示例Lv25/150HP/32攻击。战斗和装备/掉落/回血石数值不改，只将暴击率和攻速格式对齐到一位小数。
+保留用户所有删减：无勇者/换装按钮/属性来源，生命只显示最大值，无当前生命分数和血条，基础属性两侧无装饰剑，攻击属性图标里的剑保留。
+
+短屏整体等比缩放，保持原图部件比例。390×844中30部件运行矩形相对原图坐标最大误差2.273736754432321e-13 CSS px；是布局测量，不是整屏像素一致声明。静态原图裁片逐项验证，标题外轮廓alpha按原图裁切。两像素边缘扩展消除图集线性过滤暗框；点击矩形按真实框宽修正，点窗外关闭恢复。
+当前装备原生人物/真实数据与设计示例不同；完整对照comparison-current.png，临时布衣木剑对照comparison-basic.png，临时换装均恢复原存档。
+
+Creator36/finish-build/typecheck/完整npm/1622资源/编译图集源字节一致/1703运行文件导出安装幂等通过。
+IAB四尺寸390×844、320×568、320×844、1280×900，加载取消/错误重试/真实穿戴同步/四页切换/暂停/Esc/点窗外/底部关闭/拖动取消/独立暂停所有者通过，144衣服武器组合预览通过。森林和蜈蚣洞新版本通过，warn/error日志0。IAB不支持模拟触屏，本轮无物理手机或独立Chrome/Edge验证。
+本轮自身4既有运行TS改、新增7运行文件，1696基线1692保持，无删除，总1703。0自身Demo写入；同期盟重世界地图/祖玛方形地面等独立变化按scope单列保留，不能据本报告覆盖它们。
+
+权威art-source/ui/character-panel-active.json指向本版；源/完整Prompt/供体/修补遮罩/32组件/坐标/原图在同名art-source。
+工具python -X utf8 tools/character-panel-faithful.py export/install/verify/compiled/scope/rebuildcheck；旧安装器拒绝覆盖本版。npm run test:character跟随本版。CUA browser/preview mjs继续复用。
+reports/character-panel-faithful-20261104含源对照、四尺寸、144组合、source-alignment与summary；root design-qa.md替代上一版被用户否定的验收记录。
+入口9400/?map=noviceCamp&rev=character-panel-faithful-20261104，底部人物。

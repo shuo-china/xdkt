@@ -1,0 +1,37 @@
+圣战项链接入 Project：shengzhan-necklace-installed-20261103
+
+入口：http://127.0.0.1:9400/?rev=shengzhan-necklace-installed-20261103
+底栏“装备” → 第五个项链分类 → 圣战项链。
+
+直接采用本聊天确认的 248×200 RGBA 素材，接入新增生图 0 次。
+图鉴 items_229 非透明主体 31×25，固定 8 倍，四周无透明外边距。
+确认图、归档母版、运行 PNG 和 Creator 编译 PNG 的 SHA256 一致：
+2a6183830ff22c4cb7d4079d7d501fee4cd372831b2a85705d06154c89c8d944
+ID：necklace-shengzhan-necklace-8x-20261103。
+
+复用既有项链分类、项链槽、详情、穿戴/卸下、调试选择及 localStorage 刷新恢复。
+初始不自动穿戴；显示基准 400×400，朝向 0°，公共 y=-2。
+背包图标 69.44×56、穿戴槽 76.88×62、详情 130.2×105；不新增逐件倍率或偏移。
+掉落沿用非武器 .38 密度，图标 94.24×76，共用既有挂点和 2.2 秒时序。
+品质未指定，使用现有普通显示回退，不创建品级光柱。
+攻击 3–6，来自图鉴已存在的 reference_item_mapping.json，另以图鉴原引用版本的 OpenMir2 配置核对。
+已保存原始 JSON 与本地映射快照。没有猜测属性或修改其余装备数值。
+来源：https://raw.githubusercontent.com/debugeek/OpenMir2/9f3b9b6ef4dd4510a6c182f6ba39d555bcd8df63/configs/items/accessories/%E5%9C%A3%E6%88%98%E9%A1%B9%E9%93%BE.json
+
+权威：art-source/accessories/necklaces-active.json 的 sources 保留各项链登记。
+本项源图、完整 Prompt、生成原稿、原 items、画风参考、来源快照与 registration.json：
+art-source/accessories/shengzhan-necklace-installed-20261103/。
+工具：python -X utf8 tools/shengzhan-necklace.py prepare|install|verify|compiled|scope（prepare 仅首次）。
+专项浏览器：NECKLACE_VERSION=shengzhan-necklace-installed-20261103、NECKLACE_ID=necklace-shengzhan-necklace-8x-20261103，运行 tools/ghost-necklace-browser-test.cjs。
+
+本项只新增目录记录及 PNG/meta；本任务没有修改运行 TS 或向 Demo 写入。
+捕获基线时已有 55 条记录；同时进行其他项链接入，最终检查为 60 件、8 条项链。
+原 55 条记录逐字段保持，共用显示配置保持；同期新增项链和未知属性支持的四份 TS 修改均保留。
+并发变更单独记于 scope.json，不能将本轮运行目录所有差异归为圣战项链。
+
+验证通过：Creator exit36 与 finish-build、typecheck、完整 npm test、834资源核验、全部8项链编译PNG字节一致。
+第一次共享构建遇到临时导出文件 ENOENT，重新构建成功，保存成功构建日志。
+Chrome/Edge 各 1280×900、390×844、320×568，共6组：真实鼠标/模拟触屏点击、格子/详情/穿戴几何、穿戴卸下、攻击范围、刷新恢复、调试同步、掉落预览均通过。
+6组当前60件装备共360次掉落布局/生命周期检查、12次同ID真实击杀/重生通过，页面错误0。
+已目视检查390背包、详情和掉落截图；未测物理手机。
+报告：reports/shengzhan-necklace-installed-20261103/，含 summary.json、browser-validation.json、scope.json、来源基线、构建日志及24张浏览器截图。

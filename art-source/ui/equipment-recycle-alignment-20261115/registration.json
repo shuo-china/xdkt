@@ -1,0 +1,52 @@
+{
+  "revision": "equipment-recycle-alignment-20261115",
+  "request": "入门至天龙整组水平居中，上方减少留白；缩小金币图标并收紧图文间距，统一垂直对齐。",
+  "runtime": {
+    "assets/scripts/EquipmentRecyclePanel.ts": "1b99a5adf42164f332008b3a9f79b5f257f5d607c11a4ccf271a767e520ba870"
+  },
+  "geometry": {
+    "tierCenterX": 512,
+    "tierY": 180,
+    "previousTierY": 228,
+    "yuanbaoMaxSize": 96,
+    "coinMaxSize": 72,
+    "previousCoinMaxSize": 104,
+    "currencyCenterY": 1284,
+    "iconValueGap": 14,
+    "valueAlignment": "left; vertical center"
+  },
+  "scope": {
+    "ownChanged": [
+      "assets/scripts/EquipmentRecyclePanel.ts"
+    ],
+    "ownAdded": [],
+    "ownDeleted": [],
+    "concurrentChanged": [
+      "assets/scripts/MembershipUpgradePanel.ts",
+      "assets/scripts/ModalTemplate.ts",
+      "assets/scripts/PopupManager.ts",
+      "assets/scripts/PopupSkin.ts",
+      "assets/scripts/SkillListPanel.ts"
+    ],
+    "allAdded": [],
+    "allDeleted": [],
+    "unchangedPNG": 4225
+  },
+  "validation": {
+    "typecheck": "pass",
+    "npmTest": "pass",
+    "creator": "exit36 + finish-build pass",
+    "compiled": "78 complete TS, 31 complete JSON and 718 preserved concurrent PNG match current source",
+    "browser": "390x844, 320x568, 430x932, 1280x900; 24 category clicks; clear/action/close/pause; all storage unchanged after reload; zero errors/warnings",
+    "economy": "isolated QA save: six real owned items selected by tier, cell selection, clear, quote values and actual payout pass"
+  },
+  "limitations": [
+    "No physical phone test; independent automated Chrome contexts only."
+  ],
+  "artGeneration": 0,
+  "evidence": {
+    "browser": "reports/equipment-recycle-alignment-20261115/browser.json",
+    "economy": "reports/equipment-recycle-alignment-20261115/economy-qa.json",
+    "preview": "reports/equipment-recycle-alignment-20261115/after-390.png"
+  }
+}

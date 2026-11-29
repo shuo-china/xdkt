@@ -1,0 +1,136 @@
+{
+  "mode": "d2",
+  "installed": false,
+  "frames": [
+    {
+      "name": "die_00",
+      "sourceCrop": [
+        40,
+        34,
+        394,
+        417
+      ],
+      "pixelSize": [
+        266,
+        288
+      ],
+      "worldBodyHeight": 576.0
+    },
+    {
+      "name": "die_01",
+      "sourceCrop": [
+        47,
+        59,
+        388,
+        417
+      ],
+      "pixelSize": [
+        256,
+        269
+      ],
+      "worldBodyHeight": 538.0
+    },
+    {
+      "name": "die_02",
+      "sourceCrop": [
+        52,
+        98,
+        406,
+        417
+      ],
+      "pixelSize": [
+        266,
+        240
+      ],
+      "worldBodyHeight": 480.0
+    },
+    {
+      "name": "die_03",
+      "sourceCrop": [
+        47,
+        145,
+        428,
+        420
+      ],
+      "pixelSize": [
+        286,
+        207
+      ],
+      "worldBodyHeight": 414.0
+    },
+    {
+      "name": "die_04",
+      "sourceCrop": [
+        25,
+        157,
+        422,
+        407
+      ],
+      "pixelSize": [
+        299,
+        188
+      ],
+      "worldBodyHeight": 376.0
+    },
+    {
+      "name": "die_05",
+      "sourceCrop": [
+        23,
+        197,
+        422,
+        409
+      ],
+      "pixelSize": [
+        300,
+        159
+      ],
+      "worldBodyHeight": 318.0
+    },
+    {
+      "name": "die_06",
+      "sourceCrop": [
+        15,
+        242,
+        430,
+        412
+      ],
+      "pixelSize": [
+        312,
+        128
+      ],
+      "worldBodyHeight": 256.0
+    },
+    {
+      "name": "die_07",
+      "sourceCrop": [
+        18,
+        266,
+        432,
+        412
+      ],
+      "pixelSize": [
+        311,
+        110
+      ],
+      "worldBodyHeight": 220.0
+    }
+  ],
+  "uniformSourceScale": 0.7519582245430809,
+  "referenceBodyHeight": 144,
+  "targetResourceStandingHeight": 288,
+  "worldHeight": 576.0,
+  "pixelToWorld": 2.0,
+  "worldRatioAllActions": 1.267605633802817,
+  "nonDeathPixelProof": "all old regions byte-identical",
+  "nonDeathTimelineProof": "idle/move/attack unchanged",
+  "noHurt": true,
+  "facing": "whole-frame mirrored right to runtime left",
+  "alphaFloor": 32,
+  "duration": 1.12,
+  "finalHold": "die_07",
+  "sourceHashes": {
+    "BloodZombieFrames.png": "bb36b5636766ab164ad64307bb1fccae6cdd2c497043a915f2a1bc35d3ec3278",
+    "BloodZombieFramesPixels.atlas": "d2c8a66923be8b19f535ebc1776e1e4edf6739037889ff821a9ea29a3e6eaf3e",
+    "BloodZombieFramesPixels.json": "11563e780f65fb2f0b3394dc5b11ae8b75c038aa3cc3de524f3bc4221a6bdd01"
+  }
+}

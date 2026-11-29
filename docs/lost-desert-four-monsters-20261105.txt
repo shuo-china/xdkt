@@ -1,0 +1,10 @@
+Project迷失沙漠四怪接入 — 2026-11-05
+用户要求：红野猪、黑野猪、白野猪、黑色恶蛆放到沙漠。沿上轮各一的方式，本轮明确告知先各一只；采用原Demo沙漠四个出生点，红77.75/24.25，黑-9.25/11.25，白67.75/80.25，恶蛆-56.25/-20.75。原第三狼点48.75/-16.75未使用，不多加数量。
+迷失沙漠mode由safe改field，覆盖此前不要怪物的旧要求。保留当前lost-desert-ground-details-20261104地面装饰版、全部场景/碰撞/人物出生与330PNG，不按旧空图重装。森林和蜈蚣洞五种各一、火龙峡谷空图保持。
+三猪直接Demo当前Pixels JSON/atlas/PNG九份资源原字节；目录与像素尺度同源，0生图/API。黑色恶蛆直接复用上一轮Project资源。三猪战斗ID610110/610111/610112、HP150/攻击8/速度1.55/400ms命中与原4/3播放沿用；无独立hurt动画，保留原受击闪色，恶蛆hurt保持。原2.2秒掉落/5秒重生沿用，未新增掉率、经验或经济规则。
+自身6运行改（Battle/MonsterConfig两TS及四JSON）、21资源新增、0删除；DemoGame.ts及其它既有美术保持。Demo未写入。
+验证：typecheck/完整npm/蜈蚣洞五怪回归/四怪独立攻击伤害死亡重生/半径.65连通200013格及四点可达通过；Creator36/finish-build、3086全局资源、九编译资源+四JsonAsset+三TS完整源码一致通过。
+IAB主9400：四怪真实渲染、原生调试入口及各一阵容文本；程序驱动实际战斗事件管线四种各300ms死亡/5300ms重生/5600ms再死亡、两次掉落、恶蛆受击恢复、三猪4/3播放通过，project存储不变。390×844/320×568实际CSS重载成功，QA最终error/warn0。初轮测试脚本语法与float32精确比较失败已记录并修正；最终通过不算初轮通过。未测实体手机/独立ChromeEdge全套/原生触摸。
+权威art-source/monsters/desert-four-active.json；地图active保留地表revision/source/recipe，新增rosterRevision/rosterSource。本轮源、代码、运行快照/文档/报告同名，tools/desert-four-monsters.py verify/compiled/scope。旧lost-desert和details工具检查跟随新版本，旧install/assemble继续拒绝覆盖当前新阵容。
+
+最终正式页面lostDesert/field/mixed，四种各1，error/warn0，651×622CSS DPR3；原井中月/战神盔甲保持，QA页关闭、视口重置。见iab-final-state.json与iab-final.png。

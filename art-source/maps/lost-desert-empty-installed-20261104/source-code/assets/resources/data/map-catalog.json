@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "defaultId": "noviceCamp",
+  "maps": [
+    {
+      "id": "noviceCamp",
+      "name": "新手森林",
+      "resource": "data/maps/novice-camp",
+      "mode": "field",
+      "description": "湖泊与林间道路相连，栖息着鸡、鹿、红蛇和羊。"
+    },
+    {
+      "id": "centipedeCave",
+      "name": "蜈蚣洞",
+      "resource": "data/maps/centipede-cave",
+      "mode": "field",
+      "description": "石笋洞壁与地下积水之间，栖息着钳虫、蠕虫和蜘蛛。"
+    },
+    {
+      "id": "lostDesert",
+      "name": "迷失沙漠",
+      "resource": "data/maps/lost-desert",
+      "mode": "safe",
+      "description": "沙地、水岸、岩群与古老遗迹相连；无怪物，自由探索。"
+    }
+  ]
+}

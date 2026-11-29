@@ -1,0 +1,392 @@
+{
+  "weapon": "王者之刃",
+  "version": "20261028-v2",
+  "generator": "built-in image_gen",
+  "status": "新绘制完成；最终尺寸已复测，握段长度误差小于1最终像素。",
+  "coordinate_system": "左上角为原点、x向右、y向下；裁后握点=裁前握点-裁切偏移；归一化为x/图宽、y/图高。",
+  "reference_measurements": {
+    "weapon": "王者之刃",
+    "source_frame": 1420,
+    "source_binding_status": "多源冲突参考",
+    "source_note": "使用图鉴当前展示的1420图；不同公开参考存在图号冲突，非当前服务器确认。",
+    "preprocess": "preprocess.json",
+    "reference_scale": 1,
+    "wood_length_px": 63,
+    "target_length_px": 125,
+    "wood_axis": [
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        63
+      ]
+    ],
+    "target_axis": [
+      [
+        23,
+        0
+      ],
+      [
+        23,
+        125
+      ]
+    ],
+    "body_region_y": [
+      0,
+      90
+    ],
+    "representative_width_rows": [
+      30,
+      60
+    ],
+    "reference_body_width_px": 19,
+    "reference_body_max_width_px": 33,
+    "reference_guard_width_px": 46,
+    "measurement": "预处理后alpha>=128，主体中间三分之一区域横截面跨度中位数；手、护手、握段与柄尾不计入主体宽度。",
+    "uncertainty_source_px": 1,
+    "r": 1.9841269841269842,
+    "wood_final_length_px": 192,
+    "final_length_px": 381,
+    "body_width_multiplier": 1.2,
+    "final_body_width_exact_px": 69.4944,
+    "final_body_width_rounded_px": 69,
+    "final_crown_width_exact_px": 120.7008,
+    "grip_master": "E:/game/outputs/木剑-木剑192-主体2-20261028/木剑.png",
+    "grip_width_px": 11,
+    "grip_contact_length_px": 31.25885558583107,
+    "generation": "Fresh built-in image_gen drawing; no prior generated King's Blade used as input."
+  },
+  "preprocess": "preprocess.json",
+  "grip_basis": "192px木剑实际成品掌触段11×31.2588556px；原图手部遮挡不作为可见握段测量。",
+  "export_method": "保留image_gen生成内容与透明通道；仅去除alpha<8的近透明噪点、裁切透明边、整图等比缩小，整数宽度取整；缩小后alpha<16的微弱振铃归零；没有局部拉伸或代码重绘。",
+  "images": [
+    {
+      "file": "王者之刃-首稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        511.5,
+        1312.5
+      ],
+      "grip_normalized": [
+        0.49951171875,
+        0.8544921875
+      ],
+      "contact_region_y": [
+        1246,
+        1379
+      ],
+      "contact_length_px": 133,
+      "grip_width": {
+        "median": 59.0,
+        "min": 58,
+        "max": 61,
+        "rows": [
+          1260,
+          1360
+        ],
+        "alpha_threshold": 128,
+        "center_x": 511.5
+      },
+      "measurement_note": "逐图目视定位上下金属环之间的实际掌触段；边界读数约±2原稿px。",
+      "sha256": "04521a8586506826b1679ef5ee6850b018be7d5c36ad72bbdf03f1dba4c9a365"
+    },
+    {
+      "file": "王者之刃-二稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512.5,
+        1303.5
+      ],
+      "grip_normalized": [
+        0.50048828125,
+        0.8486328125
+      ],
+      "contact_region_y": [
+        1246,
+        1361
+      ],
+      "contact_length_px": 115,
+      "grip_width": {
+        "median": 55,
+        "min": 55,
+        "max": 55,
+        "rows": [
+          1260,
+          1345
+        ],
+        "alpha_threshold": 128,
+        "center_x": 512.5
+      },
+      "measurement_note": "逐图目视定位上下金属环之间的实际掌触段；边界读数约±2原稿px。",
+      "sha256": "fb6e5dcbe8bb5e0c1e4626300460de0ddc4670ef78e5ccedbcccad4a77da0763"
+    },
+    {
+      "file": "王者之刃-三稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512.5,
+        1280.5
+      ],
+      "grip_normalized": [
+        0.50048828125,
+        0.8336588541666666
+      ],
+      "contact_region_y": [
+        1219,
+        1342
+      ],
+      "contact_length_px": 123,
+      "grip_width": {
+        "median": 57.0,
+        "min": 57,
+        "max": 57,
+        "rows": [
+          1240,
+          1320
+        ],
+        "alpha_threshold": 128,
+        "center_x": 512.5
+      },
+      "measurement_note": "逐图目视定位上下金属环之间的实际掌触段；边界读数约±2原稿px。",
+      "sha256": "3b56e3dae15323c41d3994916c23ec6c128972a1a18361b437fe98f836b9532a"
+    },
+    {
+      "file": "王者之刃-四稿.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        512.5,
+        1280.5
+      ],
+      "grip_normalized": [
+        0.50048828125,
+        0.8336588541666666
+      ],
+      "contact_region_y": [
+        1220,
+        1341
+      ],
+      "contact_length_px": 121,
+      "grip_width": {
+        "median": 43,
+        "min": 43,
+        "max": 45,
+        "rows": [
+          1235,
+          1320
+        ],
+        "alpha_threshold": 128,
+        "center_x": 512.5
+      },
+      "measurement_note": "逐图目视定位上下金属环之间的实际掌触段；边界读数约±2原稿px。",
+      "sha256": "bddc0fc15392f9d455db7129d59e223ea8beae791cd549c8dab83ef5dd91ab8a"
+    },
+    {
+      "file": "王者之刃-高清裁切.png",
+      "size": [
+        609,
+        1501
+      ],
+      "crop_offset": [
+        208,
+        9
+      ],
+      "grip_center_px": [
+        304.5,
+        1271.5
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8471019320453032
+      ],
+      "source": "王者之刃-四稿.png",
+      "crop_box": [
+        208,
+        9,
+        817,
+        1510
+      ],
+      "grip_before_crop": [
+        512.5,
+        1280.5
+      ],
+      "contact_region_y": [
+        1211,
+        1332
+      ]
+    },
+    {
+      "file": "王者之刃.png",
+      "size": [
+        155,
+        381
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        77.5,
+        322.7458361092605
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8471019320453032
+      ],
+      "source": "王者之刃-高清裁切.png",
+      "grip_before_crop": [
+        77.5,
+        322.7458361092605
+      ],
+      "contact_region_y": [
+        307.3890739506995,
+        338.10259826782146
+      ],
+      "contact_length_px": 30.713524317121937,
+      "grip_width": {
+        "median": 11,
+        "min": 11,
+        "max": 11,
+        "rows": [
+          312,
+          333
+        ],
+        "alpha_threshold": 128,
+        "center_x": 77.5
+      },
+      "body_width": {
+        "median": 69.0,
+        "min": 69,
+        "max": 71,
+        "rows": [
+          86,
+          174
+        ],
+        "alpha_threshold": 128,
+        "center_x": 77.5
+      },
+      "scale_x": 0.2545155993431856,
+      "scale_y": 0.25383077948034644,
+      "alpha_bbox": [
+        0,
+        0,
+        155,
+        381
+      ],
+      "crop_coordinate_space": "高清裁切图按等比缩小并取整宽度后的画布；原稿裁切偏移另见高清裁切记录。"
+    },
+    {
+      "file": "王者之刃-2倍预览.png",
+      "size": [
+        310,
+        762
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        155.0,
+        645.491672218521
+      ],
+      "grip_normalized": [
+        0.5,
+        0.8471019320453032
+      ],
+      "source": "王者之刃.png",
+      "display_scale": 2
+    },
+    {
+      "file": "同尺度对比.png",
+      "size": [
+        700,
+        940
+      ],
+      "crop_offset": [
+        0,
+        0
+      ],
+      "grip_center_px": [
+        520.0,
+        757.491672218521
+      ],
+      "grip_normalized": [
+        0.7428571428571429,
+        0.8058422044877883
+      ],
+      "source": "王者之刃.png",
+      "display_scale": 2,
+      "note": "主握点为王者之刃；木剑握点单列。比较图底色仅供预览，成品PNG透明。",
+      "wood_grip_center_px": [
+        135.7375,
+        757.5994550408719
+      ],
+      "wood_grip_normalized": [
+        0.1939107142857143,
+        0.8059568670647573
+      ]
+    }
+  ],
+  "verification": {
+    "length_px": 381,
+    "target_length_px": 381,
+    "length_pass": true,
+    "body_width_px": 69.0,
+    "target_body_width_exact_px": 69.4944,
+    "body_width_integer_target_pass": true,
+    "grip_width_px": 11,
+    "target_grip_width_px": 11,
+    "grip_width_pass": true,
+    "contact_length_px": 30.713524317121937,
+    "target_contact_length_px": 31.25885558583107,
+    "contact_length_difference_px": -0.5453312687091341,
+    "contact_length_within_one_final_pixel": true,
+    "no_exterior_padding": true,
+    "single_connected_weapon_visual_check": true,
+    "visual_notes": [
+      "保留红金长直刀身、冠形刀头、金色中脊与弧形护手。",
+      "原始握柄处手部未绘入。",
+      "外轮廓连续，去除原型像素阶梯与细碎毛刺。",
+      "握段连接自然，护手与柄尾未被套用11px限制。"
+    ],
+    "limitation": "握段长度与木剑相差约0.55px，不声称亚像素精确一致；原型尺寸约有1参考像素测量误差。"
+  },
+  "prompt_files": [
+    "生成提示词.txt",
+    "生成提示词-透明与比例校准.txt",
+    "生成提示词-主体与握段复测校准.txt",
+    "生成提示词-握段收窄.txt"
+  ],
+  "demo_integrated": true,
+  "demo_weapon_id": "king-blade-381-width12-v2-20261028",
+  "demo_integration_record": "E:\\game\\Demo\\art-source\\weapons\\king-blade-381-width12-v2-20261028\\integration.json"
+}
