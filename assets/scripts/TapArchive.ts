@@ -47,15 +47,6 @@ export class TapArchive {
         }catch{return false;}
     }
 
-    async displayName():Promise<string>{
-        const tap=this.runtime;
-        if(!tap?.getSetting||!tap.getUserInfo)return '';
-        const settings=await invoke(tap,'getSetting');
-        if(!settings?.authSetting?.['scope.userInfo'])return '';
-        const user=await invoke(tap,'getUserInfo',{withCredentials:false,lang:'zh_CN'});
-        return typeof user?.userInfo?.nickName==='string'?user.userInfo.nickName:'';
-    }
-
     /** All data-bearing writes address an existing account-owned UUID. Slot creation contains no role data. */
     async list():Promise<TapSlot[]> {
         const manager=this.manager;

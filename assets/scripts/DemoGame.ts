@@ -747,14 +747,14 @@ export class DemoGame extends Component {
             const loadArt=(name:string)=>this.load('art/save-receipt-20261129/'+name+'/spriteFrame',SpriteFrame);
             const [gift,cloudArt]=await Promise.all([
                 this.cloudSession?loadArt('gift'):null,
-                hasCloud?Promise.all(['confirmed','upload','primary','secondary','ribbon'].map(loadArt))
-                    .then(([confirmed,upload,primary,secondary,ribbon])=>({confirmed,upload,primary,secondary,ribbon})):undefined,
+                hasCloud?Promise.all(['upload','primary','secondary'].map(loadArt))
+                    .then(([upload,primary,secondary])=>({upload,primary,secondary})):undefined,
             ]);
             if(this.cleanedUp||!this.isValid||this.deathRecovery?.root.active||this.switchingMap)return;
             this.soundSettings=new SoundSettingsPopup(this.hud,this.settingsAssets,()=>this.muted,()=>this.toggleMuted(),open=>{
                 this.pauseController.setModal('settings',open);
                 (window as any).__project?.setPopupVisible(open);
-            },this.economy?code=>this.redeemGiftCode(code):null,this.cloudSession,
+            },this.economy?code=>this.redeemGiftCode(code):null,this.messages,this.cloudSession,
                 gift?{gift,cloud:cloudArt}:undefined);
             this.soundSettings.open();
         }catch{

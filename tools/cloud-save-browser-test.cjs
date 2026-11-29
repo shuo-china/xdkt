@@ -92,7 +92,12 @@ async function tap(p,name){
     },name);await p.touchscreen.tap(...point);
 }
 const label=(p,name)=>p.evaluate(name=>__project.game.hud.getComponentsInChildren('cc.Label').find(l=>l.node.name===name&&l.node.activeInHierarchy)?.string,name);
-const waitStatus=(p,state)=>p.waitForFunction(state=>__project.game.hud.getComponentsInChildren('cc.Label').some(l=>l.node.name==='CloudState'&&l.node.activeInHierarchy&&l.string===(state==='已备份'?'云端已备份':state)),state,{timeout:18000});
+const waitStatus=(p,state)=>p.waitForFunction(state=>__project.game.cloudSession.status===state,state,{timeout:18000});
+const waitToast=(p,message,detail='')=>p.waitForFunction(({message,detail})=>{
+    const root=__project.game.messages.root;
+    return root.activeInHierarchy&&root.getChildByName('ToastMessage').getComponent('cc.Label').string===message&&
+        root.getChildByName('ToastDetail').getComponent('cc.Label').string===detail;
+},{message,detail},{timeout:18000});
 const settingsLayouts=[];
 async function checkSettings(p,cloud){
     await p.waitForFunction(()=>window.__project?.game?.soundSettings?.settingsPage.activeInHierarchy);
@@ -158,6 +163,30 @@ async function run(){
     try{
         const T=await mount(browser,390,'normal','timer-only'),t=T.page;await t.goto(base+'/game/');await ready(t);
         await t.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=31415;return true;}));
+        const feedback=await mount(browser,390,'normal','manual-feedback'),f=feedback.page;
+        await f.goto(base+'/game/');await ready(f);
+        await f.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=15926;return true;}));
+        await settings(f);
+        const checkSaveFields=()=>f.evaluate(()=>__project.game.soundSettings.cloudPage.children.map(n=>n.getComponent('cc.Label')?.string).filter(v=>v!==undefined));
+        assert.deepEqual(await checkSaveFields(),['最近备份　—','云档号　'+[...accounts.get('manual-feedback').keys()][0].slice(-6)]);
+        assert.deepEqual(await f.evaluate(()=>__project.game.soundSettings.cloudPage.children.map(n=>n.name)),
+            ['CloudTime','CloudId','CloudBackup','CloudRestore','RecoverOldRole','UndoCloudRestore','SaveBack']);
+        await tap(f,'CloudRestore');await waitToast(f,'从云端恢复失败','当前账号尚无云备份。');
+        await tap(f,'CloudBackup');await waitToast(f,'已安排备份，稍后上传');
+        assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,0);
+        await advance(f,61000);await reconnect(f);await waitToast(f,'备份成功');await waitStatus(f,'已备份');
+        await f.waitForFunction(()=>__project.game.soundSettings.cloudTime.string!=='最近备份　—');
+        assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,1);
+        await f.waitForFunction(()=>!__project.game.messages.root.activeInHierarchy);
+        await f.screenshot({path:path.join(output,'存档管理-390.png')});
+        await f.evaluate(()=>{window.sameRestorePage=true;});
+        await restore(f,15926);await waitToast(f,'从云端恢复成功');
+        assert.equal(await f.evaluate(()=>window.sameRestorePage),true);
+        await tap(f,'CloudBackup');await waitToast(f,'备份成功');
+        assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,1);
+        feedback.state.offline=true;
+        await tap(f,'CloudRestore');await waitToast(f,'从云端恢复失败','暂时无法读取云备份，请检查网络后重试。');
+        await feedback.context.close();
         const A=await mount(browser),a=A.page;await a.goto(base+'/previous/');await ready(a);
         await a.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=54321;s.experienceMilli=3210000;return true;}));
         const previous=await profile(a),oldText=await a.evaluate(()=>localStorage.getItem('project.economy.v1'));
@@ -178,7 +207,7 @@ async function run(){
         const [stillBackedUp]=accounts.get('A').values();
         assert.equal(JSON.parse(JSON.parse(stillBackedUp.raw).records['project.economy.v1']).gold,54321);
         await settings(b);await restore(b,54321,true);assert.equal((await profile(b)).gold,0);
-        await restore(b,54321);assert.deepEqual(await profile(b),migrated);
+        await restore(b,54321);await waitToast(b,'从云端恢复成功');assert.deepEqual(await profile(b),migrated);
         await settings(b);await waitStatus(b,'已备份');await b.screenshot({path:path.join(output,'换机恢复-320.png')});
         await b.evaluate(()=>__project.game.economy.transaction(s=>{s.gold+=8;return true;}));
         await publish(b);
@@ -291,8 +320,12 @@ async function run(){
             const full=settingsLayouts.find(row=>row.supported&&row.width===width);
             assert.ok(compact.cssHeight<full.cssHeight);
             await p.screenshot({path:path.join(output,'无云存档设置-'+width+'.png')});
-            const before=await label(p,'MuteState');await tap(p,'MuteToggle');
-            assert.notEqual(await label(p,'MuteState'),before);
+            assert.equal(await label(p,'MuteState'),undefined);
+            assert.equal(await label(p,'MuteLabel'),'声音开启');
+            await tap(p,'MuteToggle');
+            assert.equal(await label(p,'MuteLabel'),'声音关闭');
+            await tap(p,'MuteToggle');
+            assert.equal(await label(p,'MuteLabel'),'声音开启');
             await tap(p,'GiftCodeEntry');await p.waitForFunction(()=>__project.game.soundSettings.giftPage.activeInHierarchy);
             await p.keyboard.press('Escape');await checkSettings(p,false);
             await p.keyboard.press('Escape');await tap(p,'SettingsButton');await checkSettings(p,false);
@@ -328,7 +361,7 @@ async function run(){
         assert.deepEqual(errors,expectedSaveDiagnostics);
         fs.writeFileSync(path.join(output,'browser-results.json'),JSON.stringify({adapter:'TapTap callback contract simulator',old:previous,migrated,
             startupRestore:true,startupSkipPreservesCloud:true,startupReadFailureRetry:true,localFirstOnReload:true,explicitCloudRestore:true,canceledRestoreKeepsLocal:true,offlineAccountVerification:true,ordinaryLocalOnly:true,independentDeviceBackups:true,oldCloudSlotsPreserved:true,crossDevice:true,conflictGold:54329,accountIsolation:true,platformFileReloadGold:9123,
-            settingsLayouts,automaticOnReconnect:true,automaticDelayMs,automaticGold:31415,memoryConflictRestoreGold:54366,
+            settingsLayouts,manualBackupFeedback:true,sameSaveRestoreFeedback:true,restoreFailureReasons:true,automaticOnReconnect:true,automaticDelayMs,automaticGold:31415,memoryConflictRestoreGold:54366,
              starterBesideLegacy,damagedExportAndManualRepair:true,events,expectedSaveDiagnostics,unexpectedErrors:errors.filter(x=>!expectedSaveDiagnostics.includes(x))},null,2));
         console.log('PASS 26→new, Settings taps, backup, multiple Chrome profiles, divergent saves, account isolation, durable platform files, offline/reconnect, memory-only conflict recovery, 320/390/1280');
     }catch(error){
