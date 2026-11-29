@@ -44,6 +44,7 @@ require('./starter-forest-meadow-test.cjs');
 require('./monster-field-navigation-test.cjs');
 require('./field-passage-test.cjs');
 require('./auto-battle-test.cjs');
+require('./minimap-navigation-test.cjs');
 require('./equipment-attributes-20261116-test.cjs');
 require('./equipment-drop-attributes-test.cjs');
 require('./weapon-affixes-test.cjs');
