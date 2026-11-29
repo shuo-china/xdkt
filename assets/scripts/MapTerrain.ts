@@ -94,10 +94,61 @@ export function reachableGround(map:MapConfig, radius:number) {
         return circleFitsGrid(grid,p.x,p.y,bodyRadius)
             && map.obstacles.every(rock => (p.x-rock.x)**2+(p.y-rock.y)**2 >= (bodyRadius+rock.radius)**2);
     };
-    return {count, contains, area:count*dx*dy, point(index:number):Point {
-        const id=cells[index];
-        return {x:xAt(id%columns), y:yAt(Math.floor(id/columns))};
-    }};
+    const centre = (id:number):Point => ({x:xAt(id%columns), y:yAt(Math.floor(id/columns))});
+    const nearestCell = (p:Point) => {
+        const col=Math.floor((p.x-left)/dx), row=Math.floor((top-p.y)/dy);
+        const cell=row*columns+col;
+        if (col>=0 && col<columns && row>=0 && row<rows && open[cell]===2) return cell;
+        let closest=-1, best=Infinity;
+        for (let i=0; i<count; i++) {
+            const id=cells[i], d=(xAt(id%columns)-p.x)**2+(yAt(Math.floor(id/columns))-p.y)**2;
+            if (d<best) {best=d; closest=id;}
+        }
+        return closest;
+    };
+    // A player can tap the far side of the map. Search the cached body-clearance mask
+    // once per destination, then keep only turns that cannot be walked in a straight line.
+    function pathTo(from:Point, target:Point, clear:(a:Point,b:Point)=>boolean):Point[] {
+        if (!count) return [];
+        const start=nearestCell(from), goal=nearestCell(target);
+        const goalCentre=centre(goal);
+        const end=contains(target,radius) && clear(goalCentre,target) ? target : goalCentre;
+        if (clear(from,end)) return [end];
+        const parent=new Int32Array(size), queue=new Uint32Array(count);
+        let tail=1;
+        queue[0]=goal; parent[goal]=goal+1;
+        const add=(id:number,prev:number) => {
+            if (open[id]!==2 || parent[id]) return;
+            parent[id]=prev+1; queue[tail++]=id;
+        };
+        for (let head=0; head<tail && !parent[start]; head++) {
+            const id=queue[head], col=id%columns;
+            if (col>0) add(id-1,id);
+            if (col+1<columns) add(id+1,id);
+            if (id>=columns) add(id-columns,id);
+            if (id+columns<size) add(id+columns,id);
+        }
+        if (!parent[start]) return [];
+        const corners:Point[]=[centre(start)];
+        let previousStep=0;
+        for (let id=start; id!==goal;) {
+            const next=parent[id]-1, step=next-id;
+            if (previousStep && previousStep!==step) corners.push(centre(id));
+            previousStep=step; id=next;
+        }
+        corners.push(goalCentre,end);
+        const path:Point[]=[];
+        let anchor=from;
+        for (let i=0; i<corners.length;) {
+            // Try the destination first, including diagonal shortcuts across open terrain.
+            let last=corners.length-1;
+            while (last>=i && !clear(anchor,corners[last])) last--;
+            if (last<i) return [];
+            anchor=corners[last]; path.push(anchor); i=last+1;
+        }
+        return path;
+    }
+    return {count, contains, radius, pathTo, area:count*dx*dy, point:(index:number)=>centre(cells[index])};
 }
 
 /** Keep a padded rim around both masks so the floods cannot cross a row boundary. */

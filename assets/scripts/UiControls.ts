@@ -29,13 +29,13 @@ export function fieldActionArt(root:Node,frame:SpriteFrame,caption:string,labelW
     label.outlineColor=new Color(96,57,27);label.outlineWidth=2;
     return {icon,label};
 }
-export function tap(n:Node,fn:()=>void){
+export function tap(n:Node,fn:(point:Vec2)=>void){
     let start:Vec2|null=null,cancelled=false;
     n.on(Node.EventType.TOUCH_START,(e:EventTouch)=>{start=e.getUILocation().clone();cancelled=false;});
     n.on(Node.EventType.TOUCH_MOVE,(e:EventTouch)=>{if(start&&Vec2.distance(start,e.getUILocation())>=12)cancelled=true;});
     n.on(Node.EventType.TOUCH_CANCEL,()=>{start=null;cancelled=true;});
     n.on(Node.EventType.TOUCH_END,(e:EventTouch)=>{
         const end=e.getUILocation(),bounds=n.getComponent(UITransform).getBoundingBoxToWorld();
-        const valid=start&&!cancelled&&Vec2.distance(start,end)<12&&bounds.contains(end);start=null;if(valid)fn();
+        const valid=start&&!cancelled&&Vec2.distance(start,end)<12&&bounds.contains(end);start=null;if(valid)fn(end);
     });
 }

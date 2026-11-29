@@ -1636,7 +1636,7 @@ export class DemoGame extends Component {
     update(dt:number){
         if(!this.economyReady)return;
         this.samplePlay();
-        if(this.minimap)this.minimap.root.active=this.canUseFieldControls();
+        this.minimap?.setVisible(this.canUseFieldControls());
         this.equipmentDrops?.update(Math.min(dt,.1),this.paused,!!this.popups?.root.active);
 
         if(!this.battle||!this.actors.size||this.paused)return;

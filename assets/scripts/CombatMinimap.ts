@@ -7,6 +7,7 @@ import { hitArea, tap, uiNode } from './UiControls';
 const HUD_SCALE = GAME_DESIGN_SIZE.width / 390;
 const SKIN_DENSITY = 3;
 const LOCAL_WORLD_WIDTH = 35;
+const EXPANDED_LONG_EDGE = 200;
 const TIMER_WIDTH = 32;
 const TIMER_HEIGHT = 12.5;
 const TIMER_OFFSETS: Point[] = [
@@ -22,9 +23,15 @@ export class CombatMinimap {
     readonly root: Node;
     private expanded = false;
     private button: Node;
+    private expandedInput: Node;
     private viewport: Node;
     private surface: Graphics;
     private terrain: Sprite;
+    private route: Graphics;
+    private drawnPath: readonly Point[] | null = null;
+    private drawnCount = 0;
+    private drawnX = NaN;
+    private drawnY = NaN;
     private rim: Sprite;
     private player: Node;
     private ordinary: PinPool;
@@ -49,6 +56,7 @@ export class CombatMinimap {
         this.viewport = uiNode('MinimapClip', this.root);
         this.viewport.addComponent(Mask).type = Mask.Type.GRAPHICS_STENCIL;
         this.terrain = this.sprite('MinimapTerrain', this.viewport, terrain);
+        this.route = uiNode('MinimapRoute', this.viewport).addComponent(Graphics);
         this.smallFrame = this.cut(skin, 0, 0, 40, 40, 13);
         this.fullFrame = this.cut(skin, 0, 40, 40, 40, 13);
         this.ordinary = {root: uiNode('NearbyMonsters', this.viewport), frame: this.cut(skin, 40, 40, 12, 12), nodes: [], used: 0};
@@ -59,12 +67,25 @@ export class CombatMinimap {
         this.rim = this.sprite('MinimapRim', this.root, this.smallFrame);
         this.rim.type = Sprite.Type.SLICED;
         this.rim.node.setScale(1 / SKIN_DENSITY, 1 / SKIN_DENSITY, 1);
-        // The cropped terrain can extend well outside the map. Only this childless rect owns input.
+        // Use childless hit areas so the cropped terrain never enlarges their bounds.
         this.button = hitArea('MinimapToggle', this.root, 0, 0, 0, 0);
+        this.expandedInput = hitArea('MinimapExpandedInput', parent.parent, 0, 0, 0, 0);
+        this.expandedInput.active = false;
         tap(this.button, () => {
             if (!this.canToggle()) return;
-            this.expanded = !this.expanded;
+            this.expanded = true;
+            this.expandedInput.active = true;
+            this.expandedInput.setSiblingIndex(this.expandedInput.parent.children.length - 1);
             this.layout();
+        });
+        tap(this.expandedInput, point => {
+            if (!this.canToggle() || !this.expanded) return;
+            const bounds = this.button.getComponent(UITransform).getBoundingBoxToWorld();
+            if (!bounds.contains(point)) { this.reset(); return; }
+            const p = this.button.worldPosition, scale = this.button.worldScale;
+            this.battle().navigateTo({x:(point.x - p.x) / (scale.x * this.scale),
+                y:(point.y - p.y) / (scale.y * this.scale)});
+            this.sync();
         });
         this.layout();
         this.observePlayerFrame();
@@ -87,11 +108,18 @@ export class CombatMinimap {
 
     reset() {
         this.expanded = false;
+        this.expandedInput.active = false;
         this.layout();
+    }
+
+    setVisible(visible:boolean) {
+        if (!visible && this.expanded) this.reset();
+        this.root.active = visible;
     }
 
     contains(point: Point) {
         if (!this.root.activeInHierarchy) return false;
+        if (this.expanded) return true;
         const b = this.button.getComponent(UITransform).getBoundingBoxToWorld();
         return point.x >= b.x && point.x <= b.xMax && point.y >= b.y && point.y <= b.yMax;
     }
@@ -99,12 +127,14 @@ export class CombatMinimap {
     private layout() {
         const {width, height} = this.battle().map;
         const longest = Math.max(width, height);
-        const w = this.expanded ? 192 * width / longest : 92;
-        const h = this.expanded ? 192 * height / longest : 86;
+        const w = this.expanded ? EXPANDED_LONG_EDGE * width / longest : 92;
+        const h = this.expanded ? EXPANDED_LONG_EDGE * height / longest : 86;
         this.root.setPosition((195 - 10 - w / 2) * HUD_SCALE, -(59 + h / 2) * HUD_SCALE);
         this.root.getComponent(UITransform).setContentSize(w, h);
         this.button.getComponent(UITransform).setContentSize(w, h);
         this.timerLayer.active = this.expanded;
+        this.route.node.active = this.expanded;
+        this.drawnPath = null;
         this.innerWidth = w - 2;
         this.innerHeight = h - 2;
         this.scale = this.expanded ? Math.min(this.innerWidth / width, this.innerHeight / height)
@@ -129,6 +159,12 @@ export class CombatMinimap {
     sync() {
         if (!this.root.activeInHierarchy) return;
         const battle = this.battle(), {hero, map} = battle, s = this.scale;
+        if (this.expanded) {
+            const hud = this.expandedInput.parent.getComponent(UITransform);
+            const hit = this.expandedInput.getComponent(UITransform);
+            if (hit.width !== hud.width || hit.height !== hud.height) hit.setContentSize(hud.width, hud.height);
+            this.drawRoute(hero, battle.navigationPath);
+        }
         const limitX = Math.max(0, (map.width - this.innerWidth / s) / 2);
         const limitY = Math.max(0, (map.height - this.innerHeight / s) / 2);
         const cx = this.expanded ? 0 : clamp(hero.x, -limitX, limitX);
@@ -165,6 +201,31 @@ export class CombatMinimap {
         this.place(this.player, (hero.x - cx) * s, (hero.y - cy) * s);
         if (this.player.angle !== battle.heroHeading) this.player.angle = battle.heroHeading;
         if (this.expanded) this.placeTimers();
+    }
+
+    private drawRoute(hero:Point, path:readonly Point[]) {
+        const s = this.scale, x = hero.x * s, y = hero.y * s;
+        if (this.drawnPath === path && this.drawnCount === path.length &&
+            (!path.length || Math.hypot(x - this.drawnX, y - this.drawnY) < .4)) return;
+        this.drawnPath = path; this.drawnCount = path.length; this.drawnX = x; this.drawnY = y;
+        const g = this.route;
+        g.clear();
+        if (!path.length) return;
+        const end = path[path.length - 1], ex = end.x * s, ey = end.y * s;
+        // Space dots from the fixed destination so they disappear under the moving arrow.
+        let ax = ex, ay = ey, offset = 6;
+        g.fillColor = new Color(255, 207, 94);
+        for (let i = path.length - 2; i >= -1; i--) {
+            const b = i < 0 ? hero : path[i], bx = b.x * s, by = b.y * s;
+            const dx = bx - ax, dy = by - ay, length = Math.hypot(dx, dy);
+            for (; offset < length; offset += 4.5) g.circle(ax + dx * offset / length, ay + dy * offset / length, 1.45);
+            offset -= length; ax = bx; ay = by;
+        }
+        g.fill();
+        g.strokeColor = new Color(74, 47, 15); g.lineWidth = 3.2;
+        g.circle(ex, ey, 4.2); g.stroke();
+        g.strokeColor = new Color(255, 198, 72); g.lineWidth = 1.8;
+        g.circle(ex, ey, 4.2); g.stroke();
     }
 
     private createTimer(): RespawnTimer {
@@ -271,6 +332,7 @@ export class CombatMinimap {
 
     destroy() {
         this.frameObserver?.disconnect();
+        this.expandedInput.destroy();
         this.root.destroy();
         for (const frame of this.frames) frame.destroy();
     }

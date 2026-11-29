@@ -1,6 +1,6 @@
 import { MAP_MONSTER_SPAWNS } from './MapMonsterSpawns';
 import { FIELD_ENTRANCE_CLEARANCE } from './FieldPopulation';
-import { circleFitsGrid } from './MapTerrain';
+import { circleFitsGrid, reachableGround } from './MapTerrain';
 import type { fieldSpawnGround } from './MapTerrain';
 import { MONSTER_TEMPLATES, monsterTemplateForMap } from './MonsterTemplates';
 import { monsterAttackDurationMs } from './MonsterConfig';
@@ -156,6 +156,9 @@ export class Battle {
     private obstacleGrid:CollisionGrid|null=null;
     private routeBudget=ROUTE_CELLS_PER_STEP;
     private hunt:AutoBattleSearch|null=null;
+    private navigationGround:ReturnType<typeof reachableGround>|null=null;
+    private waypoints:Point[]=[];
+    private walkProgress:Point & {since:number}={x:0,y:0,since:0};
     private equippedItems:AttributeItem[]=[];
     private progressionListeners=new Set<(save:ProgressionSave)=>void>();
 
@@ -172,11 +175,57 @@ export class Battle {
         this.restart(this.map.heroSpawn,this.map.monsterSpawnSeed);
     }
     get hero(){return this.units[0];}
+    get navigationPath():readonly Point[]{return this.waypoints;}
+    navigateTo(point:Point){
+        const hero=this.hero;
+        if(this.result!=='playing'||hero.hp<=0||!Number.isFinite(point.x)||!Number.isFinite(point.y))return;
+        const halfWidth=this.map.width/2-hero.radius,halfHeight=this.map.height/2-hero.radius;
+        const target={x:clamp(point.x,-halfWidth,halfWidth),y:clamp(point.y,-halfHeight,halfHeight)};
+        const grid=this.routeGrid();
+        const clear=(from:Point,to:Point)=>!grid||this.clearWalk(from,to,hero,grid,false);
+        let path:Point[];
+        if(clear(hero,target))path=[target];
+        else{
+            if(this.navigationGround?.radius!==hero.radius){
+                const existing=this.map.fieldSpawnGround;
+                this.navigationGround=existing?.radius===hero.radius?existing:
+                    reachableGround({...this.map,collisionGrid:grid,heroSpawn:hero},hero.radius);
+            }
+            path=this.navigationGround.pathTo(hero,target,clear);
+        }
+        if(!path.length)return;
+        this.setAutoBattle(false);
+        this.detours.delete(hero);this.routeStalls.delete(hero);
+        this.waypoints=path;
+        this.walkProgress={x:hero.x,y:hero.y,since:this.time};
+    }
+    private stopNavigation(){
+        if(!this.waypoints.length)return;
+        this.waypoints=[];
+        this.detours.delete(this.hero);this.routeStalls.delete(this.hero);
+    }
+    private walkToWaypoint(hero:Unit,dt:number){
+        const next=this.waypoints[0],remaining=distance(hero,next);
+        const final=this.waypoints.length===1;
+        // A living unit can occupy the chosen point. Finish the approach within touching range.
+        const occupied=final&&remaining<3&&this.units.some(u=>u!==hero&&u.hp>0&&
+            distance(u,next)<(hero.radius+u.radius)*.82&&distance(u,hero)<=(hero.radius+u.radius)*.82+.12);
+        if(remaining<.04||occupied){
+            if(final)this.stopNavigation();
+            else this.waypoints.shift();
+            hero.state='idle';
+            return;
+        }
+        if(distance(hero,this.walkProgress)>.3)this.walkProgress={x:hero.x,y:hero.y,since:this.time};
+        else if(this.time-this.walkProgress.since>5000){this.stopNavigation();hero.state='idle';return;}
+        this.followRoute(hero,next,Math.min(dt,remaining*1000/hero.speed));
+    }
     get autoBattleEnabled(){return this.hunt!==null;}
     setAutoBattle(enabled:boolean){
         if(enabled===this.autoBattleEnabled)return;
         const hero=this.hero;
         if(enabled&&(this.result!=='playing'||hero.hp<=0))return;
+        if(enabled)this.stopNavigation();
         const meadow=!!this.map.starterMeadow && distance(hero,this.map.heroSpawn)<=MEADOW_EDGE+1;
         this.hunt=enabled?{retryAfter:new WeakMap(),meadow}:null;
         this.detours.delete(hero);this.routeStalls.delete(hero);
@@ -506,6 +555,7 @@ export class Battle {
     get swordVfxReadyMs(){return Math.max(0,this.preparedSwordUntil-this.time);}
     private random=()=>this.rng.sample();
     restart(heroSpawn=this.map.heroSpawn,spawnSeed=this.map.fieldSpawnGround?Math.floor(Math.random()*0x80000000):this.map.monsterSpawnSeed){
+        this.stopNavigation();
         this.setAutoBattle(false);
         this.recovery.reset();
         this.respawns.clear();this.cooldowns={kaitian:0,zhuri:0,liehuo:0};this.rng=new OriginalRandom(this.map.seed);this.time=0;this.kills=0;this.result='playing';this.input={x:0,y:0};this.events=[];this.bullets=[];
@@ -577,6 +627,7 @@ export class Battle {
     }
     setInput(x:number,y:number){
         const n=Math.hypot(x,y);
+        if(n>.05)this.stopNavigation();
         if(this.hunt&&n>.05)this.setAutoBattle(false);
         this.input=n>1?{x:x/n,y:y/n}:{x,y};
     }
@@ -804,7 +855,7 @@ export class Battle {
     }
     private updateUnit(u:Unit,dt:number){
         if(u.hp<=0)return;
-        const controlling=u.kind==='hero'&&Math.hypot(this.input.x,this.input.y)>.05;
+        const controlling=u.kind==='hero'&&(this.waypoints.length>0||Math.hypot(this.input.x,this.input.y)>.05);
         if(this.time<(u.moveReadyAt??0)){
             // A missed hit can end the cast, but the attacker stays planted through recovery.
             if(u.castPhase==='windup'||(u.castPhase==='reload'&&!controlling))this.updateCast(u,dt);
@@ -812,7 +863,13 @@ export class Battle {
             return;
         }
         if(controlling&&u.castPhase==='windup'){this.updateCast(u,dt);return;}
-        if(controlling){if(u.castPhase!=='none')this.interrupt(u);u.target=-1;this.move(u,this.input,dt);return;}
+        if(controlling){
+            if(u.castPhase!=='none')this.interrupt(u);
+            u.target=-1;
+            if(this.waypoints.length)this.walkToWaypoint(u,dt);
+            else this.move(u,this.input,dt);
+            return;
+        }
         // Capture the return state before a reload can finish and set the unit idle.
         const checkHome=u.kind!=='hero'&&(u.state==='return'||distance(u,u.origin)>=u.chase);
         const wasCasting=u.castPhase!=='none';
@@ -920,7 +977,7 @@ export class Battle {
         for(const u of this.units)this.updateUnit(u,this.stepMs);
         this.bullets=this.bullets.filter(b=>this.updateBullet(b,this.stepMs));
         if(this.attributeProfile==='classic'||this.economy)this.hero.hp=this.recovery.update(this.hero.hp,this.hero.maxHp,this.attributes.hpRegenMilli,this.stepMs);
-        if(this.hero.hp<=0){this.result='defeat';this.setAutoBattle(false);}
+        if(this.hero.hp<=0){this.result='defeat';this.stopNavigation();this.setAutoBattle(false);}
         if(this.result!=='playing'){this.input={x:0,y:0};this.bullets=[];this.swordStrike=null;this.liehuoReadyUntil=0;this.preparedSword=null;this.preparedSwordUntil=0;this.emit('end',0,{result:this.result});}
     }
     snapshot(){return {time:this.time,result:this.result,kills:this.kills,...(this.attributeProfile==='classic'?{progression:this.progression.snapshot()}:{}),liehuo:{ready:this.liehuoReady,readyMs:this.liehuoReadyMs,cooldownMs:this.liehuoCooldown},swordVfx:{ready:this.swordVfxReady,readyMs:this.swordVfxReadyMs},units:this.units.map(u=>({id:u.id,kind:u.kind,x:u.x,y:u.y,hp:u.hp,maxHp:u.maxHp,state:u.state,target:u.target}))};}
