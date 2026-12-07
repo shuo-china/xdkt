@@ -1,0 +1,36 @@
+{
+  "id": "dragonMoth",
+  "spawnKey": "dragonMothSpawns",
+  "previewOnly": false,
+  "hasSpawnKey": true,
+  "rawMapFilesUnchanged": true,
+  "newFixedSpawns": 3,
+  "protectedMapsAndBattleFiles": 11,
+  "frames": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "metrics": {
+    "height": 640,
+    "width": 630,
+    "shadowWidth": 220,
+    "shadowX": 0,
+    "previewBounds": [
+      -460.7917,
+      -9.507800000000003,
+      312.3542,
+      743.8125
+    ]
+  },
+  "assets": {
+    "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png": "07bd96d4056d7b61b507858236394c70e9f3496786e99c8127d64090366a9f45",
+    "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png.meta": "af0d19ee3983166efc6d56b627f30994f4a89d99df7e7b04fdc64c3d8b393ec8",
+    "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas": "b615495b08a76e7c28f1749163663d9031ff6fb191d122e56e670b688e26f5cb",
+    "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas.meta": "aa6ac586058cd5f1aad49058cd3475c591a98488692014576358e5440f87e447",
+    "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json": "cf55f385480ba564d117a3d8c3f108398415a0e9317bbd643b99a9c5978b3bdd",
+    "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json.meta": "b93e7952673cf769a70f4d303191a44f1dbe441abf44c4a52f4a3d4b6467c960",
+    "assets/resources/spine/dragon-moth-frames.meta": "a2bcf3131c316ec512d13425d4058395a6e4f7498022d8cf0901d3792006318d"
+  }
+}

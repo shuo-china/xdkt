@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T02:54:15.596Z",
+  "name": "temple-guardian",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity_recap": "Thunder Cave Temple Guardian (A compact charcoal-steel armored cave sentinel with paired inward curling smoky ram horns, a dark angular face with ember eyes, aged copper armor trim, short worn red umber tabard, a relaxed ordinary right claw, an integral tapered metal spike in place of the left hand and forearm, and two broad cloven hooves. Hand-painted shading and a moderately bold warm-charcoal outline)",
+  "facing": "left",
+  "view": "Shallow elevated orthographic front three-quarter view",
+  "finish": "hd",
+  "class": "mob",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 471,
+    "top_margin_px": 406,
+    "lead_px": 0,
+    "preset": "custom",
+    "subject_bbox": [
+      328,
+      406,
+      696,
+      877
+    ],
+    "anchor": [
+      588.0,
+      877.0
+    ],
+    "opaque_area_px": 103710,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "c07daea727f2456a2cfaf1e4f9db5d5528360effbd9d6ecf15426a453130b231",
+      "bytes": 221654,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "273e5dfebfc61418bfa37cfbdd24e65e8d89b4e31836d1f5fbff26bbaabc6824",
+      "bytes": 253603,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "95ef6cf92c13f89bb6f5f4854ac3b2479805844be543b1fd5e64772c8c073682",
+      "bytes": 1197705,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "ddf336cdc6986f1782c0550f03b151bac8c78e34e85dee317c93b51790f87899",
+      "bytes": 1828
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "838a24c57239162993ba9a1342d4e806310063a8a19e0025d552328b87d4ce2f",
+      "bytes": 3745
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+      "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+      "bytes": 76426,
+      "what": "Catalog study for broad identity cues"
+    },
+    {
+      "role": "style",
+      "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+      "bytes": 128756,
+      "what": "Zuma Guardian camera, facing and rendering"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      180,
+      59,
+      1065,
+      1191
+    ],
+    "crop_box": [
+      174,
+      53,
+      1071,
+      1197
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.4160777385159011,
+    "offset": [
+      252.99160777385157,
+      381.4514134275618
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "box",
+    "premultiplied": true,
+    "alpha_floor_px": 2591,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "temple-guardian-original.png",
+    "source_sha256": "95ef6cf92c13f89bb6f5f4854ac3b2479805844be543b1fd5e64772c8c073682",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.004767093435031327,
+      "semitransparent_fraction": 0.9979806348055714,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 618016,
+      "outer_ring_px": 14684,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

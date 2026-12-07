@@ -40,8 +40,8 @@
     "test:warrior:browser": "node tools/warrior-formulas-browser-test.cjs",
     "test:monster-config": "node tools/monster-template-spawn-migration-test.cjs && node tools/monster-config-migration-test.cjs",
     "test:loot-samples": "node tools/equipment-drop-tables-20261116-test.cjs",
-    "test:boss-balance": "node tools/boss-defeat-time-test.cjs",
-    "test:balance": "node tools/crystal-combat-corrections-test.cjs && node tools/crystal-combat-stress-test.cjs && node tools/enhancement-unlimited-test.cjs && node tools/equipment-balance-regression-test.cjs && node tools/monster-rewards-20261116-test.cjs"
+    "test:balance": "node tools/crystal-combat-corrections-test.cjs && node tools/crystal-combat-stress-test.cjs && node tools/enhancement-unlimited-test.cjs && node tools/equipment-attributes-20261116-test.cjs && node tools/monster-rewards-20261116-test.cjs",
+    "verify:checkout": "python -X utf8 tools/check-checkout.py"
   },
   "version": "1.0.0",
   "devDependencies": {

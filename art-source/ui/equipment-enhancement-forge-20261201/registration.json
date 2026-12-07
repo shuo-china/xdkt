@@ -1,0 +1,38 @@
+{
+  "revision": "equipment-enhancement-forge-20261201",
+  "selectedDesign": {
+    "file": "selected-reference.png",
+    "width": 853,
+    "height": 1844,
+    "sha256": "ae140ce72b6ffb8f6de1a541ce47024b0db959baeebb9c50feef80a7d4af41b2"
+  },
+  "previousDetail": {
+    "detailRevision": "equipment-enhancement-selected-second-20261115",
+    "detailSource": "art-source/ui/equipment-enhancement-selected-second-20261115/registration.json"
+  },
+  "assetUse": "Transparent crops of the supplied reference. Equipment, level, attributes, resources and controls are drawn live.",
+  "receipts": [
+    {
+      "master": "art-source/ui/equipment-enhancement-forge-20261201/forge-vignette.png",
+      "runtime": "assets/resources/art/equipment-enhancement-panel/forge-vignette.png",
+      "sourceCrop": [
+        132,
+        469,
+        721,
+        782
+      ],
+      "sha256": "4dc58f34bcef4491022d0ea1ef587cabdd4b9d85053459bf45e346bdb9adf7a4"
+    },
+    {
+      "master": "art-source/ui/equipment-enhancement-forge-20261201/level-ribbon.png",
+      "runtime": "assets/resources/art/equipment-enhancement-panel/level-ribbon.png",
+      "sourceCrop": [
+        151,
+        781,
+        701,
+        849
+      ],
+      "sha256": "b7477690af3e96b2ccad994e0d3bb2c9b2731e2d78c414a398e889951d907c29"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ const AREA_PER_MONSTER = 215;
 const HERO_RADIUS = .54;
 export const FIELD_ENTRANCE_CLEARANCE = 7;
 
-export function populateField(map:MapConfig, anchors:MapMonsterSpawn[]) {
+export function populateField(map:MapConfig, anchors:MapMonsterSpawn[], balanced=false) {
     const normal = anchors.filter(a => MONSTER_TEMPLATES[a.monsterId].category === 'normal');
     if (!anchors.length) return;
     const radius = Math.max(HERO_RADIUS, ...normal.map(a => MONSTER_TEMPLATES[a.monsterId].radius));
@@ -17,7 +17,11 @@ export function populateField(map:MapConfig, anchors:MapMonsterSpawn[]) {
     const largestBody = Math.max(radius, ...anchors.map(a => MONSTER_TEMPLATES[a.monsterId].radius));
     map.fieldSpawnGround = fieldSpawnGround(map,ground,largestBody);
     if (!normal.length) return;
-    const target = Math.round(ground.area/AREA_PER_MONSTER);
+    // Former stand-alone encounters still contribute to the map's total density.
+    const supplemental = normal.filter(a => a.populationMode === 'supplemental').length;
+    const baseline = Math.round(ground.area/AREA_PER_MONSTER) + supplemental;
+    // Add ordinary slots only; keep the starter trial at its original density.
+    const target = baseline + (map.id === 'squareForest' ? 0 : Math.round(baseline * .15));
     const species = new Map<string,{weight:number; allocated:number; anchors:Point[]; generated:number}>();
     for (const a of normal) {
         const share=species.get(a.monsterId) ?? {weight:0,allocated:0,anchors:[],generated:0};
@@ -27,10 +31,11 @@ export function populateField(map:MapConfig, anchors:MapMonsterSpawn[]) {
     }
     const additions:string[]=[];
     for (let total=1; total<=target; total++) {
-        // Award each slot to the species furthest below its authored share.
+        // Award each slot to the species furthest below its share.
         let kind='', deficit=-Infinity;
         for (const [name,share] of species) {
-            const shortfall=total*share.weight/normal.length-share.allocated;
+            const targetShare=balanced ? total/species.size : total*share.weight/normal.length;
+            const shortfall=targetShare-share.allocated;
             if (shortfall>deficit) {kind=name; deficit=shortfall;}
         }
         const share=species.get(kind)!;

@@ -39,3 +39,20 @@ node_modules/
 # WebStorm
 #//////////////////////////
 .idea/
+# Local credentials, player data and temporary exports (synthetic test fixtures are tracked).
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.keystore
+*.jks
+*.key
+*.har
+*.part
+*.tmp
+*.bak
+/player-saves/
+/save-exports/
+/secrets/

@@ -19,11 +19,13 @@ import { GAME_DESIGN_SIZE, TopHud } from './TopHud';
 import { CombatMinimap } from './CombatMinimap';
 import { PlayerLifeOrb } from './PlayerLifeOrb';
 import { CURRENCY_ART } from './CurrencyArt';
+import { POPUP_THEME } from './PopupTheme';
 import { EquipmentStore, CombatSettingsStore, PauseController, PopupPage, projectStorage, projectStorageMode, readProject, restoredEquipmentItem, saveProject } from './ProjectUIState';
 import { WarriorProgression, PROGRESSION_STORAGE_KEY } from './WarriorProgression';
 import { PopupManager } from './PopupManager';
 import { DeathRecoveryPopup } from './DeathRecoveryPopup';
 import { SoundSettingsPopup } from './SoundSettingsPopup';
+import { readAnnouncement } from './AnnouncementBody';
 import type { ModalTemplateAssets } from './ModalTemplate';
 import { Asset, _decorator, Component, Director, director, Node, Canvas, Camera, UITransform, Layers, Color, Vec3, Size,
 
@@ -46,12 +48,14 @@ import { MapSelection } from './MapSelection';
 import { TOP_MESSAGE_ART, TopMessageToast } from './TopMessageToast';
 import { ReturnToTown } from './ReturnToTown';
 import { AutoBattleButton } from './AutoBattleButton';
+import { RandomScrollControls } from './RandomScrollControls';
+import { RANDOM_TELEPORT_DEPARTURE_MS, RandomTeleportEffect } from './RandomTeleportEffect';
 import { MengzhongNpcDialogue } from './MengzhongNpcDialogue';
 import { MengzhongWorldMap } from './MengzhongWorldMap';
 
 import { MonsterOption, copyMonsterMap, mapForMonster, APPROVED_DISPLAY_MONSTERS, approvedDisplayMap } from './MonsterRoster';
 import { MONSTER_TEMPLATES } from './MonsterTemplates';
-import { MONSTER_MOVE, monsterAttackPlaybackRate } from './MonsterConfig';
+import { MONSTER_MOVE, isStationaryMonster, monsterAttackPlaybackRate } from './MonsterConfig';
 
 
 import { HERO_ATTACK_SECONDS, HERO_ATTACK_MIX_SECONDS, HERO_ATTACK_ANIMATIONS, heroAttackName, heroAttackPlaybackRate, isHeroAttack } from './HeroBasicAttack';
@@ -60,7 +64,9 @@ const { ccclass } = _decorator;
 
 const P = 1280 / 26; // Original home-map orthographic camera size 13.
 const FIELD_ACTOR_THRESHOLD = 32;
+const FIELD_TAP_SLOP = 12;
 const TOWN_MAP_READ_TIMEOUT_MS = 15000;
+const TELEPORT_SOUND_VOLUME = .20;
 const CORPSE_FADE_END:Partial<Record<Unit['kind'],number>> = {
     niutoumo:2.4, niumoGuard:2.4, corpseKing:2.4, orc:2.4, womaWarlord:2.4, whiteBoar:2.4, womaGuard:2.4,
     huangquanLeader:2.4, fireDragonGod:3, zumaLeader:2.5, zumaStatue:2.2,
@@ -77,6 +83,18 @@ const INCOMING_DAMAGE_TINT = new Color(244,84,41);
 const OUTGOING_DAMAGE_TINT = new Color(253,249,253);
 // Proportions of the final overhead design, relative to the 68-unit health bar.
 const BOSS_BADGE = { art: 'boss-overhead-badge', width: 106, height: 106*61/228, aboveName: 31 };
+// Resting support centers in source sprite coordinates, independent of shadow art.
+const BOSS_TARGET_RING_ANCHORS:Partial<Record<Unit['kind'],readonly [number,number]>>={
+    evilCentipede:[-45,17], corpseKing:[-2,9], womaLeader:[-4,18],
+    zumaLeader:[13,6], niumoKing:[-10,8], magicDragonLord:[86,26],
+    fireDragonGod:[-3,19],
+};
+const TARGET_RING_TURN_SECONDS=3.6;
+const TARGET_RING_EDGE=new Color(72,19,21,240);
+const TARGET_RING_ARCS=[
+    {start:198,end:342,width:1,body:new Color(217,60,55),highlight:new Color(255,125,108)},
+    {start:32,end:148,width:.64,body:new Color(175,44,46),highlight:new Color(238,98,83)},
+];
 
 // Actors supported by the legacy maps but absent from the selectable monster catalog.
 const NON_CATALOG_NAMES:Partial<Record<Unit['kind'],string>>={hero:'战士',blackMaggot:'黑色恶蛆',hongmoLeader:'虹魔教主'};
@@ -90,6 +108,8 @@ function configureHeroAttack(skeleton:sp.Skeleton){
     // Only the default brown-head rig provides this independent facial track.
     // Tracks 0/1 remain reserved for locomotion and combat.
     if(skeleton.findAnimation('face_blink'))skeleton.setAnimation(2,'face_blink',true);
+    // Keep the outgoing running pose visible while a canceled chase settles into idle.
+    skeleton.setMix('run','idle',.12);
     for(const name of HERO_ATTACK_ANIMATIONS){
         if(!skeleton.findAnimation(name))throw new Error('Missing authored hero attack: '+name);
         skeleton.setMix(name,'idle',HERO_ATTACK_MIX_SECONDS);
@@ -103,7 +123,7 @@ declare global {
             progress(percent:number,message:string):void;
             travel(destination:string):void;
             ready():void;
-            fail(code:string,detail?:string,exportSave?:()=>void,repair?:()=>Promise<void>,localRepair?:()=>Promise<void>):void;
+            fail(code:string,detail?:string,exportSave?:()=>void,repair?:()=>Promise<void>):void;
         };
     }
 }
@@ -145,7 +165,12 @@ export class DemoGame extends Component {
     public mapCatalog:MapCatalogData; public mapDefinition:MapDefinition;
     private mapSelection:MapSelection;
     private returnToTown:ReturnToTown;
+    private randomScroll:RandomScrollControls;
+    private randomTeleport:RandomTeleportEffect;
+    private randomTeleportPending=false;
     private autoBattleButton:AutoBattleButton;
+    private targetRing:{root:Node;arcs:Graphics}|null=null;
+    private targetRingRadius=0;
     private deathRecovery:DeathRecoveryPopup|null=null;
     private npcDialogue:MengzhongNpcDialogue;
     private worldMap:MengzhongWorldMap;
@@ -168,6 +193,7 @@ export class DemoGame extends Component {
     private floats:Floating[]=[]; private keys=new Set<number>(); private battle:Battle; private map:MapConfig;
 
     private accumulator=0; private cameraPos:Point={x:0,y:0}; private pointer=false; private pointerId=-1;
+    private pointerDragged=false;
 
     private stick:Point={x:0,y:0}; private readonly stickOrigin={x:-218,y:-430}; private audioReady=false;
     private static audioActivated=false;
@@ -195,6 +221,7 @@ export class DemoGame extends Component {
     private topHud:TopHud;
     private lifeOrb:PlayerLifeOrb;
     private minimap:CombatMinimap|null=null;
+    private lastHitBoss:Unit|null=null;
     private messages:TopMessageToast;
     private progressionCleanup:(()=>void)|null=null;
     private experienceSerial=0;
@@ -296,9 +323,11 @@ export class DemoGame extends Component {
             const query=launchUrl.searchParams;
             const [data,catalog,outfit]=await Promise.all([this.load('data/original',JsonAsset),
                 this.load('data/map-catalog',JsonAsset),this.load('data/outfit-art',JsonAsset)]);
-            this.mapCatalog=parseMapCatalog(catalog.json);
             const requestedMap=query.get('map'),trial=requestedMap==='attributeTrial';
             this.testing=query.get('test')==='1'||requestedMap==='monsterShowcase';
+            const previewCatalog=query.get('test')==='1'?await this.load('data/preview-map-catalog',JsonAsset):null;
+            this.mapCatalog=previewCatalog?parseMapCatalog({...catalog.json,maps:[...catalog.json.maps,...previewCatalog.json.maps]},true):
+                parseMapCatalog(catalog.json);
             const useTestSave=DEBUG||this.testing;
             const browserStorage=projectStorage(!useTestSave&&!trial);
             this.muted=readProject('sound.muted',false,browserStorage)===true;
@@ -351,7 +380,7 @@ export class DemoGame extends Component {
             const startMap=!incoming?.cost&&this.economy?.pendingDefeat?'mengzhong':requestedMap;
             const selected=incoming && incoming.id===startMap
                 ? {definition:resolveMap(this.mapCatalog,startMap),map:incoming.map}
-                : await loadConfiguredMap(this.mapCatalog,startMap,async resource=>resource==='data/maps/attribute-trial'?attributeTrialMap():(await this.load(resource,JsonAsset)).json as MapConfig,this.economy);
+                : await loadConfiguredMap(this.mapCatalog,startMap,async resource=>resource==='data/maps/attribute-trial'?attributeTrialMap():(await this.load(resource,JsonAsset)).json as MapConfig);
             this.map=approvedDisplayMap(selected.map);this.mapDefinition=selected.definition;
             
             const mapLocation=new URL(!incoming?.cost&&this.economy?.pendingDefeat?mapUrl(this.mapCatalog,'mengzhong',launchUrl.href):launchUrl.href);
@@ -374,8 +403,9 @@ export class DemoGame extends Component {
             const [monsterCatalog,monsterPixels]=await Promise.all([this.load('data/monster-catalog',JsonAsset),this.load('data/monster-pixels',JsonAsset)]);
 
             this.monsterCatalogOptions=monsterCatalog.json.monsters||[];
-            this.monsters=this.monsterCatalogOptions.filter(m=>m.id==='mixed'||(m.skeleton&&!m.previewOnly&&APPROVED_DISPLAY_MONSTERS.includes(m.id)));
-            this.monsterPreviewOptions=this.monsterCatalogOptions.filter(m=>m.skeleton&&(m.previewOnly||APPROVED_DISPLAY_MONSTERS.includes(m.id)));
+            this.monsters=this.monsterCatalogOptions.filter(m=>m.id==='mixed'||(!this.mapDefinition.previewOnly&&m.skeleton&&!m.previewOnly&&APPROVED_DISPLAY_MONSTERS.includes(m.id)
+                &&(this.map.id!=='scorchingCanyon'||(m.id!=='demonDragonBladesman'&&m.id!=='demonDragonBruiser'))));
+            this.monsterPreviewOptions=this.monsterCatalogOptions.filter(m=>m.skeleton&&(m.id==='fireDragonGod'||m.previewOnly||APPROVED_DISPLAY_MONSTERS.includes(m.id)));
             this.monsterPixels=monsterPixels.json.monsters;
 
 
@@ -393,7 +423,7 @@ export class DemoGame extends Component {
             });
 
             if(this.economy){
-                this.battle.attachEconomy(this.economy,this.baseMap,this.mapDefinition.mode==='field'&&this.monsterId==='mixed'&&!query.has('loot'));
+                this.battle.attachEconomy(this.economy,this.baseMap,this.mapDefinition.mode==='field'&&!this.mapDefinition.previewOnly&&this.monsterId==='mixed'&&!query.has('loot'));
             }
             this.outfitBack=outfit.json.backAccessory;
             this.outfits=outfit.json.outfits||[];
@@ -420,7 +450,9 @@ export class DemoGame extends Component {
             if(this.outfits.length)this.setOutfit(outfitId,false);
             if(weaponId)this.setWeapon(weaponId,false);
 
-            if(combat)await Promise.all(['hit','swing','hero-die','wolf-die'].map(async n=>this.clips[n]=await this.sceneArt.load('audio/'+n,AudioClip)));
+            const soundNames=combat?['hit','swing','hero-die','wolf-die']:[];
+            if(this.mapDefinition.mode==='field'&&this.economy)soundNames.push('teleport-departure','teleport-arrival');
+            await Promise.all(soundNames.map(async n=>this.clips[n]=await this.sceneArt.load('audio/'+n,AudioClip)));
             for(const name of ['hp','hp-red','hp-bg']){const f=this.sprites[name];f.insetLeft=3;f.insetRight=3;f.insetTop=2;f.insetBottom=2;}
 
             if(combat){
@@ -442,7 +474,7 @@ export class DemoGame extends Component {
             for(const node of this.hud.children)node.active=false;
             this.equipmentStore=new EquipmentStore(this.equipmentItems,this,recoveryStones,this.economy||undefined);
             const inventoryCatalog=inventoryAsset.json;
-            await this.equipmentIcons.preload([...this.equipmentItems,...recoveryStones,...inventoryCatalog.items]);
+            this.equipmentIcons.register([...this.equipmentItems,...recoveryStones,...inventoryCatalog.items]);
             const inventoryKey=useTestSave?'project.qa.inventory.v1':'project.inventory.v1';
             this.inventory=new InventoryStore(inventoryCatalog.items,new Set([...this.equipmentItems,...recoveryStones].map(i=>i.id)),
                 this.battle.attributeProfile==='classic'?'project.attributeTrial.inventory.v1':inventoryKey,storage);
@@ -454,11 +486,12 @@ export class DemoGame extends Component {
                 field:combat,hero:()=>({x:this.battle.hero.x*P,y:this.battle.hero.y*P}),scale:()=>sceneEffectDensity(),
                 ...(trialLoot?{rollDrops:(id:number)=>trialLoot.died(id,ATTRIBUTE_TRIAL_LOOT,this.battle.characterAttributes.dropRateBonusBps,dropIds),
                     spawned:(id:number)=>trialLoot.spawned(id),resetLoot:()=>trialLoot.reset()}:this.economy?{rollDrops:()=>[]}:{})},this.equipmentIcons);
-            const [strip,tabs,helmet,shop,hudTexture,counter,goldIcon,diamondIcon,vipBadge,settingsIcon,hammer,warningIcon,messageBand,orbTexture]=await Promise.all([
+            const [strip,tabs,helmet,recycleIcon,navClose,hudTexture,counter,goldIcon,diamondIcon,vipBadge,settingsIcon,hammer,warningIcon,luckIcon,messageBand,orbTexture]=await Promise.all([
                 this.load('art/navigation-copper-strip/texture',Texture2D),
                 this.load('art/navigation-tab-art/texture',Texture2D),
                 this.load('art/bottom-navigation/texture',Texture2D),
-                this.load('art/nav-shop-coins-v2-20261115/spriteFrame',SpriteFrame),
+                this.load('art/nav-recycle-furnace-20261201/spriteFrame',SpriteFrame),
+                this.load(POPUP_THEME.navigationClose,SpriteFrame),
                 this.load('art/top-hud/texture',Texture2D),
                 this.load(CURRENCY_ART.counter,SpriteFrame),
                 this.load(CURRENCY_ART.gold,SpriteFrame),
@@ -466,41 +499,59 @@ export class DemoGame extends Component {
                 this.load('art/top-hud-vip-20261119/spriteFrame',SpriteFrame),
                 this.load('art/top-hud-settings-20261127/spriteFrame',SpriteFrame),
                 this.load(TOP_MESSAGE_ART.hammer,SpriteFrame),
-                this.load(TOP_MESSAGE_ART.warning,SpriteFrame),this.load(TOP_MESSAGE_ART.band,SpriteFrame),
+                this.load(TOP_MESSAGE_ART.warning,SpriteFrame),this.load(TOP_MESSAGE_ART.luck,SpriteFrame),this.load(TOP_MESSAGE_ART.band,SpriteFrame),
                 this.load('art/player-life-orb/texture',Texture2D),
             ]);
-            this.bottomNavigation=new BottomNavigation(this.hud,strip,tabs,helmet,shop,page=>void this.openNavigationPage(page));
+            this.bottomNavigation=new BottomNavigation(this.hud,strip,tabs,helmet,recycleIcon,navClose,page=>void this.openNavigationPage(page));
             this.lifeOrb=new PlayerLifeOrb(this.hud,orbTexture);
             this.topHud=new TopHud(this.hud,hudTexture,counter,goldIcon,diamondIcon,vipBadge,settingsIcon,
-                ()=>this.openSoundSettings(),text=>this.messages.setPersistent(this.topHud,text,'warning'));
+                ()=>this.openSoundSettings(),text=>this.messages.setPersistent(this.topHud,text,'warning'),
+                this.sprites[BOSS_BADGE.art]);
             if(this.mapDefinition.mode==='field'&&this.mapDefinition.minimapTexture){
-                const [terrain,skin]=await Promise.all([
+                const [terrain,skin,collapseTab]=await Promise.all([
                     this.load(this.mapDefinition.minimapTexture+'/spriteFrame',SpriteFrame),
-                    this.load('art/combat-minimap/skin/texture',Texture2D)
+                    this.load('art/combat-minimap/skin/texture',Texture2D),
+                    this.load('art/combat-minimap/collapse-tab/spriteFrame',SpriteFrame),
                 ]);
                 if(this.cleanedUp||!this.isValid)return;
-                this.minimap=new CombatMinimap(this.topHud.root,terrain,skin,()=>this.battle,()=>this.canUseFieldControls());
+                this.minimap=new CombatMinimap(this.topHud.root,terrain,skin,collapseTab,()=>this.battle,()=>this.canUseFieldControls());
             }
-            this.messages=new TopMessageToast(this.hud,{hammer,warning:warningIcon,
-                diamond:diamondIcon,gold:goldIcon},messageBand);
+            this.messages=new TopMessageToast(this.hud,{hammer,warning:warningIcon,luck:luckIcon,
+                diamond:diamondIcon,gold:goldIcon,recycle:recycleIcon},messageBand);
             if(this.battle.attributeProfile==='classic')this.refreshTopHud();
+            const keepFieldActions=()=>this.randomTeleportPending||!!this.randomScroll?.purchaseOpen;
             if(this.map.id!=='mengzhong')this.returnToTown=new ReturnToTown(this.hud,
                 await this.load('art/teleport-gateway-20261115/spriteFrame',SpriteFrame),
                 ()=>!this.paused&&!this.pauseController.inputBlocked&&this.battle.result==='playing',
-                ()=>this.returnToMengzhong(),()=>this.bottomNavigation.height,this.messages);
+                ()=>this.returnToMengzhong(),()=>this.bottomNavigation.height,this.messages,keepFieldActions);
             if(this.mapDefinition.mode==='field'){
-                const [idle,active]=await Promise.all([
+                const [idle,active,rim]=await Promise.all([
                     this.load('art/auto-battle-idle/spriteFrame',SpriteFrame),
-                    this.load('art/auto-battle-active/spriteFrame',SpriteFrame)
+                    this.load('art/auto-battle-active/spriteFrame',SpriteFrame),
+                    this.load('art/auto-battle-active-rim/spriteFrame',SpriteFrame)
                 ]);
                 if(this.cleanedUp||!this.isValid)return;
-                this.autoBattleButton=new AutoBattleButton(this.returnToTown.root,idle,active,
-                    ()=>this.battle,()=>this.canUseFieldControls());
+                this.autoBattleButton=new AutoBattleButton(this.returnToTown.root,idle,active,rim,
+                    ()=>this.battle,()=>this.canUseFieldControls(),keepFieldActions);
             }
             this.popups=new PopupManager(this,this.equipmentStore,this.combatSettings,this.pauseController,this.messages,
                 ()=>(window as any).__project.closeDebug(),
-                (page,opener)=>this.bottomNavigation.setOverride(opener==='navigation'?page:null,()=>this.popups.back()));
+                (page,opener)=>this.bottomNavigation.setOverride(opener==='navigation'?page:null,()=>page==='recycle'?this.popups.close():this.popups.back()));
             this.settingsAssets=await this.popups.prepare(this.equipmentIcons);
+            if(this.mapDefinition.mode==='field'&&this.economy){
+                const [scroll,badges,warp]=await Promise.all([
+                    this.load('art/random-teleport-scroll/spriteFrame',SpriteFrame),
+                    this.load('art/random-scroll-badges/spriteFrame',SpriteFrame),
+                    this.load('art/random-teleport-effect/texture',Texture2D),
+                ]);
+                if(this.cleanedUp||!this.isValid)return;
+                this.randomTeleport=new RandomTeleportEffect(this.overlay,warp);
+                const frames=this.popups.skin.frames;
+                this.randomScroll=new RandomScrollControls(this.returnToTown.root,
+                    {scroll,badges,gold:goldIcon,purple:frames.purple,template:this.settingsAssets},
+                    this.economy,this.messages,()=>this.canUseFieldControls(),
+                    ()=>this.useRandomScroll(),open=>this.setScrollPurchase(open),keepFieldActions);
+            }
             this.loadingProgress(97,'即将进入地图…');
             if(combat)this.deathRecovery=await DeathRecoveryPopup.create(this.hud,this.messages,()=>this.economy?.wallet.yuanbao??null,
                 async ()=>{if(this.map.id==='mengzhong')this.restart();else await this.returnToMengzhong();},
@@ -511,6 +562,7 @@ export class DemoGame extends Component {
                     this.popups?.refresh();
                     this.worldMap?.refreshTravelCost();
                     this.deathRecovery?.refresh();
+                    this.randomScroll?.refresh();
                 };
                 this.economyCleanup=this.economy.subscribe(refresh);refresh();this.restart(arrival,this.map.monsterSpawnSeed);
             }
@@ -518,12 +570,14 @@ export class DemoGame extends Component {
                 const canOpen=()=>this.economyReady&&!this.paused&&!this.pauseController.inputBlocked&&this.battle.result==='playing';
                 this.npcDialogue=await MengzhongNpcDialogue.create(this.hud,this.objects,{
                     canOpen,changed:open=>this.setTownModal(open),
-                    openFunction:(id,category)=>{if(id==='strengthen'||id==='bloodstone'||id==='membership'||id==='recycle'){
+                    openFunction:(id,category)=>{
+                    if(id==='bestiary'||id==='recycle'){this.popups.open(id,{origin:'npc'});return true;}
+                    if(id==='strengthen'||id==='bloodstone'||id==='membership'||id==='weapon-luck'){
                         void this.popups.openTownFunction(id,{origin:'npc'});return true;
                     }if(id==='shop'&&(category==='weapon'||category==='armor'||category==='accessory')){void this.popups.openEquipmentShop(category);return true;}return false;}
-                });
+                }, assetId=>this.isTownNpcVisible(this.map,assetId));
                 this.worldMap=await MengzhongWorldMap.create(this.hud,this.objects,{
-                    messages:this.messages,canOpen,dragonHint:()=>this.economy?.dragonProgress??'',wallet:()=>this.economy?.wallet||null,changed:open=>this.setTownModal(open),
+                    messages:this.messages,canOpen,wallet:()=>this.economy?.wallet||null,changed:open=>this.setTownModal(open),
                     canTravelTo:target=>this.mapCatalog.maps.some(map=>map.id===target),
                     travel:(target,cost,signal,name)=>this.switchMap(target,cost,true,signal,name)
                 });
@@ -542,7 +596,7 @@ export class DemoGame extends Component {
                 this.cloudCleanup=session.subscribe(refresh);session.activate();refresh();
                 if(session.restoredMessage){this.messages.show(this,session.restoredMessage);session.restoredMessage='';}
             }
-            this.bindInput();this.hud.active=true;this.veil?.destroy();
+            this.bindInput();this.alignHud();this.hud.active=true;this.veil?.destroy();
             const previewMonster=query.get('previewMonster');
             if(query.get('test')==='1'&&previewMonster)(window as any).__project.monsterTest.open(previewMonster);
             director.once(Director.EVENT_AFTER_DRAW,()=>{
@@ -574,8 +628,7 @@ export class DemoGame extends Component {
             }
             if(saveFailure)window.gameLoading?.fail('H5-SAVE',e.message,
                 e instanceof AccountVerificationError?undefined:()=>this.cloudSession?.exportCopies()||exportPlayerSave(projectStorage()),
-                this.cloudSession?.canRepair&&this.cloudSession.supportsCloud?()=>this.cloudSession.restoreCloud():undefined,
-                this.cloudSession?.canRepair&&this.cloudSession.hasOldRole()?()=>this.cloudSession.recoverOldRole():undefined);
+                this.cloudSession?.canRepair&&this.cloudSession.supportsCloud?()=>this.cloudSession.restoreCloud():undefined);
             else window.gameLoading?.fail('H5-SCENE');
             console.error('Forest initialization failed',e);
         }
@@ -587,8 +640,12 @@ export class DemoGame extends Component {
     private refreshTopHud() {
         if (!this.topHud) return;
         const progression = this.battle.progression;
-        this.topHud.setValues({ ...this.economy?.wallet, experienceProgress: progression.progress },this.economy?.level80Hint);
+        this.topHud.setValues({ ...this.economy?.wallet, experienceProgress: progression.progress });
         this.topHud.setRanks(progression.level, this.economy?.vip ?? 0);
+    }
+
+    private isTownNpcVisible(map:MapConfig,assetId:string){
+        return map.scene?.hideTownNpcs!==true||map.scene.visibleTownNpcAssetIds?.includes(assetId)===true;
     }
 
     private async prepareMapScene(map:MapConfig,arrival=map.heroSpawn){
@@ -597,7 +654,10 @@ export class DemoGame extends Component {
         if(map.id==='mengzhong'){
             pins.add('mengzhong-center-teleport-stone');
             const catalog=await this.load('data/mengzhong-npcs',JsonAsset);
-            for(const npc of catalog.json.npcs){pins.add(npc.assetId);for(const extra of npc.additionalHitAssetIds||[])pins.add(extra);}
+            for(const npc of catalog.json.npcs){
+                if(this.isTownNpcVisible(map,npc.assetId))pins.add(npc.assetId);
+                for(const extra of npc.additionalHitAssetIds||[])pins.add(extra);
+            }
         }
         const scene=new SharedMapScene(map.scene,pins);
         const x=clamp(arrival.x,-Math.max(0,map.width/2-360/P),Math.max(0,map.width/2-360/P));
@@ -657,6 +717,50 @@ export class DemoGame extends Component {
         await this.switchMap('mengzhong');
     }
 
+    private setScrollPurchase(open:boolean){
+        if(this.cleanedUp)return;
+        this.pauseController.setModal('random-scroll-purchase',open);
+        if(open){
+            this.keys.clear();
+            this.resetPointer();
+            this.battle.setInput(0,0);
+        }
+        (window as any).__project?.setPopupVisible(open);
+        if(!open)document.getElementById('GameCanvas')?.focus();
+    }
+
+    private async useRandomScroll(){
+        if(!this.canUseFieldControls())return;
+        const {destination,commit}=this.battle.prepareRandomScroll();
+        const origin=this.actors.get(this.battle.hero.id).root.position;
+        this.randomTeleportPending=true;
+        this.pauseController.set('random-scroll-travel',true);
+        this.randomTeleport.play(origin.x,origin.y,'departure');
+        this.sound('teleport-departure',TELEPORT_SOUND_VOLUME);
+        const departure=new Promise<void>(resolve=>setTimeout(resolve,RANDOM_TELEPORT_DEPARTURE_MS));
+        let prepared:Awaited<ReturnType<SharedMapScene['prepareView']>>|undefined;
+        try{
+            const camera=this.cameraTarget(destination);
+            prepared=await this.sharedMapScene?.prepareView(camera.x*P,camera.y*P);
+            await departure;
+            if(this.cleanedUp)return;
+            commit();
+            prepared?.show();
+            this.consumeEvents();
+            this.updateWorld(0,true);
+            this.randomTeleport.play(destination.x*P,destination.y*P,'arrival');
+            this.sound('teleport-arrival',TELEPORT_SOUND_VOLUME);
+        }catch(error){
+            if(this.cleanedUp)return;
+            this.randomTeleport.stop();
+            throw error;
+        }finally{
+            prepared?.release();
+            this.randomTeleportPending=false;
+            if(!this.cleanedUp)this.pauseController.set('random-scroll-travel',false);
+        }
+    }
+
     private async readTownMap(resource:string,ticket:object):Promise<MapConfig>{
         for(let attempt=0;;attempt++){
             const owner=new AssetScope();
@@ -703,7 +807,7 @@ export class DemoGame extends Component {
             window.gameLoading?.travel(destinationName??resolveMap(this.mapCatalog,target).name);
             travelVisible=true;
             const selected=await loadConfiguredMap(this.mapCatalog,target,async resource=>target==='mengzhong'
-                ? this.readTownMap(resource,ticket) : (await this.load(resource,JsonAsset)).json as MapConfig,this.economy);
+                ? this.readTownMap(resource,ticket) : (await this.load(resource,JsonAsset)).json as MapConfig);
             if(signal?.aborted||this.cleanedUp)return;
             this.loadingProgress(12,'正在载入地图…');
             const map=approvedDisplayMap(selected.map);
@@ -736,7 +840,7 @@ export class DemoGame extends Component {
         if(!this.economyReady||this.settingsOpen||this.paused||this.switchingMap||this.battle.result==='defeat'||this.townModalOpen)return;
         if(this.pauseController.inputBlocked&&!this.popups?.state.page)return;
         if(this.popups?.state.page)this.popups.close();
-        const hasCloud=!!this.cloudSession&&(this.cloudSession.supportsCloud||this.cloudSession.hasOldRole()||this.cloudSession.hasRestoreHistory());
+        const hasCloud=!!this.cloudSession&&(this.cloudSession.supportsCloud||this.cloudSession.hasRestoreHistory());
         if(this.soundSettings){
             if(this.soundSettings.hasCloudEntry===hasCloud){this.soundSettings.open();return;}
             this.soundSettings.destroy();this.soundSettings=null;
@@ -745,17 +849,18 @@ export class DemoGame extends Component {
         this.pauseController.setModal('settings',true);
         try{
             const loadArt=(name:string)=>this.load('art/save-receipt-20261129/'+name+'/spriteFrame',SpriteFrame);
-            const [gift,cloudArt]=await Promise.all([
+            const [gift,cloudArt,announcement,qqArt]=await Promise.all([
                 this.cloudSession?loadArt('gift'):null,
-                hasCloud?Promise.all(['upload','primary','secondary'].map(loadArt))
-                    .then(([upload,primary,secondary])=>({upload,primary,secondary})):undefined,
+                hasCloud?loadArt('upload'):undefined,
+                this.load('data/game-announcement',JsonAsset).then(asset=>readAnnouncement(asset.json),()=>readAnnouncement(null)),
+                this.load('art/announcement-qq/spriteFrame',SpriteFrame).catch(()=>undefined),
             ]);
             if(this.cleanedUp||!this.isValid||this.deathRecovery?.root.active||this.switchingMap)return;
             this.soundSettings=new SoundSettingsPopup(this.hud,this.settingsAssets,()=>this.muted,()=>this.toggleMuted(),open=>{
                 this.pauseController.setModal('settings',open);
                 (window as any).__project?.setPopupVisible(open);
             },this.economy?code=>this.redeemGiftCode(code):null,this.messages,this.cloudSession,
-                gift?{gift,cloud:cloudArt}:undefined);
+                gift?{gift,cloud:cloudArt}:undefined,announcement,qqArt);
             this.soundSettings.open();
         }catch{
             if(!this.cleanedUp)this.messages.show(this,'设置加载失败，请重试',{icon:'warning'});
@@ -776,13 +881,13 @@ export class DemoGame extends Component {
     }
 
     openNavigationPage(page:PopupPage,presentation?:PopupPresentation){
-        if(this.settingsOpen)return;
+        if(this.settingsOpen||this.randomScroll?.purchaseOpen||this.randomTeleportPending)return;
         if(this.battle?.result==='defeat')return;
         if(isNavigationPage(page))return this.popups?.open(page,presentation??this.bottomDockedPopup,'navigation');
         return this.popups?.open(page,presentation);
     }
     openPopup(page:PopupPage,presentation:PopupPresentation={}){
-        if(this.settingsOpen)return;
+        if(this.settingsOpen||this.randomScroll?.purchaseOpen||this.randomTeleportPending)return;
         if(this.battle?.result==='defeat')return;
         return this.popups?.open(page,presentation);
     }
@@ -791,8 +896,10 @@ export class DemoGame extends Component {
         const camera=this.canvas.getComponent(Canvas).cameraComponent;if(!camera.camera)return;
         const height=camera.orthoHeight*2,width=height*camera.camera.aspect,t=this.hud.getComponent(UITransform);
         if(Math.abs(t.width-width)>.01||Math.abs(t.height-height)>.01)t.setContentSize(width,height);
+        // The orb reads the navigation height; both must use the same HUD size this frame.
+        this.bottomNavigation?.alignToScreen();
         this.lifeOrb?.sync(this.battle.hero,this.bottomNavigation.height,
-            !this.switchingMap&&(!this.pauseController.inputBlocked||!!this.deathRecovery?.root.active));
+            !this.switchingMap&&(!this.pauseController.inputBlocked||!!this.deathRecovery?.root.active||!!this.randomScroll?.purchaseOpen||this.randomTeleportPending));
         this.deathRecovery?.layout();
         this.soundSettings?.layout();
     }
@@ -876,11 +983,66 @@ export class DemoGame extends Component {
     private actorDisplayScale(kind?:MonsterOption['id']|'hero'){return actorPixelDensity(kind);}
     private heroDisplayScale(){return this.actorDisplayScale('hero');}
 
+    private monsterBodyWidth(unit:Unit,actor:ActorView){
+        const pixels=this.monsterPixels[unit.kind];
+        return pixels?pixels.width*this.actorDisplayScale(unit.kind):actor.shadow.getComponent(UITransform).width;
+    }
+
+    private updateTargetRing(dt=0){
+        const target=this.battle.lockedTarget,actor=target?this.actors.get(target.id):null;
+        if(!actor){
+            if(this.targetRing)this.targetRing.root.active=false;
+            return;
+        }
+        if(!this.targetRing){
+            const root=this.makeNode('TargetLockRing',this.world);
+            root.setSiblingIndex(this.objects.getSiblingIndex());
+            // Rotate in ground space before the parent flattens the perspective.
+            root.setScale(1,.34,1);
+            const arcs=this.makeNode('Arcs',root).addComponent(Graphics);
+            this.targetRing={root,arcs};
+        }
+        const {root,arcs}=this.targetRing,{x,y}=actor.root.position;
+        const anchor=BOSS_TARGET_RING_ANCHORS[target.kind];
+        const scale=actor.body.scale;
+        root.setPosition(x+(anchor?anchor[0]*scale.x:actor.shadow.position.x),y+(anchor?anchor[1]*scale.y:0));
+        arcs.node.angle=root.active?(arcs.node.angle-dt*360/TARGET_RING_TURN_SECONDS)%360:0;
+        root.active=true;
+        // The authored shadow measures the footprint, excluding tails and weapons.
+        const footprint=actor.shadow.getComponent(UITransform).width;
+        const radius=clamp(footprint*.78+6,22,90);
+        if(radius===this.targetRingRadius)return;
+        this.targetRingRadius=radius;
+        arcs.clear();
+        const thickness=clamp(radius*.19,9,17),center=radius-thickness/2;
+        for(const arc of TARGET_RING_ARCS){
+            const width=thickness*arc.width;
+            this.fillTargetArc(arcs,center,arc.start,arc.end,width+4,TARGET_RING_EDGE);
+            this.fillTargetArc(arcs,center,arc.start,arc.end,width,arc.body);
+            this.fillTargetArc(arcs,center+width*.26,arc.start+2,arc.end-2,width*.29,arc.highlight);
+        }
+    }
+
+    private fillTargetArc(graphics:Graphics,radius:number,start:number,end:number,width:number,color:Color){
+        const steps=30;
+        const point=(step:number,side:number)=>{
+            const t=step/steps,angle=(start+(end-start)*t)*Math.PI/180;
+            const tapered=radius+side*width/2*Math.pow(Math.sin(Math.PI*t),.72);
+            return [tapered*Math.cos(angle),tapered*Math.sin(angle)] as const;
+        };
+        graphics.fillColor=color;
+        graphics.moveTo(...point(0,1));
+        for(let step=1;step<=steps;step++)graphics.lineTo(...point(step,1));
+        for(let step=steps-1;step>0;step--)graphics.lineTo(...point(step,-1));
+        graphics.close();
+        graphics.fill();
+    }
+
     private createActor(u:Unit){
 
         const root=this.makeNode(u.kind+'-'+u.id,this.objects,u.x*P,u.y*P);
 
-        const generated=u.kind==='niumoGuard'||u.kind==='niutoumo'||u.kind==='corpseKing'||u.kind==='womaWarlord'||u.kind==='womaGuard'||u.kind==='huangquanLeader'||u.kind==='scorpion'||u.kind==='fireDragonGod'||u.kind==='demonDragonBladesman'||u.kind==='womaLeader'||u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='centipede'||u.kind==='sheep'||u.kind==='giantWorm'||u.kind==='flowerKissSpider'||u.kind==='evilCentipede'||u.kind==='blackJawSpider'||u.kind==='steelFangSpiderNew'||u.kind==='niumoKing'||u.kind==='redSnake'||u.kind==='chicken'||u.kind==='deer'||u.kind==='zumaStatue'||u.kind==='orc'||u.kind==='womaWarrior'||u.kind==='scarecrow'||u.kind==='hongmoPigGuard'||u.kind==='hongmoLeader'||u.kind==='bloodZombie'||u.kind==='demonDragonBruiser'||u.kind==='wolf'||u.kind==='redBoar'||u.kind==='zumaGuardian'||u.kind==='whiteBoar'||u.kind==='blackBoar'||u.kind==='scorpionSnake'||u.kind==='hookCat';
+        const generated=u.kind==='templeGuard'||u.kind==='giantScytheSpider'||u.kind==='fireLizard'||u.kind==='niumoGuard'||u.kind==='niutoumo'||u.kind==='corpseKing'||u.kind==='womaWarlord'||u.kind==='womaGuard'||u.kind==='huangquanLeader'||u.kind==='scorpion'||u.kind==='fireDragonGod'||u.kind==='demonDragonBladesman'||u.kind==='womaLeader'||u.kind==='magicDragonLord'||u.kind==='zumaLeader'||u.kind==='blackMaggot'||u.kind==='centipede'||u.kind==='sheep'||u.kind==='giantWorm'||u.kind==='flowerKissSpider'||u.kind==='evilCentipede'||u.kind==='blackJawSpider'||u.kind==='steelFangSpiderNew'||u.kind==='niumoKing'||u.kind==='redSnake'||u.kind==='chicken'||u.kind==='deer'||u.kind==='zumaStatue'||u.kind==='orc'||u.kind==='womaWarrior'||u.kind==='scarecrow'||u.kind==='hongmoPigGuard'||u.kind==='hongmoLeader'||u.kind==='bloodZombie'||u.kind==='demonDragonBruiser'||u.kind==='wolf'||u.kind==='redBoar'||u.kind==='zumaGuardian'||u.kind==='whiteBoar'||u.kind==='blackBoar'||u.kind==='scorpionSnake'||u.kind==='hookCat';
 
         const pixels=this.monsterPixels[u.kind],displayScale=this.actorDisplayScale(u.kind),ratio=sceneEffectDensity(displayScale),shadowWidth=pixels?pixels.shadowWidth*displayScale:55*ratio;
 
@@ -946,7 +1108,7 @@ export class DemoGame extends Component {
 
         const view:ActorView={root,body,shadow,skeleton,health,bar,label,damageAnchorY,animation:'idle',deathAge:0,hitAge:0};
 
-        if(generated)skeleton.setMix('attack','idle',(u.kind==='bloodZombie'||u.kind==='huangquanLeader'||u.kind==='scarecrow'||u.kind==='deer'||u.kind==='niumoKing'||u.kind==='scorpion'||u.kind==='womaLeader'||u.kind==='centipede'||u.kind==='evilCentipede'||u.kind==='zumaGuardian')?0:.06);
+        if(generated)skeleton.setMix('attack','idle',(u.kind==='bloodZombie'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='scarecrow'||u.kind==='deer'||u.kind==='niumoKing'||u.kind==='scorpion'||u.kind==='womaLeader'||u.kind==='centipede'||u.kind==='evilCentipede'||u.kind==='zumaGuardian')?0:.06);
         if(u.kind!=='hero'){
             if(u.kind==='zumaStatue'){skeleton.setMix('idle','move',.08);skeleton.setMix('move','idle',.08);}
         }
@@ -1188,7 +1350,7 @@ export class DemoGame extends Component {
             const oldLeases=this.mapLeases;
             Object.assign(this.skeletons,pending.assets);
             this.map=map;this.battle=battle;this.monsterId=id;this.monsterSpawnMode='all';
-            if(this.economy){battle.attachEconomy(this.economy,this.baseMap,this.mapDefinition.mode==='field'&&id==='mixed'&&!new URLSearchParams(window.location.search).has('loot'));this.equipmentStore?.sync();this.combatSettings?.sync();}
+            if(this.economy){battle.attachEconomy(this.economy,this.baseMap,this.mapDefinition.mode==='field'&&!this.mapDefinition.previewOnly&&id==='mixed'&&!new URLSearchParams(window.location.search).has('loot'));this.equipmentStore?.sync();this.combatSettings?.sync();}
 
             this.monsterPage=Math.floor(this.monsters.findIndex(m=>m.id===id)/this.monsterPageSize);
 
@@ -1226,7 +1388,7 @@ export class DemoGame extends Component {
 
     private face(u:{kind:MonsterOption['id']|'hero';facing:number},v:ActorView){
 
-        const forward=(u.kind==='niumoGuard'||u.kind==='niutoumo'||u.kind==='corpseKing'||u.kind==='demonDragonBruiser'||u.kind==='deer'||u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='blackJawSpider'||u.kind==='steelFangSpiderNew'||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;
+        const forward=(u.kind==='fireLizard'||u.kind==='dragonMoth'||u.kind==='giantScytheSpider'||u.kind==='templeGuard'||u.kind==='niumoGuard'||u.kind==='niutoumo'||u.kind==='corpseKing'||u.kind==='demonDragonBruiser'||u.kind==='deer'||u.kind==='orc'||u.kind==='evilCentipede'||u.kind==='womaWarlord'||u.kind==='whiteBoar'||u.kind==='womaGuard'||u.kind==='redBoar'||u.kind==='zumaLeader'||u.kind==='huangquanLeader'||u.kind==='blackJawSpider'||u.kind==='steelFangSpiderNew'||u.kind==='flowerKissSpider'||u.kind==='fireDragonGod'||u.kind==='zumaStatue'||u.kind==='demonDragonBladesman'||u.kind==='magicDragonLord'||u.kind==='hero'||u.kind==='sheep'||u.kind==='redSnake'||u.kind==='zumaGuardian'||u.kind==='niumoKing')?1:-1;
 
         const displayScale=this.actorDisplayScale(u.kind);
 
@@ -1294,7 +1456,7 @@ export class DemoGame extends Component {
         catch{this.messages.show(this,'声音设置仅在本次游戏生效',{icon:'warning'});}
     }
 
-    private sound(name:string){
+    private sound(name:string,volume=.32*(name==='hit'?.22:.35)){
         const clip=this.clips[name];
         if(!this.audioReady||this.muted||!clip)return;
         // One-shots cannot be silenced after launch. Keep each overlapping voice stoppable.
@@ -1307,7 +1469,7 @@ export class DemoGame extends Component {
                 voice=this.node.addComponent(AudioSource);voice.playOnAwake=false;this.soundVoices.push(voice);
             }
         }
-        this.busyVoices.add(voice);voice.clip=clip;voice.volume=.32*(name==='hit'?.22:.35);voice.play();
+        this.busyVoices.add(voice);voice.clip=clip;voice.volume=volume;voice.play();
     }
 
     private consumeEvents(){
@@ -1352,6 +1514,8 @@ export class DemoGame extends Component {
             if(e.type==='hit'){
 
                 const target=this.battle.units[e.target],tv=this.actors.get(e.target);
+                if(u.kind==='hero'&&e.amount>0&&MONSTER_TEMPLATES[target.kind]?.category==='boss')
+                    this.lastHitBoss=target;
                 if(tv){tv.hitAge=.12;this.floatingDamage(target,e.amount,e.critical);this.hitFx(target);}
                 this.sound('hit');
 
@@ -1360,8 +1524,12 @@ export class DemoGame extends Component {
             if(e.type==='death'){
                 if(u.kind!=='hero'){
                     if(this.economy){if(e.reward){
-                        for(const id of e.reward.items)this.equipmentDrops?.spawn(id,{x:u.x*P,y:u.y*P});
-                        this.equipmentDrops?.feed.notifyRewards('economy-'+e.reward.eventId,[{kind:'gold',amount:e.reward.gold},{kind:'yuanbao',amount:e.reward.yuanbao}].filter(r=>r.amount>0) as any);
+                        const recycled=e.reward.autoRecycled;
+                        this.equipmentDrops?.spawnRewards(e.reward.items,{x:u.x*P,y:u.y*P},recycled?.items,
+                            recycled?()=>this.messages?.showRecycleReward(this.equipmentDrops,recycled):undefined);
+                        this.equipmentDrops?.feed.notifyRewards('economy-'+e.reward.eventId,[
+                            {kind:'gold',amount:e.reward.gold-(recycled?.gold??0)},
+                            {kind:'yuanbao',amount:e.reward.yuanbao-(recycled?.yuanbao??0)}].filter(r=>r.amount>0) as any);
                     }}else this.equipmentDrops?.enemyDied(u.id,{x:u.x*P,y:u.y*P});
                 }
                 if(v){this.play(u,'die',false);v.health.active=false;v.label.node.active=false;}
@@ -1437,6 +1605,7 @@ export class DemoGame extends Component {
 
     private showDeathRecovery(){
         if(!this.deathRecovery||this.deathRecovery.root.active)return;
+        this.randomScroll?.close();
         this.soundSettings?.close();
         this.mapSelection?.close();
         if(this.popups?.state.page)this.popups.close();
@@ -1478,8 +1647,10 @@ export class DemoGame extends Component {
     }
 
     private restart(arrival?:Point,spawnSeed?:number){
+        this.randomTeleport?.stop();
         this.worldMap?.close();this.npcDialogue?.close();
         this.hideDeathRecovery();
+        this.lastHitBoss=null;this.topHud?.setBossHealth(null);
 
         if(!this.battle)return;this.equipmentDrops?.clear();this.battle.restart(arrival,spawnSeed);this.minimap?.reset();this.accumulator=0;this.finishedAge=0;this.tipTime=0;this.keys.clear();this.resetPointer();
 
@@ -1511,7 +1682,7 @@ export class DemoGame extends Component {
     }
 
     private updateLivingAnimation(u:Unit,v:ActorView){
-        const moving=u.state==='run'||u.state==='return';
+        const moving=u.state==='run';
         if(u.kind==='hero'){
             if(u.state!=='attack')this.play(u,moving?'run':'idle',true);
             return;
@@ -1523,6 +1694,10 @@ export class DemoGame extends Component {
 
         const hero=this.battle.hero;
         const engaged=u.target===hero.id&&hero.hp>0;
+        if(isStationaryMonster(u.kind)){
+            if(u.state!=='attack'&&track?.animation.name!=='idle')this.play(u,'idle',true);
+            return;
+        }
         if(!moving&&!engaged){
             if(track?.animation.name!=='idle')this.play(u,'idle',true);
             return;
@@ -1549,13 +1724,17 @@ export class DemoGame extends Component {
         if(dirty)[...children].sort(compare).forEach((node,i)=>{if(node.getSiblingIndex()!==i)node.setSiblingIndex(i);});
     }
 
-    private updateWorld(dt:number){
+    private cameraTarget(point:Point){
+        const limitX=Math.max(0,this.map.width/2-360/P),limitY=Math.max(0,this.map.height/2-640/P);
+        return {x:clamp(point.x,-limitX,limitX),y:clamp(point.y+2,-limitY,limitY)};
+    }
 
-        const h=this.battle.hero,halfViewW=360/P,halfViewH=640/P;
+    private updateWorld(dt:number,snap=false){
 
-        const tx=this.map.width<=2*halfViewW?0:clamp(h.x,-this.map.width/2+halfViewW,this.map.width/2-halfViewW),ty=this.map.height<=2*halfViewH?0:clamp(h.y+2,-this.map.height/2+halfViewH,this.map.height/2-halfViewH);
+        const target=this.cameraTarget(this.battle.hero);
+        const tx=target.x,ty=target.y;
 
-        const a=1-Math.exp(-dt*8);this.cameraPos.x+=(tx-this.cameraPos.x)*a;this.cameraPos.y+=(ty-this.cameraPos.y)*a;
+        const a=snap?1:1-Math.exp(-dt*8);this.cameraPos.x+=(tx-this.cameraPos.x)*a;this.cameraPos.y+=(ty-this.cameraPos.y)*a;
 
         if(this.sharedMapScene)this.sharedMapScene.positionCamera(this.world,this.cameraPos.x*P,this.cameraPos.y*P);
         else this.world.setPosition(-this.cameraPos.x*P,-this.cameraPos.y*P);
@@ -1563,7 +1742,7 @@ export class DemoGame extends Component {
         if(this.streamFieldActors)this.updateFieldActorWindow();
         for(const [id,v] of this.actors){const u=this.battle.units[id];
 
-            const pos=v.root.position,alpha=1-Math.exp(-dt*28);v.root.setPosition(pos.x+(u.x*P-pos.x)*alpha,pos.y+(u.y*P-pos.y)*alpha);
+            const pos=v.root.position,alpha=snap?1:1-Math.exp(-dt*28);v.root.setPosition(pos.x+(u.x*P-pos.x)*alpha,pos.y+(u.y*P-pos.y)*alpha);
 
             (v.root as any).depth=u.y*P;this.face(u,v);v.bar.node.getComponent(UITransform).width=64*u.hp/u.maxHp;
 
@@ -1575,6 +1754,7 @@ export class DemoGame extends Component {
 
         }
 
+        this.updateTargetRing(dt);
         if(this.streamFieldActors)this.actorViewTime+=dt;
         this.sortDepthIfNeeded();
 
@@ -1605,38 +1785,38 @@ export class DemoGame extends Component {
         return this.economyReady&&!this.paused&&!this.pauseController.inputBlocked&&!this.switchingMap&&this.battle.result==='playing';
     }
 
-    private lastPlaySample=0;
-    private townInteractionUntil=0;
-    private clockStopped=false;
-    private townGesture=(event:Event)=>{
-        if(event.isTrusted&&this.map?.id==='mengzhong'&&!this.settingsOpen)this.townInteractionUntil=performance.now()+3000;
-    };
-    private flushPlay=()=>{
-        this.lastPlaySample=0;this.townInteractionUntil=0;
-        if(this.clockStopped)return;
-        try{this.economy?.flushActivePlay();}catch(error){this.stopPlayClock(error);}
-    };
-    private stopPlayClock(error:unknown){
-        this.clockStopped=true;
-        if(this.battle)this.battle.economyError=String(error);
-        this.topHud?.setSaveError(true);
+    private updateBossHealth(visible:boolean){
+        const {hero,units,result,lockedTarget}=this.battle;
+        const recent=this.lastHitBoss;
+        if(recent){
+            const disengaged=hero.target!==recent.id&&recent.target!==hero.id
+                &&Math.hypot(recent.x-hero.x,recent.y-hero.y)>Math.max(hero.alert,recent.alert);
+            if(recent.hp<=0||units[recent.id]!==recent||result!=='playing'||disengaged)
+                this.lastHitBoss=null;
+        }
+        const lockedBoss=lockedTarget&&MONSTER_TEMPLATES[lockedTarget.kind]?.category==='boss';
+        const target=lockedBoss?lockedTarget:this.lastHitBoss;
+        this.topHud.setBossHealth(visible&&target?{
+            name:MONSTER_TEMPLATES[target.kind].name,hp:target.hp,maxHp:target.maxHp
+        }:null,this.minimap?.boundsInTopHud);
     }
-    private samplePlay(){
-        if(!this.economy||this.clockStopped||!this.battle)return;
-        const now=performance.now(),elapsed=this.lastPlaySample?now-this.lastPlaySample:0;
-        this.lastPlaySample=now;
-        if(elapsed<=0||elapsed>1000||document.hidden||!document.hasFocus()||this.switchingMap||
-            this.settingsOpen||this.battle.result!=='playing'||this.sharedMapScene?.waitingForView)return;
-        const hero=this.battle.hero;
-        const fieldActive=!this.paused&&!this.pauseController?.inputBlocked&&(hero.state==='run'||hero.state==='attack'||hero.target>=0||hero.hp<hero.maxHp);
-        const townActive=this.map.id==='mengzhong'&&this.townInteractionUntil>now&&(!this.paused||this.townModalOpen||!!this.popups?.state.page);
-        if(!(fieldActive||townActive))return;
-        try{this.economy.addActivePlay(elapsed);}catch(error){this.stopPlayClock(error);}
-    }
+
+    private flushSpawnClock=()=>{
+        try{this.economy?.flushSpawnClock();}catch(error){
+            if(this.battle)this.battle.economyError=String(error);
+            this.topHud?.setSaveError(true);
+        }
+    };
     update(dt:number){
         if(!this.economyReady)return;
-        this.samplePlay();
-        this.minimap?.setVisible(this.canUseFieldControls());
+        this.randomTeleport?.update(Math.min(dt,.1));
+        const fieldInput=this.canUseFieldControls();
+        const fieldControls=fieldInput||!!this.randomScroll?.purchaseOpen||this.randomTeleportPending;
+        if(this.minimap){
+            const keepExpanded=this.minimap.isExpanded&&(this.switchingMap||isNavigationPage(this.popups.state.page));
+            this.minimap.setVisible(fieldControls||keepExpanded,fieldInput);
+        }
+        this.updateBossHealth(fieldControls);
         this.equipmentDrops?.update(Math.min(dt,.1),this.paused,!!this.popups?.root.active);
 
         if(!this.battle||!this.actors.size||this.paused)return;
@@ -1666,11 +1846,36 @@ export class DemoGame extends Component {
 
     }
 
+    private fieldUiContains(p:Point){
+        return this.minimap?.contains(p)||this.bottomNavigation?.contains(p)||this.topHud?.contains(p)
+            ||this.returnToTown?.contains(p)||this.autoBattleButton?.contains(p)
+            ||this.randomScroll?.contains(p)
+            ||this.npcDialogue?.ownsPoint(p)||this.worldMap?.ownsPoint(p);
+    }
+
+    private monsterAt(p:Point){
+        const point=this.objects.getComponent(UITransform).convertToNodeSpaceAR(new Vec3(p.x,p.y));
+        let picked:Unit|null=null,frontmost=-1;
+        for(const [id,actor] of this.actors){
+            const unit=this.battle.units[id];
+            if(unit.kind==='hero'||unit.hp<=0||!actor.root.activeInHierarchy)continue;
+            const dx=point.x-actor.root.position.x,dy=point.y-actor.root.position.y;
+            const barY=actor.health.position.y;
+            const overBody=Math.abs(dx-actor.shadow.position.x)<=this.monsterBodyWidth(unit,actor)/2+6
+                &&dy>=-10&&dy<=barY;
+            const overName=Math.abs(dx)<=34&&dy>=barY-5
+                &&dy<=actor.label.node.position.y+actor.label.fontSize/2;
+            if(!overBody&&!overName)continue;
+            const order=actor.root.getSiblingIndex();
+            if(order>frontmost){frontmost=order;picked=unit;}
+        }
+        return picked;
+    }
+
     private pointerStart(p:Point,id:number){
 
         this.audioReady=true;if(this.paused||this.pauseController?.inputBlocked||!this.battle||this.battle.result!=='playing'||this.pointer)return;
-        if(this.minimap?.contains(p)||this.bottomNavigation?.contains(p)||this.topHud?.contains(p)||this.returnToTown?.contains(p)||this.autoBattleButton?.contains(p))return;
-        if(this.npcDialogue?.ownsPoint(p)||this.worldMap?.ownsPoint(p))return;
+        if(this.fieldUiContains(p))return;
 
         const x=p.x-360,y=p.y-640;
 
@@ -1681,13 +1886,16 @@ export class DemoGame extends Component {
 
     private pointerMove(p:Point){if(!this.pointer)return;
 
-        const dx=p.x-360-this.stickOrigin.x,dy=p.y-640-this.stickOrigin.y,len=Math.hypot(dx,dy),scale=len>65?65/len:1;
+        const dx=p.x-360-this.stickOrigin.x,dy=p.y-640-this.stickOrigin.y,len=Math.hypot(dx,dy);
+        if(this.mapDefinition.mode==='field'&&!this.pointerDragged&&len<FIELD_TAP_SLOP)return;
+        this.pointerDragged=true;
+        const scale=len>65?65/len:1;
 
         this.thumb?.setPosition(dx*scale,dy*scale);this.stick={x:dx*scale/65,y:dy*scale/65};
 
     }
 
-    private resetPointer(){this.pointer=false;this.pointerId=-1;this.stick={x:0,y:0};this.thumb?.setPosition(0,0);}
+    private resetPointer(){this.pointer=false;this.pointerId=-1;this.pointerDragged=false;this.stick={x:0,y:0};this.thumb?.setPosition(0,0);}
 
     private onKeyDown(e:EventKeyboard){
         if(this.worldMap?.isOpen){if(e.keyCode===KeyCode.ESCAPE)this.worldMap.close();return;}
@@ -1706,15 +1914,32 @@ export class DemoGame extends Component {
 
     private onMouseDown(e:EventMouse){if(e.getButton()===0)this.pointerStart(e.getUILocation(),-2);}
 
-    private onMouseMove(e:EventMouse){if(this.pointerId===-2)this.pointerMove(e.getUILocation());}
+    private movePointerIfOwned(point:Point,id:number){if(this.pointerId===id)this.pointerMove(point);}
 
-    private onMouseUp(){if(this.pointerId===-2)this.resetPointer();}
+    private releasePointerIfOwned(id:number){if(this.pointerId===id)this.resetPointer();}
+
+    private finishPointer(point:Point,id:number){
+        if(this.pointerId!==id)return;
+        const tap=!this.pointerDragged&&Math.hypot(point.x-360-this.stickOrigin.x,point.y-640-this.stickOrigin.y)<FIELD_TAP_SLOP;
+        this.resetPointer();
+        if(!tap||this.mapDefinition.mode!=='field'||!this.canUseFieldControls()||this.fieldUiContains(point))return;
+        const target=this.monsterAt(point);
+        if(target&&target!==this.battle.lockedTarget)this.battle.lockTarget(target);
+        else this.battle.releaseTargetLock();
+        this.updateTargetRing();
+        this.updateBossHealth(true);
+    }
+
+    private onMouseMove(e:EventMouse){this.movePointerIfOwned(e.getUILocation(),-2);}
+
+    private onMouseUp(e:EventMouse){if(e.getButton()===0)this.finishPointer(e.getUILocation(),-2);}
 
     private onTouchStart(e:EventTouch){this.pointerStart(e.getUILocation(),e.getID());}
 
-    private onTouchMove(e:EventTouch){if(e.getID()===this.pointerId)this.pointerMove(e.getUILocation());}
+    private onTouchMove(e:EventTouch){this.movePointerIfOwned(e.getUILocation(),e.getID());}
 
-    private onTouchEnd(e:EventTouch){if(e.getID()===this.pointerId)this.resetPointer();}
+    private onTouchEnd(e:EventTouch){this.finishPointer(e.getUILocation(),e.getID());}
+    private onTouchCancel(e:EventTouch){this.releasePointerIfOwned(e.getID());}
 
     private bindInput(){
         // UI controls consume Cocos input. Capture the page gesture before it reaches the control.
@@ -1727,19 +1952,18 @@ export class DemoGame extends Component {
 
         input.on(Input.EventType.MOUSE_DOWN,this.onMouseDown,this);input.on(Input.EventType.MOUSE_MOVE,this.onMouseMove,this);input.on(Input.EventType.MOUSE_UP,this.onMouseUp,this);
 
-        input.on(Input.EventType.TOUCH_START,this.onTouchStart,this);input.on(Input.EventType.TOUCH_MOVE,this.onTouchMove,this);input.on(Input.EventType.TOUCH_END,this.onTouchEnd,this);input.on(Input.EventType.TOUCH_CANCEL,this.onTouchEnd,this);
+        input.on(Input.EventType.TOUCH_START,this.onTouchStart,this);input.on(Input.EventType.TOUCH_MOVE,this.onTouchMove,this);input.on(Input.EventType.TOUCH_END,this.onTouchEnd,this);input.on(Input.EventType.TOUCH_CANCEL,this.onTouchCancel,this);
 
-        this.hiddenHandler=()=>{this.flushPlay();this.keys.clear();this.backpackKeyHeld=false;this.resetPointer();this.accumulator=0;};
+        this.hiddenHandler=()=>{this.flushSpawnClock();this.keys.clear();this.backpackKeyHeld=false;this.resetPointer();this.accumulator=0;};
         document.addEventListener('keyup',this.releaseDomKey,true);
-        document.addEventListener('pointerdown',this.townGesture,true);document.addEventListener('keydown',this.townGesture,true);
-        window.addEventListener('pagehide',this.flushPlay);
+        window.addEventListener('pagehide',this.flushSpawnClock);
         window.addEventListener('blur',this.hiddenHandler);document.addEventListener('visibilitychange',this.hiddenHandler);
 
     }
 
     onDestroy(){
         if(this.cleanedUp)return;
-        this.flushPlay();this.cleanedUp=true;this.economyReady=false;
+        this.flushSpawnClock();this.cleanedUp=true;this.economyReady=false;
         if(DemoGame.playerScene===this)DemoGame.playerScene=null;
         // Scene loading is asynchronous. Stop rendering the outgoing tree before its frames expire.
         if(this.canvas?.isValid)this.canvas.active=false;
@@ -1752,7 +1976,7 @@ export class DemoGame extends Component {
         this.worldMap?.destroy();this.npcDialogue?.destroy();this.deathRecovery?.destroy();
         this.sharedMapScene?.destroy();this.sharedMapScene=null;
         this.economyCleanup?.();this.economy?.destroy();
-        this.autoBattleButton?.destroy();this.returnToTown?.destroy();
+        this.randomTeleport?.destroy();this.randomScroll?.destroy();this.autoBattleButton?.destroy();this.returnToTown?.destroy();
         this.mapSelection?.destroy();
         this.equipmentDrops?.destroy();
         this.cloudCleanup?.();this.soundSettings?.destroy();this.popups?.destroy();this.equipmentIcons.destroy();
@@ -1772,13 +1996,12 @@ export class DemoGame extends Component {
 
         input.off(Input.EventType.MOUSE_DOWN,this.onMouseDown,this);input.off(Input.EventType.MOUSE_MOVE,this.onMouseMove,this);input.off(Input.EventType.MOUSE_UP,this.onMouseUp,this);
 
-        input.off(Input.EventType.TOUCH_START,this.onTouchStart,this);input.off(Input.EventType.TOUCH_MOVE,this.onTouchMove,this);input.off(Input.EventType.TOUCH_END,this.onTouchEnd,this);input.off(Input.EventType.TOUCH_CANCEL,this.onTouchEnd,this);
+        input.off(Input.EventType.TOUCH_START,this.onTouchStart,this);input.off(Input.EventType.TOUCH_MOVE,this.onTouchMove,this);input.off(Input.EventType.TOUCH_END,this.onTouchEnd,this);input.off(Input.EventType.TOUCH_CANCEL,this.onTouchCancel,this);
 
         if(this.hiddenHandler){
             this.removeAudioGestureListeners();
             document.removeEventListener('keyup',this.releaseDomKey,true);
-            document.removeEventListener('pointerdown',this.townGesture,true);document.removeEventListener('keydown',this.townGesture,true);
-            window.removeEventListener('pagehide',this.flushPlay);
+            window.removeEventListener('pagehide',this.flushSpawnClock);
             window.removeEventListener('blur',this.hiddenHandler);document.removeEventListener('visibilitychange',this.hiddenHandler);
         }
 

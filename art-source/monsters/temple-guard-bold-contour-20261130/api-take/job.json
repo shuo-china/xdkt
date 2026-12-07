@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024",
+    "background": "transparent"
+  },
+  "promptSha256": "0c1c36409a08e1f49dddf6ce9275059212d839ec7991b918a6a22f6d2275b18f",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\catalog-study.png",
+      "sha256": "27a255537323ff842856318b006c015e1dd652000c25c03707a1f79dcd44060b",
+      "size": [
+        880,
+        350
+      ],
+      "mime": "image/png",
+      "bytes": 37452
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\niumo-king.png",
+      "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d",
+      "size": [
+        1391,
+        1131
+      ],
+      "mime": "image/png",
+      "bytes": 1137339
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+      "size": [
+        1354,
+        1162
+      ],
+      "mime": "image/png",
+      "bytes": 1270248
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\top-heroes-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49",
+      "size": [
+        600,
+        600
+      ],
+      "mime": "image/png",
+      "bytes": 107777
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\api-take",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "18bce7eb5d98c2b0c322209c2ce08f490931227beb18db6dabcbbf3d832900e3",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "a00ce2cd16804dc3a21b13bfc1b9eb6d",
+  "receipt": {
+    "startedAt": "2026-11-30T02:52:53.234Z",
+    "submittedAt": "2026-11-30T02:52:53.236Z",
+    "completedAt": "2026-11-30T02:52:56.575Z",
+    "wallMs": 3341,
+    "providerMs": 3344,
+    "attempt": 1,
+    "purpose": "Thunder Cave Temple Guardian bold-contour master",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "E:\\game",
+    "reservationId": "505ad4397fbe4912b5467527efed706a",
+    "status": "failed"
+  },
+  "providerRequestId": "req_613c931a5a4b49acb21f6f9e7157f3d6",
+  "error": {
+    "httpStatus": 429,
+    "code": "credit_balance_exhausted",
+    "type": "insufficient_quota",
+    "message": "You have no credits remaining. Add credits to continue using the API at [url]",
+    "requestId": "req_613c931a5a4b49acb21f6f9e7157f3d6"
+  },
+  "errorType": "MediaError"
+}

@@ -1,0 +1,65 @@
+{
+  "source": "built-in ImageGen with approved concept image references",
+  "prompt": "random-scroll-art-prompt.txt",
+  "references": [
+    {
+      "path": "E:/game/outputs/random-scroll-design-20261130/05-compact-scroll-20261201.png",
+      "sha256": "16ac288f74af24906a43aa9ea10471f6f79ceafaf549ea2064d795a14833bf2b"
+    },
+    {
+      "path": "E:/game/outputs/random-scroll-design-20261130/04-selected-revision.png",
+      "sha256": "255405eaefe6f4883cf5c6981ebc6dd43df2ef3d4328fc54508c151a12d880b4"
+    }
+  ],
+  "master": {
+    "path": "E:/game/outputs/random-scroll-install-20261201/random-scroll-imagegen-original.png",
+    "sha256": "da780cb33c8a44630334f28447650831f0acd280efc945eac90e8b53236aadfd",
+    "mode": "RGBA",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  "crop": [
+    261,
+    235,
+    1017,
+    991
+  ],
+  "source_alpha_threshold": 2,
+  "final": {
+    "path": "E:/game/outputs/random-scroll-install-20261201/random-scroll.png",
+    "sha256": "d12f80e18d619b2d7db5ec54b390eed206bb6901b0585a0929dd37df02d63660",
+    "mode": "RGBA",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bounds_ltrb_right_bottom_exclusive": {
+      "1": [
+        2,
+        2,
+        253,
+        254
+      ],
+      "16": [
+        4,
+        4,
+        251,
+        251
+      ],
+      "128": [
+        5,
+        5,
+        251,
+        251
+      ],
+      "255": [
+        6,
+        6,
+        250,
+        250
+      ]
+    }
+  }
+}

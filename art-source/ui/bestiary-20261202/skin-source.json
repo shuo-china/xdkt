@@ -1,0 +1,89 @@
+{
+  "source": "outputs/monster-bestiary-concepts-20261202/two-column-scroll/illustrated-bestiary.png",
+  "sourceSha256": "abff8f0fc084895152ad3e9397eeac13797563c0116ad00905570da6e45c1bed",
+  "type": "direct crops from the approved in-conversation image",
+  "panelSource": {
+    "list": [
+      35,
+      139,
+      558,
+      888
+    ],
+    "detail": [
+      662,
+      139,
+      558,
+      888
+    ]
+  },
+  "atlasSize": [
+    2048,
+    1024
+  ],
+  "atlasFrames": {
+    "list": [
+      2,
+      2,
+      558,
+      888
+    ],
+    "detail": [
+      564,
+      2,
+      558,
+      757
+    ],
+    "contact": [
+      1126,
+      465,
+      250,
+      45
+    ],
+    "orc-scene": [
+      1126,
+      2,
+      512,
+      360
+    ],
+    "ready": [
+      1642,
+      145,
+      198,
+      42
+    ],
+    "unseen": [
+      1642,
+      191,
+      164,
+      42
+    ],
+    "done": [
+      1642,
+      237,
+      162,
+      46
+    ],
+    "divider": [
+      1126,
+      367,
+      470,
+      15
+    ],
+    "diamond": [
+      1600,
+      367,
+      20,
+      20
+    ],
+    "bonus-bar": [
+      1126,
+      390,
+      445,
+      65
+    ]
+  },
+  "detailDesign": "outputs/bestiary-detail-ink-design-20261203/three-states.png",
+  "notes": "The 558 x 757 detail uses the approved paper, waist brush and contact shadow. Detail omits the red dot. The list and detail use the shared action and close controls.",
+  "runtime": "assets/resources/art/bestiary/skin.png",
+  "sha256": "b558de60b1ee7f7983f3668b99654102541d20dcca33b4ab852aa01fd4487af1"
+}

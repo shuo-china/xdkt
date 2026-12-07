@@ -4,10 +4,10 @@ const path = require('node:path');
 
 const base = process.env.PROJECT_TEST_ORIGIN || 'http://127.0.0.1:9401';
 const destinations = [
-    ['newborn-forest', 'squareForest', 0, 0], ['centipede-cave', 'centipedeCave', 500, 0],
-    ['lost-desert', 'lostDesert', 1500, 0], ['stone-tomb', 'lostDesert', 1500, 0],
-    ['woma', 'womaForestTemple', 3000, 10], ['zuma', 'womaTemple', 6000, 20],
-    ['demon-dragon', 'demonDragonWasteland', 12000, 40], ['fire-dragon', null, 0, 0]
+    ['newborn-forest', 'squareForest', 0, 0], ['centipede-cave', 'centipedeCave', 40, 0],
+    ['stone-tomb', 'lostDesert', 85, 0],
+    ['woma', 'womaForestTemple', 145, 1], ['zuma', 'womaTemple', 240, 2],
+    ['demon-dragon', 'demonDragonWasteland', 400, 4], ['fire-dragon', 'scorchingCanyon', 650, 7]
 ];
 
 function ready(page, id) {
@@ -42,7 +42,7 @@ async function check(page, [id, target, gold, yuanbao]) {
     const quote = await page.evaluate(() => {
         const modal = __project.game.worldMap.destination;
         return [modal.resourcesRow.active, modal.gold.node.activeInHierarchy ? modal.gold.string : null,
-            modal.yuanbao.node.activeInHierarchy ? modal.yuanbao.string : null, modal.confirmLabel.string];
+            modal.yuanbao.node.activeInHierarchy ? modal.yuanbao.string : null, modal.confirmLabel.string.replace(/\s/g,'')];
     });
     assert.deepEqual(quote, [gold > 0 || yuanbao > 0, gold ? gold + '/' + funds.gold : null,
         yuanbao ? yuanbao + '/' + funds.yuanbao : null, target ? '确认' : '暂未开放']);
@@ -117,7 +117,7 @@ async function check(page, [id, target, gold, yuanbao]) {
             ['centipedeCave','steelFangSpiderNew'], ['centipedeCave','blackJawSpider'],
             ['womaForestTemple','womaGuard'], ['womaTemple','zumaStatue'], ['womaTemple','zumaGuardian']
         ].map(([map, kind]) => __project.game.economy.rewardPlan(map, kind).reward.experience));
-        assert.deepEqual(rewards, [19, 28, 150, 425, 595]);
+        assert.deepEqual(rewards, [261, 405, 1230, 1769, 2121]);
         for (const entry of destinations) await check(page, entry);
         assert.deepEqual(errors, []);
     } finally { await browser.close(); }

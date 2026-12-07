@@ -1,0 +1,131 @@
+{
+  "revision": "mengzhong-plaza-service-npcs-20261205",
+  "art_source": "host_image",
+  "route": "Built-in ImageGen",
+  "assets": [
+    {
+      "assetId": "subject-vip-npc",
+      "editorId": "vip-npc",
+      "npcId": "east",
+      "file": "slaughter-mode-warden",
+      "service": "membership",
+      "offset": [
+        -360,
+        -270
+      ],
+      "flip": false,
+      "height": 118,
+      "original": "outputs/mengzhong-five-service-npcs-20261205/slaughter-mode-warden.png",
+      "sourceSha256": "23f8bd17eb24823e898d68f665c5ff3e9304dc03fec7e27fb18b8dd2961672c3",
+      "sourceCrop": [
+        401,
+        114,
+        857,
+        1170
+      ],
+      "pivot": [
+        0.4954955,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-plaza-service-npcs-20261205/subject-vip-npc",
+        "width": 111,
+        "height": 256,
+        "sha256": "5a9122758ba87e70e2a40268001258b0e67f89db308033fff80defdfb49ecb0f"
+      }
+    },
+    {
+      "assetId": "plaza-recycler-npc",
+      "editorId": "recycle-npc",
+      "npcId": "recycle",
+      "file": "weapon-fortune",
+      "service": "recycle",
+      "offset": [
+        360,
+        -270
+      ],
+      "flip": false,
+      "height": 117,
+      "original": "outputs/mengzhong-five-service-npcs-20261205/weapon-fortune.png",
+      "sourceSha256": "9bb6d642d00c1b837fd3d70df65d025846f1b471026f08f80d6fc299ac09989c",
+      "sourceCrop": [
+        378,
+        129,
+        881,
+        1152
+      ],
+      "pivot": [
+        0.4285714,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-plaza-service-npcs-20261205/plaza-recycler-npc",
+        "width": 126,
+        "height": 256,
+        "sha256": "b792c18307f9e66be36910c994e056ee44822d41bd1a393f476a842b8aa76fd2"
+      }
+    },
+    {
+      "assetId": "subject-bloodstone-npc",
+      "editorId": "bloodstone-npc",
+      "npcId": "west",
+      "file": "bloodstone-artisan",
+      "service": "bloodstone",
+      "offset": [
+        360,
+        270
+      ],
+      "flip": true,
+      "height": 114,
+      "original": "outputs/mengzhong-five-service-npcs-20261205/bloodstone-artisan.png",
+      "sourceSha256": "011ba95954415f626ce2c409dfe6dd21ea55d0dfb60c2e1b5e8d6254440d5397",
+      "sourceCrop": [
+        338,
+        141,
+        867,
+        1160
+      ],
+      "pivot": [
+        0.5413534,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-plaza-service-npcs-20261205/subject-bloodstone-npc",
+        "width": 133,
+        "height": 256,
+        "sha256": "658d7c333a72bdc4b69ebc4ce26b9d99f423f7c62dd7153fd3d5dac661d1af82"
+      }
+    },
+    {
+      "assetId": "plaza-weapon-luck-npc",
+      "editorId": "weapon-luck-npc",
+      "npcId": "weaponLuck",
+      "file": "equipment-recycler",
+      "service": "weaponLuck",
+      "offset": [
+        -360,
+        270
+      ],
+      "flip": false,
+      "height": 121,
+      "original": "outputs/mengzhong-five-service-npcs-20261205/equipment-recycler.png",
+      "sourceSha256": "4647504b774aa7563828652b5680483c6bda658801e0183dc42e818b67a5edda",
+      "sourceCrop": [
+        329,
+        163,
+        913,
+        1124
+      ],
+      "pivot": [
+        0.4967949,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-plaza-service-npcs-20261205/plaza-weapon-luck-npc",
+        "width": 156,
+        "height": 256,
+        "sha256": "288c3a4a50220cdc1885974436b1de05ca549440377746ab96246e56b3ada413"
+      }
+    }
+  ]
+}

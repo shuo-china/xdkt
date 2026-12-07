@@ -26,3 +26,8 @@ art-source/**/all-actions-preview.html filter=lfs diff=lfs merge=lfs -text
 art-source/**/all-actions.html filter=lfs diff=lfs merge=lfs -text
 art-source/**/installed-seven-actions.html filter=lfs diff=lfs merge=lfs -text
 art-source/maps/town-reference-interior-20261112/deliverables/preview/preview.html filter=lfs diff=lfs merge=lfs -text
+
+# Editable originals from animation providers.
+*.[mM][oO][vV] filter=lfs diff=lfs merge=lfs -text
+*.[mM][kK][vV] filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI] filter=lfs diff=lfs merge=lfs -text

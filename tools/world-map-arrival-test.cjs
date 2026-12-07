@@ -21,7 +21,7 @@ function verifyForestCooldown(map, preview, boss) {
         load('data/recovery-stones').items,storage,{},ECONOMY_KEY,()=>now);
     const key = boss.origin.spawnId;
     const receipt = store.claimKill(key,0,map.id,boss.kind);
-    assert.equal(receipt.respawnMs,300000);
+    assert.equal(receipt.respawnMs,210000);
     const saved = store.snapshot;
     const resumed = new Battle(data,map);
     resumed.attachEconomy(store,map);
@@ -47,8 +47,8 @@ function verifyForestCooldown(map, preview, boss) {
 
 async function verify() {
     const catalog = parseMapCatalog(load('data/map-catalog'));
-    assert.throws(() => mapUrl(catalog, 'scorchingCanyon', 'http://localhost/'), /not registered/);
-    const oldLink = await loadConfiguredMap(catalog, 'scorchingCanyon', resource => {
+    assert.throws(() => mapUrl(catalog, 'unregistered-test-field', 'http://localhost/'), /not registered/);
+    const oldLink = await loadConfiguredMap(catalog, 'unregistered-test-field', resource => {
         assert.equal(resource, 'data/maps/mengzhong');
         return load(resource);
     });

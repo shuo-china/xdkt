@@ -1,0 +1,39 @@
+{
+  "revision": "teleport-mir-original-20261201",
+  "previousSource": "art-source/audio/teleport-sounds-20261201/source.json",
+  "publisher": "Shengqu Games",
+  "client": "Legend of Mir 2 2.0.10.20",
+  "publisherDownloadPage": "https://mir2.web.sdo.com/web7/download.html",
+  "archiveVolumes": [
+    "mir2data001.cab",
+    "mir2data014.cab"
+  ],
+  "sourceArchiveBytes": 28186302417,
+  "extraction": "Standard 7-Zip read-only extraction from the archive header and the data prefix containing both waves. Both WAVs retained byte-for-byte.",
+  "reference": {
+    "localSoundMap": "E:/ShengquGames/Legend of mir/wav/sound.lst",
+    "server": "E:/game/outputs/mir-cisha-reference-20261027/source/applem2/GameOfMir/M2Engine/ObjBase.pas",
+    "client": "E:/game/outputs/mir-cisha-reference-20261027/source/applem2/GameOfMir/MirClient/Actor.pas",
+    "soundConstants": "E:/game/outputs/mir-cisha-reference-20261027/source/applem2/GameOfMir/MirClient/SoundUtil.pas"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/audio/teleport-departure.wav",
+      "master": "art-source/audio/teleport-mir-original-20261201/109.wav",
+      "sha256": "80e7c3bed18fd5070007c3a43ab4707b3ee5c7f9b28b94c77431da2e7c40fb0f",
+      "archivePath": "wav/109.wav",
+      "archiveCrc32": "7EDBDA69",
+      "size": 170714,
+      "durationSeconds": 1.9350340136054422
+    },
+    {
+      "runtime": "assets/resources/audio/teleport-arrival.wav",
+      "master": "art-source/audio/teleport-mir-original-20261201/110.wav",
+      "sha256": "b92d1c54a7b84949d93d24ac76dd0d7db8aa6425042eb70fab29c84e0a6d4b14",
+      "archivePath": "wav/110.wav",
+      "archiveCrc32": "8BC7112C",
+      "size": 86956,
+      "durationSeconds": 0.9853968253968254
+    }
+  ]
+}

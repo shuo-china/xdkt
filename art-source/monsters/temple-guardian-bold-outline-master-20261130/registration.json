@@ -1,0 +1,130 @@
+{
+  "revision": "temple-guardian-bold-outline-master-20261130",
+  "displayName": "圣殿卫士",
+  "scope": "static master for visual review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "imageCalls": 1,
+  "catalog": {
+    "id": "thunder-cave-guard",
+    "library": "rol-mon23",
+    "appearance": 221,
+    "sources": [
+      {
+        "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-guard.json",
+        "sha256": "907227e8edb4b78f77fe15d5b7ad5e77b30a56bf4d57f1376d4e0b00b00931ee"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/雷炎洞穴/guard.jpg",
+        "sha256": "da8185530dae04bded9771de8d1416f2ac391f7dc96489eae538d056ebb32b8f"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000470.png",
+        "sha256": "47b815440246e2a138dcb571d75b04d263dff41917b6d01fd360805a35ff9535"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000480.png",
+        "sha256": "572d360aaaa19ff61c94f993777e02d68cf0dfd4bb9f5a235a678565fd0eb1b6"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000490.png",
+        "sha256": "e1cc76becb68a37d39f64b9c7cd1f2f872a1fa2654f5434a3586f6dce64b1aa7"
+      }
+    ]
+  },
+  "referencesInAttachmentOrder": [
+    {
+      "role": "catalog identity cues, original redesign",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+      "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042"
+    },
+    {
+      "role": "project camera, facing and rendering",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+    },
+    {
+      "role": "project camera, facing and rendering",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+    },
+    {
+      "role": "Top Heroes Troll form, shading and contour",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    }
+  ],
+  "rules": {
+    "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/monster-art-rules.txt",
+    "sha256": "b5508eacf2bdb68b16eeb544b137f14255f2d8756b978fedd9357736dc6c79ed"
+  },
+  "prompt": {
+    "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/prompt.txt",
+    "sha256": "947f3f94a13c57cda4ee7a8cbacac1c0f05c2adf9068bf37dbe676b12c8af955"
+  },
+  "camera": "slightly elevated orthographic three-quarter front, screen-left facing",
+  "outline": "slightly heavier warm-charcoal silhouette with finer internal armor seams",
+  "anatomy": "open far right claw and integrated near left forearm spike",
+  "delivery": {
+    "source": {
+      "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/master/source.png",
+      "sha256": "425dcf398ed3e96aa348272b3fd7b222fa670336826027b665d48db6d14f902e"
+    },
+    "transparentMaster": {
+      "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/master/master_rgba.png",
+      "sha256": "9f340dcce34a4c6cb6313d6299b146be7bc785c75584a0f395d8275b7e199148"
+    },
+    "motionMaster": {
+      "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/master/master.png",
+      "sha256": "ffb512db44c2d001b9a09941384d9ad3490a6ad59f82ed31c7f75952e4b0c165"
+    },
+    "masterMetadata": {
+      "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/master/master.json",
+      "sha256": "df528327a6509f112273dd1ca35e24158103f2dd9220e46ca6f089919f4c88c0"
+    }
+  },
+  "qa": {
+    "source": {
+      "size": [
+        1254,
+        1254
+      ],
+      "bboxAtAlpha128": [
+        100,
+        151,
+        1137,
+        1091
+      ],
+      "partsAtAlpha128": 1,
+      "areaAtAlpha128Px": 574812,
+      "transparentPx": 970609,
+      "maxBorderAlpha": 1
+    },
+    "transparentMaster": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bboxAtAlpha128": [
+        253,
+        406,
+        771,
+        876
+      ],
+      "partsAtAlpha128": 1,
+      "areaAtAlpha128Px": 143716,
+      "transparentPx": 902616,
+      "maxBorderAlpha": 0
+    },
+    "matte": "native_alpha",
+    "warnings": [],
+    "thumbnailSubjectHeightPx": 96,
+    "comparison": {
+      "path": "outputs/temple-guardian-bold-outline-master-20261130/review.png",
+      "sha256": "15229e52bac7ef6b4fff2e7d673ccdf1cc251207129f796f47863e0aa1677b02"
+    }
+  },
+  "gameInstallation": false
+}

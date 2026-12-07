@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024"
+  },
+  "promptSha256": "b5b4b0a0c4399624fe8be93e1c280d04def974b7a43240eb88df8e098edb0c66",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\magic-dragon-giant-moth-master-20261130\\references\\catalog-study.png",
+      "sha256": "a7200709a9873b55dede2831508fb8a16b09cbcd37f768ad804074ed67c8a0ff",
+      "size": [
+        1120,
+        500
+      ],
+      "mime": "image/png",
+      "bytes": 127564
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\niumo-king.png",
+      "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d",
+      "size": [
+        1391,
+        1131
+      ],
+      "mime": "image/png",
+      "bytes": 1137339
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\temple-guard-bold-contour-20261130\\references\\zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+      "size": [
+        1354,
+        1162
+      ],
+      "mime": "image/png",
+      "bytes": 1270248
+    },
+    {
+      "path": "E:\\game\\outputs\\black-jaw-spider-master-20261113\\references\\topheroes-scorpion-style.png",
+      "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c",
+      "size": [
+        704,
+        140
+      ],
+      "mime": "image/png",
+      "bytes": 64651
+    },
+    {
+      "path": "E:\\game\\Project\\art-source\\monsters\\scythe-spider-fire-lizard-outline-clean-r3-20261130\\scythe-spider-master.png",
+      "sha256": "cd4f42ae81ecb034ee92aa1759c3d299da684d3ace7bc6b5a08da470383d2832",
+      "size": [
+        1254,
+        1254
+      ],
+      "mime": "image/png",
+      "bytes": 1112391
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\monsters\\magic-dragon-giant-moth-master-20261130\\api-take",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "720214e0d56e2aca792fb637de396c55d0ff7ad705f10d7a36ef4a50e7d91afb",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "41ac32507d074261b39eb886b6dcd188",
+  "receipt": {
+    "startedAt": "2026-11-30T04:22:39.843Z",
+    "submittedAt": "2026-11-30T04:22:39.845Z",
+    "completedAt": "2026-11-30T04:22:42.337Z",
+    "wallMs": 2494,
+    "providerMs": 2500,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "E:\\game",
+    "reservationId": "8a5eadeeda3b448ea4db0ed939263cb8",
+    "status": "failed"
+  },
+  "providerRequestId": "req_e8fb74f00e70435ba66b3d3a449bfae4",
+  "error": {
+    "httpStatus": 429,
+    "code": "credit_balance_exhausted",
+    "type": "insufficient_quota",
+    "message": "You have no credits remaining. Add credits to continue using the API at [url]",
+    "requestId": "req_e8fb74f00e70435ba66b3d3a449bfae4"
+  },
+  "errorType": "MediaError"
+}

@@ -1,0 +1,115 @@
+{
+  "revision": "dragon-moth-master-20261130",
+  "displayName": "魔龙巨蛾",
+  "status": "static-master-for-visual-review",
+  "runtimeInstalled": false,
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "completedImages": 1,
+  "brief": {
+    "facing": "screen right",
+    "camera": "shallow elevated right-facing three-quarter gameplay view",
+    "pose": "neutral hovering idle",
+    "finish": "hand-painted HD, slightly heavier dark brown silhouette contour"
+  },
+  "catalogEntry": {
+    "path": "传奇图鉴/AI索引/怪物详情/appr-210.json",
+    "sha256": "1e393862221acb61e3cc4ba9bdf02a3d17a1b5970f1aec87f4ef61b193b5f4d1"
+  },
+  "catalogStudyFrames": [
+    {
+      "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000020.png",
+      "sha256": "c429e02354132f34fb97a25d453c5989e749b92b3dd0e4088b723ae0017d60df"
+    },
+    {
+      "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000030.png",
+      "sha256": "0a193b7a009ed540971e7663cb0c0514ecdc3675c39cfcb4367ba2b66f92deaf"
+    },
+    {
+      "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000242.png",
+      "sha256": "79f4c9bdee4aed7e1a45a8f6ae4447cb3d9215ec01f38c7f50994877e6ae2a1c"
+    }
+  ],
+  "referencesInOrder": [
+    {
+      "path": "Project/art-source/monsters/dragon-moth-master-20261130/catalog-study.png",
+      "sha256": "0c2582b93d8bcd365c1cd6095965dba661f36f22b59ff5f8efce6d7a27c520b9",
+      "role": "Legend catalog, broad identity traits"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/niumo-king.png",
+      "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d",
+      "role": "Project Bull Demon King, camera and finish"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+      "role": "Project Zuma Guardian, camera and finish"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/top-heroes-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49",
+      "role": "Top Heroes troll, shape and shading readability"
+    }
+  ],
+  "prompt": {
+    "path": "Project/art-source/monsters/dragon-moth-master-20261130/prompt.txt",
+    "sha256": "5597293f65d07ac4610b23ca1050a4028d03193dc01dddc97704d49ab232166e"
+  },
+  "source": {
+    "path": "Project/art-source/monsters/dragon-moth-master-20261130/master/source.png",
+    "sha256": "f67dbf74f7185aabf90cc0179e5fc445da730bf28a54cbeb4ac19eaa0f40534a",
+    "size": [
+      1254,
+      1254
+    ],
+    "originalBytesPreserved": true
+  },
+  "master": {
+    "path": "Project/art-source/monsters/dragon-moth-master-20261130/master/master_rgba.png",
+    "sha256": "192bfbd04e47366f11b0e70d487e27c05864aca12a5b48859e9a816075b7d311"
+  },
+  "animationHandoff": {
+    "path": "Project/art-source/monsters/dragon-moth-master-20261130/master/master.json",
+    "sha256": "b77ad544fd4a2d5c78009affc20eedc6b87fceb7977c7d2e37d5bf10a0235e35"
+  },
+  "qa": {
+    "format": "RGBA",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "geometryByAlphaMinimum": {
+      "16": {
+        "bboxExclusive": [
+          79,
+          132,
+          945,
+          892
+        ],
+        "components": 1
+      },
+      "128": {
+        "bboxExclusive": [
+          80,
+          133,
+          944,
+          892
+        ],
+        "components": 1
+      }
+    },
+    "canvasEdgeMaxAlpha": 0,
+    "masterToolWarnings": [],
+    "preview": {
+      "path": "outputs/dragon-moth-master-20261130/light-dark-and-small-preview.png",
+      "sha256": "06c132a66fa58b55d204a8f7cb460eafe93fb73f2bb08b61a131fbd5aa0c876e"
+    },
+    "previewSpriteCanvasPx": [
+      350,
+      92
+    ]
+  }
+}

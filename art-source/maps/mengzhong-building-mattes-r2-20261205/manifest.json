@@ -1,0 +1,67 @@
+{
+  "assets": {
+    "weapon-storefront": {
+      "texture": "maps/mengzhong-building-mattes-r2-20261205/weapon-storefront",
+      "width": 525,
+      "height": 372,
+      "sha256": "af3ab3afe6b684f723156e1757447d97b1cb6d83f49044f6ab3df67f72c1fcf2"
+    },
+    "subject-smith-building": {
+      "texture": "maps/mengzhong-building-mattes-r2-20261205/subject-smith-building",
+      "width": 621,
+      "height": 375,
+      "sha256": "03e281336753cef49a227ed0370e2740709374e568a3ec042ec040a87beafcad"
+    },
+    "gemshop-building": {
+      "texture": "maps/mengzhong-building-mattes-r2-20261205/gemshop-building",
+      "width": 537,
+      "height": 369,
+      "sha256": "f01ca1075727bd11d44833c433020d75b316c21f8b7ab8817a2aa7be946d0f02"
+    },
+    "tailor-building": {
+      "texture": "maps/mengzhong-building-mattes-r2-20261205/tailor-building",
+      "width": 609,
+      "height": 363,
+      "sha256": "b8c876997d9ddc5d03efe0522af38538fa39b600c663dfb6e80dc0be4797932c"
+    }
+  },
+  "report": {
+    "weapon-storefront": {
+      "original": "assets\\resources\\maps\\mengzhong-building-mattes-20261205\\weapon-storefront.png",
+      "reduced": 4927,
+      "fullyRemoved": 2711,
+      "rect": [
+        525,
+        372
+      ]
+    },
+    "subject-smith-building": {
+      "original": "assets\\resources\\maps\\mengzhong-building-mattes-20261205\\subject-smith-building.png",
+      "reduced": 3243,
+      "fullyRemoved": 1358,
+      "rect": [
+        621,
+        375
+      ]
+    },
+    "gemshop-building": {
+      "original": "assets\\resources\\maps\\mengzhong-building-mattes-20261205\\gemshop-building.png",
+      "reduced": 1758,
+      "fullyRemoved": 489,
+      "rect": [
+        537,
+        369
+      ]
+    },
+    "tailor-building": {
+      "original": "assets\\resources\\maps\\mengzhong-building-mattes-20261205\\tailor-building.png",
+      "reduced": 1074,
+      "fullyRemoved": 773,
+      "rect": [
+        609,
+        363
+      ]
+    }
+  },
+  "art_source": "existing production sprite texture; semantic alpha extraction only, RGB and dimensions unchanged"
+}

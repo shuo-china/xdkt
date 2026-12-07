@@ -177,6 +177,14 @@ export class PlayerSaveStorage implements SaveStorage {
         else this.snapshot = next;
     }
 
+    /** Allow a game store to stage a rules-only migration without changing the save envelope.
+     * The original is backed up and the update committed only after the game has read it. */
+    beginContentMigration(): void {
+        if(this.migrationSource!==null||this.raw===null)return;
+        this.assertCurrent();
+        this.migrationSource={raw:this.raw,records:this.snapshot.records};
+    }
+
     finishMigration(): void {
         if (this.migrationSource === null) return;
         this.assertCurrent();

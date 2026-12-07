@@ -1,0 +1,33 @@
+{
+  "revision": "auto-battle-rim-20261130",
+  "generation": "built-in ImageGen",
+  "generated": "generated-rim.png",
+  "generatedSha256": "3f2c0de0dd6eb859a9fcb351735e939c77cefe4db3ab47009317917f02804435",
+  "prompt": "prompt.txt",
+  "reference": "assets/resources/art/auto-battle-active.png",
+  "referenceSha256": "0a0a0a20962c32f30eaae906cac59eb5499ee3724b654252425ca7a1360b960d",
+  "cropXYXY": [
+    70,
+    82,
+    1158,
+    1170
+  ],
+  "ridgeCenterXY": [
+    613.79,
+    626.42
+  ],
+  "ridgeRadius": 446.19,
+  "exportSize": [
+    128,
+    128
+  ],
+  "resampling": "Lanczos",
+  "minimumSourceAlpha": 2,
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/auto-battle-active-rim.png",
+      "master": "art-source/ui/auto-battle-rim-20261130/rim.png",
+      "sha256": "3d393fdae56e24c63f20c25348029fadb51cc17c770edfb6e01fd4926c36b8ff"
+    }
+  ]
+}

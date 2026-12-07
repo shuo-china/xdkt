@@ -15,9 +15,78 @@
     "red": "art/equipment-detail-actions-20261105/button-red/texture",
     "reference": "art/equipment-detail-pixel-faithful-20261113/reference-atlas/texture",
     "compact": "art/equipment-detail-compact-autoheight-20261113/reference/texture",
-    "approved": "art/equipment-approved-stats-20261114/approved/texture"
+    "approved": "art/equipment-approved-stats-20261114/approved/texture",
+    "owned-actions": "art/equipment-detail-faithful/owned-action-footer/texture",
+    "owned-lock-symbols": "art/equipment-detail-faithful/owned-action-lock-symbols/texture",
+    "name-ribbon": "art/equipment-detail-faithful/name-ribbon/texture",
+    "sage-detail-body": "art/equipment-detail-faithful/sage-detail-body/texture",
+    "reference-rows": "art/equipment-detail-faithful/reference-rows/texture",
+    "affix-jade": "art/equipment-detail-faithful/weapon-affix-jade/texture"
   },
   "frames": {
+    "owned-action-unlocked-icon": {
+      "texture": "owned-lock-symbols",
+      "rect": [
+        2,
+        2,
+        40,
+        40
+      ]
+    },
+    "owned-action-locked-icon": {
+      "texture": "owned-lock-symbols",
+      "rect": [
+        46,
+        2,
+        40,
+        40
+      ]
+    },
+    "owned-action-blue": {
+      "texture": "owned-actions",
+      "rect": [
+        4,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "owned-action-gold": {
+      "texture": "owned-actions",
+      "rect": [
+        88,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "owned-action-red": {
+      "texture": "owned-actions",
+      "rect": [
+        172,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
     "button-blue": {
       "texture": "blue",
       "rect": [
@@ -252,6 +321,78 @@
         182,
         858,
         12,
+        34
+      ]
+    },
+    "name-ribbon": {
+      "texture": "name-ribbon",
+      "rect": [
+        0,
+        0,
+        772,
+        163
+      ]
+    },
+    "sage-divider": {
+      "texture": "sage-detail-body",
+      "rect": [
+        2,
+        88,
+        697,
+        31
+      ]
+    },
+    "reference-row-basic": {
+      "texture": "reference-rows",
+      "rect": [
+        3,
+        3,
+        698,
+        81
+      ]
+    },
+    "reference-row-additional": {
+      "texture": "reference-rows",
+      "rect": [
+        3,
+        89,
+        698,
+        82
+      ]
+    },
+    "reference-row-attack": {
+      "texture": "reference-rows",
+      "rect": [
+        3,
+        176,
+        698,
+        81
+      ]
+    },
+    "reference-row-critical": {
+      "texture": "reference-rows",
+      "rect": [
+        3,
+        262,
+        698,
+        82
+      ]
+    },
+    "reference-heading-basic": {
+      "texture": "reference-rows",
+      "rect": [
+        42,
+        346,
+        205,
+        61
+      ]
+    },
+    "affix-dot": {
+      "texture": "affix-jade",
+      "rect": [
+        3,
+        3,
+        34,
         34
       ]
     }

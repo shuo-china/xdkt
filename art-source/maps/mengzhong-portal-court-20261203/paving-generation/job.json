@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024",
+    "background": "transparent"
+  },
+  "promptSha256": "c35d86741c3ffeee4112e22dd288f31acdd3c168096b48297831d2c78cac95eb",
+  "references": [
+    {
+      "path": "E:\\game\\outputs\\town-taller-walls-life-20261119\\game-390-strengthen.png",
+      "sha256": "e598db62a66068476ac1c61cdb7a55d5bfd64e16295fd7cae341596988794027",
+      "size": [
+        780,
+        1688
+      ],
+      "mime": "image/png",
+      "bytes": 1377322
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\maps\\mengzhong-portal-court-20261203\\paving-generation",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "42a1b57c49f3e62a4c9e73d76e22185e11f062f03412c911b57f1e2c88f7daae",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "a0ab1ca294ee4d3b97cac92931cc2d8a",
+  "receipt": {
+    "startedAt": "2026-12-03T09:30:18.547Z",
+    "submittedAt": "2026-12-03T09:30:18.554Z",
+    "completedAt": "2026-12-03T09:30:21.872Z",
+    "wallMs": 3326,
+    "providerMs": 3313,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "E:\\game",
+    "reservationId": "5bf6f50500d14a3da9f37d1d25d8db36",
+    "status": "failed"
+  },
+  "providerRequestId": "req_778b6fccbf7f47029c260fd7ea831827",
+  "error": {
+    "httpStatus": 429,
+    "code": "credit_balance_exhausted",
+    "type": "insufficient_quota",
+    "message": "You have no credits remaining. Add credits to continue using the API at [url]",
+    "requestId": "req_778b6fccbf7f47029c260fd7ea831827"
+  },
+  "errorType": "MediaError"
+}

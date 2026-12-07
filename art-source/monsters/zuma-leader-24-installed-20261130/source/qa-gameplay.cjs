@@ -1,0 +1,50 @@
+
+const fs=require('node:fs'),assert=require('node:assert/strict'),p=require('node:path'),root=process.cwd(),ts=require(p.join(root,'node_modules/typescript'));
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
+const get=x=>require(p.join(root,x));
+const {MONSTER_TEMPLATES:t,monsterTemplateForMap}=get('assets/scripts/MonsterTemplates.ts');
+const {MONSTER_REWARDS:rewards}=get('assets/scripts/MonsterRewards.ts');
+const {MAP_MONSTER_SPAWNS:rows,getSpawnRule}=get('assets/scripts/MapMonsterSpawns.ts');
+const {monsterAttackDurationMs,monsterAttackPlaybackRate}=get('assets/scripts/MonsterConfig.ts');
+const {createMonsterLoot}=get('assets/scripts/MonsterLootTables.ts');
+const {Battle}=get('assets/scripts/Battle.ts');
+const {EconomyStore,ECONOMY_KEY}=get('assets/scripts/EconomyStore.ts');
+const {parseMapCatalog,loadConfiguredMap}=get('assets/scripts/MapCatalog.ts');
+const {approvedDisplayMap}=get('assets/scripts/MonsterRoster.ts');
+const catalog=get('assets/resources/data/map-catalog.json');
+const cfg=get('assets/resources/data/economy-config.json'), items=get('assets/resources/data/backpack-catalog.json').items;
+const stones=get('assets/resources/data/recovery-stones.json').items, data=get('assets/resources/data/original.json');
+const before=fs.readFileSync(p.join(root,'art-source/monsters/zuma-leader-24-installed-20261130/before/assets/scripts/MapMonsterSpawns.ts'),'utf8');
+const legacy=[...before.matchAll(/"spawnId": "(womaTemple\|huangquanLeader\|[^"]+)"/g)].map(m=>m[1]);
+const own=Object.values(rows).flat().filter(e=>e.monsterId==='zumaLeader');
+assert.deepEqual(own.map(x=>x.spawnId),legacy);assert.equal(own.length,5);
+assert(own.every(x=>x.respawn.delayMs===1500000&&x.count===1&&x.mapId==='womaTemple'));
+assert(!Object.values(rows).flat().some(e=>e.monsterId==='huangquanLeader'));
+assert(!t.huangquanLeader.enabled);
+for(const field of fs.readdirSync(p.join(root,'assets/resources/data/maps')).filter(a=>a.endsWith('.json'))){
+ const json=get('assets/resources/data/maps/'+field);assert(!(json.huangquanLeaderSpawns??[]).length,field);
+}
+const z=monsterTemplateForMap('womaTemple','zumaLeader');
+assert.deepEqual([z.hp,z.attackRange,z.attackIntervalMs,z.speed,z.radius,z.hurtRadius,z.skill.range,z.skill.delayTime],[13800,[41,59],2175,1.55,.52,.56,110,400]);
+assert.deepEqual(z.reward,rewards.huangquanLeader);
+assert.equal(monsterAttackDurationMs('zumaLeader',0),monsterAttackDurationMs('huangquanLeader',0));
+assert.equal(monsterAttackPlaybackRate('zumaLeader'),monsterAttackPlaybackRate('huangquanLeader'));
+const loot=createMonsterLoot(items);
+assert.equal(loot.tables[z.reward.lootTableId].chanceBps,3605);
+(async()=>{const map=approvedDisplayMap((await loadConfiguredMap(parseMapCatalog(catalog),'womaTemple',r=>get('assets/resources/'+r+'.json'))).map);
+let raw=null,now=1700000000000;const io={getItem:()=>raw,setItem:(_,value)=>{raw=value;}};
+const newStore=()=>new EconomyStore(cfg,items,stones,io,{},ECONOMY_KEY,()=>now);
+let store=newStore();const saved=store.snapshot, key=legacy[0], deadline=now+590000;
+saved.spawns[key]={generation:8,availableAt:deadline,respawnMs:1500000};
+raw=JSON.stringify(saved);
+const map2=approvedDisplayMap((await loadConfiguredMap(parseMapCatalog(catalog),'lostDesert',r=>get('assets/resources/'+r+'.json'))).map);
+const travel=new Battle(data,map2);travel.attachEconomy(newStore(),map2);
+now+=60000;store=newStore();const battle=new Battle(data,map);battle.attachEconomy(store,map);
+const at=()=>battle.units.filter(u=>u.economyKey===key);
+assert.deepEqual(store.spawnState(key),{generation:8,availableAt:deadline});
+assert.equal(at().length,1);assert.equal(at()[0].hp,0);assert.equal(battle.respawnRemainingMs(at()[0]),deadline-now);
+now=deadline-1;battle.step();assert.equal(at()[0].hp,0);
+now=deadline;battle.step();assert.equal(at().length,1);assert.equal(at()[0].kind,'zumaLeader');assert(at()[0].hp>0);
+console.log('PASS five legacy slot IDs, 25-minute rules, archived boss absent from maps, values and drop, prior cooldown through map changes and offline time, exactly one respawn at deadline');
+
+})().catch(e=>{console.error(e);process.exitCode=1});

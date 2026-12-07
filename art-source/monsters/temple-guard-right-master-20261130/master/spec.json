@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guard",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "A stocky armored Thunder Cave Temple Guardian with two ridged ash-brown inward-curling ram horns framing a recessed angular dark face, a small ember-orange brow and eye accent, a slate-gray body, aged bronze-trimmed charcoal plates, muted red split waist cloth, two cloven hooves, an open anatomical right claw on the near screen-left side and one integrated tapered conical spike on the far anatomical left forearm on screen-right, rendered in hand-painted HD game art with a slightly thicker warm-charcoal outer contour",
+  "pose": "Grounded right-facing idle with bent knees, both feet planted with a small depth offset, near claw relaxed and far conical forearm carried down and to screen-right",
+  "recap": "Thunder Cave Temple Guardian (A stocky armored Thunder Cave Temple Guardian with two ridged ash-brown inward-curling ram horns framing a recessed angular dark face, a small ember-orange brow and eye accent, a slate-gray body, aged bronze-trimmed charcoal plates, muted red split waist cloth, two cloven hooves, an open anatomical right claw on the near screen-left side and one integrated tapered conical spike on the far anatomical left forearm on screen-right, rendered in hand-painted HD game art with a slightly thicker warm-charcoal outer contour)",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest, hips and both feet",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+    "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+    "what": "local Legend of Mir bestiary for identifying features"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+    "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+    "what": "project Zuma Guardian, shallow top-down camera and painted finish"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

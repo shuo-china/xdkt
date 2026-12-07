@@ -1,0 +1,206 @@
+{
+  "revision": "thunder-cave-masters-peer-camera-20261130",
+  "status": "draft-masters",
+  "route": "built-in image_gen",
+  "art_source": "host_image",
+  "model": null,
+  "estimate_usd": null,
+  "generation_calls": 4,
+  "camera": "Low elevated three-quarter side view facing screen right and a little down, matched visually to the project Steel Fang and Black Jaw spiders.",
+  "outline": "Slightly heavier dark warm outer contour with finer inner linework.",
+  "masters": [
+    {
+      "name": "巨镰蜘蛛",
+      "image": {
+        "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/scythe-spider-master.png",
+        "sha256": "8b4841ca77cc56d168b638e1592b3d8fc44d475cb06b7497ca54bbd356ca4b58"
+      },
+      "generator_bytes_preserved": true,
+      "catalog": {
+        "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-scythe.json",
+        "sha256": "c0843e79c9101b6f5eaf535d5355819785144abec8ecf1314eed7759f3aeebf8"
+      },
+      "prompt_files_in_order": [
+        {
+          "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/scythe-prompt.txt",
+          "sha256": "f807a215d59cedc8836721af3c06edb2d8722b3fa94f3a32885b00ec2eb0e846"
+        }
+      ],
+      "initial_reference_images_in_order": [
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/scythe-mir-original-stand.png",
+          "sha256": "f69a7114ae45dbf1276dded45194b8abe202e15b5e834f887927dd875e2ba04d"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+          "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+          "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/top-heroes-scorpion-atlas.png",
+          "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+        }
+      ],
+      "visual_qa": "Scythe, two hands, shoulder crescents and burgundy abdomen read clearly. Seven leg tips are visible; the far row is partly hidden by the body.",
+      "image_qa": {
+        "size_px": [
+          1254,
+          1254
+        ],
+        "format": "PNG RGBA",
+        "visible_bounds_alpha_gt_16_ltrb_exclusive": [
+          11,
+          287,
+          1241,
+          1031
+        ],
+        "visible_margins_ltrb_px": [
+          11,
+          287,
+          13,
+          223
+        ],
+        "fully_transparent_px": 1120165,
+        "outermost_alpha_max": 1,
+        "median_alpha_in_visible_subject": 253,
+        "visible_components_at_least_24_px": 1
+      }
+    },
+    {
+      "name": "狂热火蜥蜴",
+      "image": {
+        "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "2abc86d9db8fe4652db0b18e99dae735249fa8f64c85b19e5ced4ba340c69506"
+      },
+      "generator_bytes_preserved": true,
+      "catalog": {
+        "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-lizard.json",
+        "sha256": "706679aa64072be6800d357b94b93b55af197bc3a687983ffdbf20a13699c2d2"
+      },
+      "prompt_files_in_order": [
+        {
+          "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/lizard-prompt.txt",
+          "sha256": "5ed02d806ff6a4571e8f0f40a01b5a868d651dbf551967cc9ff489550bf38f21"
+        },
+        {
+          "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/lizard-foot-edit-prompt.txt",
+          "sha256": "0829521a6b4a4620b8b627697e66c146fb33dcb798c1eda554d9ed2d5dcb6956"
+        },
+        {
+          "path": "Project/art-source/monsters/thunder-cave-masters-peer-camera-20261130/lizard-four-supports-prompt.txt",
+          "sha256": "2e32ec7ca9969b579e3cd6e7a4571f247ee38d408802f638877de2d9efd10e0a"
+        }
+      ],
+      "initial_reference_images_in_order": [
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/lizard-mir-original-stand.png",
+          "sha256": "ed07da4a62b318b869ca8819c1ec2ba3ae8daa9a24489478ed8add143224148e"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+          "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+          "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+        },
+        {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/top-heroes-scorpion-atlas.png",
+          "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+        }
+      ],
+      "visual_qa": "Four grounded feet and two attached raised ivory hunting hooks are separately visible.",
+      "image_qa": {
+        "size_px": [
+          1254,
+          1254
+        ],
+        "format": "PNG RGBA",
+        "visible_bounds_alpha_gt_16_ltrb_exclusive": [
+          33,
+          261,
+          1217,
+          999
+        ],
+        "visible_margins_ltrb_px": [
+          33,
+          261,
+          37,
+          255
+        ],
+        "fully_transparent_px": 1212629,
+        "outermost_alpha_max": 1,
+        "median_alpha_in_visible_subject": 253,
+        "visible_components_at_least_24_px": 1
+      }
+    }
+  ],
+  "lizard_final_reference_images_in_order": [
+    {
+      "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/frenzied-fire-lizard-master.png",
+      "sha256": "3d1fff63ffa68d447f418fad4a9e34c14095a920225d1e2b9dd4b9a66a87bd82"
+    },
+    {
+      "path": "outputs/thunder-cave-masters-peer-camera-20261130/originals/lizard-first.png",
+      "sha256": "2a96489ce9c9e8fe88cf950e85426e35de3b104b5c3fc4ee3198a4300e0000c6"
+    },
+    {
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+      "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+    },
+    {
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+      "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+    }
+  ],
+  "iteration_notes": [
+    {
+      "image": {
+        "path": "outputs/thunder-cave-masters-peer-camera-20261130/originals/lizard-first.png",
+        "sha256": "2a96489ce9c9e8fe88cf950e85426e35de3b104b5c3fc4ee3198a4300e0000c6"
+      },
+      "reason": "Far front support foot was hidden and could not be verified visually."
+    },
+    {
+      "image": {
+        "path": "outputs/thunder-cave-masters-peer-camera-20261130/originals/lizard-foot-edit-review.png",
+        "sha256": "066fbdf230effb9b520ba803751f663ca2368ea8b3450ecdf8582b60dc3920c7"
+      },
+      "reason": "Foot was added, but the near ivory hook was detached.",
+      "image_qa": {
+        "size_px": [
+          1536,
+          1024
+        ],
+        "format": "PNG RGBA",
+        "visible_bounds_alpha_gt_16_ltrb_exclusive": [
+          28,
+          69,
+          1463,
+          871
+        ],
+        "visible_margins_ltrb_px": [
+          28,
+          69,
+          73,
+          153
+        ],
+        "fully_transparent_px": 1165943,
+        "outermost_alpha_max": 1,
+        "median_alpha_in_visible_subject": 253,
+        "visible_components_at_least_24_px": 2
+      }
+    }
+  ],
+  "review_preview": {
+    "path": "outputs/thunder-cave-masters-peer-camera-20261130/masters-preview.png",
+    "sha256": "e0271a6150074c4d8cdf06553e15c000a782c1d9c0dedd7198d12cf302270dab"
+  },
+  "tool_doctor": {
+    "path": "outputs/thunder-cave-masters-peer-camera-20261130/doctor.json",
+    "sha256": "5de0dc5f6a78f1704ae1341dfe0b859217fab68229387b93803df5660c5b3a27"
+  }
+}

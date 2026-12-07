@@ -5,7 +5,7 @@ require.extensions['.ts'] = (mod, file) => mod._compile(ts.transpileModule(fs.re
     compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020},
 }).outputText, file);
 const {CloudSaveSession} = require('../assets/scripts/CloudSaveSession.ts');
-const {TapArchive, ACCOUNT_SLOT} = require('../assets/scripts/TapArchive.ts');
+const {TapArchive, TapArchiveError, ACCOUNT_SLOT} = require('../assets/scripts/TapArchive.ts');
 const {lineage, heads, stampRole, sameVersion} = require('../assets/scripts/CloudRole.ts');
 const {PLAYER_SAVE_KEY, PlayerSaveStorage, packPlayerSave, unpackPlayerSave} = require('../assets/scripts/PlayerSaveStorage.ts');
 const {EconomyStore, ECONOMY_KEY} = require('../assets/scripts/EconomyStore.ts');
@@ -23,7 +23,7 @@ function device() {
     const values = new Map();
     return {values, listKeys:()=>[...values.keys()],getItem: k => values.get(k) ?? null, setItem: (k,v) => values.set(k,v)};
 }
-const economy = store => new EconomyStore(config, items, stones, store);
+const economy = store => {const e=new EconomyStore(config, items, stones, store);store.finishMigration();return e;};
 function validate(raw) {
     assert.ok(unpackPlayerSave(raw)?.records[ECONOMY_KEY]);
     const d = device(); d.setItem(PLAYER_SAVE_KEY, raw);
@@ -161,7 +161,99 @@ async function run() {
     assert.equal(accounts.get(account).get(anchor.uuid).raw,anchor.raw);
     assert.equal(accounts.get(account).get(old.uuid).raw,old.raw);
     migrator.stop();
+
+    // A legitimate old cloud file can have valid game records yet lack role-lineage metadata.
+    account='old-without-lineage';clock();
+    const noLineage=packPlayerSave({...fixtures.records},10);
+    const legacyOnly={...firstSlot,uuid:'old-without-lineage',fileId:'old-no-lineage',raw:noLineage};
+    accounts.set(account,new Map([[legacyOnly.uuid,legacyOnly]]));
+    const beforeCloudWrites=uploaded.length;
+    const approvedOld=session(device(),[],{choose:selectGold(getGold(noLineage))});
+    await approvedOld.open();
+    assert.equal(gold(approvedOld),getGold(noLineage));
+    assert.ok(lineage(approvedOld.store.currentRaw));
+    assert.equal(uploaded.length,beforeCloudWrites);
+    assert.equal(filled()[0].raw,noLineage);
+
+    // An explicit invalid history is never interpreted as a legacy record.
+    account='invalid-lineage';clock();
+    const invalidHistory=packPlayerSave({...fixtures.records,'project.cloud.role.v1':'{\"role\":\"wrong\"}'},10);
+    const invalidOnly={...legacyOnly,uuid:'invalid-history',fileId:'bad-meta',raw:invalidHistory};
+    accounts.set(account,new Map([[invalidOnly.uuid,invalidOnly]]));
+    const refused=session(device(),[],{choose:async()=>assert.fail('invalid lineage must not be offered')});
+    await assert.rejects(refused.open(),/没有通过校验/);
+    assert.equal(refused.store.currentRaw,null);
+    assert.equal(accounts.get(account).get(invalidOnly.uuid).raw,invalidHistory);
+    assert.equal(uploaded.length,beforeCloudWrites);
+
+    // A missing file in the list must not hide a separately readable generation.
+    account='partial-cloud-list';clock();
+    const missingEarlier={...legacyOnly,uuid:'lost-file',fileId:'not-found'};
+    const readableLater={...firstSlot,uuid:'valid-later',fileId:'exists'};
+    accounts.set(account,new Map([[missingEarlier.uuid,missingEarlier],[readableLater.uuid,readableLater]]));
+    const partialCloud={...cloud,read:async slot=>{
+        if(slot.uuid===missingEarlier.uuid)throw new TapArchiveError('getArchiveData',400002,'missing');
+        return cloud.read(slot);
+    }};
+    const recoverAvailable=session(device(),[],{cloud:partialCloud,choose:selectGold(initial)});
+    await recoverAvailable.open();
+    assert.equal(gold(recoverAvailable),initial);
+    assert.equal(filled().length,2);
+
+    account='backup-faults';clock();
+    const missing={...anchor,uuid:'missing-legacy'};
+    accounts.set(account,new Map([[missing.uuid,missing]]));
+    let missingData=false,writeError,laggedList;
+    const flaky={...cloud,
+        list:async()=>{
+            if(!laggedList)return cloud.list();
+            const slots=laggedList;laggedList=null;return slots;
+        },
+        read:async slot=>{
+            if(missingData&&slot.uuid===missing.uuid)throw new TapArchiveError('getArchiveData',400002,'archive file missing');
+            return cloud.read(slot);
+        },
+        write:async(...args)=>{
+            if(writeError)throw writeError;
+            if(args[2]!==null)laggedList=await cloud.list();
+            return cloud.write(...args);
+        },
+    };
+    const retryDisk=device();
+    const writeLocal=retryDisk.setItem;
+    retryDisk.setItem=(key,value)=>{
+        if(key.endsWith('.confirmed'))throw Error('no space for a duplicate of the entire save');
+        writeLocal(key,value);
+    };
+    const retrying=session(retryDisk,[],{cloud:flaky,choose:selectGold(initial)});
+    await retrying.open();retrying.activate();gain(retrying,73);
+    missing.fileId='missing-new-file';missingData=true;
+    const localBefore=retrying.store.currentRaw;
+    await assert.rejects(retrying.restoreCloud(),/暂时无法读取/);
+    const feedback=[];
+    const backup=async()=>{clock();return retrying.manual(reason=>feedback.push(reason));};
+    writeError=new TapArchiveError('writeFile',1300202,'disk quota');
+    assert.equal(await backup(),false);assert.match(feedback.pop(),/设备存储空间.*1300202/);
+    assert.equal(retrying.store.currentRaw,localBefore);
+    writeError=new TapArchiveError('createArchive',400003,'cloud archive count');
+    assert.equal(await backup(),false);assert.match(feedback.pop(),/云档数量.*400003/);
+    for(const code of [400001,400007]){
+        writeError=new TapArchiveError('createArchive',code,'platform upload limit');
+        assert.equal(await backup(),true);assert.equal(feedback.length,0);
+    }
+    writeError=null;
+    assert.equal(await backup(),true); // Reserve an empty slot.
+    assert.equal(await backup(),true); // The first list after uploading still shows the reservation.
+    assert.equal(retrying.status,'云备份等待确认');assert.equal(feedback.length,0);
+    const uploadsBeforeConfirm=uploaded.length;
+    await retrying.manual();
+    assert.deepEqual(feedback,[undefined]);assert.equal(retrying.status,'已备份');
+    assert.equal(uploaded.length,uploadsBeforeConfirm);
+    assert.equal(accounts.get(account).get(missing.uuid).raw,missing.raw);
+    assert.ok(filled().some(row=>row.raw===localBefore));
+    retrying.stop();
     console.log('PASS legacy migration, concurrent devices, two generations, selectable branches, stale decisions, recovery, account isolation, read-back corruption and in-flight writes');
+    console.log('PASS missing legacy cloud file, device storage and cloud quota, concurrent platform requests, delayed confirmation without duplicate upload');
 }
 
 async function adapter() {
@@ -184,6 +276,19 @@ async function adapter() {
     const [slot]=await port.list();assert.equal(slot.updated,30000);
     assert.equal(await port.write(writer,slot,'role','level'),'slot');assert.equal(await port.read(slot),'role');await port.remove(slot);
     assert.equal(files.size,0);
+    // Some bridges add a UTF-8 BOM or return bytes even when UTF-8 was requested.
+    const getData=store.getArchiveData;
+    const chinese='旧版角色记录';
+    store.getArchiveData=o=>{files.set('tmp','\ufeff'+chinese);o.success({filePath:'tmp'});};
+    assert.equal(await port.read(slot),chinese);
+    store.getArchiveData=o=>{files.set('tmp',new TextEncoder().encode(chinese).buffer);o.success({filePath:'tmp'});};
+    assert.equal(await port.read(slot),chinese);
+    store.getArchiveData=o=>{files.set('tmp',new Uint8Array([0xf0,0x28,0x8c,0xbc]));o.success({filePath:'tmp'});};
+    await assert.rejects(port.read(slot),/encoded data/);
+    store.getArchiveData=getData;
+    store.updateArchive=()=>Promise.reject(Object.assign(new Error('upload file missing'),{errno:'400101'}));
+    await assert.rejects(port.write(writer,slot,'role','level'),e=>e instanceof TapArchiveError&&e.method==='updateArchive'&&e.code===400101);
+    assert.equal(files.size,0);
     store.getArchiveList=o=>o.success({});await assert.rejects(port.list(),/清单/);
     store.getArchiveList=o=>o.success({saves:[{name:'previously_unknown_format'}]});await assert.rejects(port.list(),/无法识别/);
     assert.equal(port.localFiles(),null);
@@ -201,4 +306,39 @@ async function adapter() {
     assert.equal(projectStorage(true),denied,'A full storage area must keep serving its existing account progress');
     console.log('PASS TapTap callbacks and promises, owned archive UUIDs, file payloads and cleanup, malformed or unknown lists, persistent file fallback and quota');
 }
-run().then(adapter).catch(e=>{console.error(e);process.exitCode=1;});
+async function desktopFileCompatibility(){
+    const writer='b'.repeat(24),raw='{"role":"命运之刃","gold":93177}',url='tapfile://usr/';
+    const remote={uuid:'desktop-slot',fileId:'desktop-v1',name:'xdkt_backup_v2_'+writer,writer,filled:false,created:0,updated:0};
+    for(const mode of ['sync-fallback','sync-only','binary','unwritable','quota','upload-failed']){
+        const files=new Map(),attempted=[],uploads=[];
+        const reject=o=>o.fail({errno:1300201,errMsg:'desktop write failed'});
+        const fs={readFile:o=>o.success({data:files.get(o.filePath)}),unlinkSync:p=>files.delete(p)};
+        function record(p){assert.match(p,/^tapfile:\/\/usr\/xdkt_upload_[0-9a-f]{24}\.json$/);attempted.push(p);}
+        if(mode!=='sync-only')fs.writeFile=o=>{
+            record(o.filePath);
+            if(mode==='quota'){o.fail({errno:1300202});return;}
+            if(typeof o.data==='string'){files.set(o.filePath,'partial attempt');reject(o);return;}
+            if(mode!=='binary'&&mode!=='upload-failed'){reject(o);return;}
+            assert.ok(o.data instanceof ArrayBuffer);assert.equal(o.encoding,undefined);
+            files.set(o.filePath,new TextDecoder().decode(o.data));o.success({});
+        };
+        if(['sync-fallback','sync-only','quota'].includes(mode))fs.writeFileSync=(p,v,encoding)=>{
+            record(p);assert.equal(encoding,'utf8');files.set(p,v);
+        };
+        const cloud={getArchiveList(){},getArchiveData(){},createArchive(){assert.fail('must not create a new slot');},
+            updateArchive:o=>{uploads.push(o.archiveUUID);assert.equal(o.archiveUUID,remote.uuid);assert.equal(files.get(o.archiveFilePath),raw);
+                if(mode==='upload-failed'){o.fail({errno:400101});return;}
+                o.success({uuid:remote.uuid,fileId:'desktop-v2'});}};
+        const port=new TapArchive({env:{USER_DATA_PATH:url},getFileSystemManager:()=>fs,getCloudSaveManager:()=>cloud});
+        assert.ok(port.available);
+        if(['unwritable','quota','upload-failed'].includes(mode))await assert.rejects(port.write(writer,remote,raw,'QA'),e=>e instanceof TapArchiveError&&
+            (mode==='upload-failed'?e.method==='updateArchive'&&e.code===400101:e.method==='writeFile'&&e.code===(mode==='quota'?1300202:1300201)));
+        else assert.equal(await port.write(writer,remote,raw,'QA'),remote.uuid);
+        assert.equal(uploads.length,['unwritable','quota'].includes(mode)?0:1);
+        assert.equal(attempted.length,['sync-only','quota'].includes(mode)?1:2);
+        assert.equal(new Set(attempted).size,attempted.length);
+        assert.equal(files.size,0);
+    }
+    console.log('PASS desktop staging: normalized path, sync and binary fallback, quota, cleanup and no duplicate upload');
+}
+run().then(adapter).then(desktopFileCompatibility).catch(e=>{console.error(e);process.exitCode=1;});

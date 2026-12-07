@@ -15,7 +15,7 @@ const expected=items.filter(i=>!worn.includes(i.id));assert.equal(model.items.le
 for(const tier of RECYCLE_TIERS){
   model.clear();model.toggleTier(tier);const all=expected.filter(i=>i.tier===tier);
   assert.deepEqual(new Set(model.selectedIds),new Set(all.map(i=>i.id)));
-  assert.equal(model.tierState(tier),all.length?'checked':'empty');
+  assert.equal(model.tierState(tier),'checked');
   if(all.length>1){model.toggle(all[0].id);assert.equal(model.tierState(tier),'partial');model.toggleTier(tier);assert.equal(model.tierState(tier),'checked');}
   model.toggleTier(tier);assert.equal(model.count,0);
 }
@@ -26,7 +26,42 @@ for(const id of [...worn,'missing',...stones.map(s=>s.id)])model.toggle(id);
 assert.ok(model.selectedIds.every(id=>!worn.includes(id)&&id!=='missing'));
 const selected=model.selectedIds[0];model.setItems(items,[...worn,selected]);assert.ok(!model.has(selected),'newly equipped item is removed from selection');
 model.setItems([],[]);assert.equal(model.count,0);assert.equal(model.tierState('入门'),'empty');
+for(const tier of RECYCLE_TIERS){
+  model.toggleTier(tier);
+  assert.equal(model.batchCheck(tier),'checked');
+  assert.deepEqual(model.selectedIds,[]);
+  model.setItems([]);
+  assert.equal(model.batchCheck(tier),'checked');
+  model.toggleTier(tier);
+  assert.equal(model.batchCheck(tier),'empty');
+}
+const [incoming,next]=expected.filter(item=>item.tier==='入门');
+model.toggleTier('入门');model.toggleTier('天龙');
+model.setItems([incoming]);
+assert.deepEqual(model.selectedIds,[incoming.id]);
+assert.equal(model.batchCheck('入门'),'checked');
+assert.equal(model.batchCheck('天龙'),'checked');
+model.setItems([incoming,next]);
+assert.deepEqual(model.selectedIds,[incoming.id]);
+assert.equal(model.batchCheck('入门'),'partial');
+model.clear();
+assert.equal(model.batchCheck('入门'),'empty');
+assert.equal(model.batchCheck('天龙'),'empty');
+const white={...incoming,id:'bulk-white'};
+const affixed={...incoming,id:'bulk-affix',detail:{enhancementLevel:0,hasNaturalBonus:true,additional:[{stat:'attack',value:[0,1]}]}};
+const enhanced={...affixed,id:'bulk-enhanced',detail:{...affixed.detail,enhancementLevel:1}};
+const locked={...affixed,id:'bulk-locked',locked:true};
+const equipped={...affixed,id:'bulk-equipped'};
+model.setItems([white,affixed,enhanced,locked,equipped],[equipped.id]);
+model.toggleTier(white.tier);
+assert.deepEqual(new Set(model.selectedIds),new Set([white.id,affixed.id]),'tier picks include affixes, not protected gear');
+assert.equal(model.batchCheck(white.tier),'checked');
+model.toggleTier(white.tier);
+assert.equal(model.count,0);
+model.toggle(enhanced.id);
+assert.deepEqual(model.selectedIds,[enhanced.id],'individual enhanced-item selection is unchanged');
+model.clear();
 assert.equal(model.snapshot().configured,false);assert.equal(model.snapshot().expectedYuanbao,null);assert.equal(model.snapshot().expectedGold,null);
 assert.equal(JSON.stringify([...memory]),before,'selection must never write saved equipment or currency');
 assert.equal(JSON.stringify(items),original,'catalog must not be consumed or rewritten');
-console.log('PASS: six real tiers, batch/partial/single/clear states, deduplication, worn and stone exclusion, prune, empty state, no catalog or save writes');
+console.log('PASS: six tiers, empty and pending picks, batch/partial/single/clear, protected items, and no save writes');

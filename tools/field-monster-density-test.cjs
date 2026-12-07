@@ -7,6 +7,9 @@ const {EconomyStore, ECONOMY_KEY} = require('../assets/scripts/EconomyStore.ts')
 const fields = require('../assets/resources/data/map-catalog.json').maps;
 const data = require('../assets/resources/data/original.json');
 const expectedAreaPerMonster = 215;
+// Keep explicit live-map counts so the trial exclusion and small field increase cannot regress.
+const normalCounts = {squareForest:14, centipedeCave:32, lostDesert:98, scorchingCanyon:56,
+    demonDragonWasteland:151, womaTemple:288, womaForestTemple:97};
 
 function fieldBattle(source) {
     const map = approvedDisplayMap(applyConfiguredMonsterSpawns(source));
@@ -29,12 +32,12 @@ for (const field of fields) {
         continue;
     }
     const battle = fieldBattle(source), rows = MAP_MONSTER_SPAWNS[field.id];
+    assert.equal(normals(battle).length, normalCounts[field.id], field.id + " ordinary population");
     const ids = new Set(battle.units.slice(1).map(unit => unit.origin.spawnId));
     assert.equal(ids.size, battle.enemyCount, field.id + ' duplicate spawn ID');
     for (const row of rows) assert(ids.has(row.spawnId), row.spawnId);
     assert.deepEqual(new Set(battle.units.slice(1).map(u => u.kind)), new Set(rows.map(row => row.monsterId)));
     const additions = generated(battle);
-    if (field.enabled === false) assert.equal(additions.length, 0);
     for (const u of additions) {
         assert.equal(MONSTER_TEMPLATES[u.kind].category, 'normal');
         const [mapId, kind, category, slot, ...rest] = u.origin.spawnId.split('|');
@@ -45,6 +48,39 @@ for (const field of fields) {
         assert(distance(u, source.heroSpawn) >= 7, u.origin.spawnId + ' crowds the entrance');
         assert(battle.units.every(other => other === u || distance(u, other) >= u.radius + other.radius));
     }
+}
+
+const mixedFields = {
+    scorchingCanyon: {fireLizard:19, templeGuard:19, giantScytheSpider:18},
+    demonDragonWasteland: {dragonMoth:50, demonDragonBladesman:51, demonDragonBruiser:50},
+};
+for (const [id, expected] of Object.entries(mixedFields)) {
+    const field = fields.find(map => map.id===id), battle = fieldBattle(require('../assets/resources/' + field.resource + '.json'));
+    const kinds = Object.keys(expected);
+    const visits = Object.fromEntries(kinds.map(kind => [kind, [0,0,0,0]]));
+    const fullCoverage = Object.fromEntries(kinds.map(kind => [kind, 0]));
+    const trials = 256;
+    for (let seed=1; seed<=trials; seed++) {
+        battle.restart(battle.map.heroSpawn,seed);
+        for (const kind of kinds) {
+            const units = normals(battle).filter(unit => unit.kind===kind&&unit.hp>0);
+            assert.equal(units.length,expected[kind],id+' '+kind);
+            const quadrants = [0,0,0,0];
+            for (const unit of units) quadrants[Number(unit.x>=0)+2*Number(unit.y>=0)]++;
+            fullCoverage[kind] += Number(quadrants.every(count => count>0));
+            quadrants.forEach((count,index) => visits[kind][index]+=count);
+        }
+    }
+    for (let quadrant=0; quadrant<4; quadrant++) {
+        const shares = kinds.map(kind => visits[kind][quadrant]/(trials*expected[kind]));
+        assert(Math.max(...shares)-Math.min(...shares)<.09,id+' uneven regional distribution');
+    }
+    const newlyDistributed = id==='scorchingCanyon' ? 'fireLizard' : 'dragonMoth';
+    assert.equal(fullCoverage[newlyDistributed],trials,id+' expected all regions for '+newlyDistributed);
+    for (const kind of kinds) assert(fullCoverage[kind]>=.90*trials,id+' missing regional coverage for '+kind);
+    const oldSlots = MAP_MONSTER_SPAWNS[id].filter(row=>row.populationMode==='supplemental');
+    assert.equal(oldSlots.length,3);
+    for (const row of oldSlots) assert(normals(battle).some(unit=>unit.origin.spawnId===row.spawnId));
 }
 
 // The same authored roster and seed are used at several sizes and terrain layouts.
@@ -58,14 +94,17 @@ function forest(width, height, terrain = 'open', obstacles = [], cellSize = 1, w
         collisionGrid: {columns, rows, originX: -width/2, originY: height/2,
             cellWidth: cellSize, cellHeight: cellSize, passable: Array(rows).fill(row)}};
 }
+// Added fixed camps are additive and are not part of the terrain-density budget.
+const densityNormals=battle=>normals(battle).filter(unit=>!unit.origin.spawnId?.endsWith('|starter-extra'));
 const tiny = fieldBattle(forest(40, 40)), tinyCut = fieldBattle(forest(40, 40, 'wall', [], 1, 4));
 // For 1-unit cells, the body clears 38 × 38 centres in the open map and 22 × 38 west of the wall.
-assert.equal(normals(tiny).length, Math.round(38*38/expectedAreaPerMonster), 'a smaller field drops below its ten ordinary anchors');
-assert.equal(normals(tinyCut).length, Math.round(22*38/expectedAreaPerMonster), 'the wall also removes unreachable authored slots');
-assert.deepEqual(normals(tinyCut).map(u => u.kind).sort(), ['deer','deer','orc','sheep']);
-for (const u of normals(tinyCut)) {
+assert.equal(densityNormals(tiny).length, Math.round(38*38/expectedAreaPerMonster), 'a smaller field drops below its ten ordinary anchors');
+assert.equal(densityNormals(tinyCut).length, Math.round(22*38/expectedAreaPerMonster), 'the wall also removes unreachable authored slots');
+assert.deepEqual(densityNormals(tinyCut).map(u => u.kind).sort(), ['deer','deer','orc','sheep']);
+for (const u of normals(tinyCut).filter(unit=>unit.hp>0)) {
     assert(u.x + u.radius <= 4 && tinyCut.canOccupy(u.x, u.y, u.radius), u.origin.spawnId);
 }
+assert.equal(normals(tinyCut).find(unit=>unit.origin.spawnId==='squareForest|sheep|starter-extra')?.hp,0);
 const small = fieldBattle(forest(80, 100)), largeSource = forest(160, 100), large = fieldBattle(largeSource);
 const deerAnchor = MAP_MONSTER_SPAWNS.squareForest.find(row => row.monsterId === 'deer');
 const stone = {kind: 'rock', x: 9.75, y: 3.375, radius: .1}, deerRadius = MONSTER_TEMPLATES.deer.radius;
@@ -77,11 +116,11 @@ assert(!normals(nearRock).some(u => u.origin.spawnId === deerAnchor.spawnId));
 assert.equal(normals(nearRock).length, normals(small).length);
 const resized = fieldBattle({...large.map, ...forest(40, 40)});
 assert.deepEqual(resized.map.areaSpawnKinds, tiny.map.areaSpawnKinds, 'reapplying after shrinking clears retired slot IDs');
-const smallCount = normals(small).length, largeCount = normals(large).length;
+const smallCount = densityNormals(small).length, largeCount = densityNormals(large).length;
 assert(Math.abs(largeCount - 2 * smallCount) <= 2 && largeCount > smallCount, 'double the available area');
 assert.equal(largeCount, Math.round(158*98/expectedAreaPerMonster), 'ordinary monsters per reachable square world unit');
 const finerGrid = fieldBattle(forest(160, 100, 'open', [], .5));
-assert(Math.abs(normals(finerGrid).length - largeCount) <= 1, 'grid resolution does not multiply world area');
+assert(Math.abs(densityNormals(finerGrid).length - largeCount) <= 1, 'grid resolution does not multiply world area');
 for (const xSign of [-1, 1]) for (const ySign of [-1, 1]) {
     assert(generated(large).some(u => xSign*u.x > 40 && ySign*u.y > 20), 'large-map outer quarters');
 }

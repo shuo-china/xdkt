@@ -1,13 +1,20 @@
 import { packPlayerSave, PlayerSaveError, SaveStorage, unpackPlayerSave } from './PlayerSaveStorage';
 import { saveId } from './TapArchive';
-import { WarriorProgression } from './WarriorProgression';
+import { formatCurrencyAmount } from './CurrencyFormat';
+import { restoredWalletExperience, WarriorProgression, wholeWalletExperience } from './WarriorProgression';
 
 const META='project.cloud.role.v1';
 export const ECONOMY_RECORD='project.economy.v1';
 export interface Lineage { role:string; clock:Record<string,number>; time:number; accepted?:string[]; }
-export interface RoleChoice { raw:string; label:string; savedAt?:number; }
+export interface RoleChoice { raw:string; label:string; savedAt?:number; legacyCloud?:true; }
 export interface RestoreComparison { choices:RoleChoice[]; confirm:string; tableLabel?:string; }
 export type ChooseRole=(heading:string,message:string,options:string[],comparison?:RestoreComparison,code?:{value:string})=>Promise<number>;
+
+/** Older cloud saves can lack lineage altogether. Never reinterpret a present but invalid lineage. */
+export function lacksCloudLineage(raw:string):boolean {
+    const snapshot=unpackPlayerSave(raw);
+    return snapshot?.version===1&&!Object.prototype.hasOwnProperty.call(snapshot.records,META);
+}
 
 export function lineage(raw:string):Lineage {
     const s=unpackPlayerSave(raw);
@@ -36,8 +43,8 @@ export function contains(a:Lineage,b:Lineage):boolean {
 
 export function heads(options:RoleChoice[]):RoleChoice[]{
     const unique=options.filter((v,i)=>options.findIndex(x=>sameVersion(x.raw,v.raw))===i);
-    const metas=unique.map(v=>lineage(v.raw));
-    return unique.filter((_,i)=>!metas.some((m,j)=>i!==j&&contains(m,metas[i])&&!contains(metas[i],m)));
+    const metas=unique.map(v=>v.legacyCloud?null:lineage(v.raw));
+    return unique.filter((_,i)=>!metas[i]||!metas.some((m,j)=>i!==j&&m&&contains(m,metas[i])&&!contains(metas[i],m)));
 }
 export function sameVersion(a:string,b:string):boolean{
     if(a===b)return true;
@@ -48,8 +55,8 @@ export function sameVersion(a:string,b:string):boolean{
 
 export function roleFields(raw:string):[string,string,string,string]{
     const data=JSON.parse(unpackPlayerSave(raw).records[ECONOMY_RECORD]);
-    const progress=new WarriorProgression();progress.grant(Math.floor(data.experienceMilli/1000));
-    return ['Lv.'+progress.level, String(data.vip), data.gold.toLocaleString('en-US'), data.yuanbao.toLocaleString('en-US')];
+    const progress=new WarriorProgression();progress.setTotal(wholeWalletExperience(restoredWalletExperience(data)));
+    return ['Lv.'+progress.level, String(data.vip), formatCurrencyAmount(data.gold), formatCurrencyAmount(data.yuanbao)];
 }
 export function summary(raw:string):string{
     const [level,vip,gold,diamonds]=roleFields(raw);

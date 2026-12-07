@@ -1,0 +1,49 @@
+{
+  "revision": "mengzhong-indigo-portal-outline-20261205",
+  "previousRevision": "mengzhong-indigo-portal-town-fit-20261205",
+  "art_source": "host_image",
+  "route": "Codex built-in ImageGen",
+  "guideSources": {
+    "master.png": "6c3c5a23e1249d6ba6da229fcf32d28a7bbcd470108353fff9cf2e54b663c133",
+    "reference.png": "f8b389d84f3132ced12ec0e22c36ac893f5cf5e3f93d080e7484d04e2011bdf1",
+    "style-plaza.png": "f8b21ba1086a8e8a2de86562377e0526ef4494f0c033b1b41348f4f4c3686abc",
+    "shadow.png": "f8a4d81639ab6277e454cf6d8745dabb8298b89190409638e9680526b203a9ca",
+    "prompts.json": "6b60b59ccfa838c9e3b7ec6e0bde988652f873a21a41bc8640474a034771114a",
+    "config.json": "f8e1e00bec7601c006f5bc00d355158a9b54b772783cea7c9ae66262fabae686"
+  },
+  "frameProcessing": "mengzhong-indigo-portal-20261205/build_frames.py",
+  "mapSha256": "bbfb17b2aff08622c503c243a8e5765ebc5a6d65a5004315143ae9002163cc73",
+  "atlasSha256": "8e1e919ca84ab47f18c607932ea80694cc0f2b6939d5fba0309cbf25290874fd",
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-indigo-portal-outline-20261205.meta",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/directory.meta",
+      "sha256": "e1fc71ce812ec293d249257bc12482ef02382a38bb5ab56a9820dd54d8c65284"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-indigo-portal-outline-20261205/portal.png",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/textures/portal.png",
+      "sha256": "3c298816f9edc8b2e5048459e69f0f7efb0ced82cd7a57656a94e2b9521e3030"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-indigo-portal-outline-20261205/portal.png.meta",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/textures/portal.png.meta",
+      "sha256": "06b6ba642dd86a1a421cb65037930f65b03297a5d319e839c6b631fb6f99b2fa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-indigo-portal-outline-20261205/portal-current.png",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/textures/portal-current.png",
+      "sha256": "8e1e919ca84ab47f18c607932ea80694cc0f2b6939d5fba0309cbf25290874fd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-indigo-portal-outline-20261205/portal-current.png.meta",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/textures/portal-current.png.meta",
+      "sha256": "f4b8766848bc9982cab56b32ff8533977a826b4c0669de12efaa44ce0a0cb7b4"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-indigo-portal-outline-20261205/installed-map.json",
+      "sha256": "bbfb17b2aff08622c503c243a8e5765ebc5a6d65a5004315143ae9002163cc73"
+    }
+  ]
+}

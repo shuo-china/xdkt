@@ -1,0 +1,109 @@
+{
+  "revision": "mengzhong-plaza-grass-corners-20261205",
+  "baselineMapSha256": "d5b6c7024ca4b86917691e026e810adaf78860168d2fc7348f0baf2b18e7ae18",
+  "mapSha256": "92d0d08c71830a9fece6ab6922491f309b648f085be63c698427427d187bf48d",
+  "art_source": "existing",
+  "previousSource": "art-source/maps/mengzhong-material-integration-20261205/registration.json",
+  "corners": [
+    {
+      "corner": "northwest",
+      "box": [
+        456.5,
+        411,
+        591.1,
+        439.0
+      ],
+      "original": "maps/mengzhong-material-integration-20261205/floor-3-3",
+      "target": "floor-3-3",
+      "changedTexels": 22577
+    },
+    {
+      "corner": "northeast",
+      "box": [
+        662.0,
+        411,
+        797.5,
+        439.0
+      ],
+      "original": "maps/mengzhong-material-integration-20261205/floor-4-3",
+      "target": "floor-4-3",
+      "changedTexels": 22877
+    },
+    {
+      "corner": "southwest",
+      "box": [
+        456.5,
+        806.0,
+        591.1,
+        829
+      ],
+      "original": "maps/mengzhong-material-integration-20261205/floor-3-4",
+      "target": "floor-3-4",
+      "changedTexels": 18244
+    },
+    {
+      "corner": "southeast",
+      "box": [
+        662.0,
+        806.0,
+        797.5,
+        829
+      ],
+      "original": "maps/mengzhong-material-integration-20261205/floor-4-4",
+      "target": "floor-4-4",
+      "changedTexels": 18229
+    }
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205.meta",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/directory.meta",
+      "sha256": "9794a4c35c35acf087b6a5e57102b82b861c9024b407ee1afb938559fd357c39"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-3-3.png",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-3-3.png",
+      "sha256": "6976bbbfe460dde28a2281c8028c2b5bfbf81a4737c873851b7b5cf1890d6a3e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-3-3.png.meta",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-3-3.png.meta",
+      "sha256": "85a3b3bf61a9ec68ab0384f3e089d6788df0a3445ebdb4d27ecc31ce64029495"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-4-3.png",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-4-3.png",
+      "sha256": "97e88f5dfd157130c3f29e27dc3cfd055560d32f52e01c931ec434a12f3a69df"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-4-3.png.meta",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-4-3.png.meta",
+      "sha256": "7d08891b8446d063d0382b661a43e5615b9494c846a89641045d43be9da09efb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-3-4.png",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-3-4.png",
+      "sha256": "726607455630667b39998368efe0317bb5bde1f23f4aea24ea242908c1748185"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-3-4.png.meta",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-3-4.png.meta",
+      "sha256": "954874296b1639c3def7d15146d28bf344f786c969cd7f8c88c4d284e1533af9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-4-4.png",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-4-4.png",
+      "sha256": "717ec91965988bb39ebc3c53807abe837cb189b126309379df5500af2603f0b1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-grass-corners-20261205/floor-4-4.png.meta",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/textures/floor-4-4.png.meta",
+      "sha256": "bc1375ac4a9b08b1b3563903707d2edb934899a5898e5e1037dd1b47ab283032"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-plaza-grass-corners-20261205/installed-map.json",
+      "sha256": "92d0d08c71830a9fece6ab6922491f309b648f085be63c698427427d187bf48d"
+    }
+  ]
+}

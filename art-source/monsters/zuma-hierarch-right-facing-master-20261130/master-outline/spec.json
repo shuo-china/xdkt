@@ -1,0 +1,32 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "zuma-hierarch-right-facing",
+  "subject": "Zuma Hierarch",
+  "identity": "A heavy bare-chested warm umber biped temple demon with a small charcoal-slate mask-like face, two high narrow S-curved aged-bone horns, ember-amber eyes, ivory fangs, outward steel shoulder spikes on dark iron rings, spiked wrist cuffs, a rust-red temple waistcloth, open clawed hands and bare clawed feet.",
+  "pose": "Grounded idle with slightly flexed knees, both loosely open claws and planted feet visible, the screen-left limbs nearer to camera.",
+  "recap": "Zuma Hierarch (A heavy bare-chested warm umber biped temple demon with a small charcoal-slate mask-like face, two high narrow S-curved aged-bone horns, ember-amber eyes, ivory fangs, outward steel shoulder spikes on dark iron rings, spiked wrist cuffs, a rust-red temple waistcloth, open clawed hands and bare clawed feet)",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest, hips, knees and toes",
+  "view": "slightly elevated orthographic front three-quarter view, facing diagonally toward screen bottom-right",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../../zuma-leader-bold-outline-master-20261130/references/catalog-appr-63.png",
+    "sha256": "2bcf29fcc548d6f8b64c7d2a462729b2f04610dd7ee445476566bd08e9bdd323",
+    "what": "Classic local atlas standing frame of the horned temple demon; broad identity cues for an original reinterpretation.",
+    "copy": "Study only the general horn direction, bare chest, shoulder and wrist spikes, rust-red waistcloth and empty clawed hands."
+  },
+  "style_ref": {
+    "path": "../../zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+    "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+    "what": "Project Zuma Guardian master, the primary camera and rendering reference.",
+    "do_not_copy": "species, muzzle, armor, horns, props or pose details"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

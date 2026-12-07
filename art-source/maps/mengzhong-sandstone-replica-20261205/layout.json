@@ -1,0 +1,323 @@
+{
+  "revision": "mengzhong-sandstone-replica-20261205",
+  "referenceSha256": "2d0e9613611104c32f9af09c019f44227c00132c2f9704c49ffcfe3e7f4960cc",
+  "referenceSize": [
+    1254,
+    1254
+  ],
+  "referenceCenter": [
+    627,
+    616
+  ],
+  "sourcePixelsPerReferencePixel": 3.12,
+  "world": [
+    149.76,
+    149.76
+  ],
+  "gates": {
+    "north": [
+      627,
+      129
+    ],
+    "south": [
+      627,
+      1157
+    ]
+  },
+  "entities": [
+    {
+      "id": "north-gate",
+      "kind": "gate",
+      "x": 4790.76,
+      "y": 3285.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "cottage-west",
+      "kind": "building",
+      "x": 3976.44,
+      "y": 3744.0,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "cottage-east",
+      "kind": "building",
+      "x": 5664.36,
+      "y": 3831.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "vip-yard",
+      "kind": "yard-gate",
+      "x": 3957.72,
+      "y": 4021.68,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-building",
+      "kind": "building",
+      "x": 5786.04,
+      "y": 4570.8,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-shop",
+      "kind": "building",
+      "x": 3751.8,
+      "y": 4573.92,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-building",
+      "kind": "building",
+      "x": 3770.52,
+      "y": 5313.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-building",
+      "kind": "building",
+      "x": 5820.36,
+      "y": 5313.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "merchant-building",
+      "kind": "building",
+      "x": 5637.84,
+      "y": 5850.0,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "south-gate",
+      "kind": "gate",
+      "x": 4797.0,
+      "y": 6570.72,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-npc",
+      "kind": "npc",
+      "x": 3893.76,
+      "y": 5328.96,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "bloodstone-npc",
+      "kind": "npc",
+      "x": 5781.36,
+      "y": 3921.84,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "vip-npc",
+      "kind": "npc",
+      "x": 4087.2,
+      "y": 3818.88,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "recycle-npc",
+      "kind": "npc",
+      "x": 5669.04,
+      "y": 5840.64,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-visitor",
+      "kind": "npc",
+      "x": 5450.64,
+      "y": 5332.08,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-npc",
+      "kind": "npc",
+      "x": 5478.72,
+      "y": 4598.88,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-seller-npc",
+      "kind": "npc",
+      "x": 4077.84,
+      "y": 4595.76,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    }
+  ],
+  "routes": {
+    "north": {
+      "x": -10.53,
+      "y": -9.2625
+    },
+    "north-foot": {
+      "x": -14.04,
+      "y": -8.385
+    },
+    "west": {
+      "x": 12.33375,
+      "y": 14.67375
+    },
+    "west-foot": {
+      "x": 15.45375,
+      "y": 13.60125
+    },
+    "east": {
+      "x": -12.7725,
+      "y": 15.1125
+    },
+    "east-foot": {
+      "x": -11.0175,
+      "y": 15.21
+    },
+    "bestiary": {
+      "x": 15.21,
+      "y": -16.575
+    },
+    "bestiary-foot": {
+      "x": 13.69875,
+      "y": -16.38
+    },
+    "tailor": {
+      "x": 11.115,
+      "y": -9.36
+    },
+    "tailor-foot": {
+      "x": 10.28625,
+      "y": -8.43375
+    },
+    "jeweller": {
+      "x": 10.8225,
+      "y": 2.19375
+    },
+    "jeweller-foot": {
+      "x": 10.725,
+      "y": 3.0225
+    },
+    "weapons": {
+      "x": -11.16375,
+      "y": 2.2425
+    },
+    "weapons-foot": {
+      "x": -11.16375,
+      "y": 3.07125
+    },
+    "plaza": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "gate-north": {
+      "x": 0.0,
+      "y": 22.18125
+    },
+    "gate-south": {
+      "x": 0.0,
+      "y": -21.645
+    },
+    "wall-west": {
+      "x": -25.69125,
+      "y": -0.0975
+    },
+    "wall-east": {
+      "x": 25.49625,
+      "y": -0.0975
+    },
+    "plaza-north": {
+      "x": 0.0,
+      "y": 7.995
+    },
+    "plaza-south": {
+      "x": 0.0,
+      "y": -8.775
+    },
+    "plaza-west": {
+      "x": -8.6775,
+      "y": 0.0
+    },
+    "plaza-east": {
+      "x": 8.72625,
+      "y": 0.0
+    },
+    "southwest-pool-west": {
+      "x": -20.42625,
+      "y": -16.33125
+    },
+    "southwest-pool-east": {
+      "x": -7.215,
+      "y": -16.42875
+    },
+    "northwest-yard": {
+      "x": -13.11375,
+      "y": 14.235
+    },
+    "northeast-yard": {
+      "x": 12.285,
+      "y": 13.9425
+    },
+    "residence-apron": {
+      "x": 10.14,
+      "y": -16.4775
+    }
+  },
+  "colliderCorrections": 0,
+  "registeredRoadEdges": [
+    [
+      80,
+      578,
+      450,
+      578
+    ],
+    [
+      80,
+      652,
+      450,
+      652
+    ],
+    [
+      804,
+      578,
+      1172,
+      578
+    ],
+    [
+      804,
+      652,
+      1172,
+      652
+    ]
+  ]
+}

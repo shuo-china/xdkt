@@ -1,4 +1,22 @@
-import type { CollisionGrid, MapConfig, Point } from './Battle';
+import type { CollisionGrid, MapConfig, Obstacle, Point } from './Battle';
+
+/** The placed town sprite is bottom-pivoted at its feet. Bubbles and sprite height are never blockers. */
+export function mengzhongNpcFootprints(map:MapConfig):Obstacle[] {
+    const scene=map.scene;
+    if(map.id!=='mengzhong'||!Array.isArray(scene?.props)||!(scene.sourceWidth>0)||!(scene.sourceHeight>0))return [];
+    const sx=map.width/scene.sourceWidth,sy=map.height/scene.sourceHeight;
+    const visible=new Set(scene.visibleTownNpcAssetIds??[]);
+    const footprints:Obstacle[]=[];
+    for(const prop of scene.props){
+        if(prop.role!=='npc'||prop.layer==='rear'||(scene.hideTownNpcs===true&&!visible.has(prop.assetId)))continue;
+        const art=scene.assets?.[prop.assetId];
+        const width=prop.width??art?.width*prop.scale;
+        if(!art||![prop.x,prop.y,width].every(Number.isFinite)||!(width>0))continue;
+        footprints.push({kind:'town-npc:'+prop.assetId,x:(prop.x-scene.sourceWidth/2)*sx,
+            y:(scene.sourceHeight/2-prop.y)*sy,radius:Math.max(.25,Math.min(.36,width*sx*.30))});
+    }
+    return footprints;
+}
 
 /** Test a circular body against the authoritative collision tiles, including the edge of the grid. */
 export function circleFitsGrid(grid:CollisionGrid|undefined, x:number, y:number, radius:number):boolean {
@@ -13,6 +31,28 @@ export function circleFitsGrid(grid:CollisionGrid|undefined, x:number, y:number,
         if ((x-nearX)**2+(y-nearY)**2 < radius*radius-1e-9) return false;
     }
     return true;
+}
+
+/** Trace the cells crossed by the segment without skipping thin walls or blocked corners. */
+export function segmentFitsGrid(grid:CollisionGrid, from:Point, to:Point):boolean {
+    const x=(from.x-grid.originX)/grid.cellWidth, y=(grid.originY-from.y)/grid.cellHeight;
+    const endX=(to.x-grid.originX)/grid.cellWidth, endY=(grid.originY-to.y)/grid.cellHeight;
+    const dx=endX-x, dy=endY-y, stepX=Math.sign(dx), stepY=Math.sign(dy);
+    const lastCol=Math.floor(endX), lastRow=Math.floor(endY);
+    const open=(col:number,row:number)=>grid.passable[row]?.[col]==='1';
+    let col=Math.floor(x), row=Math.floor(y);
+    while(open(col,row)){
+        if(col===lastCol&&row===lastRow)return true;
+        const crossX=col===lastCol?Infinity:(col+(stepX>0?1:0)-x)/dx;
+        const crossY=row===lastRow?Infinity:(row+(stepY>0?1:0)-y)/dy;
+        if(crossX<crossY)col+=stepX;
+        else if(crossY<crossX)row+=stepY;
+        else{
+            if(!open(col+stepX,row)&&!open(col,row+stepY))return false;
+            col+=stepX;row+=stepY;
+        }
+    }
+    return false;
 }
 
 /** Flood only the cell centres where a full body fits, starting at the map entrance. */
@@ -206,16 +246,23 @@ export function fieldSpawnGround(map:MapConfig, ground:ReturnType<typeof reachab
     flood(exterior,stride,boundary);
     const room=interiorDepth(routes,stride,value=>value===2);
     const inland=interiorDepth(exterior,stride,value=>value!==2);
+    // Measure from a tile's centre to the exterior, including concave map borders.
+    const edgeDistance=(index:number)=>(inland[index]-.5)*step;
     const normalSites:Point[]=[], bossSites:Point[]=[];
     for(let row=0;row<rows;row++) for(let col=0;col<columns;col++){
         const i=(row+1)*stride+col+1;
-        // Subtract half a tile to measure to the nearest edge, including concave map borders.
         const openRadius=(room[i]-.5)*step+approachRadius;
-        const edgeDistance=(inland[i]-.5)*step;
-        if(!room[i] || edgeDistance<5 || openRadius<bodyRadius+1.75) continue;
+        const clearance=edgeDistance(i);
+        if(!room[i] || clearance<5 || openRadius<bodyRadius+1.75) continue;
         const p=point(col,row);
         normalSites.push(p);
-        if(edgeDistance>=9 && openRadius>=bodyRadius+3.5) bossSites.push(p);
+        if(clearance>=9 && openRadius>=bodyRadius+3.5) bossSites.push(p);
     }
-    return {...ground,normalSites,bossSites};
+    const distanceToExterior=(p:Point)=>{
+        const col=Math.floor((p.x+map.width/2)/dx),row=Math.floor((map.height/2-p.y)/dy);
+        if(col<0||col>=columns||row<0||row>=rows)return 0;
+        const centre=point(col,row);
+        return Math.max(0,edgeDistance((row+1)*stride+col+1)-Math.max(Math.abs(p.x-centre.x),Math.abs(p.y-centre.y)));
+    };
+    return {...ground,normalSites,bossSites,distanceToExterior};
 }

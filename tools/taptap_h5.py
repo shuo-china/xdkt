@@ -29,9 +29,53 @@ def write_script(root, name, content):
     return filename
 
 
+def fingerprint_loading_stylesheet(root, html):
+    # Some TapTap clients use a legacy decoding fallback for CSS. The stylesheet
+    # must remain ASCII-safe and versioned, including on an old cached player URL.
+    stylesheet = root / "loading/loading.css"
+    body = stylesheet.read_bytes()
+    body.decode("ascii")
+    digest = hashlib.sha256(body).hexdigest()[:12]
+    versioned = stylesheet.with_name(f"loading.{digest}.css")
+    old_link = 'href="./loading/loading.css"'
+    if html.count(old_link) != 1:
+        raise ValueError("Expected one loading stylesheet link")
+    stylesheet.rename(versioned)
+    return html.replace(old_link, f'href="./loading/{versioned.name}"')
+
+
+def protect_player_encoding(root, html):
+    # Classic scripts and HTML may be served with a bad HTTP charset. A UTF-8
+    # signature takes precedence without rewriting JavaScript tokens. JSON is
+    # kept BOM-free and decoded by Fetch's UTF-8 JSON reader.
+    for script in root.rglob("*.js"):
+        body = script.read_bytes()
+        if body.isascii() or body.startswith(b"\xef\xbb\xbf"):
+            continue
+        encoded = body.decode("utf-8").encode("utf-8-sig")
+        if re.fullmatch(r"(?:loading|taptap-config|taptap-player)\.[a-f0-9]{12}\.js", script.name):
+            stem = script.name.split(".")[0]
+            digest = hashlib.sha256(encoded).hexdigest()[:12]
+            versioned = script.with_name(f"{stem}.{digest}.js")
+            old_link = "./" + script.relative_to(root).as_posix()
+            if old_link not in html:
+                raise ValueError(f"Missing HTML link to {old_link}")
+            html = html.replace(old_link, "./" + versioned.relative_to(root).as_posix())
+            versioned.write_bytes(encoded)
+            script.unlink()
+        else:
+            script.write_bytes(encoded)
+    html, count = re.subn(r'[ \t]*<meta charset="utf-8">[ \t]*(?:\r?\n)?', "", html,
+                          count=1, flags=re.IGNORECASE)
+    if count != 1 or "<head>" not in html:
+        raise ValueError("Missing HTML UTF-8 declaration")
+    return html.replace("<head>", '<head>\n<meta charset="utf-8">', 1)
+
+
 def prepare_entry(root):
     index = root / "index.html"
     html = index.read_text(encoding="utf-8")
+    html = fingerprint_loading_stylesheet(root, html)
     # An updated archive may be served at the same URL as the previous player.
     # Pin the recovery controls to the same build as the resource loader.
     loading = root / "loading/loading.js"
@@ -64,7 +108,7 @@ def prepare_entry(root):
 
     # TapTap may serve the page with a CSP that restricts inline script execution.
     html = re.sub(r"(?:<script>[\s\S]*?</script>[ \t\r\n]*)+", move_scripts, html)
-    index.write_text(html, encoding="utf-8")
+    index.write_text(protect_player_encoding(root, html), encoding="utf-8-sig")
 
 
 def package_player(root, destination, sources_are_current):

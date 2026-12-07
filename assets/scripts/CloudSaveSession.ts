@@ -1,6 +1,6 @@
 import { CorruptPlayerSave, exportPlayerSave, packPlayerSave, peekPlayerSave, PLAYER_SAVE_BACKUP, PLAYER_SAVE_BEFORE_UPGRADE, PLAYER_SAVE_KEY, PLAYER_SAVE_RESTORE, PlayerSaveError, PlayerSaveStorage, saveKeys, SaveStorage, unpackPlayerSave } from './PlayerSaveStorage';
 import { ACCOUNT_SLOT, DEVICE_SLOT, checkedWrite, saveId, TapArchive, TapArchiveError, TapSlot, UPLOAD_INTERVAL } from './TapArchive';
-import { ChooseRole, chooseRole, contains, heads, legacyRole, lineage, prettyTime, RoleChoice, sameVersion, stampRole, summary } from './CloudRole';
+import { ChooseRole, chooseRole, contains, heads, lacksCloudLineage, legacyRole, lineage, prettyTime, RoleChoice, sameVersion, stampRole, summary } from './CloudRole';
 
 const ROOT='project.taptap.v1.';
 const CHECKPOINT=PLAYER_SAVE_RESTORE;
@@ -11,6 +11,7 @@ const CLAIM='project.player.cloud-owner.v1';
 const SELECTED='selected-local-copy';
 const COPY='role-copy.';
 type ArchivePort=Pick<TapArchive,'list'|'read'|'write'|'remove'|'available'>;
+type BackupPhase='lookup'|'upload'|'verify';
 interface Inputs {
     disk:SaveStorage; browser:SaveStorage; cloud:ArchivePort|null; durable:boolean;
     validate:(raw:string)=>void; restart:()=>void; choose?:ChooseRole; now?:()=>number;
@@ -28,6 +29,24 @@ function accountOf(slots:TapSlot[]):string {
 }
 export class AccountVerificationError extends PlayerSaveError {}
 function errorText(e:unknown){return e instanceof Error?e.message:'暂时读不到云存档';}
+function backupFailure(error:unknown,phase:BackupPhase):string {
+    if(error instanceof PlayerSaveError)return error.message;
+    const archive=error instanceof TapArchiveError?error:null;
+    const code=archive?.code;
+    let reason:string;
+    if(code===400003)reason='TapTap 云档数量已达上限。';
+    else if(code===400005)reason='TapTap 云存档空间已满。';
+    else if(code===400000)reason='备份文件大小不符合 TapTap 要求。';
+    else if(code===1300202)reason='设备存储空间不足或备份文件过大。';
+    else if(archive?.method==='writeFile')reason='TapTap 无法在设备上生成备份文件。';
+    else if(code===400101||code===400200)reason='TapTap 无法读取本次上传所需的本机文件。';
+    else if(code===400100)reason='TapTap 云存档服务初始化失败，请重新进入游戏。';
+    else if(code===400008)reason='TapTap 云存档服务暂不可用，请稍后重试。';
+    else if(phase==='verify')reason='暂时无法确认云备份，将继续核对。';
+    else if(phase==='upload')reason='TapTap 暂时无法上传云备份，请稍后重试。';
+    else reason='暂时无法读取 TapTap 云存档，请稍后重试。';
+    return code?reason+'（'+code+'）':reason;
+}
 
 export class CloudSaveSession {
     store:PlayerSaveStorage;
@@ -39,7 +58,8 @@ export class CloudSaveSession {
     private branch='';
     private readonly choose:ChooseRole;
     private readonly now:()=>number;
-    private readonly cache=new Map<string,{id:string;raw:string}>();
+    private readonly cache=new Map<string,{id:string;raw:string;legacyCloud?:true}>();
+    private rejectedCloud:{slot:string;reason:'read'|'payload'|'lineage';raw?:string}[]=[];
     private readonly listeners=new Set<()=>void>();
     private localOwner='';
     private protectedRemote=false;
@@ -106,6 +126,13 @@ export class CloudSaveSession {
                 const value=this.p.browser.getItem(key);if(value!==null)extra['unclaimed.'+key]=value;
             }
         }
+        // These bytes came from the active account, never from a different local profile.
+        let budget=1024*1024;
+        this.rejectedCloud.forEach(({slot,reason,raw},i)=>{
+            const data=raw&&raw.length<=budget?raw:null;
+            if(data)budget-=data.length;
+            extra['cloud-unreadable.'+(i+1)]=JSON.stringify({slot,reason,raw:data});
+        });
         exportPlayerSave(this.local,extra);return true;
     }
     private notify(){for(const fn of this.listeners)fn();}
@@ -396,20 +423,56 @@ export class CloudSaveSession {
         this.store.install(raw);
     }
     private async candidates(slots:TapSlot[],allowDamaged=false):Promise<RoleChoice[]>{
-        let damaged=false;
+        if(!this.account||accountOf(slots)!==this.account)
+            throw new PlayerSaveError('当前账号已变化，请重新进入。');
+        this.rejectedCloud=[];
         const choices:RoleChoice[]=[];
+        let readFailure:unknown;
         for(const slot of slots.filter(s=>s.filled)){
             let entry=this.cache.get(slot.uuid);
             if(!entry||entry.id!==slot.fileId){
-                const raw=await this.p.cloud.read(slot);
-                try{lineage(raw);this.p.validate(raw);}catch{damaged=true;this.cache.delete(slot.uuid);continue;}
-                this.cache.set(slot.uuid,entry={id:slot.fileId,raw});
+                let raw:string;
+                try{raw=await this.p.cloud.read(slot);}
+                catch(e){
+                    const missing=e instanceof TapArchiveError&&e.method==='getArchiveData'&&e.code===400002;
+                    // Background backups still stop on a transient read failure. A manual restore
+                    // can offer a different readable slot without touching the unavailable file.
+                    if(allowDamaged&&!missing)throw e;
+                    readFailure??=e;this.cache.delete(slot.uuid);
+                    this.rejectedCloud.push({slot:slot.uuid.slice(-6),reason:'read'});
+                    continue;
+                }
+                try{this.p.validate(raw);}catch{
+                    this.rejectedCloud.push({slot:slot.uuid.slice(-6),reason:'payload',raw});
+                    this.cache.delete(slot.uuid);continue;
+                }
+                const legacyCloud=lacksCloudLineage(raw)?true:undefined;
+                if(!legacyCloud)try{lineage(raw);}catch{
+                    this.rejectedCloud.push({slot:slot.uuid.slice(-6),reason:'lineage',raw});
+                    this.cache.delete(slot.uuid);continue;
+                }
+                this.cache.set(slot.uuid,entry={id:slot.fileId,raw,legacyCloud});
             }
-            choices.push({raw:entry.raw,label:'云档 '+slot.uuid.slice(-4),savedAt:slot.updated});
+            choices.push({raw:entry.raw,label:(entry.legacyCloud?'旧格式云档 ':'云档 ')+slot.uuid.slice(-4),
+                savedAt:slot.updated,legacyCloud:entry.legacyCloud});
         }
-        if(damaged&&!choices.length&&!allowDamaged)throw new PlayerSaveError('云端角色记录无法校验，请保留原进度。');
+        if(!choices.length&&!allowDamaged){
+            if(this.rejectedCloud.some(copy=>copy.reason!=='read'))
+                throw new PlayerSaveError('找到云备份，但没有通过校验的版本。原档未改动，请先导出存档。');
+            if(readFailure)throw readFailure;
+        }
         return choices;
     }
+
+    private cloudRestoreRaw(choice:RoleChoice):string{
+        if(!choice.legacyCloud)return choice.raw;
+        // A player explicitly chose a readable save from their current account.
+        // Give the local copy a fresh identity; never infer a clock or rewrite the source slot.
+        const records={...unpackPlayerSave(choice.raw).records};
+        stampRole(records,this.clockWriter);
+        return packPlayerSave(records);
+    }
+
     private async inspectCloud(slots:TapSlot[]){
         if(!this.account||accountOf(slots)!==this.account)
             throw new PlayerSaveError('TapTap 账号已变化，请重新进入游戏。');
@@ -419,13 +482,14 @@ export class CloudSaveSession {
         const match=remote.filter(c=>sameVersion(c.raw,current)).sort((a,b)=>b.savedAt-a.savedAt)[0];
         if(match)this.recordConfirmation(match.raw,match.savedAt);
         else if(this.confirmed&&!remote.some(c=>sameVersion(c.raw,this.confirmed))){
-            this.confirmed=null;this.confirmedTime=0;checkedWrite(this.local,'confirmed','');
+            this.confirmed=null;this.confirmedTime=0;
         }
         this.cloudTime=Math.max(0,...remote.map(c=>c.savedAt||0));
         // Protect a newer or independent cloud branch from automatic uploads.
         this.protectedRemote=remote.some(c=>{
             if(!current)return true;
             if(sameVersion(current,c.raw))return false;
+            if(c.legacyCloud)return true;
             const localMeta=lineage(current),cloudMeta=lineage(c.raw);
             return !contains(localMeta,cloudMeta)||contains(cloudMeta,localMeta);
         });
@@ -447,7 +511,7 @@ export class CloudSaveSession {
             await this.requireCloudVersions(slots);
             const chosen=choices[pick];
             if(!chosen)return;
-            this.store.install(chosen.raw);
+            this.store.install(this.cloudRestoreRaw(chosen));
             this.restoredMessage=CLOUD_RESTORE_SUCCESS;
         }catch(e){
             if(e instanceof PlayerSaveError)throw e;
@@ -469,12 +533,13 @@ export class CloudSaveSession {
             const pick=await this.choose('从云端恢复',message,[...choices.map(c=>c.label),'返回'],{choices,confirm:'恢复到本机'});
             const chosen=choices[pick];if(!chosen)return;
             await this.requireCloudVersions(slots);
+            const restoredRaw=this.cloudRestoreRaw(chosen);
             if(this.damaged){
-                this.repairCopies(chosen.raw);
+                this.repairCopies(restoredRaw);
             }else{
                 if(this.store.currentRaw!==current)throw new PlayerSaveError('本机进度已更新，请重新查看。');
                 if(sameVersion(current,chosen.raw)){onUnchanged?.();return;}
-                this.store.install(chosen.raw);
+                this.store.install(restoredRaw);
             }
             // The player state has committed. Reload it even if writing optional metadata fails.
             try{checkedWrite(this.local,RESTORED,CLOUD_RESTORE_SUCCESS);this.recordConfirmation(chosen.raw,chosen.savedAt);}
@@ -489,7 +554,6 @@ export class CloudSaveSession {
         this.cloudTime=time||this.now();
         if(!sameVersion(raw,this.confirmed)||time>this.confirmedTime){
             this.confirmed=raw;this.confirmedTime=time||this.now();
-            checkedWrite(this.local,'confirmed',JSON.stringify({raw,time:this.confirmedTime}));
         }
     }
     private beginUpload(){
@@ -549,10 +613,11 @@ export class CloudSaveSession {
     private async syncLocked(){
         if(!this.active)return;
         let retry=0;
+        let phase:BackupPhase='lookup';
         try{
             const slots=await this.p.cloud.list();if(!this.active)return;
             if(!this.account){
-                if(!slots.length)await this.reserveAccount(slots);
+                if(!slots.length){phase='upload';await this.reserveAccount(slots);}
                 if(this.active)this.p.restart();
                 return;
             }
@@ -567,7 +632,7 @@ export class CloudSaveSession {
             if(this.now()<this.due){retry=Math.max(100,this.due-this.now());return;}
             this.p.validate(raw);
             const owned=slots.filter(s=>s.name===DEVICE_SLOT+this.writer && s.writer===this.writer);
-            const readable=owned.filter(s=>s.filled && this.cache.has(s.uuid));
+            const readable=owned.filter(s=>s.filled && this.cache.has(s.uuid)&&!this.cache.get(s.uuid).legacyCloud);
             // Reuse only an older generation that another verified device-local slot already covers.
             // Keep concurrent branches and all legacy account files available for restoration.
             const meta=lineage(raw);
@@ -582,17 +647,22 @@ export class CloudSaveSession {
             await this.requireCloudVersions(slots);
             if(!this.active)return;
             if(!this.beginUpload()){retry=Math.max(100,this.due-this.now());return;}
+            phase='upload';
             if(!target){
                 await this.p.cloud.write(this.writer,null,null,'设备备份准备中');
                 retry=UPLOAD_INTERVAL;
                 return;
             }
             await this.p.cloud.write(this.writer,{...target,aliases:[this.account]},raw,summary(raw));
+            phase='verify';
             const live=await this.p.cloud.list();
             const uploaded=live.find(s=>s.uuid===target.uuid);
-            if(accountOf(live)!==this.account || !uploaded?.filled || uploaded.fileId===target.fileId ||
+            if(accountOf(live)===this.account && uploaded?.fileId===target.fileId){
+                this.notice='云备份等待确认';retry=3000;return;
+            }
+            if(accountOf(live)!==this.account || !uploaded?.filled ||
                 uploaded.name!==target.name || uploaded.writer!==this.writer || await this.p.cloud.read(uploaded)!==raw)
-                throw new PlayerSaveError('云备份回读校验失败，已保留本机进度');
+                throw new PlayerSaveError(this.durable?'云备份回读校验失败，已保留本机进度':'云备份回读校验失败');
             this.p.validate(raw);
             await this.requireCloudVersions(live);
             this.cache.set(uploaded.uuid,{id:uploaded.fileId,raw});
@@ -600,15 +670,15 @@ export class CloudSaveSession {
             this.finishBackup();
             if(!sameVersion(raw,this.store.currentRaw))retry=UPLOAD_INTERVAL;
         }catch(e){
-            if(e instanceof PlayerSaveError){this.notice=e.message;this.finishBackup(e.message);retry=Math.max(15000,this.due-this.now());}
-            else if(e instanceof TapArchiveError&&e.code===400001){retry=Math.max(15000,this.due-this.now());}
-            else if(e instanceof TapArchiveError&&[400000,400003,400005].includes(e.code)){
-                this.notice='云存档容量已满，请保留本机进度';
-                this.finishBackup(this.notice);
-            }else{
-                this.notice=this.durable?'云备份待重试 · 已存本机':'云备份待重试 · 退出后进度可能丢失';
-                this.finishBackup('暂时无法上传，请检查网络后重试。');
+            const code=e instanceof TapArchiveError?e.code:undefined;
+            if(code===400001||code===400007||(code===400002&&phase!=='lookup')){
+                this.notice=phase==='verify'?'云备份等待确认':'云存档同步排队中';
                 retry=Math.max(15000,this.due-this.now());
+            }else{
+                const reason=backupFailure(e,phase);
+                this.notice=reason;
+                this.finishBackup(reason);
+                if(code!==400000&&code!==400003&&code!==400005)retry=Math.max(15000,this.due-this.now());
             }
         }finally{if(retry)this.wake(retry);}
     }

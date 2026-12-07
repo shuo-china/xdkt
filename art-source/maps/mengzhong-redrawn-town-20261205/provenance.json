@@ -1,0 +1,13 @@
+{
+  "art_source": "host_image",
+  "assets": {
+    "terrain.png": "Original orthographic material atlas: olive meadow, joined grey-beige pavers, packed earth and alternate turf.",
+    "loose.png": "Original 3x3 transparent loose-prop sheet: trees, grass, flowering turf, laundry rail, stones, stepping stone, anvil.",
+    "tree.png": "New tall canopy for the variant that touched the source sheet edge.",
+    "pond.png": "Original transparent lily pond at the existing registered shoreline footprint.",
+    "inlay.png": "Original engraved dragon and two fine borders, composited translucently over the newly painted stone."
+  },
+  "art_registration": "tools/mengzhong-redrawn-town.py",
+  "map_registration": "tools/mengzhong-redrawn-town.cjs",
+  "remaining_unreplaced_in_map": "Existing portal and its shadow wait for a teleport-stone choice. Scene layout, walking grid and arrival are unchanged."
+}

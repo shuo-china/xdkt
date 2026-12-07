@@ -8,8 +8,8 @@ const battle=new Battle(data,map),game={battle,setWeapon:()=>true,setOutfit:()=>
 const store=new EquipmentStore(items,game),before=JSON.stringify(battle.snapshot());
 const initial=characterStats(battle);
 assert.equal(initial.identity,'战士 · Lv.1');assert.equal(initial.experience,'经验 0%');
-assert.equal(initial.maxHp,String(battle.hero.maxHp));assert.equal(initial.criticalDamage,'200.0%');
-assert.equal(initial.defense,'0–0');assert.equal(initial.critical,'0.0%');assert.equal(initial.attackSpeed,'1.0次/秒');assert.equal(initial.hpRegen,'0点/秒');assert.equal(initial.dropRate,'+0%');assert.ok(!('moveSpeed' in initial));
+assert.equal(initial.maxHp,String(battle.hero.maxHp));assert.equal(initial.criticalDamage,'200%');
+assert.equal(initial.defense,'0–0');assert.equal(initial.critical,'0%');assert.equal(initial.attackSpeed,'100%');assert.equal(initial.hpRegen,'0点/秒');assert.equal(initial.dropRate,'+0%');assert.equal(initial.moveSpeed,'100%');assert.equal(initial.monsterDamage,'+0%');
 assert.equal(JSON.stringify(battle.snapshot()),before,'Reading attributes must not change battle state');
 battle.hero.hp=1;assert.equal(characterStats(battle).maxHp,initial.maxHp,'Health is the maximum, never remaining HP');
 battle.hero.attrs[3]=999999;assert.equal(characterStats(battle).attack,initial.attack,'Attack range must not show the last randomized hit');
@@ -21,8 +21,51 @@ assert.notEqual(characterStats(battle).attack,initial.attack,'Equipping a strong
 assert.equal(characterStats(battle,.5766).experience,'经验 57.7%');
 assert.equal(characterStats(battle,.25).experience,'经验 25%');
 assert.equal(characterStats(battle,Infinity).progress,0);assert.equal(characterStats(battle,2).progress,1);
-battle.hero.attrs[8]=500;battle.hero.attrs[6]=5000;battle.hero.speed*=1.2;
-const changed=characterStats(battle);assert.equal(changed.critical,'0.0%');assert.equal(changed.attackSpeed,'1.5次/秒');assert.ok(!('moveSpeed' in changed));
+battle.hero.attrs[8]=500;battle.hero.attrs[6]=5000;
+const changed=characterStats(battle);assert.equal(changed.critical,'0%');assert.equal(changed.attackSpeed,'150%');assert.equal(changed.moveSpeed,'100%');
 const state=new PopupState(),revision=state.open('character');state.showDetail(weapon.id);assert.equal(state.detail,null);assert.equal(state.depth,1);
 state.close();assert.equal(state.current(revision),false);assert.equal(state.depth,0);
+
+const {EconomyStore}=require('../assets/scripts/EconomyStore.ts');
+const config=require('../assets/resources/data/economy-config.json'),stones=require('../assets/resources/data/recovery-stones.json').items;
+const saves=new Map(),storage={getItem:key=>saves.get(key)??null,setItem:(key,value)=>saves.set(key,value)};
+const economy=new EconomyStore(config,items,stones,storage);
+const fieldBattle=new Battle(data,map);
+fieldBattle.attachEconomy(economy,map,false);
+const fieldStore=new EquipmentStore(items,{...game,battle:fieldBattle},stones,economy);
+const starterWeapon=fieldStore.get('weapon');
+const fastWeapon=economy.transaction(save=>{
+    const instance=economy.addInstance(save,starterWeapon.catalogId);
+    instance.equipmentAffixes=[{stat:'attackSpeedBps',value:50}];
+    return instance.instanceId;
+});
+const baseInterval=fieldBattle.characterAttributes.attackIntervalMs;
+assert.equal(characterStats(fieldBattle).attackSpeed,'100%');
+assert.equal(fieldStore.equip('weapon',fastWeapon),true);
+assert.equal(economy.ownedItem(fastWeapon).attributes.attackSpeedBps,50);
+const fasterInterval=fieldBattle.characterAttributes.attackIntervalMs;
+assert(Math.abs(baseInterval/fasterInterval-1.005)<1e-9);
+assert.equal(characterStats(fieldBattle).attackSpeed,'100.5%');
+assert.equal(fieldStore.equip('weapon',null),true);
+assert.equal(characterStats(fieldBattle).attackSpeed,'100%');
+economy.transaction(save=>{save.vip=1;});
+assert.equal(characterStats(fieldBattle).attackSpeed,'105%');
+economy.transaction(save=>{save.vip=10;});
+const vipInterval=fieldBattle.characterAttributes.attackIntervalMs;
+assert.equal(fieldStore.equip('weapon',fastWeapon),true);
+assert(Math.abs(vipInterval/fieldBattle.characterAttributes.attackIntervalMs-1.505/1.5)<1e-9);
+assert.equal(characterStats(fieldBattle).attackSpeed,'150.5%');
+fieldBattle.applyAttributes({
+    ...fieldBattle.characterAttributes,hpRegenMilli:1250,criticalRateBps:300,criticalDamageBps:20024,
+    attackSpeedBonusBps:1065,moveSpeedBonusBps:454,monsterDamageBonusBps:14,dropRateBonusBps:4
+});
+const rounded=characterStats(fieldBattle);
+assert.equal(rounded.hpRegen,'1.3点/秒');
+assert.equal(rounded.critical,'3%');
+assert.equal(rounded.criticalDamage,'200.2%');
+assert.equal(rounded.attackSpeed,'110.7%');
+assert.equal(rounded.moveSpeed,'104.5%');
+assert.equal(rounded.monsterDamage,'+0.1%');
+assert.equal(rounded.dropRate,'+0%');
+fieldStore.destroy();
 console.log('PASS: live combat values, maximum health only, equipment range, read-only projection, HUD progress, speed modifiers, character popup state');

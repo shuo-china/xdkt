@@ -1,0 +1,531 @@
+{
+  "previousSource": "art-source/maps/mengzhong-doorsteps-20261204/layout.json",
+  "previousSha256": "cae04f0d68887f53fec44c4a15bfe683925d2e720614938efa0cfb509eb550bf",
+  "world": [
+    124.8,
+    124.8
+  ],
+  "sourceAxes": [
+    [
+      64,
+      0
+    ],
+    [
+      0,
+      64
+    ]
+  ],
+  "center": [
+    3993.6,
+    3993.6
+  ],
+  "streetWidth": 4.7,
+  "squareSide": 10.5,
+  "wallAxes": [
+    -33.5,
+    33.5
+  ],
+  "doors": {
+    "weapon-seller-npc": {
+      "shop": "weapon-shop",
+      "asset": "weapon-storefront",
+      "service": "weapons",
+      "step": [
+        3183.36,
+        3713.28
+      ],
+      "feet": [
+        3183.36,
+        3732.48
+      ]
+    },
+    "gemshop-npc": {
+      "shop": "gemshop-building",
+      "asset": "gemshop-building",
+      "service": "jeweller",
+      "step": [
+        4825.856,
+        3713.28
+      ],
+      "feet": [
+        4825.856,
+        3732.48
+      ]
+    },
+    "smith-npc": {
+      "shop": "smith-building",
+      "asset": "subject-smith-building",
+      "service": "north",
+      "step": [
+        3011.2,
+        4666.88
+      ],
+      "feet": [
+        3011.2,
+        4686.08
+      ]
+    },
+    "tailor-visitor": {
+      "shop": "tailor-building",
+      "asset": "tailor-building",
+      "service": "tailor",
+      "step": [
+        5036.8,
+        4666.88
+      ],
+      "feet": [
+        5036.8,
+        4686.08
+      ]
+    },
+    "vip-npc": {
+      "shop": "cottage-west",
+      "asset": "cottage-west",
+      "service": "east",
+      "step": [
+        2803.2,
+        2708.48
+      ],
+      "feet": [
+        2803.2,
+        2727.68
+      ]
+    },
+    "bloodstone-npc": {
+      "shop": "cottage-east",
+      "asset": "cottage-east",
+      "service": "west",
+      "step": [
+        4931.072,
+        2708.48
+      ],
+      "feet": [
+        4931.072,
+        2727.68
+      ]
+    },
+    "recycle-npc": {
+      "shop": "merchant-building",
+      "asset": "subject-merchant-building",
+      "service": "bestiary",
+      "step": [
+        4922.368,
+        5556.48
+      ],
+      "feet": [
+        4922.368,
+        5575.68
+      ]
+    }
+  },
+  "goals": {
+    "gate-north": {
+      "x": 0,
+      "y": 31.0
+    },
+    "gate-south": {
+      "x": 0,
+      "y": -30.8
+    },
+    "gate-west": {
+      "x": -30.8,
+      "y": 0
+    },
+    "gate-east": {
+      "x": 30.8,
+      "y": 0
+    },
+    "vip-yard-entry": {
+      "x": -16.6,
+      "y": 15.15
+    },
+    "bloodstone-yard-entry": {
+      "x": 16.6,
+      "y": 15.15
+    },
+    "bestiary-yard-entry": {
+      "x": 16.6,
+      "y": -28.9
+    },
+    "weapons": {
+      "x": -14.5,
+      "y": 2.85
+    },
+    "weapons-threshold": {
+      "x": -12.66,
+      "y": 4.08
+    },
+    "jeweller": {
+      "x": 14.5,
+      "y": 2.85
+    },
+    "jeweller-threshold": {
+      "x": 13.004,
+      "y": 4.08
+    },
+    "north": {
+      "x": -14.5,
+      "y": -12.05
+    },
+    "north-threshold": {
+      "x": -15.35,
+      "y": -10.82
+    },
+    "tailor": {
+      "x": 14.5,
+      "y": -12.05
+    },
+    "tailor-threshold": {
+      "x": 16.3,
+      "y": -10.82
+    },
+    "east": {
+      "x": -16.6,
+      "y": 18.55
+    },
+    "east-threshold": {
+      "x": -18.6,
+      "y": 19.78
+    },
+    "west": {
+      "x": 16.6,
+      "y": 18.55
+    },
+    "west-threshold": {
+      "x": 14.648,
+      "y": 19.78
+    },
+    "bestiary": {
+      "x": 16.6,
+      "y": -25.95
+    },
+    "bestiary-threshold": {
+      "x": 14.512,
+      "y": -24.72
+    },
+    "portal": {
+      "x": 0,
+      "y": -2.4
+    },
+    "noticeboard": {
+      "x": 21.8,
+      "y": -15.6
+    },
+    "pond-main-shore": {
+      "x": -18.8,
+      "y": -25.99516
+    },
+    "pond-small-shore": {
+      "x": -10.2,
+      "y": -27.40114
+    },
+    "ambient-neighbours": {
+      "x": 23.5,
+      "y": -16.15
+    },
+    "ambient-angler": {
+      "x": -25.575,
+      "y": -23.0
+    },
+    "ambient-hens": {
+      "x": -22.6,
+      "y": -16.0
+    },
+    "ambient-supplies": {
+      "x": -21.2,
+      "y": -11.8
+    }
+  },
+  "entities": [
+    {
+      "id": "vip-yard",
+      "label": "vip-yard",
+      "kind": "courtyard",
+      "x": 2931.2,
+      "y": 2982.4,
+      "col": -17,
+      "row": -16,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "bloodstone-yard",
+      "label": "bloodstone-yard",
+      "kind": "courtyard",
+      "x": 5056.0,
+      "y": 2982.4,
+      "col": 17,
+      "row": -16,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "bestiary-yard",
+      "label": "bestiary-yard",
+      "kind": "courtyard",
+      "x": 5056.0,
+      "y": 5801.6,
+      "col": 17,
+      "row": 28,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-shop",
+      "label": "武器店",
+      "kind": "building",
+      "x": 3065.6,
+      "y": 3718.4,
+      "col": -14,
+      "row": -4,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-seller-npc",
+      "label": "武器店门前",
+      "kind": "npc",
+      "x": 3183.36,
+      "y": 3732.48,
+      "col": -13,
+      "row": -4,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-building",
+      "label": "首饰店",
+      "kind": "building",
+      "x": 4921.6,
+      "y": 3718.4,
+      "col": 14,
+      "row": -4,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-npc",
+      "label": "首饰店门前",
+      "kind": "npc",
+      "x": 4825.856,
+      "y": 3732.48,
+      "col": 13,
+      "row": -4,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-building",
+      "label": "强化铁匠铺",
+      "kind": "building",
+      "x": 3065.6,
+      "y": 4672.0,
+      "col": -14,
+      "row": 11,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-npc",
+      "label": "强化铁匠铺门前",
+      "kind": "npc",
+      "x": 3011.2,
+      "y": 4686.08,
+      "col": -15,
+      "row": 11,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-building",
+      "label": "服装店",
+      "kind": "building",
+      "x": 4921.6,
+      "y": 4672.0,
+      "col": 14,
+      "row": 11,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-visitor",
+      "label": "服装店门前",
+      "kind": "npc",
+      "x": 5036.8,
+      "y": 4686.08,
+      "col": 16,
+      "row": 11,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "cottage-west",
+      "label": "会员庭院",
+      "kind": "building",
+      "x": 2931.2,
+      "y": 2713.6,
+      "col": -17,
+      "row": -20,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "vip-npc",
+      "label": "会员庭院门前",
+      "kind": "npc",
+      "x": 2803.2,
+      "y": 2727.68,
+      "col": -19,
+      "row": -20,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "cottage-east",
+      "label": "血石工坊",
+      "kind": "building",
+      "x": 5056.0,
+      "y": 2713.6,
+      "col": 17,
+      "row": -20,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "bloodstone-npc",
+      "label": "血石工坊门前",
+      "kind": "npc",
+      "x": 4931.072,
+      "y": 2727.68,
+      "col": 15,
+      "row": -20,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "merchant-building",
+      "label": "图鉴商人小院",
+      "kind": "building",
+      "x": 5056.0,
+      "y": 5561.6,
+      "col": 17,
+      "row": 24,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "recycle-npc",
+      "label": "图鉴商人小院门前",
+      "kind": "npc",
+      "x": 4922.368,
+      "y": 5575.68,
+      "col": 15,
+      "row": 25,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "portal",
+      "label": "盘龙广场传送石",
+      "kind": "landmark",
+      "x": 3993.6,
+      "y": 3993.6,
+      "col": 0,
+      "row": 0,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "noticeboard",
+      "label": "告示牌",
+      "kind": "landmark",
+      "x": 5392.0,
+      "y": 4924.8,
+      "col": 22,
+      "row": 15,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    }
+  ],
+  "courtyardFronts": [
+    {
+      "id": "vip-yard",
+      "gate": {
+        "x": -16.6,
+        "y": 15.8
+      }
+    },
+    {
+      "id": "bloodstone-yard",
+      "gate": {
+        "x": 16.6,
+        "y": 15.8
+      }
+    },
+    {
+      "id": "bestiary-yard",
+      "gate": {
+        "x": 16.6,
+        "y": -28.25
+      }
+    }
+  ],
+  "sealedStandCells": 6
+}

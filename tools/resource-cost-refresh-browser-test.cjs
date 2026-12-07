@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 
 const origin = process.env.PROJECT_TEST_ORIGIN || 'http://127.0.0.1:9400';
+const costText = amount => amount >= 10000 ? String(Math.floor(amount / 1000) / 10) + 'W' : String(amount);
 
 function ready(page, map) {
     return page.waitForFunction(id => window.__demoReady && window.__project?.game.economyReady &&
@@ -39,12 +40,26 @@ async function check(page) {
         const modal = __project.game.worldMap.destination;
         return [modal.gold.string, modal.yuanbao.string, modal.confirmAction.sprite.grayscale];
     });
-    assert.deepEqual(await travel(), [gold + '/' + (gold - 1), diamonds + '/' + diamonds, true]);
+    assert.deepEqual(await travel(), [costText(gold, gold - 1), costText(diamonds, diamonds), true]);
     await page.evaluate(() => __project.game.economy.transaction(save => { save.gold++; save.yuanbao++; }));
-    assert.deepEqual(await travel(), [gold + '/' + gold, diamonds + '/' + (diamonds + 1), false]);
+    assert.deepEqual(await travel(), [costText(gold, gold), costText(diamonds, diamonds + 1), false]);
     await clickNode(page, 'WorldMapTravelConfirm');
     await ready(page, target);
     assert.deepEqual(await page.evaluate(() => __project.game.economy.wallet), {gold:0, yuanbao:1});
+
+    await page.evaluate(() => __project.game.economy.transaction(save => { save.gold = 1234; save.yuanbao = 1000000; }));
+    assert.deepEqual(await page.evaluate(() => {
+        const {topHud} = __project.game;
+        return [topHud.goldLabel.string, topHud.yuanbaoLabel.string];
+    }), ['1234', '100W']);
+    await clickNode(page, 'RandomScrollButton');
+    await page.waitForFunction(() => __project.game.randomScroll.purchaseOpen);
+    const price=await page.evaluate(()=>Number(__project.game.randomScroll.cost.label.string));
+    await page.evaluate(()=>__project.game.randomScroll.select(2));
+    assert.equal(await page.evaluate(() => __project.game.randomScroll.cost.label.string), costText(2*price,1234));
+    await page.evaluate(()=>__project.game.randomScroll.buy());
+    const afterGold=1234-2*price;
+    assert.deepEqual(await page.evaluate(() => __project.game.economy.wallet), {gold:afterGold, yuanbao:1000000});
 
     await page.evaluate(() => {
         const battle = __project.game.battle;
@@ -60,18 +75,37 @@ async function check(page) {
     });
     const setDiamonds = amount => page.evaluate(amount =>
         __project.game.economy.transaction(save => { save.yuanbao = amount; }), amount);
-    assert.deepEqual(await revival(), [true, '原地复活', '5/1']);
-    await setDiamonds(20);
-    assert.deepEqual(await revival(), [false, '原地复活', '5/20']);
-    await setDiamonds(0);
-    assert.deepEqual(await revival(), [true, '原地复活', '5/0']);
+    const revivalFee=Number((await revival())[2]);
+    assert(revivalFee>0);
+    assert.equal((await revival())[2],costText(revivalFee,1000000));
+    await setDiamonds(revivalFee*2);
+    assert.equal((await revival())[0],false);
+    assert.equal((await revival())[2],costText(revivalFee,revivalFee*2));
+    await setDiamonds(revivalFee-1);
+    assert.equal((await revival())[0],true);
+    assert.equal((await revival())[2],costText(revivalFee,revivalFee-1));
     await clickNode(page, 'DeathReviveInPlace');
     assert.equal(await page.evaluate(() => __project.game.economy.pendingDefeat), true);
-    await setDiamonds(5);
-    assert.deepEqual(await revival(), [false, '原地复活', '5/5']);
+    assert.deepEqual(await page.evaluate(() => __project.game.economy.wallet), {gold:afterGold, yuanbao:revivalFee-1});
+    await setDiamonds(revivalFee);
+    assert.equal((await revival())[0],false);
+    assert.equal((await revival())[2],costText(revivalFee,revivalFee));
     await clickNode(page, 'RevivalCost');
     await page.waitForFunction(() => !__project.game.deathRecovery.root.active && !__project.game.economy.pendingDefeat);
-    assert.deepEqual(await page.evaluate(() => __project.game.economy.wallet), {gold:0, yuanbao:0});
+    assert.deepEqual(await page.evaluate(() => __project.game.economy.wallet), {gold:afterGold, yuanbao:0});
+
+    const rewards = await page.evaluate(() => {
+        const game = __project.game;
+        const {feed} = game.equipmentDrops;
+        feed.clear();
+        feed.notifyRewards('currency-format-test', [
+            {kind:'experience',amount:3800}, {kind:'gold',amount:1234}, {kind:'yuanbao',amount:1000000},
+        ]);
+        feed.update(.5, false);
+        game.messages.showReward(game, {gold:1234, yuanbao:1000000});
+        return {feed:feed.rows.slice(0, 3).map(row => row.label.string), toast:game.messages.textFor(game)};
+    });
+    assert.deepEqual(rewards, {feed:['+100W', '+1234', '+3,800'], toast:'+100W +1234'});
 
     await page.goto(new URL('/?map=attributeTrial', origin).href);
     await ready(page, 'attributeTrial');
@@ -85,7 +119,7 @@ async function check(page) {
             labels.find(label => label.node.activeInHierarchy && label.node.name === name).string);
         return {amounts, required:[skill.gold, skill.books]};
     });
-    assert.deepEqual(preview.amounts, preview.required.map(amount => amount + '/—'));
+    assert.deepEqual(preview.amounts, preview.required.map(amount => costText(amount, null)));
 }
 
 (async () => {
@@ -97,7 +131,7 @@ async function check(page) {
             try {
                 await check(page);
                 assert.deepEqual(errors, []);
-                console.log('PASS', width, 'live travel and revival costs, payment and wallet-free trial');
+                console.log('PASS', width, 'live travel, scroll and revival costs, exact payments, compact rewards and wallet-free trial');
             } finally { await page.close(); }
         }
     } finally { await browser.close(); }

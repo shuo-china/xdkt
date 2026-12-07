@@ -1,0 +1,23 @@
+{
+  "revision": "equipment-tianlong-brick-20261201",
+  "previousSource": "art-source/ui/equipment-tianlong-red-20261201/source.json",
+  "approvedDraft": "../outputs/tianlong-palette-drafts-20261201/draft-02.png",
+  "derivedFrom": "art-source/ui/equipment-tianlong-red-20261201/equipment-slot-art.png",
+  "frameRegion": [402, 402, 192, 192],
+  "palette": {
+    "id": "02",
+    "name": "暖砖红",
+    "frame": [169, 87, 75],
+    "beam": [239, 112, 85],
+    "highlight": [255, 188, 143],
+    "highlightMix": 0.58,
+    "particles": [247, 146, 111]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-slot-art.png",
+      "master": "art-source/ui/equipment-tianlong-brick-20261201/equipment-slot-art.png",
+      "sha256": "01f74f8a92b6669f50e7457c8d64b31700089fbd51e31a7e2afc0f852f65dcb7"
+    }
+  ]
+}

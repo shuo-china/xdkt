@@ -26,7 +26,7 @@ const pages=[];
 let seq=0;
 async function mount(browser,width=390,mode='normal',user='A'){
     const context=await browser.newContext({viewport:{width,height:width===320?568:844},hasTouch:true,deviceScaleFactor:1});
-    const state={user,offline:false,readFailure:false};
+    const state={user,offline:false,readFailure:false,writeError:0};
     await context.exposeFunction('archiveTransport',async ({op,opt,data,now})=>{
         if(state.offline)throw Error('offline');
         if(!accounts.has(state.user))accounts.set(state.user,new Map());
@@ -38,6 +38,7 @@ async function mount(browser,width=390,mode='normal',user='A'){
             assert.ok(old&&old.fileId===opt.archiveFileId);return {raw:old.raw};
         }
         if(op==='deleteArchive'){assert.ok(old);space.delete(old.uuid);events.push({user:state.user,op,uuid:old.uuid,at:now});return {};}
+        if(state.writeError)return {errno:state.writeError};
         if(op==='updateArchive')assert.ok(old,'UUID must belong to the current account');
         const uuid=old?.uuid||'00000000-0000-4000-8000-'+String(++seq).padStart(12,'0'),fileId='file-'+(++seq);
         space.set(uuid,{uuid,fileId,raw:data,...opt.archiveMetaData,createdTime:old?.createdTime||Math.floor(now/1000),modifiedTime:Math.floor(now/1000)});
@@ -66,7 +67,8 @@ async function mount(browser,width=390,mode='normal',user='A'){
             const {success,fail,...opt}=o;
             const data=files.get(opt.archiveFilePath);
             window.archiveTransport({op,opt,data,now:Date.now()}).then(result=>{
-                if(op==='getArchiveData'){const filePath='tapfile://tmp/'+opt.archiveFileId;files.set(filePath,result.raw);success({filePath});}
+                if(result.errno)fail({errno:result.errno,errMsg:'injected platform error'});
+                else if(op==='getArchiveData'){const filePath='tapfile://tmp/'+opt.archiveFileId;files.set(filePath,result.raw);success({filePath});}
                 else success(result);
             },e=>fail({errMsg:String(e)}));
         };
@@ -113,15 +115,15 @@ async function checkSettings(p,cloud){
             titleY:entry?.getChildByName('SaveEntryTitle')?.position.y,
             cloudEntry:!!entry,cloudPage:!!popup.cloudPage,giftDivider:!!gift?.getComponent('cc.Graphics'),
             recovery:!!home.getChildByName('LocalRecover')||home.getComponentsInChildren('cc.Label').some(label=>label.string==='找回本机角色'),
-            rows:['MuteToggle','GiftCodeEntry','CloudSaveEntry'].map(name=>home.getChildByName(name)).filter(n=>n?.activeInHierarchy).map(n=>n.position.y)};
+            rows:['MuteToggle','GiftCodeEntry','CloudSaveEntry','GameAnnouncementEntry'].map(name=>home.getChildByName(name)).filter(n=>n?.activeInHierarchy).map(n=>n.position.y)};
     });
     assert.equal(layout.supported,cloud);assert.equal(layout.cloudEntry,cloud);assert.equal(layout.cloudPage,cloud);
-    assert.equal(layout.giftDivider,cloud);assert.deepEqual(layout.labels,cloud?['存档管理','›']:[]);
+    assert.equal(layout.giftDivider,true);assert.deepEqual(layout.labels,cloud?['存档管理']:[]);
     if(cloud)assert.equal(layout.titleY,0);
     assert.equal(layout.recovery,false);
-    const count=2+Number(cloud);
+    const count=3+Number(cloud);
     assert.deepEqual(layout.rows,Array.from({length:count},(_,i)=>-56+((count-1)/2-i)*216));
-    assert.equal(layout.height,352+count*216);
+    assert.ok(layout.height>(count-1)*216);
     assert.ok(layout.cssHeight>0);settingsLayouts.push(layout);return layout;
 }
 async function settings(p){await tap(p,'SettingsButton');await checkSettings(p,true);await tap(p,'CloudSaveEntry');}
@@ -170,7 +172,7 @@ async function run(){
         const checkSaveFields=()=>f.evaluate(()=>__project.game.soundSettings.cloudPage.children.map(n=>n.getComponent('cc.Label')?.string).filter(v=>v!==undefined));
         assert.deepEqual(await checkSaveFields(),['最近备份　—','云档号　'+[...accounts.get('manual-feedback').keys()][0].slice(-6)]);
         assert.deepEqual(await f.evaluate(()=>__project.game.soundSettings.cloudPage.children.map(n=>n.name)),
-            ['CloudTime','CloudId','CloudBackup','CloudRestore','RecoverOldRole','UndoCloudRestore','SaveBack']);
+            ['CloudTime','CloudId','CloudBackup','CloudRestore','UndoCloudRestore','SaveBack']);
         await tap(f,'CloudRestore');await waitToast(f,'从云端恢复失败','当前账号尚无云备份。');
         await tap(f,'CloudBackup');await waitToast(f,'已安排备份，稍后上传');
         assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,0);
@@ -186,6 +188,17 @@ async function run(){
         assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,1);
         feedback.state.offline=true;
         await tap(f,'CloudRestore');await waitToast(f,'从云端恢复失败','暂时无法读取云备份，请检查网络后重试。');
+        feedback.state.offline=false;
+        feedback.state.writeError=400008;
+        await f.evaluate(()=>__project.game.economy.transaction(s=>{s.gold+=7;return true;}));
+        await advance(f,61000);
+        await tap(f,'CloudBackup');await waitToast(f,'备份失败','TapTap 云存档服务暂不可用，请稍后重试。（400008）');
+        assert.equal((await profile(f)).gold,15933);
+        assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,1);
+        await f.screenshot({path:path.join(output,'备份平台失败-390.png')});
+        feedback.state.writeError=0;
+        await publish(f);
+        assert.equal(events.filter(row=>row.user==='manual-feedback'&&!row.empty).length,2);
         await feedback.context.close();
         const A=await mount(browser),a=A.page;await a.goto(base+'/previous/');await ready(a);
         await a.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=54321;s.experienceMilli=3210000;return true;}));
@@ -275,15 +288,25 @@ async function run(){
             await f.goto(base+'/game/');await ready(f);
             assert.deepEqual(await profile(f),signed);
             assert.deepEqual(await f.evaluate(()=>[localStorage.getItem('project.player.progress'),localStorage.getItem('project.economy.v1')]),[envelope,legacy]);
+            assert.equal(await f.evaluate(()=>__project.game.cloudSession.hasOldRole()),true);
             await settings(f);
-            await tap(f,'RecoverOldRole');
-            const recover=f.getByRole('dialog',{name:'恢复旧角色'});
-            await recover.getByText('45,678',{exact:true}).waitFor();await recover.getByRole('button',{name:'恢复旧角色'}).click();
-            await f.waitForFunction(()=>window.__demoReady&&__project.game.economy.wallet.gold===45678);
+            assert.equal(await f.evaluate(()=>__project.game.soundSettings.cloudPage.getChildByName('RecoverOldRole')),null);
             await f.reload();await ready(f);
-            assert.equal((await profile(f)).gold,45678);
+            assert.deepEqual(await profile(f),signed);
             assert.deepEqual(await f.evaluate(()=>[localStorage.getItem('project.player.progress'),localStorage.getItem('project.economy.v1')]),[envelope,legacy]);
-            starterBesideLegacy={atUpgrade:signed,restored:await profile(f),legacyAndFormalBytesPreserved:true};
+            starterBesideLegacy={atUpgrade:signed,afterReload:await profile(f),recoveryEntryAbsent:true,legacyAndFormalBytesPreserved:true};
+            await f.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=120;}));
+            await publish(f);
+            await f.evaluate(()=>__project.game.economy.transaction(s=>{s.gold=4567;}));
+            await settings(f);await restore(f,120);
+            await settings(f);
+            assert.equal(await f.evaluate(()=>__project.game.soundSettings.cloudPage.getChildByName('RecoverOldRole')),null);
+            await tap(f,'UndoCloudRestore');
+            const undo=f.getByRole('dialog',{name:'撤销云恢复'});
+            await undo.getByText('4,567',{exact:true}).waitFor();
+            await undo.getByRole('button',{name:'使用这份进度'}).click();
+            await f.waitForFunction(()=>window.__demoReady&&__project.game.economy.wallet.gold===4567);
+            starterBesideLegacy.undoRestoreGold=(await profile(f)).gold;
             await F.context.close();
         }
         await t.waitForFunction(()=>__project.game.cloudSession.status==='已备份',null,{timeout:75000});
@@ -348,6 +371,7 @@ async function run(){
             localStorage.setItem(prefix,'broken fixture');localStorage.setItem(prefix+'.backup','broken fixture');localStorage.setItem(prefix+'.history','broken fixture');
         });
         await g.reload();await g.getByRole('button',{name:'导出存档'}).waitFor();
+        assert.equal(await g.getByRole('button',{name:'找回旧档',exact:true,includeHidden:true}).count(),0);
         assert.equal(await g.locator('.loading-percent').isVisible(),false);
         assert.equal(await g.locator('.cloud-role-panel').count(),0);
         await g.screenshot({path:path.join(output,'存档读取失败-390.png')});

@@ -1,0 +1,118 @@
+{
+  "revision": "world-map-level-badges-20261204",
+  "previousSource": {
+    "revision": "world-map-seven-installed-20261204",
+    "source": "art-source/ui/world-map-seven-installed-20261204/registration.json",
+    "previousSource": {
+      "revision": "world-map-forest-identity-20261115",
+      "source": "art-source/ui/world-map-forest-identity-20261115/registration.json",
+      "tool": "tools/world-map-forest-identity.py",
+      "previousSource": {
+        "revision": "world-map-individual-previews-20261115",
+        "source": "art-source/ui/world-map-individual-previews-20261115/registration.json",
+        "tool": "tools/world-map-individual-previews.py",
+        "previousSource": {
+          "revision": "world-map-footer-rim-match-20261115",
+          "source": "art-source/ui/world-map-footer-rim-match-20261115/registration.json",
+          "tool": "tools/world-map-footer-rim-match.py",
+          "previousSource": {
+            "revision": "world-map-region-preview-20261115",
+            "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+            "tool": "tools/world-map-region-preview.py",
+            "previousSource": {
+              "revision": "world-map-proportional-footer-20261115",
+              "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+              "tool": "tools/world-map-proportional-footer.py",
+              "previousSource": {
+                "revision": "world-map-cloud-header-20261114",
+                "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+                "tool": "tools/world-map-cloud-header.py",
+                "previousSource": {
+                  "revision": "world-map-cloud-idle-20261113",
+                  "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+                  "tool": "tools/world-map-cloud-idle.py",
+                  "previousSource": {
+                    "revision": "world-map-ordered-fit-20261113",
+                    "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+                    "tool": "tools/world-map-ordered.py",
+                    "previousSource": {
+                      "revision": "world-map-portrait-continent-20261113",
+                      "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+                      "selectedConcept": 1,
+                      "previousCatalogRevision": "world-map-single-line-clean-20261105",
+                      "tool": "tools/world-map-portrait.py"
+                    }
+                  }
+                }
+              }
+            },
+            "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+          }
+        }
+      }
+    }
+  },
+  "sourceArt": {
+    "tool": "built-in ImageGen",
+    "prompt": "Localized inpainting of the provided 840:800 game-asset contact sheet. Return the identical sheet and layout, two columns × four rows, seven filled panels and an empty slate-gray lower-right cell. Each of the seven game screenshots contains a cream parchment place-name panel ABOVE a separate wide, BLANK green, brown, or red enamel level panel. Erase ONLY the lower colored level panel completely in all seven, including its pointed ends, bright gold rim, orange glow and cast shadow. Reconstruct the small strip of underlying illustrated local terrain with continuous cliffs, grass, forest floor, winding path, turquoise stream or lava appropriate to that exact tile. The terrain should join smoothly to what is visible immediately below and beside the erased colored bar. Leave the original large cream name panel hanging above that natural scenery, including an intact lower gold edge. Retain each Chinese title exactly with its current position and lettering and keep all landscape outside the lower plaque footprint spatially registered to the input. Identical camera, crop, landmarks, borders, lighting and palette. Do not repurpose the removed colored bar as another sign or a stone slab. No replacement UI, no digits, no new text, no black or transparent holes. Landscape restoration only, matching the original hand-painted fantasy map.",
+    "reference": "art-source/ui/world-map-level-badges-20261204/reference.png",
+    "referenceSha256": "d35f96e4eb2a3a1600239fc52c144ff3d6ba6e1227bd61c899dfabb029d42fb1",
+    "terrainRepair": "art-source/ui/world-map-level-badges-20261204/terrain-repair.png",
+    "terrainRepairSha256": "1a3645ab9306e84c9370dce2ddfb94d34978a1b62e8d657dc98b7536b81dccb9",
+    "preparation": "art-source/ui/world-map-level-badges-20261204/prepare.cjs",
+    "export": "art-source/ui/world-map-level-badges-20261204/export.cjs"
+  },
+  "presentation": {
+    "levelSource": "assets/scripts/FieldBalance.ts",
+    "fireDragon": "minimum level + 级以上",
+    "labelPaddingEachSide": 18,
+    "capInset": 29,
+    "backgroundQuality": 71
+  },
+  "h5": {
+    "release": "39d8d3f1c1264959",
+    "images": {
+      "overview": {
+        "size": [
+          720,
+          1455
+        ],
+        "bytes": 262432,
+        "format": "WEBP",
+        "sha256": "dbe07a185f645d465688d532f0f5dc51b1d91a818cb645bbf2fbb68035a8810b",
+        "asset": "assets/resources/native/b7/b700a10c-4ff3-46db-b189-394d92245a85.10ead.webp"
+      },
+      "level-badges": {
+        "size": [
+          104,
+          188
+        ],
+        "bytes": 8346,
+        "format": "WEBP",
+        "sha256": "10d7109c1648089e6bfa765209aafd54cd7a7237b69eb4cb6b6c5bf3ef18e5de",
+        "asset": "assets/resources/native/a2/a2b84090-d8d1-49e9-b054-ba6940e56843.afdbc.webp"
+      }
+    },
+    "combinedBytes": 270778,
+    "previousOverviewBytes": 270784,
+    "backgroundChangedPercent": 11.28
+  },
+  "runtime": {
+    "assets/resources/art/world-map-seven-installed-20261204/overview.png": "1262735cde9a22adfc9c9ff110537392dc1e15d3029709ad5305c22aa3b857b5",
+    "assets/resources/art/world-map-seven-installed-20261204/level-badges.png": "6abdea5356cca816f557c2a00126a78d358f52f2245ab22ccb54758e7b2efe8d",
+    "assets/resources/art/world-map-seven-installed-20261204/level-badges.png.meta": "03ee0961ee12abd904364fa138065bf120731ab968a3f6e0139b10979f6f567a",
+    "assets/resources/data/mengzhong-world-map.json": "b99daccad2dd3280d669869ff4d43672d4b1a469c23429f10ead424ee8847153"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/world-map-seven-installed-20261204/overview.png",
+      "master": "art-source/ui/world-map-level-badges-20261204/runtime/assets/resources/art/world-map-seven-installed-20261204/overview.png",
+      "sha256": "1262735cde9a22adfc9c9ff110537392dc1e15d3029709ad5305c22aa3b857b5"
+    },
+    {
+      "runtime": "assets/resources/art/world-map-seven-installed-20261204/level-badges.png",
+      "master": "art-source/ui/world-map-level-badges-20261204/runtime/assets/resources/art/world-map-seven-installed-20261204/level-badges.png",
+      "sha256": "6abdea5356cca816f557c2a00126a78d358f52f2245ab22ccb54758e7b2efe8d"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "zuma-leader-sprite-master-r2",
+  "subject": "Zuma Hierarch",
+  "identity": "A large bare-chested tawny bronze temple demon with a dark iron brow-piece, two tall slender upturned ochre horns, spiked dark iron shoulder rings and wristbands, a rust-red temple waistcloth, open empty clawed hands, and three-clawed bare feet.",
+  "pose": "Settled grounded ready stance, feet staggered, hands loosely open.",
+  "recap": "Zuma Hierarch (A large bare-chested tawny bronze temple demon with a dark iron brow-piece, two tall slender upturned ochre horns, spiked dark iron shoulder rings and wristbands, a rust-red temple waistcloth, open empty clawed hands, and three-clawed bare feet)",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest, hips and feet",
+  "view": "mildly elevated orthographic front three-quarter view facing screen right",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../../../../../outputs/zuma-leader-master-20261130/catalog-zuma-leader-1380-1390.png",
+    "sha256": "901ca1a09d67bd63024ac33a7593f52d66ff7399a615022f164e19b09b85eece",
+    "what": "Classic catalog study for broad bare-chested horned demon motifs",
+    "copy": "Signature motifs in an original interpretation"
+  },
+  "style_ref": {
+    "path": "../../zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+    "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+    "what": "Project Zuma Guardian for camera angle, silhouette treatment and painted shading",
+    "do_not_copy": "identity, weapon, costume and colors"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

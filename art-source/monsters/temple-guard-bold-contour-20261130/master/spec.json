@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guard-bold-contour",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "An original hand-painted armored cave sentinel with a low slit mask between thick curled ribbed pauldrons, broad hunched cool gunmetal torso, restrained bronze trim, staggered plated boots, near right open claw, and one far left conical forearm spike.",
+  "pose": "Idle, chest and feet three-quarter right, two boots planted, near claw relaxed, far spike projects down and right.",
+  "recap": "Thunder Cave Temple Guardian (An original hand-painted armored cave sentinel with a low slit mask between thick curled ribbed pauldrons, broad hunched cool gunmetal torso, restrained bronze trim, staggered plated boots, near right open claw, and one far left conical forearm spike)",
+  "facing": "right",
+  "facing_parts": "helmet, gaze, chest, hips and both boots",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../references/catalog-study.png",
+    "sha256": "27a255537323ff842856318b006c015e1dd652000c25c03707a1f79dcd44060b",
+    "what": "Mir catalog pose board, inspiration for armor silhouette and forearm asymmetry"
+  },
+  "style_ref": {
+    "path": "../references/zuma-guardian.png",
+    "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+    "what": "project Zuma Guardian, camera and sprite style"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

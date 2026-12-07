@@ -41,8 +41,10 @@ function device(initial = []) {
     const e = newEconomy(current);
     const s = e.snapshot;
     assert.deepEqual(e.wallet, {gold:6566,yuanbao:31});
+    const {cumulativeExperience,experienceRequired}=require('../assets/scripts/WarriorProgression.ts');
+    // The launch save had 261/300 of level 3. Preserve that progress, not its old raw XP total.
     assert.deepEqual([e.characterLevel,e.totalExperience,e.vip,e.stone,e.level('gongsha'),e.pendingDefeat],
-        [3,561,1,2,2,true]);
+        [3,cumulativeExperience(3)+Math.floor(261*experienceRequired(3)/300),1,2,2,true]);
     assert.equal(s.instances.find(i=>i.instanceId===s.equipped.weapon).enhancement,1);
     assert.equal(s.instances.filter(i=>i.instanceId===s.equipped.outfit).length,1);
     assert.deepEqual(s.spawns, {'forest-spawn':{generation:1,availableAt:1700000008000},
@@ -67,20 +69,24 @@ assert.deepEqual([player.characterLevel,player.vip,player.stone,player.totalExpe
 const unlearned = {gongsha:0,cisha:0,liehuo:0,kaitian:0,zhuri:0};
 assert.deepEqual(player.snapshot.skills,unlearned);
 assert.deepEqual(newEconomy(openLaunchFormat(disk)).snapshot.skills,unlearned);
-assert.throws(()=>player.upgradeSkill('cisha'),/角色10级解锁/);
+assert.throws(()=>player.upgradeSkill('gongsha'),/角色5级解锁/);
+assert.throws(()=>player.upgradeSkill('cisha'),/角色20级解锁/);
 assert.deepEqual(player.snapshot.skills,unlearned);
 assert.deepEqual(player.snapshot.instances.map(i=>[i.catalogId,i.enhancement]),
     [['weapon-wood-sword-192-width2-20261028',0],['outfit-cloth-male-items-8x-20261030',0]]);
 assert.equal(player.stoneItem.id,'recovery-stone-tier-01-20261104');
-assert.throws(()=>player.upgradeStone(),/钻石不足/);
+assert.throws(()=>player.upgradeStone(),/金币不足/);
 assert.equal(newBag(baseline).count('potion'), 0);
-for(let i=0;i<6;i++)assert.ok(player.claimKill('temple-boss-'+i, 0, 'womaForestTemple', 'womaLeader'));
+const level20=require('../assets/scripts/WarriorProgression.ts').cumulativeExperience(20);
+const killsToLearn=Math.ceil(level20/player.rewardPlan('womaForestTemple','womaLeader').reward.experience);
+for(let i=0;i<killsToLearn;i++)assert.ok(player.claimKill('temple-boss-'+i, 0, 'womaForestTemple', 'womaLeader'));
+assert.ok(player.characterLevel>=20);
 player.upgradeStone();
 player.enhance(player.equipped.weapon);
 assert.ok(player.claimKill('forest-spawn', 0, 'squareForest', 'deer'));
 const diamondsBeforeMembership = player.wallet.yuanbao;
 player.upgradeMembership();
-assert.equal(diamondsBeforeMembership - player.wallet.yuanbao, 100);
+assert.equal(diamondsBeforeMembership - player.wallet.yuanbao, 12);
 assert.equal(player.upgradeSkill('cisha'),1);
 assert.deepEqual(player.snapshot.skills,{...unlearned,cisha:1});
 assert.equal(player.vip, 1);

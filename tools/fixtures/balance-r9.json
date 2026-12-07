@@ -1,0 +1,1843 @@
+{
+  "source": "2026-12-04 游戏同步确认版；装备掉率采用九阶首件曲线确认版，王者 20／10 小时、天龙 60／30 小时",
+  "experience": [
+    463,
+    489,
+    661,
+    681,
+    1219,
+    1358,
+    1372,
+    1464,
+    1705,
+    2872,
+    2924,
+    2402,
+    2428,
+    2438,
+    3909,
+    3929,
+    4402,
+    4642,
+    5112,
+    23680,
+    24255,
+    25743,
+    26396,
+    27233,
+    49862,
+    56601,
+    59612,
+    60249,
+    60936,
+    80189,
+    83736,
+    84560,
+    87177,
+    99850,
+    158617,
+    160389,
+    162445,
+    156427,
+    172909,
+    449359,
+    475528,
+    482684,
+    492409,
+    504074,
+    804257,
+    921964,
+    933540,
+    966780,
+    993616,
+    1260907,
+    1438259,
+    1519826,
+    1546029,
+    1564685,
+    1827422,
+    1850139,
+    1868115,
+    1707137,
+    1911644,
+    2516829,
+    2553518,
+    2589324,
+    2631017,
+    2640616,
+    3123387,
+    3141805,
+    3157873,
+    3291853,
+    3629020,
+    4193098,
+    4189166,
+    4232111,
+    4235572,
+    4260328,
+    4847459,
+    4856792,
+    4863711,
+    4925134,
+    5139510,
+    6214959,
+    6224267,
+    6223870,
+    6258425,
+    6250981,
+    6982587,
+    6985957,
+    6999243,
+    7003221,
+    7018118,
+    7733374,
+    7691632,
+    7682290,
+    7699372,
+    7706365,
+    8431540,
+    8411804,
+    8403094,
+    8412357,
+    8389558
+  ],
+  "monsters": {
+    "sheep": {
+      "name": "羊",
+      "map": "squareForest",
+      "boss": false,
+      "level": 1,
+      "hp": 10,
+      "attack": [
+        1,
+        2
+      ],
+      "attackMs": 2550,
+      "defense": [
+        0,
+        0
+      ],
+      "regen": 0,
+      "respawnSec": 13,
+      "xp": 11,
+      "gold": [
+        2,
+        4
+      ],
+      "diamondChance": 0.045,
+      "diamonds": [
+        1,
+        1
+      ],
+      "rates": {
+        "入门": 0.27
+      }
+    },
+    "deer": {
+      "name": "鹿",
+      "map": "squareForest",
+      "boss": false,
+      "level": 5,
+      "hp": 32,
+      "attack": [
+        2,
+        4
+      ],
+      "attackMs": 2500,
+      "defense": [
+        0,
+        1
+      ],
+      "regen": 0,
+      "respawnSec": 18,
+      "xp": 17,
+      "gold": [
+        3,
+        5
+      ],
+      "diamondChance": 0.05,
+      "diamonds": [
+        1,
+        1
+      ],
+      "rates": {
+        "入门": 0.21
+      }
+    },
+    "orc": {
+      "name": "半兽人",
+      "map": "squareForest",
+      "boss": false,
+      "level": 9,
+      "hp": 54,
+      "attack": [
+        3,
+        6
+      ],
+      "attackMs": 2450,
+      "defense": [
+        0,
+        2
+      ],
+      "regen": 0,
+      "respawnSec": 22,
+      "xp": 25,
+      "gold": [
+        4,
+        7
+      ],
+      "diamondChance": 0.05,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.18
+      }
+    },
+    "evilCentipede": {
+      "name": "邪恶钳虫",
+      "map": "squareForest",
+      "boss": true,
+      "level": 9,
+      "hp": 190,
+      "attack": [
+        8,
+        12
+      ],
+      "attackMs": 2450,
+      "defense": [
+        1,
+        3
+      ],
+      "regen": 1,
+      "respawnSec": 210,
+      "xp": 88,
+      "gold": [
+        15,
+        25
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.65,
+        "成长": 0.053
+      }
+    },
+    "scorpion": {
+      "name": "蝎子",
+      "map": "centipedeCave",
+      "boss": false,
+      "level": 12,
+      "hp": 115,
+      "attack": [
+        7,
+        11
+      ],
+      "attackMs": 2300,
+      "defense": [
+        2,
+        4
+      ],
+      "regen": 1,
+      "respawnSec": 19,
+      "xp": 34,
+      "gold": [
+        6,
+        9
+      ],
+      "diamondChance": 0.065,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.08,
+        "成长": 0.016
+      }
+    },
+    "steelFangSpiderNew": {
+      "name": "钢牙蜘蛛",
+      "map": "centipedeCave",
+      "boss": false,
+      "level": 16,
+      "hp": 152,
+      "attack": [
+        9,
+        13
+      ],
+      "attackMs": 2230,
+      "defense": [
+        2,
+        5
+      ],
+      "regen": 2,
+      "respawnSec": 21,
+      "xp": 42,
+      "gold": [
+        7,
+        10
+      ],
+      "diamondChance": 0.07,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.07,
+        "成长": 0.022
+      }
+    },
+    "blackJawSpider": {
+      "name": "黑锷蜘蛛",
+      "map": "centipedeCave",
+      "boss": false,
+      "level": 20,
+      "hp": 192,
+      "attack": [
+        10,
+        15
+      ],
+      "attackMs": 2200,
+      "defense": [
+        3,
+        6
+      ],
+      "regen": 2,
+      "respawnSec": 24,
+      "xp": 50,
+      "gold": [
+        8,
+        12
+      ],
+      "diamondChance": 0.075,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.065,
+        "成长": 0.029
+      }
+    },
+    "corpseKing": {
+      "name": "尸王",
+      "map": "centipedeCave",
+      "boss": true,
+      "level": 20,
+      "hp": 690,
+      "attack": [
+        15,
+        23
+      ],
+      "attackMs": 2350,
+      "defense": [
+        3,
+        7
+      ],
+      "regen": 3,
+      "respawnSec": 300,
+      "xp": 178,
+      "gold": [
+        34,
+        56
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        2,
+        4
+      ],
+      "rates": {
+        "入门": 0.37,
+        "成长": 0.24,
+        "沃玛": 0.023
+      }
+    },
+    "redBoar": {
+      "name": "红野猪",
+      "map": "lostDesert",
+      "boss": false,
+      "level": 22,
+      "hp": 290,
+      "attack": [
+        12,
+        18
+      ],
+      "attackMs": 2120,
+      "defense": [
+        3,
+        6
+      ],
+      "regen": 3,
+      "respawnSec": 22,
+      "xp": 65,
+      "gold": [
+        10,
+        14
+      ],
+      "diamondChance": 0.08,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.042,
+        "成长": 0.028,
+        "沃玛": 0.0032
+      }
+    },
+    "scorpionSnake": {
+      "name": "蝎蛇",
+      "map": "lostDesert",
+      "boss": false,
+      "level": 25,
+      "hp": 342,
+      "attack": [
+        14,
+        20
+      ],
+      "attackMs": 2060,
+      "defense": [
+        4,
+        7
+      ],
+      "regen": 3,
+      "respawnSec": 24,
+      "xp": 74,
+      "gold": [
+        11,
+        16
+      ],
+      "diamondChance": 0.085,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "入门": 0.039,
+        "成长": 0.031,
+        "沃玛": 0.004
+      }
+    },
+    "whiteBoar": {
+      "name": "白野猪",
+      "map": "lostDesert",
+      "boss": false,
+      "level": 28,
+      "hp": 398,
+      "attack": [
+        15,
+        22
+      ],
+      "attackMs": 2040,
+      "defense": [
+        5,
+        9
+      ],
+      "regen": 4,
+      "respawnSec": 26,
+      "xp": 85,
+      "gold": [
+        13,
+        19
+      ],
+      "diamondChance": 0.09,
+      "diamonds": [
+        1,
+        2
+      ],
+      "rates": {
+        "成长": 0.052,
+        "沃玛": 0.007
+      }
+    },
+    "niumoKing": {
+      "name": "牛魔王",
+      "map": "lostDesert",
+      "boss": true,
+      "level": 29,
+      "hp": 1320,
+      "attack": [
+        23,
+        33
+      ],
+      "attackMs": 2320,
+      "defense": [
+        5,
+        10
+      ],
+      "regen": 4,
+      "respawnSec": 400,
+      "xp": 300,
+      "gold": [
+        68,
+        98
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        3,
+        6
+      ],
+      "rates": {
+        "成长": 0.33,
+        "沃玛": 0.13,
+        "祖玛": 0.014
+      }
+    },
+    "womaWarlord": {
+      "name": "沃玛战将",
+      "map": "womaForestTemple",
+      "boss": false,
+      "level": 29,
+      "hp": 518,
+      "attack": [
+        18,
+        26
+      ],
+      "attackMs": 2020,
+      "defense": [
+        5,
+        9
+      ],
+      "regen": 4,
+      "respawnSec": 25,
+      "xp": 105,
+      "gold": [
+        17,
+        24
+      ],
+      "diamondChance": 0.095,
+      "diamonds": [
+        1,
+        3
+      ],
+      "rates": {
+        "成长": 0.039,
+        "沃玛": 0.016,
+        "祖玛": 0.0022
+      }
+    },
+    "niutoumo": {
+      "name": "牛头魔",
+      "map": "womaForestTemple",
+      "boss": false,
+      "level": 31,
+      "hp": 575,
+      "attack": [
+        19,
+        27
+      ],
+      "attackMs": 2030,
+      "defense": [
+        4,
+        9
+      ],
+      "regen": 5,
+      "respawnSec": 26,
+      "xp": 115,
+      "gold": [
+        19,
+        26
+      ],
+      "diamondChance": 0.1,
+      "diamonds": [
+        1,
+        3
+      ],
+      "rates": {
+        "成长": 0.037,
+        "沃玛": 0.017,
+        "祖玛": 0.0026
+      }
+    },
+    "niumoGuard": {
+      "name": "牛魔侍卫",
+      "map": "womaForestTemple",
+      "boss": false,
+      "level": 33,
+      "hp": 668,
+      "attack": [
+        20,
+        29
+      ],
+      "attackMs": 1990,
+      "defense": [
+        7,
+        12
+      ],
+      "regen": 4,
+      "respawnSec": 28,
+      "xp": 126,
+      "gold": [
+        20,
+        28
+      ],
+      "diamondChance": 0.1,
+      "diamonds": [
+        1,
+        3
+      ],
+      "rates": {
+        "成长": 0.036,
+        "沃玛": 0.019,
+        "祖玛": 0.003
+      }
+    },
+    "womaGuard": {
+      "name": "沃玛卫士",
+      "map": "womaForestTemple",
+      "boss": false,
+      "level": 35,
+      "hp": 745,
+      "attack": [
+        22,
+        30
+      ],
+      "attackMs": 2000,
+      "defense": [
+        7,
+        13
+      ],
+      "regen": 6,
+      "respawnSec": 30,
+      "xp": 138,
+      "gold": [
+        22,
+        31
+      ],
+      "diamondChance": 0.105,
+      "diamonds": [
+        1,
+        3
+      ],
+      "rates": {
+        "成长": 0.034,
+        "沃玛": 0.022,
+        "祖玛": 0.0035
+      }
+    },
+    "womaLeader": {
+      "name": "沃玛教主",
+      "map": "womaForestTemple",
+      "boss": true,
+      "level": 36,
+      "hp": 2640,
+      "attack": [
+        34,
+        44
+      ],
+      "attackMs": 2280,
+      "defense": [
+        8,
+        14
+      ],
+      "regen": 7,
+      "respawnSec": 525,
+      "xp": 465,
+      "gold": [
+        115,
+        160
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        5,
+        9
+      ],
+      "rates": {
+        "成长": 0.29,
+        "沃玛": 0.17,
+        "祖玛": 0.075,
+        "赤月": 0.009
+      }
+    },
+    "bloodZombie": {
+      "name": "血僵尸",
+      "map": "womaTemple",
+      "boss": false,
+      "level": 38,
+      "hp": 970,
+      "attack": [
+        26,
+        36
+      ],
+      "attackMs": 1930,
+      "defense": [
+        7,
+        12
+      ],
+      "regen": 8,
+      "respawnSec": 27,
+      "xp": 162,
+      "gold": [
+        28,
+        38
+      ],
+      "diamondChance": 0.115,
+      "diamonds": [
+        2,
+        3
+      ],
+      "rates": {
+        "沃玛": 0.036,
+        "祖玛": 0.012,
+        "赤月": 0.00054600874
+      }
+    },
+    "zumaStatue": {
+      "name": "祖玛雕像",
+      "map": "womaTemple",
+      "boss": false,
+      "level": 42,
+      "hp": 1130,
+      "attack": [
+        28,
+        38
+      ],
+      "attackMs": 1960,
+      "defense": [
+        9,
+        16
+      ],
+      "regen": 6,
+      "respawnSec": 30,
+      "xp": 183,
+      "gold": [
+        30,
+        42
+      ],
+      "diamondChance": 0.12,
+      "diamonds": [
+        2,
+        3
+      ],
+      "rates": {
+        "沃玛": 0.035,
+        "祖玛": 0.013,
+        "赤月": 0.00069161108
+      }
+    },
+    "zumaGuardian": {
+      "name": "祖玛卫士",
+      "map": "womaTemple",
+      "boss": false,
+      "level": 46,
+      "hp": 1260,
+      "attack": [
+        29,
+        40
+      ],
+      "attackMs": 1910,
+      "defense": [
+        8,
+        15
+      ],
+      "regen": 9,
+      "respawnSec": 32,
+      "xp": 207,
+      "gold": [
+        34,
+        47
+      ],
+      "diamondChance": 0.125,
+      "diamonds": [
+        2,
+        4
+      ],
+      "rates": {
+        "沃玛": 0.034,
+        "祖玛": 0.015,
+        "赤月": 0.004,
+        "雷霆": 0.0031
+      }
+    },
+    "zumaLeader": {
+      "name": "祖玛教主",
+      "map": "womaTemple",
+      "boss": true,
+      "level": 46,
+      "hp": 5050,
+      "attack": [
+        43,
+        56
+      ],
+      "attackMs": 2190,
+      "defense": [
+        10,
+        18
+      ],
+      "regen": 10,
+      "respawnSec": 680,
+      "xp": 735,
+      "gold": [
+        177,
+        240
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        8,
+        13
+      ],
+      "rates": {
+        "沃玛": 0.26,
+        "祖玛": 0.17,
+        "赤月": 0.13082154,
+        "雷霆": 0.095
+      }
+    },
+    "dragonMoth": {
+      "name": "魔龙巨蛾",
+      "map": "demonDragonWasteland",
+      "boss": false,
+      "level": 49,
+      "hp": 1840,
+      "attack": [
+        36,
+        48
+      ],
+      "attackMs": 1940,
+      "defense": [
+        9,
+        16
+      ],
+      "regen": 11,
+      "respawnSec": 30,
+      "xp": 262,
+      "gold": [
+        50,
+        69
+      ],
+      "diamondChance": 0.13,
+      "diamonds": [
+        2,
+        4
+      ],
+      "rates": {
+        "赤月": 0.023,
+        "雷霆": 0.009,
+        "战神": 0.00022798698,
+        "王者": 7.9642253e-05
+      }
+    },
+    "demonDragonBladesman": {
+      "name": "魔龙刀兵",
+      "map": "demonDragonWasteland",
+      "boss": false,
+      "level": 51,
+      "hp": 2120,
+      "attack": [
+        39,
+        51
+      ],
+      "attackMs": 1880,
+      "defense": [
+        10,
+        17
+      ],
+      "regen": 12,
+      "respawnSec": 33,
+      "xp": 288,
+      "gold": [
+        55,
+        77
+      ],
+      "diamondChance": 0.14,
+      "diamonds": [
+        2,
+        4
+      ],
+      "rates": {
+        "赤月": 0.022,
+        "雷霆": 0.01,
+        "战神": 0.00027358438,
+        "王者": 9.1894907e-05
+      }
+    },
+    "demonDragonBruiser": {
+      "name": "魔龙力士",
+      "map": "demonDragonWasteland",
+      "boss": false,
+      "level": 53,
+      "hp": 2390,
+      "attack": [
+        41,
+        53
+      ],
+      "attackMs": 1900,
+      "defense": [
+        12,
+        20
+      ],
+      "regen": 10,
+      "respawnSec": 36,
+      "xp": 318,
+      "gold": [
+        60,
+        84
+      ],
+      "diamondChance": 0.15,
+      "diamonds": [
+        2,
+        5
+      ],
+      "rates": {
+        "赤月": 0.022,
+        "雷霆": 0.011,
+        "战神": 0.00034198048,
+        "王者": 0.00010414756
+      }
+    },
+    "magicDragonLord": {
+      "name": "魔龙教主",
+      "map": "demonDragonWasteland",
+      "boss": true,
+      "level": 53,
+      "hp": 10000,
+      "attack": [
+        57,
+        72
+      ],
+      "attackMs": 2190,
+      "defense": [
+        13,
+        23
+      ],
+      "regen": 14,
+      "respawnSec": 920,
+      "xp": 1150,
+      "gold": [
+        265,
+        365
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        13,
+        22
+      ],
+      "rates": {
+        "赤月": 0.21,
+        "雷霆": 0.12,
+        "战神": 0.025,
+        "王者": 0.0069810108,
+        "天龙": 0.0004
+      }
+    },
+    "fireLizard": {
+      "name": "火蜥蜴",
+      "map": "scorchingCanyon",
+      "boss": false,
+      "level": 55,
+      "hp": 3150,
+      "attack": [
+        49,
+        61
+      ],
+      "attackMs": 1880,
+      "defense": [
+        12,
+        20
+      ],
+      "regen": 14,
+      "respawnSec": 34,
+      "xp": 400,
+      "gold": [
+        80,
+        108
+      ],
+      "diamondChance": 0.155,
+      "diamonds": [
+        3,
+        5
+      ],
+      "rates": {
+        "雷霆": 0.024,
+        "战神": 0.004,
+        "王者": 0.00017,
+        "天龙": 0.000036
+      }
+    },
+    "templeGuard": {
+      "name": "圣殿卫士",
+      "map": "scorchingCanyon",
+      "boss": false,
+      "level": 58,
+      "hp": 3500,
+      "attack": [
+        50,
+        63
+      ],
+      "attackMs": 1860,
+      "defense": [
+        14,
+        23
+      ],
+      "regen": 12,
+      "respawnSec": 37,
+      "xp": 439,
+      "gold": [
+        87,
+        118
+      ],
+      "diamondChance": 0.16,
+      "diamonds": [
+        3,
+        5
+      ],
+      "rates": {
+        "雷霆": 0.023,
+        "战神": 0.0045,
+        "王者": 0.0002,
+        "天龙": 0.000042
+      }
+    },
+    "giantScytheSpider": {
+      "name": "巨镰蜘蛛",
+      "map": "scorchingCanyon",
+      "boss": false,
+      "level": 62,
+      "hp": 3850,
+      "attack": [
+        53,
+        65
+      ],
+      "attackMs": 1830,
+      "defense": [
+        12,
+        21
+      ],
+      "regen": 16,
+      "respawnSec": 40,
+      "xp": 479,
+      "gold": [
+        95,
+        128
+      ],
+      "diamondChance": 0.17,
+      "diamonds": [
+        3,
+        6
+      ],
+      "rates": {
+        "雷霆": 0.022,
+        "战神": 0.005,
+        "王者": 0.00023,
+        "天龙": 0.000048
+      }
+    },
+    "fireDragonGod": {
+      "name": "火龙神",
+      "map": "scorchingCanyon",
+      "boss": true,
+      "level": 58,
+      "hp": 29000,
+      "attack": [
+        72,
+        85
+      ],
+      "attackMs": 2120,
+      "defense": [
+        16,
+        25
+      ],
+      "regen": 19,
+      "respawnSec": 1250,
+      "xp": 1830,
+      "gold": [
+        420,
+        565
+      ],
+      "diamondChance": 1,
+      "diamonds": [
+        14,
+        22
+      ],
+      "rates": {
+        "雷霆": 0.21,
+        "战神": 0.08,
+        "王者": 0.012,
+        "天龙": 0.003
+      }
+    }
+  },
+  "equipment": {
+    "木剑": {
+      "tier": "入门",
+      "level": 1,
+      "attack": [
+        2,
+        5
+      ],
+      "defense": null,
+      "gold": 7,
+      "diamonds": 0,
+      "shop": 35
+    },
+    "青铜剑": {
+      "tier": "入门",
+      "level": 3,
+      "attack": [
+        3,
+        7
+      ],
+      "defense": null,
+      "gold": 8,
+      "diamonds": 0,
+      "shop": 40
+    },
+    "铁剑": {
+      "tier": "入门",
+      "level": 6,
+      "attack": [
+        5,
+        9
+      ],
+      "defense": null,
+      "gold": 8,
+      "diamonds": 0,
+      "shop": 40
+    },
+    "青铜斧": {
+      "tier": "入门",
+      "level": 9,
+      "attack": [
+        0,
+        15
+      ],
+      "defense": null,
+      "gold": 8,
+      "diamonds": 0,
+      "shop": 40
+    },
+    "八荒": {
+      "tier": "成长",
+      "level": 12,
+      "attack": [
+        4,
+        12
+      ],
+      "defense": null,
+      "gold": 20,
+      "diamonds": 0,
+      "shop": 160
+    },
+    "凌风": {
+      "tier": "成长",
+      "level": 15,
+      "attack": [
+        6,
+        12
+      ],
+      "defense": null,
+      "gold": 21,
+      "diamonds": 0,
+      "shop": 168
+    },
+    "斩马刀": {
+      "tier": "成长",
+      "level": 18,
+      "attack": [
+        5,
+        15
+      ],
+      "defense": null,
+      "gold": 22,
+      "diamonds": 0,
+      "shop": 176
+    },
+    "修罗": {
+      "tier": "成长",
+      "level": 21,
+      "attack": [
+        0,
+        20
+      ],
+      "defense": null,
+      "gold": 23,
+      "diamonds": 0,
+      "shop": 184
+    },
+    "凝霜": {
+      "tier": "沃玛",
+      "level": 24,
+      "attack": [
+        10,
+        13
+      ],
+      "defense": null,
+      "gold": 53,
+      "diamonds": 1,
+      "shop": null
+    },
+    "炼狱": {
+      "tier": "沃玛",
+      "level": 26,
+      "attack": [
+        0,
+        25
+      ],
+      "defense": null,
+      "gold": 55,
+      "diamonds": 1,
+      "shop": null
+    },
+    "赤血魔剑": {
+      "tier": "沃玛",
+      "level": 26,
+      "attack": [
+        10,
+        15
+      ],
+      "defense": null,
+      "gold": 55,
+      "diamonds": 1,
+      "shop": null
+    },
+    "命运之刃": {
+      "tier": "祖玛",
+      "level": 28,
+      "attack": [
+        12,
+        16
+      ],
+      "defense": null,
+      "gold": 127,
+      "diamonds": 2,
+      "shop": null
+    },
+    "井中月": {
+      "tier": "祖玛",
+      "level": 28,
+      "attack": [
+        7,
+        22
+      ],
+      "defense": null,
+      "gold": 127,
+      "diamonds": 2,
+      "shop": null
+    },
+    "裁决之杖": {
+      "tier": "祖玛",
+      "level": 30,
+      "attack": [
+        0,
+        30
+      ],
+      "defense": null,
+      "gold": 131,
+      "diamonds": 2,
+      "shop": null
+    },
+    "屠龙": {
+      "tier": "赤月",
+      "level": 34,
+      "attack": [
+        5,
+        35
+      ],
+      "defense": null,
+      "gold": 305,
+      "diamonds": 4,
+      "shop": null
+    },
+    "开天": {
+      "tier": "战神",
+      "level": 43,
+      "attack": [
+        6,
+        40
+      ],
+      "defense": null,
+      "gold": 1668,
+      "diamonds": 18,
+      "shop": null
+    },
+    "王者之刃": {
+      "tier": "王者",
+      "level": 52,
+      "attack": [
+        8,
+        45
+      ],
+      "defense": null,
+      "gold": 4930,
+      "diamonds": 52,
+      "shop": null
+    },
+    "天龙圣剑": {
+      "tier": "天龙",
+      "level": 60,
+      "attack": [
+        8,
+        52
+      ],
+      "defense": null,
+      "gold": 13340,
+      "diamonds": 130,
+      "shop": null
+    },
+    "布衣": {
+      "tier": "入门",
+      "level": 1,
+      "attack": null,
+      "defense": [
+        0,
+        2
+      ],
+      "gold": 7,
+      "diamonds": 0,
+      "shop": 35
+    },
+    "轻型盔甲": {
+      "tier": "成长",
+      "level": 9,
+      "attack": null,
+      "defense": [
+        3,
+        3
+      ],
+      "gold": 17,
+      "diamonds": 0,
+      "shop": 136
+    },
+    "重盔甲": {
+      "tier": "沃玛",
+      "level": 21,
+      "attack": null,
+      "defense": [
+        4,
+        7
+      ],
+      "gold": 46,
+      "diamonds": 1,
+      "shop": null
+    },
+    "战神盔甲": {
+      "tier": "祖玛",
+      "level": 28,
+      "attack": null,
+      "defense": [
+        5,
+        9
+      ],
+      "gold": 116,
+      "diamonds": 2,
+      "shop": null
+    },
+    "天魔神甲": {
+      "tier": "赤月",
+      "level": 35,
+      "attack": [
+        1,
+        2
+      ],
+      "defense": [
+        5,
+        12
+      ],
+      "gold": 282,
+      "diamonds": 4,
+      "shop": null
+    },
+    "雷霆战甲": {
+      "tier": "雷霆",
+      "level": 42,
+      "attack": [
+        1,
+        3
+      ],
+      "defense": [
+        5,
+        12
+      ],
+      "gold": 684,
+      "diamonds": 9,
+      "shop": null
+    },
+    "凤天魔甲": {
+      "tier": "战神",
+      "level": 45,
+      "attack": [
+        2,
+        2
+      ],
+      "defense": [
+        8,
+        15
+      ],
+      "gold": 1573,
+      "diamonds": 18,
+      "shop": null
+    },
+    "王者战甲": {
+      "tier": "王者",
+      "level": 52,
+      "attack": [
+        2,
+        3
+      ],
+      "defense": [
+        9,
+        16
+      ],
+      "gold": 4488,
+      "diamonds": 52,
+      "shop": null
+    },
+    "天龙圣衣": {
+      "tier": "天龙",
+      "level": 60,
+      "attack": [
+        2,
+        5
+      ],
+      "defense": [
+        9,
+        15
+      ],
+      "gold": 12144,
+      "diamonds": 130,
+      "shop": null
+    },
+    "金项链": {
+      "tier": "入门",
+      "level": 2,
+      "attack": [
+        0,
+        1
+      ],
+      "defense": null,
+      "gold": 5,
+      "diamonds": 0,
+      "shop": 25
+    },
+    "传统项链": {
+      "tier": "入门",
+      "level": 4,
+      "attack": [
+        1,
+        1
+      ],
+      "defense": null,
+      "gold": 6,
+      "diamonds": 0,
+      "shop": 30
+    },
+    "魔鬼项链": {
+      "tier": "成长",
+      "level": 9,
+      "attack": [
+        0,
+        2
+      ],
+      "defense": null,
+      "gold": 14,
+      "diamonds": 0,
+      "shop": 112
+    },
+    "蓝翡翠项链": {
+      "tier": "成长",
+      "level": 15,
+      "attack": [
+        2,
+        2
+      ],
+      "defense": null,
+      "gold": 15,
+      "diamonds": 0,
+      "shop": 120
+    },
+    "幽灵项链": {
+      "tier": "沃玛",
+      "level": 21,
+      "attack": [
+        0,
+        5
+      ],
+      "defense": null,
+      "gold": 37,
+      "diamonds": 1,
+      "shop": null
+    },
+    "绿色项链": {
+      "tier": "祖玛",
+      "level": 27,
+      "attack": [
+        2,
+        5
+      ],
+      "defense": null,
+      "gold": 90,
+      "diamonds": 2,
+      "shop": null
+    },
+    "圣战项链": {
+      "tier": "赤月",
+      "level": 34,
+      "attack": [
+        3,
+        6
+      ],
+      "defense": null,
+      "gold": 221,
+      "diamonds": 4,
+      "shop": null
+    },
+    "雷霆项链": {
+      "tier": "雷霆",
+      "level": 40,
+      "attack": [
+        3,
+        7
+      ],
+      "defense": null,
+      "gold": 525,
+      "diamonds": 9,
+      "shop": null
+    },
+    "战神项链": {
+      "tier": "战神",
+      "level": 48,
+      "attack": [
+        3,
+        8
+      ],
+      "defense": null,
+      "gold": 1316,
+      "diamonds": 18,
+      "shop": null
+    },
+    "王者项链": {
+      "tier": "王者",
+      "level": 52,
+      "attack": [
+        3,
+        9
+      ],
+      "defense": null,
+      "gold": 3570,
+      "diamonds": 52,
+      "shop": null
+    },
+    "天龙项链": {
+      "tier": "天龙",
+      "level": 60,
+      "attack": [
+        3,
+        10
+      ],
+      "defense": null,
+      "gold": 9660,
+      "diamonds": 130,
+      "shop": null
+    },
+    "铁手镯": {
+      "tier": "入门",
+      "level": 3,
+      "attack": [
+        0,
+        1
+      ],
+      "defense": null,
+      "gold": 5,
+      "diamonds": 0,
+      "shop": 25
+    },
+    "大手镯": {
+      "tier": "入门",
+      "level": 7,
+      "attack": null,
+      "defense": [
+        1,
+        1
+      ],
+      "gold": 5,
+      "diamonds": 0,
+      "shop": 25
+    },
+    "死神手套": {
+      "tier": "成长",
+      "level": 15,
+      "attack": [
+        1,
+        2
+      ],
+      "defense": null,
+      "gold": 14,
+      "diamonds": 0,
+      "shop": 112
+    },
+    "金手镯": {
+      "tier": "成长",
+      "level": 18,
+      "attack": [
+        0,
+        1
+      ],
+      "defense": [
+        1,
+        2
+      ],
+      "gold": 15,
+      "diamonds": 0,
+      "shop": 120
+    },
+    "幽灵手套": {
+      "tier": "成长",
+      "level": 21,
+      "attack": null,
+      "defense": [
+        0,
+        3
+      ],
+      "gold": 15,
+      "diamonds": 0,
+      "shop": 120
+    },
+    "骑士手镯": {
+      "tier": "沃玛",
+      "level": 24,
+      "attack": [
+        2,
+        2
+      ],
+      "defense": null,
+      "gold": 35,
+      "diamonds": 1,
+      "shop": null
+    },
+    "阎罗手套": {
+      "tier": "祖玛",
+      "level": 30,
+      "attack": null,
+      "defense": [
+        0,
+        4
+      ],
+      "gold": 87,
+      "diamonds": 2,
+      "shop": null
+    },
+    "圣战手镯": {
+      "tier": "赤月",
+      "level": 34,
+      "attack": [
+        2,
+        3
+      ],
+      "defense": [
+        0,
+        1
+      ],
+      "gold": 202,
+      "diamonds": 4,
+      "shop": null
+    },
+    "雷霆护腕": {
+      "tier": "雷霆",
+      "level": 40,
+      "attack": [
+        1,
+        4
+      ],
+      "defense": [
+        0,
+        2
+      ],
+      "gold": 480,
+      "diamonds": 9,
+      "shop": null
+    },
+    "战神手镯": {
+      "tier": "战神",
+      "level": 48,
+      "attack": [
+        1,
+        5
+      ],
+      "defense": [
+        0,
+        1
+      ],
+      "gold": 1203,
+      "diamonds": 18,
+      "shop": null
+    },
+    "王者护腕": {
+      "tier": "王者",
+      "level": 52,
+      "attack": [
+        1,
+        6
+      ],
+      "defense": [
+        0,
+        1
+      ],
+      "gold": 3264,
+      "diamonds": 52,
+      "shop": null
+    },
+    "天龙护腕": {
+      "tier": "天龙",
+      "level": 60,
+      "attack": [
+        1,
+        7
+      ],
+      "defense": [
+        0,
+        2
+      ],
+      "gold": 8832,
+      "diamonds": 130,
+      "shop": null
+    },
+    "古铜戒指": {
+      "tier": "入门",
+      "level": 3,
+      "attack": [
+        0,
+        1
+      ],
+      "defense": null,
+      "gold": 5,
+      "diamonds": 0,
+      "shop": 25
+    },
+    "黑色水晶戒指": {
+      "tier": "入门",
+      "level": 7,
+      "attack": [
+        0,
+        2
+      ],
+      "defense": null,
+      "gold": 5,
+      "diamonds": 0,
+      "shop": 25
+    },
+    "金戒指": {
+      "tier": "成长",
+      "level": 15,
+      "attack": [
+        1,
+        2
+      ],
+      "defense": null,
+      "gold": 14,
+      "diamonds": 0,
+      "shop": 112
+    },
+    "骷髅戒指": {
+      "tier": "成长",
+      "level": 18,
+      "attack": [
+        0,
+        3
+      ],
+      "defense": null,
+      "gold": 14,
+      "diamonds": 0,
+      "shop": 112
+    },
+    "珊瑚戒指": {
+      "tier": "成长",
+      "level": 21,
+      "attack": [
+        0,
+        4
+      ],
+      "defense": null,
+      "gold": 15,
+      "diamonds": 0,
+      "shop": 120
+    },
+    "龙之戒指": {
+      "tier": "沃玛",
+      "level": 24,
+      "attack": [
+        0,
+        5
+      ],
+      "defense": null,
+      "gold": 35,
+      "diamonds": 1,
+      "shop": null
+    },
+    "力量戒指": {
+      "tier": "祖玛",
+      "level": 30,
+      "attack": [
+        0,
+        6
+      ],
+      "defense": null,
+      "gold": 85,
+      "diamonds": 2,
+      "shop": null
+    },
+    "圣战戒指": {
+      "tier": "赤月",
+      "level": 34,
+      "attack": [
+        0,
+        7
+      ],
+      "defense": null,
+      "gold": 197,
+      "diamonds": 4,
+      "shop": null
+    },
+    "雷霆战戒": {
+      "tier": "雷霆",
+      "level": 40,
+      "attack": [
+        0,
+        8
+      ],
+      "defense": null,
+      "gold": 470,
+      "diamonds": 9,
+      "shop": null
+    },
+    "战神戒指": {
+      "tier": "战神",
+      "level": 48,
+      "attack": [
+        1,
+        9
+      ],
+      "defense": null,
+      "gold": 1178,
+      "diamonds": 18,
+      "shop": null
+    },
+    "王者战戒": {
+      "tier": "王者",
+      "level": 52,
+      "attack": [
+        1,
+        10
+      ],
+      "defense": null,
+      "gold": 3196,
+      "diamonds": 52,
+      "shop": null
+    },
+    "天龙战戒": {
+      "tier": "天龙",
+      "level": 60,
+      "attack": [
+        1,
+        11
+      ],
+      "defense": null,
+      "gold": 8648,
+      "diamonds": 130,
+      "shop": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "revision": "mengzhong-jade-portal-20261205",
+  "previousRevision": "mengzhong-flowing-portal-20261205",
+  "art_source": "host_image",
+  "route": "Codex built-in ImageGen",
+  "generationModel": null,
+  "estimateUsd": null,
+  "generatedMaster": "exec-a0beb964-e23c-450d-b58d-c07912122762.png",
+  "guideSources": {
+    "prompt.txt": "9810ffbf4e9a082249ce78e85556a581edc046c6eee08c7265edf21509ff3f06",
+    "master.png": "32bdc2c3a9cae9d51628c3d537b25a895b0a8be8eac0a4003d05b0d6481190ef",
+    "style-town.png": "a0581ea3368994f4028ce1e350751f145b4c9dfacca9259a408be59cd71df4df",
+    "style-paving.png": "016915fed38ac342164da58f3f745f0bb8f45f237dfac0fb5274ff879aa8b2da",
+    "style-shops.png": "6e426252a7012ab6680adf75056dc75e10e3f79ceafcae5b0d8ff575bea3c8a7"
+  },
+  "frameProcessing": "build_frames.py",
+  "atlasSha256": "fc04b80637f78393a5875eea6156c33c7f17e9f4914b4be563207bf51eb7d6c5",
+  "mapSha256": "f6a26348c5df358a0e06b3e8f55e5b2f461571b94401af28c9f6e3f498ba818d",
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-jade-portal-20261205.meta",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/directory.meta",
+      "sha256": "faaca7aa05f02832e0bb67de6cb31306f1891795f13b857fb1b800b3f2bc83eb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-jade-portal-20261205/portal.png",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/textures/portal.png",
+      "sha256": "317751a63044ccd76b998d34e7ba8c8539aefad927be089969315d89b5b501b1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-jade-portal-20261205/portal.png.meta",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/textures/portal.png.meta",
+      "sha256": "d9fbad6e1a7fc2c533202e90da8de25c5fda1caab5c4048e438dd949e11b84a8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-jade-portal-20261205/portal-current.png",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/textures/portal-current.png",
+      "sha256": "fc04b80637f78393a5875eea6156c33c7f17e9f4914b4be563207bf51eb7d6c5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-jade-portal-20261205/portal-current.png.meta",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/textures/portal-current.png.meta",
+      "sha256": "fc0ed58f04e544a9747dce2b60ccbb3c51566b434e8b690ca0277c53b724e0fd"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-jade-portal-20261205/installed-map.json",
+      "sha256": "f6a26348c5df358a0e06b3e8f55e5b2f461571b94401af28c9f6e3f498ba818d"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "dragon-giant-moth",
+  "subject": "Demon Dragon Giant Moth",
+  "identity": "An original broad-winged giant moth with angular rust-and-umber veined forewings, small tucked hindwings, an ochre-orange bristled head and thorax, a terracotta segmented abdomen, two feathery antennae, two dark hooked forelegs with pale chitin joints, and four bent olive-moss trailing legs. The hand-painted chitin, wing scallops and limbs use a substantial warm dark-brown contour.",
+  "pose": "Neutral hover, forewings open with the broad near wing extending left and the shorter far wing behind and above the head, foreclaws hanging, abdomen trailing left.",
+  "recap": "Demon Dragon Giant Moth (An original broad-winged giant moth with angular rust-and-umber veined forewings, small tucked hindwings, an ochre-orange bristled head and thorax, a terracotta segmented abdomen, two feathery antennae, two dark hooked forelegs with pale chitin joints, and four bent olive-moss trailing legs. The hand-painted chitin, wing scallops and limbs use a substantial warm dark-brown contour)",
+  "facing": "right",
+  "facing_parts": "head, compound eyes, insect mouthparts and thorax",
+  "view": "slightly elevated three-quarter view, facing screen right and slightly down-right",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../../../../../传奇图鉴/07_怪物/原始图像/mon22/frames/000030.png",
+    "sha256": "0a193b7a009ed540971e7663cb0c0514ecdc3675c39cfcb4367ba2b66f92deaf",
+    "what": "Catalog mon22 D3 standing frame, broad silhouette and color cues"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+    "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+    "what": "Project Zuma Guardian, camera, facing and sprite finish"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

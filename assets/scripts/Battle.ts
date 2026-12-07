@@ -1,22 +1,22 @@
 import { MAP_MONSTER_SPAWNS } from './MapMonsterSpawns';
 import { FIELD_ENTRANCE_CLEARANCE } from './FieldPopulation';
-import { circleFitsGrid, reachableGround } from './MapTerrain';
+import { circleFitsGrid, mengzhongNpcFootprints, reachableGround, segmentFitsGrid } from './MapTerrain';
 import type { fieldSpawnGround } from './MapTerrain';
 import { MONSTER_TEMPLATES, monsterTemplateForMap } from './MonsterTemplates';
-import { monsterAttackDurationMs } from './MonsterConfig';
+import { isStationaryMonster, monsterAttackDurationMs } from './MonsterConfig';
 const MONSTER_BULLETS=Object.values(MONSTER_TEMPLATES).map(m=>m.bullet);
 import { OriginalRandom } from './OriginalRandom';
-import { ACTIVE_SKILLS, GONGSHA_ATTACK_BONUS } from './SkillConfig';
+import { ACTIVE_SKILLS, gongshaAttackBonus } from './SkillConfig';
 import { HERO_ATTACK_ACTION_LOCK_MS, HERO_ATTACK_SECONDS, heroAttackPlaybackRate } from './HeroBasicAttack';
 import { AttributeItem, AttributeProfile, AttributeRange, CharacterAttributes, HealthRecovery, physicalDamage, crystalPhysicalDamage, resolveAttributes } from './CharacterAttributes';
 import { WarriorProgression, ProgressionSave, rollWarriorAttack, randomInt, crystalAttackIntervalMs } from './WarriorProgression';
+import { rollLuckAttack } from './WeaponLuckRules';
 import { ATTRIBUTE_TRIAL_SHEEP } from './AttributeTrial';
 import type { EconomyStore, RewardReceipt } from './EconomyStore';
 /** Engine-independent subset of the original FightModule. All distances are Unity world units. */
 export interface Point { x: number; y: number; spawnId?:string }
 export interface MapConfig {
     monsterSpawnSeed?:number;
-    starterMeadow?:boolean;
     fieldSpawnGround?:ReturnType<typeof fieldSpawnGround>;
     areaSpawnKinds?:ReadonlyMap<string,string>;
     areaSpawnLocations?:Record<string,Point[]>;
@@ -26,19 +26,30 @@ export interface CollisionGrid {
     columns:number; rows:number; cellWidth:number; cellHeight:number;
     originX:number; originY:number; passable:string[];
 }
-export interface MapConfig { niutoumoSpawns?: Point[]; niumoGuardSpawns?: Point[]; corpseKingSpawns?: Point[]; blackJawSpiderSpawns?: Point[]; huangquanLeaderSpawns?:Point[]; scorpionSpawns?:Point[]; fireDragonGodSpawns?: Point[]; demonDragonBladesmanSpawns?: Point[]; womaLeaderSpawns?: Point[]; magicDragonLordSpawns?: Point[]; zumaLeaderSpawns?: Point[]; blackMaggotSpawns?: Point[]; centipedeSpawns?: Point[]; id?:string; name?:string; revision?:string; collisionGrid?:CollisionGrid; scene?:any }
+export interface MapConfig { dragonMothSpawns?: Point[]; niutoumoSpawns?: Point[]; niumoGuardSpawns?: Point[]; corpseKingSpawns?: Point[]; blackJawSpiderSpawns?: Point[]; huangquanLeaderSpawns?:Point[]; scorpionSpawns?:Point[]; fireDragonGodSpawns?: Point[]; demonDragonBladesmanSpawns?: Point[]; womaLeaderSpawns?: Point[]; magicDragonLordSpawns?: Point[]; zumaLeaderSpawns?: Point[]; blackMaggotSpawns?: Point[]; centipedeSpawns?: Point[]; id?:string; name?:string; revision?:string; collisionGrid?:CollisionGrid; scene?:any }
 export interface MapConfig { blackJawSpiderSpawns?: Point[]; demonDragonBladesmanSpawns?: Point[]; womaLeaderSpawns?: Point[]; magicDragonLordSpawns?: Point[]; zumaLeaderSpawns?: Point[]; blackMaggotSpawns?: Point[]; centipedeSpawns?: Point[]; sheepSpawns?: Point[]; giantWormSpawns?: Point[]; flowerKissSpiderSpawns?: Point[]; evilCentipedeSpawns?: Point[]; steelFangSpiderNewSpawns?: Point[]; niumoKingSpawns?: Point[]; redSnakeSpawns?: Point[]; chickenSpawns?: Point[]; deerSpawns?: Point[]; zumaStatueSpawns?: Point[]; orcSpawns?: Point[]; womaWarlordSpawns?: Point[]; womaGuardSpawns?: Point[]; womaWarriorSpawns?: Point[]; scarecrowSpawns?: Point[]; width: number; height: number; heroSpawn: Point; wolfSpawns: Point[]; redBoarSpawns?: Point[]; zumaGuardianSpawns?: Point[]; whiteBoarSpawns?: Point[]; blackBoarSpawns?: Point[]; scorpionSnakeSpawns?: Point[]; hookCatSpawns?: Point[]; demonDragonBruiserSpawns?: Point[]; bloodZombieSpawns?: Point[]; hongmoPigGuardSpawns?: Point[]; hongmoLeaderSpawns?: Point[]; obstacles: Obstacle[]; seed: number }
-export type UnitKind = 'niumoGuard' | 'niutoumo' | 'corpseKing' | 'blackJawSpider' | 'huangquanLeader' | 'scorpion' | 'fireDragonGod' | 'demonDragonBladesman' | 'womaLeader' | 'magicDragonLord' | 'zumaLeader' | 'blackMaggot' | 'centipede' | 'sheep' | 'giantWorm' | 'flowerKissSpider' | 'evilCentipede' | 'steelFangSpiderNew' | 'niumoKing' | 'redSnake' | 'chicken' | 'deer' | 'zumaStatue' | 'orc' | 'womaWarlord' | 'womaGuard' | 'womaWarrior' | 'scarecrow' | 'hongmoPigGuard' | 'hongmoLeader' | 'bloodZombie' | 'hero' | 'wolf' | 'redBoar' | 'zumaGuardian' | 'whiteBoar' | 'blackBoar' | 'scorpionSnake' | 'hookCat' | 'demonDragonBruiser';
-export type State = 'idle' | 'run' | 'attack' | 'return' | 'die';
-type CriticalStats=Pick<CharacterAttributes,'criticalRateBps'|'criticalDamageBps'>;
+export type UnitKind = 'templeGuard' | 'giantScytheSpider' | 'fireLizard' | 'dragonMoth' | 'niumoGuard' | 'niutoumo' | 'corpseKing' | 'blackJawSpider' | 'huangquanLeader' | 'scorpion' | 'fireDragonGod' | 'demonDragonBladesman' | 'womaLeader' | 'magicDragonLord' | 'zumaLeader' | 'blackMaggot' | 'centipede' | 'sheep' | 'giantWorm' | 'flowerKissSpider' | 'evilCentipede' | 'steelFangSpiderNew' | 'niumoKing' | 'redSnake' | 'chicken' | 'deer' | 'zumaStatue' | 'orc' | 'womaWarlord' | 'womaGuard' | 'womaWarrior' | 'scarecrow' | 'hongmoPigGuard' | 'hongmoLeader' | 'bloodZombie' | 'hero' | 'wolf' | 'redBoar' | 'zumaGuardian' | 'whiteBoar' | 'blackBoar' | 'scorpionSnake' | 'hookCat' | 'demonDragonBruiser';
+export type State = 'idle' | 'run' | 'attack' | 'die';
+const MONSTER_KINDS:ReadonlySet<UnitKind>=new Set<UnitKind>([
+    'fireLizard',
+    'corpseKing','huangquanLeader','scorpion','fireDragonGod','zumaGuardian','zumaStatue',
+    'demonDragonBladesman','templeGuard','womaLeader','magicDragonLord','zumaLeader','redBoar','blackBoar',
+    'whiteBoar','blackMaggot','centipede','scorpionSnake','chicken','deer',
+    'redSnake','blackJawSpider','steelFangSpiderNew','evilCentipede','flowerKissSpider','giantWorm',
+    'sheep','wolf','hookCat','orc','scarecrow','womaWarlord',
+    'womaGuard','womaWarrior','niumoKing','bloodZombie','demonDragonBruiser','giantScytheSpider','hongmoPigGuard',
+    'niutoumo','niumoGuard','dragonMoth',
+]);
+type AttackModifiers=Pick<CharacterAttributes,'criticalRateBps'|'criticalDamageBps'|'monsterDamageBonusBps'>;
 export interface Unit extends Point {
     id: number; kind: UnitKind; unitId: number; hp: number; maxHp: number;
     attrs: Record<number,number>; radius: number; hurtRadius: number; speed: number;
     state: State; origin: Point; facing: number; target: number; timer: number;
     searchTimer: number; castPhase: 'none'|'windup'|'reload'; skill: any; alert: number; chase: number;
     defenseRange?:AttributeRange; attackRange?:AttributeRange; castSpeedBps?:number;
-    castIntervalMs?:number; lastAttackAt?:number; castAttack?:number; castCritical?:CriticalStats; nextAttackAt?:number; moveReadyAt?:number;
+    castIntervalMs?:number; lastAttackAt?:number; castAttack?:number; castModifiers?:AttackModifiers; nextAttackAt?:number; moveReadyAt?:number;
     experienceReward?:number; experienceGranted?:boolean;
+    regeneration?:{rateMilli:number;clock:HealthRecovery};
     economyKey?:string;economyGeneration?:number;deathPosition?:Readonly<Point>;
 }
 export interface BattleEvent {reward?:RewardReceipt}
@@ -53,18 +64,16 @@ interface Detour {
 }
 interface AutoBattleSearch {
     retryAfter:WeakMap<Unit,number>;
-    meadow:boolean;
     progress?:Point & {target:Unit; since:number};
 }
 const ROUTE_CELLS_PER_STEP=384;
 const MONSTER_SPAWN_RADIUS=4;
-const MEADOW_RADIUS=6.5;
-const MEADOW_EDGE=9.5;
 const SPAWN_SAMPLES=32;
 const GOLDEN_ANGLE=Math.PI*(3-Math.sqrt(5));
 const CARDINAL_STEPS=[[1,0],[-1,0],[0,1],[0,-1]] as const;
 const NO_MOVEMENT:Point={x:0,y:0};
-interface Bullet { source: number; target: number; meta: any; age: number; checks: number; validChecks: number; hits: Set<number>; position: Point; sword?: SwordStrike; attack?:number; critical?:CriticalStats }
+const MIN_MOVE_DIRECTION=.0001;
+interface Bullet { source: number; target: number; meta: any; age: number; checks: number; validChecks: number; hits: Set<number>; position: Point; sword?: SwordStrike; attack?:number; modifiers?:AttackModifiers }
 export const distance = (a: Point,b: Point) => Math.hypot(a.x-b.x,a.y-b.y);
 function inGladeView(viewer:Point,boss:Point){
     const dy=boss.y-viewer.y;
@@ -154,11 +163,14 @@ export class Battle {
     private detours=new WeakMap<Unit,Detour>();
     private routeStalls=new WeakMap<Unit,{blockedMs:number;avoidBodiesUntil:number}>();
     private obstacleGrid:CollisionGrid|null=null;
+    private readonly townNpcFootprints:Obstacle[];
     private routeBudget=ROUTE_CELLS_PER_STEP;
     private hunt:AutoBattleSearch|null=null;
+    private manualTarget:Unit|null=null;
     private navigationGround:ReturnType<typeof reachableGround>|null=null;
+    private arrivalGround:ReturnType<typeof reachableGround>|null=null;
+    private readonly fixedCampBodies:(Point & {radius:number})[];
     private waypoints:Point[]=[];
-    private walkProgress:Point & {since:number}={x:0,y:0,since:0};
     private equippedItems:AttributeItem[]=[];
     private progressionListeners=new Set<(save:ProgressionSave)=>void>();
 
@@ -170,8 +182,14 @@ export class Battle {
     private preparedSword:PreparedSwordAbility|null=null;private preparedSwordUntil=0;
     readonly stepMs:number; readonly searchMs:number;
     constructor(public data:any,public map:MapConfig,public readonly attributeProfile:AttributeProfile='legacy',public readonly progression=new WarriorProgression()) {
+        // Compose with terrain obstacles without mutating loaded map data or the visual scene.
+        this.townNpcFootprints=mengzhongNpcFootprints(map);
+        if(this.townNpcFootprints.length)this.map={...map,obstacles:[...map.obstacles,...this.townNpcFootprints]};
         this.attributes=resolveAttributes([],attributeProfile,progression.level);this.attackRange=[...this.attributes.attackRange];
         this.stepMs=Number(data.fightsettings.logicalFrameInterval);this.searchMs=Number(data.fightsettings.AlterJudgmentInterval);
+        this.fixedCampBodies=(map.fieldSpawnGround?MAP_MONSTER_SPAWNS[map.id]??[]:[])
+            .filter(row=>row.populationMode==='fixed'||isStationaryMonster(row.monsterId))
+            .map(row=>({...row.location,radius:monsterTemplateForMap(map.id,row.monsterId).radius}));
         this.restart(this.map.heroSpawn,this.map.monsterSpawnSeed);
     }
     get hero(){return this.units[0];}
@@ -195,9 +213,9 @@ export class Battle {
         }
         if(!path.length)return;
         this.setAutoBattle(false);
+        this.releaseTargetLock();
         this.detours.delete(hero);this.routeStalls.delete(hero);
         this.waypoints=path;
-        this.walkProgress={x:hero.x,y:hero.y,since:this.time};
     }
     private stopNavigation(){
         if(!this.waypoints.length)return;
@@ -207,31 +225,65 @@ export class Battle {
     private walkToWaypoint(hero:Unit,dt:number){
         const next=this.waypoints[0],remaining=distance(hero,next);
         const final=this.waypoints.length===1;
-        // A living unit can occupy the chosen point. Finish the approach within touching range.
-        const occupied=final&&remaining<3&&this.units.some(u=>u!==hero&&u.hp>0&&
-            distance(u,next)<(hero.radius+u.radius)*.82&&distance(u,hero)<=(hero.radius+u.radius)*.82+.12);
-        if(remaining<.04||occupied){
+        const blocker=this.units.find(u=>u!==hero&&u.hp>0&&distance(u,next)<(hero.radius+u.radius)*.82);
+        const touch=blocker?(hero.radius+blocker.radius)*.82:0;
+        const gap=blocker?distance(hero,blocker):0;
+        if(remaining<.04||(blocker&&(!final||gap<=touch+.12))){
             if(final)this.stopNavigation();
-            else this.waypoints.shift();
+            else{this.waypoints.shift();this.detours.delete(hero);}
             hero.state='idle';
             return;
         }
-        if(distance(hero,this.walkProgress)>.3)this.walkProgress={x:hero.x,y:hero.y,since:this.time};
-        else if(this.time-this.walkProgress.since>5000){this.stopNavigation();hero.state='idle';return;}
-        this.followRoute(hero,next,Math.min(dt,remaining*1000/hero.speed));
+        // Approach a body occupying the destination while keeping the original minimap target.
+        const approach=blocker?{x:blocker.x+(hero.x-blocker.x)*(touch+.06)/gap,
+            y:blocker.y+(hero.y-blocker.y)*(touch+.06)/gap}:next;
+        const direction=this.mapDirection(hero,approach,0,dt);
+        this.move(hero,direction,Math.min(dt,Math.hypot(direction.x,direction.y)*1000/hero.speed));
     }
     get autoBattleEnabled(){return this.hunt!==null;}
+    get lockedTarget(){
+        const target=this.manualTarget;
+        return target&&target.hp>0&&this.units[target.id]===target?target:null;
+    }
+    lockTarget(target:Unit){
+        const hero=this.hero;
+        if(this.result!=='playing'||hero.hp<=0||target===hero||target.hp<=0||this.units[target.id]!==target)return;
+        this.stopNavigation();
+        if(hero.target!==target.id||(hero.castPhase!=='none'&&!this.inRange(hero,target)))this.resetHeroTarget();
+        else if(this.hunt&&!this.manualTarget){
+            this.detours.delete(hero);this.routeStalls.delete(hero);
+        }
+        // A manual lock can leave a canceled swing immediately. Keep the next attack deadline.
+        if(hero.castPhase==='none')hero.moveReadyAt=0;
+        this.manualTarget=target;
+        hero.target=target.id;
+    }
+    releaseTargetLock(){
+        if(!this.manualTarget)return;
+        this.manualTarget=null;
+        this.resetHeroTarget();
+        this.hero.searchTimer=this.searchMs;
+    }
+    private resetHeroTarget(){
+        const hero=this.hero;
+        this.interrupt(hero);
+        hero.target=-1;
+        hero.searchTimer=0;
+        this.detours.delete(hero);this.routeStalls.delete(hero);
+    }
     setAutoBattle(enabled:boolean){
         if(enabled===this.autoBattleEnabled)return;
         const hero=this.hero;
         if(enabled&&(this.result!=='playing'||hero.hp<=0))return;
-        if(enabled)this.stopNavigation();
-        const meadow=!!this.map.starterMeadow && distance(hero,this.map.heroSpawn)<=MEADOW_EDGE+1;
-        this.hunt=enabled?{retryAfter:new WeakMap(),meadow}:null;
+        if(enabled){
+            this.releaseTargetLock();
+            this.stopNavigation();
+        }
+        this.hunt=enabled?{retryAfter:new WeakMap()}:null;
         this.detours.delete(hero);this.routeStalls.delete(hero);
         hero.searchTimer=enabled?this.searchMs:0;
         const target=this.units[hero.target];
-        if(!enabled&&hero.hp>0&&target&&distance(hero,target)>hero.alert){
+        if(!enabled&&!this.lockedTarget&&hero.hp>0&&target&&distance(hero,target)>hero.alert){
             this.interrupt(hero);hero.target=-1;
         }
     }
@@ -248,7 +300,9 @@ export class Battle {
                 value.attackSpeedBps=10000000/value.attackIntervalMs;
             }
             value.dropRateBonusBps+=bonus.equipmentDropBonusBps;
-            value.criticalRateBps=Math.min(10000,value.criticalRateBps+(bonus.criticalRateBonusBps??0));
+            value.monsterDamageBonusBps+=this.economy.bestiaryBonusBps??0;
+            value.moveSpeedBonusBps=bonus.moveSpeedBonusBps;
+            value.criticalRateBps=Math.min(10000,value.criticalRateBps+bonus.criticalRateBonusBps);
         }
         this.applyAttributes(value);
     }
@@ -274,37 +328,37 @@ export class Battle {
     applyAttributes(value:CharacterAttributes){
         this.attributes={...value,attackRange:[...value.attackRange],defenseRange:[...value.defenseRange]};
         this.attackRange=[...value.attackRange];
+        const h=this.hero;
+        h.speed=h.attrs[5]/100*(10000+value.moveSpeedBonusBps)/10000;
         if(this.attributeProfile!=='classic'&&!this.economy)return;
-        const h=this.hero;h.maxHp=value.maxHp;h.hp=Math.min(h.hp,h.maxHp);h.defenseRange=[...value.defenseRange];
+        h.maxHp=value.maxHp;h.hp=Math.min(h.hp,h.maxHp);h.defenseRange=[...value.defenseRange];
         if(this.economy&&this.attributeProfile==='legacy')h.attrs[22]=Math.floor((value.defenseRange[0]+value.defenseRange[1])/2);
         h.attrs[4]=value.maxHp;h.attrs[6]=value.attackSpeedBps-10000;
         if(h.hp<=0||h.hp===h.maxHp)this.recovery.reset();
     }
-    /** Original map cells stay authoritative; art does not determine collisions. */
+    /** Terrain cells plus small placed town NPC footprints. */
     canOccupy(x:number,y:number,radius=0):boolean {
-        return circleFitsGrid(this.map.collisionGrid,x,y,radius);
+        return circleFitsGrid(this.map.collisionGrid,x,y,radius)
+            &&this.townNpcFootprints.every(npc=>Math.hypot(x-npc.x,y-npc.y)+1e-7>=npc.radius+radius);
     }
     private isStarterGladeBoss(u:Unit){
         return this.map.id==='squareForest'&&MONSTER_TEMPLATES[u.kind]?.category==='boss'&&distance(u.origin,this.map.heroSpawn)<=10;
     }
-    private meadowHuntLevel(u:Unit):number|null{
-        if(!this.map.starterMeadow)return null;
-        const slot=u.kind==='sheep'?this.map.sheepSpawns?.[0]:u.kind==='deer'?this.map.deerSpawns?.[0]
-            :u.kind==='orc'?this.map.orcSpawns?.[0]:undefined;
-        if(!slot?.spawnId || u.origin.spawnId!==slot.spawnId)return null;
-        return u.kind==='orc'?4:1;
+    private getArrivalGround(){
+        const radius=this.hero.radius;
+        return this.arrivalGround??=(this.map.fieldSpawnGround?.radius===radius
+            ?this.map.fieldSpawnGround:reachableGround(this.map,radius));
     }
     randomArrivalPoint(random:()=>number=Math.random,economy=this.economy):Point {
         const {map,hero}=this;
+        const ground=this.getArrivalGround();
         const monsters=this.units.slice(1);
         // Only the starter glade has an encounter visible from the map entrance.
         const starterBoss=monsters.find(u=>this.isStarterGladeBoss(u));
         const showGlade=starterBoss&&starterBoss.hp>0&&(!economy||!starterBoss.origin.spawnId
             ||economy.spawnState(starterBoss.origin.spawnId).availableAt<=economy.now());
         const canArrive=(point:Point,radius:number,monsterBuffer:number)=>{
-            if(Math.abs(point.x)+radius>map.width/2||Math.abs(point.y)+radius>map.height/2)return false;
-            if(!this.canOccupy(point.x,point.y,radius))return false;
-            if(map.obstacles.some(obstacle=>distance(point,obstacle)<radius+obstacle.radius))return false;
+            if(!ground.contains(point,radius))return false;
             return !monsters.some(monster=>{
                 let clearance=radius+monster.radius+monsterBuffer;
                 // The starter glade is in view from the entrance. Leave its boss idle on arrival.
@@ -313,13 +367,6 @@ export class Battle {
                 return distance(point,monster)<clearance;
             });
         };
-        if(map.starterMeadow){
-            for(let i=0;i<64;i++){
-                const point={x:map.heroSpawn.x+(random()-random())*2.5,y:map.heroSpawn.y+(random()-random())*2.5};
-                if(canArrive(point,hero.radius+.35,2))return point;
-            }
-            if(canArrive(map.heroSpawn,hero.radius+.35,2))return {...map.heroSpawn};
-        }
         // Prefer a safe view of the living starter boss within the usual randomized centre.
         let firstSafe:Point|undefined;
         // A scattered camp can leave only a small part of the opening view clear.
@@ -337,9 +384,51 @@ export class Battle {
         if(canArrive(map.heroSpawn,hero.radius,0))return {...map.heroSpawn};
         throw new Error('地图暂无可用落点');
     }
-    private routeGrid():CollisionGrid|null {
+    useRandomScroll(random=Math.random){
+        const {destination,commit}=this.prepareRandomScroll(random);
+        commit();
+        return destination;
+    }
+    prepareRandomScroll(random=Math.random){
+        const {hero,economy,map}=this;
+        if(this.result!=='playing'||hero.hp<=0||!economy)throw new Error('当前无法使用随机卷轴');
+        if(!economy.randomScrolls)throw new Error('随机卷轴不足');
+        const ground=this.getArrivalGround(), radius=hero.radius+.35;
+        // Reserve space for the portrait camera, including its upward offset from the hero.
+        const limitX=map.width/2-Math.min(11,map.width/3);
+        const limitY=map.height/2-Math.min(18,map.height/3);
+        const living=this.units.slice(1).filter(unit=>unit.hp>0);
+        let destination:Point|undefined;
+        for(let attempt=0;attempt<128&&ground.count;attempt++){
+            const point=ground.point(Math.floor(random()*ground.count));
+            if(Math.abs(point.x)>limitX||Math.abs(point.y)>limitY)continue;
+            if(map.fieldSpawnGround&&map.fieldSpawnGround.distanceToExterior(point)<5)continue;
+            if(distance(hero,point)<3||!ground.contains(point,radius))continue;
+            if(living.some(unit=>distance(unit,point)<Math.max(radius+unit.radius+2,
+                MONSTER_TEMPLATES[unit.kind]?.category==='boss'?unit.alert+.35:0)))continue;
+            destination=point;
+            break;
+        }
+        if(!destination)throw new Error('地图暂无可用落点');
+
+        let committed=false;
+        return {destination,commit:()=>{
+            if(committed||this.hero!==hero||this.result!=='playing'||hero.hp<=0)throw new Error('当前无法使用随机卷轴');
+            // Commit the inventory change before moving the living hero in the same battle.
+            economy.useRandomScroll();
+            committed=true;
+            this.setInput(0,0);
+            this.stopNavigation();
+            this.manualTarget=null;
+            this.resetHeroTarget();
+            hero.searchTimer=this.searchMs;
+            if(this.hunt)this.hunt={retryAfter:new WeakMap()};
+            hero.x=destination.x;hero.y=destination.y;
+        }};
+    }
+    private routeGrid(includeOpenGround=false):CollisionGrid|null {
         if(this.map.collisionGrid)return this.map.collisionGrid;
-        if(!this.map.obstacles.length)return null;
+        if(!includeOpenGround&&!this.map.obstacles.length)return null;
         if(!this.obstacleGrid){
             const columns=Math.ceil(this.map.width*2),rows=Math.ceil(this.map.height*2);
             this.obstacleGrid={columns,rows,originX:-this.map.width/2,originY:this.map.height/2,
@@ -358,7 +447,32 @@ export class Battle {
         for(let i=1;i<=steps;i++)if(!this.routeStandable({x:from.x+dx*i/steps,y:from.y+dy*i/steps},u,avoidBodies))return false;
         return true;
     }
+    private clearNavigationWalk(from:Point,to:Point,u:Unit,g:CollisionGrid){
+        const dx=to.x-from.x,dy=to.y-from.y,lengthSquared=dx*dx+dy*dy;
+        for(const other of this.units){
+            if(other===u||other.hp<=0)continue;
+            const x=from.x-other.x,y=from.y-other.y;
+            const nearest=lengthSquared?clamp(-(x*dx+y*dy)/lengthSquared,0,1):0;
+            // If a moving monster is already touching the hero, allow a step away from it.
+            if(from===u&&nearest===0&&lengthSquared)continue;
+            const radius=(other.radius+u.radius)*.82;
+            if((x+nearest*dx)**2+(y+nearest*dy)**2<radius*radius-1e-8)return false;
+        }
+        return this.clearWalk(from,to,u,g,false);
+    }
     private monsterSpawnPoint(unit:Unit,initial:boolean):Point|null {
+        if(isStationaryMonster(unit.kind)){
+            const home=unit.origin;
+            return this.canOccupy(home.x,home.y,unit.radius)&&!this.units.some(other=>other!==unit&&other.hp>0&&distance(other,home)<unit.radius+other.radius)?{...home}:null;
+        }
+        // Fixed encounter slots keep their authored camps instead of sampling the whole field.
+        const fixed=unit.origin.spawnId&&MAP_MONSTER_SPAWNS[this.map.id]?.some(row=>row.spawnId===unit.origin.spawnId&&row.monsterId===unit.kind&&row.populationMode==='fixed');
+        if(fixed){
+            const home=unit.origin;
+            if(initial&&distance(home,this.map.heroSpawn)<FIELD_ENTRANCE_CLEARANCE)return null;
+            if(!this.canOccupy(home.x,home.y,unit.radius)||this.map.fieldSpawnGround&&!this.map.fieldSpawnGround.contains(home,unit.radius))return null;
+            return this.units.some(other=>other!==unit&&other.hp>0&&distance(other,home)<unit.radius+other.radius)?null:{...home};
+        }
         if(this.map.fieldSpawnGround)return this.fieldSpawnPoint(unit,initial);
         const anchor=unit.origin,entrance=this.map.heroSpawn,grid=this.routeGrid();
         const openingBoss=initial&&this.isStarterGladeBoss(unit);
@@ -380,29 +494,16 @@ export class Battle {
     private fieldSpawnPoint(unit:Unit,initial:boolean):Point|null {
         const ground=this.map.fieldSpawnGround;
         const boss=MONSTER_TEMPLATES[unit.kind].category==='boss';
-        let sites=boss?ground.bossSites:ground.normalSites;
-        const meadowLevel=this.meadowHuntLevel(unit);
-        if(this.map.starterMeadow){
-            sites=sites.filter(site=>{
-                const dx=site.x-this.map.heroSpawn.x,dy=site.y-this.map.heroSpawn.y,radius=Math.hypot(dx,dy);
-                if(meadowLevel!==null){
-                    if(dx>0 || dy<0)return false;
-                    return meadowLevel===1 ? radius>=4.5 && radius<=MEADOW_RADIUS : radius>=7 && radius<=MEADOW_EDGE;
-                }
-                // The forest has open boss ground to the east and south of the grazing area.
-                if(boss)return unit.origin.spawnId===this.map.evilCentipedeSpawns?.[0]?.spawnId
-                    ? dx>unit.alert+2 : dy<-(unit.alert+2);
-                return radius>MEADOW_EDGE+unit.alert+2;
-            });
-        }
+        const sites=boss?ground.bossSites:ground.normalSites;
         if(!sites.length)return null;
         // The preview and the loaded scene must score the same opening layout.
         const player=initial?this.map.heroSpawn:this.hero;
         const bodyClearance=unit.radius+this.hero.radius+.35;
-        const clearance=meadowLevel!==null ? unit.radius+this.hero.radius+2
-            : Math.max(FIELD_ENTRANCE_CLEARANCE,unit.radius+this.hero.radius+2,unit.alert+.35);
+        const clearance=Math.max(FIELD_ENTRANCE_CLEARANCE,unit.radius+this.hero.radius+2,unit.alert+.35);
         const score=(p:Point,playerClearance:number)=>{
             if(distance(p,player)<playerClearance||!ground.contains(p,unit.radius))return -1;
+            // Keep authored encounter slots available when other species are placed first.
+            if(this.fixedCampBodies.some(home=>distance(p,home)<unit.radius+home.radius))return -1;
             let gap=initial?Infinity:distance(p,unit.origin);
             for(const other of this.units){
                 if(other===this.hero||other===unit||other.hp<=0)continue;
@@ -462,25 +563,59 @@ export class Battle {
     private cellCenter(id:number,g:CollisionGrid):Point {
         return {x:g.originX+(id%g.columns+.5)*g.cellWidth,y:g.originY-(Math.floor(id/g.columns)+.5)*g.cellHeight};
     }
-    private mapDirection(u:Unit,target:Point,reach=0):Point {
-        const direct={x:target.x-u.x,y:target.y-u.y},g=this.routeGrid();
+    private mapDirection(u:Unit,target:Point,reach=0,navigationDt?:number,hunting=false):Point {
+        const navigating=navigationDt!==undefined;
         const avoidBodies=(this.routeStalls.get(u)?.avoidBodiesUntil||0)>this.time;
-        if(!g||this.clearWalk(u,target,u,g,avoidBodies))return direct;
+        const direct={x:target.x-u.x,y:target.y-u.y},g=this.routeGrid(navigating||(hunting&&avoidBodies));
+        if(!g)return direct;
+        const navigationClear=navigating?(from:Point,to:Point)=>this.clearNavigationWalk(from,to,u,g):undefined;
+        const huntClear=hunting?(from:Point,to:Point)=>avoidBodies
+            ?this.clearNavigationWalk(from,to,u,g):this.clearWalk(from,to,u,g,false):undefined;
+        let search=this.detours.get(u);
+        if(navigationClear){
+            if(search){
+                if(navigationClear(u,target)){this.detours.delete(u);return direct;}
+            }else if(navigationDt!==undefined){
+                const step=Math.min(1,u.speed*navigationDt/(1000*distance(u,target)));
+                if(navigationClear(u,{x:u.x+direct.x*step,y:u.y+direct.y*step}))return direct;
+            }
+        }else if(huntClear?huntClear(u,target):this.clearWalk(u,target,u,g,avoidBodies))return direct;
         const cell=(p:Point)=>Math.floor((g.originY-p.y)/g.cellHeight)*g.columns+Math.floor((p.x-g.originX)/g.cellWidth);
         const start=cell(u),goal=cell(target);
-        let search=this.detours.get(u);
         if(!search||search.grid!==g||search.radius!==u.radius||search.reach!==reach||
             (search.goal!==goal&&distance(search.target,target)>reach/2)||
             (search.path===null&&search.start!==start)||(search.retryAt&&this.time>=search.retryAt)){
             search={grid:g,radius:u.radius,start,goal,target:{x:target.x,y:target.y},reach,
                 queue:[start],parent:new Map([[start,-1]]),head:0,path:null,retryAt:0};
-            if(u===this.hero&&this.hunt)search.towardGoal=[];
+            if(navigating||(u===this.hero&&this.hunt))search.towardGoal=[];
             this.detours.set(u,search);
         }
         if(search.retryAt)return NO_MOVEMENT;
-        if(!search.path)this.findDetourCell(search,u,avoidBodies);
+        if(!search.path)this.findDetourCell(search,u,avoidBodies,navigationClear,huntClear);
         const path=search.path;
         if(!path)return NO_MOVEMENT;
+        if(huntClear){
+            // Crossing a cell boundary doesn't mean the hero can already turn the corner.
+            if(path.length&&distance(u,this.cellCenter(path[path.length-1],g))<MIN_MOVE_DIRECTION)path.pop();
+            const lookAhead=Math.ceil(u.speed*this.stepMs/(1000*Math.min(g.cellWidth,g.cellHeight)));
+            for(let i=Math.max(0,path.length-1-lookAhead);i<path.length;i++){
+                const next=this.cellCenter(path[i],g);
+                if(!huntClear(u,next))continue;
+                path.length=i+1;
+                return {x:next.x-u.x,y:next.y-u.y};
+            }
+            this.detours.delete(u);
+            return NO_MOVEMENT;
+        }
+        if(navigationClear){
+            if(path.length&&distance(u,this.cellCenter(path[path.length-1],g))<.04)path.pop();
+            if(path.length){
+                const next=this.cellCenter(path[path.length-1],g);
+                if(navigationClear(u,next))return {x:next.x-u.x,y:next.y-u.y};
+            }
+            this.detours.delete(u);
+            return NO_MOVEMENT;
+        }
         if(path[path.length-1]===start)path.pop();
         const here=this.cellCenter(start,g);
         if(!path.length){this.detours.delete(u);return {x:here.x-u.x,y:here.y-u.y};}
@@ -490,20 +625,28 @@ export class Battle {
         if(!this.clearWalk(u,next,u,g,avoidBodies))next=here;
         return {x:next.x-u.x,y:next.y-u.y};
     }
-    private findDetourCell(search:Detour,u:Unit,avoidBodies:boolean){
+    private findDetourCell(search:Detour,u:Unit,avoidBodies:boolean,navigationClear?:(a:Point,b:Point)=>boolean,
+        huntClear?:(a:Point,b:Point)=>boolean){
         const {grid:g,start,goal,target,reach,queue,parent}=search;
         const origin=this.cellCenter(start,g),margin=search.towardGoal?Infinity:Math.max(u.chase,reach)+Math.max(g.cellWidth,g.cellHeight);
+        const canWalk=navigationClear??huntClear,canUseStartCenter=huntClear?.(u,origin);
         const left=Math.min(origin.x,target.x)-margin,right=Math.max(origin.x,target.x)+margin;
         const bottom=Math.min(origin.y,target.y)-margin,top=Math.max(origin.y,target.y)+margin;
         // A stationary target can take several ticks to route around a large wall.
         let allowance=Math.min(96,this.routeBudget);
         while((search.head<queue.length||search.towardGoal?.length)&&allowance>0){
             allowance--;this.routeBudget--;
-            const id=search.towardGoal?.pop()??queue[search.head++],point=this.cellCenter(id,g);
-            if(id===goal||distance(point,target)<=reach||
-                (!reach&&distance(point,target)<=Math.hypot(g.cellWidth,g.cellHeight)&&this.clearWalk(point,target,u,g,avoidBodies))){
+            const id=search.towardGoal?.pop()??queue[search.head++];
+            const point=canWalk&&id===start?u:this.cellCenter(id,g);
+            const remaining=distance(point,target),near=remaining<=Math.hypot(g.cellWidth,g.cellHeight);
+            const atDestination=navigationClear?near&&navigationClear(point,target):reach>0
+                ?remaining<=reach&&this.clearAttack(point,target)
+                :id===goal||(near&&this.clearWalk(point,target,u,g,avoidBodies));
+            if(atDestination){
                 search.path=[];
                 for(let n=id;n!==start;n=parent.get(n)!)search.path.push(n);
+                if(huntClear&&search.path.length&&!huntClear(u,this.cellCenter(search.path[search.path.length-1],g)))
+                    search.path.push(start);
                 search.parent.clear();search.queue.length=0;if(search.towardGoal)search.towardGoal.length=0;return;
             }
             const row=Math.floor(id/g.columns),col=id%g.columns;
@@ -511,25 +654,34 @@ export class Battle {
                 const c=col+dc,r=row+dr,n=r*g.columns+c;
                 if(c<0||c>=g.columns||r<0||r>=g.rows||parent.has(n)||g.passable[r][c]!=='1')continue;
                 const p=this.cellCenter(n,g);
-                if(p.x<left||p.x>right||p.y<bottom||p.y>top||!this.routeStandable(p,u,avoidBodies))continue;
+                if(p.x<left||p.x>right||p.y<bottom||p.y>top)continue;
+                if(canWalk){
+                    if(!canWalk(point,p)&&!(id===start&&canUseStartCenter&&canWalk(origin,p)))continue;
+                }else if(!this.routeStandable(p,u,avoidBodies))continue;
                 parent.set(n,id);
                 // Explore approaching cells first on long hunts; keep the others for routes around walls.
-                if(search.towardGoal&&distance(p,target)<distance(point,target))search.towardGoal.push(n);
+                if(search.towardGoal&&distance(p,target)<remaining)search.towardGoal.push(n);
                 else queue.push(n);
             }
         }
         if(search.head===queue.length&&!search.towardGoal?.length)search.retryAt=this.time+this.searchMs;
     }
-    private followRoute(u:Unit,target:Point,dt:number,reach=0){
-        const direction=this.mapDirection(u,target,reach),x=u.x,y=u.y;
-        this.move(u,direction,dt);
-        const stalled=(direction.x!==0||direction.y!==0)&&Math.hypot(u.x-x,u.y-y)<u.speed*dt/10000;
+    private followRoute(u:Unit,target:Point,dt:number,reach=0,hunting=false){
+        const direction=this.mapDirection(u,target,reach,undefined,hunting),x=u.x,y=u.y;
+        const remaining=Math.hypot(direction.x,direction.y);
+        const moveDt=hunting?Math.min(dt,remaining*1000/u.speed):dt;
+        this.move(u,direction,moveDt);
+        const moved=Math.hypot(u.x-x,u.y-y);
+        if(hunting&&moved<.00001)u.state='idle';
+        const progress=hunting&&remaining>0?((u.x-x)*direction.x+(u.y-y)*direction.y)/remaining:moved;
+        const stalled=remaining>0&&progress<u.speed*moveDt/10000;
         let watch=this.routeStalls.get(u);
         if(!watch&&!stalled)return;
         if(!watch){watch={blockedMs:0,avoidBodiesUntil:0};this.routeStalls.set(u,watch);}
         watch.blockedMs=stalled?watch.blockedMs+dt:0;
         if(watch.blockedMs>=this.searchMs){
-            watch.blockedMs=0;watch.avoidBodiesUntil=this.time+2*this.searchMs;this.detours.delete(u);
+            // Keep avoiding the blocking bodies through this hunt, including while the route is being planned.
+            watch.blockedMs=0;watch.avoidBodiesUntil=hunting?Infinity:this.time+2*this.searchMs;this.detours.delete(u);
         }
     }
     get enemyCount(){return this.units.length-1;}
@@ -557,6 +709,7 @@ export class Battle {
     restart(heroSpawn=this.map.heroSpawn,spawnSeed=this.map.fieldSpawnGround?Math.floor(Math.random()*0x80000000):this.map.monsterSpawnSeed){
         this.stopNavigation();
         this.setAutoBattle(false);
+        this.manualTarget=null;
         this.recovery.reset();
         this.respawns.clear();this.cooldowns={kaitian:0,zhuri:0,liehuo:0};this.rng=new OriginalRandom(this.map.seed);this.time=0;this.kills=0;this.result='playing';this.input={x:0,y:0};this.events=[];this.bullets=[];
         // Keep the subtractive generator's seed in its positive initialization range.
@@ -566,7 +719,7 @@ export class Battle {
         this.units=[this.create(0,'hero',heroSpawn)];
         this.headingDegrees=0;
         if(this.attributeProfile==='classic'){this.applyAttributes(this.attributes);this.hero.hp=this.hero.maxHp;}
-        for(const kind of ['corpseKing','huangquanLeader','scorpion','fireDragonGod','zumaGuardian','zumaStatue','demonDragonBladesman','womaLeader','magicDragonLord','zumaLeader','redBoar','blackBoar','whiteBoar','blackMaggot','centipede','scorpionSnake','chicken','deer','redSnake','blackJawSpider','steelFangSpiderNew','evilCentipede','flowerKissSpider','giantWorm','sheep','wolf','hookCat','orc','scarecrow','womaWarlord','womaGuard','womaWarrior','niumoKing','bloodZombie','demonDragonBruiser','hongmoPigGuard','niutoumo','niumoGuard'] as const)
+        for(const kind of MONSTER_KINDS)
             for(const point of this.map[kind+'Spawns']||[]){
                 const unit=this.create(this.units.length,kind,point);
                 if(this.map.monsterSpawnSeed!==undefined){
@@ -614,12 +767,15 @@ export class Battle {
                 attrs[4]=ATTRIBUTE_TRIAL_SHEEP.hp;attrs[3]=ATTRIBUTE_TRIAL_SHEEP.attack[0];attrs[8]=0;attrs[10]=5000;
             }
         }
+        if(isStationaryMonster(kind))attrs[5]=0;
         const trialSheep=this.attributeProfile==='classic'&&this.map.id==='attributeTrial'&&kind==='sheep';
         const result:Unit={id,kind,unitId:monster?monster.unitId:unitId,x:p.x,y:p.y,origin:{...p},hp:attrs[4],maxHp:attrs[4],attrs,
             radius:monster?monster.radius:meta.volume/100,hurtRadius:monster?monster.hurtRadius:meta.damage_volume/100,speed:attrs[5]/100,
             state:'idle',facing:kind==='hero'?1:-1,target:-1,timer:0,searchTimer:0,castPhase:'none',
             skill:trialSheep?{...monster.skill,delayTime:ATTRIBUTE_TRIAL_SHEEP.delayTime,reloadTime:ATTRIBUTE_TRIAL_SHEEP.reloadTime}:monster?{...monster.skill,reloadTime:Math.max(0,monster.attackIntervalMs-monster.skill.delayTime)}:this.data.skill.find((v:any)=>v.id===meta.skill),
             ...(reference?{attackRange:[...reference.attack] as AttributeRange}:{}),
+            ...(monster?.defenseRange?{defenseRange:[...monster.defenseRange] as AttributeRange}:{}),
+            ...(monster?.regenPerSecond?{regeneration:{rateMilli:monster.regenPerSecond*1000,clock:new HealthRecovery()}}:{}),
             ...(trialSheep?{attackRange:[...ATTRIBUTE_TRIAL_SHEEP.attack] as AttributeRange,defenseRange:[...ATTRIBUTE_TRIAL_SHEEP.defense] as AttributeRange,experienceReward:ATTRIBUTE_TRIAL_SHEEP.experience,experienceGranted:false}:{}),
             alert:kind==='hero'?Number(this.data.fightsettings.playerAlterRange.split('|')[0])/100:this.data.monster[0].alert_range/100,
             chase:kind==='hero'?6:this.data.monster[0].chase_range/100};
@@ -655,6 +811,7 @@ export class Battle {
             const dx=target.x-strike.origin.x,dy=target.y-strike.origin.y;
             const along=dx*strike.direction.x+dy*strike.direction.y,side=Math.abs(dx*strike.direction.y-dy*strike.direction.x);
             if(along<=0||along>CISHA.range+target.hurtRadius||side>CISHA.halfWidth+target.hurtRadius)continue;
+            if(!this.clearAttack(strike.origin,target))continue;
             this.applyHit(source,target,meta,'cisha');
         }
     }
@@ -667,7 +824,20 @@ export class Battle {
         }
         return a.radius+b.radius+a.skill.range/100;
     }
-    private inRange(a:Unit,b:Unit,ability?:SwordAbility){return distance(a,b)<=this.attackDistance(a,b,ability);}
+    private clearAttack(from:Point,to:Point):boolean {
+        const {collisionGrid,obstacles}=this.map;
+        if(collisionGrid&&!segmentFitsGrid(collisionGrid,from,to))return false;
+        if(!obstacles.length)return true;
+        const dx=to.x-from.x, dy=to.y-from.y, lengthSquared=dx*dx+dy*dy||1;
+        return obstacles.every(obstacle=>{
+            const x=obstacle.x-from.x, y=obstacle.y-from.y;
+            const t=clamp((x*dx+y*dy)/lengthSquared,0,1);
+            return (x-dx*t)**2+(y-dy*t)**2>=obstacle.radius**2;
+        });
+    }
+    private inRange(a:Unit,b:Unit,ability?:SwordAbility){
+        return distance(a,b)<=this.attackDistance(a,b,ability)&&this.clearAttack(a,b);
+    }
     private interrupt(u:Unit){
         if(u.kind==='hero'&&this.swordStrike){this.emit('attack-cancel',u.id,{ability:this.swordStrike.ability});this.swordStrike=null;}
         u.castPhase='none';u.timer=0;u.state='idle';
@@ -679,7 +849,6 @@ export class Battle {
         if(current&&current.hp>0&&distance(u,current)<=u.alert)return;
         if(u.kind!=='hero'){
             const hero=this.hero;
-            if(this.meadowHuntLevel(u)!==null && hero.target!==u.id && u.hp===u.maxHp){u.target=-1;return;}
             u.target=hero.hp>0&&distance(u,hero)<=u.alert?hero.id:-1;
             return;
         }
@@ -689,7 +858,6 @@ export class Battle {
     private scanForAutoBattle(hero:Unit,hunt:AutoBattleSearch){
         const current=this.units[hero.target];
         let best=current?.hp>0?current:undefined;
-        if(hunt.meadow && !best && hero.hp<hero.maxHp){hero.target=-1;return;}
         if(best){
             const progress=hunt.progress,route=this.detours.get(hero);
             const inRange=this.inRange(hero,best);
@@ -708,7 +876,6 @@ export class Battle {
         let nearest=best?hero.alert:Infinity;
         for(const enemy of this.units){
             if(enemy===hero||enemy.hp<=0||(hunt.retryAfter.get(enemy)??0)>this.time)continue;
-            if(hunt.meadow && (this.meadowHuntLevel(enemy)??Infinity)>this.progression.level)continue;
             const range=distance(hero,enemy);
             if(range<nearest){best=enemy;nearest=range;}
         }
@@ -719,7 +886,8 @@ export class Battle {
         hero.target=best?.id??-1;
     }
     private move(u:Unit,dir:Point,dt:number){
-        const n=Math.hypot(dir.x,dir.y);if(n<.0001){u.state='idle';return;}
+        if(isStationaryMonster(u.kind)){u.state='idle';return;}
+        const n=Math.hypot(dir.x,dir.y);if(n<MIN_MOVE_DIRECTION){u.state='idle';return;}
         const speed=u.speed*dt/1000,dx=dir.x/n*speed,dy=dir.y/n*speed;
         let x=clamp(u.x+dx,-this.map.width/2+u.radius,this.map.width/2-u.radius);
         let y=clamp(u.y+dy,-this.map.height/2+u.radius,this.map.height/2-u.radius);
@@ -777,14 +945,14 @@ export class Battle {
             const dx=target.x-u.x,dy=target.y-u.y,len=Math.hypot(dx,dy);
             if(len>.00001)this.headingDegrees=Math.atan2(dy,dx)*180/Math.PI;
             const ability=this.nextAbility();
-            u.attrs[3]=this.attributeProfile==='classic'?rollWarriorAttack(this.attackRange,this.random):this.attackRange[0]+Math.floor(this.random()*(this.attackRange[1]-this.attackRange[0]+1));
+            u.attrs[3]=this.attributeProfile==='classic'?rollWarriorAttack(this.attackRange,this.random):rollLuckAttack(this.attackRange,this.economy?.equippedAttackLuck??0,this.random);
             // The ordinary swing occupies the cisha slot. Lock both procs and attack power at windup.
             const ordinary=ability==='cisha';
             const gongsha=ordinary&&this.gongshaEnabled&&this.rollSwordPassive('gongsha');
             const cisha=ordinary&&this.cishaEnabled&&this.rollSwordPassive('cisha');
-            u.castAttack=u.attrs[3]+(gongsha?GONGSHA_ATTACK_BONUS:0);
-            const {criticalRateBps,criticalDamageBps}=this.attributes;
-            u.castCritical={criticalRateBps,criticalDamageBps};
+            u.castAttack=u.attrs[3]+(gongsha?gongshaAttackBonus(this.economy?.level('gongsha')??1):0);
+            const {criticalRateBps,criticalDamageBps,monsterDamageBonusBps}=this.attributes;
+            u.castModifiers={criticalRateBps,criticalDamageBps,monsterDamageBonusBps};
             if(ability==='liehuo')this.liehuoReadyUntil=0;
             if(ability==='kaitian'||ability==='zhuri'){this.preparedSword=null;this.preparedSwordUntil=0;}
             this.swordStrike={ability,origin:{x:u.x,y:u.y},direction:len>1e-5?{x:dx/len,y:dy/len}:{x:u.facing,y:0},cishaEnabled:cisha};
@@ -807,7 +975,7 @@ export class Battle {
                 const meta=u.kind==='hero'&&id===10001001?{...original,dmg:10000}:original;
                 this.bullets.push({source:u.id,target:target.id,meta,age:0,checks:0,validChecks:0,hits:new Set(),
                     position:meta.decType===2?{x:target.x,y:target.y}:{x:u.x,y:u.y},
-                    sword:u.kind==='hero'&&id===10001001?this.swordStrike:undefined,attack:u.kind==='hero'?u.castAttack:undefined,critical:u.castCritical});
+                    sword:u.kind==='hero'&&id===10001001?this.swordStrike:undefined,attack:u.kind==='hero'?u.castAttack:undefined,modifiers:u.castModifiers});
             }
             if(u.kind==='hero'){this.emit('attack-release',u.id,{ability:this.swordStrike?.ability});if(this.swordStrike&&this.swordStrike.ability!=='cisha')this.cooldowns[this.swordStrike.ability]=this.time+this.activeSkills[this.swordStrike.ability].cooldownMs;this.swordStrike=null;}
             u.castPhase='reload';u.timer=Math.trunc(u.skill.reloadTime/(1+(u.attrs[6]||0)/10000));
@@ -822,7 +990,7 @@ export class Battle {
         for(const id of u.skill.bullets){const original=MONSTER_BULLETS.find(b=>b.id===id)||this.data.bullet.find((v:any)=>v.id===id);
             const meta=id===10001001?{...original,dmg:10000}:original;
             this.bullets.push({source:u.id,target:target.id,meta,age:0,checks:0,validChecks:0,hits:new Set(),
-                position:meta.decType===2?{x:target.x,y:target.y}:{x:u.x,y:u.y},sword:id===10001001?this.swordStrike:undefined,attack:u.castAttack,critical:u.castCritical});
+                position:meta.decType===2?{x:target.x,y:target.y}:{x:u.x,y:u.y},sword:id===10001001?this.swordStrike:undefined,attack:u.castAttack,modifiers:u.castModifiers});
         }
         this.emit('attack-release',u.id,{ability:this.swordStrike?.ability});
         if(this.swordStrike&&this.swordStrike.ability!=='cisha')this.cooldowns[this.swordStrike.ability]=this.time+this.activeSkills[this.swordStrike.ability].cooldownMs;
@@ -844,7 +1012,7 @@ export class Battle {
             const original=MONSTER_BULLETS.find(b=>b.id===id)||this.data.bullet.find((v:any)=>v.id===id);
             const meta=id===10001001?{...original,dmg:10000}:u.experienceReward!==undefined?{...original,dmg:ATTRIBUTE_TRIAL_SHEEP.damageBps}:original;
             this.bullets.push({source:u.id,target:target.id,meta,age:0,checks:0,validChecks:0,hits:new Set(),
-                position:meta.decType===2?{x:target.x,y:target.y}:{x:u.x,y:u.y},sword:u.kind==='hero'&&id===10001001?this.swordStrike:undefined,attack:u.castAttack,critical:u.castCritical});
+                position:meta.decType===2?{x:target.x,y:target.y}:{x:u.x,y:u.y},sword:u.kind==='hero'&&id===10001001?this.swordStrike:undefined,attack:u.castAttack,modifiers:u.castModifiers});
         }
         this.emit('attack-release',u.id,{ability:u.kind==='hero'?this.swordStrike?.ability:undefined});
         if(u.kind==='hero'){
@@ -855,7 +1023,16 @@ export class Battle {
     }
     private updateUnit(u:Unit,dt:number){
         if(u.hp<=0)return;
-        const controlling=u.kind==='hero'&&(this.waypoints.length>0||Math.hypot(this.input.x,this.input.y)>.05);
+        const hero=u.kind==='hero';
+        const controlling=hero&&(this.waypoints.length>0||Math.hypot(this.input.x,this.input.y)>.05);
+        const locked=hero?this.lockedTarget:null;
+        if(hero&&this.manualTarget&&!locked)this.releaseTargetLock();
+        // Acquire the next target during recovery. Movement and the next swing keep their own deadlines.
+        if(hero&&this.hunt&&!locked&&!controlling&&u.target>=0&&this.units[u.target]?.hp<=0){
+            this.interrupt(u);
+            u.searchTimer=0;
+            this.scanForAutoBattle(u,this.hunt);
+        }
         if(this.time<(u.moveReadyAt??0)){
             // A missed hit can end the cast, but the attacker stays planted through recovery.
             if(u.castPhase==='windup'||(u.castPhase==='reload'&&!controlling))this.updateCast(u,dt);
@@ -870,34 +1047,34 @@ export class Battle {
             else this.move(u,this.input,dt);
             return;
         }
-        // Capture the return state before a reload can finish and set the unit idle.
-        const checkHome=u.kind!=='hero'&&(u.state==='return'||distance(u,u.origin)>=u.chase);
         const wasCasting=u.castPhase!=='none';
         if(wasCasting){
             this.updateCast(u,dt);
-            // Once the swing ends, a monster can walk during its cooldown, including on the way home.
+            // Once the swing ends, a monster can pursue during its cooldown.
             if(u.kind==='hero'||u.castPhase==='windup')return;
         }
         u.searchTimer+=dt;
-        // A visible player takes priority over starting or continuing the return route.
-        if(checkHome||u.searchTimer>=this.searchMs){u.searchTimer%=this.searchMs;this.scan(u);}
-        if(checkHome&&u.target<0){
-            const homeDistance=distance(u,u.origin);
-            const occupying=homeDistance<3&&this.units.find(other=>other!==u&&other.hp>0&&distance(other,u.origin)<(u.radius+other.radius)*.82);
-            const nextToOccupant=occupying&&distance(u,occupying)<=(u.radius+occupying.radius)*.82+.15;
-            if(homeDistance<.15||nextToOccupant){if(!occupying){u.x=u.origin.x;u.y=u.origin.y;}u.state='idle';this.detours.delete(u);
-                if(this.data.monster[0].OutRangeRecaver===1)u.hp=u.maxHp;
-            }else{this.followRoute(u,u.origin,dt);u.state='return';}return;
+        // Check an active pursuit before moving. Idle monsters use the usual detection interval.
+        if(locked)u.target=locked.id;
+        else if(u.searchTimer>=this.searchMs||(!hero&&u.target>=0)){
+            u.searchTimer%=this.searchMs;
+            this.scan(u);
         }
         const target=this.units[u.target];
         if(!target||target.hp<=0){u.target=-1;u.state='idle';return;}
-        if(!this.inRange(u,target))this.followRoute(u,target,dt,this.attackDistance(u,target));
+        if(isStationaryMonster(u.kind)){
+            if(Math.abs(target.x-u.x)>.001)u.facing=target.x>u.x?1:-1;
+            if(!wasCasting&&this.inRange(u,target))this.startAttack(u,target);
+            else if(u.castPhase==='none')u.state='idle';
+            return;
+        }
+        if(!this.inRange(u,target))this.followRoute(u,target,dt,this.attackDistance(u,target),hero&&!!this.hunt&&!locked);
         else if(!wasCasting)this.startAttack(u,target);
-        else if(u.state==='run'||u.state==='return')u.state='idle';
+        else if(u.state==='run')u.state='idle';
     }
     private hit(bullet:Bullet,target:Unit){
         const original=this.units[bullet.source],strike=bullet.sword;
-        const source=bullet.attack===undefined?original:{...original,attrs:{...original.attrs,3:bullet.attack},castCritical:bullet.critical};
+        const source=bullet.attack===undefined?original:{...original,attrs:{...original.attrs,3:bullet.attack},castModifiers:bullet.modifiers};
         if(strike&&strike.ability!=='cisha'){
             const config=this.activeSkills[strike.ability];
             if(strike.ability==='liehuo')this.applyHit(source,target,{dmg:config.multiplier},strike.ability);
@@ -905,7 +1082,8 @@ export class Battle {
                 if(enemy.kind==='hero'||enemy.hp<=0)continue;
                 const dx=enemy.x-strike.origin.x,dy=enemy.y-strike.origin.y;
                 const along=dx*strike.direction.x+dy*strike.direction.y,side=Math.abs(dx*strike.direction.y-dy*strike.direction.x);
-                if(along>=0&&along<=config.range+enemy.hurtRadius&&side<=.26+enemy.hurtRadius)this.applyHit(source,enemy,{dmg:config.multiplier},strike.ability);
+                if(along>=0&&along<=config.range+enemy.hurtRadius&&side<=.26+enemy.hurtRadius&&this.clearAttack(strike.origin,enemy))
+                    this.applyHit(source,enemy,{dmg:config.multiplier},strike.ability);
             }
         }else{
             this.applyHit(source,target,bullet.meta);
@@ -920,10 +1098,14 @@ export class Battle {
             :this.economy?crystalPhysicalDamage(source.attrs[3],target.defenseRange||[target.attrs[22]||0,target.attrs[22]||0],meta.dmg,this.random)
             :damage(source,target,meta,this.data.fightsettings,this.random);
         if(this.map.id==='monsterShowcase'&&target.kind==='hero')hit.amount=0;
-        const critical=source.castCritical;
-        if(source.kind==='hero'&&hit.amount>0&&critical&&critical.criticalRateBps>0&&this.random()*10000<critical.criticalRateBps){
-            hit.amount=Math.floor(hit.amount*critical.criticalDamageBps/10000);
-            hit.critical=true;
+        const modifiers=source.castModifiers;
+        if(source.kind==='hero'&&hit.amount>0&&modifiers){
+            if(modifiers.criticalRateBps>0&&this.random()*10000<modifiers.criticalRateBps){
+                hit.amount=Math.floor(hit.amount*modifiers.criticalDamageBps/10000);
+                hit.critical=true;
+            }
+            if(modifiers.monsterDamageBonusBps>0&&MONSTER_KINDS.has(target.kind))
+                hit.amount=Math.floor(hit.amount*(10000+modifiers.monsterDamageBonusBps)/10000);
         }
         target.hp=Math.max(0,target.hp-hit.amount);this.emit('hit',source.id,{target:target.id,...hit,...(ability?{ability}:{})});
         if(!target.hp){
@@ -936,6 +1118,7 @@ export class Battle {
             }
             if(deathPosition)target.deathPosition=deathPosition;
             target.state='die';target.castPhase='none';target.target=-1;this.emit('death',target.id,{...(reward?{reward}:{})});
+            if(target===this.manualTarget)this.releaseTargetLock();
             if(target.kind!=='hero'){
                 this.kills++;this.respawns.set(target.id,target.economyKey?this.time:this.time+5000);
                 if(source.kind==='hero'&&!target.experienceGranted&&target.experienceReward){
@@ -974,10 +1157,13 @@ export class Battle {
             this.respawns.delete(id);this.prepareEconomicUnit(unit);
             if(unit.hp>0)this.emit('spawn',id);
         }
-        for(const u of this.units)this.updateUnit(u,this.stepMs);
+        for(const u of this.units){
+            if(u.regeneration)u.hp=u.regeneration.clock.update(u.hp,u.maxHp,u.regeneration.rateMilli,this.stepMs);
+            this.updateUnit(u,this.stepMs);
+        }
         this.bullets=this.bullets.filter(b=>this.updateBullet(b,this.stepMs));
         if(this.attributeProfile==='classic'||this.economy)this.hero.hp=this.recovery.update(this.hero.hp,this.hero.maxHp,this.attributes.hpRegenMilli,this.stepMs);
-        if(this.hero.hp<=0){this.result='defeat';this.stopNavigation();this.setAutoBattle(false);}
+        if(this.hero.hp<=0){this.result='defeat';this.stopNavigation();this.setAutoBattle(false);this.releaseTargetLock();}
         if(this.result!=='playing'){this.input={x:0,y:0};this.bullets=[];this.swordStrike=null;this.liehuoReadyUntil=0;this.preparedSword=null;this.preparedSwordUntil=0;this.emit('end',0,{result:this.result});}
     }
     snapshot(){return {time:this.time,result:this.result,kills:this.kills,...(this.attributeProfile==='classic'?{progression:this.progression.snapshot()}:{}),liehuo:{ready:this.liehuoReady,readyMs:this.liehuoReadyMs,cooldownMs:this.liehuoCooldown},swordVfx:{ready:this.swordVfxReady,readyMs:this.swordVfxReadyMs},units:this.units.map(u=>({id:u.id,kind:u.kind,x:u.x,y:u.y,hp:u.hp,maxHp:u.maxHp,state:u.state,target:u.target}))};}

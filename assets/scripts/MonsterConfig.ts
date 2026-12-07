@@ -79,7 +79,7 @@ export const ZUMA_STATUE = { unitId:610061, hp:450, attack:28, speed:1.55, radiu
     skill:{id:610061,range:110,delayTime:400,reloadTime:800,bullets:[61006101]},
     bullet:{id:61006101,dmg:10000,decType:1,decTime:0,decOnCreation:0,decLimit:1,lifeTime:0} } as const;
 /** Approved fire dragon integration; common combat baseline, map economy remains authoritative. */
-export const FIRE_DRAGON_GOD = {unitId:610800,hp:150,attack:8,speed:1.55,radius:.52,hurtRadius:.56,skill:{id:610800,range:110,delayTime:400,reloadTime:800,bullets:[61080001]},bullet:{id:61080001,dmg:10000,decType:1,decTime:0,decOnCreation:0,decLimit:1,lifeTime:0}} as const;
+export const FIRE_DRAGON_GOD = {unitId:610800,hp:150,attack:8,speed:1.55,radius:.52,hurtRadius:.56,skill:{id:610800,range:140,delayTime:400,reloadTime:800,bullets:[61080001]},bullet:{id:61080001,dmg:10000,decType:1,decTime:0,decOnCreation:0,decLimit:1,lifeTime:0}} as const;
 /** Current Demo contracts; wolf retains the original 60020 data contract. */
 export const HOOK_CAT = { unitId:610025, hp:150, attack:8, speed:1.55, radius:.52, hurtRadius:.56,
     skill:{id:610025,range:110,delayTime:400,reloadTime:800,bullets:[61002501]},
@@ -117,20 +117,24 @@ export const CORPSE_KING={...BLOOD_ZOMBIE,hp:1200,attack:38,unitId:619152,skill:
 /** Render-test integration baseline only. Not allocated to any live map. */
 export const NIUTOUMO={...DEER,unitId:619200,skill:{...DEER.skill,id:619200,bullets:[61920001]},bullet:{...DEER.bullet,id:61920001}} as const;
 export const MONSTERS={niutoumo:NIUTOUMO,corpseKing:CORPSE_KING,blackJawSpider:BLACK_JAW_SPIDER,womaWarlord:WOMA_WARLORD,womaGuard:WOMA_GUARD,huangquanLeader:HUANGQUAN_LEADER,scorpion:SCORPION,hookCat:HOOK_CAT,orc:ORC,scarecrow:SCARECROW,womaWarrior:WOMA_WARRIOR,niumoKing:NIUMO_KING,bloodZombie:BLOOD_ZOMBIE,demonDragonBruiser:DEMON_DRAGON_BRUISER,hongmoPigGuard:HONGMO_PIG_GUARD,fireDragonGod:FIRE_DRAGON_GOD,zumaGuardian:ZUMA_GUARDIAN,zumaStatue:ZUMA_STATUE,demonDragonBladesman:DEMON_DRAGON_BLADESMAN,womaLeader:WOMA_LEADER,magicDragonLord:MAGIC_DRAGON_LORD,zumaLeader:ZUMA_LEADER,redBoar:RED_BOAR,blackBoar:BLACK_BOAR,whiteBoar:WHITE_BOAR,blackMaggot:BLACK_MAGGOT,centipede:CENTIPEDE,scorpionSnake:SCORPION_SNAKE,chicken:CHICKEN,deer:DEER,redSnake:RED_SNAKE,steelFangSpiderNew:STEEL_FANG_SPIDER_NEW,evilCentipede:EVIL_CENTIPEDE,flowerKissSpider:FLOWER_KISS_SPIDER,giantWorm:GIANT_WORM,sheep:SHEEP};
-/** One locomotion clip per monster, shared by chase and return. */
+/** Locomotion clip used while pursuing a target. */
 export const MONSTER_ACTIONS=['idle','move','attack','die'] as const;
-export const MONSTER_MOVE={niumoGuard:'move',niutoumo:'move',corpseKing:'move',blackJawSpider:'move',womaWarlord:'move',womaGuard:'move',huangquanLeader:'move',scorpion:'move',wolf:'move',hookCat:'move',orc:'move',scarecrow:'move',womaWarrior:'move',niumoKing:'move',bloodZombie:'move',demonDragonBruiser:'move',hongmoPigGuard:'move',fireDragonGod:'move',zumaGuardian:'move',zumaStatue:'move',demonDragonBladesman:'move',womaLeader:'move',magicDragonLord:'move',zumaLeader:'move',redBoar:'move',blackBoar:'move',whiteBoar:'move',blackMaggot:'walk',centipede:'move',scorpionSnake:'move',chicken:'move',deer:'move',redSnake:'move',steelFangSpiderNew:'move',evilCentipede:'move',flowerKissSpider:'move',giantWorm:'move',sheep:'move'} as const;
+export function isStationaryMonster(kind:string){return kind==='fireDragonGod';}
+export function monsterActionsFor(kind:string){
+    return isStationaryMonster(kind)?MONSTER_ACTIONS.filter(action=>action!=='move'):MONSTER_ACTIONS;
+}
+export const MONSTER_MOVE={templeGuard:'move',giantScytheSpider:'move',fireLizard:'move',dragonMoth:'move',niumoGuard:'move',niutoumo:'move',corpseKing:'move',blackJawSpider:'move',womaWarlord:'move',womaGuard:'move',huangquanLeader:'move',scorpion:'move',wolf:'move',hookCat:'move',orc:'move',scarecrow:'move',womaWarrior:'move',niumoKing:'move',bloodZombie:'move',demonDragonBruiser:'move',hongmoPigGuard:'move',fireDragonGod:'idle',zumaGuardian:'move',zumaStatue:'move',demonDragonBladesman:'move',womaLeader:'move',magicDragonLord:'move',zumaLeader:'move',redBoar:'move',blackBoar:'move',whiteBoar:'move',blackMaggot:'walk',centipede:'move',scorpionSnake:'move',chicken:'move',deer:'move',redSnake:'move',steelFangSpiderNew:'move',evilCentipede:'move',flowerKissSpider:'move',giantWorm:'move',sheep:'move'} as const;
 export const MONSTER_BULLETS=Object.values(MONSTERS).map(m=>m.bullet);
 
 // Authored Spine attack lengths in seconds. Battle also needs them for offscreen monsters.
 const ATTACK_CLIP_SECONDS:Record<keyof typeof MONSTER_MOVE,number>={
-    blackBoar:1.333333, blackJawSpider:.8, blackMaggot:.8, bloodZombie:.8,
+    blackBoar:1.333333, blackJawSpider:.8, blackMaggot:.8, bloodZombie:.8, dragonMoth:1.84, fireLizard:1.21,
     centipede:.6, chicken:.5, corpseKing:1.2, deer:.8, demonDragonBladesman:1.03,
-    demonDragonBruiser:.8, evilCentipede:.8, fireDragonGod:1.6, flowerKissSpider:1.2,
-    giantWorm:.8, hongmoPigGuard:1.333333, hookCat:.933333, huangquanLeader:1,
+    demonDragonBruiser:.8, evilCentipede:.8, fireDragonGod:1.36, flowerKissSpider:1.2,
+    giantScytheSpider:1.24, giantWorm:.8, hongmoPigGuard:1.333333, hookCat:.933333, huangquanLeader:1,
     magicDragonLord:.944, niumoGuard:1, niumoKing:.98, niutoumo:1.2, orc:1, redBoar:1.333,
     redSnake:.766667, scarecrow:.6, scorpion:.6, scorpionSnake:1, sheep:.8,
-    steelFangSpiderNew:.8, whiteBoar:.98, wolf:1.066667, womaGuard:1, womaLeader:1,
+    steelFangSpiderNew:.8, templeGuard:1.1, whiteBoar:.98, wolf:1.066667, womaGuard:1, womaLeader:1,
     womaWarlord:1.1, womaWarrior:1.333333, zumaGuardian:.9, zumaLeader:1, zumaStatue:1,
 };
 // Playback rates align each authored contact pose with its combat hit event.
@@ -139,6 +143,7 @@ const ATTACK_PLAYBACK_RATE:Partial<Record<MonsterKind,number>>={
     redBoar:4/3, blackBoar:4/3, zumaGuardian:467/500, corpseKing:1.25,
     hongmoPigGuard:4/3, hongmoLeader:13/6, womaWarrior:4/3, scorpionSnake:1.5,
     fireDragonGod:2, magicDragonLord:1.18, chicken:.75, hookCat:17/12,
+    templeGuard:56/55, giantScytheSpider:29/30,
 };
 export function monsterAttackPlaybackRate(kind:MonsterKind){return ATTACK_PLAYBACK_RATE[kind]??1;}
 export function monsterAttackDurationMs(kind:MonsterKind,fallbackMs:number){

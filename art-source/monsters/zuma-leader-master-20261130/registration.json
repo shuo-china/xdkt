@@ -1,0 +1,125 @@
+{
+  "revision": "zuma-leader-master-20261130",
+  "displayName": "祖玛教主",
+  "scope": "static master for visual review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "imageCalls": 1,
+  "catalog": {
+    "appearance": "appr-63",
+    "library": "mon7",
+    "standFrames": [
+      1380,
+      1390
+    ],
+    "sources": [
+      {
+        "path": "传奇图鉴/AI索引/怪物详情/appr-63.json",
+        "sha256": "34b8b02dd94f783a6ed60408cf2edece834f89c7219df7a013cf63d6ae9ced8b"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon7/frames/001380.png",
+        "sha256": "f99720d4d14c2da83db56820a88d9169ced622ddfd71357943fca87c13a507b8"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon7/frames/001390.png",
+        "sha256": "dd13c560529593e40371d07d19d33b900c6da820c6b6d701da84da66bd9dd340"
+      }
+    ]
+  },
+  "referencesInAttachmentOrder": [
+    {
+      "role": "catalog identity cues",
+      "path": "outputs/zuma-leader-master-20261130/catalog-zuma-leader-1380-1390.png",
+      "sha256": "901ca1a09d67bd63024ac33a7593f52d66ff7399a615022f164e19b09b85eece"
+    },
+    {
+      "role": "project camera, left-facing pose and rendering",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+    },
+    {
+      "role": "primary project camera, left-facing pose and rendering",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+    },
+    {
+      "role": "Top Heroes Troll rendering reference",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    },
+    {
+      "role": "Top Heroes Ogre rendering reference",
+      "path": "Project/art-source/monsters/zuma-leader-topheroes-20261105/references/style-secondary.png",
+      "sha256": "cb56c24550371f390e8f850802d62fb3da7606fc05d93ec8d6f6a195ba7b259b"
+    }
+  ],
+  "camera": "mildly elevated orthographic front three-quarter, screen-left facing",
+  "outline": "moderately heavier dark warm-charcoal silhouette and finer internal seams",
+  "prompt": {
+    "path": "Project/art-source/monsters/zuma-leader-master-20261130/prompt.txt",
+    "sha256": "f508f564f0cf1683f198347c64ed42589f259a8a72b0db0a1adf03aac8ad644b"
+  },
+  "delivery": {
+    "originalTransparentMaster": {
+      "path": "Project/art-source/monsters/zuma-leader-master-20261130/master/source.png",
+      "sha256": "0194f091f0ed3a5a085fe511949e19d0ae18c9f7ad3a1cca67610e8968a7e21e"
+    },
+    "registeredTransparentMaster": {
+      "path": "Project/art-source/monsters/zuma-leader-master-20261130/master/master_rgba.png",
+      "sha256": "e12bd9f7658d1eea14c5d17dc388a62715b2babda8e0bbcffe6c93518772bd96"
+    },
+    "motionMaster": {
+      "path": "Project/art-source/monsters/zuma-leader-master-20261130/master/master.png",
+      "sha256": "0e3993cfaff0c895c764ab2aa56430cb3e11958d99e4ff36bb7af7a95cd9e280"
+    },
+    "masterMetadata": {
+      "path": "Project/art-source/monsters/zuma-leader-master-20261130/master/master.json",
+      "sha256": "dea1edca369f0694b2b27534bf84b59e38866f4ae15cfc4a4a7025e2d027ca8f"
+    }
+  },
+  "qa": {
+    "source": {
+      "size": [
+        1254,
+        1254
+      ],
+      "bboxAtAlpha128": [
+        220,
+        60,
+        1003,
+        1186
+      ],
+      "partsAtAlpha128MinArea24": 1,
+      "areaAtAlpha128Px": 465711,
+      "transparentPx": 1084400,
+      "maxBorderAlpha": 1
+    },
+    "registeredMaster": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bboxAtAlpha128": [
+        259,
+        221,
+        764,
+        949
+      ],
+      "partsAtAlpha128MinArea24": 1,
+      "areaAtAlpha128Px": 194319,
+      "transparentPx": 850795,
+      "maxBorderAlpha": 0
+    },
+    "matte": "native_alpha",
+    "masterWarnings": [],
+    "thumbnailSubjectHeightPx": 96,
+    "alphaAndScaleReview": {
+      "path": "outputs/zuma-leader-master-20261130/alpha-and-scale-review.png",
+      "sha256": "4e029b96224c509ad6a2131cb138c1b02fc1694c76bc6aef87e5cc1e4cafe5c3"
+    }
+  },
+  "gameInstallation": false
+}

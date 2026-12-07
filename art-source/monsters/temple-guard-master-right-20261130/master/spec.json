@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guard-right",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "A stocky armored cave sentinel with curled ash-brown ram horns, a recessed angular face, an amber eye with a copper brow ridge, gray-olive skin, overlapping dark gunmetal armor with restrained bronze trim, a split leather waist tab, an open right claw, and a single conical steel spike integrated into the left bracer. Hand-painted HD color planes and a slightly heavier warm charcoal outer contour.",
+  "pose": "Grounded idle, hunched broad shoulders, two staggered planted feet, near right claw relaxed; far left forearm spike angled outward and down toward screen right.",
+  "recap": "Thunder Cave Temple Guardian (A stocky armored cave sentinel with curled ash-brown ram horns, a recessed angular face, an amber eye with a copper brow ridge, gray-olive skin, overlapping dark gunmetal armor with restrained bronze trim, a split leather waist tab, an open right claw, and a single conical steel spike integrated into the left bracer. Hand-painted HD color planes and a slightly heavier warm charcoal outer contour)",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest and both feet",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+    "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+    "what": "local bestiary board, inspiration for silhouette and forearm anatomy"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+    "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+    "what": "project Zuma Guardian, art style and camera reference"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

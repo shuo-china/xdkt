@@ -2,7 +2,7 @@ import { MonsterLease } from './MonsterAssetLeases';
 import { Canvas, Color, director, Director, game as engineGame, Graphics, Node, sp, UIOpacity, UITransform } from 'cc';
 import { sceneEffectDensity } from './DisplaySettings';
 import { MonsterOption } from './MonsterRoster';
-import { MONSTER_ACTIONS } from './MonsterConfig';
+import { monsterActionsFor } from './MonsterConfig';
 import { PauseController } from './ProjectUIState';
 
 const ACTION_NAMES:Record<string,string>={idle:'待机',move:'移动',attack:'攻击',die:'死亡'};
@@ -42,7 +42,7 @@ export class MonsterTestViewer {
     get isOpen(){return !this.root.hidden;}
 
     constructor(private game:any,private pause:PauseController,private beforeOpen:()=>void,private afterClose:()=>void){
-        this.monsters=(game.monsterPreviewOptions||game.monsters).filter((m:MonsterOption)=>m.id!=='mixed'&&m.skeleton&&!['scarecrow','centipede','zumaLeader'].includes(m.id));
+        this.monsters=(game.monsterPreviewOptions||game.monsters).filter((m:MonsterOption)=>m.id!=='mixed'&&m.skeleton&&!['scarecrow','centipede','huangquanLeader'].includes(m.id));
         this.stage=game.makeNode('MonsterTestStage',game.canvas);
         const background=game.makeNode('Background',this.stage,0,0,720,1280);
         const graphics=background.addComponent(Graphics);graphics.fillColor=new Color(24,39,34);graphics.rect(-10000,-10000,20000,20000);graphics.fill();
@@ -138,7 +138,7 @@ export class MonsterTestViewer {
         try{asset=await lease.ready;
             if(request!==this.chooseRequest||!this.isOpen||this.disposed){lease.release();return;}
             const data=asset.getRuntimeData();
-            if(!data||MONSTER_ACTIONS.some(name=>!data.findAnimation(name)))throw new Error('Invalid monster animations');
+            if(!data||monsterActionsFor(this.monsters[next].id).some(name=>!data.findAnimation(name)))throw new Error('Invalid monster animations');
         }catch(error){lease.release();if(request===this.chooseRequest&&!this.disposed){this.pending=null;this.desiredIndex=this.index;this.select.value=this.monsters[this.index].id;this.note.textContent='加载失败，保留当前怪物，请重试';}return;}
         const previousLease=this.lease;this.lease=lease;this.pending=null;
         this.index=next;
@@ -149,8 +149,9 @@ export class MonsterTestViewer {
         const previous=this.action.value;
         this.action.replaceChildren();
         const data=this.skeleton.skeletonData.getRuntimeData();
-        const animations=MONSTER_ACTIONS.map(name=>data.findAnimation(name));
-        if(data.animations.length!==MONSTER_ACTIONS.length||animations.some(a=>!a))throw new Error('Invalid four-action monster: '+monster.id);
+        const actions=monsterActionsFor(monster.id);
+        const animations=actions.map(name=>data.findAnimation(name));
+        if(data.animations.length!==actions.length||animations.some(a=>!a))throw new Error('Invalid monster action set: '+monster.id);
         for(const animation of animations)this.action.add(new Option(ACTION_NAMES[animation.name]||animation.name,animation.name));
         this.action.value=animations.some(a=>a.name===previous)?previous:'idle';
         if(!this.action.value&&animations.length)this.action.selectedIndex=0;

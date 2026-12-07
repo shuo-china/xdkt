@@ -1,12 +1,15 @@
 const fs=require('fs'),path=require('path'),ts=require('typescript'),assert=require('node:assert/strict');
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
-const {equipmentTier,equipmentIconLayout,EquipmentDropSequence}=require('../assets/scripts/EquipmentPresentation.ts');
+const {EQUIPMENT_TIERS,equipmentTier,equipmentIconLayout,EquipmentDropSequence}=require('../assets/scripts/EquipmentPresentation.ts');
 const {lootMotion,pillarMotes,LOOT_TIMING}=require('../assets/scripts/EquipmentDropModel.ts');
 const catalog=require('../assets/resources/data/backpack-catalog.json'),items=catalog.items;
-const necklaceItems=require('../art-source/accessories/necklaces-active.json').sources.map(p=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',p),'utf8')).item);
-assert.equal(items.filter(i=>equipmentTier(i).effect==='purple').length,11+necklaceItems.filter(i=>i.tier==='名器').length);
-assert.equal(items.filter(i=>equipmentTier(i).effect==='gold').length,8+necklaceItems.filter(i=>i.tier==='王者'||i.tier==='天龙').length);
-assert.equal(items.filter(i=>!equipmentTier(i).effect).length,33+necklaceItems.filter(i=>!['名器','王者','天龙'].includes(i.tier)).length);
+const tiers=Object.values(EQUIPMENT_TIERS);
+assert.equal(tiers.length,9);
+assert.equal(new Set(tiers.map(tier=>tier.frame)).size,9);
+assert.equal(new Set(tiers.map(tier=>tier.color.join(','))).size,9);
+assert.equal(new Set(tiers.map(tier=>tier.atlas.join(','))).size,9);
+assert.deepEqual(items.filter(i=>equipmentTier(i).effect),items.filter(i=>['赤月','雷霆','战神','王者','天龙'].includes(i.tier)));
+assert.ok(items.every(item=>equipmentTier(item)===EQUIPMENT_TIERS[item.tier]));
 for(const item of items){
  const g=equipmentIconLayout(item,catalog.equipmentDisplay),off=item.kind==='weapon'?(item.displayOffset??[0,0]):[0,0];
  const inset=item.iconCanvasSize?.76:1;
@@ -35,6 +38,7 @@ for(let i=0;i<930;i++){
 }
 const a=pillarMotes(1),b=pillarMotes(1.1),shared=a.find(p=>b.some(q=>q.id===p.id));assert.ok(b.find(p=>p.id===shared.id).y>shared.y);
 assert.deepEqual(pillarMotes(3,.5),[]);
-const source=require('../art-source/effects/equipment-drop-pillar-20261102/source.json'),hash=b=>require('crypto').createHash('sha256').update(b).digest('hex');
+const activeDrop=require('../art-source/effects/equipment-drop-active.json');
+const source=require(path.resolve(__dirname,'..',activeDrop.source)),hash=b=>require('crypto').createHash('sha256').update(b).digest('hex');
 for(const receipt of source.receipts){assert.equal(hash(fs.readFileSync(path.resolve(__dirname,'..',receipt.runtime))),receipt.sha256);assert.equal(hash(fs.readFileSync(path.resolve(__dirname,'..',receipt.master))),receipt.sha256);}
 console.log('PASS:',items.length,'Project layouts, sourced necklace quality, five-kind full drop sequence, respawn deduplication, timings, deterministic particles and original art');

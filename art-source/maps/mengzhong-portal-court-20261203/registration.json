@@ -1,0 +1,48 @@
+{
+  "revision": "mengzhong-portal-court-20261203",
+  "beforeSha256": "b78ca331d567359b2f02173b8938e039613e528481f2446e5048ece8e5c1332f",
+  "mapSha256": "38097cbd392f24dac00deefca3524763879f020c1e537ecdc3b8769aa2e2ccc7",
+  "archive": "art-source/maps/mengzhong-frontier-market-20261129/registration.json",
+  "art_source": [
+    "existing",
+    "host_image"
+  ],
+  "route": "built-in image_gen",
+  "estimateUsd": null,
+  "masters": {
+    "paving-master.png": "e9de940ef1d293228f9b2121f2838413079f7a609df545123a44472681f74e41",
+    "workshop-neighbours-master.png": "c552b781053d61395d3c93fbec82a8d3474aff4c1bfae577c319059f6ac0cfaf"
+  },
+  "prompts": "generation-prompts.json",
+  "textures": {
+    "subject-smith-building": "ffced457a4b6c1d2ca13aeb41e5eececf69fb518beb39e891eb09fd679da07f1",
+    "tailor-building": "90f63511d203ab0b1a32b3c0de468ac1b44d87eaac3eec9c036ea1392fbba03e",
+    "gemshop-building": "cdeee773fd0649f168d560cba4cc926f5fb4519e2ad6c035ae8ce8deda547a58",
+    "cottage-west": "f3836845af21f3c1badf32e3e128a1b04e30e6c85adc5ee08e3c556244f40e44",
+    "subject-merchant-building": "f6064f248147b4d07607f493c9d5ba114c7febbc7c63f30133ae9a42323f6528",
+    "cottage-east": "b09070d4cc7c12245a062f88b68729c1368c9e989782a02102686a13b834d200",
+    "subject-vip-npc": "0e57c94a8a76db0a089081858d7ae9903b9cdeeb12e779130bbd01d73361985e",
+    "subject-vip-npc-frames": "6fc2527162383f6ae15fb5dd602e29660083495ff5a650b42bd4549f4ab2b663",
+    "subject-recycle-npc": "6a6eec56272791dad8feaf03c46885bae536adcf81d04f7f21698c2f1a552994",
+    "subject-recycle-npc-frames": "96ff7533fc9575e99d8b2612ec9c48ab46cb9187fda335d17dedec4552e392f3",
+    "subject-bloodstone-npc": "c24b6f03070bea14e0e16edeeb3ddeee3f65b4c79edba01b22ab144f705a89fe",
+    "subject-bloodstone-npc-frames": "0973788851a598d0987affb9f5943ee8ff2d5df3a87e1ca63488a8a283045ca2",
+    "tailor-visitor": "8bf4c676c4c8bb3790f0f7d9c2b199c153068558910c1c44050629bcd6f94abb",
+    "tailor-visitor-frames": "8f0dd868dccf6eca8f9481b325d84ebeadb3bbce27365fe6685e111d8844054f",
+    "gemshop-npc": "32bdb94f9d98369fd8a0ebaab20fb255d0817b19c71fb615ee2121199430e199",
+    "gemshop-npc-frames": "1ca542664b195806b6b532d48973b4dfc0a8780dc1b6651e95d0f50f99ffacfa",
+    "subject-smith-npc": "ec9af36bcfb1170cf2c57501d5b3f777c61eff873853efef897c3321c1f99d9c",
+    "subject-smith-npc-frames": "f647bc9fb810b7c6a42fa66dc650b9bb5f5bdee33d3c7e31c52ec4ba99d9f933",
+    "weapon-seller-npc": "7da5c119216170a5b61a3fc06283d76df3d4ef7b0ba8a4dcfe8fc15f42cd5e86",
+    "weapon-seller-npc-frames": "4c3b346f4319b34a05c9b15591cb48b3a769f484e57a482038c207cae419817a",
+    "town-noticeboard": "c3e21793aec5889dfb2a4af65a919752045e02dd5aecaa08172c8896078de3c5",
+    "ambient-neighbours": "5cd4147010f07d934113bc1f0f727c2a7de60ffeea60a15bdba3e4145a97a188",
+    "ambient-angler": "0e7a1ba92b8c7bd3950d160f934d6ffd9d869e48ff03a2749123f030eeee95b6",
+    "ambient-hens": "c399bdcafeeba94c599037971e6f3f9f3a1fe9f978765939873013d49af0e62c",
+    "ambient-supplies": "ace6b2ac2a6375b319913946075ec225cd6b79e0f9b1e4be969a5d0d236c7764",
+    "ground-2-2": "ad28cc4d592d0c3ef0fec0b06efcbbd331979572a22273dbf3a9685f85021a8d",
+    "ground-3-2": "9130476b01d8455be972e7c6d7af252764861490131425856caa1b0ecfabbd7b",
+    "ground-2-3": "afb4cd5962044592b4a8322a5d88f1efe8fc0f704b8952997efd3700bac1b87e",
+    "ground-3-3": "5984424f7feec3715c81ddb7915bce56287737a881fd660354a262e63b863f85"
+  }
+}

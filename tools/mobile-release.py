@@ -22,7 +22,7 @@ from PIL import Image, ImageChops
 from mobile_content import publish_content_routes
 from mobile_fonts import PLAYER_FONTS, stage_player_font
 from mobile_skeletons import deduplicate_outfit_skeletons
-from mobile_textures import UI_LAYOUTS, UI_LAYOUTS_FILE, ZUMA_PAGE, ZUMA_PAGE_SIZE, pack_image, resize_region_preview
+from mobile_textures import UI_LAYOUTS, UI_LAYOUTS_FILE, ZUMA_PAGE, ZUMA_PAGE_SIZE, SWORD_SHEETS, pack_image, pack_sword_sheet, resize_region_preview
 from taptap_h5 import package_player, prepare_engine, prepare_entry
 
 
@@ -34,9 +34,16 @@ PUBLISHED = PROJECT / "build/mobile-web"
 SHARED_CONTENT = PUBLISHED / "0000000000000000"
 # These four paths are assembled by TownInteractionUi outside the scene texture table.
 TOWN_UI = {f"maps/mengzhong-original-art/ui-{name}" for name in ("panel", "close", "bubble", "recycle")}
+TAPTAP_UNUSED_ART = frozenset({"art/recycle-body-paper", "art/recycle-settings-paper"})
 ARCHIVED_WORLD_ART = {
     "art/mengzhong-world-map/world-map", "art/world-map-portrait-continent-20261113/map",
     "art/world-map-ordered-fit-20261113/map", "art/world-map-individual-previews-20261115/newborn-forest",
+    "art/world-map-approved-main-20261114/reference", "art/world-map-highlight/ui-atlas",
+    "art/world-map-current-plaque-20261116/current", "art/world-map-selected-clean-20261105/plate",
+    "art/world-map-ordered-fit-20261113/controls", "art/world-map-portrait-continent-20261113/ui",
+    "art/world-map-cloud-idle-20261113/clouds", "art/world-map-cloud-header-20261114/ornaments",
+    "art/world-map-forest-identity-20261115/map", "art/world-map-individual-previews-20261115/mengzhong",
+    "art/world-map-individual-previews-20261115/lost-desert",
 }
 
 
@@ -92,9 +99,15 @@ def stage_image(job):
     key = original.relative_to(RESOURCES).with_suffix("").as_posix()
     pixels = original
     packed_size = None
-    if key in UI_LAYOUTS or key == ZUMA_PAGE or preview:
+    sword_layout = None
+    if key in UI_LAYOUTS or key == ZUMA_PAGE or preview or key in SWORD_SHEETS:
         with Image.open(original) as source:
-            packed = (resize_region_preview(source) if source.width > 1080 else None) if preview else pack_image(source, key)
+            if key in SWORD_SHEETS:
+                packed, sword_layout = pack_sword_sheet(source, key)
+            elif preview:
+                packed = resize_region_preview(source) if source.width > 1080 else None
+            else:
+                packed = pack_image(source, key)
             if packed is not None:
                 packed_size = packed.size
                 png = io.BytesIO()
@@ -102,16 +115,24 @@ def stage_image(job):
                 pixels = STAGE / "texture-cache/packed" / (key + ".png")
                 write_if_changed(pixels, png.getvalue())
     signature = hashlib.sha256(pixels.read_bytes()).hexdigest()
-    # Lossy encoding smooths away the low-contrast woven trim in this narrow HUD strip.
-    preserve_weave = key == "art/global-message-toast-chestnut-20261125/band"
-    encoding = f"lossless-q{quality}" if preserve_weave else f"q{quality}"
+    # Preserve fine woven trim, the equipment rims, and baked glyph outlines at phone scale.
+    preserve_pixels = key in {"art/global-message-toast-chestnut-20261125/band",
+                              "art/equipment-slot-art", "art/equipment-slot-level",
+                              "art/equipment-enhancement-panel/forge-vignette",
+                              "art/equipment-enhancement-panel/level-ribbon",
+                              "art/equipment-enhancement-panel/approved-detail",
+                              "art/equipment-enhancement-panel/forge-sparks-20261201",
+                              "art/equipment-enhancement-panel/forge-burst-20261201",
+                              "art/popup-parchment-panel", "art/equipment-detail-faithful/reference-rows",
+                              "art/bestiary/skin", "art/recycle-body-controls", "art/recycle-body-paper", "art/recycle-settings-paper"}
+    encoding = f"lossless-q{quality}" if preserve_pixels else f"q{quality}"
     cached = STAGE / "texture-cache" / f"player-v2-{encoding}-{signature}.webp"
     if not cached.exists():
         cached.parent.mkdir(exist_ok=True, parents=True)
         temporary = cached.with_name(cached.stem + '-' + uuid.uuid4().hex + '.tmp')
         with Image.open(pixels) as source:
             # Keep small icons and thin pixel lettering exact, including transparent edges.
-            lossless = preserve_weave or max(source.size) <= 256
+            lossless = preserve_pixels or max(source.size) <= 256
             source.save(temporary, format="WEBP", quality=quality, method=4,
                         lossless=lossless, alpha_quality=100, exact=True)
             with Image.open(temporary) as encoded:
@@ -134,7 +155,7 @@ def stage_image(job):
     if chosen == cached:
         metadata["files"] = [".webp" if name == ".png" else name for name in metadata["files"]]
     write_json(target.with_suffix(target.suffix + ".meta"), metadata)
-    return original, target
+    return original, target, sword_layout
 
 
 def stage_atlas(source, destination, images):
@@ -242,9 +263,11 @@ def stage(taptap=False):
                 continue
             if source.suffix == ".png":
                 key = source.relative_to(RESOURCES).with_suffix("").as_posix()
-                if key in excluded_art:
+                if key in excluded_art or (taptap and key in TAPTAP_UNUSED_ART):
                     continue
                 quality = 82 if key in floors else 84 if source in illustrations else 85 if key in owner else 88
+                if key == world_map["texture"]:
+                    quality = appearance.get("overviewWebpQuality", 76)
                 image_jobs.append((source, dest, quality, key in previews))
                 continue
             if source.suffix == ".atlas":
@@ -256,7 +279,9 @@ def stage(taptap=False):
         copy(source, dest)
         expected.add(dest)
     with ThreadPoolExecutor(max_workers=4) as workers:
-        images = dict(workers.map(stage_image, image_jobs))
+        staged = list(workers.map(stage_image, image_jobs))
+    images = {original: target for original, target, _ in staged}
+    write_json(STAGE / "combat-sheets.json", {original.stem: layout for original, _, layout in staged if layout})
     for target in images.values():
         expected.update((target, target.with_suffix(target.suffix + ".meta")))
     for source, dest in atlas_jobs:
@@ -395,7 +420,7 @@ def build_candidate(editor, snapshot, review, taptap_output):
                               stdout=log, stderr=subprocess.STDOUT, creationflags=subprocess.CREATE_NO_WINDOW)
     if proc.returncode != 36 or not (out / "index.html").is_file():
         raise RuntimeError(f"Creator exit {proc.returncode}, see {STAGE / 'creator.log'}")
-    subprocess.run(["node", PROJECT / "tools/finish-build.cjs", out, STAGE / "map-bundles.json", UI_LAYOUTS_FILE], check=True)
+    subprocess.run(["node", PROJECT / "tools/finish-build.cjs", out, STAGE / "map-bundles.json", UI_LAYOUTS_FILE, STAGE / "combat-sheets.json"], check=True)
     for bundle in {b for paths in read(STAGE / "map-bundles.json").values() for b in paths}:
         if not list((out / "assets" / bundle).glob("config*.json")):
             raise RuntimeError("Missing built bundle " + bundle)

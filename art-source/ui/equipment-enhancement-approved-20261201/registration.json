@@ -1,0 +1,26 @@
+{
+  "revision": "equipment-enhancement-approved-20261201",
+  "selectedDesign": {
+    "file": "approved.png",
+    "width": 977,
+    "height": 1609,
+    "sha256": "1f27efad5eec62afb36ef3cb1ea012adeff39c18e5ccd01546c7e5ca755eff50"
+  },
+  "previousDetail": {
+    "detailRevision": "equipment-enhancement-forge-20261201",
+    "detailSource": "art-source/ui/equipment-enhancement-forge-20261201/registration.json"
+  },
+  "assetUse": "Independently extracted reference art. Buttons and resource summary use the shared game components. Equipment and values remain live.",
+  "receipts": [
+    {
+      "master": "art-source/ui/equipment-enhancement-approved-20261201/approved-detail.png",
+      "runtime": "assets/resources/art/equipment-enhancement-panel/approved-detail.png",
+      "sha256": "fa37b229c7f624faeeb2ba262105c2e1f30bbb9d58f3aa177d8696d864ab5af9"
+    },
+    {
+      "master": "art-source/ui/equipment-enhancement-approved-20261201/approved-detail-layout.json",
+      "runtime": "assets/resources/data/equipment-enhancement-approved-layout.json",
+      "sha256": "af387747efc76c2086328bef5f34d2759500dfba57fa26ee918181da7f23ae54"
+    }
+  ]
+}

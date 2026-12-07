@@ -44,6 +44,14 @@ assert.deepEqual(separated.additional,[{key:'attack',label:'攻击',value:'3-5'}
 assert.deepEqual(equipmentDetailSections(invalid,'classic').additional,[]);
 const reinforced=equipmentDetailSections(base,'classic');
 assert.equal(reinforced.basic[0].value,'15-46');assert.equal(reinforced.additional[0].value,'5-10');
+const woodSword=catalog.find(item=>item.name==='木剑');
+const swordAtNine={...woodSword,attack:[3,17],detail:{enhancementLevel:9,breakdown:{attack:{base:[2,5],natural:[1,3],exceptionalCurrent:[1,3]}}}};
+const swordDetail=equipmentDetailSections(swordAtNine,'legacy');
+assert.deepEqual(swordDetail.basic,[{key:'attack',label:'攻击',value:'2-14',reinforcementBonus:9}]);
+assert.deepEqual(swordDetail.additional,[{key:'attack',label:'攻击',value:'1-3'}]);
+assert.equal(equipmentDetailSections(woodSword,'legacy').basic[0].reinforcementBonus,undefined);
+assert.equal(equipmentDetailSections({...swordAtNine,kind:'ring'},'legacy').basic[0].reinforcementBonus,undefined);
+assert.equal(equipmentDetailSections({...swordAtNine,detail:{enhancementLevel:9}},'legacy').basic[0].reinforcementBonus,undefined);
 const oldBreakdown={base:[10,30],natural:[5,10],exceptionalCurrent:[6,12]};
 const oldView={...base,detail:{breakdown:{attack:oldBreakdown}}};
 assert.equal(equipmentDetailSections(oldView,'classic').additional[0].value,'5-10');
@@ -57,20 +65,23 @@ for(const requiredLevel of [-1,1.5,Infinity,NaN,'60'])assert.equal(equipmentDeta
 console.log('PASS: real catalog/profile values, flat unsigned drop bonuses, ranges/percent/regen/multi-attribute/unknown states');
 
 const {equipmentDetailContentLayout,equipmentDetailFooterButton,equipmentDetailModalLayout,equipmentDetailWidth,DETAIL_REFERENCE}=require('../assets/scripts/EquipmentDetailLayout.ts');
-const {MODAL_PAPER,modalContentWidth,modalReferenceMetrics,footerActionLayout,RECYCLE_LAYOUT}=require('../assets/scripts/PopupPresentation.ts');
-assert.equal(modalContentWidth(equipmentDetailWidth()),489);
+const {MODAL_PAPER,modalReferenceMetrics,footerActionLayout,RECYCLE_LAYOUT}=require('../assets/scripts/PopupPresentation.ts');
+assert.equal(equipmentDetailWidth(),809);
+assert.equal(DETAIL_REFERENCE.attributeWidth,676);
+assert.equal(DETAIL_REFERENCE.hero.size,256);
+assert.equal(DETAIL_REFERENCE.hero.x-DETAIL_REFERENCE.hero.size/2,-DETAIL_REFERENCE.attributeWidth/2,
+  'The equipment frame and the lower attribute strips share the left edge');
 const compact=equipmentDetailContentLayout(1,0),reference=equipmentDetailContentLayout(1,3);
-assert.equal(compact.additionalVisible,false);assert.equal(compact.naturalHeight,342+27-DETAIL_REFERENCE.bodyTop+140);
-assert.equal(reference.additionalVisible,true);assert.equal(reference.naturalHeight,624+27-DETAIL_REFERENCE.bodyTop+140);
-assert.equal(equipmentDetailContentLayout(1,1).naturalHeight,492+27-DETAIL_REFERENCE.bodyTop+140);
-assert.equal(equipmentDetailContentLayout(3,0).naturalHeight-compact.naturalHeight,132);
+assert.equal(compact.additionalVisible,false);assert.equal(compact.naturalHeight,649.5);
+assert.equal(reference.additionalVisible,true);assert.equal(reference.naturalHeight,1027.5);
+assert.equal(equipmentDetailContentLayout(1,1).naturalHeight,843.5);
+assert.equal(equipmentDetailContentLayout(3,0).naturalHeight-compact.naturalHeight,184);
 for(const [width,height] of [[320,464],[320,740],[390,740],[506.25,796]]){
-  const single=equipmentDetailModalLayout(width,height,1,compact);
   const pairedShort=equipmentDetailContentLayout(1,0,false,2),pairedLong=equipmentDetailContentLayout(8,8,false,2);
   for(const content of [compact,reference,equipmentDetailContentLayout(8,8),equipmentDetailContentLayout(8,3,true),pairedShort,pairedLong]){
     const layout=equipmentDetailModalLayout(width,height,1,content);
     const paired=content.actions===2;
-    assert.ok(layout.panelWidth*layout.scale<=width*.72+1e-6,'The whole card fits the canvas');
+    assert.ok(layout.panelWidth*layout.scale<=width*.78+1e-6,'The whole card fits the canvas');
     assert.ok(layout.closeSize*layout.scale>=44-1e-6);assert.ok(layout.actionHeight*layout.scale>=44-1e-6);
     assert.ok((layout.height+layout.closeSize+18)*layout.scale<=height-48+1e-6,'Entire assembly fits above navigation');
     const ref=modalReferenceMetrics(width,height),paperWidth=layout.panelWidth;
@@ -80,6 +91,7 @@ for(const [width,height] of [[320,464],[320,740],[390,740],[506.25,796]]){
     const bodyWidth=layout.bodyWidth*layout.scale;
     const buttons=footerActionLayout(content.actions,bodyWidth,ref.unit,44.5,paired,equipmentDetailFooterButton(content.actions));
     if(paired){
+      const single=equipmentDetailModalLayout(width,height,1,equipmentDetailContentLayout(1,content.additionalVisible?1:0));
       assert.equal(layout.panelWidth*layout.scale,single.panelWidth*single.scale);
       assert.equal(bodyWidth,single.bodyWidth*single.scale);
       assert.ok(!buttons.stacked&&buttons.gap>0&&2*buttons.hitWidth+buttons.gap<=bodyWidth+1e-6);
@@ -91,9 +103,30 @@ for(const [width,height] of [[320,464],[320,740],[390,740],[506.25,796]]){
     }
   }
 }
+const oneExceptional=equipmentDetailContentLayout(1,1,false,1,true);
+const shortScreen=equipmentDetailModalLayout(320,490,1,oneExceptional,568);
+assert.ok(shortScreen.attributeViewportHeight+1e-6>=oneExceptional.attributeHeight,
+    'A short phone fits one basic and one exceptional row above the shared footer');
+const plainOwned=equipmentDetailContentLayout(1,0,false,1,true);
+const plainFooter=equipmentDetailModalLayout(390,844,1,plainOwned);
+const exceptionalFooter=equipmentDetailModalLayout(390,844,1,oneExceptional);
+assert.equal(plainFooter.usedFooter-plainFooter.lockFooter.faceHeight,75);
+assert.equal(exceptionalFooter.usedFooter-exceptionalFooter.lockFooter.faceHeight,55);
 const readOnly=equipmentDetailContentLayout(1,0,false,false);
+for(const [width,height] of [[320,464],[390,740],[506.25,796]]){
+  for(const actions of [1,2]){
+    const owned=equipmentDetailContentLayout(1,3,false,actions,true);
+    const layout=equipmentDetailModalLayout(width,height,1,owned);
+    const {lockWidth,faceHeight,hitHeight,gap}=layout.lockFooter;
+    const mainWidth=(layout.bodyWidth-lockWidth-actions*gap)/actions;
+    assert.ok(lockWidth<mainWidth && gap>0);
+    assert.ok(Math.min(lockWidth,mainWidth,hitHeight)*layout.scale>=44.5-1e-6);
+    assert.ok(hitHeight>=faceHeight && layout.usedFooter>=hitHeight);
+    assert.ok(layout.height*layout.scale<=height-48);
+  }
+}
 const readOnlyLong=equipmentDetailContentLayout(8,8,false,false);
-assert.equal(readOnly.naturalHeight,342+27-DETAIL_REFERENCE.bodyTop);
+assert.equal(readOnly.naturalHeight,469.5);
 assert.equal(readOnly.naturalHeight+compact.footerHeight,compact.naturalHeight);
 for(const [content,screenHeight] of [[readOnly,844],[readOnlyLong,300]]){
   const layout=equipmentDetailModalLayout(390,screenHeight,1,content);

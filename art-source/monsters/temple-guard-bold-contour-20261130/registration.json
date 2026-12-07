@@ -1,0 +1,121 @@
+{
+  "revision": "temple-guard-bold-contour-20261130",
+  "displayName": "圣殿卫士",
+  "scope": "original static mother image for review",
+  "runtimeInstalled": false,
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "catalog": {
+    "entry": {
+      "path": "传奇图鉴/07_怪物/怪物形象/thunder-cave-guard/动作索引.json",
+      "sha256": "e50f9bf4cf812e7387a64bb834bedcac10b95eb0a75cef013d6fbd807d15aacb"
+    },
+    "studyFrames": [
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000460.png",
+        "sha256": "61f1ab669f10715864c97a862eb237a84f59a37164bb236d78c67f5742fcd023"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000470.png",
+        "sha256": "47b815440246e2a138dcb571d75b04d263dff41917b6d01fd360805a35ff9535"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000480.png",
+        "sha256": "572d360aaaa19ff61c94f993777e02d68cf0dfd4bb9f5a235a678565fd0eb1b6"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000550.png",
+        "sha256": "5fc7cb2ce234a705fa36273b675116e108305817225ab2d58344e0fd20244747"
+      }
+    ]
+  },
+  "generation": {
+    "apiAttemptResult": "credit_balance_exhausted",
+    "nativeOutputs": 2,
+    "initial": {
+      "prompt": {
+        "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/prompt.txt",
+        "sha256": "0c1c36409a08e1f49dddf6ce9275059212d839ec7991b918a6a22f6d2275b18f"
+      },
+      "referencesInOrder": [
+        {
+          "role": "catalog identity cues",
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/catalog-study.png",
+          "sha256": "27a255537323ff842856318b006c015e1dd652000c25c03707a1f79dcd44060b"
+        },
+        {
+          "role": "project camera and drawing",
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/niumo-king.png",
+          "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d"
+        },
+        {
+          "role": "project camera and drawing",
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+          "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e"
+        },
+        {
+          "role": "Top Heroes Troll rendering reference",
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/top-heroes-troll.png",
+          "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+        }
+      ],
+      "output": {
+        "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/first-pass.png",
+        "sha256": "93817aa567567ee4a7617d244829b48cab021f56e1c11dcc9fa4b6ec0b61069d"
+      }
+    },
+    "refinement": {
+      "change": "Pose turned modestly further towards screen right to align torso, hips and both feet.",
+      "prompt": {
+        "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/prompt-facing-refinement.txt",
+        "sha256": "c0ed08d9a6611bc19f5a9a38ac56282449bb7368b91d7f03fa1b1740d1e09af2"
+      },
+      "referencesInOrder": [
+        {
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/first-pass.png",
+          "sha256": "93817aa567567ee4a7617d244829b48cab021f56e1c11dcc9fa4b6ec0b61069d"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+          "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/niumo-king.png",
+          "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d"
+        }
+      ],
+      "output": {
+        "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/master/source.png",
+        "sha256": "eed25260f07c89aa80d457bd340a0e6bc4aecf4301686c66a882d9761ea8c308"
+      }
+    }
+  },
+  "delivery": {
+    "fullResolutionTransparent": {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/master/source.png",
+      "sha256": "eed25260f07c89aa80d457bd340a0e6bc4aecf4301686c66a882d9761ea8c308"
+    },
+    "normalizedTransparent": {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/master/master_rgba.png",
+      "sha256": "e7ce4458559f4df606bafbc191db4dc97333b7bde788a09e22a60f672576e23c"
+    },
+    "motionKeyed": {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/master/master.png",
+      "sha256": "b2b64a2adfe99642527f9bc9be487f7b833d124a17edffa329eb1bbee8b1e92d"
+    },
+    "metadata": {
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/master/master.json",
+      "sha256": "0277c780fbfd2afe83dc924a5b3017a436d4408e6867a3008db3a2db8be7ca51"
+    },
+    "preview": {
+      "path": "outputs/temple-guard-bold-contour-20261130/preview-light-dark.png",
+      "sha256": "7e81c0af892143c4f353cf2255a56d629beff85d74a2352a8e7d5eb3cee49b3e"
+    },
+    "qa": {
+      "path": "outputs/temple-guard-bold-contour-20261130/qa.json",
+      "sha256": "2ae1fcbf48e623a3520b356120f83781012d6d475d9f37f973dd595e4d2d0d0d"
+    }
+  }
+}

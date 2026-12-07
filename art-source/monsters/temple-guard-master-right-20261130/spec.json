@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guard-right",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "A stocky armored cave sentinel with curled ash-brown ram horns, a recessed angular face, an amber eye with a copper brow ridge, gray-olive skin, overlapping dark gunmetal armor with restrained bronze trim, a split leather waist tab, an open right claw, and a single conical steel spike integrated into the left bracer. Hand-painted HD color planes and a slightly heavier warm charcoal outer contour.",
+  "pose": "Grounded idle, hunched broad shoulders, two staggered planted feet, near right claw relaxed; far left forearm spike angled outward and down toward screen right.",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest and both feet",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../temple-guard-master-20261130/references/legend-temple-guard.png",
+    "what": "local bestiary board, inspiration for silhouette and forearm anatomy"
+  },
+  "style_ref": {
+    "path": "../temple-guard-master-20261130/references/zuma-guardian.png",
+    "what": "project Zuma Guardian, art style and camera reference"
+  }
+}

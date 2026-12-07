@@ -1,0 +1,105 @@
+{
+  "revision": "fire-dragon-god-project-style-master-20261130",
+  "displayName": "火龙神",
+  "scope": "static boss master candidate",
+  "userApproved": false,
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generatedImages": 1,
+  "routeHistory": [
+    {
+      "route": "api:openai",
+      "outcome": "HTTP 429 insufficient_quota / credit_balance_exhausted"
+    }
+  ],
+  "camera": "shallow elevated three-quarter side facing screen right",
+  "finish": "HD painted forms with a moderately thick warm umber outer contour",
+  "nativeAlphaPreserved": true,
+  "references": [
+    {
+      "role": "historical bestiary, broad coiled red dragon archetype",
+      "path": "传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+      "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892"
+    },
+    {
+      "role": "Steel Fang and Black Jaw Spiders, camera and right-facing",
+      "path": "outputs/fire-dragon-god-bold-outline-master-20261130/project-spider-view.png",
+      "sha256": "da2a89a514647d2d01013c81b9fa12a15bb056fb653161b62d36942a571f0628"
+    },
+    {
+      "role": "Bull Demon King and Zuma Guardian, outline and painted shapes",
+      "path": "outputs/fire-dragon-god-style-study-20261130/project-boss-peers.png",
+      "sha256": "65cf2e4db992dde5ae8cf8c58422e3c251e071851bca741d0dfddac94137d07f"
+    },
+    {
+      "role": "Top Heroes Red Dragon, painted color and lighting",
+      "path": "Top-Heroes-Original/resources/textures/map_boss_005.prefab(8c8da82dce0808dab38131063e0afd54)_99b913122193/RedDragon_2682898900860280425.png",
+      "sha256": "3eeb1e91d64bc3e37ad4777196d027e248ab4e16dc33d7b4d096969df665e714"
+    }
+  ],
+  "individualPeerReferences": [
+    {
+      "role": "Steel Fang",
+      "path": "outputs/spider-masters-20261113/selected-B-outline-r4/钢牙蜘蛛-选定版-轻微加粗.png",
+      "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+    },
+    {
+      "role": "Black Jaw",
+      "path": "outputs/black-jaw-spider-master-20261113/黑锷蜘蛛-母图-羊视角-描边加粗-r2.png",
+      "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+    },
+    {
+      "role": "Bull Demon King",
+      "path": "outputs/black-jaw-spider-master-20261113/references/niumo-approved.png",
+      "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d"
+    },
+    {
+      "role": "Zuma Guardian",
+      "path": "outputs/black-jaw-spider-master-20261113/references/zuma-guardian-approved.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e"
+    }
+  ],
+  "master": {
+    "role": "byte-identical native transparent mother image",
+    "path": "Project/art-source/monsters/fire-dragon-god-project-style-master-20261130/fire-dragon-god-master.png",
+    "sha256": "7ab9c13d73ff5446a6b5fa9fabea896aad33afbea53933e07ccd16ad147fb2e4"
+  },
+  "prompt": {
+    "role": "image generation direction",
+    "path": "Project/art-source/monsters/fire-dragon-god-project-style-master-20261130/prompt.txt",
+    "sha256": "4cd9f782715ebc0023080a1bd0be21d04566a0544f8a6e0263d54aca0037e1e1"
+  },
+  "preview": {
+    "role": "light and dark backgrounds at 300 px and 140 px",
+    "path": "outputs/fire-dragon-god-style-study-20261130/light-dark-preview.png",
+    "sha256": "f2d3557fff2b0f7af9a23166d4639be040c5c7bad480f5dc12bbc0a006c0476e"
+  },
+  "qa": {
+    "sizePx": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaBoundsAtGreaterThan16LTRB": [
+      73,
+      95,
+      1150,
+      1176
+    ],
+    "canvasMarginsAtGreaterThan16LTRB": [
+      73,
+      95,
+      104,
+      78
+    ],
+    "maxBorderAlpha": 1,
+    "transparentPixels": 799704,
+    "subjectComponentsAtAlphaGreaterThan16": 1,
+    "previewSizesPx": [
+      300,
+      140
+    ]
+  }
+}

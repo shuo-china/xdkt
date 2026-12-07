@@ -2,7 +2,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict'),ts=r
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,f);
 const {Battle}=require('../assets/scripts/Battle.ts'),{APPROVED_DISPLAY_MONSTERS}=require('../assets/scripts/MonsterRoster.ts');
 const root=path.resolve(__dirname,'..'),data=require('../assets/resources/data/original.json'),catalog=require('../assets/resources/data/monster-catalog.json');
-const expected={'square-forest':['deer','sheep','orc','evilCentipede'],'lost-desert':['redBoar','whiteBoar','scorpionSnake','niumoKing'],'centipede-cave':['corpseKing','steelFangSpiderNew','blackJawSpider','scorpion'],'woma-forest-temple':['womaLeader','womaGuard','womaWarlord','niutoumo','niumoGuard'],'woma-temple':['zumaStatue','zumaGuardian','bloodZombie','huangquanLeader'],'demon-dragon-wasteland':['demonDragonBladesman','demonDragonBruiser','magicDragonLord'],'scorching-canyon':[]};
+const expected={'square-forest':['deer','sheep','orc','evilCentipede'],'lost-desert':['redBoar','whiteBoar','scorpionSnake','niumoKing'],'centipede-cave':['corpseKing','steelFangSpiderNew','blackJawSpider','scorpion'],'woma-forest-temple':['womaLeader','womaGuard','womaWarlord','niutoumo','niumoGuard'],'woma-temple':['zumaStatue','zumaGuardian','bloodZombie','zumaLeader'],'demon-dragon-wasteland':['demonDragonBladesman','demonDragonBruiser','magicDragonLord'],'scorching-canyon':[]};
 const all = new Set();
 for (const [name, kinds] of Object.entries(expected)) {
  const {applyConfiguredMonsterSpawns} = require('../assets/scripts/MapMonsterSpawns.ts');

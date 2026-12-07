@@ -14,7 +14,7 @@ const economyConfig=require('../assets/resources/data/economy-config.json');
 const eligible=new Set(economyConfig.recycle.filter(row=>row.randomDropEligible).map(row=>row.itemId));
 const expected=createMonsterLoot(catalog);
 const priorities={evilCentipede:'凌风',corpseKing:'赤血魔剑',whiteBoar:'命运之刃',niumoKing:'裁决之杖',womaLeader:'屠龙',
-    huangquanLeader:'强化雷霆项链',demonDragonBruiser:'王者战甲',magicDragonLord:'天龙圣剑'};
+    zumaLeader:'强化雷霆项链',demonDragonBruiser:'王者战甲',magicDragonLord:'天龙圣剑'};
 
 function expectedEncounter(map,kind) {
     const template=monsterTemplateForMap(map,kind);
@@ -24,15 +24,7 @@ function expectedEncounter(map,kind) {
     const item=priorities[kind]?items.find(i=>i.name===priorities[kind])
         :items.reduce((highest,i)=>i.requiredLevel>highest.requiredLevel?i:highest);
     assert(item,kind);
-    let prior=0;
-    for(const [group,weight] of Object.entries(table.weights)){
-        const choices=catalog.filter(i=>eligible.has(i.id)&&expected.groups[group].includes(i.id));
-        const index=choices.findIndex(i=>i.id===item.id);
-        if(index!==-1)return {kind,tableId:id,boss:template.category==='boss',itemId:item.id,
-            groupRoll:(prior+weight/2)/table.weightTotal,itemRoll:(index+.5)/choices.length};
-        prior+=weight;
-    }
-    throw Error('Missing intended drop for '+kind);
+    return {kind,tableId:id,boss:template.category==='boss',itemId:item.id,pool:ids.filter(id=>eligible.has(id))};
 }
 
 async function checkMap(page,map,kinds,width){
@@ -60,10 +52,9 @@ async function checkMap(page,map,kinds,width){
             const before=e.ownedItems.length,oldRandom=e.random;
             const queue=[0,0]; // Gold and diamond amount. A monster with a diamond chance also rolls that chance.
             if(plan.reward.yuanbaoChanceBps!==undefined)queue.push(0);
-            queue.push(forceDrop?0:.999999);
-            if(forceDrop)queue.push(pick.groupRoll,pick.itemRoll);
+            queue.push(...pick.pool.map(id=>forceDrop && id===pick.itemId ? 0 : .999999));
             e.random=(_s,stream)=>{
-                if(stream==='dropBonusRng')return .999999;
+                if(stream)return .999999;
                 if(!queue.length)throw Error('Unexpected economy roll '+pick.kind);
                 return queue.shift();
             };
@@ -75,7 +66,7 @@ async function checkMap(page,map,kinds,width){
                 g.consumeEvents();
                 return {table:plan.reward.lootTableId,boss:receipt.boss,items:receipt.items,extra:queue.length,
                     added:e.ownedItems.length-before,fx:g.equipmentDrops.active.map(effect=>effect.item.id),
-                    saved:JSON.parse(localStorage.getItem(e.key)).instances.slice(before).map(instance=>instance.catalogId)};
+                    saved:JSON.parse(e.storage.getItem(e.key)).instances.slice(before).map(instance=>instance.catalogId)};
             }finally{e.random=oldRandom;}
         },{pick,forceDrop});
         const want=forceDrop?[pick.itemId]:[];
@@ -102,11 +93,11 @@ async function checkMap(page,map,kinds,width){
                 const kinds=[...new Set(spawns.map(s=>s.monsterId))];
                 if(kinds.length)await checkMap(page,map,kinds,width);
             }
-            const before=await page.evaluate(()=>localStorage.getItem(window.__project.game.economy.key));
+            const before=await page.evaluate(()=>window.__project.game.economy.snapshot.instances);
             await page.reload();
             await page.waitForFunction(()=>window.__demoReady&&window.__project?.game?.economy,null,{timeout:90000});
-            const after=await page.evaluate(()=>localStorage.getItem(window.__project.game.economy.key));
-            assert.equal(after,before,'Isolated rewards survive reload');
+            const after=await page.evaluate(()=>window.__project.game.economy.snapshot.instances);
+            assert.deepEqual(after,before,'Isolated rewards survive reload');
             assert.deepEqual(errors,[]);
             await context.close();
         }

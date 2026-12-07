@@ -1,0 +1,34 @@
+{
+  "id": "templeGuard",
+  "previewOnly": true,
+  "hasSpawnKey": false,
+  "mapsUnchanged": true,
+  "protectedMapsAndBattleFiles": 14,
+  "frames": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "metrics": {
+    "height": 432,
+    "width": 475,
+    "shadowWidth": 210,
+    "shadowX": 0,
+    "previewBounds": [
+      -267.875,
+      -10.515600000000006,
+      306.125,
+      454.7552
+    ]
+  },
+  "assets": {
+    "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png": "f1a176c3554bee6116511b7714b9cb12954c15831bd1e7d2385834d6b18152f1",
+    "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png.meta": "100e5e68cee51f8ca0526cf212f81fb64314cff8913af179509ba4b9054678ee",
+    "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas": "d25eb39b24c5bca1175dc942ff5251dfdc911cec87bf6f29aa5df4fa8e31a768",
+    "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas.meta": "c3b44b83ac45f2363026f030fa78e94b2ac36dd396013347bfd69975cb67f55a",
+    "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json": "8dcaae66969e5c7d0da09d0166a3122f145a6c66dcff16d089ff5207b7670283",
+    "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json.meta": "40c9f3e5e775e7cca60f3589224cfcca1b3e12a15e593a8a1639c391e0f50cba",
+    "assets/resources/spine/temple-guard-frames.meta": "85d40640bf48b73c3dc997745577925626046104a8de7ec72dab117915dabb60"
+  }
+}

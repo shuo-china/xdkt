@@ -1,0 +1,24 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "zuma-leader-bold-outline",
+  "subject": "Zuma Hierarch",
+  "identity": "A broad bare-chested warm umber biped temple demon boss with a dark iron mask-like crown, two tall narrow S-curved ochre horns, amber eyes and two ivory fangs, spiked charcoal shoulder rings and wrist bands, a rust-red temple waistcloth, open clawed hands and three-clawed bare feet. No weapon, tail or wings.",
+  "pose": "Grounded idle, both loosely open hands and planted feet visible, near foot lower than far foot.",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest, hips, knees and feet",
+  "view": "slightly elevated orthographic front three-quarter view towards screen right",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "references/catalog-appr-63.png",
+    "what": "Classic catalog study for the horned, bare-chested, spiked and clawed demon archetype",
+    "copy": "signature motifs only in an original design"
+  },
+  "style_ref": {
+    "path": "references/zuma-guardian.png",
+    "what": "Project Zuma Guardian, for the slightly elevated right-facing camera, bold contours and clean game shading",
+    "do_not_copy": "body design, armor, fur, hammer or hooves"
+  }
+}

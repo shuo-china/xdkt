@@ -1,0 +1,757 @@
+{
+  "source": "art-source\\maps\\mengzhong-unified-town-20261205\\originals\\yards.png",
+  "art_source": "existing: original ImageGen yard master, reconstructed with original contiguous pixels",
+  "excludeAssetIds": [
+    "cottage-west",
+    "vip-wing",
+    "vip-arch",
+    "vip-side-west",
+    "vip-side-east",
+    "vip-front-west",
+    "vip-front-east",
+    "vip-tea-table",
+    "vip-potted-pine",
+    "courtyard-north-tree",
+    "courtyard-blossom",
+    "north-yard-greenery",
+    "courtyard-front-left-tree",
+    "courtyard-front-right-tree",
+    "cottage-east",
+    "workshop-wing",
+    "workshop-kilns",
+    "workshop-east-wall",
+    "workshop-west-wall",
+    "workshop-table-left",
+    "workshop-table-right",
+    "workshop-front-west",
+    "workshop-front-east"
+  ],
+  "excludePropRegions": [
+    {
+      "assetIds": [
+        "courtyard-stepping-stone",
+        "field-shrub"
+      ],
+      "rect": [
+        3480,
+        3590,
+        4370,
+        4015
+      ]
+    }
+  ],
+  "assets": {
+    "court-inn-plate": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-plate",
+      "width": 523,
+      "height": 417,
+      "sha256": "222d452f6f00a5a15584a49cde65ae06bd75e1e8042203dad749eabda6b55ce8"
+    },
+    "court-inn-roofs": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-roofs",
+      "width": 515,
+      "height": 291,
+      "sha256": "7a5b0a4e5caa0ce5c479a97da8c97582997e0af154c405314b5cb8e47a390d82"
+    },
+    "court-inn-tables-left": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-tables-left",
+      "width": 91,
+      "height": 61,
+      "sha256": "bc0af8d85b76eb32edf81c7f211094fe44a09d0a246bfe2c50c68ae1e5ede8dd"
+    },
+    "court-inn-tables-right": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-tables-right",
+      "width": 82,
+      "height": 66,
+      "sha256": "3ce915153f8164fc3720557d5a621b8132b179ca34414fb7e5f5a491a2997974"
+    },
+    "court-inn-barrels": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-barrels",
+      "width": 126,
+      "height": 124,
+      "sha256": "22c828191e62ea74b5ef7e2d97ec998e8a7575d2aeb292333d9cb0113f6fda90"
+    },
+    "court-inn-rail-front-west": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-rail-front-west",
+      "width": 142,
+      "height": 57,
+      "sha256": "eddab52f5cc90453634f8b5aa37aeb48a03c296529284e9425fed20ade61dab7"
+    },
+    "court-inn-rail-front-east": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-rail-front-east",
+      "width": 292,
+      "height": 58,
+      "sha256": "45ecc626e98d2f90808f3948d518dcd456b9bcca6f8c124b5908597a3f37bfa4"
+    },
+    "court-home-plate": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-plate",
+      "width": 566,
+      "height": 422,
+      "sha256": "acfeeeb19cbab6f4d0dadf980188d9ab0c46464c9a2944feacb632e7f3f987b7"
+    },
+    "court-home-main": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-main",
+      "width": 358,
+      "height": 226,
+      "sha256": "20ac206a386b8a84e53d36743cf0c5ca15b702461a0922b196c14b62d2a44828"
+    },
+    "court-home-wing": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-wing",
+      "width": 266,
+      "height": 164,
+      "sha256": "1fa2d5f0b857768d9b910fe75490ac4500ca0460abe30e445fab2b20666e53c3"
+    },
+    "court-home-tea": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-tea",
+      "width": 88,
+      "height": 59,
+      "sha256": "3219d54c728f5d6b2c31e55eff615411a424cc1bd76ea1a4e19d8abd9b912e4c"
+    },
+    "court-home-blossom": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-blossom",
+      "width": 139,
+      "height": 141,
+      "sha256": "663a7dd361b2840c20736e204c7f0972772ae7bc350280b242967bc985d76899"
+    },
+    "court-home-wall-left": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-wall-left",
+      "width": 282,
+      "height": 81,
+      "sha256": "51364320f67c248db62260dcf14224e613e472379ae41f81c484c19af143abd8"
+    },
+    "court-home-wall-right": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-wall-right",
+      "width": 220,
+      "height": 85,
+      "sha256": "fcb95584f134114cca4bd1a47612b833a5dcd0cc104e5970c414a4617fb01422"
+    },
+    "court-home-gate": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-home-gate",
+      "width": 128,
+      "height": 119,
+      "sha256": "4092b1ad319836ab497b9fe21ac7a33b3e5539423f02936a79539ef4999cc2d2"
+    },
+    "court-inn-grass-west": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-grass-west",
+      "width": 71,
+      "height": 68,
+      "sha256": "a312e10c4e346616816ed6035cb1926513a1f1dd8942ededec3f85f9077866df"
+    },
+    "court-inn-grass-east": {
+      "texture": "maps/mengzhong-courtyard-joins-20261205/court-inn-grass-east",
+      "width": 48,
+      "height": 68,
+      "sha256": "72876822bc3533319a53ef4d389890e8a5c187f43fcf018860d9d423e9015222"
+    }
+  },
+  "props": [
+    {
+      "assetId": "court-inn-plate",
+      "x": 5609.103,
+      "y": 4017.96,
+      "width": 772.994,
+      "height": 617.16,
+      "depth": 3982.44,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-inn-roofs",
+      "x": 5610.581,
+      "y": 3831.48,
+      "width": 761.17,
+      "height": 430.68,
+      "depth": 3804.84,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-tables-left",
+      "x": 5499.731,
+      "y": 3908.44,
+      "width": 134.498,
+      "height": 90.28,
+      "depth": 3898.08,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-tables-right",
+      "x": 5711.824,
+      "y": 3911.4,
+      "width": 121.196,
+      "height": 97.68,
+      "depth": 3899.56,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-barrels",
+      "x": 5878.838,
+      "y": 3905.48,
+      "width": 186.228,
+      "height": 183.52,
+      "depth": 3890.68,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-rail-front-west",
+      "x": 5327.544,
+      "y": 3986.88,
+      "width": 209.876,
+      "height": 84.36,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-rail-front-east",
+      "x": 5781.29,
+      "y": 3985.4,
+      "width": 431.576,
+      "height": 85.84,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-plate",
+      "x": 3906.96,
+      "y": 4054.98,
+      "width": 914.656,
+      "height": 666.76,
+      "depth": 4006.0,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-home-main",
+      "x": 3963.52,
+      "y": 3745.3,
+      "width": 578.528,
+      "height": 357.08,
+      "depth": 3738.98,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wing",
+      "x": 3664.56,
+      "y": 3915.94,
+      "width": 429.856,
+      "height": 259.12,
+      "depth": 3908.04,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-tea",
+      "x": 4121.888,
+      "y": 3885.92,
+      "width": 142.208,
+      "height": 93.22,
+      "depth": 3870.12,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-blossom",
+      "x": 4218.04,
+      "y": 3871.7,
+      "width": 224.624,
+      "height": 222.78,
+      "depth": 3857.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "tree",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wall-left",
+      "x": 3695.264,
+      "y": 4009.16,
+      "width": 455.712,
+      "height": 127.98,
+      "depth": 3998.1,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wall-right",
+      "x": 4186.528,
+      "y": 4017.06,
+      "width": 355.52,
+      "height": 134.3,
+      "depth": 4001.26,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-gate",
+      "x": 3957.056,
+      "y": 4017.06,
+      "width": 206.848,
+      "height": 188.02,
+      "depth": 4009.16,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-gate",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects",
+      "editorId": "vip-yard"
+    },
+    {
+      "assetId": "court-inn-grass-west",
+      "x": 5420.195,
+      "y": 4037.22,
+      "width": 83.07,
+      "height": 79.56,
+      "depth": 3936.6,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-inn-grass-east",
+      "x": 5571.74,
+      "y": 4037.22,
+      "width": 56.16,
+      "height": 79.56,
+      "depth": 3936.6,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    }
+  ],
+  "removeProps": [
+    "cottage-west",
+    "vip-wing",
+    "vip-arch",
+    "vip-side-west",
+    "vip-side-east",
+    "vip-front-west",
+    "vip-front-east",
+    "vip-tea-table",
+    "vip-potted-pine",
+    "courtyard-north-tree",
+    "courtyard-blossom",
+    "north-yard-greenery",
+    "courtyard-front-left-tree",
+    "courtyard-front-right-tree",
+    "cottage-east",
+    "workshop-wing",
+    "workshop-kilns",
+    "workshop-east-wall",
+    "workshop-west-wall",
+    "workshop-table-left",
+    "workshop-table-right",
+    "workshop-front-west",
+    "workshop-front-east"
+  ],
+  "addProps": [
+    {
+      "assetId": "court-inn-plate",
+      "x": 5609.103,
+      "y": 4017.96,
+      "width": 772.994,
+      "height": 617.16,
+      "depth": 3982.44,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-inn-roofs",
+      "x": 5610.581,
+      "y": 3831.48,
+      "width": 761.17,
+      "height": 430.68,
+      "depth": 3804.84,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-tables-left",
+      "x": 5499.731,
+      "y": 3908.44,
+      "width": 134.498,
+      "height": 90.28,
+      "depth": 3898.08,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-tables-right",
+      "x": 5711.824,
+      "y": 3911.4,
+      "width": 121.196,
+      "height": 97.68,
+      "depth": 3899.56,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-barrels",
+      "x": 5878.838,
+      "y": 3905.48,
+      "width": 186.228,
+      "height": 183.52,
+      "depth": 3890.68,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-rail-front-west",
+      "x": 5327.544,
+      "y": 3986.88,
+      "width": 209.876,
+      "height": 84.36,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-inn-rail-front-east",
+      "x": 5781.29,
+      "y": 3985.4,
+      "width": 431.576,
+      "height": 85.84,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-plate",
+      "x": 3906.96,
+      "y": 4054.98,
+      "width": 914.656,
+      "height": 666.76,
+      "depth": 4006.0,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-home-main",
+      "x": 3963.52,
+      "y": 3745.3,
+      "width": 578.528,
+      "height": 357.08,
+      "depth": 3738.98,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wing",
+      "x": 3664.56,
+      "y": 3915.94,
+      "width": 429.856,
+      "height": 259.12,
+      "depth": 3908.04,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-tea",
+      "x": 4121.888,
+      "y": 3885.92,
+      "width": 142.208,
+      "height": 93.22,
+      "depth": 3870.12,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-blossom",
+      "x": 4218.04,
+      "y": 3871.7,
+      "width": 224.624,
+      "height": 222.78,
+      "depth": 3857.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "tree",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wall-left",
+      "x": 3695.264,
+      "y": 4009.16,
+      "width": 455.712,
+      "height": 127.98,
+      "depth": 3998.1,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-wall-right",
+      "x": 4186.528,
+      "y": 4017.06,
+      "width": 355.52,
+      "height": 134.3,
+      "depth": 4001.26,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "court-home-gate",
+      "x": 3957.056,
+      "y": 4017.06,
+      "width": 206.848,
+      "height": 188.02,
+      "depth": 4009.16,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-gate",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects",
+      "editorId": "vip-yard"
+    },
+    {
+      "assetId": "court-inn-grass-west",
+      "x": 5420.195,
+      "y": 4037.22,
+      "width": 83.07,
+      "height": 79.56,
+      "depth": 3936.6,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "court-inn-grass-east",
+      "x": 5571.74,
+      "y": 4037.22,
+      "width": 56.16,
+      "height": 79.56,
+      "depth": 3936.6,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    }
+  ],
+  "propPatches": {}
+}

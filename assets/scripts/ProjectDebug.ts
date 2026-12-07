@@ -150,7 +150,7 @@ function buildDebugPanels(game:any,store:EquipmentStore,settings:CombatSettingsS
  const lootTitle=document.createElement('h3');lootTitle.textContent='装备掉落预览';panel.append(lootTitle);
  const lootItem=document.createElement('select');lootItem.style.cssText='max-width:65%;min-width:0';
  for(const item of items)lootItem.add(new Option([item.name,item.tier].filter(Boolean).join(' · '),item.id));
- lootItem.value=items.find(i=>i.tier==='名器')?.id||items[0].id;row('掉落装备',lootItem);
+ lootItem.value=items.find(i=>i.tier==='战神')?.id||items[0].id;row('掉落装备',lootItem);
  const lootMode=document.createElement('select');lootMode.add(new Option('持续展示','hold'));lootMode.add(new Option('自动拾取','auto'));row('掉落模式',lootMode);
  const lootBar=document.createElement('div');lootBar.id='project-loot-preview';
  lootBar.style.cssText='display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(min(100vw,56.25vh) * .16 + 12px);z-index:99;box-sizing:border-box;width:min(420px,calc(100vw - 24px));padding:8px;background:#20362ef5;border-radius:10px;color:white;text-align:center;font:14px sans-serif';document.body.append(lootBar);

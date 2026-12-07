@@ -1,0 +1,177 @@
+{
+  "generator": "Codex built-in ImageGen",
+  "mapRevision": "mengzhong-shop-apron-width-20261205",
+  "referenceContactSheet": {
+    "file": "current-four-shops.png",
+    "sha256": "f5deb8f19b98f173956563aa0a42de1f64c26e92e2c1177d3b9831a6d792359b"
+  },
+  "referenceAssets": [
+    {
+      "assetId": "gemshop-building",
+      "path": "Project/assets/resources/maps/mengzhong-original-shops-remaster-20261205/gemshop-building.png",
+      "sha256": "377a612728c56356e8fa882dc7e7b458d27c31d88942e5d343064ee8686e59a2"
+    },
+    {
+      "assetId": "weapon-storefront",
+      "path": "Project/assets/resources/maps/mengzhong-original-shops-remaster-20261205/weapon-storefront.png",
+      "sha256": "9abaf6efd181ae66d0b413edc14ef2d13f055bbf4d29d82d599d05c403a6e26c"
+    },
+    {
+      "assetId": "subject-smith-building",
+      "path": "Project/assets/resources/maps/mengzhong-original-shops-remaster-20261205/subject-smith-building.png",
+      "sha256": "1e546b700789035a00dfe402aa739df2cfa9734ff2bc6a15cc373e500bee4e4a"
+    },
+    {
+      "assetId": "tailor-building",
+      "path": "Project/assets/resources/maps/mengzhong-original-shops-remaster-20261205/tailor-building.png",
+      "sha256": "afbdc94533bfefb1fe0f046e8d3af47fe0ed4dcc737fa110ac526a033c0288ff"
+    }
+  ],
+  "export": {
+    "folder": "outputs/mengzhong-resident-houses-20261205/png",
+    "camera": "straight-on frontal, slightly elevated",
+    "targetPaintedDoorHeightPx": 89,
+    "paddingPx": 4,
+    "resizeFilter": "Lanczos",
+    "sourceAlphaUsed": true,
+    "mapPlacement": "unassigned"
+  },
+  "assets": [
+    {
+      "name": "窄间木屋",
+      "file": "residence-01-compact.png",
+      "art_source": "host_image",
+      "original": "originals/residence-01-compact.png",
+      "originalSizePx": [
+        1448,
+        1086
+      ],
+      "originalSha256": "68680a095a1ad17608499fb8be9ac8002fb27f93ed5f115752909c5345cd1ca9",
+      "prompt": "prompts/residence-01-compact.txt",
+      "sizePx": [
+        357,
+        284
+      ],
+      "sha256": "3c05da010927c63f17d8c5f8b5c341fb4ba1333e11168ee3e7212a424488f888",
+      "visibleAlphaBoundsPx": [
+        4,
+        4,
+        353,
+        280
+      ],
+      "cropSourcePx": [
+        123,
+        82,
+        1324,
+        1032
+      ],
+      "scale": 0.29085,
+      "bottomTreadCenterPx": [
+        163,
+        276
+      ]
+    },
+    {
+      "name": "三开间大屋",
+      "file": "residence-02-family.png",
+      "art_source": "host_image",
+      "original": "originals/residence-02-family.png",
+      "originalSizePx": [
+        1536,
+        1024
+      ],
+      "originalSha256": "0308c13cbaa7df34ccfa6cc1da54a11479f78235a56cb0aae142030129916523",
+      "prompt": "prompts/residence-02-family.txt",
+      "sizePx": [
+        477,
+        296
+      ],
+      "sha256": "1e09149480540b25aaade9797d2083eb6ac50aa9da4dc8ec8d6ea33491ae4b74",
+      "visibleAlphaBoundsPx": [
+        4,
+        4,
+        473,
+        292
+      ],
+      "cropSourcePx": [
+        64,
+        96,
+        1471,
+        961
+      ],
+      "scale": 0.333333,
+      "bottomTreadCenterPx": [
+        239,
+        288
+      ]
+    },
+    {
+      "name": "带侧厢民居",
+      "file": "residence-03-lean-to.png",
+      "art_source": "host_image",
+      "original": "originals/residence-03-lean-to.png",
+      "originalSizePx": [
+        1536,
+        1024
+      ],
+      "originalSha256": "bb3b5f0749a57b496e75eb25a3e04c917a1defd99ef93f644163291ed824727d",
+      "prompt": "prompts/residence-03-lean-to.txt",
+      "sizePx": [
+        431,
+        294
+      ],
+      "sha256": "0956bdfc88d26710204eee0c0e6dcb210aff60c8cf5b88de5bebf17c2bf5647b",
+      "visibleAlphaBoundsPx": [
+        4,
+        4,
+        427,
+        290
+      ],
+      "cropSourcePx": [
+        132,
+        89,
+        1406,
+        949
+      ],
+      "scale": 0.33209,
+      "bottomTreadCenterPx": [
+        186,
+        286
+      ]
+    },
+    {
+      "name": "灰泥花窗屋",
+      "file": "residence-04-plaster.png",
+      "art_source": "host_image",
+      "original": "originals/residence-04-plaster.png",
+      "originalSizePx": [
+        1536,
+        1024
+      ],
+      "originalSha256": "9fae5e10514402aa1665404cb1e4231225f87a6e77b6d41c3eef19af39bd56a7",
+      "prompt": "prompts/residence-04-plaster.txt",
+      "sizePx": [
+        435,
+        261
+      ],
+      "sha256": "1f56ab65016c8eeb5ab97ba2d9960cc6d0eb9a842504be8a563f1f035f55b19f",
+      "visibleAlphaBoundsPx": [
+        4,
+        4,
+        431,
+        257
+      ],
+      "cropSourcePx": [
+        74,
+        138,
+        1461,
+        960
+      ],
+      "scale": 0.307958,
+      "bottomTreadCenterPx": [
+        218,
+        253
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "revision": "equipment-lock-icons-button-font-20261201",
+  "description": "Matching warm-white padlock symbols with separate open and closed shackles.",
+  "fill": "#fff0d3",
+  "outline": "#694119",
+  "frames": {
+    "owned-action-unlocked-icon": {
+      "texture": "owned-lock-symbols",
+      "rect": [
+        2,
+        2,
+        40,
+        40
+      ]
+    },
+    "owned-action-locked-icon": {
+      "texture": "owned-lock-symbols",
+      "rect": [
+        46,
+        2,
+        40,
+        40
+      ]
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/owned-action-lock-symbols.png",
+      "master": "art-source/ui/equipment-lock-icons-button-font-20261201/owned-action-lock-symbols.png",
+      "sha256": "89cc58e6d82c6ecd970a8787ce6a29a49296eb148014630fd5e8172f84093a15"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/owned-action-lock-symbols.png.meta",
+      "master": "art-source/ui/equipment-lock-icons-button-font-20261201/owned-action-lock-symbols.png.meta",
+      "sha256": "ae9c83b55dce8c0081da53a94affeda15486ec521f72a18c45ac71372ddec05b"
+    }
+  ]
+}

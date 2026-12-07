@@ -8,10 +8,10 @@ const {characterStats}=require('../assets/scripts/CharacterStats.ts');
 const data=require('../assets/resources/data/original.json'),bag=require('../assets/resources/data/backpack-catalog.json').items,stones=require('../assets/resources/data/recovery-stones.json').items;
 const memory=new Map();global.localStorage={getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)};
 const starter=[bag.find(i=>i.kind==='weapon'),bag.find(i=>i.kind==='outfit'),stones[0]];
-const attrs=resolveAttributes(starter);assert.deepEqual(attrs,{maxHp:19,hpRegenMilli:200,attackRange:[3,6],defenseRange:[2,2],attackSpeedBps:10000000/1386,attackSpeedPoints:0,attackIntervalMs:1386,criticalRateBps:0,criticalDamageBps:20000,dropRateBonusBps:0});
-assert.equal(ATTRIBUTE_KEYS.length,8);assert.ok(!ATTRIBUTE_KEYS.includes('moveSpeed'));
+const attrs=resolveAttributes(starter);assert.deepEqual(attrs,{maxHp:19,hpRegenMilli:1000,attackRange:[3,6],defenseRange:[0,2],attackSpeedBps:10000000/1386,attackSpeedBonusBps:0,attackSpeedPoints:0,attackIntervalMs:1386,criticalRateBps:0,criticalDamageBps:20000,monsterDamageBonusBps:0,moveSpeedBonusBps:0,dropRateBonusBps:0});
+assert.equal(ATTRIBUTE_KEYS.length,10);assert.deepEqual(ATTRIBUTE_KEYS.slice(-4),['attackSpeed','moveSpeed','monsterDamage','dropRate']);
 const statItems=[...starter,{attributes:{maxHp:10,attack:[1,3],defense:[1,3],hpRegenMilli:300,attackSpeedBps:4000,classicAttackSpeedPoints:2,criticalRateBps:2500,criticalDamageBps:2000,dropRateBonusBps:5000}}];
-const changed=resolveAttributes(statItems);assert.deepEqual(changed,{maxHp:29,hpRegenMilli:500,attackRange:[4,9],defenseRange:[3,5],attackSpeedBps:10000000/1266,attackSpeedPoints:2,attackIntervalMs:1266,criticalRateBps:2500,criticalDamageBps:22000,dropRateBonusBps:5000});
+const changed=resolveAttributes(statItems);assert.deepEqual(changed,{maxHp:29,hpRegenMilli:1300,attackRange:[4,9],defenseRange:[1,5],attackSpeedBps:10000000/1266,attackSpeedBonusBps:0,attackSpeedPoints:2,attackIntervalMs:1266,criticalRateBps:2500,criticalDamageBps:22000,monsterDamageBonusBps:0,moveSpeedBonusBps:0,dropRateBonusBps:5000});
 const caps=resolveAttributes([{attributes:{classicAttackSpeedPoints:999999,criticalRateBps:999999}}]);assert.equal(caps.attackIntervalMs,600);assert.equal(caps.criticalRateBps,10000);
 for(const profile of ['legacy','classic']){
     const belowHalf={attributes:{criticalRateBps:344,criticalDamageBps:854}};
@@ -34,15 +34,15 @@ const make=()=>{const b=new Battle(data,attributeTrialMap(),'classic');b.applyAt
 const tick=(b,n)=>{for(let i=0;i<n;i++)b.step();};
 let b=make();b.hero.hp=10;b.applyAttributes(changed);assert.equal(b.hero.hp,10);b.applyAttributes(changed);assert.equal(b.hero.maxHp,29);b.applyAttributes(attrs);assert.equal(b.hero.hp,10);
 b.applyAttributes(changed);b.hero.hp=25;b.applyAttributes(attrs);assert.equal(b.hero.hp,19);b.applyAttributes(changed);assert.equal(b.hero.hp,19);b.applyAttributes(attrs);b.hero.hp=10;
-b.units.length=1;b.setInput(1,0);tick(b,100);assert.equal(b.hero.hp,11);assert.ok(b.hero.x>0);assert.equal(b.hero.speed,3.5);b.hero.hp=0;tick(b,100);assert.equal(b.hero.hp,0);assert.equal(b.result,'defeat');b.restart();assert.equal(b.hero.hp,19);
+b.units.length=1;b.setInput(1,0);tick(b,100);assert.equal(b.hero.hp,15);assert.ok(b.hero.x>0);assert.equal(b.hero.speed,3.5);b.hero.hp=0;tick(b,100);assert.equal(b.hero.hp,0);assert.equal(b.result,'defeat');b.restart();assert.equal(b.hero.hp,19);
 // A delayed area strike keeps the windup stats while each target rolls its own defense and critical.
-b=make();b.applyAttributes({...attrs,criticalRateBps:5000,criticalDamageBps:21200});b.enabled.kaitian=true;
+b=make();b.applyAttributes({...attrs,criticalRateBps:5000,criticalDamageBps:21200,monsterDamageBonusBps:5000});b.enabled.kaitian=true;
 const first=b.units[1];first.x=1;first.hp=first.maxHp=1000;first.defenseRange=[0,2];
 const second={...first,id:2,x:2,attrs:{...first.attrs}};b.units.push(second);b.hero.target=1;
 const sequence=[.999,.5,0,.999,.999,.999,0];let draws=0;b.random=()=>{assert.ok(draws<sequence.length);return sequence[draws++];};
 b.startAttack(b.hero,first);b.applyAttributes(attrs);b.updateClassicCast(b.hero,b.hero.timer);b.hero.attrs[3]=999;b.hit(b.bullets[0],first);
 const areaHits=b.events.filter(e=>e.type==='hit'),skillMultiplier=require('../assets/scripts/SkillConfig.ts').ACTIVE_SKILLS.kaitian.multiplier/10000;
-assert.deepEqual(areaHits.map(e=>[e.target,e.amount,e.critical]),[[1,Math.floor(6*skillMultiplier),false],[2,Math.floor(Math.floor(6*skillMultiplier-1)*21200/10000),true]]);assert.equal(draws,7);
+assert.deepEqual(areaHits.map(e=>[e.target,e.amount,e.critical]),[[1,Math.floor(Math.floor(6*skillMultiplier)*1.5),false],[2,Math.floor(Math.floor(Math.floor(6*skillMultiplier-1)*21200/10000)*1.5),true]]);assert.equal(draws,7);
 // A damage-only accessory adds no critical roll to the ordinary attack sequence.
 b=make();b.applyAttributes({...attrs,criticalDamageBps:21200});
 const defender=b.units[1];defender.x=1;defender.defenseRange=[0,0];b.hero.target=defender.id;
@@ -79,9 +79,9 @@ const left=make(),right=make();for(let i=0;i<50;i++){left.step();loot.died(i,alw
 memory.set('project.equipment',JSON.stringify({weapon:bag.filter(i=>i.kind==='weapon').at(-1).id}));const before=memory.get('project.equipment');
 b=make();const g={battle:b,setWeapon:()=>true,setOutfit:()=>true},store=new EquipmentStore(bag,g,stones);const settings=new CombatSettingsStore(g);
 assert.deepEqual(b.characterAttributes,attrs);assert.ok(Object.values(settings.enabled).every(v=>!v));assert.equal(memory.get('project.equipment'),before);
-assert.equal(characterStats(b).attack,'3–6');assert.equal(characterStats(b).hpRegen,'0.2点/秒');assert.equal(characterStats(b).dropRate,'+0%');
-assert.ok(itemAttributeLines(stones[0],'classic').includes('生命回复 +0.2点/秒'));
+assert.equal(characterStats(b).attack,'3–6');assert.equal(characterStats(b).hpRegen,'1点/秒');assert.equal(characterStats(b).dropRate,'+0%');
+assert.ok(itemAttributeLines(stones[0],'classic').includes('生命回复 +1点/秒'));
 b.hero.hp=3;store.sync();assert.equal(b.hero.hp,3);store.setRecoveryStone(stones[7].id);assert.equal(b.characterAttributes.hpRegenMilli,0);assert.throws(()=>store.equip('bloodstone',null));
 const restored=new EquipmentStore(bag,{...g,battle:make()},stones);assert.equal(restored.get('bloodstone').id,stones[7].id);assert.equal(memory.get('project.equipment'),before);
-console.log('PASS eight attributes: starter, post-defense criticals, cast snapshots, fixed-point heal, death/restart, gear no-heal, independent saves, timing',JSON.stringify(timing),'drop samples',n);
+console.log('PASS ten attributes: starter, post-defense criticals, cast snapshots, fixed-point heal, death/restart, gear no-heal, independent saves, timing',JSON.stringify(timing),'drop samples',n);
 

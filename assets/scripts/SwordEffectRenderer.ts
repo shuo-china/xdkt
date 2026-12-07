@@ -1,4 +1,4 @@
-import { Director, director, EffectAsset, gfx, Material, Node, Rect, Size, sp, Sprite, SpriteFrame, UIOpacity, UITransform, Vec4 } from 'cc';
+import { Director, director, EffectAsset, gfx, Material, Node, Rect, Size, sp, Sprite, SpriteFrame, UIOpacity, UITransform, Vec2, Vec4 } from 'cc';
 import { CISHA, Point, PreparedSwordAbility, Unit } from './Battle';
 import { sceneEffectDensity } from './DisplaySettings';
 import { isHeroAttack } from './HeroBasicAttack';
@@ -28,12 +28,16 @@ interface SwordEffectHost {
 
 export const SWORD_EFFECT_TEXTURES = ['gongsha-frames', 'cisha-extension', 'liehuo-frames', ...Object.keys(SWORD_LAYERS)];
 
-function atlasFrames(source: SpriteFrame, size: number, columns: number, count: number): SpriteFrame[] {
+type CombatSheet = {size:[number,number];cell:number;frames:[number,number,number,number,number,number][]};
+function atlasFrames(key:string, source: SpriteFrame, size: number, columns: number, count: number): SpriteFrame[] {
+    const sheet=(window as Window & {__combatSheets?:Record<string,CombatSheet>}).__combatSheets?.[key];
+    const packed=sheet && sheet.size[0]===source.texture.width && sheet.size[1]===source.texture.height;
+    if(packed && (sheet.cell!==size || sheet.frames.length!==count))throw Error('Combat frame layout mismatch: '+key);
     return Array.from({ length: count }, (_, index) => {
         const frame = new SpriteFrame();
-        frame.texture = source.texture;
-        frame.rect = new Rect(index % columns * size, Math.floor(index / columns) * size, size, size);
-        frame.originalSize = new Size(size, size);
+        const [x,y,w,h,left,top]=packed?sheet.frames[index]:[index%columns*size,Math.floor(index/columns)*size,size,size,0,0];
+        frame.reset({texture:source.texture,rect:new Rect(x,y,w,h),originalSize:new Size(size,size),
+            offset:new Vec2(left+(w-size)/2,(size-h)/2-top)});
         frame.packable = false;
         return frame;
     });
@@ -61,15 +65,15 @@ export class SwordEffectRenderer {
             material.setProperty('lightAdjust', new Vec4(settings.whiten, settings.opacity, 0, 0));
             this.swordPaletteMaterials[skill] = material;
         }
-        this.gongshaFrames = atlasFrames(sprites['gongsha-frames'], GONGSHA_LIGHT.framePixels,
+        this.gongshaFrames = atlasFrames('gongsha-frames', sprites['gongsha-frames'], GONGSHA_LIGHT.framePixels,
             GONGSHA_LIGHT.columns, GONGSHA_LIGHT.frames * GONGSHA_LIGHT.directions);
-        this.cishaExtensionFrames = atlasFrames(sprites['cisha-extension'], CISHA_EXTENSION.framePixels,
+        this.cishaExtensionFrames = atlasFrames('cisha-extension', sprites['cisha-extension'], CISHA_EXTENSION.framePixels,
             CISHA_EXTENSION.columns, CISHA_EXTENSION.frames);
-        this.liehuoFrames = atlasFrames(sprites['liehuo-frames'], LIEHUO_LIGHT.framePixels,
+        this.liehuoFrames = atlasFrames('liehuo-frames', sprites['liehuo-frames'], LIEHUO_LIGHT.framePixels,
             LIEHUO_LIGHT.columns, LIEHUO_LIGHT.frames);
         for (const layer of Object.keys(SWORD_LAYERS) as SwordLayer[]) {
             const { cell, columns, tiles } = SWORD_LAYERS[layer];
-            this.swordFrames[layer] = atlasFrames(sprites[layer], cell, columns, tiles);
+            this.swordFrames[layer] = atlasFrames(layer, sprites[layer], cell, columns, tiles);
         }
         director.on(Director.EVENT_BEFORE_DRAW, this.syncWeaponLights, this);
     }
@@ -216,7 +220,7 @@ export class SwordEffectRenderer {
         const directionIndex=gongshaDirection({x:this.host.hero().facing,y:0});n.setScale(factor,factor,1);
         n.getComponent(UITransform).setAnchorPoint(.5,.5);
         n.addComponent(UIOpacity).opacity=gongshaSample(0).opacity;
-        const sprite=n.addComponent(Sprite);sprite.spriteFrame=this.gongshaFrames[gongshaAtlasIndex(directionIndex,0)];sprite.sizeMode=Sprite.SizeMode.CUSTOM;
+        const sprite=n.addComponent(Sprite);sprite.trim=false;sprite.spriteFrame=this.gongshaFrames[gongshaAtlasIndex(directionIndex,0)];sprite.sizeMode=Sprite.SizeMode.CUSTOM;
         sprite.customMaterial=this.swordPaletteMaterials.gongsha;
         n.getComponent(UITransform).setContentSize(size,size);
         // Separate visual node, but one attack instance and clock for both layers.
@@ -256,7 +260,7 @@ export class SwordEffectRenderer {
         const n=this.host.createNode('LiehuoSwordFlame',origin.x*this.pixelsPerWorld,origin.y*this.pixelsPerWorld+SWORD_CAST_HEIGHT*sceneEffectDensity(heroScale),size,size);
         const orientation=swordOrientation(direction);n.setScale(orientation.mirror*factor,factor,1);n.angle=orientation.angle;
         n.getComponent(UITransform).setAnchorPoint(LIEHUO_LIGHT.originX/size,1-LIEHUO_LIGHT.originY/size);
-        n.addComponent(UIOpacity);const sprite=n.addComponent(Sprite);sprite.spriteFrame=this.liehuoFrames[0];sprite.sizeMode=Sprite.SizeMode.CUSTOM;
+        n.addComponent(UIOpacity);const sprite=n.addComponent(Sprite);sprite.trim=false;sprite.spriteFrame=this.liehuoFrames[0];sprite.sizeMode=Sprite.SizeMode.CUSTOM;
         n.getComponent(UITransform).setContentSize(size,size);
         this.liehuoFx.push({node:n,age:0,duration:LIEHUO_FX_SECONDS,sprite,frame:0,groundY:origin.y*this.pixelsPerWorld});
         const track=this.host.actor()?.skeleton.getCurrent(0);
@@ -284,7 +288,7 @@ export class SwordEffectRenderer {
             node.setScale(orientation.mirror*factor,factor,1);node.angle=orientation.angle;
             node.getComponent(UITransform).setAnchorPoint(anchor.x,anchor.y);
             node.addComponent(UIOpacity);
-            const sprite=node.addComponent(Sprite);
+            const sprite=node.addComponent(Sprite);sprite.trim=false;
             sprite.spriteFrame=this.swordFrames[layer][swordTile(layer,0,bank)];sprite.sizeMode=Sprite.SizeMode.CUSTOM;
             if(ability==='kaitian'){
                 // The catalog draws both Magic5 layers as additive light, including their overlap.

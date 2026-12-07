@@ -20,7 +20,8 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
-PREVIEW_PATHS = set(read(SOURCES / "data/mengzhong-world-map.json")["appearance"]["regionPreviews"].values())
+WORLD_MAP = read(SOURCES / "data/mengzhong-world-map.json")
+PREVIEW_PATHS = set(WORLD_MAP["appearance"]["regionPreviews"].values())
 
 
 def difference(left, right):
@@ -36,19 +37,20 @@ def verify_texture(pair):
     published, source = pair
     with Image.open(published) as output, Image.open(source) as original:
         scaled_preview = False
+        key = source.relative_to(SOURCES).with_suffix("").as_posix()
         if output.size != original.size:
-            key = source.relative_to(SOURCES).with_suffix("").as_posix()
             scaled_preview = key in PREVIEW_PATHS
             original = resize_region_preview(original) if scaled_preview else pack_image(original, key)
         if "A" in original.getbands() or "A" in output.getbands() or "transparency" in original.info:
             alpha = ImageChops.difference(original.convert("RGBA").getchannel("A"), output.convert("RGBA").getchannel("A"))
             assert alpha.getbbox() is None, f"Changed alpha: {source}"
         mse, tail = difference(original, output)
-        if scaled_preview:
-            # The review uses the exact same pixel payload at controlled resolution.
+        if scaled_preview or key == WORLD_MAP["texture"]:
+            # Compare each approved mobile map rendition with its exact WebP payload.
             expected = BytesIO()
-            original.save(expected, format="WEBP", quality=84, method=4, alpha_quality=100, exact=True)
-            assert published.read_bytes() == expected.getvalue(), f"Preview differs from source rendition: {source}"
+            quality = 84 if scaled_preview else WORLD_MAP["appearance"].get("overviewWebpQuality", 76)
+            original.save(expected, format="WEBP", quality=quality, method=4, alpha_quality=100, exact=True)
+            assert published.read_bytes() == expected.getvalue(), f"Map artwork differs from source rendition: {source}"
         else:
             assert mse <= 6.5 and tail <= 0.003, (source, mse, tail)
     return mse, source.stat().st_size, published.stat().st_size

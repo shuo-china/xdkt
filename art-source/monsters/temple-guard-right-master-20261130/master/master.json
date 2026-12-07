@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T02:48:59.659Z",
+  "name": "temple-guard",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity_recap": "Thunder Cave Temple Guardian (A stocky armored Thunder Cave Temple Guardian with two ridged ash-brown inward-curling ram horns framing a recessed angular dark face, a small ember-orange brow and eye accent, a slate-gray body, aged bronze-trimmed charcoal plates, muted red split waist cloth, two cloven hooves, an open anatomical right claw on the near screen-left side and one integrated tapered conical spike on the far anatomical left forearm on screen-right, rendered in hand-painted HD game art with a slightly thicker warm-charcoal outer contour)",
+  "facing": "right",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "finish": "hd",
+  "class": "mob",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 471,
+    "top_margin_px": 406,
+    "lead_px": 0,
+    "preset": "custom",
+    "subject_bbox": [
+      317,
+      406,
+      708,
+      877
+    ],
+    "anchor": [
+      455.0,
+      877.0
+    ],
+    "opaque_area_px": 106305,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "98ff207e50e517ccbf6da91cb23288422196a1ce66a52ae84f272ee38ac4c3f7",
+      "bytes": 228622,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "6993de832f62455d59d6e6b76f4e5851e895c17fe601f5d71f35d9c082f978a1",
+      "bytes": 260811,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "e7e038e20644237e4c126ff89492ca2e4c1b624bf8eb4d8c69d040551663b3a0",
+      "bytes": 1307568,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "29228e8cc5ec572bc756c83f100e018ea0ae28a5bd93512ec72961ee253ad821",
+      "bytes": 2255
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "823390de1d755f11bfab6a1572d1c2fa9477feaeb2eab6b423c04bad2c2b40c6",
+      "bytes": 2872
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+      "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+      "bytes": 76426,
+      "what": "local Legend of Mir bestiary for identifying features"
+    },
+    {
+      "role": "style",
+      "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+      "bytes": 128756,
+      "what": "project Zuma Guardian, shallow top-down camera and painted finish"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      147,
+      26,
+      1137,
+      1218
+    ],
+    "crop_box": [
+      141,
+      20,
+      1143,
+      1224
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.3951342281879195,
+    "offset": [
+      258.3238255033557,
+      395.7265100671141
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "box",
+    "premultiplied": true,
+    "alpha_floor_px": 2229,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "exec-a25253f7-0723-4f33-94bb-e0ed48d2924b.png",
+    "source_sha256": "e7e038e20644237e4c126ff89492ca2e4c1b624bf8eb4d8c69d040551663b3a0",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.003372569765903981,
+      "semitransparent_fraction": 0.9982951051684708,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 700923,
+      "outer_ring_px": 15122,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

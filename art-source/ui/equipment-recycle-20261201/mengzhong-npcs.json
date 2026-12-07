@@ -1,0 +1,77 @@
+{
+  "revision": "town-bubble-icons-20261113",
+  "mapId": "mengzhong",
+  "npcs": [
+    {
+      "id": "north",
+      "assetId": "subject-smith-npc",
+      "name": "强化铁匠",
+      "functionId": "strengthen",
+      "functionTitle": "装备强化",
+      "icon": "strengthen",
+      "additionalHitAssetIds": [
+        "subject-smith-building"
+      ]
+    },
+    {
+      "id": "west",
+      "assetId": "subject-bloodstone-npc",
+      "name": "血石升级师",
+      "functionId": "bloodstone",
+      "functionTitle": "魔血石升级",
+      "icon": "bloodstone",
+      "additionalHitAssetIds": [
+        "cottage-east"
+      ]
+    },
+    {
+      "id": "east",
+      "assetId": "subject-vip-npc",
+      "name": "VIP升级使者",
+      "functionId": "membership",
+      "functionTitle": "会员升级",
+      "icon": "membership",
+      "additionalHitAssetIds": [
+        "cottage-west"
+      ]
+    },
+    {
+      "id": "tailor",
+      "assetId": "tailor-visitor",
+      "name": "服装商人",
+      "functionId": "shop",
+      "functionTitle": "服装商人",
+      "shopCategory": "armor",
+      "additionalHitAssetIds": [
+        "tailor-building"
+      ],
+      "icon": "armor"
+    },
+    {
+      "id": "jeweller",
+      "assetId": "gemshop-npc",
+      "name": "首饰商人",
+      "functionId": "shop",
+      "functionTitle": "首饰商人",
+      "shopCategory": "accessory",
+      "additionalHitAssetIds": [
+        "gemshop-building"
+      ],
+      "icon": "accessory"
+    },
+    {
+      "id": "weapons",
+      "assetId": "weapon-seller-npc",
+      "name": "武器商人",
+      "functionId": "shop",
+      "functionTitle": "武器商人",
+      "shopCategory": "weapon",
+      "additionalHitAssetIds": [],
+      "icon": "weapon"
+    }
+  ],
+  "serviceRevision": "mengzhong-service-icons-20261104",
+  "layoutSource": "town-editor-layout-installed-20261113",
+  "originalArtRevision": "town-original-art-animated-npcs-20261113",
+  "bubbleIconRevision": "town-bubble-icons-20261113"
+}

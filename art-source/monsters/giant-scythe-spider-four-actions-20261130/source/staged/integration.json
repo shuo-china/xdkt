@@ -1,0 +1,229 @@
+{
+  "metrics": {
+    "height": 420,
+    "width": 610,
+    "shadowWidth": 275,
+    "shadowX": 0,
+    "previewBounds": [
+      -317.4524,
+      -11.0,
+      408.5476,
+      609.0938
+    ]
+  },
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "sourceFrames": {
+    "idle": [
+      0,
+      20,
+      24,
+      28,
+      32,
+      39,
+      45,
+      50,
+      56,
+      65,
+      72,
+      81
+    ],
+    "move": [
+      32,
+      35,
+      37,
+      40,
+      43,
+      45,
+      48,
+      51,
+      53,
+      56,
+      59,
+      61
+    ],
+    "attack": [
+      0,
+      20,
+      27,
+      33,
+      44,
+      50,
+      56,
+      60,
+      64,
+      72,
+      81,
+      91
+    ]
+  },
+  "videoAnchors": {
+    "idle": [
+      [
+        603.0,
+        642
+      ],
+      [
+        603.0,
+        641
+      ],
+      [
+        603.0,
+        641
+      ],
+      [
+        603.0,
+        641
+      ],
+      [
+        603.0,
+        641
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ],
+      [
+        603.0,
+        640
+      ]
+    ],
+    "move": [
+      [
+        546.0,
+        642
+      ],
+      [
+        568.0,
+        642
+      ],
+      [
+        578.0,
+        644
+      ],
+      [
+        592.0,
+        644
+      ],
+      [
+        606.0,
+        644
+      ],
+      [
+        616.0,
+        644
+      ],
+      [
+        632.0,
+        644
+      ],
+      [
+        646.0,
+        644
+      ],
+      [
+        656.0,
+        644
+      ],
+      [
+        672.0,
+        644
+      ],
+      [
+        688.0,
+        644
+      ],
+      [
+        698.0,
+        644
+      ]
+    ],
+    "attack": [
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ],
+      [
+        607.0,
+        644
+      ]
+    ]
+  },
+  "scale": 0.5121951219512195,
+  "d2BodyHeightWithoutShadow": 105,
+  "targetTextureHeight": 210,
+  "d2BodyReference": "mon24 slot 20; y=7 helmet crest through y=111 front foot; blade excluded",
+  "spineGeometryPerPixel": 2,
+  "deathArtSource": "OpenAI ImageGen",
+  "videoArtSource": "MiniMax H3-Lite",
+  "scope": "previewOnly",
+  "idleFinalAnchors": [
+    0,
+    0
+  ],
+  "moveWorldTravel": "Removed from sprite frames so the engine alone supplies map movement; accepted original video travels right 543 px."
+}

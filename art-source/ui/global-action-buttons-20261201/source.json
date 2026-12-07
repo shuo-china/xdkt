@@ -1,0 +1,67 @@
+{
+  "source": "assets/resources/art/equipment-detail-faithful/enamel-footer.png",
+  "sha256": "60cdc61b7a83f96a76a427c52b70e94b8d7bb9c80a20d1a058107f78954d679d",
+  "faces": {
+    "primary": {
+      "rect": [
+        228,
+        4,
+        411,
+        93
+      ],
+      "sha256": "4491c4ded9644adbf51ae0adedb89f198c00207f9fb962ca61387f2a863433d9"
+    },
+    "secondary": {
+      "rect": [
+        4,
+        4,
+        216,
+        95
+      ],
+      "sha256": "8bf003d39a463cdcfed9f85a48dbe310836f81436c456613b2cf76920583c06e"
+    },
+    "danger": {
+      "rect": [
+        4,
+        212,
+        412,
+        97
+      ],
+      "sha256": "eba57160be4cdb854c63599e38bae020a36db234353762b354d98866fe402bce"
+    }
+  },
+  "revision": "global-action-buttons-20261201",
+  "derivation": "Retain the ends of each approved enamel button. Use blank edge strips for a stretchable face and render the caption separately.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-danger.png",
+      "master": "art-source/ui/global-action-buttons-20261201/action-danger.png",
+      "sha256": "eba57160be4cdb854c63599e38bae020a36db234353762b354d98866fe402bce"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-danger.png.meta",
+      "master": "art-source/ui/global-action-buttons-20261201/action-danger.png.meta",
+      "sha256": "e7312b1de20bbf665ea44de6e93f0bb229fcca2c525d86c75ed127bb0a7da5c3"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-primary.png",
+      "master": "art-source/ui/global-action-buttons-20261201/action-primary.png",
+      "sha256": "4491c4ded9644adbf51ae0adedb89f198c00207f9fb962ca61387f2a863433d9"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-primary.png.meta",
+      "master": "art-source/ui/global-action-buttons-20261201/action-primary.png.meta",
+      "sha256": "e755b6c7b2dd24470c9f4d461b22c40fbbfc338b7a0a82e29e0b1823ee3a3050"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-secondary.png",
+      "master": "art-source/ui/global-action-buttons-20261201/action-secondary.png",
+      "sha256": "8bf003d39a463cdcfed9f85a48dbe310836f81436c456613b2cf76920583c06e"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-secondary.png.meta",
+      "master": "art-source/ui/global-action-buttons-20261201/action-secondary.png.meta",
+      "sha256": "3a95b3ae050cc395be23468aa08688da2d040caf5b2714dcb2615663cbb72a28"
+    }
+  ]
+}

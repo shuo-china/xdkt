@@ -9,11 +9,12 @@
     let failure = '';
     let exportSave = null;
     let repairSave = null;
-    let repairLocal = null;
     let slow = false;
     let timer;
     let resumeDownload = null;
     let downloadIssue = '';
+    let resourceDetail = '';
+    let nextResourceDetail = '';
 
     function render() {
         const panel = document.getElementById('taptap-startup');
@@ -21,9 +22,13 @@
         panel.hidden = phase === 'hidden';
         if (panel.hidden) return;
         panel.dataset.phase = phase;
+        // The real loading stage occupies the tip slot, with higher priority for actionable notices.
+        panel.dataset.loadNotice = failure || downloadIssue || slow ||
+            message === '网络连接不稳定，正在重试…' ? 'yes' : 'no';
         panel.querySelector('.loading-destination').textContent = destination;
         const status = panel.querySelector('.loading-status');
-        const text = failure || downloadIssue || message;
+        const slowNotice = slow ? '加载时间较长，可继续等待或重新加载。' : '';
+        const text = failure || downloadIssue || slowNotice || (panel.dataset.loadNotice !== 'yes' && resourceDetail) || message;
         if (status.textContent !== text) status.textContent = text;
         panel.querySelector('progress').value = percent;
         panel.querySelector('.loading-percent').textContent = percent + '%';
@@ -33,7 +38,6 @@
         const saveButton = panel.querySelector('.loading-save-export');
         if (saveButton) saveButton.hidden = !exportSave;
         panel.dataset.saveFailure = exportSave ? 'yes' : 'no';
-        panel.querySelector('.loading-local-repair').hidden = !repairLocal;
         panel.querySelector('.loading-save-manage').hidden = !repairSave;
     }
     function watch() {
@@ -41,10 +45,9 @@
         slow = false;
         timer = setTimeout(function () { slow = true; render(); }, 35000);
     }
-    function fail(code, detail, onExport, onRepair, onLocalRepair) {
+    function fail(code, detail, onExport, onRepair) {
         if (phase === 'hidden' || failure) return;
         repairSave = onRepair || null;
-        repairLocal = onLocalRepair || null;
         failure = detail || '游戏加载失败（' + code + '）';
         exportSave = onExport || null;
         clearTimeout(timer);
@@ -60,16 +63,25 @@
         const resume = resumeDownload;
         resumeDownload = null;
         downloadIssue = '';
+        resourceDetail = '';
         message = '正在下载游戏资源…';
         watch();
         render();
         resume();
     }
     window.gameLoading = {
+        resourceDetail: function (text, immediate) {
+            if (immediate) {
+                resourceDetail = text;
+                if (phase === 'home') render();
+            } else nextResourceDetail = text;
+        },
         progress: function (value, text) {
             const next = Math.max(percent, Math.min(100, Math.round(value)));
             if (phase !== 'hidden' && !failure && !resumeDownload) watch();
             percent = next;
+            resourceDetail = nextResourceDetail;
+            nextResourceDetail = '';
             message = text;
             render();
         },
@@ -88,10 +100,13 @@
         travel: function (name) {
             phase = 'travel';
             destination = name;
-            message = '正在准备传送…';
+            message = name === '正在读取角色' ? '正在读取角色…' : (name ? '正在准备前往' + name + '…' : '正在准备传送…');
+            resourceDetail = nextResourceDetail = '';
+            resumeDownload = null;
+            downloadIssue = '';
             percent = 0;
             failure = '';
-            exportSave = null;repairSave = null;repairLocal = null;
+            exportSave = null;repairSave = null;
             watch();
             render();
         },
@@ -110,10 +125,6 @@
             else location.reload();
         });
         const saveButton = panel.querySelector('.loading-save-export');
-        panel.querySelector('.loading-local-repair').addEventListener('click', async function () {
-            try { if(repairLocal)await repairLocal(); }
-            catch(e){failure=e instanceof Error?e.message:'旧档暂不可用，请重试。';render();}
-        });
         panel.querySelector('.loading-save-manage').addEventListener('click', async function () {
             try { if(repairSave)await repairSave(); }
             catch(e){failure=e instanceof Error?e.message:'云备份暂不可用，请重试。';render();}

@@ -1,7 +1,7 @@
 import { POPUP_THEME } from './PopupTheme';
-import { BlockInputEvents, Color, director, Director, Graphics, Label, Mask, Node, Rect, screen, Size, Sprite, SpriteFrame, UITransform, view, tween, Tween, Vec3 } from 'cc';
-import { ActionFrames, loadActionFrames, loadUI, tap, uiNode, uiText } from './PopupSkin';
-import { FooterButtonSize, footerActionLayout, MODAL_PAPER, MODAL_MIN_ACTION_HIT, RECYCLE_LAYOUT, modalPadding, modalReferenceMetrics, modalContentWidth, modalAssemblyLayout, popupBounds, popupCenter, PopupPresentation } from './PopupPresentation';
+import { BlockInputEvents, Color, director, Director, Graphics, JsonAsset, Label, Mask, Node, Rect, screen, Size, Sprite, SpriteFrame, UITransform, view, tween, Tween, Vec3 } from 'cc';
+import { ActionFrames, currentActionSize, loadActionFrames, loadUI, sizeActionFace, tap, uiNode, uiText } from './PopupSkin';
+import { FooterButtonSize, footerActionLayout, MODAL_PAPER, MODAL_MIN_ACTION_HIT, RECYCLE_LAYOUT, modalPadding, modalReferenceMetrics, modalContentWidth, modalAssemblyLayout, popupBounds, popupCenter, PopupPresentation, ENHANCEMENT_LIST_CARD, modalTitleCssSize } from './PopupPresentation';
 
 export const MODAL_TEMPLATE_REVISION='scene-modal-template-topheroes-20261113';
 export const NPC_MODAL_CARD_REVISION='npc-modal-reference-card-20261115';
@@ -15,18 +15,25 @@ export function layoutDockedPanel(panel:Node,screenWidth:number,screenHeight:num
 
 /** Own the derived frames; the resource cache's imported frames are never edited. */
 export class ModalTemplateAssets {
-    close:SpriteFrame;card:SpriteFrame;actions:ActionFrames;
+    close:SpriteFrame;card:SpriteFrame;actions:ActionFrames;soundSwitch:SpriteFrame;soundSwitchOn:SpriteFrame;
     static async load(){
         const kit=new ModalTemplateAssets();
         try{
-            const [card,memberArt,actions]=await Promise.all([loadUI(POPUP_THEME.card,SpriteFrame),loadUI(POPUP_THEME.close,SpriteFrame),loadActionFrames()]);
+            const [card,close,actions,soundSwitch,legacyArt,legacyManifest]=await Promise.all([loadUI(POPUP_THEME.card,SpriteFrame),
+                loadUI(POPUP_THEME.close,SpriteFrame),loadActionFrames(),loadUI(POPUP_THEME.soundSwitch,SpriteFrame),
+                loadUI('art/popup-skin/spriteFrame',SpriteFrame),loadUI('data/popup-skin',JsonAsset)]);
             kit.actions=actions;
+            kit.soundSwitch=soundSwitch.clone();kit.soundSwitch.packable=false;
+            [kit.soundSwitch.insetLeft,kit.soundSwitch.insetRight,kit.soundSwitch.insetTop,kit.soundSwitch.insetBottom]=[12,12,12,16];
+            const legacy=legacyManifest.json.frames.action;
+            kit.soundSwitchOn=modalSlice(legacyArt,legacy.rect);
+            [kit.soundSwitchOn.insetLeft,kit.soundSwitchOn.insetRight,kit.soundSwitchOn.insetTop,kit.soundSwitchOn.insetBottom]=legacy.insets;
             kit.card=modalSlice(card,[28,14,991,1469]);
             [kit.card.insetLeft,kit.card.insetRight,kit.card.insetTop,kit.card.insetBottom]=[270,270,220,220];
-            kit.close=modalSlice(memberArt,[373,1494,108,108]);return kit;
+            kit.close=close;return kit;
         }catch(error){kit.destroy();throw error;}
     }
-    destroy(){this.close?.destroy();this.card?.destroy();}
+    destroy(){this.card?.destroy();this.soundSwitch?.destroy();this.soundSwitchOn?.destroy();}
 }
 
 /** Atlas slicing only: preserve every source pixel and its original proportions. */
@@ -40,6 +47,42 @@ function image(name:string,parent:Node,frame:SpriteFrame,w:number,h:number){
     const n=uiNode(name,parent,0,0,w,h),sprite=n.addComponent(Sprite);
     sprite.spriteFrame=frame;sprite.sizeMode=Sprite.SizeMode.CUSTOM;sprite.trim=false;
     n.getComponent(UITransform).setContentSize(w,h);return n;
+}
+export function modalCloseButton(parent:Node,frame:SpriteFrame,onClose:()=>void,name='ModalClose'){
+    const close=uiNode(name,parent);close.addComponent(BlockInputEvents);tap(close,onClose);
+    const art=uiNode('ModalCloseArtwork',close,0,0,108,108),mask=art.addComponent(Mask);
+    mask.type=Mask.Type.GRAPHICS_ELLIPSE;mask.segments=128;
+    image('OriginalClosePixels',art,frame,108,108);
+    close.on(Node.EventType.TOUCH_START,()=>{
+        Tween.stopAllByTarget(art);tween(art).to(.08,{scale:new Vec3(.9,.9,1)}).start();
+    });
+    const release=()=>{Tween.stopAllByTarget(art);art.setScale(1,1,1);};
+    close.on(Node.EventType.TOUCH_END,release);
+    close.on(Node.EventType.TOUCH_CANCEL,release);
+    return close;
+}
+export function sizeModalClose(close:Node,hitSize:number,artworkSize=hitSize){
+    close.getComponent(UITransform).setContentSize(hitSize,hitSize);
+    const art=close.getChildByName('ModalCloseArtwork');art.getComponent(UITransform).setContentSize(artworkSize,artworkSize);
+    art.getChildByName('OriginalClosePixels').getComponent(UITransform).setContentSize(artworkSize,artworkSize);
+}
+/** Keep the UI camera's render size in step with the displayed canvas when a dialog is open. */
+export function watchModalCanvas(root:Node,onResize?:()=>void){
+    let previous='';
+    const align=()=>{
+        if(!root.activeInHierarchy)return;
+        const canvas=typeof document!=='undefined'?document.getElementById('GameCanvas') as HTMLCanvasElement:null;
+        if(!canvas)return;
+        const bounds=canvas.getBoundingClientRect(),key=bounds.width+':'+bounds.height,size=screen.windowSize;
+        const bufferMatches=Math.abs(canvas.width-size.width)<1&&Math.abs(canvas.height-size.height)<1;
+        if(key===previous&&bufferMatches)return;
+        const first=!previous;previous=key;if(first&&bufferMatches)return;
+        const design=view.getDesignResolutionSize();director.root.resize(size.width,size.height);
+        view.setDesignResolutionSize(design.width,design.height,view.getResolutionPolicy());view.emit('canvas-resize');
+        onResize?.();
+    };
+    director.on(Director.EVENT_BEFORE_DRAW,align);
+    root.once(Node.EventType.NODE_DESTROYED,()=>director.off(Director.EVENT_BEFORE_DRAW,align));
 }
 function matches(root:Node,pattern:string):Node[]{
     const found:Node[]=[],prefix=pattern.endsWith('*')?pattern.slice(0,-1):null;
@@ -59,6 +102,17 @@ function sizeApprovedSurface(parent:Node,w:number,h:number){
     card.setScale(q,q,1);card.getComponent(UITransform).setContentSize(991,h/q);
 }
 
+/** Apply the shared title size without altering the panel or the title's position. */
+export function sizeModalHeading(label:Label,pixelsPerUnit:number){
+    const canvas=typeof document!=='undefined'?document.getElementById('GameCanvas')?.getBoundingClientRect():null;
+    const size=canvas?.width&&canvas.height
+        ?modalTitleCssSize(canvas.width,canvas.height)/Math.max(.001,pixelsPerUnit)
+        :ENHANCEMENT_LIST_CARD.titleSize;
+    label.fontSize=size;
+    label.lineHeight=size*1.25;
+    label.node.getComponent(UITransform).height=Math.max(86,size*1.5);
+}
+
 /** One continuous golden surface. New features can mount their controls in content. */
 export class ModalTemplate {
     readonly root:Node;readonly content:Node;readonly close:Node;readonly heading:Label;
@@ -74,50 +128,38 @@ export class ModalTemplate {
     }
     footerMetricsIn(parent:Node){
         const pixels=this.pixelScale*Math.abs(parent.worldScale.x/this.panel.worldScale.x);
-        return {unit:this.reference.unit/pixels,minHit:MODAL_MIN_ACTION_HIT/pixels};
+        return {unit:this.reference.unit/pixels,minHit:MODAL_MIN_ACTION_HIT/pixels,pixels};
     }
     layoutActions(actions:Node[],width:number,bottom:number,keepRow=false,faceAlign:'top'|'bottom'='bottom',button=this.footerButton){
         if(!actions.length)return;
-        const {unit,minHit}=this.footerMetricsIn(actions[0].parent),a=footerActionLayout(actions.length,width,unit,minHit,keepRow,button);
+        const {unit,minHit,pixels}=this.footerMetricsIn(actions[0].parent);
+        const a=footerActionLayout(actions.length,width,unit,minHit,keepRow,button);
+        const size=button.faceSize??(actions.length>1&&!a.stacked?'compact':'regular');
+        const target=currentActionSize(size);
+        const columns=a.stacked?1:actions.length;
+        const faceWidth=Math.min(target.width/pixels,(width-(columns-1)*a.gap)/columns);
+        const faceHeight=target.height/pixels;
+        const hitWidth=Math.max(a.hitWidth,faceWidth),hitHeight=Math.max(a.hitHeight,faceHeight);
         actions.forEach((node,i)=>{
             const t=node.getComponent(UITransform);
-            const faceCenter=faceAlign==='top'?a.hitHeight-a.faceHeight/2:a.faceHeight/2;
-            t.height=a.hitHeight/a.scale;t.setAnchorPoint(.5,faceCenter/a.hitHeight);
+            const faceCenter=faceAlign==='top'?hitHeight-faceHeight/2:faceHeight/2;
+            t.setContentSize(hitWidth/a.scale,hitHeight/a.scale);t.setAnchorPoint(.5,faceCenter/hitHeight);
             node.setScale(a.scale,a.scale,1);
-            const x=a.stacked?0:(i-(actions.length-1)/2)*(a.hitWidth+a.gap);
-            const y=bottom+faceCenter+(a.stacked?(actions.length-1-i)*(a.hitHeight+a.gap):0);
+            const x=a.stacked?0:(i-(actions.length-1)/2)*(hitWidth+a.gap);
+            const y=bottom+faceCenter+(a.stacked?(actions.length-1-i)*(hitHeight+a.gap):0);
             node.setPosition(x,y);
+            sizeActionFace(node,faceWidth/a.scale,faceHeight/a.scale,size);
         });
     }
-    private canvasSize='';
     constructor(readonly panel:Node,assets:ModalTemplateAssets,title:string,onClose:()=>void,readonly footerButton:FooterButtonSize=RECYCLE_LAYOUT){
         this.root=uiNode('ModalTemplate',panel);this.root.setSiblingIndex(0);
         this.root.addComponent(BlockInputEvents);
         this.surface=uiNode('ModalSurface',this.root);buildApprovedSurface(this.surface,assets);
         this.content=uiNode('ModalContent',this.root);this.content.getComponent(UITransform).setAnchorPoint(.5,1);
-        this.heading=uiText('ModalTitle',this.root,title,0,0,47,800,new Color().fromHEX(POPUP_THEME.title));
+        this.heading=uiText('ModalTitle',this.root,title,0,0,ENHANCEMENT_LIST_CARD.titleSize,800,new Color().fromHEX(POPUP_THEME.title));
         this.heading.enableWrapText=false;this.heading.enableOutline=false;
-        this.close=uiNode('ModalClose',this.root);this.close.addComponent(BlockInputEvents);tap(this.close,onClose);
-        const closeArt=uiNode('ModalCloseArtwork',this.close,0,0,108,108),mask=closeArt.addComponent(Mask);mask.type=Mask.Type.GRAPHICS_ELLIPSE;mask.segments=128;
-        image('OriginalClosePixels',closeArt,assets.close,108,108);
-        const animate=(scale:number)=>{Tween.stopAllByTarget(closeArt);tween(closeArt).to(.08,{scale:new Vec3(scale,scale,1)}).start();};
-        this.close.on(Node.EventType.TOUCH_START,()=>animate(.9));
-        const release=()=>{Tween.stopAllByTarget(closeArt);closeArt.setScale(1,1,1);};
-        this.close.on(Node.EventType.TOUCH_END,release);
-        this.close.on(Node.EventType.TOUCH_CANCEL,release);
-        const align=()=>{if(this.root.activeInHierarchy)this.syncCanvasSize();};
-        director.on(Director.EVENT_BEFORE_DRAW,align);
-        this.root.once(Node.EventType.NODE_DESTROYED,()=>director.off(Director.EVENT_BEFORE_DRAW,align));
-    }
-    private syncCanvasSize(){
-        const canvas=typeof document!=='undefined'?document.getElementById('GameCanvas') as HTMLCanvasElement:null;
-        if(!canvas)return;
-        const bounds=canvas.getBoundingClientRect(),key=bounds.width+':'+bounds.height,size=screen.windowSize;
-        const bufferMatches=Math.abs(canvas.width-size.width)<1&&Math.abs(canvas.height-size.height)<1;
-        if(key===this.canvasSize&&bufferMatches)return;
-        const first=!this.canvasSize;this.canvasSize=key;if(first&&bufferMatches)return;
-        const design=view.getDesignResolutionSize();director.root.resize(size.width,size.height);
-        view.setDesignResolutionSize(design.width,design.height,view.getResolutionPolicy());view.emit('canvas-resize');
+        this.close=modalCloseButton(this.root,assets.close,onClose);
+        watchModalCanvas(this.root);
     }
     resize(width:number,height:number,contentWidth=modalContentWidth(width)){
         if(this.width!==width||this.height!==height)sizeApprovedSurface(this.surface,width,height);
@@ -126,8 +168,9 @@ export class ModalTemplate {
         const {top,bottom}=this.padding;
         this.content.setPosition(0,height/2-top);
         this.content.getComponent(UITransform).setContentSize(contentWidth,Math.max(1,height-top-bottom));
-        this.heading.node.setPosition(0,height/2-65*width/928);this.heading.fontSize=Math.min(54,width*.052);
-        this.heading.lineHeight=this.heading.fontSize*1.25;this.heading.node.getComponent(UITransform).setContentSize(width*.48,86);
+        this.heading.node.setPosition(0,height/2-65*width/928);
+        this.heading.node.getComponent(UITransform).width=width*.48;
+        sizeModalHeading(this.heading,this.pixelScale);
     }
     /** Available width in a row or grid's own coordinate system, including its parent scales. */
     contentWidthIn(node:Node){
@@ -150,8 +193,10 @@ export class ModalTemplate {
     fitFooterContent(node:Node,designWidth:number,topY:number,lastEdge:number,resourceHeight:number,centerX=0){
         const {top,bottom}=this.padding;
         const base=(topY-lastEdge)*modalContentWidth(this.width)/designWidth;
-        const buttonHeight=this.footerButton.hitHeight??this.footerButton.buttonHeight;
-        const footer=(RECYCLE_LAYOUT.resourceGap+resourceHeight+buttonHeight)*this.footerMetricsIn(this.content).unit;
+        const {unit,pixels}=this.footerMetricsIn(this.content);
+        const nominalHeight=(this.footerButton.hitHeight??this.footerButton.buttonHeight)*unit;
+        const buttonHeight=Math.max(nominalHeight,currentActionSize().height/pixels);
+        const footer=(RECYCLE_LAYOUT.resourceGap+resourceHeight)*unit+buttonHeight;
         const height=top+base+footer+bottom;
         this.panel.getComponent(UITransform).height=height;
         this.resize(this.width,height);
@@ -169,9 +214,7 @@ export class ModalTemplate {
         this.fillContent(node,designWidth,topY);
     }
     sizeClose(hitSize:number,artworkSize=hitSize){
-        this.close.getComponent(UITransform).setContentSize(hitSize,hitSize);
-        const art=this.close.getChildByName('ModalCloseArtwork');art.getComponent(UITransform).setContentSize(artworkSize,artworkSize);
-        art.getChildByName('OriginalClosePixels').getComponent(UITransform).setContentSize(artworkSize,artworkSize);
+        sizeModalClose(this.close,hitSize,artworkSize);
     }
     /** Fit the whole assembly, including the detached close button, in the viewport. */
     layout(screenWidth:number,screenHeight:number,scaleFactor=1,naturalBodyHeight?:number,maxHeight=this.height){

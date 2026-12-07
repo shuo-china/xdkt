@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T02:55:30.802Z",
+  "name": "temple-guard-bold-contour",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity_recap": "Thunder Cave Temple Guardian (An original hand-painted armored cave sentinel with a low slit mask between thick curled ribbed pauldrons, broad hunched cool gunmetal torso, restrained bronze trim, staggered plated boots, near right open claw, and one far left conical forearm spike)",
+  "facing": "right",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "finish": "hd",
+  "class": "mob",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 471,
+    "top_margin_px": 406,
+    "lead_px": 0,
+    "preset": "custom",
+    "subject_bbox": [
+      276,
+      406,
+      748,
+      877
+    ],
+    "anchor": [
+      437.5,
+      877.0
+    ],
+    "opaque_area_px": 125476,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "b2b64a2adfe99642527f9bc9be487f7b833d124a17edffa329eb1bbee8b1e92d",
+      "bytes": 264731,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "e7ce4458559f4df606bafbc191db4dc97333b7bde788a09e22a60f672576e23c",
+      "bytes": 300547,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "eed25260f07c89aa80d457bd340a0e6bc4aecf4301686c66a882d9761ea8c308",
+      "bytes": 1157002,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "6fcb92b8e074e2a77e56cb0fb29faa970e29d13015d7e6211573544c32cfa5b4",
+      "bytes": 1615
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "c0ed08d9a6611bc19f5a9a38ac56282449bb7368b91d7f03fa1b1740d1e09af2",
+      "bytes": 1830
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../references/catalog-study.png",
+      "sha256": "27a255537323ff842856318b006c015e1dd652000c25c03707a1f79dcd44060b",
+      "bytes": 37452,
+      "what": "Mir catalog pose board, inspiration for armor silhouette and forearm asymmetry"
+    },
+    {
+      "role": "style",
+      "path": "../references/zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+      "bytes": 1270248,
+      "what": "project Zuma Guardian, camera and sprite style"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      138,
+      152,
+      1129,
+      1142
+    ],
+    "crop_box": [
+      132,
+      146,
+      1135,
+      1148
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.47575757575757577,
+    "offset": [
+      210.60757575757577,
+      333.6848484848485
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "box",
+    "premultiplied": true,
+    "alpha_floor_px": 3112,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "exec-d96b9d1c-70a9-4ae3-8c99-5b6a3131b0a7.png",
+    "source_sha256": "eed25260f07c89aa80d457bd340a0e6bc4aecf4301686c66a882d9761ea8c308",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0017723513194170934,
+      "semitransparent_fraction": 0.9978381276305391,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 574502,
+      "outer_ring_px": 15234,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

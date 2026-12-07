@@ -1,0 +1,30 @@
+{
+  "revision": "death-return-blue-20261130",
+  "generator": "built-in image_gen",
+  "reference": "assets/resources/art/revival-button.png",
+  "original": "generated.png",
+  "originalSha256": "4f846706d4d6dbc49953391d7cb00c52b8cecd2c86417c51c553a22fafa046a0",
+  "prompt": "prompt.txt",
+  "cropXYWH": [
+    4,
+    136,
+    2166,
+    446
+  ],
+  "exportSize": [
+    856,
+    177
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/death-return-blue.png",
+      "master": "art-source/ui/death-return-blue-20261130/death-return-blue.png",
+      "sha256": "add2bb92a5a5f4d54fafce30f17ee7b161e4a20049c106f315c377bd32c46912"
+    },
+    {
+      "runtime": "assets/resources/art/death-return-blue.png.meta",
+      "master": "art-source/ui/death-return-blue-20261130/death-return-blue.png.meta",
+      "sha256": "61b74da90779bcd076e41b0ae0d2299cc976785d661760e7598ec7e92b85072d"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "revision": "scythe-spider-fire-lizard-masters-20261130",
+  "status": "master-stills-for-review",
+  "scope": "two original stills, no runtime integration",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "imageCalls": 3,
+  "camera": "shallow elevated orthographic three-quarter side view, screen right and slightly toward viewer",
+  "outline": "slightly heavier dark outer contour with thinner internal divisions, visually checked at 465 and 142 pixel widths",
+  "references": [
+    {
+      "role": "primary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      },
+      "original": {
+        "path": "outputs/spider-masters-20261113/selected-B-outline-r4/钢牙蜘蛛-选定版-轻微加粗.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      }
+    },
+    {
+      "role": "secondary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      },
+      "original": {
+        "path": "outputs/black-jaw-spider-master-20261113/黑锷蜘蛛-母图-羊视角-描边加粗-r2.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      }
+    },
+    {
+      "role": "painted material planes and shape simplification",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/top-heroes-scorpion-atlas.png",
+        "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+      },
+      "original": {
+        "path": "Top-Heroes-Original/resources/textures/Scorpion.prefab(652577e138d3285701ea06eaf801b9ef)_8c72f0d29305/JX_-5044081822524653651.png",
+        "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+      }
+    }
+  ],
+  "masters": [
+    {
+      "name": "巨镰蜘蛛",
+      "asset": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/scythe-spider-master.png",
+        "sha256": "aa0ce4336bd0e8316daf0c1eb47841ffbca09b5d66dda4aee9941622b08255ad"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/scythe-spider-prompt.txt",
+          "sha256": "6b4559871ec47c79f337761e017a229d734e1dcf6d402c018e4995e2a9f9f3bf"
+        },
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/scythe-spider-edit-prompt.txt",
+          "sha256": "9ad5d69c81ad3ae20ea7edac1c1b1b94c4bbbbeea24cb49edb207dab83da6ba9"
+        }
+      ],
+      "identityReference": {
+        "role": "identity and anatomy",
+        "attached": {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/scythe-mir-original-stand.png",
+          "sha256": "f69a7114ae45dbf1276dded45194b8abe202e15b5e834f887927dd875e2ba04d"
+        },
+        "index": {
+          "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-scythe.json",
+          "sha256": "c0843e79c9101b6f5eaf535d5355819785144abec8ecf1314eed7759f3aeebf8"
+        },
+        "originalStandFrames": [
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon24/frames/000020.png",
+            "sha256": "a7ec7b4164242591139a836961359aebe70ef2213bb6dbe342080750c07a3228"
+          },
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon24/frames/000030.png",
+            "sha256": "e9c750defb8de8c9f2528129bd6309f115087383efb97a6f36cb0eb4c26df021"
+          }
+        ]
+      },
+      "nativeAlphaPreserved": true,
+      "visualInspection": "Eight visible leg tips. Single crescent blade with continuous shaft and two hands.",
+      "imageQA": {
+        "mode": "RGBA",
+        "size": [
+          1254,
+          1254
+        ],
+        "fullyTransparentPixels": 1038586,
+        "outerEdgeMaxAlpha": 1,
+        "geometryByAlphaCutoff": {
+          "3": {
+            "bbox": [
+              50,
+              225,
+              1216,
+              1115
+            ],
+            "marginsLTRB": [
+              50,
+              225,
+              38,
+              139
+            ],
+            "connectedComponentsAtLeast24Px": 1
+          },
+          "16": {
+            "bbox": [
+              52,
+              226,
+              1214,
+              1115
+            ],
+            "marginsLTRB": [
+              52,
+              226,
+              40,
+              139
+            ],
+            "connectedComponentsAtLeast24Px": 1
+          },
+          "128": {
+            "bbox": [
+              53,
+              227,
+              1213,
+              1114
+            ],
+            "marginsLTRB": [
+              53,
+              227,
+              41,
+              140
+            ],
+            "connectedComponentsAtLeast24Px": 1
+          }
+        },
+        "weakEdgePatches": []
+      }
+    },
+    {
+      "name": "狂热火蜥蜴",
+      "asset": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "ab6fc2c59884b7a428a0983a10cc65b613824ef783391efd4397fdc27969ef1a"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/frenzied-fire-lizard-prompt.txt",
+          "sha256": "cf778380ff35b91a147375b0c6cf3e7d1bc2a677974ff2e949cdda06949ff7c3"
+        }
+      ],
+      "identityReference": {
+        "role": "identity and anatomy",
+        "attached": {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/lizard-mir-original-stand.png",
+          "sha256": "ed07da4a62b318b869ca8819c1ec2ba3ae8daa9a24489478ed8add143224148e"
+        },
+        "index": {
+          "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-lizard.json",
+          "sha256": "706679aa64072be6800d357b94b93b55af197bc3a687983ffdbf20a13699c2d2"
+        },
+        "originalStandFrames": [
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000020.png",
+            "sha256": "e3f7a6af7600961eef1103772bea621977a2eebf9e8eb304c13808836aa0a1fa"
+          },
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000030.png",
+            "sha256": "e64b7804c7550051b4f4ad18fbe0cfb193e441d37d6e13c67bf7c1249fd161e9"
+          }
+        ]
+      },
+      "nativeAlphaPreserved": true,
+      "visualInspection": "Four planted feet, a separate pair of lifted foreclaws and a hooked tail.",
+      "imageQA": {
+        "mode": "RGBA",
+        "size": [
+          1254,
+          1254
+        ],
+        "fullyTransparentPixels": 1257818,
+        "outerEdgeMaxAlpha": 0,
+        "geometryByAlphaCutoff": {
+          "3": {
+            "bbox": [
+              19,
+              306,
+              1201,
+              959
+            ],
+            "marginsLTRB": [
+              19,
+              306,
+              53,
+              295
+            ],
+            "connectedComponentsAtLeast24Px": 2
+          },
+          "16": {
+            "bbox": [
+              21,
+              308,
+              1199,
+              957
+            ],
+            "marginsLTRB": [
+              21,
+              308,
+              55,
+              297
+            ],
+            "connectedComponentsAtLeast24Px": 1
+          },
+          "128": {
+            "bbox": [
+              21,
+              309,
+              1198,
+              956
+            ],
+            "marginsLTRB": [
+              21,
+              309,
+              56,
+              298
+            ],
+            "connectedComponentsAtLeast24Px": 1
+          }
+        },
+        "weakEdgePatches": [
+          {
+            "pixels": 30,
+            "maxAlpha": 6,
+            "maxDistanceFromAlpha16Px": 3.0
+          }
+        ]
+      }
+    }
+  ],
+  "scytheFirstPass": {
+    "path": "outputs/scythe-spider-fire-lizard-masters-20261130/originals/scythe-spider-first-pass.png",
+    "sha256": "a4ee3faa7a2dca0978ec027dd0c1ebab15cad48c6423432d430c549eae9f1384"
+  },
+  "scytheEdit": "Change the double-swept weapon head to a single crescent scythe blade.",
+  "review": {
+    "path": "outputs/scythe-spider-fire-lizard-masters-20261130/masters-review.jpg",
+    "sha256": "09fde2e78caeb6c4c4439fed497235ddb39c8ab45e15baf884337792a47c244e"
+  }
+}

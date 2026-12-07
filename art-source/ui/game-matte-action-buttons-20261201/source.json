@@ -1,0 +1,67 @@
+{
+  "revision": "game-matte-action-buttons-20261201",
+  "approvedPreview": "outputs/action-button-palette-design-20261201/design.png",
+  "inputs": {
+    "primary": {
+      "file": "blue-primary.png",
+      "sha256": "ecc54e180a09faf783fb8da561e40c929eb2c613d270305580fd1c22b6dbcb1d"
+    },
+    "secondary": {
+      "file": "sand-secondary.png",
+      "sha256": "4550bd864e4ab8439484bf05cb925f5fe892da567082776be9f4744dcd45f43c"
+    },
+    "danger": {
+      "file": "red-unequip.png",
+      "sha256": "fbd207823ee758994bf9acb8c6bc2eace07f4f4934f26a923105530741342e49"
+    },
+    "disabled": {
+      "file": "gray-disabled.png",
+      "sha256": "5c2f7c8eb3b4954b9d744d7732294fb23d8e050f85af6f054b6b85fe031f74af"
+    }
+  },
+  "goldFrameSource": "art-source/ui/equipment-detail-button-trial-20261201/source.json",
+  "sizeScale": 1.09,
+  "pressDepthRatio": 0.0275,
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-primary.png",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-primary.png",
+      "sha256": "924b41e01d347884b935221ea38f522f04216fc8a4c4aa8369f36a66d3b2f651"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-primary.png.meta",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-primary.png.meta",
+      "sha256": "dbd259767290d5bc235b9cab5b781420f1b3e867f5b950da86ab18b6e6bf4316"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-secondary.png",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-secondary.png",
+      "sha256": "2a7805baebbc8b49a6b2f1e2a52b20b83da1fdccb1cb5796c8104c0144c3cc3b"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-secondary.png.meta",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-secondary.png.meta",
+      "sha256": "98912150f38a7e945abb9911faff57bf6c90962d9ba4d56bcb6ecc91fca4719d"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-danger.png",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-danger.png",
+      "sha256": "260b21a7182c853f855f3ebbe8ff5284d81e1a83e4a0dc81bd70f88b8f641827"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-danger.png.meta",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-danger.png.meta",
+      "sha256": "1e2fe985882b82b9b5eca309373fd259b1bcd9a0c3af683775160efddf3d1fc2"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-disabled.png",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-disabled.png",
+      "sha256": "2235093f2a66f7ee96201aea1f9a0843af4fb4991e989a55e7e7c8572b824df7"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/action-matte-disabled.png.meta",
+      "master": "art-source/ui/game-matte-action-buttons-20261201/action-matte-disabled.png.meta",
+      "sha256": "2f7f1e5708184caf09873be57878d31a1440a108e042afcb08a5ca266c87de02"
+    }
+  ]
+}

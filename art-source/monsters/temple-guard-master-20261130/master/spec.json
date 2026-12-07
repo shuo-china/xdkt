@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guard",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "A stocky armored cave guardian with two ridged ash-brown inward-curling ram horns around a recessed angular dark face, a small ember orange brow and eye accent, a slate gray body, aged bronze-trimmed charcoal plates, a short split leather waist cloth, two clawed feet, one open far claw and one fixed tapered spike on the near forearm, rendered in clean hand-painted HD game art with a slightly heavy warm charcoal outer contour",
+  "pose": "Grounded idle with slightly bent knees, both feet planted with a small depth offset, far claw low and near forearm spike down and back",
+  "recap": "Thunder Cave Temple Guardian (A stocky armored cave guardian with two ridged ash-brown inward-curling ram horns around a recessed angular dark face, a small ember orange brow and eye accent, a slate gray body, aged bronze-trimmed charcoal plates, a short split leather waist cloth, two clawed feet, one open far claw and one fixed tapered spike on the near forearm, rendered in clean hand-painted HD game art with a slightly heavy warm charcoal outer contour)",
+  "facing": "left",
+  "facing_parts": "face, gaze, chest and both feet",
+  "view": "slightly elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../references/legend-temple-guard.png",
+    "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+    "what": "local Legend of Mir bestiary images, inspiration for identifying features"
+  },
+  "style_ref": {
+    "path": "../references/zuma-guardian.png",
+    "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+    "what": "project Zuma Guardian, camera and painterly finish"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

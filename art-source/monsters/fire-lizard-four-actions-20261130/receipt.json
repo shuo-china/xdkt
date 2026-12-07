@@ -1,0 +1,36 @@
+{
+  "id": "fireLizard",
+  "map": "scorchingCanyon",
+  "opened": true,
+  "frames": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "camps": [
+    [
+      -115.25,
+      3.25
+    ],
+    [
+      -106.25,
+      -5.25
+    ],
+    [
+      -84.25,
+      -40.25
+    ]
+  ],
+  "respawnMs": 40000,
+  "otherTerrainsChanged": false,
+  "addedAssets": {
+    "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png": "8f9df5af27c77e0bdd195f663b78b2ec7326079b0ed0082143c017b6856cb904",
+    "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas": "2b1aed07ba64f64238ceae7ef6a94f71322a8c3275418fa20cf0c3e44c2f3465",
+    "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json": "80934b125e3db3b4e451eb8927d9441f8f3d9aa398c3a8536cf0af1a73144b1c",
+    "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png.meta": "468862dbce3a97e9c758809cc5d961e6fa40f3cab2763b1ad94475e89b367182",
+    "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas.meta": "1f0d134308786f020de4377928a683d727cadcef30bd523a71d255a7c14ed2cc",
+    "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json.meta": "1f435eda90310649662d7fba8007064567bd0c891af3d2ed437b1fe58ea50fff",
+    "assets/resources/spine/fire-lizard-frames.meta": "b2acf40514de2614dcc996bd019c955cfb1294872019b73a79b9f61d7d559acf"
+  }
+}

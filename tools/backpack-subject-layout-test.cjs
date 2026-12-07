@@ -20,7 +20,7 @@ for(const item of [...catalog.items,...stones]){
   const scale=g.width/png.width;close(scale,g.height/png.height);
   const points=[[l,t],[r,t],[r,b],[l,b]].map(([x,y])=>{const a=g.rotation*Math.PI/180,c=Math.cos(a),s=Math.sin(a),px=(x-png.width/2)*scale,py=(png.height/2-y)*scale;return [px*c-py*s+g.x,px*s+py*c+g.y];});
   const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
-  close(Math.max(maxX-minX,maxY-minY),size*ratio*multiplier);
+  close(Math.max(maxX-minX,maxY-minY),size*(item.kind==='weapon'?.52:ratio)*multiplier);
   close((minX+maxX)/2,0);close((minY+maxY)/2,0);
   assert.equal(g.rotation,item.displayRotation);
   if(multiplier===1)assert(Math.max(Math.abs(minX),Math.abs(maxX),Math.abs(minY),Math.abs(maxY))<=size*.30+1e-8,'20% visible-subject safety margin');
@@ -29,4 +29,4 @@ for(const item of [...catalog.items,...stones]){
 const unknown={...catalog.items[0],id:'unknown-future-icon'};
 assert.deepEqual(layout(unknown,catalog.equipmentDisplay),shared(unknown,catalog.equipmentDisplay),'Unknown new icons retain compatible fallback');
 assert.equal(JSON.stringify(catalog),original,'No equipment or gameplay mutations');
-console.log('PASS backpack/worn: 71 actual PNG bounds, three sizes, 60% visible extent, centered subjects, aspect/rotation/safety/scale knob/fallback and no mutations');
+console.log('PASS backpack/worn: '+Object.keys(bounds).length+' actual PNG bounds, three sizes, 52% weapons / 60% other items, centered subjects, aspect/rotation/safety/scale knob/fallback and no mutations');

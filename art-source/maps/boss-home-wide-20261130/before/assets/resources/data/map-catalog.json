@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "defaultId": "mengzhong",
+  "maps": [
+    {
+      "id": "squareForest",
+      "name": "试炼场",
+      "resource": "data/maps/square-forest",
+      "minimapTexture": "art/combat-minimap/square-forest",
+      "mode": "field",
+      "description": "鹿、羊与半兽人出没于林间。中央草地和西南角各有一只邪恶钳虫。",
+      "background": [
+        51,
+        65,
+        28
+      ]
+    },
+    {
+      "id": "centipedeCave",
+      "name": "蜈蚣洞",
+      "resource": "data/maps/centipede-cave",
+      "minimapTexture": "art/combat-minimap/centipede-cave",
+      "mode": "field",
+      "description": "洞中栖息着蝎子和蜘蛛。北部、东北和西南各有一只尸王。",
+      "background": [
+        54,
+        37,
+        27
+      ]
+    },
+    {
+      "id": "lostDesert",
+      "name": "迷失沙漠",
+      "resource": "data/maps/lost-desert",
+      "minimapTexture": "art/combat-minimap/lost-desert",
+      "mode": "field",
+      "description": "红野猪、白野猪和蝎蛇游荡在沙地上。西部有两只牛魔王，东北和东南各有一只。"
+    },
+    {
+      "id": "scorchingCanyon",
+      "name": "火龙峡谷",
+      "enabled": true,
+      "resource": "data/maps/scorching-canyon",
+      "minimapTexture": "art/combat-minimap/scorching-canyon",
+      "mode": "field",
+      "description": "熔岩环绕的峡谷，火蜥蜴、圣殿卫士和巨镰蜘蛛在此出没，三只火龙神镇守峡谷。"
+    },
+    {
+      "id": "mengzhong",
+      "name": "盟重土城",
+      "resource": "data/maps/mengzhong",
+      "mode": "safe",
+      "description": "盟重安全主城，可自由探索；回城目的地。"
+    },
+    {
+      "id": "demonDragonWasteland",
+      "name": "魔龙荒原",
+      "resource": "data/maps/demon-dragon-wasteland",
+      "minimapTexture": "art/combat-minimap/demon-dragon-wasteland",
+      "mode": "field",
+      "description": "刀兵和力士在荒原巡游。西部有两只魔龙教主，东北、东部和东南各有一只。",
+      "background": [
+        34,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "womaTemple",
+      "name": "祖玛寺庙",
+      "resource": "data/maps/woma-temple",
+      "minimapTexture": "art/combat-minimap/woma-temple",
+      "mode": "field",
+      "description": "祖玛雕像、卫士与血僵尸游荡在遗迹间。五只祖玛教主在寺庙各处出没。",
+      "background": [
+        64,
+        60,
+        67
+      ]
+    },
+    {
+      "id": "monsterShowcase",
+      "name": "六怪动作查看",
+      "sceneName": "六怪动作查看 · 人物无敌",
+      "resource": "data/maps/monster-showcase",
+      "mode": "arena",
+      "description": "祖玛教主、牛魔王、祖玛卫士、魔龙、当前沃玛、鹿各一只；仅此地图人物无敌。"
+    },
+    {
+      "id": "womaForestTemple",
+      "name": "沃玛寺庙",
+      "resource": "data/maps/woma-forest-temple",
+      "minimapTexture": "art/combat-minimap/woma-forest-temple",
+      "mode": "field",
+      "description": "沃玛战将、牛头魔、牛魔侍卫和沃玛卫士守卫古寺。东侧有两只沃玛教主，西北和西南各有一只。",
+      "background": [
+        103,
+        117,
+        65
+      ]
+    }
+  ]
+}

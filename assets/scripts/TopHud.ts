@@ -1,11 +1,13 @@
-import { BlockInputEvents, Color, director, Director, Label, Layers, Node, Rect, Size,
+import { BlockInputEvents, Color, director, Director, Graphics, Label, Layers, Node, Rect, Size,
     Sprite, SpriteFrame, Texture2D, UITransform, Vec2, Widget } from 'cc';
 import { RESOURCE_ICON_FRAME_FRACTION } from './ResourceSummary';
 import { formatExperiencePercent } from './CharacterStats';
+import { formatCurrencyAmount } from './CurrencyFormat';
 import { hitArea, tap, uiTextureRect } from './UiControls';
 import { validLevel } from './WarriorProgression';
 
 export interface TopHudValues { experienceProgress: number; gold: number; yuanbao: number; }
+type BossHealth = { name: string; hp: number; maxHp: number; };
 
 export const GAME_DESIGN_SIZE = { width: 720, height: 1280 } as const;
 
@@ -18,30 +20,21 @@ export const TOP_HUD = {
 };
 
 const COUNTER_HEIGHT = 124 * TOP_HUD.counterScale;
+const COUNTER_AMOUNT_PADDING = 12;
 const COUNTER_CENTER_FROM_TOP = TOP_HUD.counterTop + COUNTER_HEIGHT / 2;
 const SETTINGS_ICON_HEIGHT = 48;
 const SETTINGS_HIT_WIDTH = 72;
 const LEVEL_FONT_SIZE = 32;
 const VIP_BADGE_WIDTH = 74;
 const LABEL_HEIGHT_FACTOR = 1.5;
-const MESSAGE_MIN_TOP_DESIGN = 110.75;
-const MESSAGE_OFFSET_CSS = 20;
+const MESSAGE_GAP_CSS = 10;
+const BOSS_PANEL = { width: 294, height: 69, left: 12, top: 115, gap: 14, barWidth: 274 };
 
 /** The world map changes the canvas design resolution. Use the gameplay HUD as the common screen anchor. */
 export function topMessageInsetCss(viewportWidth: number, viewportHeight: number) {
     const gameScale = Math.min(viewportWidth / GAME_DESIGN_SIZE.width, viewportHeight / GAME_DESIGN_SIZE.height);
-    const counterBottom = COUNTER_CENTER_FROM_TOP + COUNTER_HEIGHT * TOP_HUD.counterZoom / 2;
-    return Math.max(counterBottom * gameScale + 10, MESSAGE_MIN_TOP_DESIGN * gameScale + 2) + MESSAGE_OFFSET_CSS;
-}
-
-export function formatHudCurrency(amount: number) {
-    const value = Math.min(Number.MAX_SAFE_INTEGER, Math.max(0, Math.floor(Number.isFinite(amount) ? amount : 0)));
-    const units = ['', 'K', 'M', 'B', 'T']; let scaled = value, unit = 0;
-    while (scaled >= 1000 && unit < units.length - 1) { scaled /= 1000; unit++; }
-    if (!unit) return String(value);
-    scaled = Math.round(scaled * 10) / 10;
-    if (scaled >= 1000 && unit < units.length - 1) { scaled /= 1000; unit++; }
-    return String(scaled) + units[unit];
+    const controlsBottom = COUNTER_CENTER_FROM_TOP + Math.max(COUNTER_HEIGHT * TOP_HUD.counterZoom, SETTINGS_ICON_HEIGHT) / 2;
+    return controlsBottom * gameScale + MESSAGE_GAP_CSS;
 }
 
 /** Transparent painted HUD sprites with independently updated labels and progress. */
@@ -56,12 +49,14 @@ export class TopHud {
     private levelAmount: Label;
     private vipBadge: Node;
     private vipLabel: Label;
+    private bossPanel?: { root: Node; name: Label; percent: Label; bar: Graphics; progress: number };
     private saveError = false;
     private state: TopHudValues = { experienceProgress: 0, gold: 0, yuanbao: 0 };
     private alignToScreen: () => void;
 
     constructor(parent: Node, texture: Texture2D, counter: SpriteFrame, goldIcon: SpriteFrame, diamondIcon: SpriteFrame,
-        vipBadge: SpriteFrame, settingsIcon: SpriteFrame, openSettings: () => void, private saveStatus:(message:string)=>void) {
+        vipBadge: SpriteFrame, settingsIcon: SpriteFrame, openSettings: () => void, private saveStatus:(message:string)=>void,
+        bossBadge?: SpriteFrame) {
         this.root = this.node('TopHUD', parent, 0, 640, TOP_HUD.width, TOP_HUD.height);
         this.root.getComponent(UITransform).setAnchorPoint(.5, 1);
         const widget = this.root.addComponent(Widget); widget.target = parent;
@@ -104,10 +99,10 @@ export class TopHud {
             sprite.node.addComponent(BlockInputEvents);
             this.regions.push(sprite.node);
         }
-        this.sprite('GoldCounterIcon', gold.node, goldIcon, 84 * scale - coinWidth / 2, 0, iconSize, iconSize);
-        this.sprite('DiamondCounterIcon', diamond.node, diamondIcon, 92 * scale - diamondWidth / 2, 0, iconSize, iconSize);
-        this.goldLabel = this.label('GoldAmount', gold.node, 72 * scale, 0, 254 * scale, 23);
-        this.yuanbaoLabel = this.label('YuanbaoAmount', diamond.node, 80 * scale, 0, 208 * scale, 23);
+        const goldArt = this.sprite('GoldCounterIcon', gold.node, goldIcon, 84 * scale - coinWidth / 2, 0, iconSize, iconSize);
+        const diamondArt = this.sprite('DiamondCounterIcon', diamond.node, diamondIcon, 92 * scale - diamondWidth / 2, 0, iconSize, iconSize);
+        this.goldLabel = this.counterAmount('GoldAmount', gold.node, goldArt.node);
+        this.yuanbaoLabel = this.counterAmount('YuanbaoAmount', diamond.node, diamondArt.node);
         const settings = hitArea('SettingsButton', this.root, settingsX, y, SETTINGS_HIT_WIDTH, 66);
         this.sprite('SettingsIcon', settings, settingsIcon, 0, 0, settingsWidth, SETTINGS_ICON_HEIGHT);
         this.regions.push(settings);
@@ -131,6 +126,7 @@ export class TopHud {
         this.vipLabel.outlineWidth = 1.3;
         this.setRanks(1, 0);
 
+        if (bossBadge) this.createBossPanel(counter, bossBadge);
         this.setValues({});
     }
 
@@ -145,6 +141,7 @@ export class TopHud {
         const digits = String(validLevel(level));
         this.levelAmount.string = `Lv ${digits}`;
         this.vipLabel.string = `VIP ${vip}`;
+        this.vipBadge.active = vip > 0;
         // The badge anchor is set for two digits. Beyond six, shrink the whole level into its slot.
         const digitAdvance = LEVEL_FONT_SIZE * .556;
         const badgeX = TOP_HUD.vipBadgeCenterFromLeft - TOP_HUD.barWidth / 2
@@ -154,7 +151,7 @@ export class TopHud {
             - this.levelAmount.node.position.x - 6;
     }
 
-    setValues(values: Partial<TopHudValues>,levelHint='') {
+    setValues(values: Partial<TopHudValues>) {
         for (const key of ['experienceProgress', 'gold', 'yuanbao'] as const) {
             if (values[key] === undefined) continue;
             const n = Number.isFinite(values[key]) ? values[key] : 0;
@@ -162,9 +159,64 @@ export class TopHud {
                 : Math.min(Number.MAX_SAFE_INTEGER, Math.max(0, Math.floor(n)));
         }
         this.progress.fillRange = this.state.experienceProgress;
-        this.experienceLabel.string = [formatExperiencePercent(this.state.experienceProgress),levelHint].filter(Boolean).join('　');
-        this.goldLabel.string = formatHudCurrency(this.state.gold);
-        this.yuanbaoLabel.string = formatHudCurrency(this.state.yuanbao);
+        this.experienceLabel.string = formatExperiencePercent(this.state.experienceProgress);
+        this.goldLabel.string = formatCurrencyAmount(this.state.gold);
+        this.yuanbaoLabel.string = formatCurrencyAmount(this.state.yuanbao);
+    }
+
+    private createBossPanel(counter: SpriteFrame, bossBadge: SpriteFrame) {
+        const { width, height, barWidth } = BOSS_PANEL;
+        const root = this.node('BossHealthPanel', this.root, 0, 0, width, height);
+        root.active = false;
+        this.sprite('BossHealthBacking', root, counter, 0, 0, width, height).color = new Color(216, 194, 156);
+        const headerRight = width / 2 - 10;
+        const badgeWidth = 74, percentWidth = 63;
+        const nameLeft = -headerRight + badgeWidth + 5;
+        const nameWidth = headerRight - percentWidth - 4 - nameLeft;
+        this.sprite('BossHealthBadge', root, bossBadge, -headerRight + badgeWidth / 2, 12, badgeWidth, 27);
+        const name = this.label('BossHealthName', root, nameLeft, 13, nameWidth, 23);
+        name.node.getComponent(UITransform).setAnchorPoint(0, .5);
+        name.horizontalAlign = Label.HorizontalAlign.LEFT;
+        const percent = this.label('BossHealthPercent', root, headerRight, 13, percentWidth, 26);
+        percent.node.getComponent(UITransform).setAnchorPoint(1, .5);
+        percent.horizontalAlign = Label.HorizontalAlign.RIGHT;
+        for (const label of [name, percent]) {
+            label.enableWrapText = false;
+            label.node.setScale(.94, .94, 1);
+        }
+        const bar = this.node('BossHealthBar', root, 0, -16, barWidth, 15).addComponent(Graphics);
+        this.bossPanel = { root, name, percent, bar, progress: -1 };
+    }
+
+    setBossHealth(value: BossHealth | null, minimap?: Readonly<Rect> | null) {
+        const panel = this.bossPanel;
+        if (!panel) return;
+        panel.root.active = value !== null;
+        if (!value) return;
+
+        const { width, height, left, top, gap, barWidth } = BOSS_PANEL;
+        const x = -this.root.getComponent(UITransform).width / 2 + left;
+        const y = minimap && x + width + gap > minimap.xMin && -top - height - gap < minimap.yMax
+            ? Math.min(-top, minimap.yMin - gap) : -top;
+        panel.root.setPosition(x + width / 2, y - height / 2);
+        if (panel.name.string !== value.name) panel.name.string = value.name;
+
+        const fraction = Math.max(0, Math.min(1, value.hp / value.maxHp));
+        if (panel.progress === fraction) return;
+        panel.progress = fraction;
+        const amount = fraction > 0 && fraction < 1 ? Math.min(99, Math.max(1, Math.round(fraction * 100))) : fraction * 100;
+        panel.percent.string = `${amount}%`;
+        const { bar } = panel;
+        bar.clear();
+        bar.fillColor = new Color(50, 24, 14);
+        bar.roundRect(-barWidth / 2, -7.5, barWidth, 15, 7);
+        bar.fill();
+        if (fraction > 0) {
+            const fill = (barWidth - 4) * fraction;
+            bar.fillColor = new Color(222, 62, 49);
+            bar.roundRect(-barWidth / 2 + 2, -5.5, fill, 11, Math.min(5, fill / 2));
+            bar.fill();
+        }
     }
 
     contains(point: { x: number; y: number }) {
@@ -190,6 +242,15 @@ export class TopHud {
         const node = this.node(name, parent, x, y, width, height), sprite = node.addComponent(Sprite);
         sprite.spriteFrame = frame; sprite.sizeMode = Sprite.SizeMode.CUSTOM; sprite.trim = false;
         node.getComponent(UITransform).setContentSize(width, height); return sprite;
+    }
+
+    private counterAmount(name: string, counter: Node, icon: Node) {
+        const iconRight = icon.position.x + icon.getComponent(UITransform).width / 2;
+        const plateRight = counter.getComponent(UITransform).width / 2;
+        const left = iconRight + COUNTER_AMOUNT_PADDING, right = plateRight - COUNTER_AMOUNT_PADDING;
+        const label = this.label(name, counter, (left + right) / 2, 0, right - left, 23);
+        label.enableWrapText = false;
+        return label;
     }
 
     private label(name: string, parent: Node, x: number, y: number, width: number, size: number) {

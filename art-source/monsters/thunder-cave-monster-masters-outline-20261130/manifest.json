@@ -1,0 +1,172 @@
+{
+  "revision": "thunder-cave-monster-masters-outline-20261130",
+  "scope": "standalone master stills for visual review",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "imageCalls": 2,
+  "camera": "shallow elevated orthographic three-quarter side view, facing screen right and slightly down",
+  "priorManifest": {
+    "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/manifest.json",
+    "sha256": "e24d9278c385fdf9c79aa9aa6578673ec1cf2dfb4ef61f2d17632758769b37e8"
+  },
+  "editReferences": [
+    {
+      "role": "primary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      },
+      "original": {
+        "path": "outputs/spider-masters-20261113/selected-B-outline-r4/钢牙蜘蛛-选定版-轻微加粗.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      }
+    },
+    {
+      "role": "secondary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      },
+      "original": {
+        "path": "outputs/black-jaw-spider-master-20261113/黑锷蜘蛛-母图-羊视角-描边加粗-r2.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      }
+    }
+  ],
+  "masters": [
+    {
+      "name": "巨镰蜘蛛",
+      "modelOutputName": "exec-859ca624-4b4c-4aaf-84a8-9fdfb1b826d8.png",
+      "priorMaster": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/scythe-spider-master.png",
+        "sha256": "de3430862ce3babb7d1ca4fe52b0c958f31c6fdd06ac6d50f0914b7cba85c07d"
+      },
+      "visualQA": {
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha128Bounds": [
+          36,
+          263,
+          1230,
+          1007
+        ],
+        "alpha128MarginsLTRB": [
+          36,
+          263,
+          24,
+          247
+        ],
+        "solidComponentsAtLeast48Px": 1,
+        "edgeAlphaMax": 0,
+        "fullyTransparentPx": 1149390,
+        "medianBodyAlpha": 253
+      },
+      "priorVisualQA": {
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha128Bounds": [
+          40,
+          267,
+          1223,
+          1001
+        ],
+        "alpha128MarginsLTRB": [
+          40,
+          267,
+          31,
+          253
+        ],
+        "solidComponentsAtLeast48Px": 1,
+        "edgeAlphaMax": 1,
+        "fullyTransparentPx": 1182925,
+        "medianBodyAlpha": 253
+      },
+      "normalizedSilhouetteIoUWithPrior": 0.9232,
+      "asset": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-outline-20261130/scythe-spider-master.png",
+        "sha256": "ddd9705fc38579ad2e47b8149c0dd5ab832c1b7e2c531f395fa2e759955cc5b1"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-outline-20261130/scythe-spider-outline-prompt.txt",
+        "sha256": "78d14836e113082b1445c3442eb800537922c80da6be36b3bc503a3544177902"
+      },
+      "nativeAlphaPreserved": true
+    },
+    {
+      "name": "狂热火蜥蜴",
+      "modelOutputName": "exec-f5e7c595-08e1-4d29-a2be-5fd1d83c6b76.png",
+      "priorMaster": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "a883d81e3a1a5b222c92b7f8a3319ea919e0cc03ae46013d0b2632d3dde7cc55"
+      },
+      "visualQA": {
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha128Bounds": [
+          32,
+          345,
+          1214,
+          924
+        ],
+        "alpha128MarginsLTRB": [
+          32,
+          345,
+          40,
+          330
+        ],
+        "solidComponentsAtLeast48Px": 1,
+        "edgeAlphaMax": 1,
+        "fullyTransparentPx": 1309157,
+        "medianBodyAlpha": 253
+      },
+      "priorVisualQA": {
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha128Bounds": [
+          39,
+          351,
+          1210,
+          918
+        ],
+        "alpha128MarginsLTRB": [
+          39,
+          351,
+          44,
+          336
+        ],
+        "solidComponentsAtLeast48Px": 1,
+        "edgeAlphaMax": 1,
+        "fullyTransparentPx": 1328715,
+        "medianBodyAlpha": 253
+      },
+      "normalizedSilhouetteIoUWithPrior": 0.8901,
+      "asset": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-outline-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "f8f97f585dec1de58551a3fc3a20f6f8fc7f70f0e6c9d8cae9ecfb233fecd87b"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-outline-20261130/frenzied-fire-lizard-outline-prompt.txt",
+        "sha256": "7c58fcb99577d452108e29155a2da3d8ef4471c1526ca7da31a9acff52ce5a97"
+      },
+      "nativeAlphaPreserved": true
+    }
+  ],
+  "review": {
+    "path": "outputs/scythe-spider-fire-lizard-masters-20261130/masters-review.jpg",
+    "sha256": "cf5c10b502ef484bd40c4dd605b4c6d46c9a44bc0e5af99cc35fe5bff7d6bd1d"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "revision": "temple-guard-master-20261130",
+  "displayName": "圣殿卫士",
+  "scope": "static master delivered for review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "gameInstallation": false,
+  "camera": "slightly elevated orthographic front three-quarter facing screen left",
+  "outline": "slightly heavier warm charcoal silhouette with finer inner seams",
+  "catalogIdentity": {
+    "id": "thunder-cave-guard",
+    "region": "雷炎洞穴",
+    "library": "rol-mon23",
+    "appearance": 221,
+    "index": {
+      "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-guard.json",
+      "sha256": "907227e8edb4b78f77fe15d5b7ad5e77b30a56bf4d57f1376d4e0b00b00931ee"
+    },
+    "sources": [
+      {
+        "path": "传奇图鉴/07_怪物/雷炎洞穴/guard.jpg",
+        "sha256": "da8185530dae04bded9771de8d1416f2ac391f7dc96489eae538d056ebb32b8f"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000470.png",
+        "sha256": "47b815440246e2a138dcb571d75b04d263dff41917b6d01fd360805a35ff9535"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000480.png",
+        "sha256": "572d360aaaa19ff61c94f993777e02d68cf0dfd4bb9f5a235a678565fd0eb1b6"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000490.png",
+        "sha256": "e1cc76becb68a37d39f64b9c7cd1f2f872a1fa2654f5434a3586f6dce64b1aa7"
+      }
+    ]
+  },
+  "visualReferenceOrigins": {
+    "bullDemonKing": {
+      "path": "Demo/art-source/monsters/niumo-king/native-v1-20261030/bull-demon-king-master.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+    },
+    "zumaGuardian": {
+      "path": "Demo/art-source/monsters/zuma-guardian/troll-native-r2-20261029/final-body-266x320.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+    },
+    "topHeroesMTroll": {
+      "path": "Demo/art-source/monsters/niumo-king/native-v1-20261030/reference/M-troll-original-idle.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    }
+  },
+  "generation": [
+    {
+      "purpose": "original identity and style design",
+      "prompt": {
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/prompt.txt",
+        "sha256": "8a7fc74acd7e339b445a2be80bf99121425f16e80f45d789f18bb6a4ae748f00"
+      },
+      "references": [
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+          "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+          "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+          "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+          "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+        }
+      ],
+      "output": {
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/first-pass.png",
+        "sha256": "9dbc5a3915781da8f7d4eee4de4a24025f7d512b7034efe58d8eb903b7226db2"
+      },
+      "decision": "pose read too frontal"
+    },
+    {
+      "purpose": "rotate the same design toward screen left",
+      "prompt": {
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/prompt-facing-edit.txt",
+        "sha256": "690866433fb7a3c1f17d966fc6c202e72a4b743633b08132b4c5a5d4f00c3f72"
+      },
+      "references": [
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/first-pass.png",
+          "sha256": "9dbc5a3915781da8f7d4eee4de4a24025f7d512b7034efe58d8eb903b7226db2"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+          "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+        },
+        {
+          "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+          "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+        }
+      ],
+      "output": {
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/master/source.png",
+        "sha256": "2d4db5a8ce1a4a5ef7d8c852a29ef6a0acaa457241ebb3834e1f0dae1d5211dd"
+      },
+      "decision": "selected for master"
+    }
+  ],
+  "master": {
+    "path": "Project/art-source/monsters/temple-guard-master-20261130/master/master.json",
+    "sha256": "bf70184b78be4d2d680b8abe1affcf3522df715bf94e161664f1fa4c3dacebb3",
+    "alpha": {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/master/master_rgba.png",
+      "sha256": "c8aee4f4deb608d78313ac0a7745cae39eccf39cdb0ddac0e08dba17ab92a72f"
+    },
+    "source": {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/master/source.png",
+      "sha256": "2d4db5a8ce1a4a5ef7d8c852a29ef6a0acaa457241ebb3834e1f0dae1d5211dd"
+    }
+  },
+  "qa": {
+    "files": {
+      "source.png": {
+        "size": [
+          1254,
+          1254
+        ],
+        "subjectBounds": [
+          187,
+          83,
+          1063,
+          1181
+        ],
+        "connectedSubjectParts": 1,
+        "foregroundPixels": 595317,
+        "transparentPixels": 957261,
+        "outermostBorderMaxAlpha": 0
+      },
+      "master_rgba.png": {
+        "size": [
+          1024,
+          1024
+        ],
+        "subjectBounds": [
+          325,
+          406,
+          700,
+          876
+        ],
+        "connectedSubjectParts": 1,
+        "foregroundPixels": 109116,
+        "transparentPixels": 937689,
+        "outermostBorderMaxAlpha": 0
+      }
+    },
+    "warnings": [],
+    "previews": [
+      {
+        "path": "outputs/temple-guard-master-20261130/preview.png",
+        "sha256": "e43fe6a52bd77bf22c06a9deb3ca0af072f8611539daa5ae2cb404f3d6ee5d01"
+      },
+      {
+        "path": "outputs/temple-guard-master-20261130/thumbnail-light-dark.png",
+        "sha256": "0f456ccc8d106e07277903f5832307c679fc3a86cac278683b02a8e46d799b0d"
+      }
+    ],
+    "thumbnailSize": "96 px extraction height for a visual check, independent of final world scale"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "revision": "enhancement-centered-sparks-20261201",
+  "previousDetail": {
+    "detailRevision": "equipment-enhancement-approved-20261201",
+    "detailSource": "art-source/ui/equipment-enhancement-approved-20261201/registration.json"
+  },
+  "imagegen": {
+    "source": "imagegen-original.png",
+    "sourceSha256": "b0ef554919fa664dad57eb79d3e60bd490a9cd4be41fb8a26174769619c67be2",
+    "prompt": "prompt.txt"
+  },
+  "equipmentIconDesignSize": {
+    "before": 161,
+    "after": 200
+  },
+  "equipmentIconX": 488.5,
+  "receipts": [
+    {
+      "master": "art-source/ui/enhancement-centered-sparks-20261201/forge-sparks.png",
+      "runtime": "assets/resources/art/equipment-enhancement-panel/forge-sparks-20261201.png",
+      "sha256": "ee45e93a7ced69188e3b63e4d76598794fe280067d4c9d6b170ba17a881aa37d"
+    }
+  ]
+}

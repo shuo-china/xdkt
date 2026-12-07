@@ -5,11 +5,15 @@ import { uiNode } from './UiControls';
 import { layoutDockedPanel, ModalTemplate, ModalTemplateAssets } from './ModalTemplate';
 import type { PopupPage } from './ProjectUIState';
 
+// Fit three full inventory rows below the showcase and category bar.
+const EQUIPMENT_DOCKED_HEIGHT=1768;
+const EQUIPMENT_MODAL_HEIGHT=1802;
+
 export class ReferencePopup {
     readonly root:Node;readonly content:Node;readonly modal:ModalTemplate;
     private readonly width:number;private readonly height:number;
     private readonly paper:Sprite;
-    get usableWidth(){return this.paper.enabled?this.width:modalContentWidth(this.width);}
+    get usableWidth(){return this.modal.root.active?modalContentWidth(this.width):this.width;}
     constructor(parent:Node,skin:PopupSkin,assets:ModalTemplateAssets,onClose:()=>void){
         this.width=skin.navigationPaper.originalSize.width;
         this.height=skin.navigationPaper.originalSize.height;
@@ -21,20 +25,22 @@ export class ReferencePopup {
     }
     layout(screenWidth:number,screenHeight:number,page:PopupPage,presentation:PopupPresentation={},logicalHeight?:number,catalog=false){
         const docked=presentation.origin==='navigation';
-        const equipment=page==='equipment',skills=page==='skills',shop=page==='shop'&&!catalog;
+        const equipment=page==='equipment',skills=page==='skills',shop=page==='shop'&&!catalog,recycle=page==='recycle';
         this.paper.enabled=docked;
         this.modal.root.active=!docked;
         this.modal.close.active=!docked;
         const {insetTop,insetBottom}=this.paper.spriteFrame;
         let top=0,bottom=0;
-        let panelHeight=shop?1080:this.height*(equipment?1.5:skills?1.12:catalog?1.35:1);
+        let panelHeight=shop?1080:this.height*(skills?1.12:catalog?1.35:1);
         if(docked){
             top=skills?28:insetTop;
             bottom=insetBottom;
-            panelHeight=shop?1040:this.height*(equipment?1.5:1);
+            panelHeight=shop?1040:this.height;
             if(skills)panelHeight=Math.max(600*this.width/720,logicalHeight*this.width/720+top+bottom);
-            this.paper.type=equipment||shop||skills?Sprite.Type.SLICED:Sprite.Type.SIMPLE;
+            this.paper.type=equipment||shop||skills||recycle?Sprite.Type.SLICED:Sprite.Type.SIMPLE;
         }
+        if(recycle&&logicalHeight!==undefined)panelHeight=top+bottom+logicalHeight*this.usableWidth/720;
+        if(equipment)panelHeight=docked?EQUIPMENT_DOCKED_HEIGHT:EQUIPMENT_MODAL_HEIGHT;
         const contentScale=Math.min(this.usableWidth/720,equipment?1028/800:Infinity);
         this.root.getComponent(UITransform).setContentSize(this.width,panelHeight);
         if(docked){

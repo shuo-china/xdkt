@@ -1,0 +1,333 @@
+{
+  "entities": [
+    {
+      "id": "smith-building",
+      "col": -6,
+      "row": -4,
+      "x": 2853.975,
+      "y": 2413.176948051948,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "武器店与强化铺",
+      "kind": "building",
+      "group": "smith"
+    },
+    {
+      "id": "tailor-building",
+      "col": -6,
+      "row": 6,
+      "x": 1763.85,
+      "y": 3163.9573863636365,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "服装店",
+      "kind": "building",
+      "group": "tailor"
+    },
+    {
+      "id": "gemshop-building",
+      "col": 4,
+      "row": 6,
+      "x": 2819.55,
+      "y": 3879.654626623377,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "饰品店",
+      "kind": "building",
+      "group": "gemshop"
+    },
+    {
+      "id": "cottage-west",
+      "col": 5,
+      "row": -6,
+      "x": 4299.825,
+      "y": 3065.724431818182,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "会员小屋",
+      "kind": "building",
+      "group": "cottages"
+    },
+    {
+      "id": "merchant-building",
+      "col": 8,
+      "row": 4,
+      "x": 3588.375,
+      "y": 3998.9375000000005,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "回收小屋",
+      "kind": "building",
+      "group": "merchant"
+    },
+    {
+      "id": "cottage-east",
+      "col": -4,
+      "row": -8,
+      "x": 3559.6875,
+      "y": 2325.4689529220777,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "血石小屋",
+      "kind": "building",
+      "group": "cottages"
+    },
+    {
+      "id": "portal",
+      "col": -1,
+      "row": -1,
+      "x": 3072,
+      "y": 3170.974025974026,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "传送水晶",
+      "kind": "landmark",
+      "group": "portal"
+    },
+    {
+      "id": "noticeboard",
+      "col": 6,
+      "row": -4,
+      "x": 4174.7474999999995,
+      "y": 3289.5552353896105,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "排行榜公告板",
+      "kind": "landmark",
+      "group": "ranking"
+    },
+    {
+      "id": "vip-npc",
+      "col": 3,
+      "row": -1,
+      "x": 3469.035,
+      "y": 3325.8400974025976,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "会员使者",
+      "kind": "npc",
+      "group": "vip"
+    },
+    {
+      "id": "recycle-npc",
+      "col": 3,
+      "row": 1,
+      "x": 3247.5675,
+      "y": 3461.261241883117,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "回收商人",
+      "kind": "npc",
+      "group": "recycle"
+    },
+    {
+      "id": "bloodstone-npc",
+      "col": 1,
+      "row": -3,
+      "x": 3463.2975,
+      "y": 3013.5996347402597,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "血石升级师",
+      "kind": "npc",
+      "group": "bloodstone"
+    },
+    {
+      "id": "tailor-visitor",
+      "col": -1,
+      "row": 3,
+      "x": 2661.195,
+      "y": 3317.42012987013,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "服装商人",
+      "kind": "npc",
+      "group": "tailor"
+    },
+    {
+      "id": "gemshop-npc",
+      "col": 1,
+      "row": 3,
+      "x": 2882.6625,
+      "y": 3452.8412743506497,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "饰品商人",
+      "kind": "npc",
+      "group": "gemshop"
+    },
+    {
+      "id": "smith-npc",
+      "col": -3,
+      "row": -1,
+      "x": 2830.9259071454744,
+      "y": 2875.1668286355234,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "强化铁匠",
+      "kind": "npc",
+      "group": "smith"
+    },
+    {
+      "id": "weapon-seller-npc",
+      "col": -2,
+      "row": -3,
+      "x": 3213.997004810147,
+      "y": 2823.297557400426,
+      "scale": 1,
+      "flip": true,
+      "hidden": false,
+      "facingAxis": "v+",
+      "rotation": 0,
+      "label": "武器商人",
+      "kind": "npc",
+      "group": "smith"
+    },
+    {
+      "id": "tailor-yard",
+      "col": -6,
+      "row": 6,
+      "x": 1763.85,
+      "y": 3163.9573863636365,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "服装店独立篱笆",
+      "kind": "prop",
+      "group": "tailor"
+    },
+    {
+      "id": "accessory-yard",
+      "col": 4,
+      "row": 6,
+      "x": 2819.55,
+      "y": 3879.654626623377,
+      "scale": 1,
+      "flip": false,
+      "hidden": false,
+      "facingAxis": "u+",
+      "rotation": 0,
+      "label": "饰品店独立篱笆",
+      "kind": "prop",
+      "group": "gemshop"
+    }
+  ],
+  "squareHalfSide": 3.15,
+  "streetWidth": 3.7,
+  "shops": {
+    "smith-building": [
+      -6.35,
+      -4.45
+    ],
+    "cottage-east": [
+      -3.9,
+      -8.15
+    ],
+    "tailor-building": [
+      -5.75,
+      5.65
+    ],
+    "gemshop-building": [
+      3.95,
+      6.15
+    ],
+    "cottage-west": [
+      4.6,
+      -6.1
+    ],
+    "merchant-building": [
+      8.15,
+      3.65
+    ]
+  },
+  "npcs": {
+    "smith-npc": [
+      -2.83,
+      -0.72
+    ],
+    "weapon-seller-npc": [
+      -1.53,
+      -2.83
+    ],
+    "bloodstone-npc": [
+      0.58,
+      -2.83
+    ],
+    "vip-npc": [
+      2.83,
+      -0.63
+    ],
+    "recycle-npc": [
+      2.83,
+      1.3
+    ],
+    "gemshop-npc": [
+      1.18,
+      2.83
+    ],
+    "tailor-visitor": [
+      -0.75,
+      2.83
+    ]
+  },
+  "sourceAxes": [
+    [
+      114.75,
+      70.16639610389612
+    ],
+    [
+      -114.75,
+      70.16639610389612
+    ]
+  ],
+  "center": [
+    3072.0,
+    3170.974025974026
+  ],
+  "previousSource": "art-source/maps/mengzhong-portal-court-20261203/layout.json",
+  "previousSha256": "e2001db27c9639114032324f92df2f1718c0e49b96af785bca7dbe85c91f2108"
+}

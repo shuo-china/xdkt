@@ -1,0 +1,45 @@
+{
+  "revision": "bestiary-npc-icon-20261202",
+  "tool": "builtin-imagegen",
+  "prompt": "prompt.txt",
+  "master": "art-source/ui/bestiary-npc-icon-20261202/original.png",
+  "masterSha256": "5d3c8b550e32436e34bd5b0c4fd0933f52f42833ff87ff9d14d082bafd107371",
+  "styleReferences": [
+    "assets/resources/art/town-bubble-icons-20261113/armor.png",
+    "assets/resources/art/town-bubble-icons-20261113/weapon.png"
+  ],
+  "processing": "Same premultiplied resize, centered 240px artwork on 256px transparent canvas as neighboring merchant icons",
+  "crop": [
+    118,
+    70,
+    1124,
+    1199
+  ],
+  "scale": 0.21257750221434898,
+  "offset": [
+    21,
+    8
+  ],
+  "alphaBounds": [
+    21,
+    8,
+    235,
+    248
+  ],
+  "receipts": [
+    {
+      "path": "assets/resources/art/town-bubble-icons-20261113/bestiary.png",
+      "sha256": "736199b683903a2781d4f6cd861b258fc871c8d20591557f45098b2443bc0c5f",
+      "source": "E:/game/Project/art-source/ui/bestiary-npc-icon-20261202/bestiary.png",
+      "sourceSha256": "736199b683903a2781d4f6cd861b258fc871c8d20591557f45098b2443bc0c5f",
+      "artSource": "bestiary-npc-icon-20261202"
+    },
+    {
+      "path": "assets/resources/art/town-bubble-icons-20261113/bestiary.png.meta",
+      "sha256": "3becdd0b486c9ca28738714822d57545765ce00edd832ef4a21d33cf5499dc25",
+      "source": "E:/game/Project/art-source/ui/bestiary-npc-icon-20261202/bestiary.png.meta",
+      "sourceSha256": "3becdd0b486c9ca28738714822d57545765ce00edd832ef4a21d33cf5499dc25",
+      "artSource": "bestiary-npc-icon-20261202"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "revision": "recycle-reference-body-20261201",
+  "references": [
+    "manual-reference.png",
+    "settings-reference.png"
+  ],
+  "selectionRect": [
+    48,
+    681,
+    145,
+    145
+  ],
+  "artSource": "user supplied design crops",
+  "receipts": [
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/paper.png",
+      "runtime": "assets/resources/art/recycle-body-paper.png",
+      "sha256": "74763891e7ff687dcf1e4e888acd84e4cbdb8cd2230ade777ffde0de8178c044"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/recycle-body-paper.png.meta",
+      "runtime": "assets/resources/art/recycle-body-paper.png.meta",
+      "sha256": "498dd8d3c15ed5df49ca03e300175d1458019dd3cb3a77bf4b82d40be650a9c4"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/controls.png",
+      "runtime": "assets/resources/art/recycle-body-controls.png",
+      "sha256": "73a7a5bbe052da26219d29515427c1d200a924d9816857ee2e96bd1afef31565"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/recycle-body-controls.png.meta",
+      "runtime": "assets/resources/art/recycle-body-controls.png.meta",
+      "sha256": "6ed8322a1cea50380588ec2f345f579c6d9c5ef399ae84afcddf9bc5726cd51d"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/frames.json",
+      "runtime": "assets/resources/data/recycle-body-frames.json",
+      "sha256": "e743b1c4df6ecae88184e6bc2702bfd2eada6b0369d613576efc25b43826eddb"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-body-20261201/recycle-body-frames.json.meta",
+      "runtime": "assets/resources/data/recycle-body-frames.json.meta",
+      "sha256": "90a0e6c4bfcabfad3a4f141f7e55d63d1d0249b092a4492bf2e655884a4de043"
+    }
+  ]
+}

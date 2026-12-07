@@ -2,7 +2,7 @@ import { BlockInputEvents, Color, director, Director, Graphics, Label, Mask, Nod
 import { TopMessageToast } from './TopMessageToast';
 import { itemAttributeBonus, AttributeProfile } from './CharacterAttributes';
 import { EquipmentItem } from './ProjectUIState';
-import { hitArea, PopupSkin, resizeShade, shade, tap, uiNode, uiText, popupFooterAction } from './PopupSkin';
+import { hitArea, PopupSkin, resizeShade, setActionCaption, shade, tap, uiNode, uiText, popupFooterAction } from './PopupSkin';
 import { EconomyStore } from './EconomyStore';
 import { EquipmentDetailAssets } from './EquipmentDetailFaithful';
 import { ModalPanelSkin, ModalTemplateAssets } from './ModalTemplate';
@@ -12,6 +12,7 @@ import { modalCloseMetrics } from './PopupPresentation';
 const WIDTH=928,HEIGHT=1260;
 const BODY_WIDTH=778;
 const STONE_ICON_SIZE=172;
+const STONE_COLUMN_OFFSET=205;
 // Match the membership card's footprint in its 852 x 1846 reference screen.
 const MEMBER_CARD=[817,1231],MEMBER_CENTER_Y=234+1231/2;
 const INK=new Color(100,55,28),GREEN=new Color(37,126,30);
@@ -32,16 +33,15 @@ export class BloodstoneUpgradePanel {
         this.backdrop=shade('BloodstoneUpgradeShade',this.root,720,1280);tap(this.backdrop,onBack);
         this.panel=uiNode('BloodstoneUpgradePanel',this.root,0,0,WIDTH,HEIGHT);this.panel.addComponent(BlockInputEvents);
         this.body=uiNode('BloodstoneContents',this.panel);
-        this.stone=this.icon('CurrentBloodstoneIcon',-205,310);
-        this.nextStone=this.icon('NextBloodstoneIcon',205,310);
+        this.stone=this.icon('CurrentBloodstoneIcon',-STONE_COLUMN_OFFSET,310);
+        this.nextStone=this.icon('NextBloodstoneIcon',STONE_COLUMN_OFFSET,310);
         this.arrow=this.decor('BloodstoneProgressArrow','bloodstone-progress-arrow',310,70,[[5,17],[30,17],[30,5],[35,3],[62,27],[62,34],[35,58],[30,56],[30,44],[5,44],[2,41],[2,20]]);
-        this.text('BloodstoneCurrentName','',-205,466,44,350);
-        this.text('BloodstoneNextName','',205,466,44,350);
-        this.level=this.text('BloodstoneLevel','',-205,524,42,330);
-        this.text('BloodstoneNextLevel','',205,524,42,330);
-        this.text('RecoveryUnit','生命恢复',-264,632,43,250);
-        this.before=this.text('CurrentRecoveryValue','',0,632,44,220);
-        this.text('NextRecoveryValue','',264,632,44,250,GREEN);
+        this.text('BloodstoneCurrentName','',-STONE_COLUMN_OFFSET,466,44,350);
+        this.text('BloodstoneNextName','',STONE_COLUMN_OFFSET,466,44,350);
+        this.level=this.text('BloodstoneLevel','',-STONE_COLUMN_OFFSET,524,42,330);
+        this.text('BloodstoneNextLevel','',STONE_COLUMN_OFFSET,524,42,330);
+        this.before=this.text('CurrentRecoveryValue','',-STONE_COLUMN_OFFSET,632,44,220);
+        this.text('NextRecoveryValue','',STONE_COLUMN_OFFSET,632,44,250,GREEN);
         const lines=uiNode('BloodstoneComparisonRules',this.body).addComponent(Graphics);
         lines.strokeColor=new Color(213,174,139);lines.lineWidth=1.5;
         for(const top of [574,690]){lines.moveTo(-BODY_WIDTH/2,this.y(top));lines.lineTo(BODY_WIDTH/2,this.y(top));}lines.stroke();
@@ -54,7 +54,7 @@ export class BloodstoneUpgradePanel {
         cost.node.name='YuanbaoCost';this.labels.set('YuanbaoCost',cost);
         this.action=hitArea('BloodstoneEnhance',this.body,0,this.y(1088),490,116);
         this.control=popupFooterAction(this.action,skin.actions,'升级',()=>this.upgrade(),{labelName:'EnhanceButtonLabel'});
-        this.actionLabel=this.control.label;this.useFont(this.actionLabel);
+        this.actionLabel=this.control.label;
         this.root.active=false;
         this.align=()=>{
             if(!this.root.activeInHierarchy)return;
@@ -104,11 +104,21 @@ export class BloodstoneUpgradePanel {
         const rate=itemAttributeBonus(item,profile).hpRegenMilli;
         this.recovery=Number.isFinite(rate)?Math.max(0,rate)/1000:null;
         const e=this.economy,next=e?.nextStone;
+        const maxLevel=!!e&&!next;
         this.nextItemId=next?.itemId??null;
         this.bindIcon(this.stone,this.itemId);this.bindIcon(this.nextStone,this.nextItemId);
         this.arrow.active=!!next;
-        this.level.string=item.rank+'级';this.setText('BloodstoneCurrentName',item.name);
-        this.setText('BloodstoneNextName',next?next.name:e?'已满级':'待配置');
+        const currentName=this.labels.get('BloodstoneCurrentName');
+        const currentX=maxLevel?0:-STONE_COLUMN_OFFSET;
+        this.stone.setPosition(currentX,this.stone.position.y);
+        currentName.node.setPosition(currentX,currentName.node.position.y);
+        this.level.node.setPosition(currentX,this.level.node.position.y);
+        this.before.node.setPosition(currentX,this.before.node.position.y);
+        currentName.string=item.name;
+        this.level.string=item.rank+'级';
+        const nextName=this.labels.get('BloodstoneNextName');
+        nextName.node.active=!maxLevel;
+        nextName.string=next?.name??(maxLevel?'':'待配置');
         this.setText('BloodstoneNextLevel',next?next.tier+'级':'');
         this.before.string=this.recovery===null?'待配置':this.recovery+'点/秒';
         this.setText('NextRecoveryValue',next?next.hpRegenMilli/1000+'点/秒':e?'已满级':'待配置');
@@ -118,7 +128,7 @@ export class BloodstoneUpgradePanel {
         if(hasGold)setResourceValue(gold,{kind:'cost',amount:next.gold,owned:e.wallet.gold});
         this.control.setState(next&&e.wallet.gold>=next.gold&&e.wallet.yuanbao>=next.yuanbao?'enabled':'explain');
         this.layoutResources();
-        this.actionLabel.string=next?'升级':e?'已满级':'暂未开放';
+        setActionCaption(this.actionLabel,next?'升级':e?'已满级':'暂未开放');
     }
     private layoutResources(){
         if (!this.resourceRow.activeInHierarchy) return;
@@ -127,7 +137,7 @@ export class BloodstoneUpgradePanel {
         const amounts=[{icon,label:this.labels.get('YuanbaoCost')}];
         const gold=this.labels.get('GoldCost');
         if(gold.node.active)amounts.unshift({icon:this.resourceRow.getChildByName('BloodstoneGoldFrame'),label:gold});
-        centerResourceAmounts(amounts,width,0,undefined,'proportional');
+        centerResourceAmounts(amounts,width);
     }
     private measureKey(width:number,height:number){
         const box=typeof document!=='undefined'?document.getElementById('GameCanvas')?.getBoundingClientRect():null;
@@ -165,9 +175,6 @@ export class BloodstoneUpgradePanel {
             label.fontSize=Math.ceil(Math.max(base,14.2/bodyCss));label.lineHeight=label.fontSize*1.2;
             label.node.getComponent(UITransform).height=label.fontSize*1.8;
         }
-        const cost=this.labels.get('YuanbaoCost');
-        cost.fontSize=Math.max(37,Math.ceil(14.2/(bodyCss*this.resourceRow.scale.x)));cost.lineHeight=cost.fontSize*1.2;
-        const gold=this.labels.get('GoldCost');gold.fontSize=cost.fontSize;gold.lineHeight=cost.lineHeight;
         this.layoutResources();
     }
     private upgrade(){

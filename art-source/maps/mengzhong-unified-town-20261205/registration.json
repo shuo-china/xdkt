@@ -1,0 +1,876 @@
+{
+  "revision": "mengzhong-unified-town-20261205",
+  "previousSource": "art-source/maps/mengzhong-plaza-stone-edging-20261205/registration.json",
+  "mapSha256": "4b13d978abad9299edbb9dc19ba2382bd53146651e49bd9fb78aabf32a814f97",
+  "npcCatalogSha256": "5aed964851c2053e070e6b4da393ea472cc56c763735232519d69e84e9c12b70",
+  "trialMapSha256": "0a60e5e2fd718549fe7483ecb7005928532c6e0c83587587255616990f8261bb",
+  "art_source": [
+    "host_image",
+    "existing"
+  ],
+  "route": "built-in ImageGen for the unified town master and six independent atlas plates",
+  "sources": {
+    "art-source/maps/mengzhong-unified-town-20261205/design.png": "9939808d5aa4137a75a94b14dce0aa30f652ff99b4c53a524ece954753fb0f89",
+    "art-source/maps/mengzhong-unified-town-20261205/prompts.json": "9e97be7bff5958b009a09e36d9f084713f9337cd2dcd1d253d70f89b96303800",
+    "art-source/maps/mengzhong-unified-town-20261205/plate-registration.json": "f9a66627ea85f23cacb84e139a94395ccf4d8a1c1aea09a5989fa8c88bca57c3",
+    "art-source/maps/mengzhong-unified-town-20261205/references/native-materials-study.json": "4b1ac8a26836f5fb6f90032bd5b54e5d82a9317b83276bd4a334e32ecad02967",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/gates.png": "4f029df8c660291c5979aa8b7894ab46d91a565f120ea416793b8000941d553b",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/landscape.png": "34ab907b458accf25396af465be62afb4e8e3f51c2790d0ff00d94b5572cff93",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/scatter.png": "ff5481db16b7334c7d8c426743fd2d1f26ca120e7ee0bf527d0ba0a7c2d7520c",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/shops.png": "8761117722b08a2f062c2f720bcca8e7d8824a510e3909633887bca9fb637938",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/terrain.png": "016450900d50c99ba5c9a529575deb67aa2300a734c4d48fb74ab11800ac88dd",
+    "art-source/maps/mengzhong-unified-town-20261205/originals/yards.png": "7b3ed394efd088fca0d3379c2a3ebd1bc6d7cf4bd376afe34c429f3069e47767"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/directory.meta",
+      "sha256": "c060a78affbe09695793e700a87b78c7f95f26d3dc04ec96865f22db97d85995"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/cottage-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/cottage-east.png",
+      "sha256": "35bcad7df99a9580949705c9f938c61ff6760cf14412b3cab382c9b3d33a6d56"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/cottage-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/cottage-east.png.meta",
+      "sha256": "ab3e4633611bc364d18bddc7c94f51ae620aa9440c25832107f72d8c6cb0248e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/cottage-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/cottage-west.png",
+      "sha256": "d8885fc156240f7137b62ada7d203859922bb5f572caeeea0dc50085343497a9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/cottage-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/cottage-west.png.meta",
+      "sha256": "c88668c3cdffac9bc07843ab6f39f479a3666b7cba593511ecbcabf836281a76"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-blossom.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-blossom.png",
+      "sha256": "cfbfba3f98540bacc6f146ac73123960327ab2c8854dfe48a46e714b7ed56df6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-blossom.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-blossom.png.meta",
+      "sha256": "982142d59c1795bd5967ba8bc6d927e70b82f381d73e5f33c02bf0b389aa1eae"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-east-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-east-tree.png",
+      "sha256": "94d9d917ae10444aed38becd885b1cf20a130ab844fcc58fe8a9930b243bfe2f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-east-tree.png.meta",
+      "sha256": "86ec1bdf99d426c993b305f447b799e7b124d81b72ae70e5dea5c5e57f4dc48c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-front-left-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-front-left-tree.png",
+      "sha256": "1602f1477cdd3a9eeb6b98351c4e7cba679710c3315db83fe0dfd2a8fe9f6a5b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-front-left-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-front-left-tree.png.meta",
+      "sha256": "cdb2754f1bc9d44b2060e1316930c6857a397d7c70baa5ec90544a54dae4202f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-front-right-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-front-right-tree.png",
+      "sha256": "b8af1b824007560acd4553aa160e729e91b7b578cc7c95c9be1a98c5e507b092"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-front-right-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-front-right-tree.png.meta",
+      "sha256": "31a9d8116d5227d83511b881e9f50c79d4d563af5fb1324936bad4eb5eb896c9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-north-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-north-tree.png",
+      "sha256": "54d14aedadc0b605f0c61159454066563b6d683f5a29f6921bfc40e84af69d13"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-north-tree.png.meta",
+      "sha256": "7828861331cdd7243e6cec35f8facde13b97ccc9137ff4192a494c46ffae65e3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-side-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-side-tree.png",
+      "sha256": "306839b714692ad8a634c3f99148e6df9756f3b6e72bd05b5a8433f0ef5b1c62"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-side-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-side-tree.png.meta",
+      "sha256": "572fe0ff24635c24f160796ad27918ae96872c533fc7abba20e6a6217a98e36a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-stepping-stone.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-stepping-stone.png",
+      "sha256": "da4f94538854ec454dc0b252ee92e45405590d6ef0684994ff573a8b6a650ecf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-stepping-stone.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-stepping-stone.png.meta",
+      "sha256": "6fb1c67b2dd86471892d9191e18d0550ec337aa01276808cfdb3361f99118063"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-west-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-west-tree.png",
+      "sha256": "3203a51a64c215e2fd2576a5b3fa0c16308ded1dfff72e0451c53944b16c6445"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/courtyard-west-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/courtyard-west-tree.png.meta",
+      "sha256": "238d0406c4c782d38a4d71e6a8861268bd67c7db640f648e88480b18cada8a2f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-0.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-0.png",
+      "sha256": "eaef73fa8ee0d26aa700ff62fce81a4a491961903851d6e2caeac7a5a8ca8b81"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-0.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-0.png.meta",
+      "sha256": "c2bc000e1d93fdcb69dd41ebb15372eff61ec2360b78fd1995853be0ef1d7b0e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-1.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-1.png",
+      "sha256": "90a23908647584c3a9c852fcd734bbaa20bd2006ffb07746806ae363bf704ef0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-1.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-1.png.meta",
+      "sha256": "2c17f96c4804e5e517956f024a873c91cc781ca957b2dbd686c1693fbc034f52"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-2.png",
+      "sha256": "ba9653de9066f6fd7834907967b74dbea13aa6826c4de95ee766091621ae2e23"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-2.png.meta",
+      "sha256": "bfe1a2be1450503faa86d89ea3f19d95f794021f1bfb43062af0463a10ec561f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-3.png",
+      "sha256": "67e53e59aa9f57fb3e0df70b6bff3054238a7c17d292c21e048fe65c0c483400"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-3.png.meta",
+      "sha256": "f379b158b426e8654ee22e5b967844aef37279616316f67fae4e5c0bc42f16ff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-4.png",
+      "sha256": "7164ab2b99e66cb8100fcf78506b5c1f5da23b5158d48f43fa473483859c9515"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/east-wall-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/east-wall-4.png.meta",
+      "sha256": "111db9320fe8472af78dee336a4be3ce5d7c7e81b5ae701bb7156a05d32b53cf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-rock.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-rock.png",
+      "sha256": "22f7ab8cd5c076646b8dbc97d9e2cc4e7cdc6878f0b559eb85e37eb84e0b66a1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-rock.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-rock.png.meta",
+      "sha256": "ee4c9de2257cb94120d4e10979ea25f94cf319d038f93fe6839c6f24296cbff1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-shrub.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-shrub.png",
+      "sha256": "e6b96c5513446b6b071f5713738b2b7c27b8f75a8bbe8b4e6cd51cb170a79df8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-shrub.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-shrub.png.meta",
+      "sha256": "69f46fcd6c7562c410cd73acd096f04949e485bab7f9b2ec94792d99519a02fb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-tree.png",
+      "sha256": "894add90a60fe5f4b82a50a6fe2c9a0cd6b777b20d64a6b0538dcaae2c8c35cd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-tree.png.meta",
+      "sha256": "aac889cecbd4f2e4643ace1c47e225980430cd327409159be6204dd9b230662e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-tuft.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-tuft.png",
+      "sha256": "db71d4c9709d08256d47f4f0cb73efdf325baa0d2cc97f0f2ff13543fc4fa667"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/field-tuft.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/field-tuft.png.meta",
+      "sha256": "c59ae3816a986801a0fdc7000647e1f1fb15093a69832005990b57e0ddd29cf7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-2.png",
+      "sha256": "8c9c5aea544cce00bac4eee8b40c30c5db956c4615f1bc9493b5e2ee66fb3734"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-2.png.meta",
+      "sha256": "236fba50dec5eab577d6a3ca39900639d2ed988476c827f7edbe46fcb75aeac4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-3.png",
+      "sha256": "56f928cb786cdd1b2e0d7b894bf07a825192a4d592327a1c80b2c1383ee09f7b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-3.png.meta",
+      "sha256": "b1f5135c35085991e3e07f24a4a71589c3e8e33989ee1d9d506da1539f3e8820"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-4.png",
+      "sha256": "4c5f0e4160ac90917177e030754b1f79dc6fd617312c5994c6446ce8810cdffa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-4.png.meta",
+      "sha256": "b984717b2ac62a4215d1710e4ed9bba82fa3d5271224ff942091586a5e95244d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-5.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-5.png",
+      "sha256": "a5960958cf60a526557f86169d4b0f6600779b9072021b667637653bfeff8e6c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-2-5.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-2-5.png.meta",
+      "sha256": "c620d78d64974f6787d283f35d60e9fc0dcd73d24ff7ecb6c910fc76203b8fbf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-2.png",
+      "sha256": "a46adcafbad1d6c92040bd7231af1ad1beab3c3c688ef4f758e617fb3462750f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-2.png.meta",
+      "sha256": "556cbec0c6d248275b4e72b05100a20828ffe3019830020fd7534921e8e88e10"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-3.png",
+      "sha256": "5f5d7b9abf0a61e2bc4d1eb154b7803f6b03d989a92a1a184a3054356a935de7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-3.png.meta",
+      "sha256": "450f136c0c8eea395ab0b85cf185af5bee23b8eb3e409a7f040926b8207d29c5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-4.png",
+      "sha256": "73d1f4c8daa2ac0a4c4add7ed320b66bd8736518a80e70b2e3235f94349e8815"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-4.png.meta",
+      "sha256": "12a6e49ed6f0a9f822901ef0afcc7d1a784a201da4e8077857b876e630a50879"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-5.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-5.png",
+      "sha256": "24bfee3afb735590debb920464e95b35da5b809ade33f7db79f3bc4958e9edd8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-3-5.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-3-5.png.meta",
+      "sha256": "52442d8f71cae109dee8be8904d355fd6a9212e383d7603b4df4b4a29e67148c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-2.png",
+      "sha256": "5ecfda0a15d9dedfd8089ae6348721cb67e1750259a775bad9ed19f9e4519f64"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-2.png.meta",
+      "sha256": "80f50786263d216229305fe8d34f2eef02faffcf4ab451ac029558b2b78eda01"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-3.png",
+      "sha256": "61318d984a0dcaddddef7345e8eb05512745f7f96b7e3c4fd067ad6e9934d8da"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-3.png.meta",
+      "sha256": "60f32ddaae404bb2f12986f5af48102e872a494dfaeb1b79d7c5d8aa0d303d2b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-4.png",
+      "sha256": "79d88ea6d308024c7f0fcf567cc1674ed8bd4e46be22850bc01a980b54f37748"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-4.png.meta",
+      "sha256": "7e8f4e1c5126e9d064b7762a9ed1459559187f08c2b616c9692b1e66f3abf6d5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-5.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-5.png",
+      "sha256": "5ec654c7c67ecd8c8d50cf540805d8233f56d10601c44fa3969993934996f938"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-4-5.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-4-5.png.meta",
+      "sha256": "e4b1e10d6c3c8c2e908a49e80f7ef79372aeb26c587f327e2f7326f71f98e8b9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-2.png",
+      "sha256": "81d271732378c03cd05865f257fdf3a88125c19c6a0d9d30eb1f83cf3df17265"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-2.png.meta",
+      "sha256": "6bb7dea90fbc41a6611ddd6da474f4c8a7e37753f838ad75bb676c8aaf7655ff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-3.png",
+      "sha256": "d390b78207a46373841d1474e6cd9ca9c94f671a66a9788e9349adae87d9629e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-3.png.meta",
+      "sha256": "a5fdefc55663fb8c3178f00650001ebb4ed65cecb3f115c12d6d739d25ff7596"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-4.png",
+      "sha256": "465401b6bc6b349192d63e8d2bb0dd4548fe0a8b8f95ec2a265a4d35250b9ff4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-4.png.meta",
+      "sha256": "290ae153af43f48b6640d02eb120d6318b1234ec3831da241c26be3caced666b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-5.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-5.png",
+      "sha256": "cd4bcd4524c72917bd213eb8c2342ff5888d2d15eff2916938feddaa58eaa066"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-5-5.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-5-5.png.meta",
+      "sha256": "ea2a5eb8883c4d07de54d328354885320b009027d2dd4fef71d56e9460e43e39"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-meadow.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-meadow.png",
+      "sha256": "222c1bc1ffc5a1011ec3e4ad0579e955055140293356b77e9f6c05dd8c3cdce9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/floor-meadow.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/floor-meadow.png.meta",
+      "sha256": "079cbb330d2bbe28a0e347b9c684f1345b48b597b7d245e942d6177c50f727a2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/gemshop-building.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/gemshop-building.png",
+      "sha256": "c4a0c387273a8f68e2576e960d1f004f5e4826723c2d79c044cced5af362e63b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/gemshop-building.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/gemshop-building.png.meta",
+      "sha256": "331a66938bd7a0c056974154d516e49fce66dd5864c9e044bc89b35e634b1b25"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/inn-east-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/inn-east-tree.png",
+      "sha256": "2722437854c5a4b38418a85da4eb0644a5c9f1161c92e18902662908fe41997b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/inn-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/inn-east-tree.png.meta",
+      "sha256": "1830fe040d07dd7983acbb0de0a5d60f906c4fff643d283a14b5779f35e99fe1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/inn-north-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/inn-north-tree.png",
+      "sha256": "1762e0727a2a36b95bae83cb54e0be045362a6983ac46f9e242cbab7c2263b54"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/inn-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/inn-north-tree.png.meta",
+      "sha256": "57bf2c908484efb4e7e83d18d72551735da03fd3ba4af33a0e8f32612599794e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/laundry-line.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/laundry-line.png",
+      "sha256": "bd76d127ce68fc67a3c6c61ecec1b5856172eae6833bbd571725532dfeb742d5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/laundry-line.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/laundry-line.png.meta",
+      "sha256": "7c5afdade8bcca78cef1be9e63f8346db6f5d5436925b0a7107342bd960fd7a0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-gate.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-gate.png",
+      "sha256": "ac4595e0fc97cce6b78c0578b48d742320350016ad80649c1cb10eac44bdf950"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-gate.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-gate.png.meta",
+      "sha256": "54fd2219f79d50cf36e15622f77c3a649d55f1a9143494b9bb0ac0e3bce98a0d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-wall-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-wall-east.png",
+      "sha256": "d5ad57cc88b4ce8d93cf1acc71aefb4c0dcd19c9f07bfef02b1091e40bfa8fe8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-wall-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-wall-east.png.meta",
+      "sha256": "a1e024d3e5930e3daa48966d9a66b64963710cf103f497dd455d9a2b28ac0757"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-wall-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-wall-west.png",
+      "sha256": "945e4642e7db192c8bba892304f1ae761d7bd93ee377ac29200a4fae2b0b920d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-wall-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-wall-west.png.meta",
+      "sha256": "1857d05b8e6263c3394fc1c8f14fdfb4c6eb6309a853ea602dc2717014f228d6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-yard-greenery.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-yard-greenery.png",
+      "sha256": "44b0b665bb1b90b4bc892dca5e128043a9c0f04ed110a2d89436a619cc7a6145"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/north-yard-greenery.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/north-yard-greenery.png.meta",
+      "sha256": "50add4d886659da91523ae8aec25e562008153ae136fa3f078d6871360b2fe35"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/outdoor-anvil.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/outdoor-anvil.png",
+      "sha256": "34e34bcd653b768d6a9debc286da62a2125b113a4fc4f32ac2b8660c5c61efa8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/outdoor-anvil.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/outdoor-anvil.png.meta",
+      "sha256": "1335af7e82374b8bbe862e015195bb6f8a072bfd8fde1d9061d87765f7b2eaa2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-main.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-main.png",
+      "sha256": "eb4028f7e0c8f2fd060ad35c01dba7842f3e17e978940a6477ff0588d9158ed8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-main.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-main.png.meta",
+      "sha256": "1540c5ea9246fd2cd44c7a3754d19bbf71a81b93de7f87a692a2c75b206a072e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-north-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-north-tree.png",
+      "sha256": "1e03f524102be119bfdf58335e1b617eba93a30c464cb3b9c85bdd45cb9040bf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-north-tree.png.meta",
+      "sha256": "34c2de0d3937ff79ed08250f40b46bd3fcbecdb9f4cd905d03f991fe0d220c5b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-south-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-south-tree.png",
+      "sha256": "fe2c217e835a2061eaa91a7d8b7f239deff9d6cfcdabef604ff0c44ba14bb86c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-south-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-south-tree.png.meta",
+      "sha256": "44eb06f810671de36d588bf5ebe6546bff201588c6477eeea81ed4079211ab13"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-west-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-west-tree.png",
+      "sha256": "aebd57e9e5e1cbcd4ba9404d2a2db3b82d6b1873dadde05d8b9e74a69bbe9b3d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/pond-west-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/pond-west-tree.png.meta",
+      "sha256": "577a9da7c23b3881c8f06d961b3ce9df28f0667c5cdb3c723cecca290fb41449"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/residence-east-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/residence-east-tree.png",
+      "sha256": "8a64568244a4f204f73d12d4543168c6227edb6053542db8de66f7be6ec23ce3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/residence-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/residence-east-tree.png.meta",
+      "sha256": "ac85ec3455f259592a6e3625560e391516536424e4023e6b721e72fc1d218e6a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/residence-north-tree.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/residence-north-tree.png",
+      "sha256": "685ed39b9e7d106f51ae9a4c0a36f5a5a6cdd2dd79ff32b6775628ab836076e2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/residence-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/residence-north-tree.png.meta",
+      "sha256": "bb84704022fc97816fa40eabb2e427ffd976396d4fc3e6ade3ceca12d3c602bc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-gate.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-gate.png",
+      "sha256": "f31d167fb8e67d9ec299177243a90c204844b79571992d2ddc412098b5e1e489"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-gate.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-gate.png.meta",
+      "sha256": "7a7be5f266ae4c93447710929fdcd9cf688bc97db58455f9d4301589a0674edc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-residence.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-residence.png",
+      "sha256": "de6d799fd2f801b4c943fa779d703c85d11960b8d53c399f2b01ac5b06ef4c66"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-residence.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-residence.png.meta",
+      "sha256": "e46b68fc4589172d9ae9a261afc52790c5541bf14c21d533e009381d11a86fe7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-wall-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-wall-east.png",
+      "sha256": "92ccdc4333c4dc5072dcf730a2faf849cfcab50fd6cf3b7ed7bceecde0999c28"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-wall-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-wall-east.png.meta",
+      "sha256": "9fb1b12b4df57acc2c9730ea713692f4ed87ab39ed07c1df5cc2656e6e10c7ae"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-wall-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-wall-west.png",
+      "sha256": "6026f1f1232645ed38538244ea0fe834c056d55aff9a29c8252bd039f3898dd7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/south-wall-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/south-wall-west.png.meta",
+      "sha256": "87b4cc8368b9b1e875a6f02113d3e369be6ee41d2fe18187e3a17a690ec12aad"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/subject-merchant-building.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/subject-merchant-building.png",
+      "sha256": "c7c36ad08b266a25a39170c4f1033fa1a8f75e8894ce26f411a84894620fdcab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/subject-merchant-building.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/subject-merchant-building.png.meta",
+      "sha256": "e3675605f99572dd121b8793edf5fd31eb5649232b49e0b8ba0f0b809c753162"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/subject-smith-building.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/subject-smith-building.png",
+      "sha256": "ff52c8e8454f2d297b2754493cda5b847e51c65154cd1195d440279c70acc48f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/subject-smith-building.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/subject-smith-building.png.meta",
+      "sha256": "84b079f8e0a7730770c010e862474fe4d27753111120bf6d2ceacb38ff6473c3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tailor-building.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tailor-building.png",
+      "sha256": "b98645c5168cad3a928971d78e38c60803f95a8320fe04ff5f2334c538304d05"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tailor-building.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tailor-building.png.meta",
+      "sha256": "53bed07410eba7584cc43978effc2a3bfbc52a6bc3a62345ad838ee403829c0f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-ne.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-ne.png",
+      "sha256": "4bd4983fee77afcd850188c62bae882b2be2c322395a5e2a65d0d9d15ecf57cf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-ne.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-ne.png.meta",
+      "sha256": "a726057a5bbef8845a3f3d4104ff58c9aa18f30cefa7195b1a9e1e4d6227a726"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-nw.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-nw.png",
+      "sha256": "2a43d578508cf84d34e8834463f98ab1f35d3484d7fb87a168b3e492433673eb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-nw.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-nw.png.meta",
+      "sha256": "60a23336eaa6be2175c078da11acdaa1db53d0ac15d62486a512d84930facd10"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-se.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-se.png",
+      "sha256": "ba11df3464cd1d17cf983a0755ee9f436bfce1ee72e0efc4927a9d6aca1ffed5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-se.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-se.png.meta",
+      "sha256": "6429b7c8010e627b73df959dbdd4d20c2cb38fc4dd9b044bc0493e626d3b6731"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-sw.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-sw.png",
+      "sha256": "02995c85f8660141438837ad4d4f369438081ca58b3e806773801d010c1046d7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/tower-sw.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/tower-sw.png.meta",
+      "sha256": "6c687d5f6f3bc3a77b8de3750d7084d135ef9cd98adf95470b41d709792531b3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-arch.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-arch.png",
+      "sha256": "fd2fbc66d0389821d873a5d582afbbd07d7bacf775c1d32cf373fc7bd222d8d1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-arch.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-arch.png.meta",
+      "sha256": "c10d110e71942f5ce9797ccef93d99f4ce35e8f93c6deec8e9c4dfea9dbe05aa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-front-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-front-east.png",
+      "sha256": "ff3037deeaa7e7141547e3009665249e0ff085f1a4a9e522fb39cfc052b32078"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-front-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-front-east.png.meta",
+      "sha256": "ff912d7fc2aaeed1acb718b350a39fc66e2af2f312fcb6c005281988f47b5752"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-front-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-front-west.png",
+      "sha256": "1bfa0294bf95731fd58acafd89d9948a5302bbdc97f3d62b989fc95581e47b96"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-front-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-front-west.png.meta",
+      "sha256": "5f61c19c2424200673356c3155d3ca7fa2442d15d3ad4f00d97157d45713aa2b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-potted-pine.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-potted-pine.png",
+      "sha256": "c7fb5b56686ea2729acbc4b485bc2a046221885dc239b190ce37000b985ca1b3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-potted-pine.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-potted-pine.png.meta",
+      "sha256": "45543be976a69302d7f178c82fcdf38b7bd77f97cb0c6f16ee90532421b7cb4f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-side-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-side-east.png",
+      "sha256": "2a3162b033f99fec2b2d4ef333bb28e7512ad272ed1ec2ef4daa8639bb57ae41"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-side-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-side-east.png.meta",
+      "sha256": "adb144e865f15fdc8704c2196bbe728431be586d13f6f8636c590aeb383c8897"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-side-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-side-west.png",
+      "sha256": "210b9eae6ae7a118274794a33bef8e5647bded7d832def502247d7cc47281272"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-side-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-side-west.png.meta",
+      "sha256": "dc907df7987ab5552c038b28358af34240cee1ba9a604ad022e23dd873aa31be"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-tea-table.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-tea-table.png",
+      "sha256": "8a5a276c90ed8a8030c8012b3e98c8ee7f8236192a9feba65e365b572c12c447"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-tea-table.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-tea-table.png.meta",
+      "sha256": "1dce5fd53da6082cd2a8ab1e5efcc594f13128e8afdba281a704d02cd072a038"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-wing.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-wing.png",
+      "sha256": "15e6de6d8614da43d7b84e0c13202784f47749391c044d4122c9e83564754c50"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/vip-wing.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/vip-wing.png.meta",
+      "sha256": "e919cfa8e24c7f9b1a05a1caa96fba398ef588b99832aef83363cea5594dbd24"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/weapon-storefront.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/weapon-storefront.png",
+      "sha256": "b1387c118ea790c4f83bcab1440a7772793f57ac60d4c219e531bea4e8d496be"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/weapon-storefront.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/weapon-storefront.png.meta",
+      "sha256": "95562c82a8f86451efa02eaec8a9f34bb9df0c63217fbc7f5cd5e1d2cb2d23c9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-0.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-0.png",
+      "sha256": "6938e9528ecb4fe75620bce6cfc41b1b5fe823d0bdca601c82df0ba041f61079"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-0.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-0.png.meta",
+      "sha256": "eb32cc73077fcb6409d02fd2099974c1c3a4f1e591ca702a347922e998e43b6b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-1.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-1.png",
+      "sha256": "2e07155e465a88c3a8b197f6cdf1ac6fc3129f28153c54af46a537c4cdb03954"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-1.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-1.png.meta",
+      "sha256": "f82d654151cad1ba63b641abc47ded6cf5c8e9df50188e5f7985185937ccd81c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-2.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-2.png",
+      "sha256": "9abbb2ba546213fa96b0be9362d88c05fb44818c2578ed4b15b65d1a684775ed"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-2.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-2.png.meta",
+      "sha256": "12548e5e13ae6bb0b3eb519cd6358f5d0e55c531246869f67435ff94777a1d8b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-3.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-3.png",
+      "sha256": "57f3d420896cc1536d24de4119fa9a735779cf3dddc8c3bd3e43325d509ed0f6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-3.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-3.png.meta",
+      "sha256": "5e28a72e659a83afb5ad03187b75626861c0c3b0e91cf8cbab467debeae46956"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-4.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-4.png",
+      "sha256": "3151b581836515e27ba1fc73fc363b53d6da236e8c5266ab52acd7159a814da7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/west-wall-4.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/west-wall-4.png.meta",
+      "sha256": "8c0e7af4271ff6d38a6d252fcd94d265e0b372b26c77889415833645e2857d75"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-east-wall.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-east-wall.png",
+      "sha256": "594511a5219e57de8dc6d8b4eb1976b9d828f6d3c3ca013e8a6daff4ca20d9e8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-east-wall.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-east-wall.png.meta",
+      "sha256": "d02fb168d99d5b16050950cec0e1a0d3a48349083dc09470868896fe4be07e8f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-front-east.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-front-east.png",
+      "sha256": "4dd5781b2b308d2509f17698d5a0632fbb83de0574174caa08d19830ca4f6b98"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-front-east.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-front-east.png.meta",
+      "sha256": "7b64ced336995c82fabc1318b0e8c897a425ffd9a11b925685d1185ec89b0342"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-front-west.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-front-west.png",
+      "sha256": "1a702ffd20fc7b185f97e047ddee1b7eab8165e256c59110f0c1ad4bab9c01ee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-front-west.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-front-west.png.meta",
+      "sha256": "87059ac7caeffa6adb34f6d340684ff24fbe656f7f8fc7cb83ec0990d0742695"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-kilns.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-kilns.png",
+      "sha256": "3c46706545c304866764a05a87772707861ecf44e372d2c5a3e1e9247add1cb5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-kilns.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-kilns.png.meta",
+      "sha256": "1b68ff915936d317f015fd18564ff765028b35551236a67e1d09df3c16a6421a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-table-left.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-table-left.png",
+      "sha256": "f8dff993d6d81bfca4fbd4b21dc431296e8759d7ce29fb77bc7430b27ed3eb31"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-table-left.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-table-left.png.meta",
+      "sha256": "216f389d57809868bbf2a4b06facf47e694eb4de8728f3f809b7e0a6bc27b8df"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-table-right.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-table-right.png",
+      "sha256": "bd62bba8798441121e154eb582cb86d6d0a97e834669a9f697dcc63c8e5191e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-table-right.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-table-right.png.meta",
+      "sha256": "1b1d458f5f13f01e11e2c0e1281c24ec5e38b353033d384286c096bf8d1f8451"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-west-wall.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-west-wall.png",
+      "sha256": "c4d39ec612a49c774e0ba59d90dac5fbca2b887c470a205afa23b2eca4b0de9a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-west-wall.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-west-wall.png.meta",
+      "sha256": "f696dd95802adae6676d586bf64d3fb62f58dce9a5418f6ec509dec624c71ae2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-wing.png",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-wing.png",
+      "sha256": "f3dfac9b126c78efa8f3a6bcc40720739bc42cf0c4d6ceddac9ff53a12b298d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-unified-town-20261205/workshop-wing.png.meta",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/textures/workshop-wing.png.meta",
+      "sha256": "eb50d9fe6b459d5d91bb54140fd5296a8183ea428a11bbca7e371502b4f03018"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-unified-town-20261205/installed-map.json",
+      "sha256": "4b13d978abad9299edbb9dc19ba2382bd53146651e49bd9fb78aabf32a814f97"
+    }
+  ]
+}

@@ -20,6 +20,11 @@ const maps = fields.map(field => approvedDisplayMap(applyConfiguredMonsterSpawns
 function checkFightingSpace(map,unit) {
     const boss=MONSTER_TEMPLATES[unit.kind].category==='boss';
     const home=unit.origin;
+    const fixed=MAP_MONSTER_SPAWNS[map.id].find(r=>r.spawnId===home.spawnId&&(r.populationMode==='fixed'||r.monsterId==='fireDragonGod'));
+    if(fixed){
+        assert.equal(home.x,fixed.location.x);assert.equal(home.y,fixed.location.y);
+        assert(map.fieldSpawnGround.contains(home,unit.radius));return;
+    }
     assert(map.fieldSpawnGround.contains(home,unit.radius+(boss?3.5:1.75)),map.id+' '+unit.kind+' fighting space');
     assert(Math.min(map.width/2-Math.abs(home.x),map.height/2-Math.abs(home.y)) >= (boss?9:5));
 }
@@ -77,7 +82,7 @@ for (const map of maps) {
             if (distance(unit, first.units[unit.id]) > 4) farFromFirst.add(unit.origin.spawnId);
         }
     }
-    assert.equal(farFromFirst.size, first.enemyCount, map.id+' every slot varies beyond its former camp');
+    assert.equal(farFromFirst.size, first.enemyCount-MAP_MONSTER_SPAWNS[map.id].filter(r=>(r.populationMode==='fixed'||r.monsterId==='fireDragonGod')).length, map.id+' every slot varies beyond its former camp');
     for (const unit of first.units.slice(1)) {
         first.applyHit({...first.hero, attrs:{...first.hero.attrs, 3:1000000}}, unit, {dmg:10000});
         assert.equal(unit.hp, 0);
@@ -142,7 +147,7 @@ wall -= day;
 assert.equal(b.respawnRemainingMs(target), wait);
 advance(2000);
 assert.equal(b.respawnRemainingMs(target), wait-2000);
-store.flushActivePlay();
+store.flushSpawnClock();
 store = open();
 const resume = battleOn(maps[0]);
 wall = deathWall + 2000;

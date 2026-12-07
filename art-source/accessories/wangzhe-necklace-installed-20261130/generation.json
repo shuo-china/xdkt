@@ -1,0 +1,75 @@
+{
+  "name": "王者项链",
+  "atlas_name": "王者项链(战)",
+  "atlas_items_index": 1366,
+  "look_reference_canvas": [
+    36,
+    30
+  ],
+  "look_reference_alpha_bbox": [
+    1,
+    0,
+    35,
+    30
+  ],
+  "look_reference_subject_size": [
+    34,
+    30
+  ],
+  "reference_scale": 8,
+  "art_source": "host_image",
+  "generator": "built-in image_gen",
+  "references": {
+    "atlas_material_and_accent": {
+      "path": "E:\\game\\传奇图鉴\\06_共享与待确认素材\\items\\frames\\001366.png",
+      "sha256": "31fe7d1714151dfbe099da97c5b7bc0b195929f9516a17619978ae3fbb83b514"
+    },
+    "game_layout_and_view": {
+      "path": "E:\\game\\Project\\assets\\resources\\art\\backpack\\redesign-20261110\\necklace-traditional-necklace-8x-20261103.png",
+      "sha256": "a2e9da70618f1d9204bfd43a2f018a3b930af5c94358ee56250d6d3739678802"
+    },
+    "painted_style": {
+      "path": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\王室戒指.png",
+      "sha256": "c718d84b49dd51630a28dbae1a5974084d8ee723da1491a3d98353c64ba8a59b"
+    },
+    "outline_weight": {
+      "path": "E:\\game\\outputs\\mir-accessory-prompt-20261030\\references\\兽牙项链.png",
+      "sha256": "9bd7517f2b9cccf43fc5c71429667fe64449cdaf52a041b0becd92860dd72a43"
+    }
+  },
+  "prompt": "prompt.txt",
+  "generated_original": "generated-original.png",
+  "generated_original_sha256": "711626464be808bb53baf2c0672067c69fd7d2c5f2a52d845fa95e33b7eedb9f",
+  "generated_canvas": [
+    1335,
+    1178
+  ],
+  "generated_subject_crop": [
+    51,
+    34,
+    1282,
+    1125
+  ],
+  "generated_crop_alpha_minimum": 16,
+  "resampling": "Premultiplied Lanczos",
+  "output": "王者项链.png",
+  "output_size": [
+    272,
+    240
+  ],
+  "output_alpha_bbox": [
+    0,
+    0,
+    272,
+    240
+  ],
+  "output_edge_max_alpha_left_top_right_bottom": [
+    236,
+    227,
+    239,
+    202
+  ],
+  "output_center_alpha": 0,
+  "output_connected_components": 1,
+  "output_sha256": "132ad7084098527ba013f7f46b36e13e4ecae29967ecc558b2f3952b397b4734"
+}

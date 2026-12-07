@@ -1,0 +1,23 @@
+{
+  "revision": "equipment-frame-reference-20261201",
+  "approved": "art-source/ui/equipment-frame-reference-20261201/approved.png",
+  "approvedSha256": "db2e01ecca6a8299a852f3934a3658f720b02d1b93024db6771562b4cff8ac72",
+  "previousSource": "art-source/ui/equipment-frame-safety-20261113/registration.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-slot-art.png",
+      "master": "art-source/ui/equipment-frame-reference-20261201/equipment-slot-art.png",
+      "sha256": "8f73fd41e626d167435b07ddb23232ce40f2bc73b52faba0478432c55ae66f23"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-slot-level.fnt",
+      "master": "art-source/ui/equipment-frame-reference-20261201/equipment-slot-level.fnt",
+      "sha256": "cb1707b33dbe2b6112182df451cae57a82de35de12dc39dea54d78d41011a411"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-slot-level.png",
+      "master": "art-source/ui/equipment-frame-reference-20261201/equipment-slot-level.png",
+      "sha256": "705da60f2f206b718e6f134ca3c4569a1ea6d5f617ee608e9d504c2cccbc477e"
+    }
+  ]
+}

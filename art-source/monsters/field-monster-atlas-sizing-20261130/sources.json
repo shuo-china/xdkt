@@ -1,0 +1,342 @@
+{
+  "fireLizard": {
+    "factor": 0.8,
+    "path": "assets/resources/spine/fire-lizard-frames/FireLizardFrames",
+    "baseline": {
+      "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png": "8f9df5af27c77e0bdd195f663b78b2ec7326079b0ed0082143c017b6856cb904",
+      "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas": "2b1aed07ba64f64238ceae7ef6a94f71322a8c3275418fa20cf0c3e44c2f3465",
+      "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json": "80934b125e3db3b4e451eb8927d9441f8f3d9aa398c3a8536cf0af1a73144b1c"
+    },
+    "supersededWorkInProgress": {
+      "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png": "f511db6608cc7ddf10f4e1b9a54b273f4b05be76e3d098b14350e3fd914667fe",
+      "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas": "28b8dc1f2ab9b947988deab1cb5713b9d63016d9dbd97a9df248fb1d8539c18b",
+      "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json": "8e9d6813e165680f414f1a9370257b6c1d66c7d97c33ec57359b8794bd453319"
+    },
+    "metrics": {
+      "height": 360,
+      "width": 740,
+      "shadowWidth": 235,
+      "shadowX": 0,
+      "previewBounds": [
+        -692.2262000000001,
+        -9.656200000000013,
+        477.5179,
+        538.7656
+      ]
+    },
+    "calibration": {
+      "metrics": {
+        "height": 360,
+        "width": 740,
+        "shadowWidth": 235,
+        "shadowX": 0,
+        "previewBounds": [
+          -692.2262000000001,
+          -9.656200000000013,
+          477.5179,
+          538.7656
+        ]
+      },
+      "actions": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      },
+      "sourceFrames": {
+        "idle": [
+          0,
+          3,
+          7,
+          11,
+          14,
+          18,
+          21,
+          25,
+          29,
+          32,
+          35,
+          39
+        ],
+        "move": [
+          0,
+          5,
+          9,
+          13,
+          17,
+          21,
+          25,
+          29,
+          34,
+          39,
+          44,
+          48
+        ],
+        "attack": [
+          0,
+          24,
+          28,
+          32,
+          35,
+          38,
+          40,
+          43,
+          48,
+          52,
+          57,
+          63
+        ]
+      },
+      "videoAnchors": {
+        "idle": [
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ]
+        ],
+        "move": [
+          [
+            457.0,
+            604
+          ],
+          [
+            473.0,
+            604
+          ],
+          [
+            487.0,
+            604
+          ],
+          [
+            507.0,
+            604
+          ],
+          [
+            525.0,
+            604
+          ],
+          [
+            543.0,
+            598
+          ],
+          [
+            563.0,
+            594
+          ],
+          [
+            581.0,
+            594
+          ],
+          [
+            603.0,
+            594
+          ],
+          [
+            627.0,
+            604
+          ],
+          [
+            651.0,
+            604
+          ],
+          [
+            669.0,
+            604
+          ]
+        ],
+        "attack": [
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ],
+          [
+            674.0,
+            606
+          ]
+        ]
+      },
+      "scale": 0.6206896551724138,
+      "d2BodyHeightWithoutShadow": 90,
+      "targetTextureHeight": 180,
+      "spineGeometryPerPixel": 2,
+      "deathArtSource": "OpenAI ImageGen",
+      "videoArtSource": "MiniMax H3-Lite",
+      "attackContactSeconds": 0.49,
+      "scope": "火龙峡谷",
+      "moveWorldTravel": "Removed screen displacement; world movement is engine-driven."
+    },
+    "frames": {
+      "idle": 12,
+      "move": 12,
+      "attack": 12,
+      "die": 6
+    }
+  },
+  "zumaLeader": {
+    "factor": 1.3,
+    "path": "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames",
+    "baseline": {
+      "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames.png": "773693fe5055194e3f30d906244533ab69811921bfa0a4a62d5911a776684f6c",
+      "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.atlas": "1aadfcc15508a62e5663747f4401455a0ae266c19bf0a28682bfbaaa2d83f45a",
+      "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.json": "b8f277d9262c239d76b36db2e30d98108baef2c8f3ed1b9f80312a9fb5aae768"
+    },
+    "supersededWorkInProgress": {},
+    "metrics": {
+      "height": 492,
+      "width": 396,
+      "shadowWidth": 125,
+      "shadowX": 0,
+      "previewBounds": [
+        -230.6753,
+        -19.3766,
+        479.3247,
+        516.6234
+      ]
+    },
+    "calibration": {
+      "d2SourceSlot": 1360,
+      "d2BodyHeightWithoutShadow": 123,
+      "targetTextureHeight": 246,
+      "spineGeometryPerPixel": 2,
+      "attackContactSeconds": 0.4,
+      "clipSeconds": 1,
+      "fixedAnchor": [
+        190,
+        282
+      ],
+      "art": "24",
+      "originalAttack": "zuma24-d2-attack.mp4",
+      "frames": {
+        "idle": 8,
+        "move": 10,
+        "attack": 12,
+        "die": 4
+      }
+    },
+    "frames": {
+      "idle": 8,
+      "move": 10,
+      "attack": 12,
+      "die": 4
+    },
+    "sourceFrames": "art-source/monsters/zuma-leader-24-installed-20261130/source"
+  },
+  "bloodZombie": {
+    "factor": 0.9,
+    "path": "assets/resources/spine/blood-zombie-frames/BloodZombieFrames",
+    "baseline": {
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "21ef57597d2cc4058d4d87f472dc53104703634bb80ce43660a7193d271a9aa0",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "878e8428c6ee2946ec885c8284c2655abb6701eea7ab95ab5fb9b064c52f3f49",
+      "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "58b7d45833dc300810ccd88bcbd6d621f36ec9b5a5095d3b355d191542a3978d"
+    },
+    "supersededWorkInProgress": {},
+    "metrics": {
+      "height": 576.0,
+      "width": 573.75,
+      "shadowX": 0.0,
+      "shadowWidth": 405.0,
+      "previewBounds": [
+        -496.0110497237569,
+        -20.0,
+        281.9889502762431,
+        876.0
+      ]
+    },
+    "calibration": {
+      "legendBodyHeight": 144,
+      "textureBodyHeight": 288,
+      "textureToWorld": 2,
+      "deathPixelsGeometryTimingPreserved": true
+    },
+    "frames": {
+      "idle": 12,
+      "move": 12,
+      "attack": 12,
+      "die": 8
+    }
+  }
+}

@@ -5763,33 +5763,33 @@
     "redBoar": {
       "skeleton": "spine/red-boar-frames/RedBoarFrames",
       "files": {
-        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "13511930b2d9d84e4c0bcd9bf86c08d9d132ceef4dda843243784e2bbb6041cf",
+        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "6bd234aa072421a60a6195cddd33746b5216ac50b1b9cb796249877facaa7167",
         "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png.meta": "c850d04c9cce51d0e7f34b6f4859e24147604c04642aec20e131f1e2b131098b",
-        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "9c695f69e1f24506d68db3b402353a53f01908711428671ff5ba09a6c88ac1c4",
+        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "a3708a9b080e347286de23cc17a158441135321b01fb7a6204db5b78fe13cde7",
         "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas.meta": "3bdcfdbbcbfb98291f78669472f2624df194d5839fb8bfdeff8f281424971f5f",
-        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "5e2f21538303087d91341189bf4bb5811cfc51509d69645359d52e7538efafdb",
+        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "c17c8b8c645b226759fea61f096c2aec77df4bdc772c2aed0a11a4a0e5f917ed",
         "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json.meta": "be1a26d82d0be054f17d3196aa731cbf751e4ff454af7158486e7420fad8648b"
       },
       "metrics": {
-        "height": 313.12,
-        "width": 259.796178,
-        "shadowX": 5.09326362,
-        "shadowWidth": 163.36782026,
+        "height": 328.776,
+        "width": 272.7859869,
+        "shadowX": 5.3479268,
+        "shadowWidth": 171.53621127,
         "previewBounds": [
-          -272.51536624,
-          -26.73735669,
-          208.75705414,
-          411.34394904
+          -286.14113455,
+          -28.07422452,
+          219.19490685,
+          431.91114649
         ]
       },
       "stage": "D:\\art-output\\monster-height-runtime-20261111\\candidate\\assets\\resources\\spine\\red-boar-frames",
       "moveCadence": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\redBoar.json",
       "masters": {
-        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/13511930b2d9d84e4c0bcd9bf86c08d9d132ceef4dda843243784e2bbb6041cf/RedBoarFrames-h4-p000.png",
+        "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/6bd234aa072421a60a6195cddd33746b5216ac50b1b9cb796249877facaa7167/RedBoarFrames-h4-p000.png",
         "assets/resources/spine/red-boar-frames/RedBoarFrames-h4-p000.png.meta": "art-source/monsters/frame-runtime-masters/c850d04c9cce51d0e7f34b6f4859e24147604c04642aec20e131f1e2b131098b/RedBoarFrames-h4-p000.png.meta",
-        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/9c695f69e1f24506d68db3b402353a53f01908711428671ff5ba09a6c88ac1c4/RedBoarFramesPixels.atlas",
+        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/a3708a9b080e347286de23cc17a158441135321b01fb7a6204db5b78fe13cde7/RedBoarFramesPixels.atlas",
         "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/3bdcfdbbcbfb98291f78669472f2624df194d5839fb8bfdeff8f281424971f5f/RedBoarFramesPixels.atlas.meta",
-        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "art-source/monsters/frame-runtime-masters/5e2f21538303087d91341189bf4bb5811cfc51509d69645359d52e7538efafdb/RedBoarFramesPixels.json",
+        "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json": "art-source/monsters/frame-runtime-masters/c17c8b8c645b226759fea61f096c2aec77df4bdc772c2aed0a11a4a0e5f917ed/RedBoarFramesPixels.json",
         "assets/resources/spine/red-boar-frames/RedBoarFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/be1a26d82d0be054f17d3196aa731cbf751e4ff454af7158486e7420fad8648b/RedBoarFramesPixels.json.meta"
       },
       "fourActionRevision": {
@@ -7216,36 +7216,40 @@
       "nativeHeightRevision": {
         "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
         "percent": 103
+      },
+      "nativeArtScaleRevision": {
+        "source": "art-source/monsters/three-monsters-native-105-20261206/receipt.json",
+        "relativeFactor": 1.05
       }
     },
     "whiteBoar": {
       "skeleton": "spine/white-boar-frames/WhiteBoarFrames",
       "files": {
-        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "763ef88164ac571b78be1e23a8e91cb7e921da990ac80e89a3088c5bd72c30cf",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "db6614ec3efeae7d9a1181cf6d5504373ebc6f26adaba0440fb505ea8c86308a",
         "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png.meta": "09fbd29aba1a6de7a78fa968891ef5a19e90c5743cee175139e45264fdc08e3e",
-        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "d70b6eb258a6ee7e0a04a29215e971e2171aff6242dbdd17743cb39de63c0389",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "d3ae0e7712d9b70156079b0ba919432e64c91212193cf3371fd7bb62f4d7509f",
         "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas.meta": "8173ed4a37b706e1fcfabea8db075a95528c4842125a385c81da423899982040",
-        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "4987cd2be993f0b56316a55d44baca88c771b399d629328bb44c1409a5ed8e4d",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "458c2dd397ca953e735f881d810467ec15f25391584ddb3064fbbe599e8a41cd",
         "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json.meta": "a65b156a005916bb3a489db649c6700921a77a01916445ad78dd6da6726141f5"
       },
       "masters": {
-        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/763ef88164ac571b78be1e23a8e91cb7e921da990ac80e89a3088c5bd72c30cf/WhiteBoarFrames-h4-p000.png",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/db6614ec3efeae7d9a1181cf6d5504373ebc6f26adaba0440fb505ea8c86308a/WhiteBoarFrames-h4-p000.png",
         "assets/resources/spine/white-boar-frames/WhiteBoarFrames-h4-p000.png.meta": "art-source/monsters/frame-runtime-masters/09fbd29aba1a6de7a78fa968891ef5a19e90c5743cee175139e45264fdc08e3e/WhiteBoarFrames-h4-p000.png.meta",
-        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/d70b6eb258a6ee7e0a04a29215e971e2171aff6242dbdd17743cb39de63c0389/WhiteBoarFramesPixels.atlas",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/d3ae0e7712d9b70156079b0ba919432e64c91212193cf3371fd7bb62f4d7509f/WhiteBoarFramesPixels.atlas",
         "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/8173ed4a37b706e1fcfabea8db075a95528c4842125a385c81da423899982040/WhiteBoarFramesPixels.atlas.meta",
-        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "art-source/monsters/frame-runtime-masters/4987cd2be993f0b56316a55d44baca88c771b399d629328bb44c1409a5ed8e4d/WhiteBoarFramesPixels.json",
+        "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json": "art-source/monsters/frame-runtime-masters/458c2dd397ca953e735f881d810467ec15f25391584ddb3064fbbe599e8a41cd/WhiteBoarFramesPixels.json",
         "assets/resources/spine/white-boar-frames/WhiteBoarFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/a65b156a005916bb3a489db649c6700921a77a01916445ad78dd6da6726141f5/WhiteBoarFramesPixels.json.meta"
       },
       "metrics": {
-        "height": 333.72,
-        "width": 312.500351,
+        "height": 350.406,
+        "width": 328.12536855,
         "shadowX": 0.0,
-        "shadowWidth": 155.9859299,
+        "shadowWidth": 163.78522639,
         "previewBounds": [
-          -329.92837963,
-          -62.10416558,
-          300.42890098,
-          437.05806525
+          -346.42479861,
+          -65.20937386,
+          315.45034603,
+          458.91096851
         ]
       },
       "stage": "D:\\art-output\\monster-height-runtime-20261111\\candidate\\assets\\resources\\spine\\white-boar-frames",
@@ -7304,6 +7308,10 @@
       "nativeHeightRevision": {
         "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
         "percent": 103
+      },
+      "nativeArtScaleRevision": {
+        "source": "art-source/monsters/three-monsters-native-105-20261206/receipt.json",
+        "relativeFactor": 1.05
       }
     },
     "demonDragonBladesman": {
@@ -7393,33 +7401,33 @@
     "bloodZombie": {
       "skeleton": "spine/blood-zombie-frames/BloodZombieFrames",
       "files": {
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "21ef57597d2cc4058d4d87f472dc53104703634bb80ce43660a7193d271a9aa0",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "4874b0b3c31683b68b2d84190e855205ac6644b7b6179d78272a20a6a22fdc11",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png.meta": "7dca52687997642b354639eb7edc7aae2fa0d3657eac04d6d1e260c5bfe2bfe1",
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "878e8428c6ee2946ec885c8284c2655abb6701eea7ab95ab5fb9b064c52f3f49",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "5027762bf3d6fa6ca5e91ded8298864f18af17abd3cf5310fd4d88f23e400b75",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas.meta": "de35512e630b11abf903aa9b277af57657c9de947594d2985791baf482c293b8",
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "58b7d45833dc300810ccd88bcbd6d621f36ec9b5a5095d3b355d191542a3978d",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "0bae8718af9e7ec38b90c05dbd8b5d4dcc543ce5831175d1f7cab5eebe9e9136",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json.meta": "7511da4368e431706ae65a3fbdddb81a37a50587c0df58795e241ebf14bc7791"
       },
       "metrics": {
-        "height": 576.0,
-        "width": 573.75,
+        "height": 518.4,
+        "width": 516.375,
         "shadowX": 0.0,
-        "shadowWidth": 405.0,
+        "shadowWidth": 364.5,
         "previewBounds": [
-          -496.0110497237569,
-          -20.0,
-          281.9889502762431,
-          876.0
+          -446.40994475,
+          -18.0,
+          253.79005525,
+          788.4
         ]
       },
       "stage": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\staged\\bloodZombie",
       "moveCadence": "E:\\game\\Project\\reports\\monster-frame-migration-20261110\\move-cadence\\bloodZombie.json",
       "masters": {
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "art-source/monsters/frame-runtime-masters/21ef57597d2cc4058d4d87f472dc53104703634bb80ce43660a7193d271a9aa0/BloodZombieFrames.png",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png": "art-source/monsters/frame-runtime-masters/4874b0b3c31683b68b2d84190e855205ac6644b7b6179d78272a20a6a22fdc11/BloodZombieFrames.png",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFrames.png.meta": "art-source/monsters/frame-runtime-masters/7dca52687997642b354639eb7edc7aae2fa0d3657eac04d6d1e260c5bfe2bfe1/BloodZombieFrames.png.meta",
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/878e8428c6ee2946ec885c8284c2655abb6701eea7ab95ab5fb9b064c52f3f49/BloodZombieFramesPixels.atlas",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/5027762bf3d6fa6ca5e91ded8298864f18af17abd3cf5310fd4d88f23e400b75/BloodZombieFramesPixels.atlas",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/de35512e630b11abf903aa9b277af57657c9de947594d2985791baf482c293b8/BloodZombieFramesPixels.atlas.meta",
-        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "art-source/monsters/frame-runtime-masters/58b7d45833dc300810ccd88bcbd6d621f36ec9b5a5095d3b355d191542a3978d/BloodZombieFramesPixels.json",
+        "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json": "art-source/monsters/frame-runtime-masters/0bae8718af9e7ec38b90c05dbd8b5d4dcc543ce5831175d1f7cab5eebe9e9136/BloodZombieFramesPixels.json",
         "assets/resources/spine/blood-zombie-frames/BloodZombieFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/7511da4368e431706ae65a3fbdddb81a37a50587c0df58795e241ebf14bc7791/BloodZombieFramesPixels.json.meta"
       },
       "runtimeFourActionsRevision": "art-source\\monsters\\runtime-half-four-actions-20261112",
@@ -7439,10 +7447,12 @@
       },
       "currentCalibration": {
         "legendBodyHeight": 144,
-        "textureBodyHeight": 288,
+        "textureBodyHeight": 259.2,
         "textureToWorld": 2,
-        "deathPixelsGeometryTimingPreserved": true
-      }
+        "deathPixelsGeometryTimingPreserved": true,
+        "artScale": 0.9
+      },
+      "sizeRevision": "art-source/monsters/field-monster-atlas-sizing-20261130"
     },
     "niumoKing": {
       "skeleton": "spine/niumo-king-frames/NiumoKingFrames",
@@ -11172,31 +11182,31 @@
     "womaGuard": {
       "skeleton": "spine/woma-guard-frames/WomaGuardFrames",
       "files": {
-        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "df89cea68ba3e099b8dcb83ba9c852c8524ae8203cfb9ee7f69a3c8a2c238dd5",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "d7cd26e615db7fdecd96ee76b3b90cfab85bf2aabb246b4d3646428f543d9b00",
         "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png.meta": "bcfad34000bb349db012fd9db5145534e3e5e8efd99a2eb9d2ea7509f81a437d",
-        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "6cc65ea3ac7147945e2581bb35b51e7eaba0c59f9d72b426cb200f96511c8c68",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "527be10b5820789478ea3d6bf4050f5efd3c18006136a5d5557da1586a2a3e0f",
         "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas.meta": "3f5a2e8d4d1807be1b5e8f3cd140e643ed6d68c943dfe151a39b604f37d54253",
-        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "8f2b632a070d5cfce0541bc8fa24cc7d17e44bc08c43ef84f179f7f1ffbaaa17",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "64af064740a25cc10b25c1127b7a5791ecbec687ffa8e6ac400280ee03d6b578",
         "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json.meta": "6a839141ba19f21bb8e51aac3e35e53eff49ded4b07d55ae1be5bad6fc11ff43"
       },
       "masters": {
-        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/df89cea68ba3e099b8dcb83ba9c852c8524ae8203cfb9ee7f69a3c8a2c238dd5/WomaGuardFrames-h4-p000.png",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png": "art-source/monsters/frame-runtime-masters/d7cd26e615db7fdecd96ee76b3b90cfab85bf2aabb246b4d3646428f543d9b00/WomaGuardFrames-h4-p000.png",
         "assets/resources/spine/woma-guard-frames/WomaGuardFrames-h4-p000.png.meta": "art-source/monsters/frame-runtime-masters/bcfad34000bb349db012fd9db5145534e3e5e8efd99a2eb9d2ea7509f81a437d/WomaGuardFrames-h4-p000.png.meta",
-        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/6cc65ea3ac7147945e2581bb35b51e7eaba0c59f9d72b426cb200f96511c8c68/WomaGuardFramesPixels.atlas",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/527be10b5820789478ea3d6bf4050f5efd3c18006136a5d5557da1586a2a3e0f/WomaGuardFramesPixels.atlas",
         "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/3f5a2e8d4d1807be1b5e8f3cd140e643ed6d68c943dfe151a39b604f37d54253/WomaGuardFramesPixels.atlas.meta",
-        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "art-source/monsters/frame-runtime-masters/8f2b632a070d5cfce0541bc8fa24cc7d17e44bc08c43ef84f179f7f1ffbaaa17/WomaGuardFramesPixels.json",
+        "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json": "art-source/monsters/frame-runtime-masters/64af064740a25cc10b25c1127b7a5791ecbec687ffa8e6ac400280ee03d6b578/WomaGuardFramesPixels.json",
         "assets/resources/spine/woma-guard-frames/WomaGuardFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/6a839141ba19f21bb8e51aac3e35e53eff49ded4b07d55ae1be5bad6fc11ff43/WomaGuardFramesPixels.json.meta"
       },
       "metrics": {
-        "height": 352.8,
-        "width": 399.679869,
+        "height": 370.44,
+        "width": 419.66386245,
         "shadowX": 0.0,
-        "shadowWidth": 176.89209058,
+        "shadowWidth": 185.73669511,
         "previewBounds": [
-          -219.94282893,
-          -4.55516183,
-          275.81054063,
-          537.50901344
+          -230.93997038,
+          -4.78291992,
+          289.60106766,
+          564.38446411
         ]
       },
       "fourActionRevision": "woma-guard-20261111",
@@ -11256,6 +11266,10 @@
       "nativeHeightRevision": {
         "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
         "percent": 105
+      },
+      "nativeArtScaleRevision": {
+        "source": "art-source/monsters/three-monsters-native-105-20261206/receipt.json",
+        "relativeFactor": 1.05
       }
     },
     "womaWarlord": {
@@ -12080,46 +12094,46 @@
     "niutoumo": {
       "skeleton": "spine/niutoumo-frames/NiutoumoFrames",
       "files": {
-        "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "26ad61848fce7b43f4e83f1a9f3c5ec5eb559b285d3c1d33600e9182a4b9a981",
         "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png.meta": "e06acf5b7e8e96f68bbd9bf20137b60d2789f032d58336f2706506e2b6450961",
-        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "288de2a7fe38117885d690d0ab514ca720a2864c67c16d1a03ca229428414e8f",
         "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas.meta": "f31432a79101f6ba48fb84f1efd0ef21cb9a527752054398105949f0bdbead44",
-        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "406f12437a88a5770c4e1eb7b457ae7ce6c84a65c83837dbc237d3ce656b2c27",
         "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json.meta": "286436376b23f0d3fcc65e07096e52d986900dcda212bc02ee1f6364900a4b48",
         "assets/resources/spine/niutoumo-frames.meta": "cc7688c37099fc3c0034d17067ce67440e0eb1e68582f91e58bc9a9f0ec9cb07"
       },
       "masters": {
-        "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "art-source/monsters/frame-runtime-masters/f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b/NiutoumoFrames.png",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "art-source/monsters/frame-runtime-masters/26ad61848fce7b43f4e83f1a9f3c5ec5eb559b285d3c1d33600e9182a4b9a981/NiutoumoFrames.png",
         "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png.meta": "art-source/monsters/frame-runtime-masters/e06acf5b7e8e96f68bbd9bf20137b60d2789f032d58336f2706506e2b6450961/NiutoumoFrames.png.meta",
-        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e/NiutoumoFramesPixels.atlas",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/288de2a7fe38117885d690d0ab514ca720a2864c67c16d1a03ca229428414e8f/NiutoumoFramesPixels.atlas",
         "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/f31432a79101f6ba48fb84f1efd0ef21cb9a527752054398105949f0bdbead44/NiutoumoFramesPixels.atlas.meta",
-        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "art-source/monsters/frame-runtime-masters/99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69/NiutoumoFramesPixels.json",
+        "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "art-source/monsters/frame-runtime-masters/406f12437a88a5770c4e1eb7b457ae7ce6c84a65c83837dbc237d3ce656b2c27/NiutoumoFramesPixels.json",
         "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/286436376b23f0d3fcc65e07096e52d986900dcda212bc02ee1f6364900a4b48/NiutoumoFramesPixels.json.meta",
         "assets/resources/spine/niutoumo-frames.meta": "art-source/monsters/frame-runtime-masters/cc7688c37099fc3c0034d17067ce67440e0eb1e68582f91e58bc9a9f0ec9cb07/niutoumo-frames.meta"
       },
       "metrics": {
-        "height": 359.52,
-        "width": 267.834906,
-        "shadowWidth": 159.97601708,
+        "height": 395.472,
+        "width": 294.6183966,
+        "shadowWidth": 175.97361879,
         "shadowX": 0.0,
         "previewBounds": [
-          -244.6118885,
-          -10.79673531,
-          216.11904068,
-          394.47584129
+          -269.07307735,
+          -11.87640884,
+          237.73094475,
+          433.92342542
         ]
       },
       "currentCalibration": {
         "metrics": {
-          "height": 336,
-          "width": 250,
-          "shadowWidth": 150,
-          "shadowX": 0,
+          "height": 395.472,
+          "width": 294.6183966,
+          "shadowWidth": 175.97361879,
+          "shadowX": 0.0,
           "previewBounds": [
-            -229.35802469135803,
-            -10.123456790123498,
-            202.64197530864197,
-            369.8765432098765
+            -269.07307735,
+            -11.87640884,
+            237.73094475,
+            433.92342542
           ]
         },
         "calibration": {
@@ -12954,7 +12968,8 @@
           ]
         },
         "attackTimeScale": 1,
-        "scope": "怪物测试及沃玛寺庙普通怪"
+        "scope": "怪物测试及沃玛寺庙普通怪",
+        "artScale": 1.1
       },
       "currentFrameCounts": {
         "idle": 12,
@@ -12967,7 +12982,8 @@
       "nativeHeightRevision": {
         "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
         "percent": 107
-      }
+      },
+      "sizeRevision": "art-source/monsters/niutoumo-native-scale-20261201"
     },
     "niumoGuard": {
       "skeleton": "spine/niumo-guard-frames/NiumoGuardFrames",
@@ -13015,13 +13031,1334 @@
         "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
         "percent": 110
       }
+    },
+    "templeGuard": {
+      "skeleton": "spine/temple-guard-frames/TempleGuardFrames",
+      "files": {
+        "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png": "f1a176c3554bee6116511b7714b9cb12954c15831bd1e7d2385834d6b18152f1",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png.meta": "100e5e68cee51f8ca0526cf212f81fb64314cff8913af179509ba4b9054678ee",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas": "d25eb39b24c5bca1175dc942ff5251dfdc911cec87bf6f29aa5df4fa8e31a768",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas.meta": "c3b44b83ac45f2363026f030fa78e94b2ac36dd396013347bfd69975cb67f55a",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json": "8dcaae66969e5c7d0da09d0166a3122f145a6c66dcff16d089ff5207b7670283",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json.meta": "40c9f3e5e775e7cca60f3589224cfcca1b3e12a15e593a8a1639c391e0f50cba",
+        "assets/resources/spine/temple-guard-frames.meta": "85d40640bf48b73c3dc997745577925626046104a8de7ec72dab117915dabb60"
+      },
+      "masters": {
+        "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png": "art-source/monsters/frame-runtime-masters/f1a176c3554bee6116511b7714b9cb12954c15831bd1e7d2385834d6b18152f1/TempleGuardFrames.png",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFrames.png.meta": "art-source/monsters/frame-runtime-masters/100e5e68cee51f8ca0526cf212f81fb64314cff8913af179509ba4b9054678ee/TempleGuardFrames.png.meta",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/d25eb39b24c5bca1175dc942ff5251dfdc911cec87bf6f29aa5df4fa8e31a768/TempleGuardFramesPixels.atlas",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/c3b44b83ac45f2363026f030fa78e94b2ac36dd396013347bfd69975cb67f55a/TempleGuardFramesPixels.atlas.meta",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json": "art-source/monsters/frame-runtime-masters/8dcaae66969e5c7d0da09d0166a3122f145a6c66dcff16d089ff5207b7670283/TempleGuardFramesPixels.json",
+        "assets/resources/spine/temple-guard-frames/TempleGuardFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/40c9f3e5e775e7cca60f3589224cfcca1b3e12a15e593a8a1639c391e0f50cba/TempleGuardFramesPixels.json.meta",
+        "assets/resources/spine/temple-guard-frames.meta": "art-source/monsters/frame-runtime-masters/85d40640bf48b73c3dc997745577925626046104a8de7ec72dab117915dabb60/temple-guard-frames.meta"
+      },
+      "metrics": {
+        "height": 432,
+        "width": 475,
+        "shadowWidth": 210,
+        "shadowX": 0,
+        "previewBounds": [
+          -267.875,
+          -10.515600000000006,
+          306.125,
+          454.7552
+        ]
+      },
+      "currentCalibration": {
+        "metrics": {
+          "height": 432,
+          "width": 475,
+          "shadowWidth": 210,
+          "shadowX": 0,
+          "previewBounds": [
+            -267.875,
+            -10.515600000000006,
+            306.125,
+            454.7552
+          ]
+        },
+        "actions": {
+          "idle": 12,
+          "move": 12,
+          "attack": 12,
+          "die": 6
+        },
+        "sourceFrames": {
+          "idle": [
+            0,
+            10,
+            14,
+            19,
+            23,
+            29,
+            35,
+            41,
+            48,
+            56,
+            70,
+            77
+          ],
+          "move": [
+            41,
+            43,
+            46,
+            48,
+            51,
+            53,
+            56,
+            58,
+            61,
+            63,
+            66,
+            68
+          ],
+          "attack": [
+            0,
+            14,
+            27,
+            34,
+            40,
+            44,
+            48,
+            52,
+            61,
+            72,
+            79,
+            84
+          ]
+        },
+        "videoAnchors": {
+          "idle": [
+            [
+              623.7,
+              642
+            ],
+            [
+              624.0,
+              642
+            ],
+            [
+              623.8,
+              642
+            ],
+            [
+              623.8,
+              642
+            ],
+            [
+              624.2,
+              642
+            ],
+            [
+              623.8,
+              642
+            ],
+            [
+              623.8,
+              642
+            ],
+            [
+              623.9,
+              642
+            ],
+            [
+              623.7,
+              642
+            ],
+            [
+              624.0,
+              642
+            ],
+            [
+              623.8,
+              642
+            ],
+            [
+              624.3,
+              642
+            ]
+          ],
+          "move": [
+            [
+              625.0,
+              648
+            ],
+            [
+              625.0,
+              655
+            ],
+            [
+              625.0,
+              653
+            ],
+            [
+              625.0,
+              652
+            ],
+            [
+              625.0,
+              650
+            ],
+            [
+              625.0,
+              648
+            ],
+            [
+              625.0,
+              642
+            ],
+            [
+              625.0,
+              642
+            ],
+            [
+              625.0,
+              640
+            ],
+            [
+              625.0,
+              640
+            ],
+            [
+              625.0,
+              650
+            ],
+            [
+              625.0,
+              654
+            ]
+          ],
+          "attack": [
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ],
+            [
+              630.0,
+              642
+            ]
+          ]
+        },
+        "scale": 0.453781512605042,
+        "d2BodyHeightWithoutShadow": 108,
+        "targetTextureHeight": 216,
+        "spineGeometryPerPixel": 2,
+        "deathArtSource": "OpenAI ImageGen",
+        "videoArtSource": "MiniMax H3-Lite",
+        "scope": "previewOnly",
+        "idleFinalAnchors": [
+          0,
+          0
+        ]
+      },
+      "currentFrameCounts": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      },
+      "videoAndGeneratedDeathRevision": "art-source/monsters/temple-guard-four-actions-20261130"
+    },
+    "giantScytheSpider": {
+      "skeleton": "spine/giant-scythe-spider-frames/GiantScytheSpiderFrames",
+      "files": {
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFrames.png": "5c733548be1bbbe61d29b1fe08759f736c8c58c727ac3430d4d8c6e50ab25732",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFrames.png.meta": "d6df073ecd880413720b55fef58f5c2737585b763d24403574052735f085d056",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.atlas": "a4aca2f8e55e621df92f1d52b3398fd7232c854ca85da24068a0a4bc5b5912e1",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.atlas.meta": "41781f256ce20320154daddbaf21c6e4c50a327e8a856a0bc68271507808c625",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.json": "a7d40aba6b3bc80a7d96ce4ba5cafd5de9ecac34c25890e1bed12e42f6a9b87b",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.json.meta": "b4ee9c5244bcc999168231200d9341a121a4cdb5551ef502aa34f901f2085418",
+        "assets/resources/spine/giant-scythe-spider-frames.meta": "00f4183237338d8a5ffbb852f244700b5bc4b83c02851002a32f69f22d2242d6"
+      },
+      "masters": {
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFrames.png": "art-source/monsters/frame-runtime-masters/5c733548be1bbbe61d29b1fe08759f736c8c58c727ac3430d4d8c6e50ab25732/GiantScytheSpiderFrames.png",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFrames.png.meta": "art-source/monsters/frame-runtime-masters/d6df073ecd880413720b55fef58f5c2737585b763d24403574052735f085d056/GiantScytheSpiderFrames.png.meta",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/a4aca2f8e55e621df92f1d52b3398fd7232c854ca85da24068a0a4bc5b5912e1/GiantScytheSpiderFramesPixels.atlas",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/41781f256ce20320154daddbaf21c6e4c50a327e8a856a0bc68271507808c625/GiantScytheSpiderFramesPixels.atlas.meta",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.json": "art-source/monsters/frame-runtime-masters/a7d40aba6b3bc80a7d96ce4ba5cafd5de9ecac34c25890e1bed12e42f6a9b87b/GiantScytheSpiderFramesPixels.json",
+        "assets/resources/spine/giant-scythe-spider-frames/GiantScytheSpiderFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/b4ee9c5244bcc999168231200d9341a121a4cdb5551ef502aa34f901f2085418/GiantScytheSpiderFramesPixels.json.meta",
+        "assets/resources/spine/giant-scythe-spider-frames.meta": "art-source/monsters/frame-runtime-masters/00f4183237338d8a5ffbb852f244700b5bc4b83c02851002a32f69f22d2242d6/giant-scythe-spider-frames.meta"
+      },
+      "metrics": {
+        "height": 420,
+        "width": 610,
+        "shadowWidth": 275,
+        "shadowX": 0,
+        "previewBounds": [
+          -317.4524,
+          -11.0,
+          408.5476,
+          609.0938
+        ]
+      },
+      "currentCalibration": {
+        "metrics": {
+          "height": 420,
+          "width": 610,
+          "shadowWidth": 275,
+          "shadowX": 0,
+          "previewBounds": [
+            -317.4524,
+            -11.0,
+            408.5476,
+            609.0938
+          ]
+        },
+        "actions": {
+          "idle": 12,
+          "move": 12,
+          "attack": 12,
+          "die": 6
+        },
+        "sourceFrames": {
+          "idle": [
+            0,
+            20,
+            24,
+            28,
+            32,
+            39,
+            45,
+            50,
+            56,
+            65,
+            72,
+            81
+          ],
+          "move": [
+            32,
+            35,
+            37,
+            40,
+            43,
+            45,
+            48,
+            51,
+            53,
+            56,
+            59,
+            61
+          ],
+          "attack": [
+            0,
+            20,
+            27,
+            33,
+            44,
+            50,
+            56,
+            60,
+            64,
+            72,
+            81,
+            91
+          ]
+        },
+        "videoAnchors": {
+          "idle": [
+            [
+              603.0,
+              642
+            ],
+            [
+              603.0,
+              641
+            ],
+            [
+              603.0,
+              641
+            ],
+            [
+              603.0,
+              641
+            ],
+            [
+              603.0,
+              641
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ],
+            [
+              603.0,
+              640
+            ]
+          ],
+          "move": [
+            [
+              546.0,
+              642
+            ],
+            [
+              568.0,
+              642
+            ],
+            [
+              578.0,
+              644
+            ],
+            [
+              592.0,
+              644
+            ],
+            [
+              606.0,
+              644
+            ],
+            [
+              616.0,
+              644
+            ],
+            [
+              632.0,
+              644
+            ],
+            [
+              646.0,
+              644
+            ],
+            [
+              656.0,
+              644
+            ],
+            [
+              672.0,
+              644
+            ],
+            [
+              688.0,
+              644
+            ],
+            [
+              698.0,
+              644
+            ]
+          ],
+          "attack": [
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ],
+            [
+              607.0,
+              644
+            ]
+          ]
+        },
+        "scale": 0.5121951219512195,
+        "d2BodyHeightWithoutShadow": 105,
+        "targetTextureHeight": 210,
+        "d2BodyReference": "mon24 slot 20; y=7 helmet crest through y=111 front foot; blade excluded",
+        "spineGeometryPerPixel": 2,
+        "deathArtSource": "OpenAI ImageGen",
+        "videoArtSource": "MiniMax H3-Lite",
+        "scope": "previewOnly",
+        "idleFinalAnchors": [
+          0,
+          0
+        ],
+        "moveWorldTravel": "Removed from sprite frames so the engine alone supplies map movement; accepted original video travels right 543 px."
+      },
+      "currentFrameCounts": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      },
+      "videoAndGeneratedDeathRevision": "art-source/monsters/giant-scythe-spider-four-actions-20261130"
+    },
+    "fireDragonGod": {
+      "skeleton": "spine/fire-dragon-god/FireDragonGod",
+      "files": {
+        "assets/resources/spine/fire-dragon-god/FireDragonGod.png": "925c06fea0c2cfc40106fe682059ba2d8eb5ac5970bced446048116b35d95972",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas": "709946d30e4df616c415e75dc9a58aaae1b96e7dffae0650c7b1fd3cf27e3974",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json": "8e580252e4567a435afcb3956dd271196efcf2c79a3db24f072e8e9ad30c31c1",
+        "assets/resources/spine/fire-dragon-god/FireDragonGod.png.meta": "0f0908e3f446d30b84cbd7498f44405b47b2fb94bb00039209cc0f710814a815",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas.meta": "be82d878de07b69397cf473268ae8998454769d00ceb9fe39671b8f8a44268b0",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json.meta": "fa19fc283464178ab7ae285b7d4cbccaceab31162500a880cb5278c68313eb86",
+        "assets/resources/spine/fire-dragon-god.meta": "e6aca4495233d416ba42c602737207473f94119eb471c430e013c83f1196b981"
+      },
+      "masters": {
+        "assets/resources/spine/fire-dragon-god/FireDragonGod.png": "art-source/monsters/frame-runtime-masters/925c06fea0c2cfc40106fe682059ba2d8eb5ac5970bced446048116b35d95972/FireDragonGod.png",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas": "art-source/monsters/frame-runtime-masters/709946d30e4df616c415e75dc9a58aaae1b96e7dffae0650c7b1fd3cf27e3974/FireDragonGodPixels.atlas",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json": "art-source/monsters/frame-runtime-masters/8e580252e4567a435afcb3956dd271196efcf2c79a3db24f072e8e9ad30c31c1/FireDragonGodPixels.json",
+        "assets/resources/spine/fire-dragon-god/FireDragonGod.png.meta": "art-source/monsters/frame-runtime-masters/0f0908e3f446d30b84cbd7498f44405b47b2fb94bb00039209cc0f710814a815/FireDragonGod.png.meta",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/be82d878de07b69397cf473268ae8998454769d00ceb9fe39671b8f8a44268b0/FireDragonGodPixels.atlas.meta",
+        "assets/resources/spine/fire-dragon-god/FireDragonGodPixels.json.meta": "art-source/monsters/frame-runtime-masters/fa19fc283464178ab7ae285b7d4cbccaceab31162500a880cb5278c68313eb86/FireDragonGodPixels.json.meta",
+        "assets/resources/spine/fire-dragon-god.meta": "art-source/monsters/frame-runtime-masters/e6aca4495233d416ba42c602737207473f94119eb471c430e013c83f1196b981/fire-dragon-god.meta"
+      },
+      "metrics": {
+        "height": 993.1125,
+        "width": 883.0625,
+        "shadowWidth": 576.875,
+        "shadowX": 0,
+        "previewBounds": [
+          -535.0278596590908,
+          -18.72082897727273,
+          965.9262647727272,
+          1109.8161710227273
+        ]
+      },
+      "currentCalibration": {
+        "metrics": {
+          "height": 993.1125,
+          "width": 883.0625,
+          "shadowWidth": 576.875,
+          "shadowX": 0,
+          "previewBounds": [
+            -535.0278596590908,
+            -18.72082897727273,
+            965.9262647727272,
+            1109.8161710227273
+          ]
+        },
+        "actions": {
+          "idle": 10,
+          "attack": 12,
+          "die": 6
+        },
+        "sourceFrames": {
+          "idle": [
+            0,
+            8,
+            15,
+            23,
+            32,
+            42,
+            51,
+            64,
+            76,
+            87
+          ],
+          "attack": [
+            0,
+            19,
+            29,
+            36,
+            40,
+            43,
+            45,
+            47,
+            50,
+            55,
+            61,
+            66
+          ]
+        },
+        "videoAnchors": {
+          "idle": [
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ]
+          ],
+          "attack": [
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ],
+            [
+              575.0,
+              651
+            ]
+          ]
+        },
+        "scale": 0.4870848708487085,
+        "preservedBossGameHeight": 993.1125,
+        "targetTextureHeight": 264,
+        "spineGeometryPerPixel": 3.7617897727272727,
+        "deathArtSource": "OpenAI ImageGen",
+        "videoArtSource": "MiniMax H3-Lite",
+        "attackHitArtSeconds": 0.64,
+        "attackPlaybackScale": 1.6,
+        "battleHitSeconds": 0.4,
+        "scope": "existing boss art and monster test; map status and entries unchanged",
+        "stationary": true
+      },
+      "currentFrameCounts": {
+        "idle": 10,
+        "attack": 12,
+        "die": 6
+      },
+      "videoAndGeneratedDeathRevision": "art-source/monsters/fire-dragon-god-four-actions-20261130"
+    },
+    "dragonMoth": {
+      "skeleton": "spine/dragon-moth-frames/DragonMothFrames",
+      "files": {
+        "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png": "07bd96d4056d7b61b507858236394c70e9f3496786e99c8127d64090366a9f45",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png.meta": "af0d19ee3983166efc6d56b627f30994f4a89d99df7e7b04fdc64c3d8b393ec8",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas": "b615495b08a76e7c28f1749163663d9031ff6fb191d122e56e670b688e26f5cb",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas.meta": "aa6ac586058cd5f1aad49058cd3475c591a98488692014576358e5440f87e447",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json": "cf55f385480ba564d117a3d8c3f108398415a0e9317bbd643b99a9c5978b3bdd",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json.meta": "b93e7952673cf769a70f4d303191a44f1dbe441abf44c4a52f4a3d4b6467c960",
+        "assets/resources/spine/dragon-moth-frames.meta": "a2bcf3131c316ec512d13425d4058395a6e4f7498022d8cf0901d3792006318d"
+      },
+      "masters": {
+        "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png": "art-source/monsters/frame-runtime-masters/07bd96d4056d7b61b507858236394c70e9f3496786e99c8127d64090366a9f45/DragonMothFrames.png",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFrames.png.meta": "art-source/monsters/frame-runtime-masters/af0d19ee3983166efc6d56b627f30994f4a89d99df7e7b04fdc64c3d8b393ec8/DragonMothFrames.png.meta",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/b615495b08a76e7c28f1749163663d9031ff6fb191d122e56e670b688e26f5cb/DragonMothFramesPixels.atlas",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/aa6ac586058cd5f1aad49058cd3475c591a98488692014576358e5440f87e447/DragonMothFramesPixels.atlas.meta",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json": "art-source/monsters/frame-runtime-masters/cf55f385480ba564d117a3d8c3f108398415a0e9317bbd643b99a9c5978b3bdd/DragonMothFramesPixels.json",
+        "assets/resources/spine/dragon-moth-frames/DragonMothFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/b93e7952673cf769a70f4d303191a44f1dbe441abf44c4a52f4a3d4b6467c960/DragonMothFramesPixels.json.meta",
+        "assets/resources/spine/dragon-moth-frames.meta": "art-source/monsters/frame-runtime-masters/a2bcf3131c316ec512d13425d4058395a6e4f7498022d8cf0901d3792006318d/dragon-moth-frames.meta"
+      },
+      "metrics": {
+        "height": 640,
+        "width": 630,
+        "shadowWidth": 220,
+        "shadowX": 0,
+        "previewBounds": [
+          -460.7917,
+          -9.507800000000003,
+          312.3542,
+          743.8125
+        ]
+      },
+      "currentCalibration": {
+        "metrics": {
+          "height": 640,
+          "width": 630,
+          "shadowWidth": 220,
+          "shadowX": 0,
+          "previewBounds": [
+            -460.7917,
+            -9.507800000000003,
+            312.3542,
+            743.8125
+          ]
+        },
+        "actions": {
+          "idle": 12,
+          "move": 12,
+          "attack": 12,
+          "die": 6
+        },
+        "sourceFrames": {
+          "idle": [
+            30,
+            32,
+            33,
+            35,
+            37,
+            38,
+            40,
+            42,
+            43,
+            45,
+            47,
+            48
+          ],
+          "move": [
+            30,
+            32,
+            33,
+            35,
+            37,
+            38,
+            40,
+            42,
+            43,
+            45,
+            47,
+            48
+          ],
+          "attack": [
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68
+          ]
+        },
+        "videoAnchors": {
+          "idle": [
+            [
+              650.0,
+              717.0
+            ],
+            [
+              650.0,
+              712.0
+            ],
+            [
+              649.0,
+              709.0
+            ],
+            [
+              649.0,
+              702.0
+            ],
+            [
+              649.0,
+              696.0
+            ],
+            [
+              649.0,
+              695.0
+            ],
+            [
+              650.0,
+              696.0
+            ],
+            [
+              652.0,
+              701.0
+            ],
+            [
+              652.0,
+              704.0
+            ],
+            [
+              652.0,
+              709.0
+            ],
+            [
+              651.0,
+              714.0
+            ],
+            [
+              650.0,
+              715.0
+            ]
+          ],
+          "move": [
+            [
+              542.0,
+              705.0
+            ],
+            [
+              552.0,
+              703.0
+            ],
+            [
+              557.0,
+              703.0
+            ],
+            [
+              569.0,
+              704.0
+            ],
+            [
+              581.0,
+              707.0
+            ],
+            [
+              587.0,
+              710.0
+            ],
+            [
+              599.0,
+              715.0
+            ],
+            [
+              611.0,
+              718.0
+            ],
+            [
+              616.0,
+              719.0
+            ],
+            [
+              629.0,
+              717.0
+            ],
+            [
+              642.0,
+              711.0
+            ],
+            [
+              647.0,
+              707.0
+            ]
+          ],
+          "attack": [
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ],
+            [
+              650.0,
+              709.0
+            ]
+          ]
+        },
+        "scale": 0.5726872246696035,
+        "d2BodyHeightWithoutShadow": 130,
+        "targetTextureHeight": 210,
+        "d2BodyReference": "appr-210 mon22 slot20; non-shadow RGB!=16,8,8 bounds x0..85,y0..129; ground shadow extends to y159",
+        "spineGeometryPerPixel": 2,
+        "deathArtSource": "OpenAI ImageGen",
+        "videoArtSource": "MiniMax H3-Lite",
+        "scope": "demonDragonWastelandOnly",
+        "hoverGapTexturePixels": 60,
+        "moveWorldTravel": "Removed from sprite frames so the engine alone supplies map movement; approved original video travels right 515 px; tracked face anchor removes it."
+      },
+      "currentFrameCounts": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      },
+      "videoAndGeneratedDeathRevision": "art-source/monsters/dragon-moth-four-actions-20261130"
+    },
+    "fireLizard": {
+      "skeleton": "spine/fire-lizard-frames/FireLizardFrames",
+      "files": {
+        "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png": "532a6fd8671b4b9e3509672b6312a79a1ef490df308f2716a6b1b42073b5c6ae",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas": "cf3db8f5e6c87b2aebd683c5afba502f20ac05c3f352ada8ad308ac61f34011f",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json": "d45e8d5d811c644346e1d6d315f78ff1dfc6b89aa38137f6ff7541733041f0b2",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png.meta": "468862dbce3a97e9c758809cc5d961e6fa40f3cab2763b1ad94475e89b367182",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas.meta": "1f0d134308786f020de4377928a683d727cadcef30bd523a71d255a7c14ed2cc",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json.meta": "1f435eda90310649662d7fba8007064567bd0c891af3d2ed437b1fe58ea50fff",
+        "assets/resources/spine/fire-lizard-frames.meta": "b2acf40514de2614dcc996bd019c955cfb1294872019b73a79b9f61d7d559acf"
+      },
+      "masters": {
+        "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png": "art-source/monsters/frame-runtime-masters/532a6fd8671b4b9e3509672b6312a79a1ef490df308f2716a6b1b42073b5c6ae/FireLizardFrames.png",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/cf3db8f5e6c87b2aebd683c5afba502f20ac05c3f352ada8ad308ac61f34011f/FireLizardFramesPixels.atlas",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json": "art-source/monsters/frame-runtime-masters/d45e8d5d811c644346e1d6d315f78ff1dfc6b89aa38137f6ff7541733041f0b2/FireLizardFramesPixels.json",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFrames.png.meta": "art-source/monsters/frame-runtime-masters/468862dbce3a97e9c758809cc5d961e6fa40f3cab2763b1ad94475e89b367182/FireLizardFrames.png.meta",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/1f0d134308786f020de4377928a683d727cadcef30bd523a71d255a7c14ed2cc/FireLizardFramesPixels.atlas.meta",
+        "assets/resources/spine/fire-lizard-frames/FireLizardFramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/1f435eda90310649662d7fba8007064567bd0c891af3d2ed437b1fe58ea50fff/FireLizardFramesPixels.json.meta",
+        "assets/resources/spine/fire-lizard-frames.meta": "art-source/monsters/frame-runtime-masters/b2acf40514de2614dcc996bd019c955cfb1294872019b73a79b9f61d7d559acf/fire-lizard-frames.meta"
+      },
+      "metrics": {
+        "height": 288.0,
+        "width": 592.0,
+        "shadowWidth": 188.0,
+        "shadowX": 0.0,
+        "previewBounds": [
+          -553.78096,
+          -7.72496,
+          382.01432,
+          431.01248
+        ]
+      },
+      "currentCalibration": {
+        "metrics": {
+          "height": 288.0,
+          "width": 592.0,
+          "shadowWidth": 188.0,
+          "shadowX": 0.0,
+          "previewBounds": [
+            -553.78096,
+            -7.72496,
+            382.01432,
+            431.01248
+          ]
+        },
+        "actions": {
+          "idle": 12,
+          "move": 12,
+          "attack": 12,
+          "die": 6
+        },
+        "sourceFrames": {
+          "idle": [
+            0,
+            3,
+            7,
+            11,
+            14,
+            18,
+            21,
+            25,
+            29,
+            32,
+            35,
+            39
+          ],
+          "move": [
+            0,
+            5,
+            9,
+            13,
+            17,
+            21,
+            25,
+            29,
+            34,
+            39,
+            44,
+            48
+          ],
+          "attack": [
+            0,
+            24,
+            28,
+            32,
+            35,
+            38,
+            40,
+            43,
+            48,
+            52,
+            57,
+            63
+          ]
+        },
+        "videoAnchors": {
+          "idle": [
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ]
+          ],
+          "move": [
+            [
+              457.0,
+              604
+            ],
+            [
+              473.0,
+              604
+            ],
+            [
+              487.0,
+              604
+            ],
+            [
+              507.0,
+              604
+            ],
+            [
+              525.0,
+              604
+            ],
+            [
+              543.0,
+              598
+            ],
+            [
+              563.0,
+              594
+            ],
+            [
+              581.0,
+              594
+            ],
+            [
+              603.0,
+              594
+            ],
+            [
+              627.0,
+              604
+            ],
+            [
+              651.0,
+              604
+            ],
+            [
+              669.0,
+              604
+            ]
+          ],
+          "attack": [
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ],
+            [
+              674.0,
+              606
+            ]
+          ]
+        },
+        "scale": 0.49655172,
+        "d2BodyHeightWithoutShadow": 90,
+        "targetTextureHeight": 144.0,
+        "spineGeometryPerPixel": 2,
+        "deathArtSource": "OpenAI ImageGen",
+        "videoArtSource": "MiniMax H3-Lite",
+        "attackContactSeconds": 0.49,
+        "scope": "火龙峡谷",
+        "moveWorldTravel": "Removed screen displacement; world movement is engine-driven.",
+        "artScale": 0.8
+      },
+      "currentFrameCounts": {
+        "idle": 12,
+        "move": 12,
+        "attack": 12,
+        "die": 6
+      },
+      "videoAndGeneratedDeathRevision": "art-source/monsters/fire-lizard-four-actions-20261130",
+      "sizeRevision": "art-source/monsters/field-monster-atlas-sizing-20261130"
+    },
+    "zumaLeader": {
+      "skeleton": "spine/zuma-leader-24-frames/ZumaLeader24Frames",
+      "files": {
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames.png": "e7590e8cb55dcb327616cd28e8c729d7c1c383c6180f27f78ae3e59bc858101e",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.atlas": "e1e5a98120f0ec5a35d1ef4d6694d093ad2b95f8f5d7bf4a2a0867655907e9af",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.json": "781f341c364ca4f4de863f6db7761abc8d61e568484368b8b0e33907af528e21",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames.png.meta": "d772ebfea1630f4639ab01b943a93bb0334bb316f102aa895a3b545540724071",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.atlas.meta": "100330e29fe0573dd630e1c961d9b58709bcc052e9b5cc89faa3e820ec92807a",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.json.meta": "d24e590a98a70887f7e0fcd11042884b3d1cd95b6fb76eddd8682c08f0fead6c",
+        "assets/resources/spine/zuma-leader-24-frames.meta": "48e66bbe2ff137068b7bd88bbaabb04ee011b825836f9cf7af06bcbb8693f8a2"
+      },
+      "masters": {
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames.png": "art-source/monsters/frame-runtime-masters/e7590e8cb55dcb327616cd28e8c729d7c1c383c6180f27f78ae3e59bc858101e/ZumaLeader24Frames.png",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.atlas": "art-source/monsters/frame-runtime-masters/e1e5a98120f0ec5a35d1ef4d6694d093ad2b95f8f5d7bf4a2a0867655907e9af/ZumaLeader24FramesPixels.atlas",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.json": "art-source/monsters/frame-runtime-masters/781f341c364ca4f4de863f6db7761abc8d61e568484368b8b0e33907af528e21/ZumaLeader24FramesPixels.json",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24Frames.png.meta": "art-source/monsters/frame-runtime-masters/d772ebfea1630f4639ab01b943a93bb0334bb316f102aa895a3b545540724071/ZumaLeader24Frames.png.meta",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.atlas.meta": "art-source/monsters/frame-runtime-masters/100330e29fe0573dd630e1c961d9b58709bcc052e9b5cc89faa3e820ec92807a/ZumaLeader24FramesPixels.atlas.meta",
+        "assets/resources/spine/zuma-leader-24-frames/ZumaLeader24FramesPixels.json.meta": "art-source/monsters/frame-runtime-masters/d24e590a98a70887f7e0fcd11042884b3d1cd95b6fb76eddd8682c08f0fead6c/ZumaLeader24FramesPixels.json.meta",
+        "assets/resources/spine/zuma-leader-24-frames.meta": "art-source/monsters/frame-runtime-masters/48e66bbe2ff137068b7bd88bbaabb04ee011b825836f9cf7af06bcbb8693f8a2/zuma-leader-24-frames.meta"
+      },
+      "metrics": {
+        "height": 639.6,
+        "width": 514.8,
+        "shadowWidth": 162.5,
+        "shadowX": 0.0,
+        "previewBounds": [
+          -299.87789,
+          -25.18958,
+          623.12211,
+          671.61042
+        ]
+      },
+      "currentCalibration": {
+        "d2SourceSlot": 1360,
+        "d2BodyHeightWithoutShadow": 123,
+        "targetTextureHeight": 319.8,
+        "spineGeometryPerPixel": 2,
+        "attackContactSeconds": 0.4,
+        "clipSeconds": 1,
+        "fixedAnchor": [
+          190,
+          282
+        ],
+        "art": "24",
+        "originalAttack": "zuma24-d2-attack.mp4",
+        "frames": {
+          "idle": 8,
+          "move": 10,
+          "attack": 12,
+          "die": 4
+        },
+        "artScale": 1.3
+      },
+      "currentFrameCounts": {
+        "idle": 8,
+        "move": 10,
+        "attack": 12,
+        "die": 4
+      },
+      "sizeRevision": "art-source/monsters/field-monster-atlas-sizing-20261130"
     }
   },
   "dataReceipts": [
     {
       "runtime": "assets/resources/data/map-catalog.json",
-      "master": "art-source/monsters/frame-runtime-masters/4664a84f6d2c7181ddeb734896f243e7f5b4960e9dc988c4e49b492c7533a18c/map-catalog.json",
-      "sha256": "4664a84f6d2c7181ddeb734896f243e7f5b4960e9dc988c4e49b492c7533a18c"
+      "master": "art-source/monsters/frame-runtime-masters/90b9c3fb1f38d13d09f81b571fc93a9083b3dcd51398c6d811672c4de92aa836/map-catalog.json",
+      "sha256": "90b9c3fb1f38d13d09f81b571fc93a9083b3dcd51398c6d811672c4de92aa836"
     },
     {
       "runtime": "assets/resources/data/maps/woma-forest-temple.json",
@@ -13029,14 +14366,14 @@
       "sha256": "bc97f37013d8286c2c9e40929f4c1104dc5e78581d0837ff6da7eb500448d6ab"
     },
     {
-      "runtime": "assets/resources/data/monster-catalog.json",
-      "master": "art-source/monsters/frame-runtime-masters/87ef7c62413a7ec0a724fa662cb9908e7ddef19be7dfd04b8415a6de0e90dd9c/monster-catalog.json",
-      "sha256": "87ef7c62413a7ec0a724fa662cb9908e7ddef19be7dfd04b8415a6de0e90dd9c"
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/60e7decb4f23ea0d473b3db5d0de5e8127f5c057175f2f4a4cebce161756ed5b/monster-pixels.json",
+      "sha256": "60e7decb4f23ea0d473b3db5d0de5e8127f5c057175f2f4a4cebce161756ed5b"
     },
     {
-      "runtime": "assets/resources/data/monster-pixels.json",
-      "master": "art-source/monsters/frame-runtime-masters/981329cc843407475fdaa04e1afc2935e0cafcc8b9c20c2149e5f4a55a24d309/monster-pixels.json",
-      "sha256": "981329cc843407475fdaa04e1afc2935e0cafcc8b9c20c2149e5f4a55a24d309"
+      "runtime": "assets/resources/data/monster-catalog.json",
+      "master": "art-source/monsters/frame-runtime-masters/1ca1f8afc3cfc3062e958f633267c462bed74dc0200da83c8eeaafe979e32db2/monster-catalog.json",
+      "sha256": "1ca1f8afc3cfc3062e958f633267c462bed74dc0200da83c8eeaafe979e32db2"
     }
   ],
   "losslessPngSource": "art-source/monsters/monster-frames-lossless-png-20261112/registration.json"

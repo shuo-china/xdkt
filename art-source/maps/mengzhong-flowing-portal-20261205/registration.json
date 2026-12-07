@@ -1,0 +1,50 @@
+{
+  "revision": "mengzhong-flowing-portal-20261205",
+  "previousRevision": "mengzhong-shared-wall-joints-20261205",
+  "art_source": "host_image",
+  "route": "Codex built-in ImageGen",
+  "generationModel": null,
+  "estimateUsd": null,
+  "generatedMaster": "exec-7d20bc04-8411-4143-9af9-fbeff64e192a.png",
+  "guideSources": {
+    "reference.png": "312c1bec28b28159513a81d8094ee631948cfdd3e7a586a97a6fdf47363a54e1",
+    "prompt.txt": "5380ae8b0c941b6d96354b5cb7d5510357c179d15747be97b14333d263db4974",
+    "master.png": "13e29dde1e96f8cea4c57355e67bff1931684830336fbe60f37ebaea07883a6d"
+  },
+  "styleReference": "outputs/mengzhong-portal-04-20261205/plaza.png",
+  "frameProcessing": "build_frames.py",
+  "atlasSha256": "d0f01812db78238f73784cf0ce3d0bf9b7050d8a69c5a0b1c7e46d97954219c3",
+  "mapSha256": "d18c48702d6957ce49ce6bf4dce5419b08e510ec0ba4b5df1f2a565aa1dfc1e6",
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-flowing-portal-20261205.meta",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/directory.meta",
+      "sha256": "93d63e58f43eb755dc92f667ef879161b8db0b86d59e35337aa8a20b7c5e3891"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-flowing-portal-20261205/portal.png",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/textures/portal.png",
+      "sha256": "4fa39d787817ceeaa3a4c0924b11b32740259796ce3bd1215fc00368ed135dee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-flowing-portal-20261205/portal.png.meta",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/textures/portal.png.meta",
+      "sha256": "4651f2b538c958717a6aee172d03b3f17d88e187664432d216cb7979d28a3ad5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-flowing-portal-20261205/portal-current.png",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/textures/portal-current.png",
+      "sha256": "d0f01812db78238f73784cf0ce3d0bf9b7050d8a69c5a0b1c7e46d97954219c3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-flowing-portal-20261205/portal-current.png.meta",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/textures/portal-current.png.meta",
+      "sha256": "2e7f6b1fa56cec199fb2aef3090e0ac509de1a2c355569da93e3e5c38a103308"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-flowing-portal-20261205/installed-map.json",
+      "sha256": "d18c48702d6957ce49ce6bf4dce5419b08e510ec0ba4b5df1f2a565aa1dfc1e6"
+    }
+  ]
+}

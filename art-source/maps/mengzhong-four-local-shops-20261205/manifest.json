@@ -1,0 +1,99 @@
+{
+  "assets": {
+    "weapon-storefront": {
+      "texture": "maps/mengzhong-four-local-shops-20261205/weapon-storefront",
+      "width": 525,
+      "height": 372,
+      "sha256": "e66b700264d5563f64179e8f8eab12944bb484130e2854ae8f1ac95d95a364a9"
+    },
+    "subject-smith-building": {
+      "texture": "maps/mengzhong-four-local-shops-20261205/subject-smith-building",
+      "width": 621,
+      "height": 375,
+      "sha256": "fee2d21de77f5f1f13f7cba83924ef9b24ba7f830c6327d7856f2e156b9b2d13"
+    },
+    "gemshop-building": {
+      "texture": "maps/mengzhong-four-local-shops-20261205/gemshop-building",
+      "width": 537,
+      "height": 369,
+      "sha256": "ecef89ce2293594a02bbe8a3ef5813b6091158438d8a6bf8614b4497bdd1e2ad"
+    },
+    "tailor-building": {
+      "texture": "maps/mengzhong-four-local-shops-20261205/tailor-building",
+      "width": 609,
+      "height": 363,
+      "sha256": "d178f49061eac4ee08dc645997aa2607aefe8ed90bf92d9dd7209ea056e81f03"
+    }
+  },
+  "qa": {
+    "weapon-storefront": {
+      "atlasCrop": [
+        0,
+        0,
+        724,
+        543
+      ],
+      "sourceBBox": [
+        77,
+        37,
+        647,
+        507
+      ],
+      "sourceDoorX": 0.504,
+      "worldDoorRatio": 0.4780952380952381,
+      "transparent": 0.2348
+    },
+    "subject-smith-building": {
+      "atlasCrop": [
+        724,
+        0,
+        1448,
+        543
+      ],
+      "sourceBBox": [
+        44,
+        37,
+        653,
+        508
+      ],
+      "sourceDoorX": 0.49,
+      "worldDoorRatio": 0.5128824476650563,
+      "transparent": 0.2434
+    },
+    "gemshop-building": {
+      "atlasCrop": [
+        0,
+        543,
+        724,
+        1086
+      ],
+      "sourceBBox": [
+        72,
+        21,
+        650,
+        512
+      ],
+      "sourceDoorX": 0.538,
+      "worldDoorRatio": 0.4171322160148976,
+      "transparent": 0.336
+    },
+    "tailor-building": {
+      "atlasCrop": [
+        724,
+        543,
+        1448,
+        1086
+      ],
+      "sourceBBox": [
+        36,
+        33,
+        656,
+        511
+      ],
+      "sourceDoorX": 0.494,
+      "worldDoorRatio": 0.5369458128078818,
+      "transparent": 0.2642
+    }
+  },
+  "art_source": "new host generated quartet, native alpha; registered against existing doors and original Cocos asset canvas"
+}

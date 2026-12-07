@@ -39,11 +39,11 @@
     {
       "id": "scorchingCanyon",
       "name": "火龙峡谷",
-      "enabled": false,
+      "enabled": true,
       "resource": "data/maps/scorching-canyon",
       "minimapTexture": "art/combat-minimap/scorching-canyon",
       "mode": "field",
-      "description": "火龙峡谷暂未开放，当前没有怪物。"
+      "description": "熔岩环绕的峡谷，火蜥蜴、圣殿卫士和巨镰蜘蛛在此出没，四只火龙神镇守峡谷。"
     },
     {
       "id": "mengzhong",
@@ -71,7 +71,7 @@
       "resource": "data/maps/woma-temple",
       "minimapTexture": "art/combat-minimap/woma-temple",
       "mode": "field",
-      "description": "祖玛雕像、卫士与血僵尸游荡在遗迹间。六只黄泉教主分布在东部、北部、西部、西南和东南。",
+      "description": "祖玛雕像、卫士与血僵尸游荡在遗迹间。五只祖玛教主在寺庙各处出没。",
       "background": [
         64,
         60,
@@ -84,7 +84,7 @@
       "sceneName": "六怪动作查看 · 人物无敌",
       "resource": "data/maps/monster-showcase",
       "mode": "arena",
-      "description": "黄泉、牛魔王、祖玛卫士、魔龙、当前沃玛、鹿各一只；仅此地图人物无敌。"
+      "description": "祖玛教主、牛魔王、祖玛卫士、魔龙、当前沃玛、鹿各一只；仅此地图人物无敌。"
     },
     {
       "id": "womaForestTemple",

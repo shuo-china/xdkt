@@ -1,0 +1,24 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "zuma-leader-master-thicker-outline",
+  "subject": "Zuma temple demon hierarch",
+  "identity": "An ochre-bronze, bare-chested temple demon with a small angular face, a muted blue-iron brow with a copper ridge, two tall slender S-curve bone horns, amber eyes, two small lower fangs, single-spike iron shoulder rings, spiked wrist cuffs, a split cinnabar waistcloth, and empty claw hands and bare claw feet.",
+  "pose": "Grounded idle with lightly bent knees, both empty hands visible and both feet planted. Screen-left limbs are closer to camera.",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest, hips, knees and toes",
+  "view": "mildly elevated orthographic front three-quarter view facing diagonally down-right",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../zuma-leader-bold-outline-master-20261130/references/catalog-appr-63.png",
+    "what": "Local Mir atlas appr-63 standing frame, reference for broad identity traits",
+    "copy": "Use the general tall horns, bare chest, shoulder and wrist spikes, waistcloth and clawed feet as design cues."
+  },
+  "style_ref": {
+    "path": "../zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+    "what": "Project Zuma Guardian master, primary camera and rendering reference",
+    "do_not_copy": "muzzle, horns, armor, weapon or costume motifs"
+  }
+}

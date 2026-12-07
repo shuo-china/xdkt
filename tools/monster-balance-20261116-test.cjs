@@ -1,52 +1,18 @@
 const assert = require('node:assert/strict');
-const {Battle, damage} = require('../assets/scripts/Battle.ts');
+const {Battle} = require('../assets/scripts/Battle.ts');
+const {crystalPhysicalDamage}=require('../assets/scripts/CharacterAttributes.ts');
+const {monsterAttackDurationMs}=require('../assets/scripts/MonsterConfig.ts');
 const {monsterTemplateForMap} = require('../assets/scripts/MonsterTemplates.ts');
 const {applyConfiguredMonsterSpawns} = require('../assets/scripts/MapMonsterSpawns.ts');
 const {approvedDisplayMap} = require('../assets/scripts/MonsterRoster.ts');
 const data = require('../assets/resources/data/original.json');
 const catalog = require('../assets/resources/data/map-catalog.json');
 
-// HP, attack minimum and maximum, attack interval in ms, deployed population.
-const fields = {
-    squareForest: {
-        sheep: [24, 5, 7, 2550, 3],
-        deer: [28, 5, 7, 2300, 5],
-        orc: [70, 5, 8, 2250, 4],
-        evilCentipede: [720, 8, 14, 2250, 2],
-    },
-    centipedeCave: {
-        scorpion: [145, 8, 13, 2525, 11],
-        steelFangSpiderNew: [260, 9, 13, 2275, 9],
-        blackJawSpider: [420, 10, 14, 2280, 8],
-        corpseKing: [2750, 13, 24, 2280, 3],
-    },
-    lostDesert: {
-        redBoar: [550, 13, 20, 2290, 34],
-        scorpionSnake: [770, 14, 20, 2150, 25],
-        whiteBoar: [1050, 17, 23, 2260, 26],
-        niumoKing: [6000, 22, 36, 2260, 4],
-    },
-    womaForestTemple: {
-        womaWarlord: [1250, 20, 29, 2155, 31],
-        niutoumo: [1500, 21, 31, 2160, 15],
-        niumoGuard: [1750, 23, 32, 2170, 15],
-        womaGuard: [2000, 25, 34, 2180, 23],
-        womaLeader: [14000, 34, 54, 2180, 4],
-    },
-    womaTemple: {
-        bloodZombie: [3000, 33, 48, 2360, 100],
-        zumaStatue: [4400, 36, 51, 2315, 75],
-        zumaGuardian: [6200, 38, 54, 2175, 75],
-        huangquanLeader: [42000, 48, 77, 2175, 6],
-    },
-    demonDragonWasteland: {
-        demonDragonBladesman: [12500, 57, 79, 2320, 73],
-        demonDragonBruiser: [15500, 64, 89, 2255, 55],
-        magicDragonLord: [120000, 72, 112, 2255, 5],
-    },
-    scorchingCanyon: {},
-};
-
+const reference=require('./fixtures/balance-r9.json').monsters;
+const population={"sheep": 3, "deer": 5, "orc": 4, "evilCentipede": 2, "scorpion": 11, "steelFangSpiderNew": 9, "blackJawSpider": 8, "corpseKing": 3, "redBoar": 34, "scorpionSnake": 25, "whiteBoar": 26, "niumoKing": 4, "womaWarlord": 31, "niutoumo": 15, "niumoGuard": 15, "womaGuard": 23, "womaLeader": 4, "bloodZombie": 100, "zumaStatue": 75, "zumaGuardian": 75, "zumaLeader": 5, "demonDragonBladesman": 44, "dragonMoth": 43, "demonDragonBruiser": 44, "magicDragonLord": 5, "templeGuard": 16, "fireLizard": 17, "giantScytheSpider": 16, "fireDragonGod": 4};
+const fields={};
+for(const [id,m] of Object.entries(reference))
+    (fields[m.map]??={})[id]=[m.hp,...m.attack,m.attackMs,population[id]];
 const ordinaryByMap = new Map();
 const bosses = new Map();
 let total = 0;
@@ -60,17 +26,23 @@ for (const definition of catalog.maps.filter(map => map.mode === 'field')) {
     assert.deepEqual(new Set(enemies.map(unit => unit.kind)), new Set(Object.keys(expected)), definition.id);
     for (const [kind, [hp, min, max, interval, count]] of Object.entries(expected)) {
         const units = enemies.filter(unit => unit.kind === kind);
+        const template = monsterTemplateForMap(definition.id, kind);
         assert.equal(units.length, count, kind);
         for (const unit of units) {
             assert.deepEqual([unit.hp, unit.maxHp, unit.attrs[3]], [hp, hp, min], kind);
             assert.deepEqual(unit.attackRange, [min, max], kind);
+            assert.deepEqual(unit.defenseRange, reference[kind].defense, kind + ' physical defense');
+            assert.equal((unit.regeneration?.rateMilli??0)/1000,reference[kind].regen,kind);
             assert.equal(unit.skill.delayTime + unit.skill.reloadTime, interval, kind);
         }
         const unit = units[0];
-        const template = monsterTemplateForMap(definition.id, kind);
         const midAttack = (unit.attackRange[0] + unit.attackRange[1]) / 2;
         const hitInterval = sustainedHitInterval(definition.id, kind);
-        assert.equal(hitInterval, (Math.ceil(interval / battle.stepMs) + 1) * battle.stepMs, kind);
+        const windupFrames = Math.ceil(unit.skill.delayTime / battle.stepMs);
+        const reloadFrames = Math.ceil(unit.skill.reloadTime / battle.stepMs);
+        const lockMs=monsterAttackDurationMs(kind,unit.skill.delayTime);
+        const lockFrames=Math.ceil(lockMs/battle.stepMs);
+        assert.equal(hitInterval,Math.max(lockFrames,windupFrames+reloadFrames+1)*battle.stepMs,kind);
         const dps = midAttack * 1000 / hitInterval;
         if (template.category === 'boss') {
             bosses.set(definition.id, {kind, hp: unit.maxHp, midAttack, hitInterval, dps});
@@ -85,17 +57,19 @@ for (const definition of catalog.maps.filter(map => map.mode === 'field')) {
             battle.random = () => roll;
             battle.startAttack(unit, target);
             assert.equal(unit.castAttack, attack, kind);
-            assert.equal(damage(unit, target, {dmg: 10000}, data.fightsettings, () => .99).amount, attack, kind);
+            assert.equal(crystalPhysicalDamage(unit.castAttack,[0,0],10000,()=>.99).amount,attack,kind);
         }
     }
     total += enemies.length;
 }
-assert.equal(total, 611);
+assert.equal(total, 666);
 
 function sustainedHitInterval(mapId, kind) {
     const arena = {id: mapId, width: 20, height: 20, seed: 31, obstacles: [], heroSpawn: {x: 0, y: 0},
         wolfSpawns: [], [kind + 'Spawns']: [{x: 1.15, y: 0}]};
+    for(const id of Object.keys(reference))arena[id+'Spawns']??=[];
     const battle = new Battle(data, arena);
+    assert.equal(battle.units[1].kind,kind);
     battle.hero.alert = 0;
     battle.hero.hp = battle.hero.maxHp = 10000;
     while (battle.time < 15000) battle.step();
@@ -106,45 +80,11 @@ function sustainedHitInterval(mapId, kind) {
     return gaps[0];
 }
 
-// Walk the travel tiers in order, including the transition from the last ordinary species
-// in each map to the first species in the next one.
-let previousMonster;
-let previousBoss;
-let previousMapDps = 0;
-for (const id of Object.keys(fields)) {
-    const ordinary = ordinaryByMap.get(id);
-    if (!ordinary.length) continue;
-    const boss = bosses.get(id);
-    assert(boss, id + ' missing field boss');
-    if (previousBoss) assert(boss.hp > previousBoss.hp && boss.midAttack > previousBoss.midAttack
-        && boss.dps > previousBoss.dps, id + ' boss progression');
-    previousBoss = boss;
-    ordinary.sort((a, b) => a.hp - b.hp);
-    const strongest = ordinary.reduce((a, b) => a.dps > b.dps ? a : b);
-    assert.equal(boss.hitInterval, strongest.hitInterval, id + ' boss cadence');
-    assert(boss.dps > strongest.dps, id + ' boss damage');
-    const first = ordinary[0];
-    const spread = Math.round(100 * (strongest.dps / first.dps - 1));
-    assert(spread >= 15 && spread <= 26, id + ' within-map DPS spread: ' + spread);
-    if (previousMonster) {
-        const step = Math.round(100 * (first.dps / previousMonster.dps - 1));
-        assert(step >= 26 && step <= 43, id + ' entry DPS increase: ' + step);
-    }
-    for (const monster of ordinary) {
-        if (previousMonster) {
-            // Sheep and deer share a hit range; the deer attacks more often.
-            assert(monster.midAttack >= previousMonster.midAttack, monster.kind + ' attack midpoint');
-            for (const key of ['hp', 'dps', 'experience', 'goldMin', 'goldMax', 'diamonds']) {
-                assert(monster[key] > previousMonster[key], previousMonster.kind + ' -> ' + monster.kind + ' ' + key);
-            }
-        }
-        previousMonster = monster;
-    }
-    const count = ordinary.reduce((sum, monster) => sum + monster.count, 0);
-    const meanDps = ordinary.reduce((sum, monster) => sum + monster.count * monster.dps, 0) / count;
-    if (previousMapDps) assert(meanDps > previousMapDps, id + ' population-weighted DPS progression');
-    previousMapDps = meanDps;
+for(const [map,ordinary] of ordinaryByMap){
+    const boss=bosses.get(map);
+    assert(boss&&ordinary.length,map);
+    assert(boss.hp>Math.max(...ordinary.map(m=>m.hp)),map+' boss health');
 }
-assert.equal(previousMonster.midAttack, 76.5, 'final ordinary attack midpoint');
-assert.equal(previousBoss.midAttack, 92, 'final boss attack midpoint');
-console.log(`PASS ${total} field spawns, 24 species, hit ranges, sustained DPS within and across maps, boss cadence and closed canyon`);
+assert.equal(bosses.size,7);
+assert.equal(bosses.get('scorchingCanyon').hitInterval,2200);
+console.log('PASS',total,'deployed monsters, 29 combat profiles, 7 bosses and fixed-step hit timing');

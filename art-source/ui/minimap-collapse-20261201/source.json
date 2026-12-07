@@ -1,0 +1,33 @@
+{
+  "revision": "minimap-collapse-20261201",
+  "selectedConcept": "selected-2.png",
+  "selectedImageSha256": "4cbbe4b8b45af73f04c0408034e1883b067a1b4ede359beb4e94fb58582447d9",
+  "sourceTool": "built-in ImageGen",
+  "sourceCanvas": [
+    853,
+    1844
+  ],
+  "sourceCropXywh": [
+    719,
+    566,
+    114,
+    42
+  ],
+  "runtimeResource": "assets/resources/art/combat-minimap/collapse-tab.png",
+  "runtimeSha256": "a4fb0d4eae8580457d67b4775fb3a3804454b676e42a727aa43dd1dd3d8d4d70",
+  "runtimeSize": [
+    114,
+    42
+  ],
+  "method": "Isolate the selected tab, keep its original caption and brown face, and remove the selected mockup border. The runtime draws the same sliced frame used by the expanded minimap over the face.",
+  "receipts": [
+    {
+      "master": "art-source/ui/minimap-collapse-20261201/collapse-tab.png",
+      "runtime": "assets/resources/art/combat-minimap/collapse-tab.png",
+      "sha256": "a4fb0d4eae8580457d67b4775fb3a3804454b676e42a727aa43dd1dd3d8d4d70"
+    }
+  ],
+  "originalTabExtraction": "selected-tab.png",
+  "originalTabSha256": "bb995bda3297dc01fa742a6600dcad720bf5f10a99431036c82fe1619e091884",
+  "sharedRim": "assets/resources/art/combat-minimap/skin.png"
+}

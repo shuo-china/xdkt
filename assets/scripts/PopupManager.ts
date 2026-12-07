@@ -1,4 +1,6 @@
 import { EquipmentIcons } from './EquipmentIcons';
+import { AssetScope } from './AssetScope';
+import { BestiaryArt, MonsterBestiaryPanel } from './MonsterBestiaryPanel';
 import { Color, director, Director, Graphics, Label, Mask, Node, UITransform } from 'cc';
 import { Slot } from './Equipment';
 import { PopupPresentation } from './PopupPresentation';
@@ -15,9 +17,10 @@ import { EquipmentRecycleAssets } from './EquipmentRecycleAssets';
 import { EquipmentRecyclePanel } from './EquipmentRecyclePanel';
 import { EquipmentEnhancementAssets } from './EquipmentEnhancementAssets';
 import { EquipmentEnhancementPanel } from './EquipmentEnhancementPanel';
+import { WeaponLuckPanel } from './WeaponLuckPanel';
 import { BackpackPanel } from './BackpackPanel';
 import { BACKPACK_GRID_CELL, BACKPACK_GRID_STEP, BACKPACK_GRID_WIDTH } from './BackpackIconLayout';
-import { ModalTemplateAssets } from './ModalTemplate';
+import { ModalTemplateAssets, watchModalCanvas } from './ModalTemplate';
 import { EquipmentShop, ShopCategory } from './EquipmentShop';
 
 const EQUIPMENT_CATEGORIES=['all',...ITEM_KINDS] as const;
@@ -27,7 +30,9 @@ type EquipmentCategory=(typeof EQUIPMENT_CATEGORIES)[number];
 const NAVIGATION_SHADE_ALPHA=90;
 
 export class PopupManager {
-    private townFunction:'strengthen'|'bloodstone'|'membership'|'recycle'|null=null;
+    private townFunction:'strengthen'|'bloodstone'|'membership'|'weapon-luck'|null=null;
+    private luckPanel:WeaponLuckPanel;
+    private luckListOffset=0;
     readonly state=new PopupState();readonly root:Node;readonly detailRoot:Node;
     phase:'idle'|'ready'='idle';category:EquipmentCategory='all';
     skin:PopupSkin|null=null;grid:EquipmentGrid;preview:CharacterPreview;
@@ -36,6 +41,8 @@ export class PopupManager {
     private bloodstoneUpgrade:BloodstoneUpgradePanel;
     private membershipUpgrade:MembershipUpgradePanel;
     private recyclePanel:EquipmentRecyclePanel;private recycleAssets:EquipmentRecycleAssets;
+    private bestiary:MonsterBestiaryPanel;private bestiaryArt:BestiaryArt;
+    private bestiaryOwner:AssetScope|null=null;
     private enhancementPanel:EquipmentEnhancementPanel;private enhancementAssets:EquipmentEnhancementAssets;
     private main:ReferencePopup;
     private presentation:PopupPresentation;
@@ -58,7 +65,13 @@ export class PopupManager {
     constructor(private game:any,readonly equipment:EquipmentStore,readonly settings:CombatSettingsStore,
         readonly pause:PauseController,private messages:TopMessageToast,private closeDebug:()=>void,
         private pageChanged?:(page:PopupPage|null,opener:string|null)=>void){
-        this.root=uiNode('PopupLayer',game.hud);this.root.setSiblingIndex(0);
+        this.root=uiNode('PopupLayer',game.hud);
+        if(game.minimap){
+            // Keep expanded field maps in the HUD behind the popup; the nav close button stays above it.
+            const nav=game.bottomNavigation.root;
+            game.topHud.root.setSiblingIndex(nav.getSiblingIndex());
+            this.root.setSiblingIndex(nav.getSiblingIndex());
+        }else this.root.setSiblingIndex(0);
         this.shade=shade('PopupShade',this.root,720,1280);tap(this.shade,()=>this.back());
         this.detailRoot=uiNode('PopupDetailLayer',game.hud);this.detailShade=shade('DetailShade',this.detailRoot,720,1280);tap(this.detailShade,()=>this.back());
         this.root.active=false;this.detailRoot.active=false;
@@ -66,7 +79,7 @@ export class PopupManager {
             const t=game.hud.getComponent(UITransform);
             if(t.width!==this.width||t.height!==this.height){this.width=t.width;this.height=t.height;this.layout();}
             if(this.state.page==='character'&&this.phase==='ready')this.character?.refresh();
-            this.skin?.alignEquipmentFrames();
+            if(this.state.page)this.skin?.alignEquipmentFrames();
             this.updateModalVisibility();
         };
         director.on(Director.EVENT_BEFORE_DRAW,this.align);this.align();
@@ -76,22 +89,24 @@ export class PopupManager {
     async prepare(icons:EquipmentIcons){
         const assets=await Promise.allSettled([
             PopupSkin.load(icons),ModalTemplateAssets.load(),EquipmentDetailAssets.load(),
-            EquipmentRecycleAssets.load(),EquipmentEnhancementAssets.load(),
+            EquipmentRecycleAssets.load(),EquipmentEnhancementAssets.load(),WeaponLuckPanel.loadStrip(),
         ] as const);
         const failure=assets.find(result=>result.status==='rejected');
         if(this.disposed||failure){
-            for(const result of assets)if(result.status==='fulfilled')result.value.destroy();
+            for(const result of assets)if(result.status==='fulfilled')result.value?.destroy();
             throw failure?.status==='rejected'?failure.reason:new Error('UI disposed');
         }
-        const [skin,modal,detail,recycle,enhancement]=assets.map(result=>result.status==='fulfilled'?result.value:null) as
-            [PopupSkin,ModalTemplateAssets,EquipmentDetailAssets,EquipmentRecycleAssets,EquipmentEnhancementAssets];
+        const [skin,modal,detail,recycle,enhancement,luckStrip]=assets.map(result=>result.status==='fulfilled'?result.value:null) as
+            [PopupSkin,ModalTemplateAssets,EquipmentDetailAssets,EquipmentRecycleAssets,EquipmentEnhancementAssets,Awaited<ReturnType<typeof WeaponLuckPanel.loadStrip>>];
+        skin.frames['gear-affix-dot']=detail.frames['affix-dot'];
         this.skin=skin;this.modalAssets=modal;this.detailAssets=detail;this.recycleAssets=recycle;this.enhancementAssets=enhancement;
         this.build();
+        this.luckPanel=new WeaponLuckPanel(this.root,skin,modal,luckStrip,this.equipment,this.messages,()=>this.close());
         this.applyModalTemplates();
         this.phase='ready';
         return this.modalAssets;
     }
-    openTownFunction(id:'strengthen'|'bloodstone'|'membership'|'recycle',presentation:PopupPresentation={}){
+    openTownFunction(id:'strengthen'|'bloodstone'|'membership'|'weapon-luck',presentation:PopupPresentation={}){
         this.shopCategory=null;return this.present(id==='membership'?'shop':'equipment',{...presentation,origin:presentation.origin||'npc'},id,null);
     }
     openEquipmentShop(category:ShopCategory){
@@ -101,7 +116,9 @@ export class PopupManager {
         this.shopCategory=null;return this.present(page,presentation,null,opener);
     }
     private present(page:PopupPage,presentation:PopupPresentation,townFunction:typeof this.townFunction,opener:string|null){
-        if(this.disposed||this.phase!=='ready'||this.game.townModalOpen||!['character','equipment','skills','backpack','shop'].includes(page))return;
+        if(this.disposed||this.phase!=='ready'||this.game.townModalOpen||!['character','equipment','skills','backpack','shop','recycle','bestiary'].includes(page))return;
+        if(page==='bestiary'&&this.game.map.id!=='mengzhong')return;
+        if(page!=='bestiary')this.releaseBestiary();
         this.townFunction=townFunction;
         this.presentation={...presentation,origin:opener==='navigation'?'navigation':presentation.origin||'scene'};
         this.layoutShade();
@@ -113,30 +130,57 @@ export class PopupManager {
         this.membershipUpgrade?.hide();
         this.recyclePanel?.hide();
         this.enhancementPanel?.hide();
+        this.luckPanel?.hide();
         this.backpack?.hide();
         (window as any).__project?.setPopupVisible(true);
         this.pageChanged?.(page,opener);
         this.main.modal.heading.string=this.pageTitle();
+        if(page==='bestiary'){
+            this.showPage();this.main.root.active=false;return this.openBestiary();
+        }
+        if(townFunction==='weapon-luck'){
+            this.showPage();this.main.root.active=false;
+            this.luckListOffset=0;this.showLuckWeaponList();return;
+        }
         this.main.root.active=page!=='character';
         if(!this.equipment.economy&&!this.unsubscribe.length)this.unsubscribe=[this.equipment.subscribe(()=>this.refresh())];
         this.showPage();this.layout();this.refresh();
         if(townFunction==='strengthen')this.showEquipmentEnhancement();
-        else if(townFunction==='recycle')this.showEquipmentRecycle();
         else if(townFunction==='membership')this.showMembershipUpgrade();
         else if(townFunction==='bloodstone'){
             if(this.equipment.get('bloodstone'))this.showBloodstoneUpgrade();
             else this.notify('当前没有佩戴魔血石','warning');
         }
     }
+    private async openBestiary(){
+        if(this.bestiaryOwner)return;
+        const owner=this.bestiaryOwner=new AssetScope();
+        try{
+            const art=await BestiaryArt.load(owner);
+            if(this.bestiaryOwner!==owner){art.destroy();return;}
+            this.bestiaryArt=art;
+            this.bestiary=new MonsterBestiaryPanel(this.root,art,this.modalAssets,this.game.economy,()=>this.close(),message=>this.notify(message,'warning'));
+            watchModalCanvas(this.bestiary.root,()=>this.layout());
+            this.bestiary.show();this.layout();
+        }catch(error){
+            if(this.bestiaryOwner===owner){this.close();this.notify('图鉴加载失败，请重试','warning');}
+        }
+    }
+    private releaseBestiary(){
+        if(!this.bestiaryOwner)return;
+        this.bestiary?.hide();this.bestiary?.root.destroy();this.bestiary=null;
+        this.bestiaryArt?.destroy();this.bestiaryArt=null;
+        this.bestiaryOwner.close();this.bestiaryOwner=null;
+    }
     private pageTitle(){
         if(this.state.page==='shop'&&this.shopCategory)return {weapon:'武器商店',armor:'衣服商店',accessory:'饰品商店'}[this.shopCategory];
-        return {character:'人物',equipment:'装备',skills:'技能',backpack:'背包',shop:'商店'}[this.state.page];
+        return {character:'人物',equipment:'装备',skills:'技能',backpack:'背包',shop:'商店',recycle:'装备回收',bestiary:'怪物图鉴'}[this.state.page];
     }
     private applyModalTemplates(){
         if(!this.main)return;
         this.detail.setModalTemplate(this.modalAssets,()=>this.back());
         this.bloodstoneUpgrade.setModalTemplate(this.modalAssets);this.membershipUpgrade.setModalTemplate(this.modalAssets);
-        this.enhancementPanel?.setModalTemplate(this.modalAssets);this.recyclePanel?.setModalTemplate(this.modalAssets);
+        this.enhancementPanel?.setModalTemplate(this.modalAssets);
         const hide=new Set(['ShopTitle','CharacterTitle','SkillsTitle','BackpackTitle']);
         const light=new Set(['BackpackSubtitle','BackpackCount','BackpackEmptyTitle','BackpackEmptyHint','SkillsPreviewLabel','SkillsHeading']);
         for(const label of this.main.root.getComponentsInChildren(Label)){
@@ -145,12 +189,14 @@ export class PopupManager {
         }
     }
     private updateModalVisibility(){
+        if(this.luckPanel?.active){this.main.root.active=false;this.detailRoot.active=false;return;}
+        if(this.state.page==='bestiary'){this.main.root.active=false;this.detailRoot.active=false;return;}
         if(this.phase==='ready'&&this.bloodstoneUpgrade?.active&&this.main){this.main.root.active=false;this.detailRoot.active=false;return;}
         if(this.phase==='ready'&&this.state.page==='character'&&this.main){this.main.root.active=false;return;}
         if(this.phase==='ready'&&this.membershipUpgrade?.active&&this.main){this.main.root.active=false;this.detailRoot.active=false;return;}
         if(!this.modalStyle&&this.phase==='ready'&&this.state.page&&this.main)this.main.root.active=true;
         if(!this.modalStyle||this.phase!=='ready'||!this.state.page||!this.main)return;
-        this.main.root.active=(!this.state.detail||!!this.shopCategory)&&!this.membershipUpgrade?.active&&!this.recyclePanel?.active&&!this.enhancementPanel?.active&&!this.bloodstoneUpgrade?.active;
+        this.main.root.active=(!this.state.detail||!!this.shopCategory)&&!this.membershipUpgrade?.active&&!this.enhancementPanel?.active&&!this.bloodstoneUpgrade?.active;
         this.detailRoot.active=!!this.state.detail&&!this.bloodstoneUpgrade?.active;
     }
     private build(){
@@ -168,7 +214,7 @@ export class PopupManager {
         this.shopPage=uiNode('ShopPage',this.main.content);
         this.character=new CharacterPanel(this.root,skin,this.game,this.modalAssets,()=>this.back());
         this.backpack=new BackpackPanel(this.main.content,this.game.hud,skin,this.game.inventory,this.equipment,()=>this.back(),this.modalAssets);
-        this.preview=new CharacterPreview(this.equipmentPage,this.game);
+        this.preview=new CharacterPreview(this.equipmentPage,this.game,1.05);
         this.preview.root.setPosition(-14,-240);
         // Keep the worn equipment together beside the character preview.
         const slots:Slot[][]=[
@@ -190,7 +236,7 @@ export class PopupManager {
         this.buildSkills();
         this.shopStall=skin.image('ShopStall',this.shopPage,'shop-unavailable-stall',0,-260,450,416);
         this.shopCaption=uiText('ShopComingSoon',this.shopPage,'敬请期待',0,-484,31,320,new Color(91,49,19)).node;
-        this.recyclePanel=new EquipmentRecyclePanel(this.game.hud,skin,this.recycleAssets,this.equipment,this.messages,()=>this.back());
+        this.recyclePanel=new EquipmentRecyclePanel(this.main.content,skin,this.recycleAssets,this.equipment,this.messages,()=>this.layout());
         this.enhancementPanel=new EquipmentEnhancementPanel(this.game.hud,skin,this.enhancementAssets,this.equipment,this.messages,
             ()=>this.game.battle.attributeProfile,()=>this.closeEquipmentEnhancement());
         this.setCategory(this.category,false);
@@ -208,6 +254,7 @@ export class PopupManager {
         this.character.stop();if(this.state.page==='character')this.character.show();
         this.grid.stop();this.skills.stop();if(this.state.page==='skills')this.skills.show();
         if(this.state.page==='equipment')this.setCategory(this.category,false);
+        if(this.state.page==='recycle')this.recyclePanel.show();
     }
     private get bottomInset(){
         const inset=this.presentation?.bottomInset;
@@ -219,9 +266,12 @@ export class PopupManager {
     private layout(){
         const w=this.width||720,h=this.height||1280;this.layoutShade();resizeShade(this.detailShade,w,h);
         if(!this.main||!this.state.page)return;
+        if(this.luckPanel?.active){this.luckPanel.layout(w,h);return;}
+        if(this.state.page==='bestiary'){this.bestiary?.layout(w,h);return;}
         const catalog=this.state.page==='shop'&&!!this.shopCategory;
         let preferredHeight:number;
-        if(catalog)preferredHeight=this.equipmentShop.listHeight(720);
+        if(this.state.page==='recycle')preferredHeight=this.recyclePanel.preferredHeight(720);
+        else if(catalog)preferredHeight=this.equipmentShop.listHeight(720);
         else if(this.state.page==='skills')preferredHeight=this.skills.preferredHeight(this.modalStyle?720:undefined);
         else if(this.state.page==='shop'){
             const stall=this.shopStall.getComponent(UITransform).getBoundingBox(),caption=this.shopCaption.getComponent(UITransform).getBoundingBox();
@@ -231,6 +281,10 @@ export class PopupManager {
         }
         const height=this.main.layout(w,h,this.state.page,this.presentation,preferredHeight,catalog);
         const bodyWidth=this.main.usableWidth/this.main.content.scale.x;
+        if(this.state.page==='recycle'){
+            this.recyclePanel.layout(bodyWidth,height);
+            return;
+        }
         if(this.state.page==='skills'){
             this.skills.layout(height,this.modalStyle?bodyWidth:undefined);
             return;
@@ -276,7 +330,6 @@ export class PopupManager {
         this.detail.layout(w,h,this.bottomInset);
         this.bloodstoneUpgrade.layout(w,h,this.bottomInset);
         this.membershipUpgrade.layout(w,h,this.bottomInset);
-        this.recyclePanel?.layout(w,h);
         this.enhancementPanel?.layout(w,h);
         this.skin!.alignEquipmentFrames();
         if(this.state.detail)this.renderDetail();
@@ -297,6 +350,8 @@ export class PopupManager {
     }
     refresh(){
         if(!this.main||!this.state.page||this.phase!=='ready')return;
+        if(this.luckPanel?.active)return this.luckPanel.refresh();
+        if(this.state.page==='bestiary'){this.bestiary?.refresh();return;}
         if(this.game.economy&&this.state.detail?.itemId.startsWith('recovery-stone-')){
             const stone=this.equipment.get('bloodstone');this.state.detail.itemId=stone.id;this.selectedItemId=stone.id;
         }
@@ -313,6 +368,7 @@ export class PopupManager {
         if(this.state.detail)return this.renderDetail();
         switch(this.state.page){
             case 'equipment':
+                // The slots beside the character already identify these items as worn.
                 this.worn.forEach(({slot,cell})=>cell.bind(slot?this.equipment.get(slot)||null:null,false,false,slot?slot.replace(/Left|Right/,'') as ItemKind:undefined,!slot));
                 this.preview.refresh();
                 this.grid.setItems(this.inventoryItems(this.category),this.grid.getOffset());
@@ -338,8 +394,20 @@ export class PopupManager {
     }
     private renderDetail(){
         if(!this.detail||!this.state.detail)return;
-        const item=this.equipment.findItem(this.state.detail!.itemId);if(!item){this.back();return;}
-        this.detail.bind(item,this.game.battle.attributeProfile,this.detailActions(item),this.equipment.characterLevel);this.detailNodes=[this.detail.design];
+        const item=this.equipment.findItem(this.state.detail.itemId);if(!item){this.back();return;}
+        const canLock=this.state.page==='equipment'&&item.economyItem&&item.kind!=='bloodstone';
+        this.detail.bind(item,this.game.battle.attributeProfile,this.detailActions(item),this.equipment.characterLevel,
+            this.state.page!=='shop'&&this.equipment.equippedSlots(item.id).length>0,
+            canLock?()=>this.toggleDetailLock(item.id):null);
+        this.detailNodes=[this.detail.design];
+    }
+    private toggleDetailLock(id:string){
+        const economy=this.equipment.economy;
+        if(!economy||this.state.page!=='equipment'||this.state.detail?.itemId!==id)return;
+        const item=economy.ownedItem(id);
+        if(!item||item.kind==='bloodstone')return;
+        try{economy.setEquipmentLocked(id,!item.locked);}
+        catch(error){this.detail.showNotice(error instanceof Error?error.message:String(error),'warning');}
     }
     /** CommonEquipTips keeps equipment actions on its detail footer. */
     private detailActions(item:EquipmentItem):EquipmentDetailAction[]{
@@ -351,10 +419,8 @@ export class PopupManager {
                 if(this.state.page!=='shop'||this.state.detail?.itemId!==item.id)return;
                 try{economy.buyEquipment(item.id);}
                 catch(error){this.detail.showNotice(error instanceof Error?error.message:String(error),'warning');return;}
-                if(item.kind==='weapon'){
-                    this.back();
-                    this.notify('购买成功');
-                }else this.detail.showNotice('购买成功');
+                this.back();
+                this.notify('购买成功');
             }});return actions;
         }
         const accessory=item.kind==='bracelet'||item.kind==='ring';
@@ -395,21 +461,27 @@ export class PopupManager {
         this.membershipUpgrade.show();this.membershipUpgrade.layout(this.width||720,this.height||1280,this.bottomInset);
         this.main.root.active=false;
     }
-    showEquipmentRecycle(){
-        if(this.phase!=='ready'||this.state.page!=='equipment'||this.state.detail||this.enhancementPanel.active)return;
-        this.messages.dismiss(this);this.grid.stop();this.main.root.active=false;
-        this.recyclePanel.show();this.recyclePanel.layout(this.width||720,this.height||1280);
-    }
     showEquipmentEnhancement(){
-        if(this.phase!=='ready'||this.state.page!=='equipment'||this.state.detail||this.recyclePanel.active)return;
+        if(this.phase!=='ready'||this.state.page!=='equipment'||this.state.detail)return;
         this.messages.dismiss(this);this.grid.stop();this.main.root.active=false;
         this.enhancementPanel.show();this.enhancementPanel.layout(this.width||720,this.height||1280);
     }
+    private showLuckWeaponList(){
+        this.luckPanel.hide();
+        this.enhancementPanel.show({title:'提升幸运',onSelect:(id,offset)=>{
+            this.luckListOffset=offset;
+            this.enhancementPanel.hide();
+            this.luckPanel.show(id);this.layout();
+        }},this.luckListOffset);
+        this.enhancementPanel.layout(this.width||720,this.height||1280);
+    }
     private closeEquipmentEnhancement(){this.close();}
     back(){
+        if(this.luckPanel?.active){this.showLuckWeaponList();return;}
+        if(this.state.page==='bestiary'&&this.bestiary?.entryOpen){this.bestiary.back();return;}
         if(this.enhancementPanel?.active){this.enhancementPanel.back();return;}
         if(this.backpack?.detailOpen){this.backpack.closeDetail();return;}
-        if(this.recyclePanel?.active){if(this.townFunction==='recycle'){this.close();return;}this.recyclePanel.hide();this.main.root.active=true;this.refresh();return;}
+        if(this.state.page==='recycle'&&this.recyclePanel.settingsOpen){this.recyclePanel.backToManual();return;}
         if(this.membershipUpgrade?.active){
             if(this.townFunction==='membership'){this.close();return;}
             this.membershipUpgrade.hide();this.updateModalVisibility();return;
@@ -422,9 +494,11 @@ export class PopupManager {
         this.close();
     }
     close(){
+        this.releaseBestiary();
         this.messages.dismiss(this);
         this.townFunction=null;this.shopCategory=null;this.equipmentShop?.stop();
         this.enhancementPanel?.hide();
+        this.luckPanel?.hide();
         this.backpack?.hide();
         this.recyclePanel?.hide();
         this.bloodstoneUpgrade?.hide();
@@ -439,7 +513,7 @@ export class PopupManager {
         (window as any).__project?.setPopupVisible(false);
         (document.getElementById('GameCanvas') as HTMLCanvasElement)?.focus();
     }
-    snapshot(){return {page:this.state.page,detail:this.state.detail,depth:this.state.depth+(this.backpack?.detailOpen?1:0)+(this.bloodstoneUpgrade?.active&&this.townFunction!=='bloodstone'?1:0)+(this.membershipUpgrade?.active?1:0)+(this.recyclePanel?.active?1:0)+(this.enhancementPanel?.active?(this.enhancementPanel.detailOpen?2:1):0),enhancement:this.enhancementPanel?.snapshot()||null,backpack:this.state.page==='backpack'?this.backpack?.snapshot():null,recycle:this.recyclePanel?.snapshot()||null,bloodstoneUpgrade:this.bloodstoneUpgrade?.snapshot()||null,membershipUpgrade:this.membershipUpgrade?.snapshot()||null,phase:this.phase,category:this.category,character:this.state.page==='character'?this.character?.snapshot():null,
+    snapshot(){return {page:this.state.page,weaponLuck:this.luckPanel?.snapshot()??null,weaponLuckList:this.townFunction==='weapon-luck'&&this.enhancementPanel?.pickingWeapon?this.enhancementPanel.snapshot():null,bestiary:this.bestiary?.snapshot()??null,detail:this.state.detail,depth:this.state.depth+(this.bestiary?.entryOpen?1:0)+(this.backpack?.detailOpen?1:0)+(this.bloodstoneUpgrade?.active&&this.townFunction!=='bloodstone'?1:0)+(this.membershipUpgrade?.active?1:0)+(this.recyclePanel?.settingsOpen?1:0)+(this.enhancementPanel?.active?(this.enhancementPanel.detailOpen?2:1):0),enhancement:this.enhancementPanel?.snapshot()||null,backpack:this.state.page==='backpack'?this.backpack?.snapshot():null,recycle:this.recyclePanel?.snapshot()||null,bloodstoneUpgrade:this.bloodstoneUpgrade?.snapshot()||null,membershipUpgrade:this.membershipUpgrade?.snapshot()||null,phase:this.phase,category:this.category,character:this.state.page==='character'?this.character?.snapshot():null,
         skills:this.state.page==='skills'?this.skills?.snapshot():null,detailView:this.state.detail?this.detail?.snapshot():null,selectedItemId:this.selectedItemId,
         visibleIds:this.grid?.cells.filter(c=>c.root.active).map(c=>c.item?.id)||[],scroll:this.grid?.getOffset()||0,
         worn:this.worn.map(v=>({slot:v.slot||'reserved',item:v.cell.item?.id||null})),poolSize:this.grid?.cells.length||0};}
@@ -447,6 +521,7 @@ export class PopupManager {
         this.close();this.disposed=true;
         director.off(Director.EVENT_BEFORE_DRAW,this.align);document.removeEventListener('keydown',this.escape,true);
         this.recyclePanel?.destroy();this.recycleAssets?.destroy();
+        this.luckPanel?.destroy();
         this.enhancementPanel?.destroy();this.enhancementAssets?.destroy();this.modalAssets?.destroy();
         this.backpack?.destroy();
         this.membershipUpgrade?.destroy();this.bloodstoneUpgrade?.destroy();this.skills?.destroy();this.character?.destroy();this.root.destroy();this.detailRoot.destroy();this.skin?.destroy();this.detailAssets?.destroy();

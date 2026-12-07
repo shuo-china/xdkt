@@ -15,7 +15,7 @@ Crystal 源码仅作为机制参考，本项目的会员、元宝价格、强化
 
 ## 验证
 `node tools/crystal-combat-corrections-test.cjs`：防御、技能、600秒会员计时、移动取消、存档、价格与累计。
-`node tools/enhancement-unlimited-test.cjs`、`node tools/equipment-balance-regression-test.cjs`、`node tools/monster-rewards-20261116-test.cjs`、`node tools/equipment-drop-tables-20261116-test.cjs`：强化、装备、奖励及24万掉落样本。
+`node tools/enhancement-unlimited-test.cjs`、`node tools/equipment-attributes-20261116-test.cjs`、`node tools/monster-rewards-20261116-test.cjs`、`node tools/equipment-drop-tables-20261116-test.cjs`：强化、装备、奖励及24万掉落样本。
 
 22种怪×1/10/20/30/50级×10种子的单挑对照表明：初始木剑布衣、1HP/秒回血、无主动技能，无会员无强化情况下，1级森林三怪仍全部胜；10级蝎子仍全部胜。低防硬扛跨级怪更脆，高防的作用恢复。30级无强化天龙整套、一级血石对沃玛教主从旧公式0/10胜变成新公式10/10胜。此为平地贴身模型，不代表真实玩家跑路/多怪围攻效率。
 

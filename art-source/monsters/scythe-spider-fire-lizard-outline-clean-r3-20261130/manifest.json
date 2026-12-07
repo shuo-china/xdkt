@@ -1,0 +1,169 @@
+{
+  "revision": "scythe-spider-fire-lizard-outline-clean-r3-20261130",
+  "status": "outline-cleaned-masters-for-review",
+  "route": "built-in image_gen",
+  "art_source": "host_image",
+  "imageCalls": 2,
+  "size": [
+    1254,
+    1254
+  ],
+  "format": "RGBA PNG",
+  "scope": "thicker and cleaner dark outlines on the original two static masters",
+  "masters": [
+    {
+      "id": "scythe-spider",
+      "original": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/scythe-spider-master.png",
+        "sha256": "aa0ce4336bd0e8316daf0c1eb47841ffbca09b5d66dda4aee9941622b08255ad"
+      },
+      "strokeGuide": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/scythe-spider-master.png",
+        "sha256": "28cdf6bc2f5a3756f74a8ccdbed10ec5da80b5ad1b5d26f7e45dc62c5b8a96bd"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-clean-r3-20261130/scythe-spider-cleanup-prompt.txt",
+        "sha256": "28350c4f22153b7a3b35350fe9cfb976f0b1c5d6d10ca53d5d4b236c2b21a346"
+      },
+      "asset": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-clean-r3-20261130/scythe-spider-master.png",
+        "sha256": "cd4f42ae81ecb034ee92aa1759c3d299da684d3ace7bc6b5a08da470383d2832"
+      },
+      "imageQA": {
+        "original": {
+          "bboxAlpha128": [
+            53,
+            227,
+            1213,
+            1114
+          ],
+          "priorSilhouetteRetained": 1.0,
+          "outlineAdditionPx": 0,
+          "outlineAdditionP95DistancePx": 0,
+          "darkPixelShareIn15PxInnerBorder": 0.569,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 0,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 1,
+          "farExteriorPixelsAlphaAtLeast3": 2
+        },
+        "outlineGuide": {
+          "bboxAlpha128": [
+            50,
+            224,
+            1218,
+            1122
+          ],
+          "priorSilhouetteRetained": 1.0,
+          "outlineAdditionPx": 30511,
+          "outlineAdditionP95DistancePx": 5.0,
+          "darkPixelShareIn15PxInnerBorder": 0.7476,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 2,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 1,
+          "farExteriorPixelsAlphaAtLeast3": 7
+        },
+        "selected": {
+          "bboxAlpha128": [
+            48,
+            222,
+            1220,
+            1127
+          ],
+          "priorSilhouetteRetained": 0.999951,
+          "outlineAdditionPx": 40871,
+          "outlineAdditionP95DistancePx": 6.08,
+          "darkPixelShareIn15PxInnerBorder": 0.8438,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 0,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 1,
+          "farExteriorPixelsAlphaAtLeast3": 18
+        }
+      }
+    },
+    {
+      "id": "frenzied-fire-lizard",
+      "original": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "ab6fc2c59884b7a428a0983a10cc65b613824ef783391efd4397fdc27969ef1a"
+      },
+      "strokeGuide": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "c9a1df2a99883ff0f50051bd73e2fb3a285a9674cbe9131a251c1f0b8f39067c"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-clean-r3-20261130/frenzied-fire-lizard-cleanup-prompt.txt",
+        "sha256": "6eb68890f2080789f72e009631cf5422b680a253cccee145b2f35f997da446f6"
+      },
+      "asset": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-clean-r3-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "c1621aaf0a3d0078ce3b1429eb8c1b0974026d8262f912b9039d2fe1f2101d1f"
+      },
+      "imageQA": {
+        "original": {
+          "bboxAlpha128": [
+            21,
+            309,
+            1198,
+            956
+          ],
+          "priorSilhouetteRetained": 1.0,
+          "outlineAdditionPx": 0,
+          "outlineAdditionP95DistancePx": 0,
+          "darkPixelShareIn15PxInnerBorder": 0.4955,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 1,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 0,
+          "farExteriorPixelsAlphaAtLeast3": 0
+        },
+        "outlineGuide": {
+          "bboxAlpha128": [
+            18,
+            304,
+            1204,
+            962
+          ],
+          "priorSilhouetteRetained": 0.999997,
+          "outlineAdditionPx": 29024,
+          "outlineAdditionP95DistancePx": 5.0,
+          "darkPixelShareIn15PxInnerBorder": 0.7295,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 0,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 0,
+          "farExteriorPixelsAlphaAtLeast3": 0
+        },
+        "selected": {
+          "bboxAlpha128": [
+            16,
+            303,
+            1203,
+            963
+          ],
+          "priorSilhouetteRetained": 1.0,
+          "outlineAdditionPx": 34032,
+          "outlineAdditionP95DistancePx": 5.66,
+          "darkPixelShareIn15PxInnerBorder": 0.7861,
+          "detachedClustersOfAtLeast24PxByAlphaCutoff": {
+            "3": 0,
+            "16": 0
+          },
+          "canvasEdgeMaxAlpha": 1,
+          "farExteriorPixelsAlphaAtLeast3": 0
+        }
+      }
+    }
+  ],
+  "review": {
+    "path": "outputs/scythe-spider-fire-lizard-outline-clean-r3-20261130/outline-cleanup-before-after.jpg",
+    "sha256": "030e1558ac3db895c4171f9c0faa55e4d16b5a2373303fa20a86759839ffa650"
+  }
+}

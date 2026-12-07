@@ -1,0 +1,435 @@
+{
+  "art_source": "host_image",
+  "source": [
+    "yard.png",
+    "inn.png",
+    "residences.png"
+  ],
+  "assets": {
+    "subject-merchant-building": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/subject-merchant-building",
+      "width": 1236,
+      "height": 626,
+      "sha256": "03b00848909bffff94d538026d35f99a72f31ee6265279fd21108b5b998c1b60"
+    },
+    "south-residence": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/south-residence",
+      "width": 710,
+      "height": 521,
+      "sha256": "2f5ded6bda0204347f8ad290adfcc956a243eb0a9f8b3560dba9d3a7de1146e3"
+    },
+    "new-yard-rear-door-inset": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-rear-door-inset",
+      "width": 164,
+      "height": 180,
+      "sha256": "6d2e55162e4c310a455e7be933e96909066d272f3a1d0917b16143467f38d4a0"
+    },
+    "new-yard-arch-passage": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-arch-passage",
+      "width": 234,
+      "height": 150,
+      "sha256": "c1579e45b02dd845068ea900c910c937429b84a60875689271470bde9fc9136f"
+    },
+    "new-yard-plate": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-plate",
+      "width": 1400,
+      "height": 1036,
+      "sha256": "c764d9c605e74c86b948354613795965c5a7f7414348ff9c103ab4339734e6c3"
+    },
+    "new-yard-main-roof-and-steps": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-main-roof-and-steps",
+      "width": 1296,
+      "height": 547,
+      "sha256": "e77d7d79399af62274db31695ef16ab796bb1c267054ab80d9e4e43484c46f3f"
+    },
+    "new-yard-west-wing": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-west-wing",
+      "width": 514,
+      "height": 341,
+      "sha256": "1ff031799f032095c8fe512d67cec1c62a877748a527d83cf19f9c1bd20d18b0"
+    },
+    "new-yard-eastern-plum": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-eastern-plum",
+      "width": 457,
+      "height": 351,
+      "sha256": "ce0b4fb9b15c36930aaf035ea75c1bdc72770b73da103fad4e1acbfab5a21e8f"
+    },
+    "new-yard-tea-table": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-tea-table",
+      "width": 149,
+      "height": 98,
+      "sha256": "564c2c75e9c8cd211f8e8c64b2f57c5a772b0063ff93d1008432fcb3f0052b81"
+    },
+    "new-yard-front-west": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-front-west",
+      "width": 600,
+      "height": 157,
+      "sha256": "eab600ca0c5dbbb2f7c9bc2f33c0fdac87bea86ab215e8c4bdf5f6a036f06f51"
+    },
+    "new-yard-front-east": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-front-east",
+      "width": 532,
+      "height": 157,
+      "sha256": "743ecc5eba4b41895d242ef85d8f54376184718d10dba733bcac85c42400ad7f"
+    },
+    "new-yard-open-arch": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-yard-open-arch",
+      "width": 372,
+      "height": 284,
+      "sha256": "12d8792444de70cca8d6f644f385521c1a1bcf35d0385777eb9602ce5b250f8d"
+    },
+    "new-inn-plate": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-plate",
+      "width": 1399,
+      "height": 1103,
+      "sha256": "6d45608f6156ad3b8d0a9ea298089c798f9356abaf653f88387193c2e135c3f1"
+    },
+    "new-inn-main-architecture": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-main-architecture",
+      "width": 1399,
+      "height": 825,
+      "sha256": "a41c37250abb8d8a99b59008b850771713e2f1e8a80a605acdd5c7f9776e5661"
+    },
+    "new-inn-west-table": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-west-table",
+      "width": 271,
+      "height": 139,
+      "sha256": "08a617f6740b1fe0000825f303a0f608677ea38c1f6837bce9f344da87772e28"
+    },
+    "new-inn-east-table": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-east-table",
+      "width": 294,
+      "height": 139,
+      "sha256": "2ba5b2e40ca9a14ded86098f2feeb95bf893677b1446531c0c17a793b665637e"
+    },
+    "new-inn-barrel-stack": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-barrel-stack",
+      "width": 222,
+      "height": 184,
+      "sha256": "f2457f6d7f0b2488404d477adafc4aa9823fa9e022d940c039b8b22b067183d9"
+    },
+    "new-inn-rail-west": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-rail-west",
+      "width": 436,
+      "height": 172,
+      "sha256": "d06df01337a731c415c02f7e40562c2bf6faedd9e1f597e406654d989d09a3e1"
+    },
+    "new-inn-rail-east": {
+      "texture": "maps/mengzhong-courtyards-redrawn-20261205/new-inn-rail-east",
+      "width": 824,
+      "height": 172,
+      "sha256": "9ac000dea8ce301d56569e4d65d40ff06800bcdaa5f77a546d1a6996dc190122"
+    }
+  },
+  "removeProps": [
+    "court-inn-plate",
+    "court-inn-roofs",
+    "court-inn-tables-left",
+    "court-inn-tables-right",
+    "court-inn-barrels",
+    "court-inn-rail-front-west",
+    "court-inn-rail-front-east",
+    "court-home-plate",
+    "court-home-main",
+    "court-home-wing",
+    "court-home-tea",
+    "court-home-blossom",
+    "court-home-wall-left",
+    "court-home-wall-right",
+    "court-home-gate",
+    "court-inn-grass-west",
+    "court-inn-grass-east"
+  ],
+  "addProps": [
+    {
+      "assetId": "new-yard-rear-door-inset",
+      "x": 3942.132,
+      "y": 3667.22,
+      "width": 89.0,
+      "height": 99.0,
+      "depth": 3378,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "new-yard-arch-passage",
+      "x": 3948.0,
+      "y": 4029.0,
+      "width": 155.0,
+      "height": 115.0,
+      "depth": 3379,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "new-yard-plate",
+      "x": 3906.96,
+      "y": 4054.98,
+      "width": 914.6559999999995,
+      "height": 666.7600000000002,
+      "depth": 4006,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "new-yard-main-roof-and-steps",
+      "x": 3910.879954285714,
+      "y": 3740.264131274131,
+      "width": 846.7101257142854,
+      "height": 352.04413127413136,
+      "depth": 3738.98,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-west-wing",
+      "x": 3617.536708571429,
+      "y": 3937.2028957528955,
+      "width": 335.809417142857,
+      "height": 219.46444015444013,
+      "depth": 3908.04,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-eastern-plum",
+      "x": 4192.789999999999,
+      "y": 3877.3489575289577,
+      "width": 298.5698514285714,
+      "height": 225.90034749034794,
+      "depth": 3881,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "tree",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-tea-table",
+      "x": 4131.377382857143,
+      "y": 3852.2489189189187,
+      "width": 97.34553142857158,
+      "height": 63.07189189189148,
+      "depth": 3872,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-front-west",
+      "x": 3645.6297142857143,
+      "y": 4022.156872586873,
+      "width": 391.9954285714284,
+      "height": 101.04374517374526,
+      "depth": 3998.1,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-front-east",
+      "x": 4190.50336,
+      "y": 4022.156872586873,
+      "width": 347.5692799999997,
+      "height": 101.04374517374526,
+      "depth": 4001.26,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-yard-open-arch",
+      "x": 3955.306102857143,
+      "y": 4018.2953281853283,
+      "width": 243.0371657142855,
+      "height": 182.77976833976845,
+      "depth": 4009.16,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-gate",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects",
+      "editorId": "vip-yard"
+    },
+    {
+      "assetId": "new-inn-plate",
+      "x": 5609.103,
+      "y": 4017.96,
+      "width": 772.9940000000006,
+      "height": 617.1599999999999,
+      "depth": 3982.44,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-ground",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "new-inn-main-architecture",
+      "x": 5609.103,
+      "y": 3862.4110607434272,
+      "width": 772.9940000000006,
+      "height": 461.61106074342706,
+      "depth": 3804.84,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-building",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-inn-west-table",
+      "x": 5416.821433166548,
+      "y": 3888.149374433364,
+      "width": 149.73650750536126,
+      "height": 77.77446962828662,
+      "depth": 3885,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-inn-east-table",
+      "x": 5702.757383845605,
+      "y": 3888.149374433364,
+      "width": 162.4447719799855,
+      "height": 77.77446962828662,
+      "depth": 3899.56,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-inn-barrel-stack",
+      "x": 5887.303485346676,
+      "y": 3833.875104261106,
+      "width": 122.6623788420302,
+      "height": 102.95325475974596,
+      "depth": 3890.68,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "courtyard-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-inn-rail-west",
+      "x": 5343.058245889921,
+      "y": 4003.412257479601,
+      "width": 240.90449177984283,
+      "height": 96.23891205802374,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "new-inn-rail-east",
+      "x": 5767.956305932809,
+      "y": 4003.412257479601,
+      "width": 455.2873881343821,
+      "height": 96.23891205802374,
+      "depth": 3979.48,
+      "scale": 1,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "yard-wall",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    }
+  ]
+}

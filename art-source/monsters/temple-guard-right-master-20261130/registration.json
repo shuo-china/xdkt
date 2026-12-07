@@ -1,0 +1,122 @@
+{
+  "revision": "temple-guard-right-master-20261130",
+  "displayName": "圣殿卫士",
+  "previousRevision": {
+    "path": "Project/art-source/monsters/temple-guard-master-20261130/registration.json",
+    "sha256": "d93650ca2c64a87e543b0064fc96491f39256f72d97d0b060865effb2391a7b8"
+  },
+  "scope": "Static right-facing master for review",
+  "gameInstallation": false,
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generation": {
+    "prompt": {
+      "path": "Project/art-source/monsters/temple-guard-right-master-20261130/master/prompt.txt",
+      "sha256": "823390de1d755f11bfab6a1572d1c2fa9477feaeb2eab6b423c04bad2c2b40c6"
+    },
+    "referencesInAttachmentOrder": [
+      {
+        "role": "previous-left-facing-master",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/master/source.png",
+        "sha256": "2d4db5a8ce1a4a5ef7d8c852a29ef6a0acaa457241ebb3834e1f0dae1d5211dd"
+      },
+      {
+        "role": "legend-of-mir-identity",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+        "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042"
+      },
+      {
+        "role": "project-zuma-guardian-camera-and-style",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+        "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+      },
+      {
+        "role": "project-bull-demon-king-camera-and-style",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+        "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+      },
+      {
+        "role": "top-heroes-m-troll-style",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+        "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+      }
+    ],
+    "source": {
+      "path": "Project/art-source/monsters/temple-guard-right-master-20261130/master/source.png",
+      "sha256": "e7e038e20644237e4c126ff89492ca2e4c1b624bf8eb4d8c69d040551663b3a0"
+    }
+  },
+  "decisions": {
+    "facing": "screen right",
+    "camera": "slightly elevated orthographic front three-quarter",
+    "outline": "slightly thicker warm charcoal outer contour, finer interior armor seams",
+    "asymmetry": "anatomical left forearm is the far spike, near anatomical right is the ordinary open claw",
+    "framing": "Retains the prior centered mob canvas convention for motion handoff"
+  },
+  "delivery": {
+    "transparentMaster": {
+      "path": "Project/art-source/monsters/temple-guard-right-master-20261130/master/master_rgba.png",
+      "sha256": "6993de832f62455d59d6e6b76f4e5851e895c17fe601f5d71f35d9c082f978a1"
+    },
+    "motionMaster": {
+      "path": "Project/art-source/monsters/temple-guard-right-master-20261130/master/master.png",
+      "sha256": "98ff207e50e517ccbf6da91cb23288422196a1ce66a52ae84f272ee38ac4c3f7"
+    },
+    "motionMetadata": {
+      "path": "Project/art-source/monsters/temple-guard-right-master-20261130/master/master.json",
+      "sha256": "aa31d5b7d1f33f5533670d32e1a2d940b35608a1e4bf013ac8ff5f01ffd822cb"
+    }
+  },
+  "qa": {
+    "source": {
+      "size": [
+        1254,
+        1254
+      ],
+      "bboxAtAlpha128": [
+        148,
+        27,
+        1136,
+        1218
+      ],
+      "partCountAtAlpha128": 1,
+      "partAreas": [
+        680894
+      ],
+      "transparentPixels": 871593,
+      "edgeMaxAlpha": 1
+    },
+    "transparentMaster": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bboxAtAlpha128": [
+        317,
+        406,
+        707,
+        877
+      ],
+      "partCountAtAlpha128": 1,
+      "partAreas": [
+        106305
+      ],
+      "transparentPixels": 940599,
+      "edgeMaxAlpha": 0
+    },
+    "warnings": [],
+    "thumbnailSubjectHeightPx": 96,
+    "previews": [
+      {
+        "path": "outputs/temple-guard-right-master-20261130/preview.png",
+        "sha256": "6976e6e54da32b2336470eb35efa7c856a61f938f4ecb20c79748c9b599a47a4"
+      },
+      {
+        "path": "outputs/temple-guard-right-master-20261130/thumbnail-light-dark.png",
+        "sha256": "d25d8f3e1a077cd4833e992a8dcc86c247562067ab83616a0524095921fa18d9"
+      }
+    ]
+  }
+}

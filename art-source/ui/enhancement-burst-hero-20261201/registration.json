@@ -1,0 +1,32 @@
+{
+  "revision": "enhancement-burst-hero-20261201",
+  "previousDetail": {
+    "detailRevision": "enhancement-left-sparks-20261201",
+    "detailSource": "art-source/ui/enhancement-left-sparks-20261201/registration.json"
+  },
+  "selectedDesign": {
+    "canvas": "selected-reference.png",
+    "canvasSha256": "ef7bd32812e7d2fef02586b607a6f87529ad8be444b545e8e3dfc3ab8bff7b5d",
+    "userCrop": "selected-crop.png",
+    "userCropSha256": "2bf8db1e53e4e2385f0a924b84b6125cba79575b000c30b5c99a905606586334"
+  },
+  "layout": {
+    "equipmentCenter": [
+      292,
+      442
+    ],
+    "equipmentSize": 200,
+    "burstCenter": [
+      288,
+      431
+    ],
+    "burstScale": 1.13
+  },
+  "receipts": [
+    {
+      "master": "art-source/ui/enhancement-burst-hero-20261201/forge-burst.png",
+      "runtime": "assets/resources/art/equipment-enhancement-panel/forge-burst-20261201.png",
+      "sha256": "b9f5cccaa48f776fbf80a46f4ca451ac9ed74d1b65136e74b38ce0476150295f"
+    }
+  ]
+}

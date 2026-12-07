@@ -1,0 +1,271 @@
+{
+  "hero": {
+    "x": -94.75,
+    "y": -52.25
+  },
+  "chosen": [
+    {
+      "x": -106.75,
+      "y": -52.25
+    },
+    {
+      "x": -82.25,
+      "y": -53.25
+    },
+    {
+      "x": -95.75,
+      "y": -39.25
+    }
+  ],
+  "existing": [
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBladesman|-77.75|-45.75",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBladesman",
+      "location": {
+        "x": -77.75,
+        "y": -45.75
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBladesman|-125.75|-27.75",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBladesman",
+      "location": {
+        "x": -125.75,
+        "y": -27.75
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBladesman|-95.75|-77.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBladesman",
+      "location": {
+        "x": -95.75,
+        "y": -77.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|magicDragonLord|-136.25|-2.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "magicDragonLord",
+      "location": {
+        "x": -136.25,
+        "y": -2.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 1320000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBruiser|-89.75|-23.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBruiser",
+      "location": {
+        "x": -89.75,
+        "y": -23.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBruiser|-112.25|-59.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBruiser",
+      "location": {
+        "x": -112.25,
+        "y": -59.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBruiser|-64.25|-77.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBruiser",
+      "location": {
+        "x": -64.25,
+        "y": -77.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|demonDragonBladesman|-60.25|-26.75",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "demonDragonBladesman",
+      "location": {
+        "x": -60.25,
+        "y": -26.75
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 40000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|magicDragonLord|-117.25|11.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "magicDragonLord",
+      "location": {
+        "x": -117.25,
+        "y": 11.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 1320000,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "demonDragonWasteland|magicDragonLord|51.75|72.75",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "magicDragonLord",
+      "location": {
+        "x": 51.75,
+        "y": 72.75
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 1320000,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    },
+    {
+      "spawnId": "demonDragonWasteland|magicDragonLord|133.75|0.25",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "magicDragonLord",
+      "location": {
+        "x": 133.75,
+        "y": 0.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 1320000,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    },
+    {
+      "spawnId": "demonDragonWasteland|magicDragonLord|66.75|-62.75",
+      "mapId": "demonDragonWasteland",
+      "monsterId": "magicDragonLord",
+      "location": {
+        "x": 66.75,
+        "y": -62.75
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": 1320000,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    }
+  ],
+  "template": {
+    "id": "demonDragonBladesman",
+    "name": "魔龙刀兵",
+    "enabled": true,
+    "category": "normal",
+    "status": "field",
+    "unitId": 610213,
+    "hp": 11500,
+    "speed": 1.55,
+    "radius": 0.52,
+    "hurtRadius": 0.56,
+    "skill": {
+      "id": 610213,
+      "range": 110,
+      "delayTime": 400,
+      "bullets": [
+        61021301
+      ]
+    },
+    "bullet": {
+      "id": 61021301,
+      "dmg": 10000,
+      "decType": 1,
+      "decTime": 0,
+      "decOnCreation": 0,
+      "decLimit": 1,
+      "lifeTime": 0
+    },
+    "attackRange": [
+      56,
+      78
+    ],
+    "rollAttack": true,
+    "attackIntervalMs": 2320,
+    "reward": {
+      "experience": 1100,
+      "goldMin": 893,
+      "goldMax": 1340,
+      "yuanbaoChanceBps": 1200,
+      "yuanbaoMin": 1,
+      "yuanbaoMax": 3,
+      "lootTableId": "normal:demonDragonWasteland"
+    }
+  },
+  "pop": {
+    "previewSpawns": 0,
+    "wolfSpawns": 0,
+    "redBoarSpawns": 0,
+    "whiteBoarSpawns": 0,
+    "demonDragonBladesmanSpawns": 73,
+    "magicDragonLordSpawns": 5,
+    "demonDragonBruiserSpawns": 55,
+    "hongmoPigGuardSpawns": 0
+  }
+}

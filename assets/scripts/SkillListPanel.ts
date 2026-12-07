@@ -1,14 +1,15 @@
 import { BlockInputEvents, Color, Graphics, Label, Mask, Node, RichText, ScrollView, Sprite, UITransform, Vec2 } from 'cc';
-import { PopupSkin, hitArea, tap, uiButtonText, uiNode, uiText, popupAction } from './PopupSkin';
+import { PopupSkin, actionDensity, fitActionFace, hitArea, tap, uiButtonText, uiNode, uiText, popupAction } from './PopupSkin';
+import { MODAL_MIN_ACTION_HIT } from './PopupPresentation';
 import { TopMessageToast } from './TopMessageToast';
 import { SkillId } from './ProjectUIState';
-import { SKILL_LIST_PREVIEW, SKILL_PREVIEW_BALANCE, SkillPreview, skillPreviewNotice } from './SkillListPreview';
+import { SKILL_LIST_PREVIEW, SKILL_PREVIEW_BALANCE, SkillPreview, gongshaAttackBonusText, skillPreviewNotice } from './SkillListPreview';
 import { EconomyStore } from './EconomyStore';
-import { resourceEntry, layoutResourceAmounts, setResourceValue } from './ResourceSummary';
+import { resourceEntry, layoutResourceAmounts, setResourceValue, sizeResourceRow } from './ResourceSummary';
 
 const SCALE=704/828,VIEW_TOP=28,BOTTOM=46,ROW_WIDTH=800,GAP=14;
 const COLLAPSED_HEIGHT=112,LIST_EDGE=4;
-const DETAIL_TOP=122,EFFECT_WIDTH=320,EFFECT_HEIGHT=96;
+const DETAIL_TOP=122,EFFECT_WIDTH=320,EFFECT_HEIGHT=96,EFFECT_ROW_SPACING=88;
 const CONTENT_LEFT=-ROW_WIDTH/2+28;
 const INK=new Color(81,43,18),MUTED=new Color(139,95,52),RED=new Color(176,39,25),GREEN=new Color(31,117,17);
 
@@ -18,6 +19,8 @@ export class SkillListPanel {
     readonly revision='skill-effect-panel-compact-20261124';
     expanded:SkillId|null=null;
     private rows:Node[]=[];private readyForLayout=false;private listEdge=LIST_EDGE;
+    private actionControl:Node|null=null;
+    private costRow:{root:Node;items:ReturnType<typeof resourceEntry>[]} | null=null;
     private sourceHeight=1500;private rowPositions:Partial<Record<SkillId,{top:number;height:number}>>={};
     constructor(parent:Node,private skin:PopupSkin,private messages:TopMessageToast,private economy?:EconomyStore,private onLayout?:()=>void){
         this.root=uiNode('SkillListPanel',parent,0,0,828,1500);this.root.getComponent(UITransform).setAnchorPoint(.5,1);
@@ -36,7 +39,11 @@ export class SkillListPanel {
             const passive=base.id==='gongsha'||base.id==='cisha';
             const effect=(row:{triggerChanceBps?:number;damageMultiplierBps?:number})=>
                 (passive?row.triggerChanceBps:row.damageMultiplierBps)/100+'%';
-            return {...base,level,maxLevel:this.economy.config.skillLevelCap,state:!next?'max':requirement?(requirement.endsWith('不足')?'insufficient':'locked'):level?'upgrade':'unlearned',
+            const attackBonus=base.id==='gongsha'?{
+                current:current?gongshaAttackBonusText(current.toLevel):undefined,
+                next:next?gongshaAttackBonusText(next.toLevel):undefined,
+            }:undefined;
+            return {...base,attackBonus,level,maxLevel:this.economy.config.skillLevelCap,state:!next?'max':requirement?(requirement.endsWith('不足')?'insufficient':'locked'):level?'upgrade':'unlearned',
                 current:current?effect(current):'',next:next?effect(next):undefined,gold:next?.gold,books:next?.yuanbao,requirement} as SkillPreview;
         });
     }
@@ -55,12 +62,12 @@ export class SkillListPanel {
         const f=this.skin.frames['skill-'+key],r=Math.min(w/f.rect.width,h/f.rect.height);
         return this.image(name,parent,key,x,y,f.rect.width*r,f.rect.height*r);
     }
-    private middleHeight(skill:SkillPreview){
+    private middleHeight(skill:SkillPreview,effectHeight:number){
         const lines=skill.description.split('\n').reduce((count,line)=>{
             const units=Array.from(line).reduce((n,c)=>n+(/[\x00-\x7f]/.test(c)?.55:1),0);
             return count+Math.max(1,Math.ceil(units/12));
         },0);
-        return Math.max(EFFECT_HEIGHT+4,6+lines*36);
+        return Math.max(effectHeight+4,6+lines*36);
     }
     private introduction(parent:Node,skill:SkillPreview,left:number){
         const node=uiNode('SkillIntroduction-'+skill.id,parent,left,-DETAIL_TOP-6);
@@ -68,9 +75,34 @@ export class SkillListPanel {
         const text=node.addComponent(RichText);
         text.handleTouchEvent=false;text.fontFamily='Microsoft YaHei';text.fontColor=INK;
         text.fontSize=27;text.lineHeight=36;text.maxWidth=350;text.horizontalAlign=Label.HorizontalAlign.LEFT;
-        const {description,emphasis}=skill;
-        const body=emphasis?description.replace(emphasis,`<color=#175E98>${emphasis}</color>`):description;
-        text.string=`<b>${body}</b>`;
+        text.string=`<b>${skill.description}</b>`;
+    }
+    private effectLine(parent:Node,prefix:string,id:SkillId,title:string,y:number,current?:string,next?:string,endLabel?:string){
+        const valueY=y-18;
+        this.text(prefix+'Title-'+id,parent,title,0,y+20,25,300);
+        if(current){
+            const split=next||endLabel;
+            this.text(prefix+'Current-'+id,parent,current,split?-90:0,valueY,31,split?136:300);
+        }
+        if(next){
+            if(current)this.text(prefix+'Arrow-'+id,parent,'→',0,valueY,24,36,new Color(219,142,13));
+            this.text(prefix+'Value-'+id,parent,next,current?90:0,valueY,31,current?136:300,GREEN);
+        }else if(endLabel){
+            this.text(prefix+'Value-'+id,parent,endLabel,86,valueY,25,140,MUTED);
+        }
+    }
+    private effects(parent:Node,skill:SkillPreview,middleHeight:number,height:number){
+        const effect=uiNode('SkillEffectPanel-'+skill.id,parent,217,-DETAIL_TOP-middleHeight/2,EFFECT_WIDTH,height);
+        const g=effect.addComponent(Graphics);
+        effect.setScale(.94,.94,1);g.fillColor=new Color(225,225,179);
+        g.roundRect(-EFFECT_WIDTH/2,-height/2,EFFECT_WIDTH,height,18);g.fill();
+        const bonus=skill.attackBonus;
+        const offset=bonus?EFFECT_ROW_SPACING/2:0;
+        const endLabel=bonus?undefined:skill.state==='max'?'已满级':'暂无下级';
+        this.effectLine(effect,'SkillEffect',skill.id,skill.effect,offset,skill.current,skill.next,endLabel);
+        if(bonus){
+            this.effectLine(effect,'SkillAttackBonus',skill.id,'附加攻击力',-offset,bonus.current,bonus.next);
+        }
     }
     preferredHeight(modalWidth?:number){
         const count=SKILL_LIST_PREVIEW.length;
@@ -87,10 +119,13 @@ export class SkillListPanel {
         l.enableOutline=true;l.outlineColor=new Color(60,42,19);l.outlineWidth=1;
     }
     private render(){
+        this.actionControl=null;
+        this.costRow=null;
         for(const row of this.rows){row.active=false;row.destroy();}this.rows=[];this.rowPositions={};
         let top=this.listEdge;
         for(const skill of this.skillRows){
-            const open=this.expanded===skill.id,middle=this.middleHeight(skill);
+            const open=this.expanded===skill.id,effectHeight=EFFECT_HEIGHT+(skill.attackBonus?EFFECT_ROW_SPACING:0);
+            const middle=this.middleHeight(skill,effectHeight);
             const footerTop=DETAIL_TOP+middle+17,footerCenter=footerTop+48;
             const height=open?footerCenter+54:COLLAPSED_HEIGHT;
             const row=this.image('SkillCard-'+skill.id,this.content,'row',0,-top-height/2,ROW_WIDTH,height,true);
@@ -113,17 +148,7 @@ export class SkillListPanel {
             if(open){
                 const iconLeft=icon.position.x-icon.getComponent(UITransform).width/2;
                 this.introduction(inner,skill,iconLeft);
-                const effect=uiNode('SkillEffectPanel-'+skill.id,inner,217,-DETAIL_TOP-middle/2,EFFECT_WIDTH,EFFECT_HEIGHT),g=effect.addComponent(Graphics);
-                effect.setScale(.94,.94,1);g.fillColor=new Color(225,225,179);
-                g.roundRect(-EFFECT_WIDTH/2,-EFFECT_HEIGHT/2,EFFECT_WIDTH,EFFECT_HEIGHT,18);g.fill();
-                const learned=skill.level>0,valueY=-18;
-                this.text('SkillEffectTitle-'+skill.id,effect,skill.effect,0,20,25,300);
-                if(learned)this.text('SkillEffectCurrent-'+skill.id,effect,skill.current,-90,valueY,31,136);
-                if(skill.next){
-                    if(learned)this.text('SkillEffectArrow-'+skill.id,effect,'→',0,valueY,24,36,new Color(219,142,13));
-                    this.text('SkillEffectValue-'+skill.id,effect,skill.next,learned?90:0,valueY,31,learned?136:300,GREEN);
-                }
-                else this.text('SkillEffectValue-'+skill.id,effect,skill.state==='max'?'已满级':'暂无下级',86,valueY,25,140,MUTED);
+                this.effects(inner,skill,middle,effectHeight);
                 this.resources(inner,skill,iconLeft,-footerCenter);
                 if(skill.state==='max')this.text('SkillMaxLabel-'+skill.id,inner,'已满级',264,-footerCenter,28,218,MUTED);
                 else this.action(inner,skill,264,-footerCenter,218);
@@ -147,11 +172,12 @@ export class SkillListPanel {
             const view=resourceEntry(row,entry.name,0,this.skin.frames.purple,this.skin.frames[entry.icon]);
             setResourceValue(view.label,{kind:'cost',amount:entry.cost,owned:entry.owned});return view;
         });
-        layoutResourceAmounts(views,670,'left');
+        this.costRow={root:row,items:views};
     }
     private action(parent:Node,skill:SkillPreview,x:number,y:number,width:number){
         const node=uiNode('SkillAction-'+skill.id,parent,x,y,width,69);
-        const button=popupAction(node,this.skin.actions,skill.level?'升级':'学习',()=>this.previewAction(skill.id),{labelName:'SkillActionLabel-'+skill.id,size:32});
+        this.actionControl=node;
+        const button=popupAction(node,this.skin.actions,skill.level?'升级':'学习',()=>this.previewAction(skill.id),{labelName:'SkillActionLabel-'+skill.id});
         button.setState(skill.state==='insufficient'||skill.state==='locked'?'explain':'enabled');
     }
     private maxBadge(parent:Node,id:SkillId,x:number,y:number,w:number,h:number){
@@ -186,6 +212,21 @@ export class SkillListPanel {
         this.viewport.setPosition(0,-top-vh/2);this.viewport.getComponent(UITransform).setContentSize(width,vh);
         this.content.getComponent(UITransform).width=width;
         this.content.setPosition(0,vh/2);this.scroll.scrollToOffset(new Vec2(0,Math.min(offset,this.scroll.getMaxScrollOffset().y)),0);
+        if(this.actionControl){
+            const node=this.actionControl;
+            const face=fitActionFace(node,'small');
+            const hit=node.getComponent(UITransform);
+            hit.height=Math.max(69,MODAL_MIN_ACTION_HIT/actionDensity(node));
+            const contentRight=-CONTENT_LEFT;
+            hit.setAnchorPoint(1-face.width/(2*hit.width),.5);
+            node.setPosition(contentRight-face.width/2,node.position.y);
+            if(this.costRow){
+                const {root,items}=this.costRow;
+                const unit=sizeResourceRow(root,'compact');
+                const width=node.position.x-face.width/2-root.position.x-24;
+                layoutResourceAmounts(items,width/unit,'left');
+            }
+        }
     }
     show(){this.stop();this.expanded=null;this.refresh();this.scroll.scrollToTop(0);}
     stop(){this.scroll.stopAutoScroll();this.messages.dismiss(this);}

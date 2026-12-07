@@ -17,10 +17,10 @@ export function hitArea(name:string,parent:Node,x:number,y:number,w:number,h:num
 export const FIELD_ACTION_SCALE=720/750*.8;
 /** The illustrated controls just above the bottom navigation share a caption baseline. */
 export function fieldActionArt(root:Node,frame:SpriteFrame,caption:string,labelWidth:number){
-    const scale=FIELD_ACTION_SCALE,size=82*scale;
-    const icon=uiNode(root.name+'Icon',root,0,15*scale,size,size).addComponent(Sprite);
+    const scale=FIELD_ACTION_SCALE,height=82*scale,width=height*frame.originalSize.width/frame.originalSize.height;
+    const icon=uiNode(root.name+'Icon',root,0,15*scale,width,height).addComponent(Sprite);
     icon.spriteFrame=frame;icon.sizeMode=Sprite.SizeMode.CUSTOM;icon.trim=false;
-    icon.node.getComponent(UITransform).setContentSize(size,size);
+    icon.node.getComponent(UITransform).setContentSize(width,height);
     const label=uiNode(root.name+'Label',root,0,-46*scale,labelWidth*scale,40*scale).addComponent(Label);
     label.string=caption;label.fontSize=27*scale;label.lineHeight=35*scale;
     label.fontFamily='Microsoft YaHei';label.isBold=true;label.color=new Color(255,249,216);
@@ -29,13 +29,44 @@ export function fieldActionArt(root:Node,frame:SpriteFrame,caption:string,labelW
     label.outlineColor=new Color(96,57,27);label.outlineWidth=2;
     return {icon,label};
 }
-export function tap(n:Node,fn:(point:Vec2)=>void){
-    let start:Vec2|null=null,cancelled=false;
-    n.on(Node.EventType.TOUCH_START,(e:EventTouch)=>{start=e.getUILocation().clone();cancelled=false;});
-    n.on(Node.EventType.TOUCH_MOVE,(e:EventTouch)=>{if(start&&Vec2.distance(start,e.getUILocation())>=12)cancelled=true;});
-    n.on(Node.EventType.TOUCH_CANCEL,()=>{start=null;cancelled=true;});
-    n.on(Node.EventType.TOUCH_END,(e:EventTouch)=>{
-        const end=e.getUILocation(),bounds=n.getComponent(UITransform).getBoundingBoxToWorld();
-        const valid=start&&!cancelled&&Vec2.distance(start,end)<12&&bounds.contains(end);start=null;if(valid)fn(end);
+export function tap(n:Node,fn:(point:Vec2)=>void,repeat?:{delayMs:number;intervalMs:number;enabled:()=>boolean},onPress?:(pressed:boolean)=>void){
+    let press:{id:number;start:Vec2;repeated:boolean}|null=null;
+    let timer:ReturnType<typeof setTimeout>|undefined;
+    const contains=(point:Vec2)=>n.getComponent(UITransform).getBoundingBoxToWorld().contains(point);
+    const cancel=()=>{
+        const wasPressed=press!==null;
+        press=null;
+        clearTimeout(timer);
+        timer=undefined;
+        if(repeat||onPress)window.removeEventListener('blur',cancel);
+        if(wasPressed)onPress?.(false);
+    };
+    const tick=()=>{
+        if(!press||!n.activeInHierarchy||!repeat.enabled())return;
+        press.repeated=true;
+        fn(press.start);
+        if(press&&repeat.enabled())timer=setTimeout(tick,repeat.intervalMs);
+    };
+    n.on(Node.EventType.TOUCH_START,(e:EventTouch)=>{
+        if(press)return;
+        press={id:e.getID(),start:e.getUILocation().clone(),repeated:false};
+        if(repeat||onPress)window.addEventListener('blur',cancel);
+        onPress?.(true);
+        if(repeat?.enabled())timer=setTimeout(tick,repeat.delayMs);
     });
+    n.on(Node.EventType.TOUCH_MOVE,(e:EventTouch)=>{
+        if(!press||press.id!==e.getID())return;
+        const point=e.getUILocation();
+        if(Vec2.distance(press.start,point)>=12||((repeat||onPress)&&!contains(point)))cancel();
+    });
+    n.on(Node.EventType.TOUCH_CANCEL,(e:EventTouch)=>{if(press?.id===e.getID())cancel();});
+    n.on(Node.EventType.TOUCH_END,(e:EventTouch)=>{
+        if(!press||press.id!==e.getID())return;
+        const end=e.getUILocation();
+        const valid=!press.repeated&&Vec2.distance(press.start,end)<12&&contains(end);
+        cancel();
+        if(valid)fn(end);
+    });
+    if(repeat||onPress)n.once(Node.EventType.NODE_DESTROYED,cancel);
+    return cancel;
 }

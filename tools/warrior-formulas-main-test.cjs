@@ -11,7 +11,7 @@ const report=path.resolve(__dirname,'../reports/warrior-formulas-trial-20261104'
    await page.waitForFunction(()=>window.__demoReady,{},{timeout:60000});
    await page.evaluate(()=>window.__project.openPanel('character'));await page.waitForFunction(()=>window.__project.ui.phase==='ready');
    const result=await page.evaluate(()=>{const g=window.__project.game,c=g.popups.character;return{profile:g.battle.attributeProfile,progress:g.battle.snapshot().progression,values:c.snapshot(),sheepHp:g.battle.units[1].maxHp,gate:g.battle.characterAttributes.attackIntervalMs,experienceFont:c.experience.fontSize};});
-   assert.equal(result.profile,'classic');assert.equal(result.progress.level,1);assert.equal(result.values.maxHp,'19');assert.equal(result.sheepHp,20);assert.equal(result.gate,1386);assert.equal(result.experienceFont,25);assert.equal(result.values.attackSpeed,'0.7次/秒');
+   assert.equal(result.profile,'classic');assert.equal(result.progress.level,1);assert.equal(result.values.maxHp,'19');assert.equal(result.sheepHp,20);assert.equal(result.gate,1386);assert.equal(result.experienceFont,25);assert.equal(result.values.attackSpeed,'100%');
    await page.screenshot({path:path.join(report,channel+'-main-390.png')});assert.deepEqual(errors,[]);results.push({channel,result,errors});console.log('PASS main 9400',channel);
   }finally{await browser.close();}
  }

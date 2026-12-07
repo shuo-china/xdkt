@@ -71,7 +71,7 @@ add('## 传送、商店与强化',table(['可见入口','目的地图','金币',
         const prices=bag.filter(item=>item.tier===tier).map(item=>store.shopQuote(item.id).gold);
         return tier+'装备售价 '+range(Math.min(...prices),Math.max(...prices))+' 金币';
     }).join('，')+'。商店购入的装备回收时只返还金币。',
-    table(['入门武器：目标强化','金币','元宝','成功率'],[1,3,4,8,11,20].map(target=>{const terms=enhancementTerms(cfg.enhancement,'入门','weapon',target-1);return [target,terms.gold,terms.yuanbao,(terms.successChance*100).toFixed(1)+'%'];})),
+    table(['全装备目标强化','金币','元宝','成功率'],[1,3,4,8,11,20].map(target=>{const terms=enhancementTerms(cfg.enhancement,target-1);return [target,terms.gold,terms.yuanbao,(terms.successChance*100).toFixed(1)+'%'];})),
     '强化费用随等级增长、失败扣费并降一级、成功率最低 50%；前三个目标等级不收元宝。此表忽略旧档抵扣余额。既有高强化装备和抵扣权益不动。');
 add('## 会员与魔血石',table(['会员等级','本级元宝','累计元宝','经验加成','掉装加成','攻速加成'],cfg.membership.map(row=>[row.level,row.yuanbao,row.cumulativeYuanbao,percentage(row.experienceBonusBps),percentage(row.equipmentDropBonusBps),percentage(row.attackSpeedBonusBps)])),
     table(['血石等级','本级元宝','累计元宝','生命恢复 / 秒'],cfg.bloodstones.map(row=>[row.tier,row.yuanbao,row.cumulativeYuanbao,row.hpRegenMilli/1000])),

@@ -28,6 +28,7 @@ export class PlayerLifeOrb {
     constructor(parent: Node, texture: Texture2D) {
         this.hud = parent.getComponent(UITransform);
         this.root = uiNode('PlayerLifeOrb', parent);
+        this.root.active = false;
         this.root.getComponent(UITransform).setAnchorPoint(.5, 0);
         this.root.setScale(ART_SCALE, ART_SCALE, 1);
 
@@ -85,10 +86,10 @@ export class PlayerLifeOrb {
             this.currentHp = hp;
             this.maximumHp = maxHp;
         }
-        this.root.active = visible;
         const x = -this.hud.width / 2 + (LEFT_MARGIN + this.plate.width / 2) * ART_SCALE;
         const y = -this.hud.height / 2 + navigationHeight + NAV_GAP * ART_SCALE;
         if (this.root.position.x !== x || this.root.position.y !== y) this.root.setPosition(x, y);
+        this.root.active = visible;
     }
 
     private sprite(name: string, texture: Texture2D, rect: Rect, x: number, y: number) {

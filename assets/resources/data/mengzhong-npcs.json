@@ -7,11 +7,12 @@
       "assetId": "subject-smith-npc",
       "name": "强化铁匠",
       "functionId": "strengthen",
-      "functionTitle": "装备强化",
+      "functionTitle": "武器强化",
       "icon": "strengthen",
       "additionalHitAssetIds": [
         "subject-smith-building"
-      ]
+      ],
+      "bubbleHeadX": 0.49
     },
     {
       "id": "west",
@@ -20,9 +21,7 @@
       "functionId": "bloodstone",
       "functionTitle": "魔血石升级",
       "icon": "bloodstone",
-      "additionalHitAssetIds": [
-        "cottage-east"
-      ]
+      "bubbleHeadX": 0.525
     },
     {
       "id": "east",
@@ -31,20 +30,16 @@
       "functionId": "membership",
       "functionTitle": "会员升级",
       "icon": "membership",
-      "additionalHitAssetIds": [
-        "cottage-west"
-      ]
+      "bubbleHeadX": 0.4852
     },
     {
-      "id": "south",
-      "assetId": "subject-recycle-npc",
-      "name": "装备回收商人",
-      "functionId": "recycle",
-      "functionTitle": "装备回收",
-      "icon": "recycle",
-      "additionalHitAssetIds": [
-        "subject-merchant-building"
-      ]
+      "id": "bestiary",
+      "assetId": "plaza-weapon-luck-npc",
+      "name": "图鉴使者",
+      "functionId": "bestiary",
+      "functionTitle": "怪物图鉴",
+      "icon": "bestiary",
+      "bubbleHeadX": 0.47
     },
     {
       "id": "tailor",
@@ -56,7 +51,8 @@
       "additionalHitAssetIds": [
         "tailor-building"
       ],
-      "icon": "armor"
+      "icon": "armor",
+      "bubbleHeadX": 0.5
     },
     {
       "id": "jeweller",
@@ -68,7 +64,8 @@
       "additionalHitAssetIds": [
         "gemshop-building"
       ],
-      "icon": "accessory"
+      "icon": "accessory",
+      "bubbleHeadX": 0.494
     },
     {
       "id": "weapons",
@@ -77,12 +74,31 @@
       "functionId": "shop",
       "functionTitle": "武器商人",
       "shopCategory": "weapon",
-      "additionalHitAssetIds": [],
-      "icon": "weapon"
+      "additionalHitAssetIds": [
+        "weapon-storefront"
+      ],
+      "icon": "weapon",
+      "bubbleHeadX": 0.469
+    },
+    {
+      "id": "recycle",
+      "assetId": "plaza-recycler-npc",
+      "name": "幸运使者",
+      "functionId": "weapon-luck",
+      "functionTitle": "提升幸运",
+      "icon": "blessing-oil",
+      "bubbleHeadX": 0.5
     }
   ],
   "serviceRevision": "mengzhong-service-icons-20261104",
-  "layoutSource": "town-editor-layout-installed-20261113",
+  "layoutSource": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/layout.json",
   "originalArtRevision": "town-original-art-animated-npcs-20261113",
-  "bubbleIconRevision": "town-bubble-icons-20261113"
+  "bubbleIconRevision": "mengzhong-approved-service-icons-20261205",
+  "frontSquareRevision": "mengzhong-front-square-20261204",
+  "referenceReplicaRevision": "mengzhong-reference-replica-20261204",
+  "forgeCourtyardRevision": "mengzhong-outdoor-forge-dragon-20261204",
+  "plazaServicesRevision": "mengzhong-plaza-npc-pairs-20261205",
+  "bubbleAnchorRevision": "mengzhong-npc-head-center-20261205",
+  "bestiaryNpcRevision": "mengzhong-vip-steward-outline-20261205",
+  "vipCharacterRevision": "mengzhong-vip-stocky-npc-ink-20261205"
 }

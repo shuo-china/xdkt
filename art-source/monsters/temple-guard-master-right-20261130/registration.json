@@ -1,0 +1,108 @@
+{
+  "revision": "temple-guard-master-right-20261130",
+  "displayName": "圣殿卫士",
+  "scope": "static full-body master, for review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "imageCalls": 1,
+  "model": null,
+  "estimateUsd": null,
+  "camera": "shallow elevated orthographic three-quarter front, screen-right",
+  "outline": "slightly heavier warm charcoal silhouette with finer inner lines",
+  "previousLeftFacingVersion": {
+    "path": "Project/art-source/monsters/temple-guard-master-20261130/registration.json",
+    "sha256": "d93650ca2c64a87e543b0064fc96491f39256f72d97d0b060865effb2391a7b8"
+  },
+  "catalogIndex": {
+    "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-guard.json",
+    "sha256": "907227e8edb4b78f77fe15d5b7ad5e77b30a56bf4d57f1376d4e0b00b00931ee"
+  },
+  "references": [
+    {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+      "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+      "role": "local Mir bestiary and rol-mon23 appearance inspiration"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693",
+      "role": "authored in-project camera and hand-painted style"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+      "role": "authored in-project primary camera, paint and contour reference"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49",
+      "role": "Top Heroes shape and value grouping study"
+    }
+  ],
+  "projectRules": {
+    "path": "Project/art-source/monsters/temple-guard-master-right-20261130/monster-art-rules.txt",
+    "sha256": "b5508eacf2bdb68b16eeb544b137f14255f2d8756b978fedd9357736dc6c79ed"
+  },
+  "prompt": {
+    "path": "Project/art-source/monsters/temple-guard-master-right-20261130/prompt.txt",
+    "sha256": "d090d6691dd39601d7390c8d5e38574a3d6a5cacefbd500e61c16fbbf1a4165d"
+  },
+  "source": {
+    "path": "Project/art-source/monsters/temple-guard-master-right-20261130/temple-guard-master-right.png",
+    "sha256": "abf774f43cfd67208fea75a61f96afa303eba4341c21faf7927f3be5e8ae5842"
+  },
+  "normalizedMaster": {
+    "image": {
+      "path": "Project/art-source/monsters/temple-guard-master-right-20261130/master/master_rgba.png",
+      "sha256": "16c75a2ffc55e59c19d88bb8ef19081f399493130843239b94c944fb479a49d9"
+    },
+    "contract": {
+      "path": "Project/art-source/monsters/temple-guard-master-right-20261130/master/master.json",
+      "sha256": "4dac3f8e23de76a7e83de206f9bf2d427b37c759386f51d6268820f494daf91b"
+    }
+  },
+  "review": {
+    "path": "outputs/temple-guard-master-right-20261130/review.png",
+    "sha256": "6412795c27486d38598b758426009c158ead38c04e0927ff75740b9b9b284487"
+  },
+  "qa": {
+    "sourceByteIdentityVerified": true,
+    "original": {
+      "mode": "RGBA",
+      "size": [
+        1254,
+        1254
+      ],
+      "subjectBoxAtAlpha16": [
+        69,
+        56,
+        1186,
+        1221
+      ],
+      "visibleComponentsAtAlpha16Min24px": 1,
+      "outermostBorderMaxAlpha": 1,
+      "fullyTransparentPixels": 795996,
+      "medianSubjectAlpha": 253.0
+    },
+    "normalized": {
+      "mode": "RGBA",
+      "size": [
+        1024,
+        1024
+      ],
+      "subjectBoxAtAlpha16": [
+        286,
+        406,
+        738,
+        877
+      ],
+      "visibleComponentsAtAlpha16Min24px": 1,
+      "outermostBorderMaxAlpha": 0,
+      "fullyTransparentPixels": 924123,
+      "medianSubjectAlpha": 253.0
+    },
+    "thumbnailSubjectHeight": 96,
+    "visual": "Full-body right-facing pose with broad near shoulder, leg stagger, separated curled horns and a readable integrated left forearm spike. Outer weight and silhouette were checked on light and dark backgrounds.",
+    "warnings": []
+  }
+}

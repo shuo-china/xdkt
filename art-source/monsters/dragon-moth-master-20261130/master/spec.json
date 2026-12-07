@@ -1,0 +1,26 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "dragon-moth",
+  "subject": "a giant armored dragon moth hovering",
+  "identity": "An original full-bodied hovering fantasy moth with two asymmetric raised charcoal-brown wing assemblies veined in rust-copper, layered ember-orange chitin over the thorax and brow, arched brick-red plated abdomen, amber eye, swept-back antennae, ivory hooked mouth pincers, olive segmented legs and curled front graspers, outlined in thick dark espresso-brown ink.",
+  "pose": "neutral airborne idle, wings raised asymmetrically and legs bent and trailing",
+  "recap": "right-facing armored giant dragon moth with rust-veined charcoal wings, orange chitin, a ridged vermilion abdomen, olive segmented limbs, hooked ivory mouth pincers and dark brown ink contours",
+  "facing": "right",
+  "facing_parts": null,
+  "view": "shallow elevated three-quarter gameplay view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": {
+    "path": "../../temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+    "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+    "what": "our existing Zuma Guardian, for camera, facing and painted rendering"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

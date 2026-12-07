@@ -1,0 +1,26 @@
+{
+  "revision": "equipment-recycle-20261201",
+  "art_source": "host_image",
+  "route": "Codex image_gen",
+  "reference": "outputs/bottom-navigation-four-tabs-20261124/four-tabs.png",
+  "generation": "generation-host.txt",
+  "original": "furnace-master.png",
+  "originalSha256": "79b1b01785aa7a73a7fd47c2db8ec1ad9c440b84930396bde746471eb8f0303e",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/nav-recycle-furnace-20261201.png",
+      "master": "art-source/ui/equipment-recycle-20261201/nav-recycle-furnace-20261201.png",
+      "sha256": "3c383718b6d8fa0651f14a37197d8d30a6722162aeff27a401bce45b44444918"
+    },
+    {
+      "runtime": "assets/resources/art/nav-recycle-furnace-20261201.png.meta",
+      "master": "art-source/ui/equipment-recycle-20261201/nav-recycle-furnace-20261201.png.meta",
+      "sha256": "b41d6a398c6c0b039a7b6d57089897569abe3b7795f23c621f0e71135b64316f"
+    },
+    {
+      "runtime": "assets/resources/data/mengzhong-npcs.json",
+      "master": "art-source/ui/equipment-recycle-20261201/mengzhong-npcs.json",
+      "sha256": "0d837a86b5de723779b0de39d525ede97660e69120a6412ff8fbc5107459dbd8"
+    }
+  ]
+}

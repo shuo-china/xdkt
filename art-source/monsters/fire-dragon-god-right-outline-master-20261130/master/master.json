@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T03:13:33.558Z",
+  "name": "fire-dragon-god-right-outline-20261130",
+  "subject": "the Fire Dragon God, an Eastern serpent boss",
+  "identity_recap": "Fire Dragon God, an Eastern serpent boss (an original scarlet wingless fire dragon with a broad grounded overlapping coil, a tall curved neck, gold belly plates, ocher-orange spines and mane, branching bone horns, two whiskers and two clawed forearms, with a slightly open angular muzzle and amber eye)",
+  "facing": "right",
+  "view": "shallow elevated orthographic three-quarter side view",
+  "finish": "hd",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      145,
+      221,
+      879,
+      949
+    ],
+    "anchor": [
+      532.0,
+      949.0
+    ],
+    "opaque_area_px": 284601,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "dcd4fe9e552d48acbc56d5a3686d36926a9fb9ed7d72329d6629933060741a6e",
+      "bytes": 512881,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "0f8d098805b703105f3113417e27f5549e4e0065cb7954be2017020303be1480",
+      "bytes": 599899,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "8865cf6b1f07a4b52c492659b076166ebfea6cabebdca884258af4ce9756b049",
+      "bytes": 1301310,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "a49ea6060ead0ec18a252bd7faaba47dafdfba68c54130863e031f0e44a19b18",
+      "bytes": 1945
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "3fdee37b657cdda0177e00c4770ba8f831c5c4ecc99807db7d5096647fa17667",
+      "bytes": 3919
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../../../../传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000011.png",
+      "sha256": "3790932a17858fb9f40b68466d2c523c64eaa4d56dc9584d6bbacec5aff66f7b",
+      "bytes": 96435,
+      "what": "local Crystal Dragon.Lib frame 11, classic color and serpentine cues for an original interpretation"
+    },
+    {
+      "role": "style",
+      "path": "../../../../../outputs/spider-masters-20261113/selected-B-outline-r4/钢牙蜘蛛-选定版-轻微加粗.png",
+      "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f",
+      "bytes": 737799,
+      "what": "project Steel Fang Spider selected artwork, shallow game camera and contour treatment"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      61,
+      58,
+      1219,
+      1208
+    ],
+    "crop_box": [
+      55,
+      52,
+      1225,
+      1214
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.6330434782608696,
+    "offset": [
+      106.85217391304343,
+      184.28347826086957
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 6743,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "exec-505f0cd1-3a8c-4725-8135-118c8a505560.png",
+    "source_sha256": "8865cf6b1f07a4b52c492659b076166ebfea6cabebdca884258af4ce9756b049",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0018096817976172522,
+      "semitransparent_fraction": 0.9968279681494355,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 737067,
+      "outer_ring_px": 19893,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

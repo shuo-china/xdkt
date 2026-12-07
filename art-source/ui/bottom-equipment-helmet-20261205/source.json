@@ -1,0 +1,41 @@
+{
+  "revision": "bottom-equipment-helmet-20261205",
+  "generation": {
+    "tool": "built-in ImageGen",
+    "selectedVariant": 1,
+    "prompt": "prompt.txt",
+    "styleReference": "style-reference.png",
+    "styleReferenceSha256": "71988feadbc810370ee5760eb27291d9450071f82be3c7e9990d56d06518258e",
+    "original": "imagegen-helmet.png",
+    "originalSha256": "994e2f3b7b60e3c9050004445e7f02a9b06ae0c66f20ac1af72d409aa528f42a"
+  },
+  "atlasRegion": [
+    756,
+    397,
+    291,
+    299
+  ],
+  "originalAlphaCrop": [
+    277,
+    159,
+    1024,
+    970
+  ],
+  "fittedArtworkInRegion": [
+    14,
+    7,
+    263,
+    285
+  ],
+  "sprite": "equipment-helmet.png",
+  "spriteSha256": "e89d36293e7467c989ec0f235b7a77d0019da2b3ae9fc92f8efed27ae7ea2030",
+  "previousAtlas": "art-source/ui/popup-topheroes-remade-20261112/production-navigation-atlas.png",
+  "previousAtlasSha256": "5193196411567ba474d8164f7f1f35bc50b9ddf423dffdbe61073e246bf29236",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/bottom-navigation.png",
+      "master": "art-source/ui/bottom-equipment-helmet-20261205/bottom-navigation.png",
+      "sha256": "4036476ee16963984a32b224116022f5b1ceeb7d46118b7fccf0bbc51f6aa06a"
+    }
+  ]
+}

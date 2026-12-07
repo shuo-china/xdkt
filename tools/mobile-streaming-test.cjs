@@ -35,22 +35,9 @@ async function portal(page){
     await page.waitForFunction(()=>__project.game.worldMap.root?.active);
 }
 async function select(page,id){
-    if(id==='lost-desert'){
-        const p=await page.evaluate(()=>{
-            const g=__project.game,m=g.worldMap,art=m.catalog.portrait.map;
-            const q={x:(455-art[0]-art[2]/2)*m.mapScale,y:m.imageSize.height/2-(485-art[1])*m.mapScale,z:0};
-            m.offset.y=-q.y*m.zoom;m.applyTransform();
-            const world=m.content.getComponent('cc.UITransform').convertToWorldSpaceAR(q);
-            const pos=g.canvas.getComponent('cc.Canvas').cameraComponent.worldToScreen(world);
-            const el=document.querySelector('canvas'),r=el.getBoundingClientRect();
-            return {x:r.left+pos.x*r.width/el.width,y:r.top+(el.height-pos.y)*r.height/el.height};
-        });
-        await page.touchscreen.tap(p.x,p.y);
-    }else{
     await page.evaluate(id=>{const m=__project.game.worldMap,n=m.markers.find(r=>r.region.id===id).node;
         m.offset.y=-n.position.y*m.zoom;m.applyTransform();},id);
     await tap(page,'WorldRegion-'+id);
-    }
     await page.waitForFunction(id=>{const m=__project.game.worldMap;return m.selected===id&&m.destination?.root.active;},id);
 }
 async function coverage(page){
@@ -103,15 +90,15 @@ async function run(){
                 return method.call(this);
             };
         });
-        const npcIds=await page.evaluate(()=>__project.game.npcDialogue.targets.map(t=>t.npc.id));
-        for(const id of npcIds){
+        const entries=await page.evaluate(()=>__project.game.npcDialogue.targets.map(t=>({id:t.npc.id,node:(t.bubble||t.hit||t.additionalHits[0]).name})));
+        for(const {id,node} of entries){
             await page.evaluate(id=>{const g=__project.game,avatar=g.npcDialogue.targets.find(t=>t.npc.id===id).avatar;
                 g.battle.hero.x=avatar.position.x/(1280/26);g.battle.hero.y=avatar.position.y/(1280/26);g.updateWorld(10);},id);
-            console.log('Town NPC',id);await settleView(page);await tap(page,'NpcFunctionBubble-'+id);
+            console.log('Town NPC',id);await settleView(page);await tap(page,node);
             await page.waitForFunction(()=>__project.game.popups.phase==='ready'&&__project.game.popups.state.page);
             await page.keyboard.press('Escape');await page.waitForFunction(()=>!__project.game.pauseController.active);
         }
-        report.npcs=npcIds;
+        report.npcs=entries.map(entry=>entry.id);
         await portal(page);
         const wallet=()=>page.evaluate(()=>__project.game.economy.wallet);
         assert.deepEqual(await wallet(),{gold:0,yuanbao:0});
@@ -122,18 +109,18 @@ async function run(){
             economy.transaction(s=>Object.assign(s,fare));
             return fare;
         });
-        for(const id of ['newborn-forest','centipede-cave','stone-tomb','woma','zuma','demon-dragon','fire-dragon','lost-desert']){
+        for(const id of ['newborn-forest','centipede-cave','stone-tomb','woma','zuma','demon-dragon','fire-dragon']){
             await select(page,id);console.log('Preview',id);
             assert(await page.evaluate(()=>__project.game.worldMap.destination.currentPreview.rect.width>0));
             if(id==='fire-dragon'){
                 const before=await wallet();
-                assert.equal(await page.evaluate(()=>__project.game.worldMap.destination.confirmLabel.string),'暂未开放');
-                assert.equal(await page.evaluate(()=>__project.game.worldMap.destination.resourcesRow.active),false);
+                assert.equal(await page.evaluate(()=>__project.game.worldMap.destination.confirmLabel.string.replace(/\s/g,'')),'确认');
+                assert.equal(await page.evaluate(()=>__project.game.worldMap.destination.resourcesRow.active),true);
                 await tap(page,'WorldMapTravelConfirm');
-                await page.waitForFunction(()=>__project.game.messages.current?.text==='火龙暂未开放');
+                await page.waitForFunction(()=>__project.game.messages.current?.text==='金币不足');
                 assert.equal(await page.evaluate(()=>__project.game.map.id),'mengzhong');
                 assert.deepEqual(await wallet(),before);
-                report.fireDragonClosed=true;
+                report.fireDragonInsufficientFunds=true;
             }
             await page.evaluate(()=>__project.game.worldMap.clearSelection());
         }
@@ -143,12 +130,13 @@ async function run(){
         assert.deepEqual(await wallet(),{gold:before.gold-caveFare.gold,yuanbao:before.yuanbao-caveFare.yuanbao});
         await tap(page,'ReturnToTown');await ready(page,'mengzhong');
         report.travelFareVerified=true;
-        for(const target of ['squareForest','lostDesert','womaTemple','womaForestTemple','demonDragonWasteland','centipedeCave']){
+        const fields=await page.evaluate(()=>__project.game.worldMap.catalog.regions.filter(r=>r.visible&&r.targetScene).map(r=>r.targetScene));
+        for(const target of fields){
             await page.evaluate(target=>__project.game.switchMap(target),target);await ready(page,target);
             const g=await page.evaluate(()=>{const g=__project.game;return {id:g.map.id,props:g.map.scene.props.length,
                 live:g.sharedMapScene.live.size,skills:[g.gongshaFrames.length,g.liehuoFrames.length,Object.keys(g.swordFrames).length]};});
             console.log('Checking camera coverage',target);assert(g.skills.every(n=>n>0));await coverage(page);
-            report.maps.push(g);
+            report.maps.push({...g,textureBytes:await memory(page)});
             await page.evaluate(()=>{const g=__project.game;g.paused=false;return g.returnToMengzhong();});await ready(page,'mengzhong');
             await draw(page);report.townMemory.push(await memory(page));
         }

@@ -14,18 +14,29 @@ navigation=read(R/'art-source/ui/bottom-navigation-topheroes-20261101/source.jso
 top_hud=read(R/'art-source/ui/top-hud-coin-yuanbao-20261101/source.json')
 owned_ui={navigation['runtime']:(R/'art-source/ui/bottom-navigation-topheroes-20261101/approved-design.png',navigation['sha256']),
           top_hud['runtime']:(R/'art-source/ui/top-hud-coin-yuanbao-20261101/production-master.png',top_hud['sha256'])}
+world_map_source=read(R/'art-source/ui/world-map-portrait-active.json')['source']
+for item in read(R/world_map_source).get('receipts',[]):
+ owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
+for item in read(R/'art-source/ui/game-matte-action-buttons-20261201/source.json')['receipts']:
+ owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
+for item in read(R/'art-source/ui/enamel-action-buttons-20261205/source.json')['receipts']:
+ owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 for item in read(R/'art-source/ui/currency-icons-20261119/source.json')['receipts']:
  owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 toast_icons=read(R/'art-source/ui/top-message-toast-20261124/source.json')['assets']
 for name,icon in toast_icons.items():
  owned_ui[f'assets/resources/art/top-message-toast-20261124/{name}.png']=(R/icon['source'],icon['runtimeSha256'])
-for revision in ('toast-warning-20261125','global-message-toast-chestnut-20261125','live-settings-20261127','boss-overhead-badge-20261127','combat-minimap-20261129','auto-battle-20261129','death-recovery-actions-20261129'):
+for revision in ('toast-warning-20261125','global-message-toast-chestnut-20261125','live-settings-20261127','boss-overhead-badge-20261127','combat-minimap-20261129','auto-battle-20261129','death-recovery-actions-20261129','move-speed-boot-20261130','minimap-collapse-20261201','equipment-frame-reference-20261201'):
  for receipt in read(R/'art-source/ui'/revision/'source.json')['receipts']:
   owned_ui[receipt['runtime']]=(R/receipt['master'],receipt['sha256'])
 active_navigation=R/'art-source/ui/bottom-navigation-active.json'
+for receipt in read(R/read(R/'art-source/ui/equipment-frames-active.json')['source'])['receipts']:
+ owned_ui[receipt['runtime']]=(R/receipt['master'],receipt['sha256'])
 if active_navigation.exists():
  navigation=read(R/read(active_navigation)['source'])
  owned_ui[navigation['runtime']]=(R/navigation['master'],navigation['sha256'])
+for paper in read(R/'art-source/ui/bottom-popup-reference-paper-20261201/source.json')['receipts']:
+ owned_ui[paper['runtime']]=(R/paper['master'],paper['sha256'])
 active_pickup=R/'art-source/ui/pickup-feed-active.json'
 if active_pickup.exists():
  pickup=read(R/read(active_pickup)['source'])
@@ -49,6 +60,9 @@ if active_shared_popup.exists():
  for item in theme.get('receipts',[]):
   owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
   if item['runtime']=='assets/resources/data/popup-skin.json':popup_manifest_sha=item['sha256']
+if active_navigation.exists() and (equipment_icon_source:=read(active_navigation).get('equipmentIconSource')):
+ for item in read(R/equipment_icon_source)['receipts']:
+  owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 active_category_icons=R/'art-source/ui/equipment-category-icons-active.json'
 if active_category_icons.exists():
  for item in read(R/read(active_category_icons)['source'])['receipts']:
@@ -56,11 +70,17 @@ if active_category_icons.exists():
 active_recycle=R/'art-source/ui/equipment-recycle-active.json'
 active_enhancement=R/'art-source/ui/equipment-enhancement-active.json'
 if active_enhancement.exists():
- for item in read(R/read(active_enhancement)['source'])['receipts']:
-  owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
+ enhancement=read(active_enhancement)
+ for field in ('source','detailSource'):
+  if source:=enhancement.get(field):
+   for item in read(R/source).get('receipts',[]):
+    owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 if active_recycle.exists():
- for item in read(R/read(active_recycle)['source'])['receipts']:
-  owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
+ recycle=read(active_recycle)
+ for field in ('source','navigationSource','bodySource','tierPaletteSource'):
+  if source:=recycle.get(field):
+   for item in read(R/source)['receipts']:
+    owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 active_character=R/'art-source/ui/character-panel-active.json'
 skill_list_source=R/'art-source/ui/skill-list-expanded-20261105/source.json'
 if skill_list_source.exists():
@@ -76,6 +96,10 @@ active_membership_upgrade=R/'art-source/ui/membership-upgrade-active.json'
 active_bloodstone_upgrade=R/'art-source/ui/bloodstone-upgrade-active.json'
 for panel in (active_equipment_detail,active_membership_upgrade,active_bloodstone_upgrade):
  owned_ui.update(panel_artwork(R,panel))
+for field in ('footerLockSource','footerArtworkSource','footerTrialSource','footerLockIconsSource','narrowLayoutSource'):
+ if footer_source:=read(active_equipment_detail).get(field):
+  for item in read(R/footer_source)['receipts']:
+   owned_ui[item['runtime']]=(R/item['master'],item['sha256'])
 character_sources=[R/'art-source/ui/character-panel-installed-20261104/source.json']
 if active_character.exists():
  character_sources.append(R/read(active_character)['source'])
@@ -93,9 +117,11 @@ if character_background.exists():
  owned_ui[current_background['runtime']]=(R/current_background['master'],current_background['sha256'])
 weapon_redraw=R/'art-source/weapons/crimson-short-redraw-20261102/source.json'
 owned_weapons={x['runtime']:(R/x['master'],x['sha256']) for x in read(weapon_redraw)['receipts']} if weapon_redraw.exists() else {}
-drop_art=R/'art-source/effects/equipment-drop-pillar-20261102/source.json'
+drop_art=R/read(R/'art-source/effects/equipment-drop-active.json')['source']
 owned_drop={x['runtime']:(R/x['master'],x['sha256']) for x in read(drop_art)['receipts']} if drop_art.exists() else {}
 owned_assets={**owned_ui,**owned_weapons,**owned_drop}
+for item in read(R/'art-source/audio/teleport-mir-original-20261201/source.json')['receipts']:
+ owned_assets[item['runtime']]=(R/item['master'],item['sha256'])
 nine_active=R/'art-source/monsters/nine-map-rosters-active.json'
 if nine_active.exists():
  for item in read(R/read(nine_active)['source'])['receipts']:

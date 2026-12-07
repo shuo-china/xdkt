@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const { Battle } = require('../assets/scripts/Battle.ts');
-const { monsterAttackPlaybackRate } = require('../assets/scripts/MonsterConfig.ts');
+const { isStationaryMonster, monsterAttackPlaybackRate } = require('../assets/scripts/MonsterConfig.ts');
 const data = require('../assets/resources/data/original.json');
 const catalog = require('../assets/resources/data/monster-catalog.json');
 
@@ -37,13 +37,16 @@ for (const {id, skeleton} of clips) {
     const {battle, monster} = encounter(id);
     const end = battle.time + duration;
     assert.ok(Math.abs(monster.moveReadyAt - end) < .001, id + ' action length');
+    // Keep the escaping hero in detection range through the full animation.
+    monster.alert=24;
     battle.setInput(1, 0);
     while (battle.time + battle.stepMs < end) {
         battle.step();
         assert.deepEqual([monster.x, monster.y, monster.facing, monster.state], [0, 0, 1, 'attack'], id);
     }
     battle.step();
-    assert.ok(monster.x > 0 && monster.state === 'run', id + ' resumes pursuit');
+    if (isStationaryMonster(id)) assert.deepEqual([monster.x, monster.y, monster.state], [0, 0, 'idle'], id + ' stays at its camp');
+    else assert.ok(monster.x > 0 && monster.state === 'run', id + ' resumes pursuit');
     assert.ok(!battle.events.some(e => e.unit === monster.id && e.type === 'hit'), id + ' hits after dodge');
 }
 

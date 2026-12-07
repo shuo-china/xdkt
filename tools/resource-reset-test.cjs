@@ -15,13 +15,13 @@ store.transaction(s=>{
 const map=require('./fixtures/combat-arena.json');
 const battle=new Battle(require('../assets/resources/data/original.json'),map);
 battle.attachEconomy(store,map,false);
-assert.deepEqual(battle.progression.snapshot(),{version:2,level,experience:549,totalExperience:start+549});
+assert.deepEqual(battle.progression.snapshot(),{version:2,curve:'R15',level,experience:549,totalExperience:start+549});
 const inventory=JSON.stringify({version:1,quantities:{a:4}}),before=data.get(store.key);
 data.set('inventory',inventory);store.resetResources('inventory');battle.refreshEconomy();
 assert.deepEqual(store.wallet,{gold:0,yuanbao:0});assert.equal(store.stone,1);
 assert.deepEqual(store.snapshot.skills,{gongsha:0,cisha:0,liehuo:0,kaitian:0,zhuri:0});
 assert.equal(store.snapshot.experienceMilli,0);assert.equal(store.characterLevel,1);assert.equal(store.vip,3);
-assert.deepEqual(battle.progression.snapshot(),{version:2,level:1,experience:0,totalExperience:0});
+assert.deepEqual(battle.progression.snapshot(),{version:2,curve:'R15',level:1,experience:0,totalExperience:0});
 assert.deepEqual(store.ownedItems.map(i=>i.name).sort(),['布衣','木剑'].sort());
 assert.ok(store.snapshot.instances.every(i=>i.enhancement===0));assert.deepEqual(JSON.parse(data.get('inventory')).quantities,{});
 const backupKey=[...data.keys()].find(k=>k.includes('backup-before-resource-reset'));

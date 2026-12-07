@@ -4,7 +4,7 @@ const path = require('node:path');
 const { chromium } = require('playwright');
 const assertLiveModal = require('./assert-live-modal.cjs');
 
-const tabs = ['character', 'skills', 'equipment', 'shop'];
+const tabs = ['character', 'skills', 'equipment', 'recycle'];
 const url = new URL('?map=mengzhong', process.env.QA_URL || 'http://127.0.0.1:9400/');
 const output = process.env.NAV_QA_OUTPUT;
 
@@ -82,6 +82,14 @@ async function check(browser, channel, width, height) {
         async function open(id) {
             await page.waitForFunction(id => __project.ui.phase === 'ready' && __project.ui.state.page === id, id);
             await assertLiveModal(page);
+            if (tabs.includes(id)) {
+                assert(await page.evaluate(id => {
+                    const ui = __project.ui;
+                    const node = id === 'character' ? ui.character.root : ui.main.root;
+                    const paper = node.getComponent('cc.Sprite');
+                    return node.activeInHierarchy && paper.enabled && paper.spriteFrame === ui.skin.navigationPaper;
+                }, id), id + ' must render the common bottom paper');
+            }
         }
         const closed = () => page.waitForFunction(() => !__project.ui.state.page && !__project.pause.inputBlocked && !__project.game.paused);
         async function capture(name) {
@@ -103,6 +111,9 @@ async function check(browser, channel, width, height) {
             await open(id);
             checkBar(await readBar(page), i);
             if (id === 'equipment') await capture('equipment-close');
+            if (output && width === 390 && channel === 'chrome') {
+                await page.screenshot({ path: path.join(output, id + '-390.png') });
+            }
             await tapSlot(i, .97);
             await closed();
             checkBar(await readBar(page), null);

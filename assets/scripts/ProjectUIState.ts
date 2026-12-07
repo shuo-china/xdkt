@@ -7,11 +7,11 @@ import { PLAYER_SAVE_KEY, PLAYER_SAVE_BACKUP, PLAYER_SAVE_BEFORE_UPGRADE, Player
 
 export type ItemKind = 'weapon' | 'outfit' | 'bracelet' | 'ring' | 'necklace' | 'bloodstone';
 export interface EquipmentItem {
-    catalogId?:string;economyItem?:boolean;locked?:boolean;detail?:any;
+    catalogId?:string;economyItem?:boolean;locked?:boolean;weaponLuck?:number;detail?:any;
     id:string; name:string; kind:ItemKind; equipId:string; texture:string;
     width:number; height:number; displayRotation:number; displayOffset?:[number,number];
     iconCanvasSize?:number; dropIconScale?:number;
-    rank:number; tier:string; attack:[number,number]|null;
+    rank:number; tier:string; legacyAffixTier?:string; attack:[number,number]|null;
     requiredLevel?:number;
     attributes?:AttributeBonus;
 }
@@ -208,7 +208,7 @@ export class PauseController {
     setModal(owner:string,open:boolean){
         if(open)this.modals.add(owner);else this.modals.delete(owner);
     }
-    set(owner:'map-switch'|'death-recovery',paused:boolean){
+    set(owner:'map-switch'|'death-recovery'|'random-scroll-travel',paused:boolean){
         if(paused){if(!this.owners.size)this.baseline=!!this.game.paused;this.owners.add(owner);}
         else {if(!this.owners.delete(owner))return;}
         this.refresh();
@@ -221,7 +221,7 @@ export class PauseController {
     destroy(){this.modals.clear();this.owners.clear();this.refresh();}
 }
 
-export type PopupPage='character'|'equipment'|'skills'|'backpack'|'shop';
+export type PopupPage='character'|'equipment'|'skills'|'backpack'|'shop'|'recycle'|'bestiary';
 /** The root page and its topmost detail form the minimal navigation stack. */
 export class PopupState {
     page:PopupPage|null=null;detail:{itemId:string;slot?:Slot}|null=null;revision=0;

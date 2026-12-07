@@ -6,47 +6,12 @@ const cfg={...require('../assets/resources/data/economy-config.json'),...require
 // Check the unmodified base rewards before exercising the VIP multiplier below.
 cfg.initialGrant={...cfg.initialGrant,vip:0};
 // xp, gold min/max, yuanbao chance in basis points, yuanbao min/max, boss cooldown minutes
-const expected = {
-    squareForest: {
-        sheep: [5, 24, 36, 200, 1, 1],
-        deer: [8, 34, 52, 285, 1, 1],
-        orc: [12, 52, 78, 420, 1, 1],
-        evilCentipede: [50, 375, 560, 10000, 5, 8, 5],
-    },
-    centipedeCave: {
-        scorpion: [13, 84, 126, 450, 1, 1],
-        steelFangSpiderNew: [19, 126, 187, 500, 1, 2],
-        blackJawSpider: [28, 164, 245, 580, 1, 2],
-        corpseKing: [145, 1650, 2480, 10000, 12, 19, 10],
-    },
-    lostDesert: {
-        redBoar: [32, 209, 314, 620, 1, 2],
-        scorpionSnake: [43, 263, 393, 670, 1, 2],
-        whiteBoar: [60, 343, 513, 720, 1, 2],
-        niumoKing: [280, 3470, 5210, 10000, 23, 36, 15],
-    },
-    womaForestTemple: {
-        womaWarlord: [90, 380, 571, 800, 1, 2],
-        niutoumo: [108, 402, 604, 830, 1, 2],
-        niumoGuard: [128, 427, 642, 870, 1, 2],
-        womaGuard: [150, 447, 671, 900, 1, 2],
-        womaLeader: [700, 7560, 11340, 10000, 32, 48, 20],
-    },
-    womaTemple: {
-        bloodZombie: [300, 522, 782, 900, 1, 3],
-        zumaStatue: [425, 647, 970, 1000, 1, 3],
-        zumaGuardian: [595, 772, 1160, 1100, 1, 3],
-        huangquanLeader: [2200, 15810, 23710, 10000, 45, 70, 25],
-    },
-    demonDragonWasteland: {
-        demonDragonBladesman: [1100, 893, 1340, 1200, 1, 3],
-        demonDragonBruiser: [1550, 1090, 1640, 1200, 2, 3],
-        magicDragonLord: [8000, 38350, 57530, 10000, 80, 120, 22],
-    },
-};
+const expected={};
+for(const [id,m] of Object.entries(require('./fixtures/balance-r9.json').monsters))
+    (expected[m.map]??={})[id]=[m.xp,...m.gold.map(gold=>Math.round(gold*1.2)),Math.round(m.diamondChance*10000),...m.diamonds,m.boss?m.respawnSec/60:0];
 let raw=null,now=Date.parse('2026-11-16T02:00:00Z');const storage={getItem:()=>raw,setItem:(k,v)=>{raw=v}},make=(config=cfg)=>new EconomyStore(config,cat,stones,storage,{},ECONOMY_KEY,()=>now);
 for(const [map,rows] of Object.entries(expected))for(const [kind,[xp,min,max,chance,ymin,ymax,minutes]] of Object.entries(rows)){
- const row=cfg.monsterRewards20261116[map][kind];assert.equal(row.yuanbaoChanceBps??10000,chance,kind);
+ const row=make().rewardPlan(map,kind).reward;assert.equal(row.yuanbaoChanceBps??10000,chance,kind);
  for(const [roll,gold,yuanbao] of [[0,min,ymin],[.999999,max,minutes?ymax:0]]){
   raw=null;const e=make();e.random=()=>roll;const before=e.wallet,receipt=e.claimKill('spawn',0,map,kind);
   assert.equal(receipt.experience,xp,kind);assert.equal(receipt.gold,gold,kind);assert.equal(receipt.yuanbao,yuanbao,kind);assert.equal(receipt.boss,!!minutes,kind);
@@ -59,8 +24,10 @@ for(const [map,rows] of Object.entries(expected))for(const [kind,[xp,min,max,cha
    raw=null;const e=make(),rolls=[0,chanceRoll,amountRoll];e.random=()=>rolls.length?rolls.shift():.999999;
    assert.equal(e.claimKill('boundary',0,map,kind).yuanbao,expectedAmount,kind);
   }
- }else{raw=null;const e=make();e.transaction(s=>{s.bossCount=24});e.random=()=>0;const r=e.claimKill('limit',0,map,kind);assert.equal(r.gold,min,kind);assert.equal(r.yuanbao,ymin,kind);assert.equal(r.experience,xp,kind);assert.equal(r.items.length,1,kind);}
+ }else{raw=null;const e=make();e.transaction(s=>{s.bossCount=24});e.random=()=>0;const r=e.claimKill('limit',0,map,kind);assert.equal(r.gold,min,kind);assert.equal(r.yuanbao,ymin,kind);assert.equal(r.experience,xp,kind);const drop=e.rewardPlan(map,kind).drop,items=Object.keys(drop.weights).map(tier=>e.monsterLoot.groups[tier][0]);assert.deepEqual(r.items,items,kind);}
 }
-for(const invalid of [-1,10001,1.5]){raw=null;const row=require('../assets/scripts/MonsterTemplates.ts').MONSTER_TEMPLATES.deer.reward,old=row.yuanbaoChanceBps;try{row.yuanbaoChanceBps=invalid;assert.throws(()=>make(),/Invalid monster reward/);}finally{row.yuanbaoChanceBps=old;}}
-raw=null;let e=make();e.transaction(s=>{s.vip=1;s.bossCount=24});e.random=()=>0;for(let i=0;i<10;i++)assert.equal(e.claimKill('vip'+i,0,'squareForest','deer').yuanbao,1);assert.equal(e.totalExperience,88);assert.equal(make().totalExperience,88);
-console.log('PASS all 24 map/species rewards, probability boundaries and amounts, legacy cap ignored, cooldown, persisted wallets and VIP XP');
+for(const invalid of [-1,10001,1.5]){raw=null;const row=require('../assets/scripts/FieldBalance.ts').FIELD_BALANCE.deer.reward,old=row.yuanbaoChanceBps;try{row.yuanbaoChanceBps=invalid;assert.throws(()=>make(),/Invalid monster reward/);}finally{row.yuanbaoChanceBps=old;}}
+raw=null;let e=make();e.transaction(s=>{s.vip=1;s.bossCount=24});e.random=()=>0;for(let i=0;i<10;i++)assert.equal(e.claimKill('vip'+i,0,'squareForest','deer').yuanbao,1);
+const vipDeerExperience=10*require('./fixtures/balance-r9.json').monsters.deer.xp*1.1;
+assert.equal(e.totalExperience,Math.round(vipDeerExperience));assert.equal(make().totalExperience,Math.round(vipDeerExperience));
+console.log('PASS all 29 map/species rewards, probability boundaries and amounts, legacy cap ignored, cooldown, persisted wallets and VIP XP');

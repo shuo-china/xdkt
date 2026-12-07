@@ -1,0 +1,18 @@
+{
+  "revision": "recycle-uniform-checkmarks-20261205",
+  "derivedFrom": "art-source/ui/recycle-shield-equipment-tab-edges-20261201/source.json",
+  "previousSource": "art-source/ui/recycle-nine-tier-color-only-20261204/source.json",
+  "paletteSource": "art-source/ui/equipment-nine-tier-frame-colors-20261204/source.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/recycle-body-controls.png",
+      "master": "art-source/ui/recycle-uniform-checkmarks-20261205/recycle-body-controls.png",
+      "sha256": "1d654ce5dba3bd95c45a8099046ec4e7b0cd2fffa90d402dbdfc74d729552c7c"
+    },
+    {
+      "runtime": "assets/resources/data/recycle-body-frames.json",
+      "master": "art-source/ui/recycle-uniform-checkmarks-20261205/recycle-body-frames.json",
+      "sha256": "ec733a99f74e1f7dad92354056a51d706f7ef8c272312fa6d40b648466a910fc"
+    }
+  ]
+}

@@ -1,36 +1,58 @@
 import { POPUP_THEME, ResourceDisplay, resourceDisplay } from './PopupTheme';
 import { Color, Graphics, Label, Node, Sprite, SpriteFrame, UITransform, Vec3 } from 'cc';
-import { uiNode, uiText } from './PopupSkin';
+import { actionDensity, uiNode, uiText } from './PopupSkin';
 import { RECYCLE_LAYOUT, RESOURCE_HEADING_WIDTH } from './PopupPresentation';
 import type { ModalTemplate } from './ModalTemplate';
 
-export const RESOURCE_ICON_GAP=POPUP_THEME.resourceGap;
 export { RESOURCE_HEADING_WIDTH };
-const HEADING_HEIGHT=62;
+export const RESOURCE_HEADING_HEIGHT=62;
 const RESOURCE_FRAME_SIZE=POPUP_THEME.resourceFrame;
-export const RESOURCE_FOOTER_HEIGHT=HEADING_HEIGHT+2*RECYCLE_LAYOUT.resourceGap+RESOURCE_FRAME_SIZE;
+export const RESOURCE_FONT_SIZE=48;
+export const RESOURCE_VERTICAL_GAP=24;
+export const RESOURCE_ROW_HEIGHT=RESOURCE_FRAME_SIZE+2*RESOURCE_VERTICAL_GAP;
+export const RESOURCE_FOOTER_HEIGHT=RESOURCE_HEADING_HEIGHT+2*RECYCLE_LAYOUT.resourceGap+RESOURCE_FRAME_SIZE;
 export const RESOURCE_ICON_FRAME_FRACTION=POPUP_THEME.resourceIcon/RESOURCE_FRAME_SIZE;
 
 type ResourceAmountView = { icon: Node | null; label: Label };
-type TextFit = 'equal' | 'proportional';
+type ResourceSize = 'regular' | 'compact';
+type ResourceGroupSpacing = 'cost' | 'standard';
+
+/** Match the approved recycle row at the same gameplay width. */
+export function resourcePixelsPerUnit(){
+    const gameplayWidth=Math.min(window.innerWidth,window.innerHeight*720/1280,510);
+    return gameplayWidth/1148;
+}
+
+export function resourceUnitIn(parent:Node, size:ResourceSize='regular'){
+    return resourcePixelsPerUnit()*(size==='compact'?.8:1)/Math.max(.001,actionDensity(parent));
+}
+
+export function sizeResourceRow(row:Node,size:ResourceSize='regular',maxHeight=Infinity){
+    const unit=Math.min(resourceUnitIn(row.parent,size),maxHeight/RESOURCE_FRAME_SIZE);
+    row.setScale(unit,unit,1);
+    return unit;
+}
 
 export function centerResourceAmounts(
     items: ReadonlyArray<ResourceAmountView>,
-    maxWidth: number, centerX = 0, iconGap = RESOURCE_ICON_GAP, fit:TextFit='equal',
+    maxWidth: number, centerX = 0, spacingUnit = 1, groupSpacing: ResourceGroupSpacing = 'cost',
 ) {
-    layoutResourceAmounts(items, maxWidth, 'center', centerX, iconGap, fit);
+    layoutResourceAmounts(items, maxWidth, 'center', centerX, spacingUnit, groupSpacing);
 }
 
-/** Fit and position the row, returning its width at the original font size. */
+/** Measure the text and lay out the entire row from its occupied width. */
 export function layoutResourceAmounts(
     items: ReadonlyArray<ResourceAmountView>, maxWidth: number, alignment: 'left' | 'center',
-    anchorX = 0, iconGap = RESOURCE_ICON_GAP, fit:TextFit='equal',
+    anchorX = 0, spacingUnit = 1, groupSpacing: ResourceGroupSpacing = 'cost',
 ) {
-    if (!items.length) return 0;
-    const groupGap = POPUP_THEME.groupGap;
+    if (!items.length) return;
+    // The compact row scales the same token to 80%; caption and reward rows keep their own spacing.
+    const groupGaps = items.slice(1).map((item,i) =>
+        (groupSpacing==='cost' && items[i].icon && item.icon ? POPUP_THEME.costGroupGap : POPUP_THEME.groupGap) * spacingUnit);
+    const iconGap = POPUP_THEME.resourceGap * spacingUnit;
     const iconWidths = items.map(({icon}) => icon ? icon.getComponent(UITransform).width : 0);
     const fixedWidth = iconWidths.reduce((sum, width) => sum + (width ? width + iconGap : 0), 0)
-        + (items.length - 1) * groupGap;
+        + groupGaps.reduce((sum, gap) => sum + gap, 0);
     const available = Math.max(1, maxWidth - fixedWidth);
     const naturalWidths = items.map(({label}) => {
         label.enableWrapText = false;
@@ -40,9 +62,9 @@ export function layoutResourceAmounts(
         return label.node.getComponent(UITransform).width;
     });
     const naturalTotal = Math.max(1, naturalWidths.reduce((sum, width) => sum + width, 0));
+    const fit = Math.min(1, available / naturalTotal);
     const textWidths = items.map(({label}, i) => {
-        const share = fit === 'proportional' ? naturalWidths[i] / naturalTotal : 1 / items.length;
-        const maxTextWidth = Math.max(1, available * share);
+        const maxTextWidth = Math.max(1, naturalWidths[i] * fit);
         const text = label.node.getComponent(UITransform);
         if (text.width > maxTextWidth) {
             label.overflow = Label.Overflow.SHRINK;
@@ -58,37 +80,42 @@ export function layoutResourceAmounts(
             left += iconWidths[i] + iconGap;
         }
         label.node.setPosition(left + textWidths[i] / 2, label.node.position.y);
-        left += textWidths[i] + groupGap;
+        left += textWidths[i] + (groupGaps[i] ?? 0);
     });
-    return fixedWidth + naturalTotal;
 }
 
 /** Shared resource heading and compact equipment-frame row for travel and recycling. */
-export function resourceHeading(parent:Node,name:string,title:string,y:number){
+export function resourceHeading(parent:Node,name:string,title:string,y:number,dividerWidth=RESOURCE_HEADING_WIDTH){
     const root=uiNode(name+'Group',parent,0,y);
-    const pill=uiNode(name+'Pill',root,0,0,320,HEADING_HEIGHT),g=pill.addComponent(Graphics);
+    const pill=uiNode(name+'Pill',root,0,0,320,RESOURCE_HEADING_HEIGHT),g=pill.addComponent(Graphics);
     g.fillColor=new Color(255,196,145);g.roundRect(-160,-31,320,62,30);g.fill();
     for(const side of [-1,1]){
         const n=uiNode(name+'Divider',root),line=n.addComponent(Graphics);line.fillColor=new Color(190,125,61);
-        line.moveTo(side*160,0);line.lineTo(side*182,6);line.lineTo(side*RESOURCE_HEADING_WIDTH/2,0);line.lineTo(side*182,-6);line.close();line.fill();
+        line.moveTo(side*160,0);line.lineTo(side*182,6);line.lineTo(side*dividerWidth/2,0);line.lineTo(side*182,-6);line.close();line.fill();
         line.moveTo(side*142,0);line.lineTo(side*151,9);line.lineTo(side*160,0);line.lineTo(side*151,-9);line.close();line.fill();
     }
     return {root,pill,label:uiText(name,root,title,0,0,43,260,new Color(125,73,35))};
 }
 
 /** Work upwards from the visible button face so extra touch padding never moves the currency. */
-export function layoutResourceFooter(template:ModalTemplate,heading:Node,row:Node,face:Node){
+export function placeResourceRowAboveAction(row:Node,face:Node){
     const bounds=face.getComponent(UITransform);
     const top=bounds.convertToWorldSpaceAR(new Vec3(0,(1-bounds.anchorY)*bounds.height,0));
-    const place=(node:Node,above:number)=>{
-        const {unit}=template.footerMetricsIn(node.parent);
-        const origin=node.parent.getComponent(UITransform).convertToNodeSpaceAR(top);
-        node.setScale(unit,unit,1);node.setPosition(origin.x,origin.y+above*unit);
-    };
-    place(row,RECYCLE_LAYOUT.resourceGap+RESOURCE_FRAME_SIZE/2);
-    place(heading,RESOURCE_FOOTER_HEIGHT-HEADING_HEIGHT/2);
+    const origin=row.parent.getComponent(UITransform).convertToNodeSpaceAR(top);
+    row.setPosition(origin.x,origin.y+RESOURCE_ROW_HEIGHT*row.scale.y/2);
+    return origin;
 }
-export function resourceAmount(parent:Node,name:string,x:number,y:number,purple:SpriteFrame,icon:SpriteFrame,frameSize=RESOURCE_FRAME_SIZE):Label{
+
+export function layoutResourceFooter(template:ModalTemplate,heading:Node,row:Node,face:Node,rowHeightCss?:number){
+    const {unit,pixels}=template.footerMetricsIn(row.parent);
+    const slotHeight=rowHeightCss===undefined?(RESOURCE_FOOTER_HEIGHT-RESOURCE_HEADING_HEIGHT)*unit:rowHeightCss/pixels;
+    const rowUnit=sizeResourceRow(row,'regular',slotHeight*RESOURCE_FRAME_SIZE/RESOURCE_ROW_HEIGHT);
+    const origin=placeResourceRowAboveAction(row,face);
+    heading.setScale(unit,unit,1);
+    heading.setPosition(origin.x,origin.y+RESOURCE_ROW_HEIGHT*rowUnit+RESOURCE_HEADING_HEIGHT*unit/2);
+}
+export function resourceAmount(parent:Node,name:string,x:number,y:number,purple:SpriteFrame,icon:SpriteFrame):Label{
+    const frameSize=RESOURCE_FRAME_SIZE;
     const frame=uiNode(name+'Frame',parent,x,y,frameSize,frameSize);
     const background=frame.addComponent(Sprite);background.spriteFrame=purple;background.sizeMode=Sprite.SizeMode.CUSTOM;
     frame.getComponent(UITransform).setContentSize(frameSize,frameSize);
@@ -97,14 +124,16 @@ export function resourceAmount(parent:Node,name:string,x:number,y:number,purple:
     const iconSize=frameSize*RESOURCE_ICON_FRAME_FRACTION;
     const ratio=iconSize/Math.max(icon.originalSize.width,icon.originalSize.height);
     art.getComponent(UITransform).setContentSize(icon.originalSize.width*ratio,icon.originalSize.height*ratio);
-    return uiText(name+'Value',parent,'',x,y,37,210,new Color(97,55,24));
+    const label=uiText(name+'Value',parent,'',x,y,RESOURCE_FONT_SIZE,210,new Color(97,55,24));
+    label.lineHeight=Math.round(RESOURCE_FONT_SIZE*1.2);
+    return label;
 }
 
-export function setResourceValue(label:Label,value:ResourceDisplay,grouped=false){
-    const {text,insufficient}=resourceDisplay(value,grouped);label.string=text;
+export function setResourceValue(label:Label,value:ResourceDisplay){
+    const {text,insufficient}=resourceDisplay(value);label.string=text;
     label.color=new Color().fromHEX(insufficient?POPUP_THEME.warning:POPUP_THEME.ink);
 }
-export function resourceEntry(parent:Node,name:string,y:number,frame:SpriteFrame,icon:SpriteFrame,frameSize=RESOURCE_FRAME_SIZE){
-    const label=resourceAmount(parent,name,0,y,frame,icon,frameSize);
+export function resourceEntry(parent:Node,name:string,y:number,frame:SpriteFrame,icon:SpriteFrame){
+    const label=resourceAmount(parent,name,0,y,frame,icon);
     return {label,icon:parent.getChildByName(name+'Frame')};
 }

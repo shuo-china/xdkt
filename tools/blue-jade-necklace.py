@@ -63,7 +63,7 @@ def install():
     current_catalog = read(CATALOG)
     existing_item = next((i for i in current_catalog['items'] if i['id'] == ITEM_ID), None)
     rank = existing_item['rank'] if existing_item else max((i['rank'] for i in current_catalog['items'] if i['kind'] == 'necklace'), default=0) + 1
-    item = dict(id=ITEM_ID, name='蓝色翡翠项链', kind='necklace', equipId='blue-jade-necklace-8x-20261103',
+    item = dict(id=ITEM_ID, name='蓝翡翠项链', kind='necklace', equipId='blue-jade-necklace-8x-20261103',
                 texture=RUNTIME.removeprefix('assets/resources/').removesuffix('.png'),
                 width=256, height=216, displayRotation=0, rank=rank, tier='', attack=[2, 2])
     catalog = read(CATALOG)

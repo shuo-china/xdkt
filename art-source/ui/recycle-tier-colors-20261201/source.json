@@ -1,0 +1,123 @@
+{
+  "revision": "recycle-tier-colors-20261201",
+  "artSource": "Existing recycle cards and equipment palette",
+  "previousSource": "art-source/ui/recycle-compact-settings-20261201/source.json",
+  "paletteSource": "art-source/ui/equipment-tianlong-brick-20261201/equipment-slot-art.png",
+  "paletteSourceSha256": "01f74f8a92b6669f50e7457c8d64b31700089fbd51e31a7e2afc0f852f65dcb7",
+  "palette": {
+    "入门": {
+      "equipmentRgb": [
+        205,
+        128,
+        71
+      ],
+      "cardRgb": [
+        236,
+        217,
+        203
+      ]
+    },
+    "成长": {
+      "equipmentRgb": [
+        58,
+        211,
+        38
+      ],
+      "cardRgb": [
+        209,
+        239,
+        205
+      ]
+    },
+    "进阶": {
+      "equipmentRgb": [
+        21,
+        143,
+        250
+      ],
+      "cardRgb": [
+        199,
+        223,
+        245
+      ]
+    },
+    "名器": {
+      "equipmentRgb": [
+        171,
+        67,
+        220
+      ],
+      "cardRgb": [
+        230,
+        200,
+        243
+      ]
+    },
+    "王者": {
+      "equipmentRgb": [
+        205,
+        138,
+        7
+      ],
+      "cardRgb": [
+        247,
+        227,
+        187
+      ]
+    },
+    "天龙": {
+      "equipmentRgb": [
+        167,
+        86,
+        74
+      ],
+      "cardRgb": [
+        237,
+        204,
+        199
+      ]
+    }
+  },
+  "receipts": [
+    {
+      "master": "art-source/ui/recycle-reference-panels-20261201/recycle-body-paper.png",
+      "runtime": "assets/resources/art/recycle-body-paper.png",
+      "sha256": "ef11de7fc99586fafb4e9cd7161d93669b8cdbbb5346e1823b4a6bdb5d9fcc5a"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-panels-20261201/recycle-body-paper.png.meta",
+      "runtime": "assets/resources/art/recycle-body-paper.png.meta",
+      "sha256": "59bad27a1ab67e4e5e4041de1173a7f3f1c5825d9478a8d54f15d05c657a0b3a"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-panels-20261201/recycle-settings-paper.png",
+      "runtime": "assets/resources/art/recycle-settings-paper.png",
+      "sha256": "ae4c7bd02b9c56abcc2c0eb9970eecc10c95ac0faddf00e338de0fcc6f422363"
+    },
+    {
+      "master": "art-source/ui/recycle-reference-panels-20261201/recycle-settings-paper.png.meta",
+      "runtime": "assets/resources/art/recycle-settings-paper.png.meta",
+      "sha256": "0a292965ab9d99d161c09a2869a1229705b3f204f6d6774df79446855ce087b6"
+    },
+    {
+      "master": "art-source/ui/recycle-tier-colors-20261201/recycle-body-controls.png",
+      "runtime": "assets/resources/art/recycle-body-controls.png",
+      "sha256": "8357505c8956bf2f7164eddaa95e3e6085f8593c49d0a25dc0f6430f2c51d2c6"
+    },
+    {
+      "master": "art-source/ui/recycle-common-popup-20261201/recycle-body-controls.png.meta",
+      "runtime": "assets/resources/art/recycle-body-controls.png.meta",
+      "sha256": "4fc2f29d5f5c1680b0167711297f96ac808d06546c05617f1f3bde82c2401153"
+    },
+    {
+      "master": "art-source/ui/recycle-compact-settings-20261201/recycle-body-frames.json",
+      "runtime": "assets/resources/data/recycle-body-frames.json",
+      "sha256": "8cf33f482a563da1e08bd1d7fef8bb186128834c76aae184684d1442e2701fc7"
+    },
+    {
+      "master": "art-source/ui/recycle-common-popup-20261201/recycle-body-frames.json.meta",
+      "runtime": "assets/resources/data/recycle-body-frames.json.meta",
+      "sha256": "90a0e6c4bfcabfad3a4f141f7e55d63d1d0249b092a4492bf2e655884a4de043"
+    }
+  ]
+}

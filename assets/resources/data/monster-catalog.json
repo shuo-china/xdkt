@@ -2,6 +2,7 @@
   "version": 1,
   "defaultId": "mixed",
   "monsters": [
+    {"id":"huangquanLeader","name":"黄泉教主","skeleton":"spine/huangquan-leader-frames/HuangquanLeaderFrames","previewOnly":true},
     {
       "id": "mixed",
       "name": "混合营地"
@@ -103,10 +104,10 @@
       "spawnKey": "scorpionSpawns"
     },
     {
-      "id": "huangquanLeader",
-      "name": "黄泉教主",
-      "skeleton": "spine/huangquan-leader-frames/HuangquanLeaderFrames",
-      "spawnKey": "huangquanLeaderSpawns"
+      "id": "zumaLeader",
+      "name": "祖玛教主",
+      "skeleton": "spine/zuma-leader-24-frames/ZumaLeader24Frames",
+      "spawnKey": "zumaLeaderSpawns"
     },
     {
       "id": "womaGuard",
@@ -149,6 +150,37 @@
       "name": "牛魔侍卫",
       "skeleton": "spine/niumo-guard-frames/NiumoGuardFrames",
       "spawnKey": "niumoGuardSpawns"
+    },
+    {
+      "id": "fireDragonGod",
+      "name": "火龙神",
+      "skeleton": "spine/fire-dragon-god/FireDragonGod",
+      "spawnKey": "fireDragonGodSpawns"
+    },
+    {
+      "id": "templeGuard",
+      "name": "圣殿卫士",
+      "skeleton": "spine/temple-guard-frames/TempleGuardFrames",
+      "spawnKey": "templeGuardSpawns"
+    },
+    {
+      "id": "giantScytheSpider",
+      "name": "巨镰蜘蛛",
+      "skeleton": "spine/giant-scythe-spider-frames/GiantScytheSpiderFrames",
+      "spawnKey": "giantScytheSpiderSpawns"
+    },
+    {
+      "id": "dragonMoth",
+      "name": "魔龙巨蛾",
+      "skeleton": "spine/dragon-moth-frames/DragonMothFrames",
+      "spawnKey": "dragonMothSpawns",
+      "previewOnly": false
+    },
+    {
+      "id": "fireLizard",
+      "name": "火蜥蜴",
+      "skeleton": "spine/fire-lizard-frames/FireLizardFrames",
+      "spawnKey": "fireLizardSpawns"
     }
   ]
 }

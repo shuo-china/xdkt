@@ -1,0 +1,49 @@
+{
+  "revision": "enamel-action-buttons-20261205",
+  "method": "Built-in ImageGen edit and deterministic sprite export",
+  "approved": {
+    "file": "approved.png",
+    "sha256": "9c004813f7f9a389c7bc9ff01b535f7cfef1e4069ecbca2f0bddce4ffe308773"
+  },
+  "productionSource": {
+    "file": "blank-art.png",
+    "sha256": "e8032b96e591612bb25dae54e135c7e532cf3fde6782e22b19e6949f02495279"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/close.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/close.png",
+      "sha256": "441511a9868ccbca048bcdf3413307b8c13873a8a8a47bbbeb335e9899ffbc11"
+    },
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/danger.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/danger.png",
+      "sha256": "788eb2581845e2e53ba044eb218a6c66f2a5b21fa5a3f0ddf6aaa8312ee652d1"
+    },
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/disabled.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/disabled.png",
+      "sha256": "2e92fbcb618fb538013501194e6b63dd3c8d0779b2fda6d9aaf71de6641f6b3c"
+    },
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/navigation-close.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/navigation-close.png",
+      "sha256": "74cce1cf00e1a21f8591db66991f95c3b122b1d75977204f2adc7bf001b810ad"
+    },
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/primary.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/primary.png",
+      "sha256": "f269a223c5e07ad1e318268919c84553a7dc9b795d65a2199835bfcd803137dd"
+    },
+    {
+      "runtime": "assets/resources/art/enamel-action-buttons-20261205/secondary.png",
+      "master": "art-source/ui/enamel-action-buttons-20261205/secondary.png",
+      "sha256": "b59887756d9221c3afdff1e3d11d3266773a90db5e036185e957bf434afa88ba"
+    },
+    {
+      "runtime": "web/loading/action-close.webp",
+      "master": "art-source/ui/enamel-action-buttons-20261205/action-close.webp",
+      "sha256": "55a893582ba589fdfa704d3dac59dae4147f74e1fa92d06850d03838cfdf5366"
+    }
+  ]
+}

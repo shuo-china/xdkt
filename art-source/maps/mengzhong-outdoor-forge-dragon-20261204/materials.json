@@ -1,0 +1,85 @@
+{
+  "threshold": {
+    "changedTexels": 5271,
+    "maskTexels": 5610
+  },
+  "sandstone": {
+    "referenceCrop": [
+      214,
+      198,
+      1040,
+      1029
+    ],
+    "diameterReferencePixels": 212,
+    "streetMedian": [
+      245.0,
+      166.0,
+      107.0
+    ],
+    "engravingPalette": [
+      [
+        131,
+        51,
+        16
+      ],
+      [
+        172,
+        92,
+        48
+      ],
+      [
+        218,
+        135,
+        80
+      ],
+      [
+        233,
+        154,
+        97
+      ],
+      [
+        245,
+        185,
+        123
+      ],
+      [
+        247,
+        210,
+        152
+      ],
+      [
+        248,
+        242,
+        192
+      ]
+    ]
+  },
+  "workstation": {
+    "center": [
+      319.5175097276265,
+      802.4513618677042
+    ],
+    "baseRadii": [
+      8.8,
+      3.5
+    ],
+    "blockedCells": 2,
+    "strike": [
+      316.09338521400775,
+      784.3035019455253
+    ],
+    "feet": [
+      300,
+      798
+    ]
+  },
+  "originalAtlas": "maps/mengzhong-portal-court-20261203/subject-smith-npc-frames",
+  "animationTimings": [
+    1050,
+    180,
+    110,
+    200,
+    550,
+    110
+  ]
+}

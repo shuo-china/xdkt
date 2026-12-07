@@ -1,0 +1,105 @@
+{
+  "revision": "temple-guardian-master-20261130",
+  "displayName": "圣殿卫士",
+  "status": "master still for visual review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generation": {
+    "hostImages": 1,
+    "apiResult": "HTTP 429 insufficient_quota",
+    "prompt": {
+      "path": "Project/art-source/monsters/temple-guardian-master-20261130/prompt.txt",
+      "sha256": "838a24c57239162993ba9a1342d4e806310063a8a19e0025d552328b87d4ce2f"
+    },
+    "referencesInAttachmentOrder": [
+      {
+        "role": "Catalog board, broad identity cues only",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+        "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042"
+      },
+      {
+        "role": "Project Bull Demon King, camera and facing",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+        "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+      },
+      {
+        "role": "Project Zuma Guardian, camera, facing and paint finish",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+        "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+      },
+      {
+        "role": "Local Top Heroes M-troll study, grouped shadows and compact forms",
+        "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+        "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+      }
+    ]
+  },
+  "catalog": {
+    "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-guard.json",
+    "sha256": "907227e8edb4b78f77fe15d5b7ad5e77b30a56bf4d57f1376d4e0b00b00931ee"
+  },
+  "camera": "Shallow elevated orthographic front three-quarter, facing screen left and slightly down",
+  "outline": "Moderately heavier warm-charcoal outer contour with finer internal seams",
+  "files": {
+    "original": {
+      "path": "Project/art-source/monsters/temple-guardian-master-20261130/temple-guardian-original.png",
+      "sha256": "95ef6cf92c13f89bb6f5f4854ac3b2479805844be543b1fd5e64772c8c073682"
+    },
+    "master": {
+      "path": "Project/art-source/monsters/temple-guardian-master-20261130/master/master.json",
+      "sha256": "9866916e5cd0a8bf14608766f7a402fa83056b8c12451ddb58e8f3b04fa13712"
+    },
+    "transparentMaster": {
+      "path": "Project/art-source/monsters/temple-guardian-master-20261130/master/master_rgba.png",
+      "sha256": "273e5dfebfc61418bfa37cfbdd24e65e8d89b4e31836d1f5fbff26bbaabc6824"
+    },
+    "motionHandoff": {
+      "path": "Project/art-source/monsters/temple-guardian-master-20261130/master/master.png",
+      "sha256": "c07daea727f2456a2cfaf1e4f9db5d5528360effbd9d6ecf15426a453130b231"
+    },
+    "cameraComparison": {
+      "path": "outputs/temple-guardian-master-20261130/camera-comparison.png",
+      "sha256": "b3517a14a63ae59a5d5ba53b2a9f8df09ee42c817bf1898fb92b26a0db7893e4"
+    },
+    "smallSizePreview": {
+      "path": "outputs/temple-guardian-master-20261130/thumbnail-light-dark.png",
+      "sha256": "ab187824d93cdcc28960d589b99f77db1b9a5a17ab45c2f11e99110c95a78af5"
+    }
+  },
+  "qa": {
+    "original": {
+      "mode": "RGBA",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha128Bounds": [
+        181,
+        59,
+        1065,
+        1191
+      ],
+      "edgeAlphaMax": 0,
+      "componentsAtLeast24Px": 1
+    },
+    "master": {
+      "mode": "RGBA",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha128Bounds": [
+        328,
+        406,
+        696,
+        877
+      ],
+      "edgeAlphaMax": 0,
+      "componentsAtLeast24Px": 1
+    },
+    "visual": "Full horns, both legs, ordinary claw and integral left-arm cone are visible. Checked at full size, at reference-comparison size and at 96 subject pixels high over light and dark backgrounds.",
+    "masterWarnings": []
+  }
+}

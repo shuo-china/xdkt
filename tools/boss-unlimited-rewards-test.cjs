@@ -14,6 +14,7 @@ for(const [mapId,rows] of Object.entries(cfg.equipmentDropTables.bosses))for(con
  const map={id:mapId,width:40,height:40,heroSpawn:{x:0,y:0},wolfSpawns:[],obstacles:[],seed:1,[kind+'Spawns']:[{x:2,y:0}]};
  let b=new Battle(data,map);b.attachEconomy(e,map);const reward=cfg.monsterRewards20261116[mapId][kind];
  const initialItems=e.ownedItems.length,initialWallet=e.wallet;
+ const pool=Object.keys(e.rewardPlan(mapId,kind).drop.weights).flatMap(band=>e.monsterLoot.groups[band]);
  let expectedGold=0,expectedYuanbao=0,expectedItems=0;
  for(let n=0;n<30;n++){
   const roll=n%2?0.999999:0;e.random=()=>roll;
@@ -21,7 +22,7 @@ for(const [mapId,rows] of Object.entries(cfg.equipmentDropTables.bosses))for(con
   b.events=[];b.applyHit({...b.hero,attrs:{...b.hero.attrs,3:1000000}},target,{dmg:10000});
   const r=b.events.find(x=>x.type==='death')?.reward;assert(r?.boss,kind+' death reward '+n);
   assert.equal(r.gold,roll?reward.goldMax:reward.goldMin);assert.equal(r.yuanbao,roll?reward.yuanbaoMax:reward.yuanbaoMin);
-  assert.equal(r.experience,reward.experience);assert.equal(r.items.length,roll?0:1);assert(!('limited' in r));
+  assert.equal(r.experience,reward.experience);assert.deepEqual(r.items,roll?[]:pool);assert(!('limited' in r));
   expectedGold+=r.gold;expectedYuanbao+=r.yuanbao;expectedItems+=r.items.length;totalKills++;
   assert.equal(e.claimKill(target.economyKey,target.economyGeneration,mapId,kind),null,'duplicate blocked');
   e=make();assert.equal(e.snapshot.bossCount,999);assert.equal(e.snapshot.bossDay,'2026-11-17');

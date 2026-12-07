@@ -1,0 +1,29 @@
+{
+  "revision": "move-speed-boot-20261130",
+  "generator": "built-in image_gen",
+  "original": "original.png",
+  "originalSha256": "eb4442573be2192f258fb8202bce4584b29db08a557889a280533e8ac8c647f1",
+  "prompt": "prompt.txt",
+  "cropLTRB": [
+    68,
+    145,
+    1176,
+    1158
+  ],
+  "exportSize": [
+    128,
+    128
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/move-speed-boot.png",
+      "master": "art-source/ui/move-speed-boot-20261130/move-speed-boot.png",
+      "sha256": "1fd7871d8c69187e8125ea8942a9cb4b159e81d192830a490548dfcf30cb7755"
+    },
+    {
+      "runtime": "assets/resources/art/move-speed-boot.png.meta",
+      "master": "art-source/ui/move-speed-boot-20261130/move-speed-boot.png.meta",
+      "sha256": "4c338c640fbc26b2eaa45b39166def49085f09cf0c242a350c716c1b8065cf1a"
+    }
+  ]
+}

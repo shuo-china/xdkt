@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T03:24:37.155Z",
+  "name": "fire-dragon-god",
+  "subject": "a coiled fire dragon god",
+  "identity_recap": "coiled fire dragon god (a scarlet wingless serpent with a long S-curved neck, split swept-back ivory horns, a narrow amber eye, flame-shaped orange cheek and back ridges, antique gold throat and belly plates, two clawed forelimbs and heavy layered coils)",
+  "facing": "right",
+  "view": "low elevated near-profile orthographic game camera, facing screen right",
+  "finish": "hd",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      93,
+      221,
+      930,
+      949
+    ],
+    "anchor": [
+      551.0,
+      949.0
+    ],
+    "opaque_area_px": 337396,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "b6ced4984b48e06ba0d1776a17fe1f0ebf16d8e18e7e1247fe14234657166262",
+      "bytes": 598878,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "5002850580958c7fb60f807dcbeccef6ccfad59bccd7b5bb677b44e37ba4323b",
+      "bytes": 700083,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "c2c20576317bdf734aa3d55d63859bd68a44824950563f186e3fc16abe6031d0",
+      "bytes": 1303338,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "e404c93f9d85b95e663975f6cb418da8c7e81e7c48b07597a530529afa25583d",
+      "bytes": 1745
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "975b6ab5b1c221697c433c49a8a098f5d26d08957b866b7cb09508f0853d84b6",
+      "bytes": 4438
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../../../../传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+      "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892",
+      "bytes": 90543,
+      "what": "Mir catalog EvilMir, broad archetype only"
+    },
+    {
+      "role": "style",
+      "path": "../../../../../outputs/fire-dragon-god-bold-outline-master-20261130/project-spider-view.png",
+      "sha256": "da2a89a514647d2d01013c81b9fa12a15bb056fb653161b62d36942a571f0628",
+      "bytes": 357721,
+      "what": "the Project Steel Fang and Black Jaw camera and warm line treatment"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      32,
+      127,
+      1208,
+      1150
+    ],
+    "crop_box": [
+      26,
+      121,
+      1214,
+      1156
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.7116324535679375,
+    "offset": [
+      70.78787878787875,
+      130.62267839687195
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 8145,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "fire-dragon-god-master.png",
+    "source_sha256": "c2c20576317bdf734aa3d55d63859bd68a44824950563f186e3fc16abe6031d0",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0018980199035600698,
+      "semitransparent_fraction": 0.9974422115920356,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 692786,
+      "outer_ring_px": 19494,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

@@ -23,7 +23,7 @@ assert.equal(b.time-swingStarted,500);
 assert.deepEqual([b.hero.x,b.hero.y,b.hero.facing,b.hero.state],[0,0,1,'attack']);
 assert.equal(b.events.filter(e=>e.type==='attack-release'&&e.unit===0).length,1);
 assert.equal(b.events.filter(e=>e.type==='hit'&&e.unit===0).length,1);
-assert.equal(b.cooldowns.kaitian,300+25000);
+assert.equal(b.cooldowns.kaitian,300+20000);
 b.step();
 assert.equal(b.time-swingStarted,550);
 assert.ok(b.hero.x<0);
@@ -33,11 +33,11 @@ b.hero.target=1;
 while(b.time<swingStarted+1000){b.step();}
 assert.deepEqual(b.events.filter(e=>e.unit===0&&e.type==='attack').map(e=>e.time),[swingStarted,swingStarted+1000]);
 b=fixture([{x:1,y:0},{x:3,y:0},{x:3,y:2},{x:5,y:0}]);tick(b,6);
-assert.equal(b.cooldowns.kaitian,b.time+25000);
-assert.deepEqual(b.events.filter(e=>e.type==='hit').map(e=>[e.target,e.amount]),[[1,130],[2,130]]);
+assert.equal(b.cooldowns.kaitian,b.time+20000);
+assert.deepEqual(b.events.filter(e=>e.type==='hit').map(e=>[e.target,e.amount]),[[1,98],[2,98]]);
 // Out-of-range target aborts before release; no stale hit and no cooldown.
 b=fixture();b.step();b.units[1].x=10;tick(b,5);assert.equal(b.cooldowns.kaitian,0);assert.equal(b.events.filter(e=>e.type==='hit').length,0);
-for(const [ability,expected] of [['liehuo',106],['zhuri',88],['cisha',40]]){
+for(const [ability,expected] of [['liehuo',56],['zhuri',67],['cisha',40]]){
  b=fixture();b.gongshaEnabled=false;b.enabled={kaitian:false,zhuri:ability==='zhuri',liehuo:ability==='liehuo'};tick(b,6);
  assert.equal(b.events.find(e=>e.type==='hit')?.amount,expected,ability);
 }

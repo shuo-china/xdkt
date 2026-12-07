@@ -1,3 +1,166 @@
+# 强化武器攻击加值
+
++9 木剑在背包装备详情中显示 `2-14(+9)`。第一版的同排布局配第二版取样深绿 `#3B6722`，括号与 `+9` 同色。木剑的攻击基值为 `2-5`，强化后上限为 14。极品属性仍显示在各自的行中。 [合成稿](../outputs/equipment-detail-reinforcement-20261205/selected-design.png) · [游戏实拍](../outputs/equipment-detail-reinforcement-20261205/enhanced-390.png)
+
+- 左侧合成稿由 852 × 1846 等比缩至 390 × 844，右侧为同尺寸、DPR 1 的游戏实拍，下方放大攻击行。实装沿用游戏现有字型、木剑图标和品阶框。攻击值与加值同基线，强化数字的正文颜色及右侧位置均已核对。 [整窗与攻击行对照](../outputs/equipment-detail-reinforcement-20261205/design-comparison-390.png)
+- 首次实拍的全角括号留白偏宽。复拍改用窄括号，同一行保持约 3 CSS px 的字框间距，右侧仍留原边距。320 宽的长数值两段等比缩小，显示完整。 [首次实拍](../outputs/equipment-detail-reinforcement-20261205/first-render-390.png) · [长数值实拍](../outputs/equipment-detail-reinforcement-20261205/long-value-320.png)
+- 9400 构建 `128f5da950f840bc`。Chrome 320 × 568、390 × 844、1280 × 900 均通过背包、穿戴后详情、未强化显示、长数值和刷新验证，无页面错误。类型检查、详情专项测试和标准 H5 构建通过。完整 `npm test` 停在既有天龙圣衣防御断言，实际 `[10,17]`、预期 `[9,15]`。 [验证记录](../outputs/equipment-detail-reinforcement-20261205/verification.json)
+
+final result: passed
+
+# 装备详情属性栏去描边
+
+按反馈去掉两条属性底色的外圈描边，将原底色延伸到圆角边缘。贴图透明度和两组标题逐像素一致。390 × 844 同尺寸实拍左为修改前，右为修改后。 [前后对照](../outputs/equipment-detail-borderless-rows-20261205/attributes-before-after.png) · [贴图核对](../outputs/equipment-detail-borderless-rows-20261205/atlas-verification.json)
+
+详细装备流程在 Chrome 320、390、1280 宽度实点通过。标准 H5 构建 `c39fa96f52d344a9` 在 9400 以 390 宽复验，线上贴图像素与运行 PNG 一致。 [三尺寸记录](../outputs/equipment-detail-borderless-rows-20261205/geometry.json) · [9400 记录](../outputs/equipment-detail-borderless-rows-20261205/geometry-main.json)
+
+final result: passed
+
+# 装备详情属性栏视觉校正
+
+左为 1088 × 1445 确认稿裁片，中为上一版，右为本次 390 × 844 实拍，按两个属性条的 CSS 宽度统一到 254 像素。实拍为待穿戴的 60 级天龙圣剑。 [同宽对照](../outputs/equipment-detail-reference-rows-20261205/attributes-comparison.png) · [整窗实拍](../outputs/equipment-detail-reference-rows-20261205/detail-main-390.png)
+
+- 上一版的拼接底条出现偏灰的细边。本版使用确认稿的全宽底条、原圆角和浅描边。两组标题及其竖色标使用原图切片，攻击和暴击率行保留确认稿的固定图文。其他属性沿用各自实际图标、名称与底条，数值继续实时渲染。右端按确认稿分别校准，攻击范围显示短横线，暴击率显示两位小数。
+- 比较了标题字形、属性层级、左右落点、圆角、浅描边和条面颜色。两条中心抽样与确认稿的 RGB 距离分别为 1.00 和 1.41。H5 无损 WebP 与源图共 287232 个 RGBA 像素逐值一致。 [颜色抽查](../outputs/equipment-detail-reference-rows-20261205/color-samples.json) · [贴图核对](../outputs/equipment-detail-reference-rows-20261205/asset-verification.json)
+- 9400 构建 `11291f719c4d4553`。Chrome 320 × 568、390 × 844、1280 × 900 核对素材身份、数值、实际穿戴、上锁、卸下和关闭，均无浏览器错误。类型检查、详情专用测试、标准 H5 构建通过。完整 npm test 仍卡在既有的天龙圣衣防御数值断言。 [三尺寸记录](../outputs/equipment-detail-reference-rows-20261205/geometry.json) · [9400 运行记录](../outputs/equipment-detail-reference-rows-20261205/geometry-main.json)
+
+final result: passed
+
+# 装备详情横版主体
+
+确认稿为 1088 × 1445。游戏实拍为 390 × 844，CSS 与图像像素比 1∶1。正文对照以装备框顶部和属性条两端裁切，各列统一为 340 像素宽。整窗对照以同宽的金边外框归一化。两张对照图从左至右均为确认稿、待穿戴、已穿戴。 [确认稿](art-source/ui/equipment-detail-sage-20261205/approved-reference.png) · [整窗对照](../outputs/equipment-detail-sage-20261205/full-comparison.png) · [主体对照](../outputs/equipment-detail-sage-20261205/body-comparison.png)
+
+- 左侧装备框、分隔线和两条属性底左沿实测重合。属性列宽分别为 208.57、254.19、329.79 CSS 像素，覆盖 320、390、1280 宽。短屏能完整显示一基础一极品；较长属性表沿用滚动区。
+- 实拍使用游戏的详情粗体，装备用名、部位、等级和属性值由真实装备提供。对照状态为 60 级天龙圣剑，显示攻击 8-52 与暴击率 +2.50%。橙浅色基础条、灰绿极品条、菱形分隔线和分区竖标均取确认稿素材。徽章单独重新生成，按约 2∶1 裁切后接到详情装备框右下。 [徽章素材](art-source/ui/equipment-detail-sage-20261205/sage-detail-badge.png)
+- 初版徽章距装备框下沿偏近，最终抬高 12 个设计单位，并清理了分隔线透明边缘的散点。详情标题沿用公共样式，外框、关闭按钮和动作按钮复用现有组件。衣服标记随真实穿戴状态显示，整窗图中的动作差异来自当前游戏状态。
+- 标准 H5 构建 `581b958a2b854180` 在 Chrome 320 × 568、390 × 844、1280 × 900 实点上锁、解锁、穿戴、卸下、关闭和刷新。普通装备的空极品区及徽章均隐藏，三尺寸均无浏览器错误。9400 当前构建 `4b45e26b57d0433f` 的 390 × 844 同流程复验通过。类型检查、专用详情测试和 5 项来源收据通过。完整 npm test 仍停在既有天龙圣衣防御 [10,17] 与测试预期 [9,15] 不符。 [三尺寸记录](../outputs/equipment-detail-sage-20261205/geometry.json) · [9400 记录](../outputs/equipment-detail-sage-20261205/geometry-main.json) · [贴图核验](../outputs/equipment-detail-sage-20261205/asset-verification.json)
+
+final result: passed
+
+# 窄版装备详情
+
+采用用户确认的 1037 × 1517 定稿。按同一面板宽度并排核对定稿、天龙圣剑待穿戴和天龙圣剑已穿戴三种画面。装备框、名称牌、部位与等级居中，两组属性标题和数值分别对齐，分隔线收至同一右边界。沿用游戏的真实装备贴图、公共面板和底部按钮。实拍的基础攻击为当前配置的 8-52，极品攻击样本为绿色 1-3，衣服图标随实际穿戴状态显示。 [定稿](art-source/ui/equipment-detail-narrow-20261205/approved-reference.png) · [并排对照](../outputs/equipment-detail-narrow-20261205/comparison-390.jpg)
+
+首轮 320 × 568 短屏上，单条极品属性的数值在滚动区外。调整窄屏适配后，一条基本属性及一条极品属性直接可见，三条极品词条仍能滚动查看。390 宽实点上锁、解锁、穿戴和卸下。两个底角徽标的外侧留白均为 8.82 CSS 像素，底边齐平。390 宽按钮使用现有灰、金、蓝、红贴图，显示面高度为 38.26 CSS 像素。 [320 实拍](../outputs/equipment-detail-narrow-20261205/detail-320.jpg) · [390 实拍](../outputs/equipment-detail-narrow-20261205/detail-390.jpg) · [已穿戴实拍](../outputs/equipment-detail-narrow-20261205/worn-390.jpg) · [浏览器记录](../outputs/equipment-detail-narrow-20261205/browser-geometry.json)
+
+9400 发布 `1517adc2e7e84b9e`。类型检查、完整 npm test、标准 H5 构建和内置浏览器 320、390、1280 宽度核对通过。两张新贴图的源文件、运行资源和发布文件已核对。全量资源审计仍在既有自动战斗边框缺少来源处中止。 [贴图核对](../outputs/equipment-detail-narrow-20261205/asset-verification.json)
+
+final result: passed
+
+# 装备强化铁砧版
+
+用户贴图为唯一画面基准。附图 853 × 1844，Chrome 凝霜 +3 实拍 780 × 1688（390 × 844 CSS，DPR 2），均归一到 390 × 844 后并排核对，左边为原稿，右边为实装。分别查看了全屏及装备、铁砧、等级条和属性的近景。 [原稿](art-source/ui/equipment-enhancement-forge-20261201/selected-reference.png) · [390 实拍](../outputs/equipment-enhancement-forge-20261201/detail-390.png) · [完整对照](../outputs/equipment-enhancement-forge-20261201/comparison-390.png) · [近景](../outputs/equipment-enhancement-forge-20261201/forge-detail-comparison.png)
+
+经核对，装备居中与原稿位置对齐，名称、等级和基础属性的字号层级清楚，附加属性单列对齐。角色场景和弹窗纸面沿用当前公共美术，强化后的数值与成功率为绿色，消耗显示游戏现有的 K/M 简写，正式底栏显示「回收」。原铁砧与金色等级条保留可见细节，按钮使用公共样式和现有点击范围。390 宽的强化按钮可见面为 163.8 × 35.1 CSS 像素，关闭按钮距面板 14 CSS 像素。两张新贴图的源稿、运行 PNG 和 9400 发布 WebP 解码合成像素已核对。 [资源核对](../outputs/equipment-enhancement-forge-20261201/asset-verification.json)
+
+最初按属性表稿排版，收到附图后替换为铁砧版。铁砧首轮实拍中光晕上缘有裁切接缝，随后向上扩展取样区并渐隐过渡。最终近景确认接缝消失。 [铁砧首轮对照](../outputs/equipment-enhancement-forge-20261201/forge-detail-first.png)
+
+发布 `9cc6876054b345df` 通过 typecheck、完整 npm test 和标准 H5 构建。Chrome 320 × 568、390 × 844、1280 × 900 实点装备、强化扣费、刷新读档和关闭，覆盖零附加属性、多基础属性、旧附加属性及 +1000 余额不足，浏览器错误和警告均为零。内置浏览器从铁匠入口再次进入详情。全量美术审计在既有 `auto-battle-active-rim.png` 来源处中止。 [320 实拍](../outputs/equipment-enhancement-forge-20261201/detail-320.png) · [1280 实拍](../outputs/equipment-enhancement-forge-20261201/detail-1280.png) · [实点日志](../outputs/equipment-enhancement-forge-20261201/browser.json)
+
+final result: passed
+
+# 自动回收盾牌尺寸
+
+保护提示内的盾牌按原比例缩小约 12%。设置页三尺寸均完成开关、保存、返回及回收实点。[盾牌前后实拍](../outputs/recycle-shield-equipment-tab-edges-20261201/shield-before-after-390.png) · [回收记录](../outputs/recycle-shield-equipment-tab-edges-20261201/recycle-browser.log)
+
+# 装备分类按钮边缘
+
+分类按钮原贴图四周带粉色纸底。已从原按钮裁片提取透明边缘，普通态与选中态都可露出当前公共底色。320、390、1280 宽六个分类均实点通过。发布 `d8a9a1f60f03445b` 的两张 WebP 解码后与源 PNG 一致，类型检查、完整 npm 测试和 H5 构建通过。[分类实拍](../outputs/recycle-shield-equipment-tab-edges-20261201/equipment-tabs-390.png) · [资产校对](../outputs/recycle-shield-equipment-tab-edges-20261201/assets.json)
+
+# 自动回收保护提示位置
+
+盾牌保护提示位于品阶下方、「保存设置」上方。390 宽实测弹窗高约 308 CSS 像素，提示距按钮约 15 CSS 像素。9400 版本 `42d9841ea33b4c97` 在 320、390、1280 宽通过保存、返回和回收实点。类型检查、完整 npm 测试和 H5 构建通过。[前后实拍](../outputs/recycle-protection-above-save-20261201/settings-before-after-390.png) · [浏览器记录](../outputs/recycle-protection-above-save-20261201/browser.log)
+
+# 回收品阶配色
+
+手动回收与自动回收设置的品阶底色取自现有装备框色相。入门浅棕、成长浅绿、进阶浅蓝、名器浅紫、王者浅金、天龙浅砖红。两个页面的六处实拍采样逐通道最大差值为 1，含三种勾选状态的贴图与 9400 发布像素一致。[两页实拍](../outputs/recycle-settings-fit-20261201/recycle-and-settings-390.png) · [取色与贴图校验](../outputs/recycle-tier-colors-20261201/verification.json)
+
+# 自动回收设置弹窗高度
+
+设置弹窗按内容收紧。状态栏、盾牌提示、品阶标题和按钮间距从手动列表的控件坐标计算。390 宽的设置弹窗从约 557 降至 308 CSS 像素。320、390、1280 宽实点打开设置、取消恢复滚动、保存回到列表和回收到账，确认底栏对齐和按钮可点。类型检查、完整 npm 测试和 9400 H5 `309134ff7acd475b` 通过。[高度记录](../outputs/recycle-settings-fit-20261201/layout-heights.json) · [三尺寸实点](../outputs/recycle-settings-fit-20261201/browser.log)
+
+final result: passed
+
+# 手动回收 · 空品阶可勾选
+
+背包为空或品阶内没有可批选装备时，仍可勾选、取消或清空该品阶，已选件数和收益按实际装备计算。在本次手动回收页中等到该品阶首批符合条件的装备进入背包时，此次品阶选择会带入实际勾选，仍可逐件取消。320、390、1280 宽实点空品阶、返回设置、清空、批选、强化装备保护和回收到账。类型检查、回收专项、完整 npm 测试和 H5 `78eec3ee122e4fd0` 通过。[空背包实拍](../outputs/recycle-empty-tier-20261201/empty-tier-picked-390.png) · [三尺寸实点](../outputs/recycle-empty-tier-20261201/browser.log)
+
+final result: passed
+
+# 自动回收设置 · 状态栏与提示尺寸
+
+设置页的状态栏沿用列表页的底板和标题，顶部位置、宽度和高度逐项一致。390 宽时状态栏由约 50.1 降到 42.1 CSS 像素，开关在右侧显示两种状态。盾牌提示等比缩小 8%，320 宽实拍仍整句单行显示。[修改前后实拍](../outputs/recycle-compact-settings-20261201/before-after-390.png) · [两页状态栏](../outputs/recycle-compact-settings-20261201/matching-rows-390.png) · [320 宽关闭状态](../outputs/recycle-compact-settings-20261201/automatic-off-320.png)
+
+首轮贴图检查发现原状态胶囊的上沿残留，扩大纸面复原区域后重新构建。最终 9400 发布 `6d50fa0734b843c7`，标准 H5、类型检查和完整 npm 测试通过。Chrome 320、390、1280 宽均实点开关、设置保存和回收，发布贴图解码像素与源图一致。[浏览器记录](../outputs/recycle-compact-settings-20261201/browser.log) · [纹理校对](../outputs/recycle-compact-settings-20261201/asset-verification.json)
+
+final result: passed
+
+# 底栏弹窗 · 浅奶油纸面
+
+从用户图稿的空白区域提取纸面底色和细纹，应用到 1207 × 1096 公共底栏纸面。纸面中位 RGB 为 249、231、209。首尾各 20 行木边、透明度和贴图尺寸逐像素保留。人物、技能、装备、手动回收和自动回收设置均使用同一公共贴图。[底色前后](../outputs/bottom-popup-reference-paper-20261201/paper-before-after-390.png) · [五页实拍](../outputs/bottom-popup-reference-paper-20261201/bottom-popup-pages-390.jpg)
+
+Chrome 和 Edge 在 320、390、1280 宽度实点底栏切换。Chrome 三尺寸另外完成回收、设置、收益和存档回归，并核对回收两页几何与前版一致。类型检查、完整 npm 测试及 H5 `1675dfc9893d4e03` 通过，9400 发布贴图解码 RGBA 与源图逐字节一致。[底栏回归](../outputs/bottom-popup-reference-paper-20261201/navigation.log) · [回收回归](../outputs/bottom-popup-reference-paper-20261201/recycle.log) · [贴图校对](../outputs/bottom-popup-reference-paper-20261201/raster-verification.json)
+
+final result: passed
+
+# 装备回收 · 列表高度
+
+手动回收改为同时完整显示三行装备，每行五件。390 宽的公共弹窗由 490.45 增至 557.03 CSS 像素，设置页和手动页外框尺寸与位置相同。320、390、1280 宽均实点第三行装备，滚动、回收到账、保存设置和刷新恢复通过。类型检查、完整 npm 测试及 H5 `6aafbf7c0e004c2d` 通过。[加高前后实拍](../outputs/recycle-taller-list-20261201/before-after-390.png) · [三尺寸测量](../outputs/recycle-taller-list-20261201/heights.json) · [实点记录](../outputs/recycle-taller-list-20261201/browser.log)
+
+final result: passed
+
+# 装备回收 · 公共底栏弹窗
+
+右下金色勾沿用原图，直径约缩小一成。390 宽实拍中，勾选节点距装备格右边和下边各约 4.8 CSS 像素，原蓝色描边完整显示。[修改前后实拍](../outputs/recycle-check-inset-20261201/checkbox-before-after-390.png) · [三尺寸实点](../outputs/recycle-check-inset-20261201/browser.log)
+
+手动回收和自动回收设置共用底栏纸面和木框。390 × 844 的 Chrome 中两页外框均为约 390 × 490.45 CSS 像素，切换前后四边坐标相同。两页顶部状态栏左右对齐，距框边约 23 CSS 像素。设置页和手动页共用六张品阶牌及勾选图，按三列两行排列。补回公共留白后，320 宽仍能完整显示单行保护提示。[两页同尺寸实拍](../outputs/recycle-common-popup-20261201/panels-390.png) · [320 宽设置页](../outputs/recycle-common-popup-20261201/automatic-320.png)
+
+首轮对照在预计获得分隔线右端发现参考底色残留，调整透明裁片后复拍确认清除。现有装备框和强化角标经运行时和实拍核对，数量与收益来自实际选中项。最终发布 `5445dea712724524`，贴图经 9400 返回后解码 RGBA 与运行源图逐字节一致。[首轮实拍](../outputs/recycle-common-popup-20261201/first-manual-panel-390.png) · [贴图校对](../outputs/recycle-common-popup-20261201/assets.json)
+
+Chrome 320、390、1280 三尺寸通过实点回收、滚动、切换设置、保存并返回、收益和存档核对。Chrome 和 Edge 三尺寸的底栏切换通过。类型检查、完整 npm 测试和标准 H5 构建通过。[回收实点记录](../outputs/recycle-common-popup-20261201/final-browser.log) · [底栏回归记录](../outputs/recycle-common-popup-20261201/final-navigation.log)
+
+final result: passed
+
+# 装备回收与自动回收设置 · 双图复刻
+
+手动页原稿为 1100 × 1429，设置页原稿为 1182 × 1330。两页各自采用原稿的圆角金框和坐标，沿用游戏底栏入口。390 × 844 的 Chrome 实拍为 DPR 2，裁去场景和底栏后，手动面板为 780 × 1012，设置面板为 780 × 876。并排图统一到 390 CSS 像素宽，左为原稿，右为游戏。两边均为自动回收开启。手动页选中第 1、2、8 格中的三件游戏装备，设置页勾选入门、成长。[手动原稿](art-source/ui/recycle-reference-panels-20261201/manual-reference.png) · [设置原稿](art-source/ui/recycle-reference-panels-20261201/settings-reference.png) · [手动对照](../outputs/recycle-reference-panels-20261201/manual-comparison-390.png) · [设置对照](../outputs/recycle-reference-panels-20261201/automatic-comparison-390.png)
+
+- 两页的纸纹、金边、标题字、分隔纹、盾牌、品阶牌和按钮直接取自各自原稿。手动页为三列两行品阶，设置页为两列三行，盾牌提示置于开关下方。320 宽仍完整显示一行保护文案。手动框内保留五列两行与滚动，设备尺寸核对游戏现有方形品阶框、装备贴图、强化数字及勾选。动态件数与钻石、金币收益读取游戏实际数据。原稿给出开启状态，关闭状态由原稿滑钮和轨道派生灰色贴片。[手动局部](../outputs/recycle-reference-panels-20261201/manual-detail-comparison-390.png) · [设置局部](../outputs/recycle-reference-panels-20261201/automatic-detail-comparison-390.png) · [关闭状态](../outputs/recycle-reference-panels-20261201/automatic-off-390.png)
+- 首轮对照发现矩形裁片外缘露出细接缝。纸面与裁片增加 4 源像素重叠，实时件数字号按原稿字面略收紧，复拍确认接缝消失。字体、间距、颜色、纹理及文案均对照检查。实时数字与设备重采样仍有轻微字面差异，游戏装备和真实收益随存档变化。[首轮手动](../outputs/recycle-reference-panels-20261201/first-manual-comparison-390.png) · [首轮设置](../outputs/recycle-reference-panels-20261201/first-automatic-comparison-390.png) · [最终测量](../outputs/recycle-reference-panels-20261201/visual-comparison.json)
+- 9400 发布 `fa996c2a953b414a`。Chrome 320、390、1280 实点逐件和品阶勾选、滚动、清空、回收到账、保存设置、取消返回、保护规则和刷新恢复。390 另实测自动回收野外掉落。Chrome 和 Edge 的三尺寸底栏回归均通过。内置浏览器打开超时，实拍来自 Chrome。类型检查、完整测试和标准 H5 构建通过，三个发布贴图解码 RGBA 与运行源图一致。[回收实点](../outputs/recycle-reference-panels-20261201/final-browser.log) · [底栏回归](../outputs/recycle-reference-panels-20261201/navigation.log) · [纹理校验](../outputs/recycle-reference-panels-20261201/asset-verification.json)
+
+final result: passed
+
+# 装备回收主体 · 设计稿与实拍
+
+手动和自动设置沿用同一个底栏外框。用图 1 的 852 像素和图 2 的 885 像素宽度分别标定主体。390 宽实拍中选中两件装备，自动页开启并勾选入门和成长。将画面换算回原稿坐标后，手动页七处、设置页六处控件中心与裁片标定坐标逐项对齐。十二个同状态静态采样区域比较到显示分辨率，RGB 平均绝对差分别为 1.52 至 4.24（0–255）。纸纹以参考图空白区域重建。装备、货币图标和报价从游戏取值，自动页的库存清理预告放在保存按钮下方。[手动对照](../outputs/recycle-reference-body-20261201/manual-side-by-side.jpg) · [自动对照](../outputs/recycle-reference-body-20261201/settings-side-by-side.jpg) · [测量数据](../outputs/recycle-reference-body-20261201/alignment.json)
+
+首轮检查发现装备图标偏大、强化数字偏低。最终按实拍校准，恢复五列两行显示，逐件选择以金色圆勾标记，批选后部分取消保留品阶半选。320、390、1280 宽度的独立 Chrome 实点回收、保存时清理库存、保护和刷新恢复通过，390 实测野外掉落与城镇入口。Chrome 和 Edge 均通过三尺寸底栏回归。内置浏览器复核了空背包和关闭自动开关的画面。H5 发布 `f8c5319c1c0a49f8`，类型检查、完整 npm test 和本轮六项资源校验通过。
+
+final result: passed
+
+# 小地图收起按钮 · 第 2 稿
+
+右下外接棕色「收起」按钮沿用第 2 稿的单行奶白描边字样。按钮和展开小地图共用同一个九宫格边框，保留一致的铜色、暗外沿、圆角和阴影。按钮的上缘藏在小地图底框下。390 宽实拍和选稿按相同视口归一，对照时采用森林内已选目的地的展开状态，怪物和角色随实时战斗变化。[选稿](art-source/ui/minimap-collapse-20261201/selected-2.png) · [局部对照](../outputs/minimap-collapse-20261201/design-vs-game-detail.png) · [边框修订前后](../outputs/minimap-collapse-20261201/border-before-after.png)
+
+现行 H5 `32197ac63d034806` 将按钮和点击区从上一版的位置一起向右移 2 个布局单位，390 宽下右侧留 4 CSS 像素。320、390、1280 宽实点验证按钮与点击区对齐，点按钮右侧留白保持展开。类型检查、完整项目测试及 H5 构建通过。[右移前后](../outputs/minimap-collapse-20261201/inset-4/right-shift-before-after.png) · [浏览器记录](../outputs/minimap-collapse-20261201/inset-4/browser.log)
+
+320、390、1280 宽度均通过地图点击展开、空地与按钮下方保持展开、地图内选点、收起保留路线和再次展开恢复路线。地图边框和按钮边框经过运行时同一 SpriteFrame 校验。拖动与键盘移动、自动挂机、四个底栏页面、随机传送与回城通过。两次触摸模拟各记录一次 CDP 合成拖动取消提示，点按流程没有同类提示。测试使用桌面 Chrome 的触屏模拟和鼠标。[浏览器记录](../outputs/minimap-collapse-20261201/browser.log) · [320 宽实拍](../outputs/minimap-collapse-20261201/expanded-route-320.png)
+
+本地 H5 `a5a758fdfa494bc7`、类型检查和完整项目测试通过。按钮牌面源图与发布 WebP 的可见 RGBA 一致，9400 HTTP 返回与发布文件字节一致。全量资源审计在现有 `auto-battle-active-rim.png` 来源缺失处停止。[本次资源校验](../outputs/minimap-collapse-20261201/asset-verification.json)
+
+final result: passed
+
+# BOSS 血量百分比
+
+沿用选稿的左上角棕金面板。玩家首次对 BOSS 造成伤害时出现，百分比和红色血条随实际血量更新。BOSS 死亡、脱战或重新开局时收起。390 宽实拍的面板宽 152.75 CSS px，选稿约 197 CSS px。[选稿](../outputs/boss-hit-hp-designs-20261130/boss-hp-percent.png) · [收起小地图实拍](../outputs/boss-hit-hp-installed-20261130/compact-390.png)
+
+小地图展开后优先绘制和接收点击。Chrome 下小地图外框和面板的最小横向净距为 320 宽 9.21、390 宽 10.96、1280 宽 14.22 CSS px。模拟空间不足时，血量面板让到小地图下方。实际点过展开、地图内选路线和点外收起，并验证普通怪命中、BOSS 的 MISS、玩家受击及 BOSS 死亡流程。[展开实拍 390](../outputs/boss-hit-hp-installed-20261130/expanded-390.png) · [展开实拍 320](../outputs/boss-hit-hp-installed-20261130/expanded-320.png) · [浏览器记录](../outputs/boss-hit-hp-installed-20261130/browser-results.json)
+
+本地 H5 `e868f44b218f49e4` 通过标准构建和类型检查。完整 `npm test` 在 `scorchingCanyon` 刷怪点变动数量断言停止，49 对 50。
+
+final result: passed
+
 # 存档管理 · 每个 TapTap 账号一份云档
 
 同一账号的设备共用一个云档 UUID。启动时进入本机角色，恢复卡只显示云端等级、VIP、金币、钻石和备份时间。「恢复到本机」明确标出操作方向。[恢复页实拍](../outputs/single-cloud-save-20261129/approved-qa/手动云端恢复-390.png)
@@ -76,4 +239,23 @@ final result: passed
 320 × 568 和 1280 × 900 的对应上缘分别为 51.15 和 79.87 CSS 像素。三种尺寸分别核对城镇、野外、地图加载与传送确认。逐帧检查同一条提示跨地图打开和关闭的过程，位置一致。类型检查、项目测试和标准 H5 发布通过。[位置测量](../outputs/global-message-toast-position-20261125/positions.json)
 
 世界地图打开期间进行 390 → 1280 → 390 变窗，提示持续居中。按画布横纵两轴分别转换后，缩到 320 宽的城镇和世界地图内同一句存档提示均为单行，图标框与文字框的位置及尺寸一致。[变窗实测](../outputs/global-message-toast-position-20261125/resize/results.json)
+
+## 随机卷轴
+
+视觉基准为 1536 × 1024 的确认稿，实装以用户随后要求的三枚图标主体等高为准。确认稿中三块约 442 × 913 的画面与 780 × 1688 的 Chrome 实拍分别归一到 390 × 844 CSS 像素。三个状态为 3 张卷轴、零库存和选购 3 张。实拍使用独立存档及实际怪物、钱包和底栏。 [确认稿](../outputs/random-scroll-design-20261130/05-compact-scroll-20261201.png) · [全画面对照](../outputs/random-scroll-install-20261201/design-vs-game.jpg)
+
+- **图标和文案。** 卷轴的可见纹理裁片、自动挂机圆章和回城传送门使用相同宽高。320、390、1280 宽时三者的高度分别为 27.946、34.112、44.258 CSS 像素。卷轴与回城共用中心线。库存角标贴右上角，现有奶白粗体和深棕描边分别显示「随机」「购买」。卷轴使用按确认稿重绘的青蓝束带透明图，发布 WebP 与源 PNG 解码后的 RGBA 一致。 [图标局部对照](../outputs/random-scroll-install-20261201/field-icons-comparison.png) · [发布纹理校对](../outputs/random-scroll-install-20261201/compiled-art.json)
+- **弹窗和层级。** 390 宽卡片为 312 × 381.26 CSS 像素。标题、卷轴、数量步进、消耗栏、蓝色确定按钮和下方的红色关闭按钮依次排列。单价行已移除。三种宽度的步进和确认触控高度均达 44.5 CSS 像素，关闭按钮约 52 CSS 像素。首轮角标过于贴边，空库存卷轴全灰，按钮偏红和偏淡。依次内收角标、改暖色压暗、复用浅棕步进底和亮蓝画片，并加高卡片约 24 CSS 像素对齐确认稿的纵向节奏。最终项目公共金框角花、步进色和实时文字抗锯齿仍有细微差异。 [首轮弹窗](../outputs/random-scroll-install-20261201/first-pass/390-purchase.png) · [第二轮对照](../outputs/random-scroll-install-20261201/second-pass/purchase-comparison.png) · [最终弹窗对照](../outputs/random-scroll-install-20261201/purchase-comparison.png)
+- **交互和存档。** 9400 H5 版本 `3962184137c74949` 的隔离 Chrome 320、390、1280 宽实点购买、加减数量、回城、退出弹窗、自动挂机切换及三次原地图传送。3 张扣 1,500 金币，存档刷新仍为 3 张，使用依次降至 0。余额 499 时得到提示和红色金额，金币及库存无变动。弹窗打开期间战斗暂停，三枚图标在遮罩后保留。所有浏览器测试均为零错误和零警告。7 张野外地图各连续抽验 100 次，均通过碰撞和存活怪物间距检查。 [浏览器记录](../outputs/random-scroll-install-20261201/browser-results.json) · [地图抽验](../outputs/random-scroll-install-20261201/field-audit.json)
+- **项目检查。** 类型检查、卷轴专项测试和标准 H5 发布通过。全量 `npm test` 在蜈蚣洞经验收益断言停止，内存移除本轮卷轴代码后复现相同失败。手机宽度采用 Chrome 触摸模拟。 [项目测试日志](../outputs/random-scroll-install-20261201/npm-test.log)
+
+final result: passed
+
+### 随机卷轴右上角徽标
+
+用户补充两张局部参考，原图分别为 83 × 83 和 80 × 87 像素。修改前的两个平面圆牌改为从参考图提取的透明贴图。库存牌保留深青渐变、旧金边和暗影，示例「3」的位置显示实时数字。零库存使用参考图的亮橙金色和粗白加号。边缘按各自轮廓去除草地底色。390 × 844 CSS 像素的实拍为 780 × 1688，局部和原图并列放大检查。不同的游戏场景和卷轴主体取自实时画面。 [角标前后对照](../outputs/random-scroll-badges-20261201/badge-comparison.png) · [素材记录](../outputs/random-scroll-badges-20261201/badge-art-receipt.json)
+
+9400 版本 `af868842fec74d8f` 通过 320、390、1280 三种宽度的购买、使用和刷新回归。库存从 3 逐张减到 0 时切到亮金加号，12 张时底牌向左延长并显示完整数字。三枚操作图标主体仍共用同一宽高。发布纹理解码所得 RGBA 与运行 PNG 一致，浏览器错误和警告均为 0。类型检查和标准 H5 发布完成。全量测试仍在既有的蜈蚣洞经验收益断言停止。 [浏览器记录](../outputs/random-scroll-badges-20261201/browser-results.json) · [纹理校对](../outputs/random-scroll-badges-20261201/compiled-art.json)
+
+final result: passed
 

@@ -1,0 +1,54 @@
+
+from pathlib import Path
+import json,hashlib,shutil,uuid
+P=Path('E:/game/Project');D=Path(__file__).parent; S=D/'staged'; B=P/'art-source/monsters/temple-guard-four-actions-20261130'; R=P/'assets/resources/spine/temple-guard-frames'
+MID='templeGuard';BASE='TempleGuardFrames'; REF='NiutoumoFrames'; T=R.parent/'niutoumo-frames'
+read=lambda p:json.loads(p.read_text('utf-8-sig'))
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def save(p,d):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n','utf8')
+def cp(p,q):q.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,q)
+uid=lambda role:str(uuid.uuid5(uuid.NAMESPACE_URL,'xdk/20261130/temple-guard/'+role))
+cfg=read(S/'integration.json');m=cfg['metrics']; counts=cfg['actions']
+assert counts=={'idle':12,'move':12,'attack':12,'die':6}
+sk=read(S/(BASE+'Pixels.json'));assert set(sk['animations'])==set(counts)
+rels=['assets/resources/data/monster-pixels.json','assets/resources/data/monster-catalog.json','art-source/monsters/frame-animation-active.json','resource-manifest.json','assets/scripts/DemoGame.ts','assets/scripts/MonsterRoster.ts']
+px,cat,active,manifest=(read(P/x) for x in rels[:4])
+assert not R.exists() and MID not in px['monsters'] and MID not in active['monsters'] and all(x['id']!=MID for x in cat['monsters'])
+ts={}
+for i,old,new in [(4,"const forward=(u.kind==='niumoGuard'", "const forward=(u.kind==='templeGuard'||u.kind==='niumoGuard'"),(5,"Exclude<UnitKind, 'hero'> | 'mixed'", "Exclude<UnitKind, 'hero'> | 'mixed' | 'templeGuard'")]:
+ p=P/rels[i];src=p.read_bytes();a,b=old.encode(),new.encode();assert src.count(a)==1,(p,old)
+ ts[p]=src.replace(a,b,1)
+mapFiles={p:sha(p) for pat in ('assets/resources/data/maps/*.json','assets/scripts/MapMonsterSpawns.ts','assets/scripts/MonsterTemplates.ts','assets/scripts/Battle.ts') for p in P.glob(pat)}
+for rel in rels:cp(P/rel,B/'before'/rel)
+exts=('.png','Pixels.atlas','Pixels.json');mapping={read(T/(REF+ext+'.meta'))['uuid']:uid(ext) for ext in exts}
+for ext in exts:
+ cp(S/(BASE+ext),R/(BASE+ext))
+ meta=(T/(REF+ext+'.meta')).read_text('utf-8-sig').replace(REF,BASE)
+ for a,b in mapping.items():meta=meta.replace(a,b)
+ (R/(BASE+ext+'.meta')).write_text(meta,'utf8')
+folder=Path(str(R)+'.meta');f=read(Path(str(T)+'.meta'));f['uuid']=uid('dir');save(folder,f)
+px['monsters'][MID]=m
+cat['monsters'].append({'id':MID,'name':'圣殿卫士','skeleton':'spine/temple-guard-frames/'+BASE,'previewOnly':True})
+save(P/rels[0],px);save(P/rels[1],cat)
+for p,b in ts.items():p.write_bytes(b)
+files={p.relative_to(P).as_posix():sha(p) for p in list(R.iterdir())+[folder]}; masters={}
+for rel,h in files.items():
+ q=P/'art-source/monsters/frame-runtime-masters'/h/Path(rel).name;cp(P/rel,q);masters[rel]=q.relative_to(P).as_posix()
+active['monsters'][MID]={'skeleton':cat['monsters'][-1]['skeleton'],'files':files,'masters':masters,'metrics':m,'currentCalibration':cfg,'currentFrameCounts':counts,'videoAndGeneratedDeathRevision':B.relative_to(P).as_posix()}
+for rel in rels[:2]:
+ h=sha(P/rel);q=P/'art-source/monsters/frame-runtime-masters'/h/Path(rel).name;cp(P/rel,q)
+ active['dataReceipts']=[x for x in active.get('dataReceipts',[]) if x['runtime']!=rel]+[{'runtime':rel,'master':q.relative_to(P).as_posix(),'sha256':h}]
+save(P/rels[2],active)
+for rel in list(files)+rels[:2]+rels[4:]:
+ e=next((e for e in manifest['resources'] if e['path'].replace('\\','/')==rel),None)
+ if e is None:e={'path':rel};manifest['resources'].append(e)
+ h=sha(P/rel);e.update(sha256=h,source=(P/rel).as_posix(),sourceSha256=h)
+manifest['resourceCount']=len(manifest['resources']);save(P/rels[3],manifest)
+assert all(sha(p)==h for p,h in mapFiles.items())
+for p in [D/'sources.json',D/'key.py',D/'build.py',D/'install.py',D/'staged-review.png',S/'integration.json']+list((D/'death').glob('*.png'))+list((D/'death').glob('*.txt'))+list((D/'death/frames').glob('*.png'))+list(D.glob('*定稿母图.png')):
+ cp(p,B/'source'/p.relative_to(D))
+for kind,p in read(D/'sources.json').items():cp(Path(p),B/'source'/f'{kind}.mp4')
+report={'id':MID,'previewOnly':True,'hasSpawnKey':False,'mapsUnchanged':True,'protectedMapsAndBattleFiles':len(mapFiles),'frames':counts,'metrics':m,'assets':files}
+save(B/'receipt.json',report);save(D/'install-receipt.json',report)
+print(json.dumps(report,ensure_ascii=False))
+

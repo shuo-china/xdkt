@@ -12,13 +12,13 @@ export interface SharedMapSceneData {
     sourceWidth:number; sourceHeight:number; displayScale:number; background:number[];
     floorChunks:{texture:string;x:number;y:number;width:number;height:number}[];
     props:SharedMapProp[];
-    assets:Record<string,{texture:string;width:number;height:number;sha256:string;animation?:MapSpriteAnimation}>;
+    assets:Record<string,{texture:string;width:number;height:number;sha256:string;animation?:MapSpriteAnimation;visualBleed?:[number,number]}>;
     sourceMapId:string; registrySha256:string;
 }
 
 type Placement={
     name:string;texture:string;x:number;y:number;w:number;h:number;ax:number;ay:number;
-    angle:number;flip:boolean;ground:boolean;depth:number;id?:string;animation?:MapSpriteAnimation;
+    angle:number;flip:boolean;ground:boolean;depth:number;id?:string;animation?:MapSpriteAnimation;visualBleed?:[number,number];
 };
 type Bounds={left:number;right:number;bottom:number;top:number};
 type Visual={node:Node;sprite:Sprite;pose?:Sprite;index?:number};
@@ -75,28 +75,32 @@ export class SharedMapScene {
             this.index({name:'MapProp-'+p.assetId,id:p.assetId,texture:a.texture,
                 x:(p.x-d.sourceWidth/2)*s,y:(d.sourceHeight/2-p.y)*s,
                 w:(p.width??a.width*p.scale)*s,h:(p.height??a.height*p.scale)*s,ax:p.pivot[0],ay:1-p.pivot[1],
-                angle:p.rotation,flip:!!p.flipX,ground:p.layer==='rear',depth:(d.sourceHeight/2-p.depth)*s,animation:a.animation});
+                angle:p.rotation,flip:!!p.flipX,ground:p.layer==='rear',depth:(d.sourceHeight/2-p.depth)*s,animation:a.animation,visualBleed:a.visualBleed});
         }
     }
     private index(p:Placement){
         const id=this.placements.push(p)-1,b=bounds(p);
         // Animated poses, interaction bubbles and offset accessories can extend above their parent.
-        const pad=p.animation?Math.max(p.w,p.h,p.animation.frameHeight*p.animation.pixelScale*this.data.displayScale):0;
+        const pad=p.animation?Math.max(p.w,p.h,p.animation.frameHeight*p.animation.pixelScale*this.data.displayScale):
+            p.visualBleed?Math.hypot(p.w*p.visualBleed[0],p.h*p.visualBleed[1]):0;
         for(let x=Math.floor((b.left-pad)/CELL);x<=Math.floor((b.right+pad)/CELL);x++)
             for(let y=Math.floor((b.bottom-pad)/CELL);y<=Math.floor((b.top+pad)/CELL);y++){
                 const key=x+','+y,cell=this.cells.get(key);
                 if(cell)cell.push(id);else this.cells.set(key,[id]);
             }
     }
-    private setBounds(x:number,y:number){
+    private viewBounds(x:number,y:number):Bounds{
         const size=view.getVisibleSize();
         this.halfWidth=Math.max(720,size.width)/2;
         this.halfHeight=Math.max(1280,size.height)/2;
         const left=Math.floor((x-this.halfWidth)/CELL)-1,right=Math.floor((x+this.halfWidth)/CELL)+1;
         const bottom=Math.floor((y-this.halfHeight)/CELL)-1,top=Math.floor((y+this.halfHeight)/CELL)+1;
-        if(this.next&&this.next.left===left&&this.next.right===right&&this.next.top===top&&this.next.bottom===bottom)return;
-        this.next={left,right,bottom,top};
-        this.wanted=[left,right,bottom,top].join(',');
+        return {left,right,bottom,top};
+    }
+    private boundsKey({left,right,bottom,top}:Bounds){return [left,right,bottom,top].join(',');}
+    private setBounds(x:number,y:number){
+        this.next=this.viewBounds(x,y);
+        this.wanted=this.boundsKey(this.next);
     }
     async load(x:number,y:number){
         const names:string[]=(window as any).__mapTextureBundles?.[this.data.sourceMapId]||[];
@@ -105,8 +109,8 @@ export class SharedMapScene {
         this.setBounds(x,y);
         await this.loadWindow();
     }
-    private async loadWindow(){
-        const key=this.wanted,b=this.next,ids=new Set<number>();
+    private async readWindow(b:Bounds,scope:AssetScope){
+        const ids=new Set<number>();
         for(let x=b.left;x<=b.right;x++)for(let y=b.bottom;y<=b.top;y++){
             const cell=this.cells.get(x+','+y);if(cell)for(const id of cell)ids.add(id);
         }
@@ -118,23 +122,51 @@ export class SharedMapScene {
         const nextFrames=new Map<string,SpriteFrame>();
         const loads=await Promise.allSettled(Array.from(paths,async path=>{
             const bundle=this.bundles.find(b=>b.getInfoWithPath(path,SpriteFrame))||resources;
-            const frame=await this.scope.load(path,SpriteFrame,bundle);
+            const frame=await scope.load(path,SpriteFrame,bundle);
             nextFrames.set(path.slice(0,-12),frame);
         }));
-        if(this.closed)return;
         const failure=loads.find(r=>r.status==='rejected');
-        if(key!==this.wanted||failure){
-            this.scope.retain(this.residentPaths);
-            if(key===this.wanted&&failure?.status==='rejected')throw failure.reason;
+        return {ids,paths,frames:nextFrames,failure};
+    }
+    private async loadWindow(){
+        const key=this.wanted,b=this.next,scope=this.scope;
+        const window=await this.readWindow(b,scope);
+        if(this.closed||this.scope!==scope)return;
+        if(key!==this.wanted||window.failure){
+            scope.retain(this.residentPaths);
+            if(key===this.wanted&&window.failure?.status==='rejected')throw window.failure.reason;
             return;
         }
+        this.mountWindow(b,key,window);
+    }
+    private mountWindow(b:Bounds,key:string,{ids,paths,frames}:Awaited<ReturnType<SharedMapScene['readWindow']>>){
         for(const id of this.visible)if(!ids.has(id))this.hide(id);
-        this.frames=nextFrames;
+        this.frames=frames;
         const animatedIds=new Set(Array.from(ids,id=>this.placements[id]).filter(p=>p.animation).map(p=>p.id));
         for(const [id,frames] of this.poses)if(!animatedIds.has(id)){frames.forEach(f=>f.destroy());this.poses.delete(id);}
         this.visible=ids;
         if(this.ground)this.mount();
         this.scope.retain(paths);this.residentPaths=paths;this.resident=b;this.committed=key;
+    }
+    /** Preload a jump without replacing the rendered window or moving the camera. */
+    async prepareView(x:number,y:number){
+        const scope=new AssetScope();
+        try{
+            const bounds=this.viewBounds(x,y),key=this.boundsKey(bounds);
+            const window=await this.readWindow(bounds,scope);
+            if(this.closed)throw new Error('地图已关闭');
+            if(window.failure?.status==='rejected')throw window.failure.reason;
+            return {
+                show:()=>{
+                    const previous=this.scope;
+                    this.scope=scope;
+                    this.next=bounds;this.wanted=key;
+                    this.mountWindow(bounds,key,window);
+                    previous.close();
+                },
+                release:()=>{if(this.scope!==scope)scope.close();},
+            };
+        }catch(error){scope.close();throw error;}
     }
     private pump(){
         if(this.closed)return;
@@ -181,6 +213,7 @@ export class SharedMapScene {
         for(const id of this.visible){
             const p=this.placements[id],v=this.anchor(id);
             if(p.animation){if(!v.pose)this.showAnimation(id,p,v);}
+            else if(p.visualBleed){if(!v.pose)this.showBleedSprite(p,v);}
             else {v.sprite.spriteFrame=this.frames.get(p.texture);v.sprite.enabled=true;}
         }
         // Newly mounted floor and rear sprites must preserve the authored order.
@@ -189,6 +222,16 @@ export class SharedMapScene {
         this.depthDirty=true;
     }
     depthDirty=true;
+    /** Extra painted pixels may extend past the NPC art without shifting the clickable parent or its badge. */
+    private showBleedSprite(p:Placement,v:Visual){
+        const [dx,dy]=p.visualBleed;
+        const n=new Node('MapPaddedStaticVisual');n.layer=Layers.Enum.UI_2D;v.node.addChild(n);n.setSiblingIndex(0);
+        const ui=n.addComponent(UITransform);
+        ui.setContentSize(p.w*(1+2*dx),p.h*(1+2*dy));
+        ui.setAnchorPoint((p.ax+dx)/(1+2*dx),(p.ay+dy)/(1+2*dy));
+        const sprite=n.addComponent(Sprite);sprite.sizeMode=Sprite.SizeMode.CUSTOM;sprite.trim=false;
+        sprite.spriteFrame=this.frames.get(p.texture);v.pose=sprite;
+    }
     private showAnimation(id:number,p:Placement,v:Visual){
         const anim=p.animation,s=this.data.displayScale;
         let frames=this.poses.get(p.id);

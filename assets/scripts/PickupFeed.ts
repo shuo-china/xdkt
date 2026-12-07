@@ -1,8 +1,9 @@
 import type {EquipmentIcons} from './EquipmentIcons';
 import {Color,director,Director,Graphics,Label,Layers,Node,Sprite,SpriteFrame,UIOpacity,UITransform} from 'cc';
 import {CURRENCY_ART} from './CurrencyArt';
+import {formatCurrencyAmount} from './CurrencyFormat';
 import {EquipmentItem} from './ProjectUIState';
-import {equipmentIconLayout,equipmentTier} from './EquipmentPresentation';
+import {equipmentIconLayout,equipmentTier,mixEquipmentColor} from './EquipmentPresentation';
 import {PICKUP_FEED,PickupFeedModel,PickupReward,pickupOpacity,pickupQuantity} from './PickupFeedModel';
 
 type Row={root:Node;icon:Sprite;label:Label;opacity:UIOpacity;serial:number};
@@ -94,7 +95,6 @@ export class PickupFeed {
             row.root.setScale(scale,scale,1);row.root.setPosition(0,index*60+Math.min(1,age/.05)*6);
             row.opacity.opacity=255*pickupOpacity(age);
             if(row.serial===entry.serial)return;row.serial=entry.serial;
-            row.label.string=pickupQuantity(entry.reward.amount);
             const reward=entry.reward,icon=row.icon;
             row.label.fontSize=reward.kind==='equipment'?25:29;
             let width=244,labelLeft=83,tint=new Color(10,17,9);
@@ -104,12 +104,13 @@ export class PickupFeed {
                 this.icons.bind(icon,item);icon.node.angle=layout.rotation;icon.node.setPosition(33+layout.x,layout.y);
                 icon.node.getComponent(UITransform).setContentSize(layout.width,layout.height);
                 // Names replace the equipment count; retain quantity text for resources.
-                const color=equipmentTier(item).color;
-                row.label.string=item.name;row.label.color=new Color(...color);
+                const {color,rim}=equipmentTier(item);
+                row.label.string=item.name;row.label.color=new Color(...mixEquipmentColor(color,rim,.56));
                 tint=new Color(...color);
                 width=Math.min(this.parent.getComponent(UITransform).width-12,Math.max(244,98+Array.from(item.name).length*29));
             }else{
-                icon.spriteFrame=this.frames[reward.kind];icon.node.angle=0;
+                row.label.string=reward.kind==='experience'?pickupQuantity(reward.amount):'+'+formatCurrencyAmount(reward.amount);
+                this.icons.clear(icon);icon.spriteFrame=this.frames[reward.kind];icon.node.angle=0;
                 const r=this.frames[reward.kind].rect,iconHeight=RESOURCE_ICON_HEIGHTS[reward.kind],fit=iconHeight/r.height,iconWidth=r.width*fit;
                 icon.node.getComponent(UITransform).setContentSize(iconWidth,iconHeight);
                 icon.node.setPosition(RESOURCE_ICON_LEFT+iconWidth/2,0);

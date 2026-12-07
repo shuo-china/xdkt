@@ -1,0 +1,74 @@
+{
+  "version": "wangzhe-necklace-installed-20261130",
+  "item": {
+    "id": "necklace-wangzhe-necklace-8x-20261130",
+    "name": "王者项链",
+    "requiredLevel": 52,
+    "kind": "necklace",
+    "equipId": "wangzhe-necklace-8x-20261130",
+    "texture": "art/backpack/redesign-20261110/necklace-wangzhe-necklace-8x-20261130",
+    "width": 512,
+    "height": 512,
+    "displayRotation": 0,
+    "rank": 6,
+    "tier": "王者",
+    "attack": [
+      2,
+      6
+    ],
+    "displayOffset": [
+      0,
+      0
+    ],
+    "iconCanvasSize": 512,
+    "dropIconScale": 0.6476190476190476
+  },
+  "approvedForRuntime": true,
+  "selectedAsset": "../outputs/wangzhe-necklace-original-20261130/王者项链.png",
+  "selectedAssetSha256": "132ad7084098527ba013f7f46b36e13e4ecae29967ecc558b2f3952b397b4734",
+  "newImageGenerations": 0,
+  "originalItems": "传奇图鉴/06_共享与待确认素材/items/frames/001366.png",
+  "sourceSubject": [
+    34,
+    30
+  ],
+  "scale": 8,
+  "outputSize": [
+    272,
+    240
+  ],
+  "runtimeCanvas": [
+    512,
+    512
+  ],
+  "runtimeAlphaBounds": [
+    46,
+    70,
+    466,
+    441
+  ],
+  "attackSource": {
+    "file": "传奇图鉴/AI索引/图鉴项链.json",
+    "catalogId": "necklaces-0525",
+    "attack": [
+      2,
+      6
+    ],
+    "luck": 2,
+    "snapshot": "attribute-reference.txt",
+    "marker": "王者项链(战) | 攻击 2-6 | 幸运 +2"
+  },
+  "runtimeBalance": {
+    "attack": [5, 11],
+    "reason": "按用户指定的基础攻击调整。战神项链为 4–9，天龙项链为 6–13。"
+  },
+  "wearLevelPolicy": "52 matches existing 王者 weapons, clothes, bracelets and rings. The atlas requirement is unverified.",
+  "lootPolicy": "Standard 49–52 equipment band. Base chance is the band percent divided by the eligible equipment count.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/redesign-20261110/necklace-wangzhe-necklace-8x-20261130.png",
+      "master": "art-source/accessories/wangzhe-necklace-installed-20261130/inventory-512.png",
+      "sha256": "79328eb955f4c465ee9bd2606803f7386b76c30b7c37f04b3c81a6781fc2062a"
+    }
+  ]
+}

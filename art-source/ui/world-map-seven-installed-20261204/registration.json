@@ -1,0 +1,87 @@
+{
+  "revision": "world-map-seven-installed-20261204",
+  "previousSource": {
+    "revision": "world-map-forest-identity-20261115",
+    "source": "art-source/ui/world-map-forest-identity-20261115/registration.json",
+    "tool": "tools/world-map-forest-identity.py",
+    "previousSource": {
+      "revision": "world-map-individual-previews-20261115",
+      "source": "art-source/ui/world-map-individual-previews-20261115/registration.json",
+      "tool": "tools/world-map-individual-previews.py",
+      "previousSource": {
+        "revision": "world-map-footer-rim-match-20261115",
+        "source": "art-source/ui/world-map-footer-rim-match-20261115/registration.json",
+        "tool": "tools/world-map-footer-rim-match.py",
+        "previousSource": {
+          "revision": "world-map-region-preview-20261115",
+          "source": "art-source/ui/world-map-region-preview-20261115/registration.json",
+          "tool": "tools/world-map-region-preview.py",
+          "previousSource": {
+            "revision": "world-map-proportional-footer-20261115",
+            "source": "art-source/ui/world-map-proportional-footer-20261115/registration.json",
+            "tool": "tools/world-map-proportional-footer.py",
+            "previousSource": {
+              "revision": "world-map-cloud-header-20261114",
+              "source": "art-source/ui/world-map-cloud-header-20261114/registration.json",
+              "tool": "tools/world-map-cloud-header.py",
+              "previousSource": {
+                "revision": "world-map-cloud-idle-20261113",
+                "source": "art-source/ui/world-map-cloud-idle-20261113/registration.json",
+                "tool": "tools/world-map-cloud-idle.py",
+                "previousSource": {
+                  "revision": "world-map-ordered-fit-20261113",
+                  "source": "art-source/ui/world-map-ordered-fit-20261113/registration.json",
+                  "tool": "tools/world-map-ordered.py",
+                  "previousSource": {
+                    "revision": "world-map-portrait-continent-20261113",
+                    "source": "art-source/ui/world-map-portrait-continent-20261113/registration.json",
+                    "selectedConcept": 1,
+                    "previousCatalogRevision": "world-map-single-line-clean-20261105",
+                    "tool": "tools/world-map-portrait.py"
+                  }
+                }
+              }
+            }
+          },
+          "previousRuntimeRevision": "world-map-proportional-footer-20261115"
+        }
+      }
+    }
+  },
+  "design": {
+    "file": "../outputs/world-map-detail-2x-20261204/world-map-2x.png",
+    "sha256": "29eac291e55ae05fb3622fc1a9b2245efcf3aac4f27e4a43ea2b2534a088c57d",
+    "layers": "../outputs/world-map-detail-2x-20261204/design-source.json",
+    "layerManifestSha256": "6abb5245ce028bfc1c6cd382a7be3aa7ed877055512de562bba3ab75af92e8fe"
+  },
+  "export": "art-source/ui/world-map-seven-installed-20261204/export.cjs",
+  "logicalSize": [
+    853,
+    1724
+  ],
+  "textureSize": [
+    720,
+    1455
+  ],
+  "h5": {
+    "format": "WebP",
+    "quality": 76,
+    "bytes": 270784,
+    "sha256": "c18e1a3e02bfc91fcc73cfa9fdde225c9bdbbac65a62c6c7cb5efe2d34fdb6b9"
+  },
+  "levelSource": "assets/scripts/FieldBalance.ts",
+  "nativeFooter": "art/navigation-copper-strip",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/world-map-seven-installed-20261204/overview.png",
+      "master": "art-source/ui/world-map-seven-installed-20261204/runtime/assets/resources/art/world-map-seven-installed-20261204/overview.png",
+      "sha256": "94a9f140de9abe4e577a1df05a160759b2927cd401f4fa666bc87948eaff1519"
+    }
+  ],
+  "runtime": {
+    "assets/resources/art/world-map-seven-installed-20261204/overview.png": "94a9f140de9abe4e577a1df05a160759b2927cd401f4fa666bc87948eaff1519",
+    "assets/resources/art/world-map-seven-installed-20261204/overview.png.meta": "fed8b53a486001bb5fa398adc937d3dbc304888dd90dcc4a66b172b8b73c8a73",
+    "assets/resources/art/world-map-seven-installed-20261204.meta": "d9774fa3cd32adcd88c920302f2b7b9799d2e6f119e02608670ca1f6ddd6defb",
+    "assets/resources/data/mengzhong-world-map.json": "7240229c6070bf7aed40cf0c266fa3101a1b66a352b19fc8b8253fe4843275ef"
+  }
+}

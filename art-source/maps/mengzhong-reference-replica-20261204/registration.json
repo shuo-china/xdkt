@@ -1,0 +1,1274 @@
+{
+  "revision": "mengzhong-reference-replica-20261204",
+  "previous": "mengzhong-front-square-20261204",
+  "mapSha256": "e92f50fc5943190cf359b92c4092fa76633db1113acdb662b8ebb62cdc624d2b",
+  "serviceSha256": "0c29d3aa7c6377beea431c41c3afe624d111413dfc4d365463613a02afcae063",
+  "previousMapSha256": "ea89f9dc8a8a45e6fe00843807665cea099ba686b1fe89fa8ca986899a8ca58d",
+  "previousServiceSha256": "602e9670b97529f41924484e8d6623c8bcbaf59e44fd258bc360f25ff80f64df",
+  "previousSource": "art-source/maps/mengzhong-front-square-20261204/registration.json",
+  "assemblySha256": "88866e8c0ea67620caff155a6620e4aa05297c7f7e2882031cd195246918a260",
+  "referenceSha256": "03e331194254ead581b8c4c04b8c45251474fc351b572e68620c27ad15344496",
+  "reference": "design.png",
+  "prompts": "game-npc-prompts.json",
+  "materials": "materials.json",
+  "art_source": [
+    "existing",
+    "host_image"
+  ],
+  "route": "built-in image_gen with individual shipped NPC and game cast references",
+  "estimateUsd": null,
+  "sourceSha256": {
+    "art-source/maps/mengzhong-reference-replica-20261204/design.png": "03e331194254ead581b8c4c04b8c45251474fc351b572e68620c27ad15344496",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-bestiary.png": "2ec96b5bdc7509f22028312b443e0b24f8d45080e00f800bd8b19db08e5e88d2",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-bloodstone.png": "ca6e067df70908152bd048e5c2903e3fef6aefb5955d7a6e56dc708a55c45151",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-jeweller.png": "7998120ef0cf91a95cb9ff5ed4ccc1ca2caf4a46fb97f5d4b8bc403f91f53766",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-repair.png": "7d508495b7ecd06e71fdcb46df52b7bbd06b7f2ffb76a4705f20d89c0f542c20",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-smith.png": "ca048f4d9d44d71ae6c2e8164bb9da0a303a1e81e418b33fc82e35fd15397079",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-tailor.png": "c60d7a6a9837d2d1aed423b3636436de82de4f2d3031c1fba051a6a9a31e7fa6",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-vip.png": "d5dad5a72c2230bcac5a77ac21c066ced963bd48d03734fcb1195f14029ff5fa",
+    "art-source/maps/mengzhong-reference-replica-20261204/originals/game-weapons.png": "71ce283e7cb515a43c45a2e0008076f9dbe1c639fbdd9ee9ead162372f3536a8",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-bestiary.png": "1a9de88b747b716b460eb404d31b3f3350c5557100a4565add8feda085514fab",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-bloodstone.png": "0625ba5173e3b1c442705ae1a1ddae21b91514f50e4020fd302887c81872f912",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-cast.png": "e0583155607f6d4d13b6a30d779429abb93cd4f4426cd6b428df7c4a35ae3ad3",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-jeweller.png": "b81bc8d49bdcbbbae05ad13280bab3ed7bfe72e68955ece21f91a91cc267e4ad",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-smith.png": "3349acb16b1c13e6b72ed72db86ebbaacf20a3aa500705490a62b8647d51765a",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-tailor.png": "b90342282ba5a43626f8f18479c8e8a34ef3b9d262add089c9196ed39a6ff3ad",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-vip.png": "f1bc2ccb952610223f2f1080332c64606e09a6f982206032dfebf5d2c166c6a2",
+    "art-source/maps/mengzhong-reference-replica-20261204/references/game-weapons.png": "abd305822e73795c31c0b71c0284b6568db9d5415e63ec0eac4dab52c64b1627",
+    "art-source/maps/mengzhong-reference-replica-20261204/restoration-mask.png": "517ee0a04f875bb15606c38f48ba2af5095b16b407847c52e5e5bfea15503193",
+    "assets/resources/maps/mengzhong-portal-court-20261203/gemshop-npc-frames.png": "1ca542664b195806b6b532d48973b4dfc0a8780dc1b6651e95d0f50f99ffacfa",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-bloodstone-npc-frames.png": "0973788851a598d0987affb9f5943ee8ff2d5df3a87e1ca63488a8a283045ca2",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-recycle-npc-frames.png": "96ff7533fc9575e99d8b2612ec9c48ab46cb9187fda335d17dedec4552e392f3",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-smith-npc-frames.png": "f647bc9fb810b7c6a42fa66dc650b9bb5f5bdee33d3c7e31c52ec4ba99d9f933",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-vip-npc-frames.png": "6fc2527162383f6ae15fb5dd602e29660083495ff5a650b42bd4549f4ab2b663",
+    "assets/resources/maps/mengzhong-portal-court-20261203/tailor-visitor-frames.png": "8f0dd868dccf6eca8f9481b325d84ebeadb3bbce27365fe6685e111d8844054f",
+    "assets/resources/maps/mengzhong-portal-court-20261203/weapon-seller-npc-frames.png": "4c3b346f4319b34a05c9b15591cb48b3a769f484e57a482038c207cae419817a"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/directory.meta",
+      "sha256": "8f8d2d12e854f8601fe63c7651b02891a25f5564800dae412633891ec1fa4537"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/cottage-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/cottage-east.png",
+      "sha256": "611552e7866db5dc6f393c14d08e0741d02176e3efec77181aa8bfb947b8adfb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/cottage-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/cottage-east.png.meta",
+      "sha256": "31c2860bc08a84cd59e051cdcc64dd9168d15bd37263b58ae9ee4b7ae9b0c230"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/cottage-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/cottage-west.png",
+      "sha256": "819866761a985a900a25a65046da3f04d62f4f3a8a99ff99cc4e22a41eef2358"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/cottage-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/cottage-west.png.meta",
+      "sha256": "9c49638a64f8b3c53e626a0ac8e21a7bac974293547991098a8a0839052e567a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/courtyard-blossom.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/courtyard-blossom.png",
+      "sha256": "4326783b1bbf3fd05ddee660079a226fb336eda8d3f62925d0a46d07fa6d0cab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/courtyard-blossom.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/courtyard-blossom.png.meta",
+      "sha256": "1f62dfa8f5c5501eef1c44c6bf0414ff62b9082a74dce7bd872c53cfd12f8596"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-gate-shrub.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-gate-shrub.png",
+      "sha256": "7003aafa7af3d790989502906d3e867817b3490040b1b241754221b82243cd4c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-gate-shrub.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-gate-shrub.png.meta",
+      "sha256": "8d5797893a5fce1638cdf46510991d2d1a2b75603d7afe02cffc0b0d83b4330a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-gate.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-gate.png",
+      "sha256": "8ab4522ae9f2d90bf4cfa9eb5bc72e1666af04a0a3e56843df09103ce3be14d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-gate.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-gate.png.meta",
+      "sha256": "0ddb8033b56c02c37b8f0fc24b75f4f3096b402a87bf5f463c40dc1d6dd98bac"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-0.png",
+      "sha256": "10a471a79ba131067726c467b63943d757a6291b0b4d4ae18541c2854cc046ee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-0.png.meta",
+      "sha256": "3f4204c5751fa9f947c453ee7f3c4a6afa3cc86975bbfe5375ad1e3d807e4aef"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-1.png",
+      "sha256": "c3beaa23c2a09ecec877f05b6605c0079b35d39fb511ed5fe63d356d76a44f24"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-1.png.meta",
+      "sha256": "28cfe85010a3cf352c73aa5e73d52d5cabe9e4d57c4d7750c4f6a1b85340b775"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-2.png",
+      "sha256": "edb6c0b720e0374396c73bb1c35aafd404d164887b03e53a277b78f2e3311af6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-2.png.meta",
+      "sha256": "22517237c2231f4b5d64754f7cf75d33201f67f8f2842a231bcf4a96ad34c0e9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-3.png",
+      "sha256": "d65749fcde67317d1497e2125499932493cff1c372148354571c928fa992982e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-3.png.meta",
+      "sha256": "053dc01868fafe2f650e3dee5bd0ce1e6b5b9798b7a7d576cba316deed6b3e0a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-4.png",
+      "sha256": "0bb0bc3657b5e7b924b43a82bd38fe414d21505b3882e6eb05b79260432add77"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-4.png.meta",
+      "sha256": "f39f2234541028b81f3845bf12c1ee23e70f1bfd69af2126615ad93022f5c378"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-5.png",
+      "sha256": "6f92b0e745427d46ef6dd67e57eeaa765d6805f31f23fa51bffd04ac847d0047"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/east-wall-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/east-wall-5.png.meta",
+      "sha256": "200f69a475297bb746e79f7e5f0bef5a0b4b2544c75f0de410378960f2ceb9aa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-0.png",
+      "sha256": "5bdb29fa56ba5816c3bed42ce645cb69e380f90ea63790f16dcc66a7eb17b2fe"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-0.png.meta",
+      "sha256": "a634b200fbf7dc47992bfbbd20582e86557393b232b6a22def04b014dab73488"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-1.png",
+      "sha256": "b65fb36c0fb4eca86a3d4be8af8ea7fb3aaa11cb6f99459a1ab3c9d1d50240b7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-1.png.meta",
+      "sha256": "071849ee343c225530805110bd7684dfde6728eccb579c69bd6aeee21881f173"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-2.png",
+      "sha256": "cb4ba3abfe08789d3c63165d69103197614ced242c50b4d17c1fbe632c51a051"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-2.png.meta",
+      "sha256": "28c81423af35c8a05d6834f712a91f1c7d9121a6fde77ae4567eeda6297f1f41"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-3.png",
+      "sha256": "662ac50093e3b30043b210e92a00f2dc980b94b8daef2169bfe67f69ef4ac969"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-3.png.meta",
+      "sha256": "482d071dbec7746034aac0422fd4743affa6fe9dada2ed6e97bb8d90166c75f1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-4.png",
+      "sha256": "a203dc0ed8cf5d4026768a9e6c64663db7084a2a71fc226f5e22aa9879d94857"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-4.png.meta",
+      "sha256": "4658cc73c9a09a1a28de1b567f8ca240fe7e38e332e4775836dc82d645db3842"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-5.png",
+      "sha256": "6767f814b2cfc5374bd83901e311eddfa50d0dd6ad1c34acac480cd5303668bf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-0-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-0-5.png.meta",
+      "sha256": "6f16a718f14a856c58756224cafb27856525d6073b00782637219291d468bbdb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-0.png",
+      "sha256": "8f80de852e4c5685cd9782457fdd91c1c43da3ab1921993f7ee67cffe9b4d97c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-0.png.meta",
+      "sha256": "c7ee2af23dbe46dc5cb9ac00722595e8df975f94405d6f233aece82de3887d8f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-1.png",
+      "sha256": "b83f7a4ffa8516c2573297e0d2c4c286747968294f8397b15080eb4dd858be44"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-1.png.meta",
+      "sha256": "d3b381cccee5bc3a7dc29fa1423b89d9d14925b614dbd4f82b956c79adfeed1d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-2.png",
+      "sha256": "724724ab6c4f1bda465a750c64f88fe6c5b2612604ffa425d7a8e12faec6736d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-2.png.meta",
+      "sha256": "1c1264c649fbdf23ee8695c1675637ceb4a76d1d5e19b5104aea60a2e5a1a8ff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-3.png",
+      "sha256": "5eff4c3da25053b5d1cbfba4dbdf63ffa950a06811750d5b517b5510adc70ad0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-3.png.meta",
+      "sha256": "af3566d986e73dc96537baa086b8b4aaece69e457202fa70d23561e997ffd39b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-4.png",
+      "sha256": "b6603b80e141726e6a99e3280b414fea4a79e1d242fba5453d894277d92cca8f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-4.png.meta",
+      "sha256": "06b9bfb0280ec8b9f761bdf0e9a842cfd2906c7ef0fdd75b4a780a6fa0527a26"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-5.png",
+      "sha256": "ef464b89f0ef1ca5fdb353b208d8c8bfbb044402bfa7628ee69759226ef7bb45"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-1-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-1-5.png.meta",
+      "sha256": "5a65880ff62f3fafaa63350e873e01b5b09d2efc2f1ee55173387215f6a54e4e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-0.png",
+      "sha256": "8ef6ccda877d12252156709841db5ae7627ac3ffd4786e8e8c5a2f909f373fce"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-0.png.meta",
+      "sha256": "6f9d7c8819444b63de8f250e926c5f926d8356bb9382ce2c7288672ad2191261"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-1.png",
+      "sha256": "e13d93541cd1bb9a89119a009ce736fd54ba7c50ddd6fc22445538c8e3911f0f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-1.png.meta",
+      "sha256": "b088ad71db188a72a97f1b1878ffa74112d19a68e9ebddf45e13dd31bb53f0cb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-2.png",
+      "sha256": "62b273caf6edcc9c8cd79d8349ea1f6ecdd189d21cc7e1c1a5ac18a8e62007ac"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-2.png.meta",
+      "sha256": "fa6c1c761cb410727ecc1ef2e517ca7c66d2797239ba4cea50d08305bcbad22d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-3.png",
+      "sha256": "dbf7ef33c14ee78a09d77cdd6db50d610184367c302af42782ea1fe7a589b6b3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-3.png.meta",
+      "sha256": "abcafafee5e8114684c622224df1d6f3ed4d2363167b8e81be68bc8c9d4f19ce"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-4.png",
+      "sha256": "9a7ca592f361576b9acf5935de7a69f190e3f887b81ffda4c717b725016b7b8d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-4.png.meta",
+      "sha256": "b415c9a327cb5eb0f27fd75584ebda1ba7536a4b5747a19fe99941232233ea7f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-5.png",
+      "sha256": "c21c32d87afb0af578f794c74184cc4868e7b94dfd133de670b3c756d44bbc6e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-2-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-2-5.png.meta",
+      "sha256": "7ce1b70d233110bf2da4e1e87fc21119de56d0ebc45ed3e440140a30a8ee08cf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-0.png",
+      "sha256": "0ed39b4fc00c24d593710abc2f27cccfa39e74573df125fc9b60bb7bed015e72"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-0.png.meta",
+      "sha256": "1279ca8102f59e8dbcfb4204207e855f0c67ad9990c6d08ffc7e786d3854f26f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-1.png",
+      "sha256": "9e154ff12493e30970f522e8970ade9fc49afbe15b229d8b9e3b304c3ad27ef2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-1.png.meta",
+      "sha256": "1fe16f54d43276c9ae9822e497cda10307e5b54f054045bdecb8a9b0dbedd145"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-2.png",
+      "sha256": "8e22b348bcca24c65466443aebad089e7a04630fa9286ab50c1b36adf7a62078"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-2.png.meta",
+      "sha256": "73975c1fd8b71cc8dae05c473828d4fdc8a41d83e3c0453199ec93fc2ff93f93"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-3.png",
+      "sha256": "7260fe9c4c9035f188964db4dcd8192a9c8161724ef1692acb51ebb83b9dd7e9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-3.png.meta",
+      "sha256": "2565666c3f8632c30b82e508c447e1030ab4ca5eb8748c452fbcf02af3c1a2b4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-4.png",
+      "sha256": "daed31711154031ce7193d670d70e312d41e69daa7269d26a1bcf6162b5dd125"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-4.png.meta",
+      "sha256": "e1a7330afbbfa4a82e1b545f18e7d6c272c5244e3598d7f2d8967a95659a43b6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-5.png",
+      "sha256": "6adc7de648c7a8be89fcbda6f1b8d8a25ab65df52f415373b86e97dba1e86aab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-3-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-3-5.png.meta",
+      "sha256": "b2ff83e6ada7adda0beed827fbf49ea26a27d750fe9f463e59e54ec5ef090822"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-0.png",
+      "sha256": "deed0bd9995f8e5ff0b6ceb42ed5e2a334cd395de508f44e87da63e61436f74b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-0.png.meta",
+      "sha256": "e02228a57364bf77d45cec2ef2772ec2cd97253ac963c30897100b0378a85cc4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-1.png",
+      "sha256": "ae5e592fb5cc4b186f0be576a6a6b0a90b85afc6afb2b94d8b46a0ff6b177df0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-1.png.meta",
+      "sha256": "6989ada4de8fd883d32af974e14bce77210e32cf9bfeee80c6110620499d47ff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-2.png",
+      "sha256": "3416b6f817e571f4b115b25e25860ce486f4e96c719467ff224df660d9b8d502"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-2.png.meta",
+      "sha256": "0c44ad3bfa6a76b6519e35522cdcc6fb5e3ed57e9badcb083b6cf0dcffe94bf2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-3.png",
+      "sha256": "90e8dde4b55efd0eba097c59f7766b73685a2c5863c5126c1d9e5814c735d032"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-3.png.meta",
+      "sha256": "8630cd4fa1674003cd5a7b70b8954e63b43f297b7ff82083fd076581cc15b4d5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-4.png",
+      "sha256": "683fabb458651197fc6299755c2804cbf35c9d3e17806e4217af0ea1d5b819b3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-4.png.meta",
+      "sha256": "7a8981b29280c7733244327116167dead0c721c5da995b9602394ed7443e09f4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-5.png",
+      "sha256": "a042fd113b9afabb45f61770af10a586992dfdc47ddab76b13e0d9975462ceed"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-4-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-4-5.png.meta",
+      "sha256": "e9bc85be05483f5e399982e946f74828420cda8bc4fd6418ca20295ba64cb9f8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-0.png",
+      "sha256": "7a21532c519af9b614afacc5eda0ee00fe9f24a8a82aa37eb59f43fcd4732abd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-0.png.meta",
+      "sha256": "5309aea00b6f0c87dcbd5896401d4a3055849c12d02f5f5cf17914eab778ec2d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-1.png",
+      "sha256": "f4f0452ac9d5ca51675e211326b6f7932116dd575e13ed77759ce1d7da74661d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-1.png.meta",
+      "sha256": "7c598f6970997cfdae9950db309220874852b3044f11abd9ca97d27fcb5bbf1c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-2.png",
+      "sha256": "4e8be6a0db64adcaf269396e62971f90fae13ab05879a4c0e5b000374aa13113"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-2.png.meta",
+      "sha256": "d8090c338c301d166d4d1265bdb2a088d4a34fc5216bbf873f088b3d7154029a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-3.png",
+      "sha256": "6bf5f184e6ec0012d51fdb2b95fcead7b8eaac96d9f0de3da83da24d7cd267bc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-3.png.meta",
+      "sha256": "32c7379bbd50b9df8c3eec7a8dfd5adca8e5c7be392cb47a098af382a2e4babf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-4.png",
+      "sha256": "bd44a8a8af89b0647f86fbe488e6457e009fdcc79b8a89a06b111d434e9191c8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-4.png.meta",
+      "sha256": "dfee168309690431866606cb315859c53776e9c00e8ad05bcaa37f6e51ad2656"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-5.png",
+      "sha256": "ca659000908978ced694e9fb21eac3468fbbfa50c1afb529dbc5138ec6cb7a4b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/floor-5-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/floor-5-5.png.meta",
+      "sha256": "4f97c7a8704d517a68decaad0e58e28223ebedd1b6bc11807f8e87b80472a1a5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-building.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-building.png",
+      "sha256": "3a8fa87159ac818463b33c2b859af3ea4975ff730557f1fdd40388916cd513b5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-building.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-building.png.meta",
+      "sha256": "7f0e325ab41ef30b5491c8c0fae8585139d5359ebd7119c1497414dc9fc2ba51"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-npc-frames.png",
+      "sha256": "441726bd536914eb82a2591870bbe8f0ad08862449e52a41003ca2c51d113456"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-npc-frames.png.meta",
+      "sha256": "efc6a58f0dc31e15fd7faec6816a9b6a744e955eabb6c9d42afa8fc682a829c0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-npc.png",
+      "sha256": "efb26ccd0242a52af6fa3bab5b5ca39abd108c6af295e7482be59ddb14e2bc06"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/gemshop-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/gemshop-npc.png.meta",
+      "sha256": "4258c13d9548d6bd13a24aa84fa786d1d334ab77823e64587d6eb3f636dd5ada"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-ne.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-ne.png",
+      "sha256": "2b34ad61eb07c9cb954b6a156632ddf4dfe5e1e8ebacf971e5868aaa621be220"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-ne.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-ne.png.meta",
+      "sha256": "e1114b39033a479fafdfe746608ec4665ef1e574b6fc72b758c753329ea70b59"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-nw.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-nw.png",
+      "sha256": "e95ccc4ae8c0c67f8e2d894aa7bba396a968f4d2f2f62e26570650a24c018f38"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-nw.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-nw.png.meta",
+      "sha256": "3469e59353be77b622d458bbb8cbe6a4990dad69f7f3982e455933c6ac3d123a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-se.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-se.png",
+      "sha256": "ffa0907b692c5614fb366141f1f1dbf7e83496a9b498c1efefeb20f4e10f3a32"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-se.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-se.png.meta",
+      "sha256": "031715135c38e917b2ef22271ff86dde0406edb7c4f51a6bf2dd01d07dbe8eb1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-south-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-south-east.png",
+      "sha256": "8d4c333227455d58928d72b16829faf27f66c77c802a31827ae8ff8169c40ab2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-south-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-south-east.png.meta",
+      "sha256": "69cb77e6a4cfee12b6f0cef0b83af78c59c60e544cd846b688c49494d2ef6533"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-south-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-south-west.png",
+      "sha256": "727205f7ff53639dc7c0e42d00822af0aa65a3235d17ebc4030c23516a3b7b35"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-south-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-south-west.png.meta",
+      "sha256": "00531d3a555ba686a3e994571a6f542f2e14721318e4c0974992fbedec0802cc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-sw.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-sw.png",
+      "sha256": "4675460ffded7d96fe75841be039ecc874e2fd79f15fbc6b3bee5e281985e8e6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/lamp-sw.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/lamp-sw.png.meta",
+      "sha256": "1e719c41911ad011b7b37022ae31d9292809eef2bb6b84a9764971c8b523dfc6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/laundry-line.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/laundry-line.png",
+      "sha256": "d36bcf3378fa8d122724526eaff59181b6869f0bfac1d2fd5e64312b9804780e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/laundry-line.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/laundry-line.png.meta",
+      "sha256": "892df53cd44e7c6f425036b919430af8abc9afd5ad9e6a78a8c98f0b1c1d026c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-gate.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-gate.png",
+      "sha256": "05639e3a96af1036477de002611741aedc10c3e1b1f0b5e9e2f2da63b05221f0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-gate.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-gate.png.meta",
+      "sha256": "07d266978873d9d3c9048a03c836434d5a59ba30556d1d7c0b3c5f4a3df26b8b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-wall-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-wall-east.png",
+      "sha256": "abd6fc6e880bb8f74e9c054f3eafcaf85dfe2e8d6ba684ad61c76a6c63d21d76"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-wall-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-wall-east.png.meta",
+      "sha256": "ea32d8b50748460f983afec2ec80b25e6faaf4ff649e995987b2723ef9232832"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-wall-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-wall-west.png",
+      "sha256": "36a3a5db60971e8593d5efb22172aecdd3678d4353b6836b86c89747e2fb0f4d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-wall-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-wall-west.png.meta",
+      "sha256": "900412af576ba17a9b53b41fcfde37eb6cad3a84989276306d87ea809b436d93"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-yard-greenery.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-yard-greenery.png",
+      "sha256": "628f615ff509ed368b8c28b874f6275c0fe6e95deaf744c99ec39e37e6364e93"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/north-yard-greenery.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/north-yard-greenery.png.meta",
+      "sha256": "7e149215cd0ded261903c0f6a29567439bde83920d8f5be5fcc684dc41780c43"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-east.png",
+      "sha256": "574fbecd682415e26bc59e73f1d4cbf46eb7e394eb71037cc8362b77c095538c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-east.png.meta",
+      "sha256": "187f91994143eee84523efa63431ecb9481ac09a519702cd13a9f92e87fd5828"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-west.png",
+      "sha256": "e9408a6cf25518faf3a818994e4886d681336f2ef47c1738f5d6735d25c2a35b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-west.png.meta",
+      "sha256": "0801c7085fd6bfe5e16761e8005573a8f4c568be540e266311690166616827b6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-yard.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-yard.png",
+      "sha256": "ae6bdb09f82d8610f2ee3c9a55f1d0f78116da5e91d6e12f546e16c8c619ff34"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/orchard-yard.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/orchard-yard.png.meta",
+      "sha256": "e907c0e5ef891f2fad54eb1b63c510a209fb404e6e00480c1d8ce29a069e1a55"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-north-pear.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-north-pear.png",
+      "sha256": "9722daa1ae6419c7a67e8483094dd8a7af34a84086813f093d43379b7a550698"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-north-pear.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-north-pear.png.meta",
+      "sha256": "73f216ac9a0c345d465c0c5bdae81bd2e71da5d90428330de444f3c7ec3acdcf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-south-ash.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-south-ash.png",
+      "sha256": "42ad0363bd76b51a50f0f0972bb3425f1cbc71f312d1c3ca87bf5c39d76cb6eb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-south-ash.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-south-ash.png.meta",
+      "sha256": "38eeb0fbdcb6adb103de95ee29ce21d8d94dabd2b70222ff2d3041c4e14e1ac7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-west-ash.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-west-ash.png",
+      "sha256": "395f8f525e688bc3a1585530c201c271f31900ce78184a7a0b21d2708646cdf2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/pond-west-ash.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/pond-west-ash.png.meta",
+      "sha256": "ffe142d6ec67cbc9c8e21ba637424cff12a772c3b553c27f76a64ef430f98113"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/residence-ash.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/residence-ash.png",
+      "sha256": "bd2144b713606690e8340d1af81a532f3660aeb696389a6c5368ad9a96fd8109"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/residence-ash.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/residence-ash.png.meta",
+      "sha256": "bcf52ec41f680b73c4b47ba2cdae536f81e3a7ad7031d42f8e2faa14afc6af92"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/residence-back-tree.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/residence-back-tree.png",
+      "sha256": "c9a215162440eca35716ebd83f42a3fb734ad602c5819fc6a59143a24700285b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/residence-back-tree.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/residence-back-tree.png.meta",
+      "sha256": "bc850dfd30741bb9523b3f6684aa61fbb6867f0105db225cef438170feadf6f7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-gate.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-gate.png",
+      "sha256": "815138a09272307054c44702af3396a68891d1d3e634f1170239e30d8deb5361"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-gate.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-gate.png.meta",
+      "sha256": "74e11e40a6b2c9475f5845d445fdbe81cd3e7acf99f46d5122ec16268a7bf7d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-residence.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-residence.png",
+      "sha256": "597963cbc14a0619df857985dfb1f7d74deb9ad08200476c2774bf322ec15810"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-residence.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-residence.png.meta",
+      "sha256": "a28e99dc17208de8ac065ca5cd96f6119c4baf2d481b4dcbc5ed5e46b8b649cf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-wall-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-wall-east.png",
+      "sha256": "c52d626955410428e47ff4cd4e1a5ebf5b8a0cd317a1be71030aa8c9450031fb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-wall-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-wall-east.png.meta",
+      "sha256": "41b08dcb0250c6f509a91f0e17533d38b7d3c567861e484f0ac51ba1518874f1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-wall-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-wall-west.png",
+      "sha256": "568a2330178c7aaeee4594ad62ef4671661fe5f1dd9d4e0aa9f7461f31cfc846"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/south-wall-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/south-wall-west.png.meta",
+      "sha256": "a59664bcb4fa206ea6e66be843ba5d3ffa7836a0ac43259d0301043a0a84137f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-bloodstone-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-bloodstone-npc-frames.png",
+      "sha256": "8cf8e3589c594884c420f3a61b381129245cf188bff15ce11ff56853fdd09762"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-bloodstone-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-bloodstone-npc-frames.png.meta",
+      "sha256": "3802daaf7e2158ae3099651491e191fafb0b959d100337a89ae0a1f0410b4f4e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-bloodstone-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-bloodstone-npc.png",
+      "sha256": "e3ec4e6a4507620fd679ca2285f90b7cea6ffdd36f1a4ed6984b43aceb53f127"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-bloodstone-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-bloodstone-npc.png.meta",
+      "sha256": "4727323b436ee34365daff038ea2582643105d62c9cfd97949f26561465a4566"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-merchant-building.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-merchant-building.png",
+      "sha256": "1c84007978ac533aa70d062666cfe1113cf31895e43db9032831b089d630fd8e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-merchant-building.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-merchant-building.png.meta",
+      "sha256": "25307e66422670d279b5bad23f6dd9b82d229ec40c1e3a9e76d053894558d755"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-recycle-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-recycle-npc-frames.png",
+      "sha256": "101a2f8f6d17b1904b98ef0ef4dd89617f7fd9e1b6e3d1046dc67e8e6785c8d0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-recycle-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-recycle-npc-frames.png.meta",
+      "sha256": "5f2d18f31933a16b2073dbf55a30873ad18e750e9d41363f5313905756f4deac"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-recycle-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-recycle-npc.png",
+      "sha256": "ef15a38dc198f3afef1debebfeb6e863eb1801a4bfc3242d28eaef592ee8fce8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-recycle-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-recycle-npc.png.meta",
+      "sha256": "3ae41d42d4f6207a2e77ab6b17affd00610985ca10afe02b9af105adfe048a68"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-building.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-building.png",
+      "sha256": "3c58df9b5773181a463de078b931f8ef592c56733c37f208e9505822f7ec0081"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-building.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-building.png.meta",
+      "sha256": "163ac07dc81e7e3646f829b583cceaae7bc0845f563af57126b746e7d60f0b39"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-npc-frames.png",
+      "sha256": "cb8ce1939e6592a734037c22597c1cd47621ea0d6650516a337fba8e0e528701"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-npc-frames.png.meta",
+      "sha256": "6c284a39bafbf4f603d09357cf312f3f47a4e1f53c251409316114d9d4ec2d7c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-npc.png",
+      "sha256": "be9f4c1898dd8fda6b7de5feb5d1129e7ce582c0db07a3ffe1ebd865661b29fd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-smith-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-npc.png.meta",
+      "sha256": "2d575d15bf14b895ba1a563b9b6bd70f1b2555f8b0a9157e88dbd2041ffc3ac5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-vip-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-vip-npc-frames.png",
+      "sha256": "5859e7cd7c26a7ce0a3487b6623c797b4c27f307fcceddb75eab0b823cf84306"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-vip-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-vip-npc-frames.png.meta",
+      "sha256": "6031c90148c42d0ad24f69c30db7458c12935769cf6db61ef072b455e626c6a4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-vip-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-vip-npc.png",
+      "sha256": "19e3e76a541984f299decf633d7e43303f13f3240ccbfc9680d12e37c3ef9d71"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/subject-vip-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-vip-npc.png.meta",
+      "sha256": "999370f55a02b74a741c3986b3233ccf801fe1c2888fbfacde8eecb1d2e130e4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-back-tree.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-back-tree.png",
+      "sha256": "0d8d9068a3bd0ce8dd513a362bc697a12fe3cdf60ef6275ab41556cfd5458ada"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-back-tree.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-back-tree.png.meta",
+      "sha256": "19eaa11a15d9b5b6525121012e52851f35f40b52b8ea1e052a35fadca1bd0ae3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-building.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-building.png",
+      "sha256": "00d177f2691d92873e8a69aea72287a3d4fcfd2f13df05025bfd47dc72549b8b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-building.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-building.png.meta",
+      "sha256": "3b3576da5864f5927db63175b6072ab46b274629ca17f4b55ae8bd6d35784955"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-visitor-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-visitor-frames.png",
+      "sha256": "11b92e6737b26c8a685e5a3de5abb6cff5c2333820f4ed1e2eec4772ab03d2b8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-visitor-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-visitor-frames.png.meta",
+      "sha256": "46683365404d26405b6db9dd8fb8905a1c2507844c40fc80825ed3fe0e80d9a7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-visitor.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-visitor.png",
+      "sha256": "0f57c6bb065dc25102d080d5ae87e0dca7baf1d82a11a6c73bd28c6028f4e068"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tailor-visitor.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tailor-visitor.png.meta",
+      "sha256": "0307adf6c8ba3a57827cf73f11f25ba24efa5ded4969924ccc75237870639c64"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-ne.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-ne.png",
+      "sha256": "4dd6848aaffd17691545b3becbbbb22c4b10eb5c9999999da3080f2ee11639ca"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-ne.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-ne.png.meta",
+      "sha256": "12710da3af4cde7b7a9607fb42931c80293556321916ed5262a9c66b9ea53ef4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-nw.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-nw.png",
+      "sha256": "08319a0fee8658e24268672995e8a055b64db4b0ee651c2da29bdd5eeeddf791"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-nw.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-nw.png.meta",
+      "sha256": "0e7447c7fbc8ebc115130c4823cfd5e9e8a5bfd1fb814531e059ff4307d7ce72"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-se.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-se.png",
+      "sha256": "cb4d4acbeb8c46376159f6f60be98d4c824fa0442a222d1ef1610fd225d46482"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-se.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-se.png.meta",
+      "sha256": "e11b912f4a319903da5690050f0bd5ace1143fe1a11a46e082006f6968367452"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-sw.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-sw.png",
+      "sha256": "3f048d9893ed7e221dc4797f41f6e34e99c6670182309bab3ac4b810980d7b0c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/tower-sw.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/tower-sw.png.meta",
+      "sha256": "7f4326adf3628051bb024d2128d87d8338ed4349340784e9c147cf2da1935fd4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-arch.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-arch.png",
+      "sha256": "44d17e152e69a6c6d62622a5be18703ed0518f70d67fbac9305090674e1effe8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-arch.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-arch.png.meta",
+      "sha256": "fddfec6888b040c3da22272854baed2efccf1edd0ab6f6aed9e9c84b529c3e0f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-front-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-front-east.png",
+      "sha256": "e5fbf563c9b7e5a59842625d30ff80d08ed82c2c9a02224dfe2425fb99f97a4a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-front-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-front-east.png.meta",
+      "sha256": "8f8e807dab381e0d79e8471fd926c60e5af20020d799c5506a24c095ac5a4368"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-front-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-front-west.png",
+      "sha256": "15f9f84ee96a42982a9740130437f58fd9968460de0c7397e821f7ca9aafe0fd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-front-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-front-west.png.meta",
+      "sha256": "0ec9ec146deafc5af63d0be97c9e238de696b1464316cf325e43f1e7cec55b1b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-potted-pine.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-potted-pine.png",
+      "sha256": "24a303bf664f55de8897338b4836a520972cfb3aa4d438d76878f4879f227eec"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-potted-pine.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-potted-pine.png.meta",
+      "sha256": "c37a75a44a1f886188d4d445d13a7328510149d8b8ef81e04a272d7017a77ea1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-side-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-side-east.png",
+      "sha256": "9500554b136a011ceadb39b63be91f9f5294001669baf347aacfae40ff1c679d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-side-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-side-east.png.meta",
+      "sha256": "780cf2278a128e3738980dfb245f54fa05d89d289fad13075e01f572713dc4cc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-side-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-side-west.png",
+      "sha256": "6bb479a7e430fa79f2178dd7496c22cb471ea390d4e82b3fb4a2c991cce7f389"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-side-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-side-west.png.meta",
+      "sha256": "ffb9bfbc7deb07d7ae74922d9c5d83a40c08ab2a283d13574e2295f2662b5c0a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-tea-table.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-tea-table.png",
+      "sha256": "b7f7ed9e45c8393a8ca69fca2f5d448b29250f28f5d34683d1392cc00530829c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-tea-table.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-tea-table.png.meta",
+      "sha256": "4e86129d2aefad4ab3040333c40d7076455c5a6620dad552793ef8a584d9b814"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-wing.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-wing.png",
+      "sha256": "a4514c51a341ed111b8d295ca5d1a03f13a544dbce477ee3b7dbcdc6cf514ca1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/vip-wing.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/vip-wing.png.meta",
+      "sha256": "e3cebb1cd959c324b063e9f6ffd8770f8efec58252f7fcab8a5f8a2d473ea105"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-seller-npc-frames.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-seller-npc-frames.png",
+      "sha256": "2158a8f6779a4845ac837a659ee3acffbadd8018edff3d922898ad844e537a0e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-seller-npc-frames.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-seller-npc-frames.png.meta",
+      "sha256": "8b7b6634d17e59b417be685947186ec13712ad70355375579faabc91c09ff9a7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-seller-npc.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-seller-npc.png",
+      "sha256": "d8d17996f5e064ac9c108e1f023043c855022cfed4eca888d13f20cac0a5070e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-seller-npc.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-seller-npc.png.meta",
+      "sha256": "02e3aed0f46b96d54c39115eb42a4011040ad88479b039c9920c52714c97690b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-storefront.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-storefront.png",
+      "sha256": "9783a558978559d18eeb6038d558990d526cc4881de13db71e93efb56d2133ab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/weapon-storefront.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/weapon-storefront.png.meta",
+      "sha256": "a5361d2601e3379cbb8b591b004b5490e9edf1be620ced5f62c18ab4ccfb017b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-gate-shrub.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-gate-shrub.png",
+      "sha256": "b843e21404302c8c0163cec40242e8d0af6eff33ef28b1944398c8667bec1ac1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-gate-shrub.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-gate-shrub.png.meta",
+      "sha256": "16f52aa8c43c822e31e1c0c0f75edb38f3d4fe56e5311c8d6ce402c60eb6d7ae"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-gate.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-gate.png",
+      "sha256": "ec253732eededde751b1fba86ae182f547666de6e55360eda68b1cbfe9b52d6e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-gate.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-gate.png.meta",
+      "sha256": "301de3d0fa304a36127170730766670b682be734f75d2782a61843658fe90677"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-0.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-0.png",
+      "sha256": "9aa702dec41662df771e43e286368b34246eb7c9c03055f1a92f0e7cb91db93d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-0.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-0.png.meta",
+      "sha256": "2300ed0f459d1767bda49b10574fdee65fd24a5a340407c776916f581f00c746"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-1.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-1.png",
+      "sha256": "314e3634bfab3929b5a316a520c97a377b089b8ba94476cbde6e843a452db991"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-1.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-1.png.meta",
+      "sha256": "efa61a20a0061a4db1ac8af926d64131680deb0edbcb756b16f4543021a27a8f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-2.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-2.png",
+      "sha256": "700cbc0c70633f120cd9fcce2c8c7e16b98243a566aff664e537a634fa93b050"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-2.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-2.png.meta",
+      "sha256": "110a347c2f186136e8adf9acf89bd71b3c5b282600beea12878743ac62ec433b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-3.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-3.png",
+      "sha256": "2c8d9010202b8013600bf0b2f5b710bc164acf0730b6b972d2534f2d8b007c77"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-3.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-3.png.meta",
+      "sha256": "84bcd6fb0c6e4ec37e37bdc6c3e3909bdd32fc27e780824420dc3de945b76997"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-4.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-4.png",
+      "sha256": "ab073a6cfc1e1621a0f3aa5e7b43abd6df0d1b67e3222b4144312d91f7380fc0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-4.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-4.png.meta",
+      "sha256": "58c8deca303550f148a6e9f2c7999e54ee11db2a0f37bee37671e92b1ba18c05"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-5.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-5.png",
+      "sha256": "eef14c4a5ab3d94bb717cf45571168072b79cf3feac3e1143c86ee7ab551c014"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/west-wall-5.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/west-wall-5.png.meta",
+      "sha256": "500b48d877da885ddabf59d7e203b7a703e3e30d73fbafcf5bea4d482f77537a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-east-pine.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-east-pine.png",
+      "sha256": "c5ffbfdbce08051898b2d99526fbb4fb7f448cb7a7ce6856ef0783caea250512"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-east-pine.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-east-pine.png.meta",
+      "sha256": "ec572a69d43c73fb75469726478811199aed8d7be1c08ce45f337c7f4065129a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-east-wall.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-east-wall.png",
+      "sha256": "204de2a1c84c75aab61e7dafe7b105e86162aea5f680e4be35bc1f135703a624"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-east-wall.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-east-wall.png.meta",
+      "sha256": "c5c9e1ec56f58073c2e60a91f8ebe2018405cf90c280b2cae94613add81e05a6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-front-east.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-front-east.png",
+      "sha256": "24f66c94d136465f09a4905dd023c879ed9cc44dd33356d7153f9b3c5b788812"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-front-east.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-front-east.png.meta",
+      "sha256": "91e072e633c5d78066ece1ba98617434a2079d1f91da748b3f34aff2c5bdfbd6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-front-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-front-west.png",
+      "sha256": "25b10fffae4725d29f92fa3ff25a7336ae375326f8aa0754604d6cd224d56fd0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-front-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-front-west.png.meta",
+      "sha256": "9de588311b4bb0d0406754c563717144826f55bafa606b3213017b1251551f25"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-kilns.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-kilns.png",
+      "sha256": "bdba0d27a144f705e385ee76be5eb3cf7e7f1808c752dcef052af344796075d8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-kilns.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-kilns.png.meta",
+      "sha256": "80603d81f0c9ea80cde7291439eb4333171a0fdfd291b71055d21321d65a0512"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-north-pine.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-north-pine.png",
+      "sha256": "fd0d64f4ac28cf1cfdc3b32b7d065bfe7f404ea575599e6988602bdfc7df8f75"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-north-pine.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-north-pine.png.meta",
+      "sha256": "4ab6c98e8fc5682d8fd32196dbb1cb4d53a7c0ca259be9a765e63cb2d1f1c0cd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-table-left.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-table-left.png",
+      "sha256": "8e6a0212ddcc6f4ca8ca8420bdca3ba4cb84faee421b2094dc9b55b4b4ef57f5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-table-left.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-table-left.png.meta",
+      "sha256": "eab8e204f4b8d4c207d95d72dee90a441c5c768c48aaa15de3f1b7043c34aeff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-table-right.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-table-right.png",
+      "sha256": "c09ae43a74c3bac04b152be3d44747251805d87812c895470ba9fb61ecdb188d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-table-right.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-table-right.png.meta",
+      "sha256": "fbde3b270af7d1209770d7a795f9020483a3c6711ef236b6c367968575fad4db"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-west-wall.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-west-wall.png",
+      "sha256": "fdc75dc3f52766976ec07633b9381a992dda444bef4616f595b9943e875566fd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-west-wall.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-west-wall.png.meta",
+      "sha256": "d391698c5cb6b828eebf494a24a91d979f3a4e6afb881beef2dafd3d95ad3c5b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-wing.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-wing.png",
+      "sha256": "ef1a7926dfb0b9b764ecb2a0905649ec5ac71c30e4591251b11698d57565ce5f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/workshop-wing.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/workshop-wing.png.meta",
+      "sha256": "9db51662ffbf5a01c2379544ffc94141c3b913abfc789a99f1dd343df61dfc20"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/yard-tree-west.png",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/yard-tree-west.png",
+      "sha256": "efcccb0a512b8e5a8fbfca26705489fe3bc7cb4502e7d872f1738ae3077c6abb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-reference-replica-20261204/yard-tree-west.png.meta",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/textures/yard-tree-west.png.meta",
+      "sha256": "d91d78bceaa66df68a4a4c71a4c31ba63178dbafd968eee147a648bce04f379d"
+    },
+    {
+      "runtime": "assets/resources/data/mengzhong-npcs.json",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/services.json",
+      "sha256": "0c29d3aa7c6377beea431c41c3afe624d111413dfc4d365463613a02afcae063"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "master": "art-source/maps/mengzhong-reference-replica-20261204/installed-map.json",
+      "sha256": "e92f50fc5943190cf359b92c4092fa76633db1113acdb662b8ebb62cdc624d2b"
+    }
+  ]
+}

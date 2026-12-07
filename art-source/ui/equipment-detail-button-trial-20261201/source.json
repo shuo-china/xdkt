@@ -1,0 +1,78 @@
+{
+  "revision": "equipment-detail-button-trial-20261201",
+  "design": "outputs/action-button-palette-design-20261201/design.png",
+  "acceptedMasters": {
+    "blue-primary": "ecc54e180a09faf783fb8da561e40c929eb2c613d270305580fd1c22b6dbcb1d",
+    "gold-lock": "38222afdfed8da1e1b7fe22c61ababc92e6251da16179f7b52fad32f9969d846",
+    "red-unequip": "fbd207823ee758994bf9acb8c6bc2eace07f4f4934f26a923105530741342e49"
+  },
+  "frames": {
+    "owned-action-blue": {
+      "texture": "owned-actions",
+      "rect": [
+        4,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "owned-action-gold": {
+      "texture": "owned-actions",
+      "rect": [
+        88,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "owned-action-red": {
+      "texture": "owned-actions",
+      "rect": [
+        172,
+        4,
+        80,
+        88
+      ],
+      "insets": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "owned-action-lock-icon": {
+      "texture": "owned-actions",
+      "rect": [
+        4,
+        96,
+        30,
+        30
+      ]
+    }
+  },
+  "paintedHeightScale": 1.09,
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/owned-action-footer.png",
+      "master": "art-source/ui/equipment-detail-button-trial-20261201/owned-action-footer.png",
+      "sha256": "af93ba91b1dfb8599028ea55f11b8c6091de77789ebd49d9111bc7f168731248"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/owned-action-footer.png.meta",
+      "master": "art-source/ui/equipment-detail-button-trial-20261201/owned-action-footer.png.meta",
+      "sha256": "86f97aa505edd0193331dc315e49421d423c7723342d29dc904dc0299639c05f"
+    }
+  ]
+}

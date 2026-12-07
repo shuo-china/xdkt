@@ -1,0 +1,259 @@
+{
+  "art_source": "host image generation; three native-alpha masters",
+  "assets": {
+    "court-inn-roofs": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/court-inn-roofs",
+      "width": 515,
+      "height": 291,
+      "sha256": "8607b743df386eeecf15bdd8dee90156b4ea5386c919a7e195cdc9d873043c97"
+    },
+    "subject-merchant-building": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/subject-merchant-building",
+      "width": 846,
+      "height": 351,
+      "sha256": "df01a1f6493430b502ce10c81ee7ff685f591391b1ea966ee104d87b90e60365"
+    },
+    "south-residence": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/south-residence",
+      "width": 414,
+      "height": 261,
+      "sha256": "8e007357505c0b9a3e5e8e073780f3eaf9f0261934cdb2b4e6d816ac9e451e07"
+    },
+    "court-home-main": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/court-home-main",
+      "width": 358,
+      "height": 226,
+      "sha256": "68198cc52e0d4d3b7625407e0e1c65fac9ee32a27d70901160b543004a180627"
+    },
+    "court-home-wing": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/court-home-wing",
+      "width": 266,
+      "height": 164,
+      "sha256": "ae209248eba4a0c2b88ea884705e66154dcfd1165db014f8e9331b52dcf23878"
+    },
+    "court-home-gate": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/court-home-gate",
+      "width": 128,
+      "height": 119,
+      "sha256": "5ec0ae7110acfbcce0457d2fc928814247d391b000ec3d9e46e33c26cddf97c6"
+    },
+    "north-gate": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/north-gate",
+      "width": 435,
+      "height": 333,
+      "sha256": "067f853cbbb11850a0e1f1dc96ae4c795ccd8e44079b841f212d4ce2cf339108"
+    },
+    "south-gate": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/south-gate",
+      "width": 513,
+      "height": 387,
+      "sha256": "5ec06defae48b1ab1e4286282dd166528a5544f19c5916e65cd7ad26167370be"
+    },
+    "tower-nw": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/tower-nw",
+      "width": 135,
+      "height": 204,
+      "sha256": "242082b4224b6e9fc81a40ce46f2b4edc2e98988b032bf7f4e4f66b14bb15ab7"
+    },
+    "tower-ne": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/tower-ne",
+      "width": 156,
+      "height": 201,
+      "sha256": "a28b3ab18a0f6eb8ff45fbc5801505c89c555708de2690000b5d094c8d8942dd"
+    },
+    "tower-sw": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/tower-sw",
+      "width": 171,
+      "height": 297,
+      "sha256": "38ca4339a6c0612201b1e870a5b2cda03234f6f1c6c65785e8746161b8d7b379"
+    },
+    "tower-se": {
+      "texture": "maps/mengzhong-shop-camera-town-20261205/tower-se",
+      "width": 171,
+      "height": 297,
+      "sha256": "3530b2479068270182b1a359070ea4fb123a436fccf24e671d45931d9e3adffe"
+    }
+  },
+  "qa": {
+    "court-inn-roofs": {
+      "bounds": [
+        12,
+        14,
+        1076,
+        730
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        1077,
+        760
+      ],
+      "alphaZeroRatio": 0.2541
+    },
+    "subject-merchant-building": {
+      "bounds": [
+        42,
+        37,
+        907,
+        513
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        916,
+        536
+      ],
+      "alphaZeroRatio": 0.2588
+    },
+    "south-residence": {
+      "bounds": [
+        17,
+        91,
+        569,
+        510
+      ],
+      "sheetCrop": [
+        918,
+        0,
+        1536,
+        536
+      ],
+      "alphaZeroRatio": 0.217
+    },
+    "court-home-main": {
+      "bounds": [
+        39,
+        24,
+        733,
+        446
+      ],
+      "sheetCrop": [
+        0,
+        542,
+        755,
+        1024
+      ],
+      "alphaZeroRatio": 0.2759
+    },
+    "court-home-wing": {
+      "bounds": [
+        27,
+        21,
+        735,
+        445
+      ],
+      "sheetCrop": [
+        760,
+        542,
+        1536,
+        1024
+      ],
+      "alphaZeroRatio": 0.3442
+    },
+    "court-home-gate": {
+      "bounds": [
+        4,
+        29,
+        444,
+        476
+      ],
+      "sheetCrop": [
+        1077,
+        230,
+        1536,
+        730
+      ],
+      "alphaZeroRatio": 0.5097
+    },
+    "north-gate": {
+      "bounds": [
+        115,
+        10,
+        746,
+        496
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        764,
+        513
+      ],
+      "alphaZeroRatio": 0.2592
+    },
+    "south-gate": {
+      "bounds": [
+        22,
+        10,
+        653,
+        496
+      ],
+      "sheetCrop": [
+        768,
+        0,
+        1536,
+        510
+      ],
+      "alphaZeroRatio": 0.256
+    },
+    "tower-nw": {
+      "bounds": [
+        64,
+        25,
+        319,
+        469
+      ],
+      "sheetCrop": [
+        240,
+        535,
+        620,
+        1024
+      ],
+      "alphaZeroRatio": 0.3134
+    },
+    "tower-ne": {
+      "bounds": [
+        64,
+        25,
+        319,
+        469
+      ],
+      "sheetCrop": [
+        240,
+        535,
+        620,
+        1024
+      ],
+      "alphaZeroRatio": 0.3097
+    },
+    "tower-sw": {
+      "bounds": [
+        57,
+        6,
+        395,
+        493
+      ],
+      "sheetCrop": [
+        842,
+        510,
+        1300,
+        1024
+      ],
+      "alphaZeroRatio": 0.3148
+    },
+    "tower-se": {
+      "bounds": [
+        57,
+        6,
+        395,
+        493
+      ],
+      "sheetCrop": [
+        842,
+        510,
+        1300,
+        1024
+      ],
+      "alphaZeroRatio": 0.3148
+    }
+  }
+}

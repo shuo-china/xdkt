@@ -1,0 +1,822 @@
+{
+  "revision": "mengzhong-material-integration-20261205",
+  "previousSource": "art-source/maps/mengzhong-sandstone-replica-20261205/registration.json",
+  "mapSha256": "d5b6c7024ca4b86917691e026e810adaf78860168d2fc7348f0baf2b18e7ae18",
+  "npcCatalogSha256": "5aed964851c2053e070e6b4da393ea472cc56c763735232519d69e84e9c12b70",
+  "trialMapSha256": "0a60e5e2fd718549fe7483ecb7005928532c6e0c83587587255616990f8261bb",
+  "art_source": [
+    "host_image",
+    "existing"
+  ],
+  "route": "built-in ImageGen for material and architecture plates",
+  "sources": {
+    "art-source/maps/mengzhong-sandstone-replica-20261205/design.png": "2d0e9613611104c32f9af09c019f44227c00132c2f9704c49ffcfe3e7f4960cc",
+    "art-source/maps/mengzhong-material-integration-20261205/prompts.json": "94634e328c1c35d69c56a4322084c1ec738e38f963c90abcfd1b3d82412abb89",
+    "art-source/maps/mengzhong-material-integration-20261205/registration-fit.json": "038a9a2b78ec7257200d3dcd0d556f5ffd95f9e1f21a0b5b757f57aa9779ef0d",
+    "art-source/maps/mengzhong-material-integration-20261205/originals/compounds.png": "bea0b111f1cefd4d394cddd94cb83a67cdb25645f9a1d0aefd082b670e834dd4",
+    "art-source/maps/mengzhong-material-integration-20261205/originals/shops.png": "aef9211842ec2f3044b867101ad8239d0c696d94a2b9c681372ba1387976dfb2",
+    "art-source/maps/mengzhong-material-integration-20261205/originals/terrain.png": "a93629ffb4d18f48175fe503cc30c201fe8b3c026c88ef9e67f7b2c1228082d7"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/directory.meta",
+      "sha256": "f6b3f88ef50d4529de2ca5629ecea5ac75ff00b739286fbdf4aad52880963ed0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/cottage-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/cottage-east.png",
+      "sha256": "33a966a543303dfbfefded482e9c45b0dfe3d254bd536738d0b464ce4e67dc91"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/cottage-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/cottage-east.png.meta",
+      "sha256": "26bac217d9a4aa23e92392c4a558a5b7cbe9e98f396e036271ba1f2af11ad3d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/cottage-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/cottage-west.png",
+      "sha256": "3e182cda6574db5798fa427d854c713b99784548a34ac5ebd3cfa6b5d2619b70"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/cottage-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/cottage-west.png.meta",
+      "sha256": "4a4935fcf12e78a1cbece73f52f602a4a0e6f51e300da95d3934b736fd8dfea3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-blossom.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-blossom.png",
+      "sha256": "b9f405e7518911054be1f4e97c9f7f754aaea2c8d54db903741c34f0ea5d7a32"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-blossom.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-blossom.png.meta",
+      "sha256": "9bae1197f3cf0024b48832bedca4db52497f70a46a2d15c9259376203285f3c0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-east-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-east-tree.png",
+      "sha256": "ea30c895c24f3877670083cff0bfabf96bbd9589f0791e65fa54d4f8156eb268"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-east-tree.png.meta",
+      "sha256": "31cb30ab74e545b5aaa71951501836bfa97570ea20b8d46b015a00fda1b9b73c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-front-left-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-front-left-tree.png",
+      "sha256": "30df7b287abbba4183abc28e5c908e35341500587a8c1e8c7cf1d2ce9baca022"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-front-left-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-front-left-tree.png.meta",
+      "sha256": "efaffd000b62cc239bcb281f78027b3c2f23680e08a33c69bccbbb0da1d59441"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-front-right-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-front-right-tree.png",
+      "sha256": "56a2db71dfd31792b4c389b83a23e58b2f473d9fb5145d45010511f27ce1a944"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-front-right-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-front-right-tree.png.meta",
+      "sha256": "e909926972298de1dd418c84fb7cb6db0031c914e4aa092ee2b113d50c06ac68"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-north-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-north-tree.png",
+      "sha256": "9e63e74db192a9f76b429467b4fc7da336b4c81b2326ab6a73714c2fce7331e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-north-tree.png.meta",
+      "sha256": "a30b176eb7b88789051f0072fa4e5756545caf977f5c3805a55410a7892ae9da"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-side-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-side-tree.png",
+      "sha256": "fe4802204986795e658c61eb580ef8e7f048b3601e5801412906f4b2f3115f7b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-side-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-side-tree.png.meta",
+      "sha256": "8468aeac1c7cb5ac467f116a900cbf5b599976b0f32ec6660e8917da6e7a110a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-west-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-west-tree.png",
+      "sha256": "f64ad9cf11bf487c590799bb3f8ab2fd77185379d12a12d71a3a57d83d692c6b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/courtyard-west-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/courtyard-west-tree.png.meta",
+      "sha256": "8433ae6c4d1921b6c9fa6ca3c5ea3edad5482af37b300c8b9b28cbb41a4e6176"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-0.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-0.png",
+      "sha256": "2ad87e81983c1e01e1c9db8fdf522cb838a5c6e807d3027d58d0d8b9a88a8b27"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-0.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-0.png.meta",
+      "sha256": "fb87b5f6e28da2b9baa8ba03ae664b4baa95665e55bee2cdc3d01baa1242e704"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-1.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-1.png",
+      "sha256": "aa62116a54131f1d461dd8d33a9d638e34e3d74b21060cb382faa4bfbd9b7611"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-1.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-1.png.meta",
+      "sha256": "615d0b67adad1b06213cf98d6a32e475212d7018542bebe45843d3a91c7873c9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-2.png",
+      "sha256": "8cbce5f5f697f104786517f2ce8536d51d98dfd705fc63007d86275b84933599"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-2.png.meta",
+      "sha256": "f43a7c2b4720f8808a1b9e746ac7346f11d960b0dbc99dde04cddd7f730c8be1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-3.png",
+      "sha256": "709312fd0198d58872bd5b1a1e2561a41c49b6e5d67439ca3d854af32babfb3d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-3.png.meta",
+      "sha256": "28881a4655b8beb312925e2c068f19933e21aafdb2285310578fb9261813ff93"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-4.png",
+      "sha256": "3c6b5fba24d0c2a429308751193de3408492c5fa7f27270aad87d3ecbbb6d2cc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/east-wall-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/east-wall-4.png.meta",
+      "sha256": "67e5a7262fd7beeab68ab5376e004c4e3e4ed461d25c0aa0dcc83baee63ef969"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-2.png",
+      "sha256": "58dd18719e744df04c6696786c9644ceb5a25e28cea2d84592a16784346440e9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-2.png.meta",
+      "sha256": "a26ba4979f992038f21af8a3ef0e83ba9b001f024bd8acdd9b9c3213d22175c1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-3.png",
+      "sha256": "679d826950f306096a62966ecc89233fc586df4242e8554451a65bd6ec91d95b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-3.png.meta",
+      "sha256": "5c823924737c77666051e86264ae1cc804373e7ba4e137091e89e2b1b2c0d0c7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-4.png",
+      "sha256": "0c8455e292c03ced1a5662bcb0a06f22212d0733a597f12310c16952ae52b1c4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-4.png.meta",
+      "sha256": "d8ac6aebfcd1cbf60568b186cfcc8b4b76ec17143ca8332814b1dfee00b8b313"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-5.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-5.png",
+      "sha256": "994320aa695eaba87373ddeca7545636079b1b6d0892a6a2392092d94c539a54"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-2-5.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-2-5.png.meta",
+      "sha256": "49695a6a0f31a4900f6220296954088c0a249ff58d5f3a333aad07751281d061"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-2.png",
+      "sha256": "9c86478b253d13f654e4d7201129fb870ec22dc59801ae1372241e3883284cff"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-2.png.meta",
+      "sha256": "200d422ed7683db4c58a009c89bd09544ee169cee24854a0d0abcb2c03171a30"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-3.png",
+      "sha256": "16fb733569b7a1e1fc29a2bb211c87561544b04a6d628184ade7bdbbae83aec3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-3.png.meta",
+      "sha256": "17f7771f2bca2197c59c42a2fddacb8273a05d000ffdf0d596dbb9464ab3af96"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-4.png",
+      "sha256": "1e069d67080ee1639b6221531b9f9b5e9ba554d99e22c2bf8c5d87aa4ffa1a12"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-4.png.meta",
+      "sha256": "667e714f23621dd2769e9cabd0f6cf4a7c38b62e929b699ca3b3315debb6b49c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-5.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-5.png",
+      "sha256": "6bc72c5f6ed54f033d3b6b0ce016fcb7a0378c13bdc27ee0dca53ed08f931187"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-3-5.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-3-5.png.meta",
+      "sha256": "0301ec9bea82e86d12fa5dfed7357b1add79a91ec1e5329e6182ea6e7a0211ba"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-2.png",
+      "sha256": "8f6c8be64410dcd841e3b644da0128afd3726ee4904eb59c71c95d85ec3d362e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-2.png.meta",
+      "sha256": "030d05d2cc6008ae32f84559ab3d922295ebed761638014e2b02416feca07797"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-3.png",
+      "sha256": "d555416c9585c1cbabf5d8fb8f713d90704c4afb41a90bfad540309368795e9c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-3.png.meta",
+      "sha256": "82e60c41f670352f1a0494d4903fcc5b6efb008b239d96592a2b6e16e89deeb4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-4.png",
+      "sha256": "d9233ecd36271f5f875407e22af396aeaa819e1cb73b16e24707f5dc22c7a219"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-4.png.meta",
+      "sha256": "3ad59eeea59cdd476a08085626adff85a62c00623074afe74a382b92037897dd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-5.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-5.png",
+      "sha256": "22e4742e00181e583bf991966b97cd7e1712cf4807c55ac72a8bce369dafc200"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-4-5.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-4-5.png.meta",
+      "sha256": "9ca1957038a864402304093fd100d8882f319ff740d61ff6810629163348c894"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-2.png",
+      "sha256": "8261112401df7b9c772fc9503177b8f1b5a8235b93ff23f9346b94130231ae28"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-2.png.meta",
+      "sha256": "2cbd25b7ad77ccb401616cd4f5fe26160221603f89fab3ff1b44e106c3a9dc72"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-3.png",
+      "sha256": "c7c93113f4a3511ff247ab54b44bf38267bd7a9b62560814210cc6520f9afab8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-3.png.meta",
+      "sha256": "6c1481837996af9757fededae754f44ab4e2470e605ce1b78d7b362500a5e163"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-4.png",
+      "sha256": "d4c6b6a470048cbb123ce12419d192366025afc1a683f3220e4c9bb96812413e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-4.png.meta",
+      "sha256": "20ba2658a8983d52ee15aee2afc953ed70a6ee0878240823bbbc36ef1a20fe21"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-5.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-5.png",
+      "sha256": "01eb022c876637c59edbd3555a9fa9670b7da5275fc25b55d5b039669599b39f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-5-5.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-5-5.png.meta",
+      "sha256": "67f74597fb5fc47f0adc0ba09fad44bb9023cab81c0fedaaab9fe8c35d6bd65e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-meadow.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-meadow.png",
+      "sha256": "aeacfd3cbfd9ab3bd189a719fe2e1539ba8c466bbff43ca61876dc2a888ac469"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/floor-meadow.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/floor-meadow.png.meta",
+      "sha256": "da5e5d2f3bcd8dd374b7305c7dcdaf92e893193ec2ba06c0cc714048840f6192"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/gemshop-building.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/gemshop-building.png",
+      "sha256": "60e70348c1dbf73c03802559d68cebf3a4d25b4fa3bc96fa2aca939623265244"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/gemshop-building.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/gemshop-building.png.meta",
+      "sha256": "58564382cef846e55f0de98163c7727db79e850c18b600acc21d3144e4438739"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/inn-east-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/inn-east-tree.png",
+      "sha256": "7bcb445e15682ec9af5716d3615b3b4d8aaf764a901add1d3e0bf84f27fbd81c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/inn-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/inn-east-tree.png.meta",
+      "sha256": "d8855f6a6f1d50cb4d6c7aa58f4d841b62eb36acc873372bb599389c7b42d6e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/inn-north-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/inn-north-tree.png",
+      "sha256": "7593cd3c35a321df421582af7c92120e28807e88eb105c7bc21685e6a11a89c6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/inn-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/inn-north-tree.png.meta",
+      "sha256": "a310a115a02dd678a7792efd43cc850fad454c12f4a531fafa3232b52c829c9e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/laundry-line.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/laundry-line.png",
+      "sha256": "4801959bf9a4007b1d2661d350a67e39a366491ff189f97ed6999c4680290244"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/laundry-line.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/laundry-line.png.meta",
+      "sha256": "f360aa361f9338d8c370da6952991dd6d12c25bc30ceb09cde6a6eea09b19fa8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-gate.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-gate.png",
+      "sha256": "6ab3b59be228f9885a83ba63131d30df4b069e8525c6803992735b40b0dbe280"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-gate.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-gate.png.meta",
+      "sha256": "845235ccb11cbe36b1f8a3f24d1276763b5eb7575a3ed99e8232e5d230166908"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-wall-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-wall-east.png",
+      "sha256": "df27d4fccb8d8d141f5dc8e82ad601888ad16861a39a577b5c64c1a4f50ebf68"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-wall-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-wall-east.png.meta",
+      "sha256": "169394180d107b6e3c8e32e50f6006e6abb0333b9926a537fb7481bb4546c03f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-wall-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-wall-west.png",
+      "sha256": "97dd96f54ad4b343ca291fc46624d997f633a3e662c978cd04dc3790d490cac8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-wall-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-wall-west.png.meta",
+      "sha256": "9fc256fd2ad8ce996012af781d2605c7b8ab1bf352fdb60ce0b714768037383b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-yard-greenery.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-yard-greenery.png",
+      "sha256": "c7636720f860d4213bb5b1c4cde12fe597d15a0f0c038358ec6c9620869bf7ca"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/north-yard-greenery.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/north-yard-greenery.png.meta",
+      "sha256": "51596136c025856c89a85e0c130bd06e503c9b324fd105fcb32436684dc0f9d1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/outdoor-anvil.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/outdoor-anvil.png",
+      "sha256": "8c4b7611299308dbe6188f682cf4b210a80ed5fd717afded4803ebb930e1f4ba"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/outdoor-anvil.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/outdoor-anvil.png.meta",
+      "sha256": "c33e7f66ac4f0b648660988f5cf033222b203afd098dc8dd09b09b049c468d2a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-main.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-main.png",
+      "sha256": "3a4996114dc1c25cb2eb69b5887796fd662dd975c83d2373804b88454952047e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-main.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-main.png.meta",
+      "sha256": "f56df82aba1ce5590265f423b850363c6fad44ae15d190e55b7d73186070452c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-north-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-north-tree.png",
+      "sha256": "71d9b4e580ae1d761518b2d14e2a9b92f13db50b14c4d0a38c1917b9632ce499"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-north-tree.png.meta",
+      "sha256": "1ff2f52dedf54b666318003d89d3c0183acf258ed6f5a14f1024c3cb13b54336"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-south-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-south-tree.png",
+      "sha256": "94c8ca5aaba7b00f2d44a4f710f6dcd038cb9e38973e2a1206f0159e0ef6cb4d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-south-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-south-tree.png.meta",
+      "sha256": "a086cf9e15c39e99778e97e0e13b51b8698fff68a22311c29f2aa50330c9eb63"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-west-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-west-tree.png",
+      "sha256": "292e091453b9d83171af2d5afea74866a4d530e59050e6e5623933b2eebecaee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/pond-west-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/pond-west-tree.png.meta",
+      "sha256": "e63279b846e161d1860e0bd42cb3e59438b889f678ed9fb70c6fcb974d1e38cc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/residence-east-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/residence-east-tree.png",
+      "sha256": "4c6485d84938ee724542c58d96211bb0ae541a3094aa33fdbec9e6cc5f3a4657"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/residence-east-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/residence-east-tree.png.meta",
+      "sha256": "10d62f797fc5d5a851af0b9e933914cd937b459743f3fb1eb883dcab3c618d5c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/residence-north-tree.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/residence-north-tree.png",
+      "sha256": "3882167dd5abeb97d78977c8510b835d183b0525fbca8b44490a9902cdd222df"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/residence-north-tree.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/residence-north-tree.png.meta",
+      "sha256": "bae0266308133f8c3cf7419f010942a7b6c4ddeacddc937054cc14e22847bfaf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-gate.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-gate.png",
+      "sha256": "c94e70881a7e7318d6792904252f27ccabfc82137535f3e47b302ea803662244"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-gate.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-gate.png.meta",
+      "sha256": "eb4a3695341cd914fa321ef5a280df772687cc6e2df70c2bd8645b8a8628ff20"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-residence.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-residence.png",
+      "sha256": "7e47351615d45e281a204f45ab5f5af1274ee21ecb86ce8744d0bf2240c729a1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-residence.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-residence.png.meta",
+      "sha256": "e3b9c146f6645c1d915dabcbe40323c78b6af7031cec0cfe95a8145f170c68a4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-wall-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-wall-east.png",
+      "sha256": "ceaf8e41c690c080dd3cc41dc0d41277a532024a41ec0df887beba7da34ca55b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-wall-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-wall-east.png.meta",
+      "sha256": "4275e0b5446bd7cfc2ef08e17c1ccfb7f6a42e8c1452c79a91f85725fd90f2ab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-wall-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-wall-west.png",
+      "sha256": "b81edd4fbab504ecf372ebf8ae3a8d44e36590ae67d19058a492e0756ffe2fd0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/south-wall-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/south-wall-west.png.meta",
+      "sha256": "24fe7354cfcc397d548c6c891df98c12205585af6cf0a32c0cf37c2f7c6b1cf0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/subject-merchant-building.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/subject-merchant-building.png",
+      "sha256": "350bb4305d7a2575c2e11bf6664ccef9692eee0ff1b343c4fb169584743a54e6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/subject-merchant-building.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/subject-merchant-building.png.meta",
+      "sha256": "1654cbb84b2f8a8a15a6c56fa0f18d140249b21e3c6eed5ce647dfd6cce0767f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/subject-smith-building.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/subject-smith-building.png",
+      "sha256": "06d13315f69ea0c1ff2a83de846bc7be42552c3bf392a4794e95d5662ad0ff5f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/subject-smith-building.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/subject-smith-building.png.meta",
+      "sha256": "a2489bed27361382583df69558595c7f5af065acf7e37a99aa85201d33e5f7cc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tailor-building.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tailor-building.png",
+      "sha256": "d8d0d96d245fe67f0b71fa4d695fef4fcdf446f331d4af1a2437ad851f3d69d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tailor-building.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tailor-building.png.meta",
+      "sha256": "68523b216869f8511ce6d00af1f7a873c0672c8b970f95c3aec085da7eff8d60"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-ne.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-ne.png",
+      "sha256": "de02793c9f6aaa9ad0bcf15f1d250e8a0104d5cf55d874aa8ac4bda3b45a4980"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-ne.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-ne.png.meta",
+      "sha256": "dd1a83c648d121bd31f201c7f1e90fb3e1570933f895ee30d5349d7123f677be"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-nw.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-nw.png",
+      "sha256": "dcc24bef5f98e02b43da69a8d48fa502a829ee42c068cab54a9cb62ce50ac464"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-nw.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-nw.png.meta",
+      "sha256": "f5ab5f72673f8cea53a075b7a672e13a8fe9861f11003b0a8fdf492e5d74706c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-se.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-se.png",
+      "sha256": "6f3e03760e8450dd219dc365192e68a295ceb1a9df3d5a9a97752d7aec4bc59a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-se.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-se.png.meta",
+      "sha256": "b19522458d58b765030ec7305402ee4264554c1e8bc2483b4e93130d469d8195"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-sw.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-sw.png",
+      "sha256": "53b21fac300ef6bd2a7b16bc8393aaf24dc4cfbca847f6bd1135de0142683137"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/tower-sw.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/tower-sw.png.meta",
+      "sha256": "1e76215d60f62722b652dca73360444773c20889f16ef24e88333b6d28d946ad"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-arch.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-arch.png",
+      "sha256": "d0a9c4de133758349c130e03eed9cc4cdf60871cf19504b9f4baef77faaced90"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-arch.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-arch.png.meta",
+      "sha256": "6a59bd37dbb2a5ea9625d19fe9bcc5701944d505a3aee7945e4580e9e9528c31"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-front-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-front-east.png",
+      "sha256": "b8043890084d979cdc4149c76d1575197b247bff27c2a0010ac0a87baa9f6383"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-front-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-front-east.png.meta",
+      "sha256": "3db3e5542114b6bd83855195e88d5d1b2b24df390bef7ccd7e470f3e5780a27d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-front-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-front-west.png",
+      "sha256": "fff409ce6fcb1166d76d0a07748075dda64eeb366a06c14b269be5b2513620bc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-front-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-front-west.png.meta",
+      "sha256": "9fdf74e3933d0c93d31defd5299f40ffb05883f05feb0c1aa7ccf623cdf556f5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-potted-pine.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-potted-pine.png",
+      "sha256": "241df7440d4b54e5a74876fef362bb2d9c531b12203e37a3d4e014ec21862c9c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-potted-pine.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-potted-pine.png.meta",
+      "sha256": "d4139884ae7499adbe1bf12580fd41aaa81f4092364fcc75607452935ddeab66"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-side-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-side-east.png",
+      "sha256": "5cb29231f369955c382e49606780e072e2076024c56d61816bf918abe0824cc6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-side-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-side-east.png.meta",
+      "sha256": "14aba06a996ef87fabec8d62b76a24f9e1898c89ab02d733b7f543b4125595d6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-side-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-side-west.png",
+      "sha256": "3fa3b0cbb66b085f89c47cf1c6fd6faa4a2b29508aa0f197526212be670576d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-side-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-side-west.png.meta",
+      "sha256": "3fc3e1ef33e3b05b26a0ba4d1e7a37aa5519e67ba827169cf75df6491f24a236"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-tea-table.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-tea-table.png",
+      "sha256": "2350b5ec66a67f03bf79b31a289f1d2c8fea375b3e0fe9bf91ab663f53d47a42"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-tea-table.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-tea-table.png.meta",
+      "sha256": "ba09f5a9b0f49828cf17f5c5034f6c6de577b50fa6c6decf73edf88a55be433c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-wing.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-wing.png",
+      "sha256": "4297ec0f86c552de9669c29ca9f8eb38058bed059efa8cbf943445288bfd801b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/vip-wing.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/vip-wing.png.meta",
+      "sha256": "7762fccd563148fed791c0b0f8c174f1a379108f1984318a7a6f84a9e9aac371"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/weapon-storefront.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/weapon-storefront.png",
+      "sha256": "45d4d66f5f4145786d48c2a25671eb7d34acd92baba1d634aaf2f469c17c9800"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/weapon-storefront.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/weapon-storefront.png.meta",
+      "sha256": "f89b6a5f7d2c75bd7dedfb120c80c70dbc255fd790983706e00107c52f584e1d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-0.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-0.png",
+      "sha256": "a8feab81589556bcf0e277d0d0b7e4b1fff15364c17d70233a8ba5e22a19c51d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-0.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-0.png.meta",
+      "sha256": "4e489bd5eeba0fd10942773c2dc6e11e4279d0a48023aa67a478480306e16d94"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-1.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-1.png",
+      "sha256": "17add3a8ec1670e332f9e77c94f0a30937d98d0fb38740d3961e920ab144acc2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-1.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-1.png.meta",
+      "sha256": "f8af2eac9d83d5dada8b4e5a2bee834e18804f5e0e180c06e35607c2aa250f78"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-2.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-2.png",
+      "sha256": "656677cecce457f8ab04c1336085ac7e0f07d0452604a8a84919ba77a74ee4d7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-2.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-2.png.meta",
+      "sha256": "92412e6c602bc570761fcfc78973ba2bfb7ee7cb1eaa8db4e16a03a62011dd49"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-3.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-3.png",
+      "sha256": "82ba24e98267072780a2275497ab0b02749cd2d5c09927f50226dd0639f0c733"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-3.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-3.png.meta",
+      "sha256": "1d8b1f335e326e473fe00f7eb2cbd6cc2020632dea91dc841f653758e0cf2dd5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-4.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-4.png",
+      "sha256": "88e7d43b8ab5c1229aebd1e2b7282c96047e3dbbcd703556d1c53c6f313fe98a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/west-wall-4.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/west-wall-4.png.meta",
+      "sha256": "0f114baf091c650c5400a9865d4878594aaf77ca62f8fba893ce30101a5451cb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-east-wall.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-east-wall.png",
+      "sha256": "eac8b1ded7ecdf2edd53fc5c0171074c5e7e5afc6835a37ccfcc364400287dcb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-east-wall.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-east-wall.png.meta",
+      "sha256": "fb548be5ef730bb494e913fc3c923d31512ec4cefefa92e5531a4fe2a43f4c20"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-front-east.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-front-east.png",
+      "sha256": "9d32132d2b8e5b9157ce8b1b66a4dfed4f042cf16dadf36216e1640e239cc8f8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-front-east.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-front-east.png.meta",
+      "sha256": "a3648b29f4749d726c4e0aaf58c8de6d39c15044202a16efbe95afb42e97c050"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-front-west.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-front-west.png",
+      "sha256": "68e1d968acfe8256c65048fab1f9812d51f8c4b12f8f4b149a570ecb51bcc117"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-front-west.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-front-west.png.meta",
+      "sha256": "6a6623048b3baa8bf2fb6a80980d98cd2c20446f0b3376ab4b9f138b659d3be5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-kilns.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-kilns.png",
+      "sha256": "a4d29c8ca125c3bcd9e5240d122143bd535eab37e51866bc33f07d9950638476"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-kilns.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-kilns.png.meta",
+      "sha256": "68bc5d6e82efcb9f08607fdda7d2b8aab31539fd343159e49043f0322a739bfb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-table-left.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-table-left.png",
+      "sha256": "9c87bdd0648623f7367595fcb7aeeee19a789eb0c2960809c13d6a88bd625fb6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-table-left.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-table-left.png.meta",
+      "sha256": "914a6a8483eb775ceb4bd5d45cbe08126fc38710dba38dbdc57fffd82de56073"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-table-right.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-table-right.png",
+      "sha256": "5bdf0478faec1d54da6da364979359f30c32351a85dd99534db9448fb7167afc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-table-right.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-table-right.png.meta",
+      "sha256": "76f835a432befa24fab4d084640c58aa977094866fe533510a176d576432fe03"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-west-wall.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-west-wall.png",
+      "sha256": "dd2fb5bb093a2ac3668dc41677d5ab75345645c5cd0f9aa57bdd7502fd92ff15"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-west-wall.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-west-wall.png.meta",
+      "sha256": "077dcc367c3f104973944a9c20265c01d27ce718a774e830b9c9fe55bfab4bfd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-wing.png",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-wing.png",
+      "sha256": "28786ee11bbaf9f2f01b942a48e0427a2b745e64d6e308ed2854557626daa675"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-material-integration-20261205/workshop-wing.png.meta",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/textures/workshop-wing.png.meta",
+      "sha256": "7fb3b935319a29d84c2a03a96e8641b470b4c182f32e70ed2b08b1ba2b902594"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "source": "art-source/maps/mengzhong-material-integration-20261205/installed-map.json",
+      "sha256": "d5b6c7024ca4b86917691e026e810adaf78860168d2fc7348f0baf2b18e7ae18"
+    }
+  ]
+}

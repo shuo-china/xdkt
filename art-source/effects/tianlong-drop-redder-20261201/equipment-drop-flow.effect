@@ -1,0 +1,79 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: loot-flow-vs:vert
+      frag: loot-flow-fs:frag
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      rasterizerState:
+        cullMode: none
+      properties:
+        flowParams: { value: [0, 0.035, 8, 1] }
+        flowHighlight: { value: [1, 1, 1, 0.72] }
+}%
+CCProgram loot-flow-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #if USE_LOCAL
+    #include <builtin/uniforms/cc-local>
+  #endif
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+  out vec4 color;
+  out vec2 uv0;
+  vec4 vert () {
+    vec4 pos=vec4(a_position,1.0);
+    #if USE_LOCAL
+      pos=cc_matWorld*pos;
+    #endif
+    uv0=a_texCoord;
+    color=a_color;
+    return cc_matViewProj*pos;
+  }
+}%
+CCProgram loot-flow-fs %{
+  precision highp float;
+  #include <builtin/internal/embedded-alpha>
+  in vec4 color;
+  in vec2 uv0;
+  uniform LootFlow {
+    vec4 flowParams;
+    vec4 flowHighlight;
+  };
+  #pragma builtin(local)
+  layout(set = 2, binding = 12) uniform sampler2D cc_spriteTexture;
+  vec4 frag () {
+    // Full approved composition cutout: preserve silhouette, ellipse and glint positions exactly.
+    vec2 p=uv0;
+    float t=flowParams.x;
+    // Keep the selected straight pillar's painted silhouette rigid; only its light flows upward.
+    vec2 q=p;
+    // Keep every sample inside the same cell, including linear-filter footprints.
+    q=clamp(q,vec2(flowParams.y),vec2(1.0-flowParams.y));
+    vec4 o=CCSampleWithAlphaSeparated(cc_spriteTexture,q);
+    // Broad energy bands travel upward through the dense centre, not merely the outer motes.
+    float current=pow(0.5+0.5*sin(p.y*18.0+t*flowParams.z),2.0);
+    float beam=(1.0-smoothstep(0.70,0.78,p.y))*(1.0-smoothstep(0.065,0.12,abs(p.x-0.5)));
+    float ring=smoothstep(0.68,0.75,p.y)*(1.0-smoothstep(0.82,0.90,p.y));
+    float glint=0.72+0.28*pow(sin(t*3.7+p.x*40.0+p.y*30.0),2.0);
+    float contact=0.87+0.13*sin(t*2.1);
+    o.a*=mix(mix(glint,contact,ring),0.58+0.42*current,beam);
+    o.rgb*=mix(1.0,0.84+0.16*current,beam);
+    // The source concept runs beyond its canvas; dissolve that boundary before it reaches the top.
+    o.a*=smoothstep(0.0,0.12,p.y);
+    if(flowParams.w<0.5){
+      float value=max(o.r,max(o.g,o.b));
+      o.rgb=value*mix(color.rgb,flowHighlight.rgb,smoothstep(0.72,0.98,o.a)*flowHighlight.a);
+    }
+    o.a*=color.a;
+    return o;
+  }
+}%

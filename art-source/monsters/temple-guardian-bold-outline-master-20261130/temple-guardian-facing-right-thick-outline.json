@@ -1,0 +1,38 @@
+{
+  "scope": "static right-facing master outline revision",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "input": {
+    "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/temple-guardian-facing-right.png",
+    "sha256": "35bb40d2307ad6eb2be827662bf730c96462935c5743e718ae67006c22606f0d"
+  },
+  "rejectedSoftOutline": {
+    "path": "D:/Codex/Home/generated_images/01a22a5c-ba42-7152-8ade-0488d33dfe02/exec-97b5ba09-fe56-4a1f-bb9b-506e4e64f5df.png",
+    "sha256": "516ad6cfa321bee784c7451c182acc7474ac708c4f94cfbdf204e19c77222435"
+  },
+  "prompt": "Edit the provided right-facing Temple Guardian sprite PNG. Make just the outer ink outline bolder and CRISPER. Keep the original face, colors, eye, shoulder armor, highlights, materials, hands, stance, leg spacing, size and XY placement unchanged. The finished sprite contour should be a clean, sharp, hard-edge hand-inked line in dense near-black warm charcoal (#241A17), about 12 to 15 px total in width at this canvas resolution, running around the character silhouette. Re-ink the boundary itself with a solid completely opaque stroke. Keep the pigment flat throughout the width of the line. Only the outermost one pixel gets antialiasing and the rest of the canvas is true empty RGBA. The result should read like deliberate graphic character line art even on a white background. The first edit attempt produced a weak soft brown shadow outside the existing silhouette; DO NOT do that. No soft outline, blurred edge, feathering, transparency ramp, halo, stroke glow, depth shadow or offset drop shadow. Bold ink with a crisp outer edge and a crisp inner edge, on the shoulder tips, both curl tips, spike tip, claw fingers, rag edges and toes. Follow the exact same curve of the original silhouette and keep finger gaps and the lower leg opening visible. Keep all interior seams fine. Match the source drawing closely, only thicken the contour. One 1254×1254 square transparent PNG with generous transparent margins.",
+  "output": {
+    "path": "Project/art-source/monsters/temple-guardian-bold-outline-master-20261130/temple-guardian-facing-right-thick-outline.png",
+    "sha256": "ee4bb49f6f34ec0ac4d713cbf9257e062725e243a8dfa18448a09767082c0a8b"
+  },
+  "qa": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha128Bounds": [
+      112,
+      146,
+      1160,
+      1096
+    ],
+    "addedAlpha128Pixels": 27520,
+    "maxBorderAlpha": 1,
+    "coreMeanRgbDeltaOutOf255": 21.509,
+    "review": {
+      "path": "outputs/temple-guardian-bold-outline-master-20261130/right-solid-outline-review.png",
+      "sha256": "878d268c2b999072125e0eab02bcb4b1973a761704a138ccb059e90820d50f80"
+    }
+  }
+}

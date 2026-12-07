@@ -1,0 +1,79 @@
+{
+  "revision": "fire-dragon-god-coiled-master-20261130",
+  "displayName": "火龙神",
+  "scope": "static master for visual review",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generatedImages": 1,
+  "nativeAlphaPreserved": true,
+  "originalBytesPreserved": true,
+  "hostFile": "D:/Codex/Home/generated_images/01a22a73-f9c5-7693-8f9c-f21365b692c3/exec-31d8e5d4-837d-46ff-a5c7-be0c557a8a31.png",
+  "catalogIndex": {
+    "path": "传奇图鉴/AI索引/怪物详情/fire-hall-boss-reference.json",
+    "sha256": "cfe1ecfdbadac7982c8562b4f694fee3a423c54c2246f0fc5e656fdde9139a50"
+  },
+  "attachmentOrder": [
+    {
+      "role": "Mir catalog, broad silhouette and color cues",
+      "path": "传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+      "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892"
+    },
+    {
+      "role": "New Steel Fang and Black Jaw Spider, combat camera and finish",
+      "path": "outputs/fire-dragon-god-bold-outline-master-20261130/project-spider-view.png",
+      "sha256": "da2a89a514647d2d01013c81b9fa12a15bb056fb653161b62d36942a571f0628"
+    },
+    {
+      "role": "Bull Demon King and Zuma Guardian, boss forms and rendering",
+      "path": "outputs/fire-dragon-god-bold-outline-master-20261130/project-boss-style.png",
+      "sha256": "080bb8498aac509ff581905fff074e1185532b55f1c79c6b630dcb50017a1498"
+    },
+    {
+      "role": "Top Heroes Red Dragon atlas, color blocking and shading",
+      "path": "Top-Heroes-Original/resources/textures/map_boss_005.prefab(8c8da82dce0808dab38131063e0afd54)_99b913122193/RedDragon_2682898900860280425.png",
+      "sha256": "3eeb1e91d64bc3e37ad4777196d027e248ab4e16dc33d7b4d096969df665e714"
+    }
+  ],
+  "master": {
+    "path": "Project/art-source/monsters/fire-dragon-god-coiled-master-20261130/fire-dragon-god-master.png",
+    "sha256": "3030a235656ba745b90cac8b1d4cd0fbdbd72bf3176c21f35784542384ec0f5a"
+  },
+  "prompt": {
+    "path": "Project/art-source/monsters/fire-dragon-god-coiled-master-20261130/prompt.txt",
+    "sha256": "b161262cb958c5eb7d5185c1ce3e80766ecb34d2ff52c4d445c7e45a04112273"
+  },
+  "preview": {
+    "path": "outputs/fire-dragon-god-coiled-master-20261130/light-dark-preview.png",
+    "sha256": "7e49e129468c9fa25153f5a278a9f81ae915a4dea26717f1fd41a875da9724c7"
+  },
+  "qa": {
+    "sizePx": [
+      1254,
+      1254
+    ],
+    "format": "PNG RGBA",
+    "visibleBoundsAtAlpha16LTRB": [
+      21,
+      104,
+      1202,
+      1184
+    ],
+    "visibleMarginsAtAlpha16LTRB": [
+      21,
+      104,
+      52,
+      70
+    ],
+    "significantComponentsAtAlpha16": 1,
+    "tinyComponentSizesAtAlpha16": [],
+    "transparentPixels": 691974,
+    "outermostMaxAlpha": 1,
+    "previewSilhouetteHeightsPx": [
+      400,
+      140
+    ],
+    "runtimeIntegration": false
+  }
+}

@@ -55,17 +55,32 @@ async function run() {
             const saved = JSON.stringify(Object.entries(localStorage).sort());
             if (ui.state.page || ui.phase !== 'ready' || map.isOpen || g.pauseController.active)
                 throw Error('Invalid startup UI state');
+            const slots = [...g.equipmentItems, ...g.equipmentStore.recoveryStones];
+            const initialIcons = Object.keys(ui.skin.icons).length;
+            if (initialIcons >= slots.length || ui.bestiary) throw Error('Hidden catalogue was loaded on entry');
             for (const page of ['equipment', 'backpack', 'skills', 'character', 'shop']) {
                 g.openNavigationPage(page);
                 if (ui.state.page !== page || !ui.root.activeInHierarchy) throw Error('Late navigation page ' + page);
                 ui.close();
             }
-            const slots = [...g.equipmentItems, ...g.equipmentStore.recoveryStones];
-            if (!slots.every(item => ui.skin.icons[item.id]?.texture?.isValid) || !ui.detailAssets.font)
-                throw Error('Missing catalogue icon or detail font');
+            // Exercise the normal binding path with the network still disconnected.
+            const {Node, Sprite} = await System.import('cc');
+            const cell = new Node(), icon = cell.addComponent(Sprite);
+            for (const item of slots) {
+                await new Promise((resolve,reject) => {
+                    const timer=setTimeout(()=>reject(Error('Missing offline icon '+item.id)),5000);
+                    ui.skin.itemIcons.bind(icon,item,frame=>{
+                        clearTimeout(timer);
+                        if(icon.spriteFrame!==frame||!frame.texture?.isValid)reject(Error('Invalid offline icon '+item.id));
+                        else resolve();
+                    });
+                });
+            }
+            cell.destroy();
+            if (!ui.detailAssets.font) throw Error('Missing detail font');
             for (const [id, panel] of [['membership','membershipUpgrade'],['strengthen','enhancementPanel'],
                 ['recycle','recyclePanel'],['bloodstone','bloodstoneUpgrade']]) {
-                ui.openTownFunction(id);
+                if(id==='recycle')ui.open('recycle');else ui.openTownFunction(id);
                 if (!ui[panel].root.activeInHierarchy) throw Error('Late town panel ' + id);
                 ui.close();
             }
@@ -80,7 +95,7 @@ async function run() {
             map.close();
             if (map.isOpen || g.pauseController.active || saved !== JSON.stringify(Object.entries(localStorage).sort()))
                 throw Error('Opening interfaces changed the save or pause state');
-            return { pages:5, services:4, icons:slots.length, destinations:previews.length };
+            return { pages:5, services:4, initialIcons, icons:slots.length, destinations:previews.length };
         });
 
         await traffic('worldMapAndPreview');
@@ -115,8 +130,10 @@ async function run() {
                 await inventory.equip(kind, instance);
                 if (e.equipped[kind] !== instance || g[kind + 'Id'] !== chosen.equipId) throw Error('Swap failed');
                 // Visit a third distinct appearance to exercise eviction while the current one is still in use.
-                const third = options.find(item => item.equipId !== chosen.equipId);
-                await inventory.equip(kind, e.buyEquipment(third.id));
+                const third = g.equipmentItems.find(item => item.kind === kind && item.requiredLevel <= e.characterLevel
+                    && item.equipId !== current.equipId && item.equipId !== chosen.equipId);
+                const thirdInstance = e.transaction(save => e.addInstance(save, third.id).instanceId);
+                await inventory.equip(kind, thirdInstance);
                 if (Object.keys(kind === 'weapon' ? g.weaponTextures : g.outfitSkeletons).length > 2)
                     throw Error('Appearance cache exceeded its bound for ' + kind + ': ' + Object.keys(kind === 'weapon' ? g.weaponTextures : g.outfitSkeletons).join(',') + ' owners=' + [...g.appearanceArt[kind].keys()] + ' test=' + g.testing);
                 result[kind] = g[kind + 'Id'];

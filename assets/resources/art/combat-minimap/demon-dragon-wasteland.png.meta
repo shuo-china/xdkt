@@ -64,16 +64,16 @@
         "trimType": "none",
         "vertices": {
           "rawPosition": [
-            -1024.0,
+            -1024,
             -682.5,
             0,
-            1024.0,
+            1024,
             -682.5,
             0,
-            -1024.0,
+            -1024,
             682.5,
             0,
-            1024.0,
+            1024,
             682.5,
             0
           ],
@@ -106,12 +106,12 @@
             1
           ],
           "minPos": [
-            -1024.0,
+            -1024,
             -682.5,
             0
           ],
           "maxPos": [
-            1024.0,
+            1024,
             682.5,
             0
           ]
@@ -128,7 +128,7 @@
   "userData": {
     "type": "sprite-frame",
     "fixAlphaTransparencyArtifacts": false,
-    "hasAlpha": true,
+    "hasAlpha": false,
     "redirect": "074529d5-89e2-5623-ba68-a38d8a1c09d3@6c48a"
   }
 }

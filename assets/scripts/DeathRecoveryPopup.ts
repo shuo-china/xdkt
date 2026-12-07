@@ -1,19 +1,18 @@
-import { Label, Node, Sprite, SpriteFrame, UITransform } from 'cc';
+import { Color, Label, Node, Sprite, SpriteFrame, UITransform } from 'cc';
+import { payableCurrency } from './CurrencyFormat';
 import { CURRENCY_ART } from './CurrencyArt';
 import { REVIVAL_COST } from './EconomyStore';
 import { ModalTemplate, ModalTemplateAssets } from './ModalTemplate';
-import { MODAL_MIN_ACTION_HIT, modalContentWidth } from './PopupPresentation';
-import { loadUI, popupAction, resizeShade, shade, uiNode, uiText } from './PopupSkin';
-import { resourceDisplay } from './PopupTheme';
-import { centerResourceAmounts } from './ResourceSummary';
+import { MODAL_MIN_ACTION_HIT, modalContentWidth, stackedActionMetrics } from './PopupPresentation';
+import { fitActionFace, loadUI, popupAction, resizeShade, setActionCaption, shade, uiNode, uiText } from './PopupSkin';
+import { POPUP_THEME, resourceDisplay } from './PopupTheme';
+import { centerResourceAmounts, resourceUnitIn, RESOURCE_FONT_SIZE } from './ResourceSummary';
 import { TopMessageToast } from './TopMessageToast';
 
 const PANEL_WIDTH = 880;
 const BUTTON_WIDTH = modalContentWidth(PANEL_WIDTH);
-const BUTTON_HEIGHT = 140;
-const GAP = 40;
 const INSUFFICIENT_DIAMONDS = '钻石不足，可免费回城';
-// Keep both touch targets in place while the bottom edge wraps to the paid button.
+// Keep the compact card centered above the field controls.
 const PANEL_CENTER_Y = 37;
 
 export class DeathRecoveryPopup {
@@ -26,9 +25,10 @@ export class DeathRecoveryPopup {
     private reviveButton: ReturnType<typeof popupAction>;
     private returning = false;
     private bounds = '';
+    private reviveWidth = BUTTON_WIDTH;
 
     private constructor(parent: Node, private messages: TopMessageToast, private assets: ModalTemplateAssets,
-        paidFace: SpriteFrame, diamond: SpriteFrame, private balance: () => number | null,
+        diamond: SpriteFrame, private balance: () => number | null,
         private returnToTown: () => Promise<void>, private revive: () => void) {
         this.root = shade('DeathRecoveryPopup', parent, 720, 1280);
         this.panel = uiNode('DeathRecoveryPanel', this.root, 0, 0, PANEL_WIDTH, 1);
@@ -37,20 +37,21 @@ export class DeathRecoveryPopup {
         this.template.close.active = false;
         const content = this.template.content;
 
-        const home = uiNode('DeathReturnToTown', content, 0, 0, BUTTON_WIDTH, BUTTON_HEIGHT);
-        this.returnButton = popupAction(home, assets.actions, '免费回城', () => void this.returnHome(), {size: 52});
+        const home = uiNode('DeathReturnToTown', content, 0, 0, BUTTON_WIDTH, MODAL_MIN_ACTION_HIT);
+        this.returnButton = popupAction(home, assets.actions, '免费回城', () => void this.returnHome());
 
-        const paid = uiNode('DeathReviveInPlace', content, 0, 0, BUTTON_WIDTH, BUTTON_HEIGHT);
-        this.reviveButton = popupAction(paid, {...assets.actions, secondary: paidFace}, '原地复活',
-            () => this.reviveHere(), {role: 'secondary', size: 50});
-        const icon = uiNode('RevivalDiamondIcon', paid);
+        const paid = uiNode('DeathReviveInPlace', content, 0, 0, BUTTON_WIDTH, MODAL_MIN_ACTION_HIT);
+        this.reviveButton = popupAction(paid, assets.actions, '原地复活',
+            () => this.reviveHere(), {role: 'secondary'});
+        const artwork = this.reviveButton.artwork;
+        const icon = uiNode('RevivalDiamondIcon', artwork);
         this.diamond = icon.addComponent(Sprite);
         this.diamond.spriteFrame = diamond;
         this.diamond.sizeMode = Sprite.SizeMode.CUSTOM;
         icon.getComponent(UITransform).setContentSize(54, 54);
         const title = this.reviveButton.label;
-        this.cost = uiText('RevivalCost', paid, '', 0, 0, 48, BUTTON_WIDTH, title.color);
-        this.cost.enableOutline = true;
+        this.cost = uiText('RevivalCost', artwork, '', 0, 0, RESOURCE_FONT_SIZE, BUTTON_WIDTH, title.color);
+        this.cost.enableOutline = title.enableOutline;
         this.cost.outlineWidth = title.outlineWidth;
         this.cost.outlineColor = title.outlineColor;
         this.root.active = false;
@@ -58,28 +59,28 @@ export class DeathRecoveryPopup {
 
     static async create(parent: Node, messages: TopMessageToast, balance: () => number | null,
         returnToTown: () => Promise<void>, revive: () => void) {
-        const [paidFace, diamond] = await Promise.all([
-            loadUI('art/revival-button/spriteFrame', SpriteFrame),
+        const [assets, diamond] = await Promise.all([
+            ModalTemplateAssets.load(),
             loadUI(CURRENCY_ART.diamond, SpriteFrame),
         ]);
-        const assets = await ModalTemplateAssets.load();
         if (!parent.isValid) { assets.destroy(); return null; }
-        return new DeathRecoveryPopup(parent, messages, assets, paidFace, diamond, balance, returnToTown, revive);
+        return new DeathRecoveryPopup(parent, messages, assets, diamond, balance, returnToTown, revive);
     }
 
     refresh() {
         if (!this.root.active) return;
         const balance = this.balance();
-        const canRevive = balance !== null && balance >= REVIVAL_COST;
+        const canRevive = balance !== null && balance >= payableCurrency(REVIVAL_COST);
         if (canRevive && this.messages.textFor(this) === INSUFFICIENT_DIAMONDS) this.messages.dismiss(this);
-        this.cost.string = resourceDisplay({kind:'cost', amount:REVIVAL_COST, owned:balance}).text;
-        centerResourceAmounts([{icon:null, label:this.reviveButton.label}, {icon:this.diamond.node, label:this.cost}],
-            BUTTON_WIDTH - 72, 0, 12, 'proportional');
-        this.returnButton.label.string = this.returning ? '回城中…' : '免费回城';
+        const fee = resourceDisplay({kind:'cost', amount:payableCurrency(REVIVAL_COST), owned:balance});
+        this.cost.string = fee.text;
+        this.cost.color = fee.insufficient ? new Color().fromHEX(POPUP_THEME.warning) : this.reviveButton.label.color;
+        setActionCaption(this.returnButton.label,this.returning ? '回城中…' : '免费回城');
         this.returnButton.setState(this.returning ? 'disabled' : 'enabled');
         this.reviveButton.setState(this.returning ? 'disabled' : canRevive ? 'enabled' : 'explain');
         this.diamond.grayscale = this.returning || !canRevive;
         this.layout();
+        this.layoutReviveCaption();
     }
 
     private async returnHome() {
@@ -98,7 +99,7 @@ export class DeathRecoveryPopup {
     private reviveHere() {
         if (!this.root.active || this.returning) return;
         const balance = this.balance();
-        if (balance === null || balance < REVIVAL_COST) {
+        if (balance === null || balance < payableCurrency(REVIVAL_COST)) {
             this.messages.show(this, balance === null ? '当前场景仅支持回城' : INSUFFICIENT_DIAMONDS, {icon:'warning'});
             return;
         }
@@ -130,18 +131,31 @@ export class DeathRecoveryPopup {
         this.panel.setScale(pixels / cssPerWorld, pixels / cssPerWorld, 1);
         this.panel.setPosition(0, PANEL_CENTER_Y * pixels / cssPerWorld);
         this.template.setPixelScale(pixels);
-        const buttonHeight = Math.max(BUTTON_HEIGHT, MODAL_MIN_ACTION_HIT / pixels);
-        const gap = Math.max(GAP, 12 / pixels);
+        const stack = stackedActionMetrics(canvas.width);
+        const faceHeight = stack.faceHeight / pixels;
+        const step = stack.step / pixels;
         const {top, bottom} = this.template.padding;
-        const buttonsHeight = 2 * buttonHeight + gap;
-        const panelHeight = top + buttonsHeight + bottom;
+        const panelHeight = top + faceHeight + step + bottom;
         this.panel.getComponent(UITransform).height = panelHeight;
         this.template.resize(PANEL_WIDTH, panelHeight);
         for (const [i, button] of [this.returnButton, this.reviveButton].entries()) {
-            button.node.setPosition(0, -buttonHeight / 2 - i * (buttonHeight + gap));
-            button.node.getComponent(UITransform).height = buttonHeight;
-            button.sprite.node.getComponent(UITransform).height = buttonHeight;
+            button.node.setPosition(0,-faceHeight/2-i*step);
+            button.node.getComponent(UITransform).height = stack.hitHeight / pixels;
+            const face=fitActionFace(button.node);
+            if(button===this.reviveButton)this.reviveWidth=face.width;
         }
+        this.layoutReviveCaption();
+    }
+    private layoutReviveCaption(){
+        const label=this.reviveButton.label,unit=resourceUnitIn(this.reviveButton.node,'compact');
+        this.cost.fontSize=RESOURCE_FONT_SIZE*unit;
+        this.cost.lineHeight=this.cost.fontSize*1.2;
+        const icon=POPUP_THEME.resourceIcon*unit;
+        this.diamond.node.getComponent(UITransform).setContentSize(icon,icon);
+        this.cost.node.setPosition(0,label.node.position.y);
+        this.diamond.node.setPosition(0,label.node.position.y);
+        centerResourceAmounts([{icon:null,label},{icon:this.diamond.node,label:this.cost}],
+            this.reviveWidth*.92,0,unit);
     }
 
     hide() { this.messages.dismiss(this); this.root.active = false; }

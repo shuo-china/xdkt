@@ -21,15 +21,15 @@ async function nav(p){return p.evaluate(()=>{const n=window.__project.game.botto
    const click=async name=>{const q=await point(p,name);if(width<720)await p.touchscreen.tap(q.x,q.y);else await p.mouse.click(q.x,q.y);await frame(p);};
    const before=await nav(p);await click('BottomNav-character');await p.waitForFunction(()=>window.__project.ui.phase==='ready');await frame(p);
    const view=await p.evaluate(()=>{const g=window.__project.game,c=g.popups.character;return{profile:g.battle.attributeProfile,values:c.snapshot(),keys:c.rows.map(r=>r.key),hudWidth:g.hud.getComponent('cc.UITransform').width,width:c.root.getComponent('cc.UITransform').width*c.root.scale.x,paused:g.paused,maxScroll:c.scroll.getMaxScrollOffset().y};});
-   assert.equal(view.profile,'classic');assert.equal(view.keys.length,8);assert.ok(!view.keys.includes('moveSpeed'));assert.ok(view.keys.includes('hpRegen')&&view.keys.includes('dropRate'));
-   assert.equal(view.values.maxHp,'19');assert.equal(view.values.attack,'3–6');assert.equal(view.values.defense,'2–2');assert.equal(view.values.hpRegen,'0.2点/秒');assert.equal(view.values.critical,'0.0%');assert.equal(view.values.criticalDamage,'200.0%');assert.equal(view.values.dropRate,'+0%');assert.equal(view.values.attackSpeed,'0.7次/秒');assert.equal(view.values.identity,'战士 · Lv.1');assert.ok(/^经验 \d+ \/ 100$/.test(view.values.experience));assert.ok(Math.abs(view.width-view.hudWidth)<1e-5&&!view.paused);await assertLiveModal(p);
+   assert.equal(view.profile,'classic');assert.equal(view.keys.length,10);assert.equal(view.values.moveSpeed,'100%');assert.equal(view.values.monsterDamage,'+0%');assert.ok(view.keys.includes('hpRegen')&&view.keys.includes('dropRate'));
+   assert.equal(view.values.maxHp,'19');assert.equal(view.values.attack,'3–6');assert.equal(view.values.defense,'2–2');assert.equal(view.values.hpRegen,'0.2点/秒');assert.equal(view.values.critical,'0%');assert.equal(view.values.criticalDamage,'200%');assert.equal(view.values.dropRate,'+0%');assert.equal(view.values.attackSpeed,'100%');assert.equal(view.values.identity,'战士 · Lv.1');assert.ok(/^经验 \d+ \/ 100$/.test(view.values.experience));assert.ok(Math.abs(view.width-view.hudWidth)<1e-5&&!view.paused);await assertLiveModal(p);
    const rowLayout=await p.evaluate(()=>window.__project.ui.character.rows.map(r=>{
        const label=r.label.getComponent('cc.UITransform').getBoundingBoxToWorld(),value=r.value.node.getComponent('cc.UITransform').getBoundingBoxToWorld();
        return {key:r.key,column:r.column,row:r.row,label:r.label.getComponent('cc.Label').string,clear:label.xMax<=value.xMin+.01||label.yMin>=value.yMax-.01};
    }));
-   assert.deepEqual(rowLayout.map(r=>r.key),['maxHp','hpRegen','attack','defense','critical','criticalDamage','attackSpeed','dropRate']);
-   for(let i=0;i<8;i+=2){assert.equal(rowLayout[i].row,rowLayout[i+1].row);assert.equal(rowLayout[i].column,0);assert.equal(rowLayout[i+1].column,1);}
-   assert.equal(rowLayout[0].label,'生命值');assert.equal(rowLayout[1].label,'生命恢复');assert.equal(rowLayout[7].label,'装备爆率');
+   assert.deepEqual(rowLayout.map(r=>r.key),['maxHp','hpRegen','attack','defense','critical','criticalDamage','attackSpeed','moveSpeed','monsterDamage','dropRate']);
+   for(let i=0;i<rowLayout.length;i+=2){assert.equal(rowLayout[i].row,rowLayout[i+1].row);assert.equal(rowLayout[i].column,0);assert.equal(rowLayout[i+1].column,1);}
+   assert.equal(rowLayout[0].label,'生命值');assert.equal(rowLayout[1].label,'生命恢复');assert.equal(rowLayout[7].label,'移速');assert.equal(rowLayout[8].label,'对怪增伤');assert.equal(rowLayout[9].label,'装备爆率');
    for(const r of rowLayout)assert.ok(r.clear,r.key+' text overlaps value');
    const compact=await p.evaluate(()=>{
        const c=window.__project.ui.character,box=n=>n.getComponent('cc.UITransform');
@@ -69,8 +69,8 @@ async function nav(p){return p.evaluate(()=>{const n=window.__project.game.botto
   const p=await browser.newPage({viewport:{width:390,height:844}}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'?map=mengzhong&test=1');await p.waitForFunction(()=>window.__demoReady,{},{timeout:60000});
   await p.evaluate(()=>window.__project.openPanel('character'));await p.waitForFunction(()=>window.__project.ui.phase==='ready');
   const legacy=await p.evaluate(()=>({profile:window.__project.game.battle.attributeProfile,values:window.__project.ui.character.snapshot(),count:window.__project.ui.character.rows.length}));
-  assert.equal(legacy.profile,'legacy');assert.equal(legacy.values.maxHp,'18');assert.equal(legacy.values.critical,'0.0%');assert.equal(legacy.values.criticalDamage,'200.0%');
-  assert.equal(legacy.count,8);assert.ok(!('moveSpeed' in legacy.values));assert.deepEqual(errors,[]);results.push({channel,legacy,errors});await p.close();
+  assert.equal(legacy.profile,'legacy');assert.equal(legacy.values.maxHp,'18');assert.equal(legacy.values.critical,'0%');assert.equal(legacy.values.criticalDamage,'200%');
+  assert.equal(legacy.count,10);assert.equal(legacy.values.moveSpeed,'100%');assert.equal(legacy.values.monsterDamage,'+0%');assert.deepEqual(errors,[]);results.push({channel,legacy,errors});await p.close();
   }finally{await browser.close();}
  }
  fs.writeFileSync(path.join(report,'browser-validation.json'),JSON.stringify(results,null,2));console.log('PASS: six trial views and two production-profile regressions');

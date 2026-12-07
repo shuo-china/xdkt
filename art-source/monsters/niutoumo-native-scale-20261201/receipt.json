@@ -1,0 +1,82 @@
+{
+  "art_source": "existing",
+  "factor": 1.1,
+  "pivot": "Spine root",
+  "baseline": {
+    "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69"
+  },
+  "baselineMasters": {
+    "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png": "art-source/monsters/frame-runtime-masters/f778b859d7e670960d0993dc810434c17615e32b5e99119c79b5b3bf3f68144b/NiutoumoFrames.png",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas": "art-source/monsters/frame-runtime-masters/28a712649753a54e27c5bea33a9b2884b5d0bf090cad9f3e08f8cb3b1191192e/NiutoumoFramesPixels.atlas",
+    "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json": "art-source/monsters/frame-runtime-masters/99577ff42b6fbb27daa212d6c867c2fccf96d37e0eb532a3f12957d489256c69/NiutoumoFramesPixels.json"
+  },
+  "originalRecord": {
+    "source": "art-source/monsters/field-monster-native-height-20261129/registration.json",
+    "percent": 107
+  },
+  "frames": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "timelinesIdentical": true,
+  "sourceAtlas": [
+    1096,
+    2191
+  ],
+  "outputAtlas": [
+    2048,
+    826
+  ],
+  "maxQuadError": 7.000011237323633e-09,
+  "maxAlpha128EdgeError": 1.216608,
+  "beforeMetrics": {
+    "height": 359.52,
+    "width": 267.834906,
+    "shadowWidth": 159.97601708,
+    "shadowX": 0.0,
+    "previewBounds": [
+      -244.6118885,
+      -10.79673531,
+      216.11904068,
+      394.47584129
+    ]
+  },
+  "metrics": {
+    "height": 395.472,
+    "width": 294.6183966,
+    "shadowWidth": 175.97361879,
+    "shadowX": 0.0,
+    "previewBounds": [
+      -269.07307735,
+      -11.87640884,
+      237.73094475,
+      433.92342542
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/spine/niutoumo-frames/NiutoumoFrames.png",
+      "master": "art-source/monsters/frame-runtime-masters/26ad61848fce7b43f4e83f1a9f3c5ec5eb559b285d3c1d33600e9182a4b9a981/NiutoumoFrames.png",
+      "sha256": "26ad61848fce7b43f4e83f1a9f3c5ec5eb559b285d3c1d33600e9182a4b9a981"
+    },
+    {
+      "runtime": "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.atlas",
+      "master": "art-source/monsters/frame-runtime-masters/288de2a7fe38117885d690d0ab514ca720a2864c67c16d1a03ca229428414e8f/NiutoumoFramesPixels.atlas",
+      "sha256": "288de2a7fe38117885d690d0ab514ca720a2864c67c16d1a03ca229428414e8f"
+    },
+    {
+      "runtime": "assets/resources/spine/niutoumo-frames/NiutoumoFramesPixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/406f12437a88a5770c4e1eb7b457ae7ce6c84a65c83837dbc237d3ce656b2c27/NiutoumoFramesPixels.json",
+      "sha256": "406f12437a88a5770c4e1eb7b457ae7ce6c84a65c83837dbc237d3ce656b2c27"
+    },
+    {
+      "runtime": "assets/resources/data/monster-pixels.json",
+      "master": "art-source/monsters/frame-runtime-masters/5aeb40e4d1d0e03595924697502da355f96cadd73db9a41b81841ee8c9524d87/monster-pixels.json",
+      "sha256": "5aeb40e4d1d0e03595924697502da355f96cadd73db9a41b81841ee8c9524d87"
+    }
+  ]
+}

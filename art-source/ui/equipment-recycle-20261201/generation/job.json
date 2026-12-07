@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024"
+  },
+  "promptSha256": "2c1f6c7d01ed3a91730d96316d2fe865f3eee606eec02dde29de40cc5dbd74b1",
+  "references": [
+    {
+      "path": "E:\\game\\outputs\\bottom-navigation-four-tabs-20261124\\four-tabs.png",
+      "sha256": "28e8010db4a39b171fd25e3a6f51be658cdd337eeddf78b9b53af3f3e9dd0272",
+      "size": [
+        780,
+        110
+      ],
+      "mime": "image/png",
+      "bytes": 38991
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\ui\\equipment-recycle-20261201\\generation",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "f951a4c877c9ec66e2b7094f98001889037f604ee204eccb924aca087d18a1d2",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "not_sent",
+  "clientRequestId": "6ca26acb466748038e1d0c02814a0b7c",
+  "receipt": {
+    "startedAt": "2026-12-01T03:07:02.070Z",
+    "submittedAt": "2026-12-01T03:07:02.071Z",
+    "completedAt": "2026-12-01T03:07:07.467Z",
+    "wallMs": 5398,
+    "providerMs": null,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "not_sent"
+  },
+  "ledger": {
+    "projectDir": "E:\\game\\Project",
+    "reservationId": "de60c826934a40f28d6a9509b6934e72",
+    "status": "not_sent"
+  },
+  "errorType": "MediaError"
+}

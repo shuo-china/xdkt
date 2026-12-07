@@ -1,9 +1,9 @@
 {
-  "revision": "world-map-travel-20261115",
+  "revision": "world-map-level-badges-20261204",
   "mapId": "mengzhong",
-  "texture": "art/world-map-approved-main-20261114/reference",
-  "width": 841,
-  "height": 1750,
+  "texture": "art/world-map-seven-installed-20261204/overview",
+  "width": 853,
+  "height": 1724,
   "current": "mengzhong",
   "regions": [
     {
@@ -19,52 +19,7 @@
       "theme": "village",
       "targetScene": null,
       "enabled": false,
-      "hitArea": [
-        [
-          65,
-          574
-        ],
-        [
-          153,
-          561
-        ],
-        [
-          219,
-          581
-        ],
-        [
-          264,
-          631
-        ],
-        [
-          296,
-          694
-        ],
-        [
-          324,
-          759
-        ],
-        [
-          305,
-          822
-        ],
-        [
-          243,
-          861
-        ],
-        [
-          154,
-          834
-        ],
-        [
-          88,
-          772
-        ],
-        [
-          46,
-          682
-        ]
-      ],
+      "hitArea": [],
       "shortDescription": "云雾中的旅程起点。",
       "visible": false,
       "teleportCost": {
@@ -75,46 +30,71 @@
     {
       "id": "newborn-forest",
       "name": "试炼场",
-      "x": 0.26369168356997974,
-      "y": 0.20363408521303258,
+      "x": 0.26025791324736225,
+      "y": 0.3474477958236659,
       "landmark": [
-        0.2734839476813318,
-        0.3057142857142857
+        0.22039859320046892,
+        0.2743619489559165
       ],
-      "description": "新手在林口挂机先猎羊、鹿，4级起可挑战林边的半兽人。想找邪恶钳虫，可以手动走进深林。",
+      "description": "林中有羊、鹿和半兽人，中央草地和西南角各有一只邪恶钳虫。",
       "theme": "forest",
       "targetScene": "squareForest",
       "enabled": true,
       "hitArea": [
         [
-          100,
-          440
+          12,
+          431
         ],
         [
-          360,
-          440
+          75,
+          351
         ],
         [
-          360,
-          600
+          184,
+          315
         ],
         [
-          100,
-          600
+          276,
+          332
+        ],
+        [
+          350,
+          409
+        ],
+        [
+          392,
+          528
+        ],
+        [
+          323,
+          553
+        ],
+        [
+          111,
+          555
+        ],
+        [
+          37,
+          532
         ]
       ],
-      "shortDescription": "新手林口可猎羊鹿，深林可遇邪恶钳虫。",
+      "shortDescription": "林中出没羊、鹿、半兽人和邪恶钳虫。",
       "visible": true,
       "plaqueRect": [
-        104,
-        623,
-        304,
-        676
+        100,
+        550,
+        344,
+        648
       ],
       "teleportCost": {
         "currency": "gold",
         "amount": 0
-      }
+      },
+      "levelCenter": [
+        222,
+        622
+      ],
+      "levelBadge": "green"
     },
     {
       "id": "mengzhong",
@@ -130,32 +110,9 @@
       "current": true,
       "targetScene": null,
       "enabled": false,
-      "hitArea": [
-        [
-          490,
-          580
-        ],
-        [
-          750,
-          580
-        ],
-        [
-          750,
-          740
-        ],
-        [
-          490,
-          740
-        ]
-      ],
+      "hitArea": [],
       "shortDescription": "沙漠中的繁盛土城，旅途在此休整。",
-      "visible": true,
-      "plaqueRect": [
-        552,
-        750,
-        719,
-        803
-      ],
+      "visible": false,
       "teleportCost": {
         "currency": null,
         "amount": null
@@ -164,11 +121,11 @@
     {
       "id": "centipede-cave",
       "name": "蜈蚣洞",
-      "x": 0.2525354969574036,
-      "y": 0.4291979949874687,
+      "x": 0.761430246189918,
+      "y": 0.4127030162412993,
       "landmark": [
-        0.2615933412604043,
-        0.48
+        0.7678780773739742,
+        0.3480278422273782
       ],
       "description": "从南侧入口深入洞窟，北部、东北和西南各有一只尸王。",
       "theme": "cave",
@@ -176,43 +133,64 @@
       "enabled": true,
       "hitArea": [
         [
-          90,
-          745
+          562,
+          498
         ],
         [
-          350,
-          745
+          684,
+          459
         ],
         [
-          350,
-          905
+          798,
+          464
         ],
         [
-          90,
-          905
+          847,
+          520
+        ],
+        [
+          831,
+          599
+        ],
+        [
+          755,
+          659
+        ],
+        [
+          551,
+          671
+        ],
+        [
+          505,
+          630
         ]
       ],
       "shortDescription": "北部、东北和西南各有一只尸王。",
       "visible": true,
       "plaqueRect": [
-        138,
-        914,
-        301,
-        969
+        521,
+        659,
+        778,
+        764
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 500
-      }
+        "amount": 35
+      },
+      "levelCenter": [
+        648,
+        734
+      ],
+      "levelBadge": "green"
     },
     {
       "id": "woma",
       "name": "沃玛",
-      "x": 0.22920892494929007,
-      "y": 0.6359649122807017,
+      "x": 0.7280187573270809,
+      "y": 0.5852668213457076,
       "landmark": [
-        0.2259215219976219,
-        0.6342857142857142
+        0.7268464243845252,
+        0.5139211136890951
       ],
       "description": "古树环绕寺庙，东侧有两只沃玛教主，西北和西南各有一只。",
       "theme": "forest",
@@ -220,89 +198,139 @@
       "enabled": true,
       "hitArea": [
         [
-          60,
-          1015
+          517,
+          869
         ],
         [
-          320,
-          1015
+          550,
+          817
         ],
         [
-          320,
-          1175
+          624,
+          786
         ],
         [
-          60,
-          1175
+          690,
+          818
+        ],
+        [
+          756,
+          850
+        ],
+        [
+          790,
+          943
+        ],
+        [
+          723,
+          966
+        ],
+        [
+          530,
+          973
+        ],
+        [
+          485,
+          931
         ]
       ],
       "shortDescription": "东侧、西北和西南可寻沃玛教主。",
       "visible": true,
       "plaqueRect": [
-        123,
-        1181,
-        278,
-        1235
+        495,
+        960,
+        747,
+        1058
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 3000,
-        "yuanbao": 10
-      }
+        "amount": 320,
+        "yuanbao": 2
+      },
+      "levelCenter": [
+        621,
+        1030
+      ],
+      "levelBadge": "amber"
     },
     {
       "id": "zuma",
       "name": "祖玛",
-      "x": 0.757606490872211,
-      "y": 0.6798245614035088,
+      "x": 0.2708089097303634,
+      "y": 0.6922853828306265,
       "landmark": [
-        0.7431629013079667,
-        0.6342857142857142
+        0.2473622508792497,
+        0.6142691415313225
       ],
-      "description": "古石像环绕神殿。六只黄泉教主分布在东部、北部、西部、西南和东南。",
+      "description": "古石像环绕神殿。五只祖玛教主在寺庙各处出没。",
       "theme": "temple",
       "targetScene": "womaTemple",
       "enabled": true,
       "hitArea": [
         [
-          495,
-          1015
+          54,
+          1030
         ],
         [
-          755,
-          1015
+          116,
+          988
         ],
         [
-          755,
-          1175
+          200,
+          953
         ],
         [
-          495,
-          1175
+          290,
+          974
+        ],
+        [
+          331,
+          1037
+        ],
+        [
+          374,
+          1124
+        ],
+        [
+          324,
+          1151
+        ],
+        [
+          105,
+          1156
+        ],
+        [
+          48,
+          1124
         ]
       ],
-      "shortDescription": "黄泉教主盘踞寺庙四方。",
+      "shortDescription": "寺庙里有五只祖玛教主。",
       "visible": true,
       "plaqueRect": [
-        562,
-        1193,
-        714,
-        1249
+        103,
+        1143,
+        359,
+        1244
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 6000,
-        "yuanbao": 20
-      }
+        "amount": 760,
+        "yuanbao": 5
+      },
+      "levelCenter": [
+        233,
+        1214
+      ],
+      "levelBadge": "amber"
     },
     {
       "id": "demon-dragon",
       "name": "魔龙",
-      "x": 0.28498985801217036,
-      "y": 0.8740601503759399,
+      "x": 0.7356389214536928,
+      "y": 0.7398491879350348,
       "landmark": [
-        0.2794292508917955,
-        0.8057142857142857
+        0.7456037514654161,
+        0.6832946635730859
       ],
       "description": "西部有两只魔龙教主，东北、东部和东南各有一只。",
       "theme": "dark",
@@ -310,44 +338,65 @@
       "enabled": true,
       "hitArea": [
         [
-          105,
-          1315
+          510,
+          1165
         ],
         [
-          365,
-          1315
+          579,
+          1120
         ],
         [
-          365,
-          1475
+          672,
+          1102
         ],
         [
-          105,
-          1475
+          772,
+          1126
+        ],
+        [
+          815,
+          1198
+        ],
+        [
+          743,
+          1228
+        ],
+        [
+          534,
+          1236
+        ],
+        [
+          489,
+          1208
         ]
       ],
       "shortDescription": "荒原东西两侧可寻魔龙教主。",
       "visible": true,
       "plaqueRect": [
-        147,
-        1497,
-        295,
-        1552
+        495,
+        1226,
+        760,
+        1325
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 12000,
-        "yuanbao": 40
-      }
+        "amount": 1800,
+        "yuanbao": 10
+      },
+      "levelCenter": [
+        625,
+        1296
+      ],
+      "levelBadge": "red"
     },
     {
       "id": "stone-tomb",
       "name": "石墓",
-      "x": 0.7890466531440162,
-      "y": 0.4799498746867168,
+      "x": 0.28194607268464245,
+      "y": 0.519431554524362,
       "landmark": [
-        0.7431629013079667,
-        0.5142857142857142
+        0.28722157092614303,
+        0.4599767981438515
       ],
       "description": "穿过沙地上的陵墓入口，西部有两只牛魔王，东北和东南各有一只。",
       "theme": "tomb",
@@ -355,121 +404,133 @@
       "enabled": true,
       "hitArea": [
         [
-          495,
-          805
+          78,
+          775
         ],
         [
-          755,
-          805
+          143,
+          721
         ],
         [
-          755,
-          965
+          215,
+          702
         ],
         [
-          495,
-          965
+          302,
+          727
+        ],
+        [
+          347,
+          770
+        ],
+        [
+          382,
+          840
+        ],
+        [
+          341,
+          853
+        ],
+        [
+          125,
+          858
+        ],
+        [
+          54,
+          837
         ]
       ],
       "shortDescription": "牛魔王出没在西部、东北和东南。",
       "visible": true,
       "plaqueRect": [
-        555,
-        974,
-        708,
-        1027
+        111,
+        844,
+        370,
+        947
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 1500
-      }
+        "amount": 110
+      },
+      "levelCenter": [
+        242,
+        917
+      ],
+      "levelBadge": "amber"
     },
     {
       "id": "fire-dragon",
       "name": "火龙",
-      "x": 0.7677484787018256,
-      "y": 0.9442355889724311,
+      "x": 0.26670574443141853,
+      "y": 0.859338747099768,
       "landmark": [
-        0.7431629013079667,
-        0.8342857142857143
+        0.2696365767878077,
+        0.7830626450116009
       ],
-      "description": "熔岩环绕着火山半岛，火龙峡谷暂未开放。",
+      "description": "熔岩环绕着火山半岛，火蜥蜴、圣殿卫士和巨镰蜘蛛在峡谷游荡，四只火龙神镇守峡谷。",
       "theme": "volcanic",
       "targetScene": "scorchingCanyon",
       "enabled": true,
       "hitArea": [
         [
-          495,
-          1365
+          12,
+          1348
         ],
         [
-          755,
-          1365
+          53,
+          1283
         ],
         [
-          755,
-          1525
+          118,
+          1253
         ],
         [
-          495,
-          1525
+          219,
+          1276
+        ],
+        [
+          304,
+          1281
+        ],
+        [
+          369,
+          1319
+        ],
+        [
+          351,
+          1380
+        ],
+        [
+          308,
+          1435
+        ],
+        [
+          89,
+          1443
+        ],
+        [
+          8,
+          1410
         ]
       ],
-      "shortDescription": "火龙峡谷暂未开放。",
+      "shortDescription": "峡谷中有四只火龙神。",
       "visible": true,
       "plaqueRect": [
-        540,
-        1553,
-        694,
-        1610
+        96,
+        1429,
+        359,
+        1534
       ],
       "teleportCost": {
         "currency": "gold",
-        "amount": 8000,
-        "yuanbao": 40
-      }
-    },
-    {
-      "id": "lost-desert",
-      "name": "迷失沙漠",
-      "landmark": [
-        0.54,
-        0.28
+        "amount": 2900,
+        "yuanbao": 16
+      },
+      "levelCenter": [
+        228,
+        1503
       ],
-      "description": "沙漠西部有两只牛魔王，东北和东南各有一只。",
-      "theme": "desert",
-      "targetScene": "lostDesert",
-      "enabled": true,
-      "hitArea": [
-        [
-          375,
-          420
-        ],
-        [
-          535,
-          420
-        ],
-        [
-          535,
-          550
-        ],
-        [
-          375,
-          550
-        ]
-      ],
-      "shortDescription": "牛魔王出没在西部、东北和东南。",
-      "visible": true,
-      "plaqueRect": [
-        375,
-        510,
-        535,
-        560
-      ],
-      "teleportCost": {
-        "currency": "gold",
-        "amount": 1500
-      }
+      "levelBadge": "red"
     }
   ],
   "expansions": [
@@ -502,240 +563,47 @@
     }
   ],
   "appearance": {
-    "atlas": "art/world-map-highlight/ui-atlas",
-    "frames": {
-      "header": [
-        2,
-        2,
-        1536,
-        70
-      ],
-      "header-compact": [
-        2,
-        76,
-        720,
-        70
-      ],
-      "title": [
-        726,
-        76,
-        554,
-        66
-      ],
-      "back": [
-        1284,
-        76,
-        169,
-        57
-      ],
-      "fit": [
-        1457,
-        76,
-        177,
-        57
-      ],
-      "ribbon-tomb": [
-        2,
-        150,
-        1280,
-        114
-      ],
-      "ribbon": [
-        2,
-        268,
-        1280,
-        114
-      ],
-      "panel": [
-        2,
-        386,
-        1024,
-        114
-      ],
-      "button-blank": [
-        1030,
-        386,
-        232,
-        72
-      ],
-      "travel": [
-        1266,
-        386,
-        227,
-        71
-      ],
-      "current": [
-        1497,
-        386,
-        91,
-        43
-      ],
-      "pointer": [
-        1592,
-        386,
-        35,
-        25
-      ],
-      "hint": [
-        2,
-        504,
-        453,
-        40
-      ],
-      "plaque-centipede-cave": [
-        459,
-        504,
-        141,
-        48
-      ],
-      "plaque-woma": [
-        604,
-        504,
-        129,
-        46
-      ],
-      "plaque-mengzhong": [
-        737,
-        504,
-        149,
-        46
-      ],
-      "plaque-zuma": [
-        890,
-        504,
-        129,
-        46
-      ],
-      "plaque-demon-dragon": [
-        1023,
-        504,
-        126,
-        47
-      ],
-      "plaque-fire-dragon": [
-        1153,
-        504,
-        128,
-        46
-      ],
-      "plaque-newborn-forest": [
-        1285,
-        504,
-        177,
-        49
-      ],
-      "plaque-selected-stone": [
-        1466,
-        504,
-        143,
-        51
-      ],
-      "plaque-selected-blank": [
-        1613,
-        504,
-        143,
-        51
-      ],
-      "plaque-stone-tomb": [
-        1760,
-        504,
-        138,
-        49
-      ]
-    },
-    "defaultSelection": null,
-    "referenceWidth": 949,
-    "referenceHeight": 1658,
-    "feedback": "name-plaque-and-detail-card-only",
-    "plaqueTypography": {
-      "fontFamily": "SimSun",
-      "bold": true,
-      "fontSize": "responsive minimum 14 CSS px",
-      "renderer": "same dynamic label for all eight plaques"
-    },
-    "selectedPlaque": "art/world-map-selected-clean-20261105/plate",
-    "selectedPlaqueRect": [
-      66,
-      88,
-      1967,
-      565
-    ],
-    "portraitUi": "art/world-map-portrait-continent-20261113/ui",
-    "layout": "approved-unified-sky-map-clouds-bottom-left-back",
-    "portraitControls": "art/world-map-ordered-fit-20261113/controls",
-    "combatOrderTopToBottom": [
-      "centipede-cave",
-      "stone-tomb",
-      "woma",
-      "zuma",
-      "demon-dragon",
-      "fire-dragon"
-    ],
-    "bottomClouds": "art/world-map-cloud-idle-20261113/clouds",
-    "topOrnaments": "art/world-map-cloud-header-20261114/ornaments",
+    "overviewWebpQuality": 71,
     "regionPreviews": {
-      "mengzhong": "art/world-map-individual-previews-20261115/mengzhong",
       "newborn-forest": "art/world-map-forest-identity-20261115/preview",
       "centipede-cave": "art/world-map-individual-previews-20261115/centipede-cave",
       "stone-tomb": "art/world-map-individual-previews-20261115/stone-tomb",
       "woma": "art/world-map-individual-previews-20261115/woma",
       "zuma": "art/world-map-individual-previews-20261115/zuma",
       "demon-dragon": "art/world-map-individual-previews-20261115/demon-dragon",
-      "fire-dragon": "art/world-map-individual-previews-20261115/fire-dragon",
-      "lost-desert": "art/world-map-individual-previews-20261115/lost-desert"
+      "fire-dragon": "art/world-map-individual-previews-20261115/fire-dragon"
     },
-    "forestCorrection": {
-      "texture": "art/world-map-forest-identity-20261115/map",
-      "rect": [
-        25,
-        365,
-        390,
-        258
-      ]
+    "levelBadges": {
+      "texture": "art/world-map-seven-installed-20261204/level-badges",
+      "endInset": 29,
+      "frames": {
+        "green": [
+          2,
+          2,
+          100,
+          60
+        ],
+        "amber": [
+          2,
+          64,
+          100,
+          60
+        ],
+        "red": [
+          2,
+          126,
+          100,
+          60
+        ]
+      }
     }
   },
   "portrait": {
-    "header": [
-      20,
-      133,
-      1203,
-      394
-    ],
     "map": [
       0,
       0,
-      841,
-      1750
-    ],
-    "hint": [
-      0,
-      1446,
-      935,
-      50
-    ],
-    "detail": [
-      43,
-      449,
-      1169,
-      332
-    ],
-    "back": [
-      469,
-      804,
-      317,
-      316
-    ],
-    "travel": [
-      670,
-      1540,
-      226,
-      72
-    ],
-    "button": [
-      337,
-      952,
-      580,
-      168
+      853,
+      1724
     ]
   }
 }

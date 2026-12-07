@@ -61,7 +61,61 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "1a7fcba9-a9bd-48e2-9588-e09c0a8fd995@6c48a",
         "atlasUuid": "",
-        "trimType": "none"
+        "trimType": "none",
+        "vertices": {
+          "rawPosition": [
+            -428,
+            -88.5,
+            0,
+            428,
+            -88.5,
+            0,
+            -428,
+            88.5,
+            0,
+            428,
+            88.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            177,
+            856,
+            177,
+            0,
+            0,
+            856,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -428,
+            -88.5,
+            0
+          ],
+          "maxPos": [
+            428,
+            88.5,
+            0
+          ]
+        }
       },
       "ver": "1.0.12",
       "imported": true,

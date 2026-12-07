@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "zuma-leader",
+  "subject": "a horned temple demon boss",
+  "identity": "horned temple demon boss with a bronze-brown bare body, compact angular slate demon mask with narrow ochre eyes and ivory fangs, two slender swept-up aged-bone horns, dark steel spiked shoulders and cuffs, a short rust-red woven tabard, open clawed hands, and broad clawed feet",
+  "pose": "Relaxed neutral stance with flexed knees, staggered grounded feet, and empty hands hanging beside the thighs",
+  "recap": "horned temple demon boss with a bronze-brown bare body, compact angular slate demon mask with narrow ochre eyes and ivory fangs, two slender swept-up aged-bone horns, dark steel spiked shoulders and cuffs, a short rust-red woven tabard, open clawed hands, and broad clawed feet",
+  "facing": "left",
+  "facing_parts": null,
+  "view": "mildly elevated orthographic front three-quarter",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../../../../outputs/zuma-leader-master-20261130/catalog-zuma-leader-1380-1390.png",
+    "sha256": "901ca1a09d67bd63024ac33a7593f52d66ff7399a615022f164e19b09b85eece",
+    "what": "catalog visuals used only for broad identity cues in an original redesign"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+    "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+    "what": "the project Zuma Guardian, used for the camera, left-facing angle and rendering"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

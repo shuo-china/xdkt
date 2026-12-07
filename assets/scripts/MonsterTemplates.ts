@@ -1,7 +1,7 @@
 import type { MonsterReward } from './MonsterRewards';
-import { MONSTER_REWARDS } from './MonsterRewards';
+import { FIELD_BALANCE } from './FieldBalance';
 /** Final effective combat values. speed is world units/second; timings are milliseconds. */
-export interface MonsterTemplate {id:string;name:string;enabled:boolean;category:'normal'|'boss';status:'field'|'preview'|'disabled';unitId:number;hp:number;attackRange:[number,number];rollAttack:boolean;attackIntervalMs:number;speed:number;radius:number;hurtRadius:number;skill:{id:number;range:number;delayTime:number;bullets:number[]};bullet:any;reward?:MonsterReward|null}
+export interface MonsterTemplate {id:string;name:string;enabled:boolean;category:'normal'|'boss';status:'field'|'preview'|'disabled';unitId:number;hp:number;attackRange:[number,number];defenseRange?:[number,number];rollAttack:boolean;attackIntervalMs:number;regenPerSecond?:number;speed:number;radius:number;hurtRadius:number;skill:{id:number;range:number;delayTime:number;bullets:number[]};bullet:any;reward?:MonsterReward|null}
 export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
   "corpseKing": {
     "id": "corpseKing",
@@ -146,9 +146,9 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
   "huangquanLeader": {
     "id": "huangquanLeader",
     "name": "黄泉教主",
-    "enabled": true,
+    "enabled": false,
     "category": "boss",
-    "status": "field",
+    "status": "disabled",
     "unitId": 610148,
     "hp": 6500,
     "speed": 1.55,
@@ -496,9 +496,9 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
   "fireDragonGod": {
     "id": "fireDragonGod",
     "name": "火龙神",
-    "enabled": false,
-    "category": "normal",
-    "status": "disabled",
+    "enabled": true,
+    "category": "boss",
+    "status": "field",
     "unitId": 610800,
     "hp": 150,
     "speed": 1.55,
@@ -506,7 +506,7 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
     "hurtRadius": 0.56,
     "skill": {
       "id": 610800,
-      "range": 110,
+      "range": 140,
       "delayTime": 400,
       "bullets": [
         61080001
@@ -703,11 +703,11 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
   "zumaLeader": {
     "id": "zumaLeader",
     "name": "祖玛教主",
-    "enabled": false,
-    "category": "normal",
-    "status": "disabled",
+    "enabled": true,
+    "category": "boss",
+    "status": "field",
     "unitId": 610150,
-    "hp": 150,
+    "hp": 6500,
     "speed": 1.55,
     "radius": 0.52,
     "hurtRadius": 0.56,
@@ -729,11 +729,11 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
       "lifeTime": 0
     },
     "attackRange": [
-      8,
-      8
+      45,
+      85
     ],
-    "rollAttack": false,
-    "attackIntervalMs": 1200
+    "rollAttack": true,
+    "attackIntervalMs": 1800
   },
   "redBoar": {
     "id": "redBoar",
@@ -1227,8 +1227,8 @@ export const MONSTER_TEMPLATES:Record<string,MonsterTemplate>={
   }
 };
 
-// Use the temple fighters' melee reach and collision body, with contact timed to each clip.
-function womaBull(id: string, name: string, unitId: number, hp: number,
+// Share the temple fighters' melee reach and collision body, with contact timed to each clip.
+function meleeFighter(id: string, name: string, unitId: number, hp: number,
                   attackRange: [number, number], attackIntervalMs: number, contactMs: number): MonsterTemplate {
     const fighter = MONSTER_TEMPLATES.womaWarlord;
     const bulletId = unitId * 100 + 1;
@@ -1238,66 +1238,28 @@ function womaBull(id: string, name: string, unitId: number, hp: number,
         bullet: {...fighter.bullet, id: bulletId},
     };
 }
-MONSTER_TEMPLATES.niutoumo = womaBull('niutoumo', '牛头魔', 619200, 805, [23, 33], 2160, 700);
-MONSTER_TEMPLATES.niumoGuard = womaBull('niumoGuard', '牛魔侍卫', 619043, 845, [24, 34], 2170, 400);
+MONSTER_TEMPLATES.fireLizard = meleeFighter('fireLizard', '火蜥蜴', 619220, 18000, [79, 103], 2250, 490);
+MONSTER_TEMPLATES.templeGuard = meleeFighter('templeGuard', '圣殿卫士', 619221, 18000, [79, 103], 2250, 550);
+MONSTER_TEMPLATES.giantScytheSpider = meleeFighter('giantScytheSpider', '巨镰蜘蛛', 619222, 23000, [84, 108], 2250, 600);
+MONSTER_TEMPLATES.niutoumo = meleeFighter('niutoumo', '牛头魔', 619200, 805, [23, 33], 2160, 700);
+MONSTER_TEMPLATES.niumoGuard = meleeFighter('niumoGuard', '牛魔侍卫', 619043, 845, [24, 34], 2170, 400);
 
-for(const template of Object.values(MONSTER_TEMPLATES))template.reward=template.enabled?MONSTER_REWARDS[template.id]||null:null;
-
-type FieldCombat = [hp: number, minAttack: number, maxAttack: number, intervalMs?: number];
-
-function fieldTemplates(stats: Record<string, FieldCombat>): Record<string, MonsterTemplate> {
-    const templates: Record<string, MonsterTemplate> = {};
-    for (const [kind, [hp, minAttack, maxAttack, intervalMs]] of Object.entries(stats)) {
-        const base = MONSTER_TEMPLATES[kind];
-        templates[kind] = {
-            ...base, hp, attackRange: [minAttack, maxAttack], rollAttack: true,
-            attackIntervalMs: intervalMs ?? base.attackIntervalMs,
-        };
-    }
-    return templates;
-}
-
-// Field HP and attack cadence are tuned together against a fixed warrior loadout.
-// Sustained DPS increases more between maps than between ordinary species in one map.
-// Each field boss shares its attack interval with the strongest ordinary monster in that field.
-const FIELD_TEMPLATES: Record<string, Record<string, MonsterTemplate>> = {
-    squareForest: fieldTemplates({
-        sheep: [24, 5, 7, 2550],
-        deer: [28, 5, 7, 2300],
-        orc: [70, 5, 8, 2250],
-        evilCentipede: [720, 8, 14, 2250],
-    }),
-    centipedeCave: fieldTemplates({
-        scorpion: [145, 8, 13, 2525],
-        steelFangSpiderNew: [260, 9, 13, 2275],
-        blackJawSpider: [420, 10, 14, 2280],
-        corpseKing: [2750, 13, 24, 2280],
-    }),
-    lostDesert: fieldTemplates({
-        redBoar: [550, 13, 20, 2290],
-        scorpionSnake: [770, 14, 20, 2150],
-        whiteBoar: [1050, 17, 23, 2260],
-        niumoKing: [6000, 22, 36, 2260],
-    }),
-    womaForestTemple: fieldTemplates({
-        womaWarlord: [1250, 20, 29, 2155],
-        niutoumo: [1500, 21, 31, 2160],
-        niumoGuard: [1750, 23, 32, 2170],
-        womaGuard: [2000, 25, 34, 2180],
-        womaLeader: [14000, 34, 54, 2180],
-    }),
-    womaTemple: fieldTemplates({
-        bloodZombie: [3000, 33, 48, 2360],
-        zumaStatue: [4400, 36, 51, 2315],
-        zumaGuardian: [6200, 38, 54, 2175],
-        huangquanLeader: [42000, 48, 77, 2175],
-    }),
-    demonDragonWasteland: fieldTemplates({
-        demonDragonBladesman: [12500, 57, 79, 2320],
-        demonDragonBruiser: [15500, 64, 89, 2255],
-        magicDragonLord: [120000, 72, 112, 2255],
-    }),
+// Approved giant moth, added only to the Demon Dragon field. Uses the existing ordinary tier.
+MONSTER_TEMPLATES.dragonMoth = {
+    ...MONSTER_TEMPLATES.demonDragonBladesman, id:'dragonMoth', name:'魔龙巨蛾', unitId:619210,
+    hp:11500, attackRange:[56,78], rollAttack:true, attackIntervalMs:2320,
+    skill:{...MONSTER_TEMPLATES.demonDragonBladesman.skill,id:619210,delayTime:1000,bullets:[61921001]},
+    bullet:{...MONSTER_TEMPLATES.demonDragonBladesman.bullet,id:61921001},
 };
+
+const FIELD_TEMPLATES:Record<string,Record<string,MonsterTemplate>>={};
+for(const [id,field] of Object.entries(FIELD_BALANCE)){
+    const base=MONSTER_TEMPLATES[id];
+    base.reward=field.reward;
+    const map=FIELD_TEMPLATES[field.mapId]??(FIELD_TEMPLATES[field.mapId]={});
+    map[id]={...base,hp:field.hp,attackRange:field.attack,defenseRange:field.defense,
+        rollAttack:true,attackIntervalMs:field.attackIntervalMs,regenPerSecond:field.regenPerSecond};
+}
 
 export function monsterTemplateForMap(mapId: string | undefined, kind: string) {
     return FIELD_TEMPLATES[mapId ?? '']?.[kind] ?? MONSTER_TEMPLATES[kind];
@@ -1306,6 +1268,8 @@ export function validateMonsterTemplates(templates:Record<string,MonsterTemplate
  for(const [id,t] of Object.entries(templates)){
   const positive=(n:number)=>Number.isFinite(n)&&n>0;
   if(t.id!==id||!['normal','boss'].includes(t.category)||!['field','preview','disabled'].includes(t.status)||typeof t.enabled!=='boolean'||t.enabled!==(t.status==='field')||!positive(t.hp)||!Array.isArray(t.attackRange)||t.attackRange.length!==2||t.attackRange.some(n=>!Number.isFinite(n)||n<0)||t.attackRange[1]<t.attackRange[0]||typeof t.rollAttack!=='boolean'||!positive(t.attackIntervalMs)||!Number.isFinite(t.skill?.delayTime)||t.skill.delayTime<0||t.attackIntervalMs<t.skill.delayTime||!positive(t.speed)||!positive(t.radius)||!positive(t.hurtRadius))throw new Error('Invalid monster template: '+id);
+  const ac=t.defenseRange;
+  if(ac&&(ac.length!==2||ac.some(n=>!Number.isSafeInteger(n)||n<0)||ac[0]>ac[1]))throw new Error('Invalid monster defense: '+id);
  }
 }
 validateMonsterTemplates();

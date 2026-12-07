@@ -1,0 +1,20 @@
+{
+  "revision": "equipment-detail-redesign-20261201",
+  "selectedDesigns": [
+    "../outputs/equipment-detail-redesign-20261201/revised-unlocked.png",
+    "../outputs/equipment-detail-redesign-20261201/revised-locked.png"
+  ],
+  "lockArtworkSource": "../outputs/equipment-lock-20261130/withdrawn/art-source/source.json",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/equipment-lock.png",
+      "master": "art-source/ui/equipment-detail-redesign-20261201/equipment-lock.png",
+      "sha256": "4937e1213ddf46dfb277838bdd524dad24691b82112da211b2cec1a128ace32d"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/equipment-lock.png.meta",
+      "master": "art-source/ui/equipment-detail-redesign-20261201/equipment-lock.png.meta",
+      "sha256": "ad8a18163b8550a447622d5e9a196eb874f819c82eda11605283dca654808dd7"
+    }
+  ]
+}

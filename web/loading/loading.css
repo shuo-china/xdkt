@@ -1,3 +1,5 @@
+@charset "UTF-8";
+/* Progress captions use ASCII CSS escapes for hosts that serve the wrong charset. */
 body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-footer {visibility:hidden;}
 .cloud-role-shade {
     position: fixed; inset: 0; z-index: 10010; display: grid; place-items: center;
@@ -30,25 +32,9 @@ body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-foot
 .receipt-compare input {accent-color:#167bbc;width:18px;height:18px;flex:none;}
 .receipt-compare label small {display:block;font:650 13px/1.1 "Microsoft YaHei",sans-serif;color:#754921;}
 .receipt-compare td {min-width:59px;}
-.receipt-actions .receipt-primary,.receipt-actions .receipt-secondary {
-    border:solid transparent;border-width:7px 16px 8px;padding:2px 5px;
-    border-image:url("./receipt-primary.webp") 7 20 8 fill / 7px 16px 8px stretch;
-    background:none;box-shadow:none;
-}
-.receipt-actions .receipt-secondary {border-image-source:url("./receipt-secondary.webp");border-image-slice:7 18 8 fill;}
-.receipt-actions .receipt-primary:disabled {filter:grayscale(1);opacity:.75;}
 .receipt-difference td {font-weight:750;color:#78411b;}
-.receipt-actions {display:grid;gap:7px;justify-items:center;padding-top:5px;}
-.receipt-actions button,.game-loading[data-save-failure="yes"] .loading-actions button {
-    min-height:44px;min-width:min(86%,250px);padding:7px 12px;margin:0;
-    border:1.5px solid #156399;border-radius:8px;box-shadow:inset 0 2px #ffffff55,0 2px #744d2a;
-    background:#368fd7;color:#fff8de;font:700 17px/1.3 "Microsoft YaHei",sans-serif;cursor:pointer;
-}
-.receipt-actions .receipt-secondary,.game-loading[data-save-failure="yes"] .loading-actions .loading-save-export {
-    background:#f7dfb9;color:#683c20;border-color:#ac8154;
-}
-.receipt-actions button:disabled {color:#f7f1e6;background:#8e8578;border-color:#7b7163;cursor:default;}
-.cloud-role-panel .receipt-close {position:absolute;left:50%;bottom:-78px;transform:translateX(-50%);width:48px;height:48px;padding:0;border:0;background:transparent url("./receipt-close.webp") center/contain no-repeat;cursor:pointer;}
+.receipt-actions {display:grid;justify-items:center;padding-top:5px;}
+.cloud-role-panel .receipt-close {position:absolute;left:50%;bottom:-78px;transform:translateX(-50%);width:48px;height:48px;padding:0;border:0;background:transparent url("./action-close.webp") center/contain no-repeat;cursor:pointer;}
 .cloud-role-panel :focus-visible {outline:3px solid #24729d;outline-offset:1px;}
 .save-failure-title {display:none;}
 .game-loading[data-save-failure="yes"] .save-failure-title {display:block;}
@@ -57,7 +43,7 @@ body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-foot
 }
 .game-loading[data-save-failure="yes"] .loading-percent,.game-loading[data-save-failure="yes"] progress {display:none;}
 .game-loading[data-save-failure="yes"] .loading-caption {display:block;color:#603416;text-align:center;line-height:1.5;font-size:16px;}
-.game-loading[data-save-failure="yes"] .loading-actions {display:grid;justify-items:center;gap:8px;margin-top:10px;}
+.game-loading[data-save-failure="yes"] .loading-actions {display:grid;justify-items:center;margin-top:10px;}
 .game-loading {
     position: fixed;
     inset: 0;
@@ -88,6 +74,8 @@ body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-foot
     pointer-events: none;
 }
 .loading-art { z-index: -2; object-fit: cover; object-position: 50% 50%; }
+/* Keep the left-hand sword visible on tall phone crops. */
+.loading-art.loading-travel { object-position: 8% 50%; }
 .loading-poster::after {
     content: "";
     z-index: -1;
@@ -139,13 +127,223 @@ body:has(.cloud-role-shade) .game-loading[data-save-failure="yes"] .loading-foot
 .loading-progress::-webkit-progress-bar { background: #30232a; box-shadow: inset 0 2px 4px #140e15; }
 .loading-progress::-webkit-progress-value { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
 .loading-progress::-moz-progress-bar { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
-.loading-actions button {
-    margin: 10px 4px 0;
-    min-height: 44px;
-    padding: 0 17px;
-    border: 1px solid #dcb178;
-    border-radius: 8px;
-    color: #ffedca;
-    background: #2c2234ed;
-    font: 600 14px "Microsoft YaHei", "PingFang SC", sans-serif;
+.receipt-actions,.loading-actions {
+    --action-canvas: min(100vw, 56.25vh, 490px);
+    --action-height: calc(var(--action-canvas) * .0981);
+    --action-hit-height: max(44.5px, var(--action-height));
+    --action-press-depth: calc(var(--action-height) * .0275);
+    row-gap: clamp(0px, calc(var(--action-height) + 10px - var(--action-hit-height)), 7px);
+}
+.receipt-actions button,.game-loading .loading-actions button {
+    --action-face: url("./action-primary.png");
+    --caption-edge: #083865;
+    position: relative; isolation: isolate; box-sizing: border-box;
+    width: min(100%, calc(var(--action-canvas) * .42)); min-height: var(--action-hit-height);
+    padding: 0 5px; border: 0; background: none;
+    color: #fff0d3; text-shadow: 0 1px var(--caption-edge); cursor: pointer;
+    font: 700 calc(var(--action-height) * .44)/1.3 "Microsoft YaHei", "PingFang SC", sans-serif;
+    letter-spacing: .04em;
+    transition: padding-top .10s ease-out;
+}
+.receipt-actions button::before,.game-loading .loading-actions button::before {
+    content: ""; position: absolute; z-index: -1; pointer-events: none;
+    inset: 50% 0 auto; transform: translateY(-50%); height: var(--action-height);
+    border-image: var(--action-face) 0 15 fill / 0 calc(var(--action-height) * .234375) stretch;
+    transition: transform .10s ease-out;
+}
+.receipt-actions .receipt-secondary,.game-loading .loading-actions .loading-save-export {
+    --action-face: url("./action-secondary.png"); --caption-edge: #633612;
+}
+.receipt-actions button:disabled,.game-loading .loading-actions button:disabled {
+    --action-face: url("./action-disabled.png"); cursor: default;
+}
+.receipt-actions button:active:not(:disabled),.game-loading .loading-actions button:active:not(:disabled) {
+    padding-top: calc(var(--action-press-depth) * 2); transition-duration: 0s;
+}
+.receipt-actions button:active:not(:disabled)::before,.game-loading .loading-actions button:active:not(:disabled)::before {
+    transform: translateY(calc(-50% + var(--action-press-depth))) scale(.99); transition-duration: 0s;
+}
+/* A network error can also prevent the button artwork from loading. Keep retry readable and tappable. */
+.game-loading .loading-actions .loading-retry::before {
+    border-radius: calc(var(--action-height) * .19);
+    background: linear-gradient(#60a4dc, #4897d7 78%, #3b80b8);
+    box-shadow: inset 0 0 0 1px #41718f, 0 1px 2px #162230;
+}
+.game-loading:not([data-save-failure="yes"]) .loading-actions {margin-top: 8px;}
+
+/* The home screen matches the approved 852 x 1846 portrait. The map keeps its own art. */
+.game-loading[data-phase="home"] {
+    background: linear-gradient(#12373b, #183338 80%, #172e33);
+}
+.game-loading[data-phase="home"] .loading-poster {
+    width: min(100%, 46.15384615vh);
+    height: auto;
+    aspect-ratio: 852 / 1846;
+    container-type: inline-size;
+    background: #193538;
+    box-shadow: none;
+}
+.game-loading[data-phase="home"] .loading-home {
+    object-fit: fill;
+}
+.game-loading[data-phase="home"] .loading-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+.game-loading[data-phase="home"] .loading-poster::after {
+    inset: auto 0 0;
+    height: 16.6%;
+    background: linear-gradient(180deg, #1e363a00, #1c3337 10%, #1b3337 65%, #1a3236);
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]) .loading-progress {
+    --track-height: 6.22cqw;
+    height: var(--track-height);
+    margin: 0;
+    border: max(2px, .78cqw) solid #efb65f;
+    background: #342822;
+    box-shadow: 0 1px 1px #3e2713, inset 0 0 0 1px #6b4522;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]) .loading-progress::-webkit-progress-bar {
+    background: #392c25;
+    box-shadow: inset 0 2px 3px #211710;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]) .loading-progress::-webkit-progress-value {
+    background: linear-gradient(#70eaff 4%, #2dd1ff 22%, #1ea8fa 55%, #208ce6 59%, #1371cf 95%);
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]) .loading-progress::-moz-progress-bar {
+    background: linear-gradient(#70eaff 4%, #2dd1ff 22%, #1ea8fa 55%, #208ce6 59%, #1371cf 95%);
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]) .loading-actions:not(:has(button:not([hidden]))) {
+    display: none;
+}
+
+/* The original frame anchors the home progress bar in all download states.
+   Live status and retry controls sit underneath; save management keeps its own dialog. */
+.game-loading[data-phase="home"]:not([data-save-failure="yes"]) .loading-poster::after {
+    top: 84.25%;
+    bottom: auto;
+    height: 4.6%;
+    background: linear-gradient(#293d3f00, #26383b 22%, #1d3337 86%, #1d333700);
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-footer {
+    --loading-tip-top: calc(91.5% + clamp(8px, 1.1vh, 12px));
+    inset: 0;
+    pointer-events: none;
+    text-shadow: 0 1px 2px #1b241f;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-caption {
+    display: contents;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-percent {
+    position: absolute;
+    inset-inline: 0;
+    top: 84.9%;
+    color: #ffe6b6;
+    font: 900 clamp(14px, 5.5cqw, 38px)/1.12 "Microsoft YaHei", "PingFang SC", sans-serif;
+    /* Shadows keep the glyph fill legible in WebViews without CSS paint-order. */
+    text-shadow: -1px -1px 0 #2d2118, 0 -1px 0 #2d2118, 1px -1px 0 #2d2118,
+        -1px 0 0 #2d2118, 1px 0 0 #2d2118, -1px 1px 0 #2d2118,
+        0 1px 0 #2d2118, 1px 1px 0 #2d2118, 0 2px 2px #201a16;
+}
+.game-loading[data-phase="home"]:not([data-save-failure="yes"]) .loading-percent::before {
+    content: "\006b63\005728\004e0b\008f7d\002026\000020";
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-progress {
+    position: absolute;
+    top: 89.58%;
+    left: 9.7%;
+    width: 80.65%;
+    height: 1.92%;
+    border: 0;
+    box-shadow: none;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-status {
+    position: absolute;
+    inset: var(--loading-tip-top) 9.7% 0;
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    overflow-wrap: anywhere;
+    color: #e0e9dc;
+    font: 650 clamp(12px, 3.45cqw, 16px)/1.2 "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"])[data-load-notice="yes"]:not([data-save-failure="yes"]) .loading-status {
+    color: #ff9c95;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]):has(.loading-retry:not([hidden])) .loading-status {
+    right: calc(9.7% + clamp(68px, 27cqw, 105px) + 6px);
+    display: block;
+    align-content: safe center;
+    overflow: auto;
+    pointer-events: auto;
+    text-align: left;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-actions {
+    position: absolute;
+    inset: min(var(--loading-tip-top), calc(100% - var(--action-hit-height))) 9.7% 0 auto;
+    display: grid;
+    justify-items: end;
+    align-content: start;
+    width: clamp(68px, 27cqw, 105px);
+    margin: 0;
+    pointer-events: none;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-actions:not(:has(button:not([hidden]))) {
+    display: none;
+}
+.game-loading:is([data-phase="home"],[data-phase="travel"]):not([data-save-failure="yes"]) .loading-actions button {
+    width: 100%;
+    font-size: clamp(12px, 3.5cqw, 16px);
+    pointer-events: auto;
+}
+/* Use the same portrait-sized control area without reframing the map illustration. */
+.game-loading[data-phase="travel"]:not([data-save-failure="yes"]) .loading-footer {
+    inset: 50% auto auto 50%;
+    width: min(100%, 46.15384615vh);
+    aspect-ratio: 852 / 1846;
+    transform: translate(-50%, -50%);
+    container-type: inline-size;
+}
+.game-loading[data-phase="travel"]:not([data-save-failure="yes"]) .loading-destination {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+.game-loading[data-phase="travel"]:not([data-save-failure="yes"]) .loading-percent::before {
+    content: "\006b63\005728\0052a0\008f7d\002026\000020";
+}
+/* Home already has a painted rim in the poster. Draw the equivalent rim over the unchanged map art. */
+.game-loading[data-phase="travel"]:not([data-save-failure="yes"]) .loading-footer::before {
+    content: "";
+    position: absolute;
+    top: 89.05%;
+    left: 8.5%;
+    width: 83%;
+    height: 2.96%;
+    border-radius: 999px;
+    background: linear-gradient(#ffdb90 0%, #ecb96f 29%, #9e5d2c 72%, #e4a043 100%);
+    box-shadow: 0 0 0 max(1px, .16cqw) #4b2c20, 0 2px 3px #1b1718;
+}
+@supports (height: 100dvh) {
+    .game-loading[data-phase="home"]:not([data-save-failure="yes"]) .loading-poster {
+        width: min(100%, calc((100dvh - env(safe-area-inset-bottom)) * .4615384615));
+        margin-bottom: env(safe-area-inset-bottom);
+    }
+    .game-loading[data-phase="travel"]:not([data-save-failure="yes"]) .loading-footer {
+        top: calc((100% - env(safe-area-inset-bottom)) * .5);
+        width: min(100%, calc((100dvh - env(safe-area-inset-bottom)) * .4615384615));
+    }
+}
+@font-face {
+    font-family: "Action Caption Tracking";
+    src: url("./action-caption-spacing.ttf") format("truetype");
+    font-weight: 700;
+    unicode-range: U+200A;
 }

@@ -1,0 +1,827 @@
+{
+  "revision": "mengzhong-sandstone-replica-20261205",
+  "previousSource": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/registration.json",
+  "mapSha256": "00fe39404dd38e92b55a6d3de243ff5ea3452eb3007bba0464d32ea4ae2680e1",
+  "serviceSha256": "5aed964851c2053e070e6b4da393ea472cc56c763735232519d69e84e9c12b70",
+  "layoutSha256": "c8297590811b971e260b285b4ce67b49577679789debdb9d7443a0fa8fac4c07",
+  "referenceSha256": "2d0e9613611104c32f9af09c019f44227c00132c2f9704c49ffcfe3e7f4960cc",
+  "art_source": [
+    "existing",
+    "host_image"
+  ],
+  "route": "built-in ImageGen, local asset contact sheets",
+  "estimateUsd": null,
+  "prompts": "prompts.json",
+  "sourceSha256": {
+    "art-source/maps/mengzhong-sandstone-replica-20261205/design.png": "2d0e9613611104c32f9af09c019f44227c00132c2f9704c49ffcfe3e7f4960cc",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/prompts.json": "f254d540313f25f4c088ce4ed81be87d5ffd98c248d945b8a96ba2a3545f4615",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/art-registration.json": "03b872a978a5adece18f75c239e8fefad2b2673f262fa3701542077df38a5503",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/originals/buildings.png": "2a6cafe3807209bd8adba28dad09b5f8e15bb83b59296e9955b733af8d70f8b2",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/originals/corners-trees.png": "ba918a5408ac55a4223edba8b277c93b86af4d69ef77a188fadaa8b69325602c",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/originals/gates-landscape.png": "2ed667864d0d8dc4487e2b8b186b8afeb3da5531a72d7d1e421e9073a5f21073",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/originals/masonry.png": "221f9b0d97dde4ab403e5a2df1e77c569cdd25b428fab719e4c1b088a5a4a500",
+    "art-source/maps/mengzhong-sandstone-replica-20261205/originals/shops.png": "0bc783d0a08b83ff5c7ee8cc1b90c1b91516a17f39fab792ad077fde20a65108"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/directory.meta",
+      "sha256": "1fcdde207ea2e0f35d3da05d8eb0421d77ecfa940e4dc7164ada3d7e72c43270"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/cottage-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/cottage-east.png",
+      "sha256": "cc0d76a5fbd648b465840e3223273593b85d1272c789aef612eacd6c2e057da0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/cottage-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/cottage-east.png.meta",
+      "sha256": "148913d8ff1c25503a880cb47ec0f1e2147f362d08651b58908d6189b1c71a3b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/cottage-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/cottage-west.png",
+      "sha256": "0fac533e885c90b60f1b0630263dad902472909cd238184dcc63bce3bb23a8ee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/cottage-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/cottage-west.png.meta",
+      "sha256": "0e4448e04fcd692d1b9c0782f9c208a96363dd8f1d3cda706ac16820ebc158ee"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-blossom.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-blossom.png",
+      "sha256": "2708f57322ddd465c93c73145b7eae4e0dab3451d7dadc3f99eb1d4e06159c53"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-blossom.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-blossom.png.meta",
+      "sha256": "7ce204f666aa8f2725083dc7d447357c112e6606695edf0ed35660142282a51e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-east-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-east-tree.png",
+      "sha256": "826d683ea3d9cf82bcc6f5e2d8128c084b25da48abf6dd831fef71ccbb3a8db2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-east-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-east-tree.png.meta",
+      "sha256": "bfec492169923f9f8813c646e29c75b30a0a01d5d79924559854f6a9045e7b73"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-front-left-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-front-left-tree.png",
+      "sha256": "7ad178b81adf110ff9021034cb84fc9206daefb08acd2dced3833107ca88a8ce"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-front-left-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-front-left-tree.png.meta",
+      "sha256": "74f59bc69e76bdf2306d7feff471884df25ae5002265b46d8cb5d2f6eb824d09"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-front-right-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-front-right-tree.png",
+      "sha256": "028b6909e30968db2f127a71c38b5155d187d510192f32a49c893913660eb696"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-front-right-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-front-right-tree.png.meta",
+      "sha256": "4be63e2b30ab3ecfe652629e4833dd18e8eb0ce7a160b8b745825ae1052a6b29"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-north-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-north-tree.png",
+      "sha256": "50a9e6fe263ef2a1004489b15b5bc442246e0b03e8b230e8c67d9f68dda1ae7f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-north-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-north-tree.png.meta",
+      "sha256": "c5c13a99074c182020275ac2a830657dde6daa7b3e29004f49a5ed876a3e4fd8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-side-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-side-tree.png",
+      "sha256": "6cc562c7dace7678325352cc4df163fb3c95d4cd05e17f5c4d685caf59ca3b89"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-side-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-side-tree.png.meta",
+      "sha256": "cf1378a78a69550ea88dd78e5fd20e3157d01dfca2bd748e54fb9f9a841b8c18"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-west-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-west-tree.png",
+      "sha256": "48a4f9d820559523db45a14be71ee8a26f6a6690515e54f37e354295797c932e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/courtyard-west-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/courtyard-west-tree.png.meta",
+      "sha256": "c657ae01b0ea4af053fe0500fe587a0bb536e25c8c369171196b43fe1839d5e2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-0.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-0.png",
+      "sha256": "6ffbebfe30536d6a15fd564e1a11729aaefa022ce2f50d7614e57e2c6770be7c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-0.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-0.png.meta",
+      "sha256": "e91314fdc44a1333232c9f013bc00a2092dbbad9e1ed3bc84ea6081afabd17a8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-1.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-1.png",
+      "sha256": "cd47df45c71d47ad02995a1fa64fff4025f50908695c85d99200d2cb878666a8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-1.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-1.png.meta",
+      "sha256": "79e96b1d34b772f9d36156dde2c529e5b8216c9afa3d6e5f3f28ac1592fb9999"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-2.png",
+      "sha256": "8008301b6276f30adb1a1adfcd14cdff3647380fb6984f072f366e1c93d5ddec"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-2.png.meta",
+      "sha256": "d065088ec52ccf77c8953193795d3414515cfefc6e26354baf3e67055666b1c5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-3.png",
+      "sha256": "2cb2cb7c3804fbb7af8f27a3de2eb8ecfb8cd0bc82f9e7e863be5e27e70a68d1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-3.png.meta",
+      "sha256": "2f4219af094e520f320f3e4d527a3996eb640b4aa586f8c79822344acc01ea86"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-4.png",
+      "sha256": "44c71f46a3642085493612706b82006f2935b49aae2d368543d1a107b9745d14"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/east-wall-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/east-wall-4.png.meta",
+      "sha256": "37ea101ef2d307ad2807ca9262cf1da79c70a77198e7fb48683e26c15954ae1f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-2.png",
+      "sha256": "1d1af812b7bd3b9c98c1f238f2443af3f71ccc819c6e1d79ec14d520733f2dc1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-2.png.meta",
+      "sha256": "191dc1d0a0ef4d75061fb9475e2148a870f25d59d48810089dd202bef1666e99"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-3.png",
+      "sha256": "4f5d5a47a3591a188fb7290257641a5d6ced1f9e5227d8ce5f7d9166d48eb1b3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-3.png.meta",
+      "sha256": "32439a235133b648ffbf1d4f565e6f37c480faa4b97d40a03a201dfb89f89e1f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-4.png",
+      "sha256": "af97a98826086b39c3668e108469c02f5ba17bdcca5b9b4377fb4c9b7f6a1efd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-4.png.meta",
+      "sha256": "f80e0ce15dc6a6de99a9282b5cb252f07c8ed22522bd81e4a971bf22b7dc2251"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-5.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-5.png",
+      "sha256": "bedfef0e0cd611e5a6ee4930096b6de951bdf236a2631a0cf806f9eb8b7c33f2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-2-5.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-2-5.png.meta",
+      "sha256": "cc2780cd7a641768d77b408502481c57067580131f99a86325b67d3d242bf70e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-2.png",
+      "sha256": "02cc3bb288e520d6e193ed32b53122f9dfcfe899b62ff53d43de3336d0c122fe"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-2.png.meta",
+      "sha256": "95d9092cdcd5840a3f0d6549960969bcae0b1a2016b5fa57619ee6efc6b36b85"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-3.png",
+      "sha256": "356329330d5fa4654ff67d895aed983190b330b78dea2f83282e2b2f7a1ea3ea"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-3.png.meta",
+      "sha256": "d0949813bfb8bb1a3e24278101be1986ba3b8c08d36c32c396b48f5083a46b8a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-4.png",
+      "sha256": "f2522bfb6b308e9fc4e1627515456daafbc7d891b3dfacb7ca2bfd7fd2a6cf2c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-4.png.meta",
+      "sha256": "ac527ad363b9205adf9496f1256fd21b256d15ffd2ee60e2fa5bf2f2e91d5eb2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-5.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-5.png",
+      "sha256": "f3cff1e0edcb736827837e3ad00ce4cefe86d06da07eecaad66d5ee8adcef487"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-3-5.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-3-5.png.meta",
+      "sha256": "929ccfa7459ea035c32df525838fda7eaa4cb16d64548b4023d21d6328ff9817"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-2.png",
+      "sha256": "7bb217766576182994a5091929a6df9fd441deda92fed0380c73183f7ea63e5d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-2.png.meta",
+      "sha256": "eeb63f25c54e771c43aebea1db94b53cc591fdd54de4db8497cd6c95f2fe125d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-3.png",
+      "sha256": "cf50bc69a1d86f699bb1e2991c33253025daa5784a7be4623e4abf2288381980"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-3.png.meta",
+      "sha256": "4db38a9f2804908b58e7e0c2e354e2a08e6e14aa2049eb356c03b4324c6ec6e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-4.png",
+      "sha256": "5052c41eb9fc7919ae991e9e423af30c0568468219de49c8a88b3218157e9c56"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-4.png.meta",
+      "sha256": "5ac9f170415683b5e9861d9bd1810644ec7b561fd8ae102217b881c10a30b585"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-5.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-5.png",
+      "sha256": "dbe51d7574dfa7f483e6cdba00124d44f02ecf3f09101daf5273f1816c216d66"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-4-5.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-4-5.png.meta",
+      "sha256": "bfdacfa8e81fa58a32e669ae83b1888e6ac55d69195744e384bdf3fb08b17a94"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-2.png",
+      "sha256": "d180f0020b2bd45e0e3cef043e888ee1037f48993edf462da2303488e31ed117"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-2.png.meta",
+      "sha256": "c7dc55ed593eb28479e3d800beb7a6d2adc5ad9eba9ace27d3f2c38162f188d8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-3.png",
+      "sha256": "5fb74ef3559e16646ec81b54738cb1dcad2d3a364e2f23ffe6227f883b19b86a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-3.png.meta",
+      "sha256": "dd65146b7c73cd0329628bcd654c41acd2e0e152cc6b7eb7384ab23eeb35b3c9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-4.png",
+      "sha256": "17aa7be3625c4845858abbe47e803ae1c8a6b3f76da7e6fbb6222d759abc8c96"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-4.png.meta",
+      "sha256": "017d44e169b8e6c9bdc684c1b841802b304fadf6c5ecaa16f7bf9932b5e07b37"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-5.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-5.png",
+      "sha256": "f7a6acfb47825ebf58944be3f80a76ea921e724dfe737ca79f9d89dc9c395d96"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-5-5.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-5-5.png.meta",
+      "sha256": "90045f9cc1593cfa06fa979da0b2b0cf2e7a41f3afc83d9ffe4f17a19cd71576"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-meadow.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-meadow.png",
+      "sha256": "54a1358a285147f2eba245d81824c24efeb5b7e8af41047e5173323becc6101e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/floor-meadow.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/floor-meadow.png.meta",
+      "sha256": "f8449d400b8f066c1f7ec27413721966f251ea580901a7f042e8ea9c33e94362"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/gemshop-building.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/gemshop-building.png",
+      "sha256": "fa46cde98c0b78bfb7b601b40f18ccca05292784b96e8e797cceebb83d86eba8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/gemshop-building.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/gemshop-building.png.meta",
+      "sha256": "465eca682b1ac271fd55276b8c533c846a3873437d34ada0c69a37725c81b2f6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/inn-east-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/inn-east-tree.png",
+      "sha256": "aa45e675b25ca58ceac9f5307a1c53e92fa31ee9cc7100d606e355fe46a51825"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/inn-east-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/inn-east-tree.png.meta",
+      "sha256": "94e10502724809e7979e8babb626c9a36ac615d7d82d27adb049c714a5c3a83e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/inn-north-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/inn-north-tree.png",
+      "sha256": "2c71b5c3f2abcfe3a126e7f84453dd5d65abf307441f67037398f612ade6682b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/inn-north-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/inn-north-tree.png.meta",
+      "sha256": "115b9045475bb3dd008b671a569c9dc1ff4f9fd7b2ed86ff93ec1d166d035489"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/laundry-line.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/laundry-line.png",
+      "sha256": "7ab7a747cb4394a1154bdbb6b9b11e08f72563bd6e4e6154eded1f97f3a4abdb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/laundry-line.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/laundry-line.png.meta",
+      "sha256": "3ccbbad5d282f082eada0a882f88c76e89c2df1718e80222b39c6d9b848a95ed"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-gate.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-gate.png",
+      "sha256": "58b4305a7ea6863263e740666d2f95031b1ca9602c1becf560b1ce9e7607e145"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-gate.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-gate.png.meta",
+      "sha256": "8f64cb90bc56624981202b2302813d34295e5903242df787f91aa50bf31382c1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-wall-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-wall-east.png",
+      "sha256": "3d15a7bc4586a02abcac85e3c574ffc2e80b2af3b5dab2583c25f634a4a870b1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-wall-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-wall-east.png.meta",
+      "sha256": "624443b5119cfc0ce6a1713915bad4e7d84b44d9bbc496bf19d69d3f8c1c9a20"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-wall-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-wall-west.png",
+      "sha256": "bac7da881664392f9d1db028e4dc47d8eb8105eecdd80ec72aa574108a7a4f79"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-wall-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-wall-west.png.meta",
+      "sha256": "0d8b8f9443e4e986af07015aa83c9362dce77de2869718d06de78a88c109cdf7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-yard-greenery.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-yard-greenery.png",
+      "sha256": "1679cc04a0b260cf3935f28df568f18b7d8cb44c0e4912fe887b59cf8dfbc9f4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/north-yard-greenery.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/north-yard-greenery.png.meta",
+      "sha256": "8d527b2478b609a0f55d8ca10190a220acc03ad520298b512c4d14f94745ae70"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/outdoor-anvil.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/outdoor-anvil.png",
+      "sha256": "2ae1323dc47afe43326c4de4e28e7975f47a25549080d97f9d70c6c5f7d00a27"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/outdoor-anvil.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/outdoor-anvil.png.meta",
+      "sha256": "86d6bf0bd445180eccd632a44c6668e2b9a666bb09281a8d5394634a5199d93e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-main.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-main.png",
+      "sha256": "08d368f0dac6c5ce0617ee054ac4b292c1cd204337fb7ec56454252651c2db05"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-main.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-main.png.meta",
+      "sha256": "d49b5dff28fd43506ae1645b0d2e6d90ccd248fbb9065745b15cd72766867257"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-north-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-north-tree.png",
+      "sha256": "2df2797b8e1d48fed9cab294e2d906e5400ec78af876d1ac07115070b42a718e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-north-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-north-tree.png.meta",
+      "sha256": "65da9066c5bfe6132a0d77c4321611ba8574da2712cd34c03dca949442b0ca02"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-south-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-south-tree.png",
+      "sha256": "71392f900cb4792d04c66eb3eb58a21173f4f77b91c1461873c82c44aac5f026"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-south-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-south-tree.png.meta",
+      "sha256": "208e45515b7daab46943bd938f3dea3647abdc182257eda771f5e80405fbb555"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-west-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-west-tree.png",
+      "sha256": "ee114250cf8ec3cc48e5c340fe9e1f48c6010ee114f5e283acbc7fc0ce37be25"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/pond-west-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/pond-west-tree.png.meta",
+      "sha256": "784fcfb96ab9039d5269955362bcf467714e6644b8b73f7e5c2bf8fd300863f9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/residence-east-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/residence-east-tree.png",
+      "sha256": "5c7833c7ab4db86cc6aa6bc5ff8182411a6d83140f3d9ece60cd57e77d36043e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/residence-east-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/residence-east-tree.png.meta",
+      "sha256": "3a8e769c36e8cb02fc4982e19afba6f70dab28f489da380673ba97dda8490ed0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/residence-north-tree.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/residence-north-tree.png",
+      "sha256": "2fd49a1c4e2ccde7c03175b2c453082cb20b4c149f7e6483476c00550a424ce4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/residence-north-tree.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/residence-north-tree.png.meta",
+      "sha256": "8aedd4b32d13d0f6b0dd37c2ece1a140e68450d23db0d0caeb301dec621da8c0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-gate.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-gate.png",
+      "sha256": "fb953d85bef8fc810ca6008c023d316cfcd66e4541722d62e124ec46f88ec77e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-gate.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-gate.png.meta",
+      "sha256": "e4a913037270acd39ba3f6b3e02ff70733f1687b6a5b8500dc8d1473b4670877"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-residence.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-residence.png",
+      "sha256": "e5b2d51897c98e6b0ece766d52740b1ed6d98e9ce8b9ff86199c1e2859dfdfb3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-residence.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-residence.png.meta",
+      "sha256": "3e6bc4d35e434bd92c811eb37a69161ac958edf4dfe24718b1c1631e7e6e7fcc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-wall-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-wall-east.png",
+      "sha256": "69d5f55af6504c6ffc5496e5d263757c788d58b178fbde988ba95f50e142a58f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-wall-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-wall-east.png.meta",
+      "sha256": "b0f65246b1ab2749d68d48054e52810eccdbab210488e0f6451ffa1990800309"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-wall-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-wall-west.png",
+      "sha256": "9ebf330e6197be7ee232e14cb7e8fa9b81921a4239f2859b58ad71f3f4fb53ec"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/south-wall-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/south-wall-west.png.meta",
+      "sha256": "3c6e8ff187479232ef61b9607bc2142dee8c9c17be0c14627b5df4b93b56f179"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/subject-merchant-building.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/subject-merchant-building.png",
+      "sha256": "3be56323c52ab548b70b0ee3ec9e43d090a740ee6340988f60a28af261126517"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/subject-merchant-building.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/subject-merchant-building.png.meta",
+      "sha256": "7a33f361c2ef4eeca8aa8c0be7cd25e5fe80afa23cc9cd663b5b9e466ca29eb1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/subject-smith-building.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/subject-smith-building.png",
+      "sha256": "2738e86c42e1ef8d0ba95242050d7d5e3461c0aa459b6f533e66ca4e993d5bc6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/subject-smith-building.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/subject-smith-building.png.meta",
+      "sha256": "eb385f5fee0360fa6c26167f691489ac1ee274f7f2992fdc40495d4831d14bd3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tailor-building.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tailor-building.png",
+      "sha256": "5ccbf78cc579ea071939fe98546bf53b8c1c3e077537398edbc0a8e1616d0974"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tailor-building.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tailor-building.png.meta",
+      "sha256": "46f7c3913ce51ee2130633a3c5cb727e09237b638ebee1a556dd21603a09b147"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-ne.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-ne.png",
+      "sha256": "8292b3a44330124281c2d1ac442eef2830565588a79cf0d6b7801281ec49b510"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-ne.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-ne.png.meta",
+      "sha256": "0a1d5fe888245914da037c1a2a1573362efb3c7277fb07a0c574b7754681635b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-nw.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-nw.png",
+      "sha256": "0c1bbae998395ad51662a29ecad0222dbf46e87bea2b8a344e5ac0c3f7285cc5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-nw.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-nw.png.meta",
+      "sha256": "2737dd337ba70107e8790908916ab213118ea18846d2be3494534631470206a3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-se.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-se.png",
+      "sha256": "8f5598da0619ed4aaa63965b359fe414f318c2365ad419ecc046d8bdf1cf4595"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-se.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-se.png.meta",
+      "sha256": "372801d4fd89c841e7faab123e47a67031006de960e4b01f7d2ab405a5c5ee1e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-sw.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-sw.png",
+      "sha256": "0e9f912429a02143990f8507090dbccb324ed276f66a53e56c348764d9664c73"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/tower-sw.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/tower-sw.png.meta",
+      "sha256": "119bf82bc49a44bc6d1d636a8e30a5f9c015e9f42d12b4d81a01fd3380dca002"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-arch.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-arch.png",
+      "sha256": "2cda860998eaa219b3cce1f10b22f3906f35677faea2f908a62945b77535de23"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-arch.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-arch.png.meta",
+      "sha256": "3ea1bc7b9bce0ae0b793e99d37f7e418018f2faca0d211700c69a43d90cc42f5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-front-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-front-east.png",
+      "sha256": "7e218635cd79aaf5c76b81c9674bfec7dd098e372830a7c145e3e97f03e69c79"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-front-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-front-east.png.meta",
+      "sha256": "fe926201879cfcfeeb3e54332082ac30b373d44a2a34dd0f48afdab9141e271a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-front-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-front-west.png",
+      "sha256": "bd79466b16ba06ada440bd40e44fe65da1a9294dc82bc751a1ef976352682744"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-front-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-front-west.png.meta",
+      "sha256": "64eea5e8ce20456b8494952a4eb889817386dd6cc74126635910fff44718bfdb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-potted-pine.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-potted-pine.png",
+      "sha256": "d92042b2fdc7f158435df8a8505b90b049278cc121fbd70e49f9274585d4c1ba"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-potted-pine.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-potted-pine.png.meta",
+      "sha256": "882dc7bfd6a8a277ae90340ca921a4df53b5bc46600438fa180bc2b50ddbd179"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-side-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-side-east.png",
+      "sha256": "f9a268b15ee9c7842de0f7f422a7c07f45647d4476c3b263f77c86341cf5ea3a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-side-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-side-east.png.meta",
+      "sha256": "dcd3f0c67a58c149f127b249f9f1d3f03439ab9fc14d72537152e0d337e1a49c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-side-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-side-west.png",
+      "sha256": "603f6830c665cd66dfbbf999ac7d9a3659e33c6fe38ba70ab893e7659aa440b8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-side-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-side-west.png.meta",
+      "sha256": "21e7c36dd9fc95423777b8419feadd078ec0eb30879aaf1da5f9151429e89539"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-tea-table.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-tea-table.png",
+      "sha256": "4c9124ac46f7a3937d9dc46fe385f6b37e32aaf3b358b21ae5d54bb019300474"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-tea-table.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-tea-table.png.meta",
+      "sha256": "ae55805c3ae893db31b1f703841a9abf18d36010022c7b5b31dc321dca546313"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-wing.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-wing.png",
+      "sha256": "53e42cd99e612b6b51635b8a83a46ca7e5aa1b53f3b84fdfa6a5d0b5b8ce22f3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/vip-wing.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/vip-wing.png.meta",
+      "sha256": "06098132d2d867d91d26105379661fcacc2cbeeb7fb00c46718b1d83b3710402"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/weapon-storefront.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/weapon-storefront.png",
+      "sha256": "21320f391b610946807df7f9839e4b06bb28494234d32d70063caff78692b49d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/weapon-storefront.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/weapon-storefront.png.meta",
+      "sha256": "68e860ed89b7a3ec1a45e8b2347fd6673e265af3ea4a0e1d73ae6c9eedd5c11b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-0.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-0.png",
+      "sha256": "6065e9caa62e3bc76cda45274e1cbd51548e306322b9a81aace8db3254c53d1d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-0.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-0.png.meta",
+      "sha256": "eeb07c206eca944642ecbedf5b42be02ba3bd2a605daccfd1359d6fb31f1927c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-1.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-1.png",
+      "sha256": "6e4c67411124e12360cbd40f5d89c06dba72a889e07a924317e61bbb555e3acf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-1.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-1.png.meta",
+      "sha256": "dbbd774ef164f73b469943f728a4611a353a5b905904c1441c6314397de49efc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-2.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-2.png",
+      "sha256": "61c31da18dc619e0d4fc2c91914e2bceb1256d5bae5f14f6294bcc897fa3045d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-2.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-2.png.meta",
+      "sha256": "563b1169953fefe8e726bed582a05bf7a5c6239afbdd04941c4b8aa96bfa7996"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-3.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-3.png",
+      "sha256": "d44cc2183ff992b6528059f73d006df2e8847a8525ea44978e880322127fb01d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-3.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-3.png.meta",
+      "sha256": "1a4b800fe9bc3a7ffd048864595168049246c6e683870205cad721c54696f376"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-4.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-4.png",
+      "sha256": "9525d92c38a78e5eeb20f0d202fe90d40430bf1c4268e6d1e46e62e2c495f1dc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/west-wall-4.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/west-wall-4.png.meta",
+      "sha256": "65310f8fc03813cc8790fd2c06bc1704d74489404bef1544e1158d764d5dff99"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-east-wall.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-east-wall.png",
+      "sha256": "43821ed833d84c980028678c8545581c5bdf80f14c9c17835646e561963a43f2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-east-wall.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-east-wall.png.meta",
+      "sha256": "144cc15987731bc6333444d655a2652dcfe22748dabeb2c5043102825c70def9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-front-east.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-front-east.png",
+      "sha256": "0c98e1104babf16eb1f7953781031966b4e78205acd11d7df0f0ea8b31c94387"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-front-east.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-front-east.png.meta",
+      "sha256": "432e1a042d726b40e7957932ff00b53d56151ca38dd62ddb04e6f535b41a9ad4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-front-west.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-front-west.png",
+      "sha256": "b0c30c0ff4edea3efda303eab5d80d1f9d9c0763efcdea59885c79e7c5ad2686"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-front-west.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-front-west.png.meta",
+      "sha256": "bb18cd81b29ddb289587f6f38c9ff75f01710bab2696f17ec6dab363703365a2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-kilns.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-kilns.png",
+      "sha256": "e5fb32e276c84f1b3c2d6bf51f1b1c5333fd64f3e41ef286a47c041aca42b82d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-kilns.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-kilns.png.meta",
+      "sha256": "291ab9c618d6a8fa1d010391971528419788883b9f7ef22527bff9b079de0abd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-table-left.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-table-left.png",
+      "sha256": "8c8e9af1fc1de77460c5bae880ccd461f80bc1b531f8d6871b692dd388458ef3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-table-left.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-table-left.png.meta",
+      "sha256": "0bb8a1a2d38dd9a2cdabf9a5de7c5e6497bfd16035c2352c7ce55bd172cb14c6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-table-right.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-table-right.png",
+      "sha256": "144ca2f0348fa766183ecfc2bcf9e476ef2458c23463d30295cf4d60710738de"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-table-right.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-table-right.png.meta",
+      "sha256": "8c78d32d0099146cbf44373108586bec1f8eb2ee6d07a1e1cea40f715c38f282"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-west-wall.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-west-wall.png",
+      "sha256": "2349aabb06d4fd37bb2c66c48fc5ebf1fbdaf0751de19dc6f95b5aaf1f230436"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-west-wall.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-west-wall.png.meta",
+      "sha256": "d90cf6929531ddcab8032993afbbc45ace71bb3a1adb366e5937f0237b36342e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-wing.png",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-wing.png",
+      "sha256": "7550a346f6fc82fc4a0e0b87b80d1c71245d051fbd1b9d63905eb32d32133e17"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-sandstone-replica-20261205/workshop-wing.png.meta",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/textures/workshop-wing.png.meta",
+      "sha256": "6a8fd39cd21e85d51ae0bdb15d5d20f44d7a1727becaa653a708c1fde4aefce2"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "master": "art-source/maps/mengzhong-sandstone-replica-20261205/installed-map.json",
+      "sha256": "00fe39404dd38e92b55a6d3de243ff5ea3452eb3007bba0464d32ea4ae2680e1"
+    }
+  ]
+}

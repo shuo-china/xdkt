@@ -50,7 +50,7 @@ export class EquipmentReplacementPanel {
         for(const n of this.rowNodes){n.active=false;n.destroy();}this.rowNodes=[];
         this.items.forEach((item,index)=>{
             const row=this.skin.image('ReplacementItem-'+item.id,this.content,'tab',0,-STEP/2-index*STEP,552,CELL+8,true);this.rowNodes.push(row);
-            const cell=new EquipmentCell(row,this.skin,'ReplacementIcon',CELL,()=>{});cell.root.setPosition(-272+CELL/2,0);cell.bind(item);
+            const cell=new EquipmentCell(row,this.skin,'ReplacementIcon',CELL,()=>{});cell.root.setPosition(-272+CELL/2,0);cell.bind(item,this.store.equippedSlots(item.id).length>0);
             const textX=-260+CELL,textWidth=84-textX;
             const name=uiText('ReplacementName',row,item.name,textX,22,29,textWidth);name.node.getComponent(UITransform).setAnchorPoint(0,.5);
             name.horizontalAlign=Label.HorizontalAlign.LEFT;name.enableWrapText=false;

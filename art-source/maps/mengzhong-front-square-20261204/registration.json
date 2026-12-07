@@ -1,0 +1,675 @@
+{
+  "revision": "mengzhong-front-square-20261204",
+  "previous": "mengzhong-doorsteps-20261204",
+  "previousSource": "art-source/maps/mengzhong-doorsteps-20261204/registration.json",
+  "mapSha256": "ea89f9dc8a8a45e6fe00843807665cea099ba686b1fe89fa8ca986899a8ca58d",
+  "previousMapSha256": "e213091d69abd873fbd0fe55fd75df8cd5ea775d853721d3ec1487362ad10764",
+  "previousServiceSha256": "f836da4806cfa338e017414d606c260c75f36ea903822cb7d4542f41866718e6",
+  "registry": "d661ac7799dfd50fe0742f9c835f2e56b52a66ea771e8d877ce441ea481fe3b7",
+  "layoutSha256": "c7850d3007ec9ed61b6cb0b0190ff8981ea2b1361dfbf76a0eeaf1792ee5ab4d",
+  "art_source": [
+    "host_image",
+    "existing"
+  ],
+  "route": "built-in image_gen",
+  "estimateUsd": null,
+  "prompts": "prompts.json",
+  "materials": "materials.json",
+  "reference": {
+    "path": "reference.png",
+    "sha256": "03e331194254ead581b8c4c04b8c45251474fc351b572e68620c27ad15344496"
+  },
+  "sources": {
+    "art-source/maps/mengzhong-dragon-square-20261203/dragon-court.png": "621aa3def01eb0c2c45664e0be579ad3ddb93fc881d5eb5e1dc820a95f348182",
+    "art-source/maps/mengzhong-front-square-20261204/originals/courts.png": "29c9f7315855bd842ed4a65f9ca1a0173069391ebd57b33ef4656a98985e39da",
+    "art-source/maps/mengzhong-front-square-20261204/originals/furnishings.png": "b5d912220c18e58861a483245fb9763cd608cf84714620b115f409509ee667e9",
+    "art-source/maps/mengzhong-front-square-20261204/originals/garden.png": "a84751e9eef730ee0667c10050bd71469cd1f7e4e1170c5bdc6364a7ae4ea175",
+    "art-source/maps/mengzhong-front-square-20261204/originals/pavers.png": "a1e22ebb6304d4e686792fe067f39ba5beb9eef8ff409ce43b823c1b8b7d6591",
+    "art-source/maps/mengzhong-front-square-20261204/originals/shops.png": "d03981acd6119f76df806d891fb2b11502037d38e46de6d2ced89120c681210e",
+    "art-source/maps/mengzhong-front-square-20261204/originals/walls.png": "081c070183f3da5f75daccc711c0751f7c9cc2d1ca18bba8e904ac2401f79cae",
+    "art-source/maps/town-ground-layered-calm-20261113/creation/grass-base.png": "31f3da03f7571983a70f7042adf57cd5ffc2fb219c47564b39fd6d6e76391413",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/grass.png": "5624b59e598fa8891e21d3908537b9d9e4b034d4db76ef05c649955b181d1194",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/leaves.png": "5011ea659204da6d807ca9e0424499930326c143f906b264c19893da6e30ea30",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/pebbles.png": "70f697de1a88f5f5e28518c304576e4851d9b6c358c6019d79a3caec0017de22",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-0.png": "e696bec5187e03ba2e084e740bc0920e524db1aa6f0c34ee1d40b369ee1d8199",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-1.png": "d74de2983e3e6bff1739b9bb8199319145e50097925bda78e288da583a4aac12",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-2.png": "5ccdae31f81aee52e080d357b283357895df32fb1c20868419d94b9abf71b0f6",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-3.png": "ad857f3ac6f2c70a1f33d7398851d164ce8f3227a143ca40cd475fb68a2ff0ad",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-4.png": "bac12d15cac74079c567fc8118d5bbe64b96df986da430a3251d93288200935d",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-5.png": "8352fd076665dc9d051f9727409c840ecba742acdc0eeef8ec53bfb0d061d654",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-6.png": "1168c7c06f4d6126688de3e8fda3cd3eca9a05ecfd429e4603e5ed70d7d2a268",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-7.png": "0d1084f4e7520dec88725dddb42676f770ad01bebb02d5aed079060200801234",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-8.png": "a8bdc9c65389f26f13ebb405b4aa83286fd4f83e8f0808935351429df5766831",
+    "art-source/maps/town-road-ground-dressing-20261115/individual/scuff-piece-9.png": "449b9835e057c05341cc3c27cbbe28aa996001c62f59ef60cebdaa9a9a81fe66",
+    "assets/resources/maps/mengzhong-dragon-square-20261203/ground-2-4.png": "266a3ccf4f9b4aade1cb2d0a5503ff3b64c01e92197a1342d393e5134f20d0ff",
+    "assets/resources/maps/mengzhong-dragon-square-20261203/ground-3-4.png": "baf98dfe01ed8303c302e46ea7c3d56752aa5f995caaa0f70c0b0b5d9b3edbae",
+    "assets/resources/maps/mengzhong-dragon-square-20261203/ground-4-3.png": "4213223e30483808d428283995fdfcbaea2accb519551236d65c9861f230885c"
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/directory.meta",
+      "sha256": "7ced0135652ec9e4ea0324acf8e9a266dbbd01bf61f33e9cf8828a076649947e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/weapon-storefront.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/weapon-storefront.png",
+      "sha256": "47d9dc02ce0b551a6ab5f423bc93eb1eda5536b8b0eec984d6cbd8b323511e0a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/weapon-storefront.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/weapon-storefront.png.meta",
+      "sha256": "cd2db29c952092f77119889e283cdaf68679b2d2002dad05984148b1d6471906"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/gemshop-building.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/gemshop-building.png",
+      "sha256": "b6d1a3d832b2f2b3034ce8529032774e96cf9fc80ccb228bab27f95db462f521"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/gemshop-building.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/gemshop-building.png.meta",
+      "sha256": "6f02fbaf284e0d0a489ca2245299b8ece835655405209ac7dc16299c9ea91dc2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/subject-smith-building.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/subject-smith-building.png",
+      "sha256": "8e21a94a0dde4a48c0e713cb0636942d97bdd296dbb0296baa8801c94e8a0bb7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/subject-smith-building.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/subject-smith-building.png.meta",
+      "sha256": "ceff04eb5611a2403831326d8171b1b21bd3e7841c7c7fbc2d886981c0a92bca"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/tailor-building.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/tailor-building.png",
+      "sha256": "4c3f2a54e245f93f001a2493f1339407ea853802e33bc230a444ef6597a2fc51"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/tailor-building.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/tailor-building.png.meta",
+      "sha256": "3389c59fdba244f1655605056fd7dc534e9ef22668d37b843c90cb1466aff916"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/cottage-west.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/cottage-west.png",
+      "sha256": "6c96b6bee5f2f9a9faf00af6df2ef9ae786c6a30b0b573b050e8df965ba5b042"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/cottage-west.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/cottage-west.png.meta",
+      "sha256": "fa28fbf3f63cd04c8567676ab329480cf3fd963bfeed6a6173cf50b4cf483f1e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/cottage-east.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/cottage-east.png",
+      "sha256": "e7885fde3e94cdab94e6eedda8b75b683a5bbdd7e4bc8d13e5a134fe073a772e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/cottage-east.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/cottage-east.png.meta",
+      "sha256": "a8b46f7c12986b524cb0f45a8284980f6754554a060ec1ec736eed3bf31fdab4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/subject-merchant-building.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/subject-merchant-building.png",
+      "sha256": "8947050dbd81a495be6423d61effaf7e82e36f1c5278fb41d27f3784f9953d62"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/subject-merchant-building.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/subject-merchant-building.png.meta",
+      "sha256": "94282da6a31d098e3f7d01e9e96cbc5182c2a0e0f8dd2d489b215f30f128f9d6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/front-gate.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/front-gate.png",
+      "sha256": "a2d5fd613feaa38fe971b13afe651c7ddd6ba0d7f021c971a8f8b63611b93698"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/front-gate.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/front-gate.png.meta",
+      "sha256": "11ca2212e6c5feb16aaf693cc278ac86fa03113409e2aa6ffacdcefd268a0ea1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/horizontal-wall.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/horizontal-wall.png",
+      "sha256": "36caac7513ced021d81814b9e57e2a1b8bdc3dd6acc7bc85e92f21e4c09ba737"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/horizontal-wall.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/horizontal-wall.png.meta",
+      "sha256": "9fab23b5181965bb793d7b602cca706b8ac12895f0f932cb1c45d9948daa379f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/vertical-wall.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/vertical-wall.png",
+      "sha256": "9347be3c0607ab7d7f151b5007a4a261acfea349ef6e4033eed300955cfd60ab"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/vertical-wall.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/vertical-wall.png.meta",
+      "sha256": "a6e3d083e5f35408c80d38bbcbed430aae31911f5cc457f884c951fe185093b9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/corner-tower.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/corner-tower.png",
+      "sha256": "453b9d67736ba8dfb942371aae703531f389ebc57cf989edbbae7b266eba28a1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/corner-tower.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/corner-tower.png.meta",
+      "sha256": "67f149bd4e3428e569f5ee3e93842ca63903e58a374ce2d20a08d04319732ac4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/side-gate.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/side-gate.png",
+      "sha256": "9cda8efd615888dcf8495574b4e5d0e6f1caec9d0b2159ca7c96dd714f63039d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/side-gate.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/side-gate.png.meta",
+      "sha256": "37af2a97f7debe556e2318bae1ffe7a62e319931dce5b8a4467f91631c4aa62c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-wall-h.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-wall-h.png",
+      "sha256": "63b4e96a8eba2a70dbd4fc2773b9a2d2eb81dffdc0f3eb94a9493690d325b42d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-wall-h.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-wall-h.png.meta",
+      "sha256": "6b587f49239c7218ab2e3fe88115466fcc130f120da3ec786ee9917d02dec567"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-wall-v.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-wall-v.png",
+      "sha256": "91dee55684465ee33662bc1a117211c1ec8e6a625c74d91e54b9d64545ca8aed"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-wall-v.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-wall-v.png.meta",
+      "sha256": "2c0001bf2b29642e4d8d27b4aac4ae0ab0556d30e2c31c6f3bdf492e072a1663"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-gate.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-gate.png",
+      "sha256": "b57fa3792f6d688d98271d8feded390125ccc9e6d6d3145bb749481e2811706a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/yard-gate.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/yard-gate.png.meta",
+      "sha256": "afa92adf313e75d49f8ffbf858cbed405f717c44a2c30d41698f739c043703e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/stone-lantern.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/stone-lantern.png",
+      "sha256": "112e23739efe869fe96df932f3c473f5cce91715ce3a8bfe531905553df5a556"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/stone-lantern.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/stone-lantern.png.meta",
+      "sha256": "7494676296b5394ef688e24823a36a6ed269202e9915c61ab2eb8291e0053773"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/town-noticeboard.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/town-noticeboard.png",
+      "sha256": "93ce73404af02746c7bf6799550a3a5a6ab5641af31bdfb542c158e36baaed61"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/town-noticeboard.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/town-noticeboard.png.meta",
+      "sha256": "747af8805a3bbf8178da727a0feda7b5fa41081f60d31b7906e07762b43a69fc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/supply-cart.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/supply-cart.png",
+      "sha256": "0197a4a965e2a9cb6c10fe40918d8fbfe3127f18fb93536528ac7f008fb7725f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/supply-cart.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/supply-cart.png.meta",
+      "sha256": "35f3720ab2d9ed638acae9e4bcf99d2e94c71069a5e9f0f0669bf2e38a8de7e6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/flowering-plum.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/flowering-plum.png",
+      "sha256": "811224df26c033a2295a279c23513aab0dd5d0878634dba8b6202fe8d413b4d5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/flowering-plum.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/flowering-plum.png.meta",
+      "sha256": "d947c3a5753a04c115af4fa440fe201b78e036da946151cd107b0d4a0f97cdad"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/side-kitchen.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/side-kitchen.png",
+      "sha256": "923d1a78277c3ffd6757ae8227a326798562577c81e32287f7011450fd9e073f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/side-kitchen.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/side-kitchen.png.meta",
+      "sha256": "a187c070e9804340b573e69d69ebfaa0f9f62dee2b82e275739bf3eb144c7c56"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/tea-table.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/tea-table.png",
+      "sha256": "84565f68f95e99d791acb7620102f080208be49ff71932834346ac1cbbbc3510"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/tea-table.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/tea-table.png.meta",
+      "sha256": "e2f28db438f853a314aa93bcc4944547337d04b238fb48b9c881c00bc6d55e11"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ruby-worktable.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ruby-worktable.png",
+      "sha256": "a949c62645a4f01827d197be60394415e9bf563e9af57af63cc96614883f1d90"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ruby-worktable.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ruby-worktable.png.meta",
+      "sha256": "f8e6720914c3ff4dcb04e68c56c649adcd734b1229acac169956b0555b262d2d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/bamboo-pots.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/bamboo-pots.png",
+      "sha256": "13e5e054a724f59ea526bc2e50228833d75518f3834d56ff4531b341fa552cb8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/bamboo-pots.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/bamboo-pots.png.meta",
+      "sha256": "d64d4da472910e7cbb8bd8855993b3d1ebdf144aa00ab139fd5028c611abe001"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/pond-main.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/pond-main.png",
+      "sha256": "112eb326ecb97e99ce1f2e53988e384cde63330eb52cc86fe27c148873ca79c4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/pond-main.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/pond-main.png.meta",
+      "sha256": "de83903a2dd9de2e3b70caa0e455e0225d1319c56257eb5d1cbf43b0e6b38a1f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/pond-small.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/pond-small.png",
+      "sha256": "674b43f04e7cdd828473e79ba82c3ac3cfbd2a127919bc7ac7b20497d08c83d5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/pond-small.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/pond-small.png.meta",
+      "sha256": "bd7d7ea93f28f3bc57fe14ddf8a4e4522b310d74d1a19a4214f5aa3c7af2696f"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-0.png",
+      "sha256": "440b5cfe473799c009e5c5c2c142b8690d2dc674b06c5caaa4b10d00182a6423"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-0.png.meta",
+      "sha256": "410664a817afe6f1baed921bee160514b080d544841f7558f3394888a16ebf60"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-0.png",
+      "sha256": "531addc8bde5ee4888fb8f6972898a673f633fa0da6a6c288bde5842f60a1849"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-0.png.meta",
+      "sha256": "31c254d0ae163444c297997546f75ec7e882de93c5b326f95f043deee1605f7d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-0.png",
+      "sha256": "4fcfe36f8534ff839f54298fbb76b0ef1bad5bd3ad53417aaf9c6f0eb8615fef"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-0.png.meta",
+      "sha256": "3c4b1d873f67518ad812db4220ca715ef5067f280a4f3b5fec33b045786f7ef4"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-0.png",
+      "sha256": "b290a6f4b52fc04bd388549e2a1290a84dee372db3024480e52523cecf4d9116"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-0.png.meta",
+      "sha256": "ec73a546c6afe1a43f4ae73f836b6b84a673234780800fbe62e8e737c391b0d3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-0.png",
+      "sha256": "ecc2e93c306b7aafa25d4c885b23fa51f265aa2c1036b1e012f17adf7272fb1d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-0.png.meta",
+      "sha256": "9f91d695ced3df44c0f0691b88b33fadee25f580075553d08e3fb040e61dcf80"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-0.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-0.png",
+      "sha256": "5b7d1f1039eea8ab6bf3b34bd24de172d4b1720709743192598fb74c8d351808"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-0.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-0.png.meta",
+      "sha256": "1ffccae75c45b47a79db39b13582a691948e0125cdfecff9bab71cba39e73981"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-1.png",
+      "sha256": "989f9348bd146fdc87487d04825fb01d89560ac470b7bbae8abf4d899fe6eecc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-1.png.meta",
+      "sha256": "184e46fc13ed4c70084b55d4894a2c913c270cedc8bab5b56affe98ed24564e7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-1.png",
+      "sha256": "44548ffbb0abd41f73f252a5ea1b4b8cc9f7caf26203fab2facb40e9aab2c940"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-1.png.meta",
+      "sha256": "a04bff3eb9e1d28643fe80d96bfcac2e23d40bb07f9cd7cc4ded602e1a6dcfd8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-1.png",
+      "sha256": "77595c5190519cafd3dd53406cbee71c12d7a8bb78549565b536b6f10d28b7e0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-1.png.meta",
+      "sha256": "7f8ffd2250a33038fdb95e5a2f05bf44f6b6d0bad71f5a0b99fa01234ef4a726"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-1.png",
+      "sha256": "229ac3dd8b66b977d2a90fd9738c9b71944a53559bc344c25bc1050ec2e6c535"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-1.png.meta",
+      "sha256": "8bfc4bce42161d15cf041ad667913a0680f0b72f730de2059873c9658f44aae0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-1.png",
+      "sha256": "92e2fed743d3d11a305fcfea6969c46639b5afcb6cc19b5fec003215a7e032fe"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-1.png.meta",
+      "sha256": "182516479aff3d474c6da33a0a106475e0013727b4c0b4b6c8979acf8d44f24c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-1.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-1.png",
+      "sha256": "f44f6512d82b89920b2e4aaf3032eea72b43cbc81414802a5f2b322549c655d8"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-1.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-1.png.meta",
+      "sha256": "0807b5e9e2a4b088a31f4152e0f480e13d07dae8cfc2bdb90fac43fbe9424d8e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-2.png",
+      "sha256": "546135ad2fb192c0a5899489c5d414bfbb8b66b078e414fc78ca0462f1dfd514"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-2.png.meta",
+      "sha256": "8e8503cba84fde048a4c48da8c44ca0d64caa6ae551ae1506fee2d147e39047c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-2.png",
+      "sha256": "cb5b09ef8b519f7755fb0821637be3cba7a2db75b04e8760f915ac391e020a3a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-2.png.meta",
+      "sha256": "c69148cd4502fa4ead02d79e41dc58587d017cca442c3b066f2280b25d57bb4a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-2.png",
+      "sha256": "2adc105ee59822f28bc347d8bf4edf9a610e2c925cd2c406a0bf10e11ca89f90"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-2.png.meta",
+      "sha256": "9dd69dd70f060a64774c539a1aaa75c70b2808fdd958a213a4273f08db65188a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-2.png",
+      "sha256": "2fb22b11719bc2588fccbbc73d9fa0f95d2e0820d640ad64159e7f8a57247788"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-2.png.meta",
+      "sha256": "318ece5eaff3a016e13b2a307d1c70218eca5e5d6fb6cc2c82cfcce2726004e3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-2.png",
+      "sha256": "9e26ff120dd14d6e268157ad8a912e1f796e12dc2025b8cb0a5870113839923a"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-2.png.meta",
+      "sha256": "dc5569f15f26cead44eebb1731b83de7df8dbca565008c4fdc12fc7e7b567caf"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-2.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-2.png",
+      "sha256": "28f6c2397eead0ed1c281ae760ba80be1db2f618213ec7563ee5f0bdcddd16e5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-2.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-2.png.meta",
+      "sha256": "3922997d94f1f1efa748548cf21849c334b96c66aaea2f7726c3ffb6fbfa061b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-3.png",
+      "sha256": "1ce2bba105518c9f8000586e872d4c6b2c5758ad1472bc4553c14154f8062bbd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-3.png.meta",
+      "sha256": "add6a086477de85f3dc98159ffb6f9cdb26ff578775e4382d5da48be9e63dfeb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-3.png",
+      "sha256": "7739c48de7efc3dbf35211ff87b09e51375f2899fac094db407fe2a1d2c4100d"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-3.png.meta",
+      "sha256": "0681c83714f96585c013153f56ee57cf4d6273cb203ae7b187cb2a800040d91e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-3.png",
+      "sha256": "0238ce98fb70fc1fcfc34bedc875e38dd09f9eb36a5c4ffb993bfc6b5c33c0fa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-3.png.meta",
+      "sha256": "dfa453d1cc438e82423f5abad6491ad1a17fea9e17338fdc291b5c170c9895e2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-3.png",
+      "sha256": "2cef48a6547bb7acd865106b0cea98fad9b3ac9070ef3b926c4bfe0af0d2ee2b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-3.png.meta",
+      "sha256": "53bfe1cfabe55e03e442d47fbc4ee74055f592fe22cd346dd9e64530490c20c6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-3.png",
+      "sha256": "929f5debcfde2238c3bc897b414d3bc442a27d04d0557bf223c4bb22741de83b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-3.png.meta",
+      "sha256": "fbffb6190cce9470876affd9a9c6f92b819690879709cd10c2189b444b0a7772"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-3.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-3.png",
+      "sha256": "a7759e2b7ed823d2cdc1de60fee2ce6b3680ca16a311dc5e1abc18301a66b1c0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-3.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-3.png.meta",
+      "sha256": "b3bc2ce7f63e4c1dc35aec538f150b6fecd6c424e0613ecba1962dd356b26ebd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-4.png",
+      "sha256": "f4854ff3c074a01a83cbcc7dc8e5146b720c0f279725de1ac00484067ea4e387"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-4.png.meta",
+      "sha256": "9c718766d63711cece29ebede4946a0148635f44a810438c870170827fdddc9b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-4.png",
+      "sha256": "fac7120624aa1fdeed2b05eb2bf5c74968862cdbfcc284a2f24ccc9f97117e5e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-4.png.meta",
+      "sha256": "fe2ceb3a70b16a9c71a7fa695e8c622ea2a27048c02f65141fe53aa44c174ea6"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-4.png",
+      "sha256": "085a6cba7336aacab960dabd6553799b444fc4ebd68f5f62d5ae2bb035902ab2"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-4.png.meta",
+      "sha256": "30044764a818e901115c4cb0d9054fa0f8cbae454a02f92f1eb4716da2cb7c2e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-4.png",
+      "sha256": "c4aa2881559a773daa54733ffc1b970a0f920adb0250640ed3e0c6ea65c0ea1c"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-4.png.meta",
+      "sha256": "22927269e3432d91de9279603995967272b28406aa3951b83bd9dfecb2b079d7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-4.png",
+      "sha256": "b2d6f5d8e9517b19cad50e6de2f4bec4f8771f9fa3b8b75557bed9296f3e828e"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-4.png.meta",
+      "sha256": "2a35c151f03636102cdca7d811364b7830e382abeee748bacabd66c6963a51d7"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-4.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-4.png",
+      "sha256": "110931e72b4936b5b89d78fee0e15ceb87aaff8ad1bc821518473208783d1fcd"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-4.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-4.png.meta",
+      "sha256": "80718a10e478d7a5164d0a43483efbecf1236494c0dfff98bec4134e025f3812"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-5.png",
+      "sha256": "945a312a450482f219e48a6855df391cb6062bde6e30e5340542b363dee40c0b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-0-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-0-5.png.meta",
+      "sha256": "12a2de4fc977ed695fb3d36e07ed52215f9c678d879936ee7e74de149a86c4f1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-5.png",
+      "sha256": "ad0c918eacd7873f8b1de0312377009e018c11670e84c1af2b5de62f04572a64"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-1-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-1-5.png.meta",
+      "sha256": "aa811b9cfdeeef70f7da280d342a7712f5df30bb9366d2fca4bab599acdc2df0"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-5.png",
+      "sha256": "2f08d059f06ad85b5ecd8eb46283d0ccf8a55a708672be755558f513b2974890"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-2-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-2-5.png.meta",
+      "sha256": "ed8bc409ad05d9e469c514135785a826e4748051ab29477bf1697eb1e4c6f568"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-5.png",
+      "sha256": "ec82749d0a3098d75b88afc0dc9f2418bef5081d0633dc3186f3434b70cd72f1"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-3-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-3-5.png.meta",
+      "sha256": "42e4ac03714de9153971c7115f59230d9e320d859630d536cf449942fb08c8fc"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-5.png",
+      "sha256": "5b3263d35fbc1b0bef4801c45746136538a6dcfd8d0ab2e63ecccdef6e66fd38"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-4-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-4-5.png.meta",
+      "sha256": "22b6b502d92cda1ee87c61c8aea03907eb9b537e6a0bb193b248fb6547427af5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-5.png",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-5.png",
+      "sha256": "740c12f460d0e518e3a1e31d8731bd4d3427f3ed06ea212cc62fb3b23a8b0243"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-front-square-20261204/ground-5-5.png.meta",
+      "master": "art-source/maps/mengzhong-front-square-20261204/textures/ground-5-5.png.meta",
+      "sha256": "702f8f28755440573ec7fc030c84a4943323eafa1d3576411c3b9c7b91051faa"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "master": "art-source/maps/mengzhong-front-square-20261204/installed-map.json",
+      "sha256": "ea89f9dc8a8a45e6fe00843807665cea099ba686b1fe89fa8ca986899a8ca58d"
+    },
+    {
+      "runtime": "assets/resources/data/mengzhong-npcs.json",
+      "master": "art-source/maps/mengzhong-front-square-20261204/services.json",
+      "sha256": "602e9670b97529f41924484e8d6623c8bcbaf59e44fd258bc360f25ff80f64df"
+    }
+  ]
+}

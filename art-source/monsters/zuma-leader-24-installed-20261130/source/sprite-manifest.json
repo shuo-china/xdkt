@@ -1,0 +1,111 @@
+{
+  "character": "Zuma Leader #24",
+  "canvas": [
+    432,
+    310
+  ],
+  "anchor": [
+    190,
+    282
+  ],
+  "idleBodyHeightPixels": 232,
+  "note": "Portable review export. Match final game scale to native D2 body height before import; the requested attack is zuma24-d2-attack, not either ground-slam revision. Graphics only.",
+  "actions": {
+    "idle": {
+      "frames": [
+        "frames/idle/00.png",
+        "frames/idle/01.png",
+        "frames/idle/02.png",
+        "frames/idle/03.png",
+        "frames/idle/04.png",
+        "frames/idle/05.png",
+        "frames/idle/06.png",
+        "frames/idle/07.png"
+      ],
+      "frameMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        "frames/walk/00.png",
+        "frames/walk/01.png",
+        "frames/walk/02.png",
+        "frames/walk/03.png",
+        "frames/walk/04.png",
+        "frames/walk/05.png",
+        "frames/walk/06.png",
+        "frames/walk/07.png",
+        "frames/walk/08.png",
+        "frames/walk/09.png"
+      ],
+      "frameMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": true
+    },
+    "attack": {
+      "frames": [
+        "frames/attack/00.png",
+        "frames/attack/01.png",
+        "frames/attack/02.png",
+        "frames/attack/03.png",
+        "frames/attack/04.png",
+        "frames/attack/05.png",
+        "frames/attack/06.png",
+        "frames/attack/07.png",
+        "frames/attack/08.png",
+        "frames/attack/09.png",
+        "frames/attack/10.png",
+        "frames/attack/11.png"
+      ],
+      "frameMs": [
+        70,
+        75,
+        70,
+        60,
+        80,
+        60,
+        50,
+        45,
+        80,
+        110,
+        85,
+        65
+      ],
+      "loop": false
+    },
+    "death": {
+      "frames": [
+        "frames/death/00.png",
+        "frames/death/01.png",
+        "frames/death/02.png",
+        "frames/death/03.png"
+      ],
+      "frameMs": [
+        100,
+        150,
+        160,
+        330
+      ],
+      "loop": false
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "revision": "mengzhong-perimeter-redraw-20261205",
+  "art_source": "host_image",
+  "sourceArt": "art-source/maps/mengzhong-perimeter-redraw-20261205/perimeter-atlas-original.png",
+  "sourceSHA256": "3e5ea55c7151525c9e3090c092994ec1e3a92e4d1e2de65fe01a50384b858e0a",
+  "verticalSourceArt": "art-source/maps/mengzhong-perimeter-redraw-20261205/vertical-atlas-original.png",
+  "verticalSHA256": "1861d24351f19e98718eca6fe89ec1e0d74d3b9c5ff1cfb11fbbece685db75dc",
+  "assets": {
+    "north-wall-east": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/north-wall-east",
+      "width": 1392,
+      "height": 111,
+      "sha256": "5887dc0f6ed0930c5d750f008f3975caf68972240024a1f31d5dbe83a5ef212e"
+    },
+    "north-wall-west": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/north-wall-west",
+      "width": 1392,
+      "height": 117,
+      "sha256": "551723f3ed594ab03ef921d3387dec27a2698f926072bd66d2859b33d9b83efa"
+    },
+    "tower-nw": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/tower-nw",
+      "width": 135,
+      "height": 204,
+      "sha256": "bd80293044ad8d1c2bf07304c369c3ba2f05f900aaec8e617decf9e7db921125"
+    },
+    "tower-ne": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/tower-ne",
+      "width": 156,
+      "height": 201,
+      "sha256": "bcd297bbc2a17fb737624137d8e12ee72682f29e772b5173898dc9606fcfb65f"
+    },
+    "north-gate": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/north-gate",
+      "width": 435,
+      "height": 333,
+      "sha256": "311e0f6c950fccee07fa9409a2d225392769ff1b533f11755777e21c7ccb552c"
+    },
+    "south-wall-east": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/south-wall-east",
+      "width": 1413,
+      "height": 138,
+      "sha256": "5ce6d35e3c477c4f6c6f278224c01f4dffd2b3e7f0e94ec0dc66d39020ed033a"
+    },
+    "south-wall-west": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/south-wall-west",
+      "width": 1419,
+      "height": 138,
+      "sha256": "51e539d878a1d9d94f68ecdb8894ea30c7536b99ecae921260036793abbb0f4d"
+    },
+    "tower-se": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/tower-se",
+      "width": 171,
+      "height": 297,
+      "sha256": "89136fed15cbbaec06b021e8a8bc5a3a63429f3cc926c51cc1caabb577739b30"
+    },
+    "tower-sw": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/tower-sw",
+      "width": 171,
+      "height": 297,
+      "sha256": "1ff0febfa6688bf36efd086a170e369213f718a9ec8b56c879897ffd837f639f"
+    },
+    "south-gate": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/south-gate",
+      "width": 513,
+      "height": 387,
+      "sha256": "40ad47d589d8ace5d4aed6754d71f9e22704b633f7a624d74628164ad70f0d60"
+    },
+    "east-wall-0": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/east-wall-0",
+      "width": 81,
+      "height": 625,
+      "sha256": "e1ff36a19de4d5527e2518aa2db40752c158ff13f2c15e1bdb8e96fc3b437974"
+    },
+    "east-wall-1": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/east-wall-1",
+      "width": 81,
+      "height": 592,
+      "sha256": "0e1575dc2fa5043333a9fdaa636f220ec0ba0257f827c5745f3b86d090f04310"
+    },
+    "east-wall-2": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/east-wall-2",
+      "width": 81,
+      "height": 499,
+      "sha256": "4c9d1cc352ff4c90f2cf4e62db980911821f377c8efceb6f5cac2aa297fd2db5"
+    },
+    "east-wall-3": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/east-wall-3",
+      "width": 81,
+      "height": 583,
+      "sha256": "fed36b93ce0f4359977a40b8b86cda7606b3792f2da07854b73912a0adfd5356"
+    },
+    "east-wall-4": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/east-wall-4",
+      "width": 81,
+      "height": 715,
+      "sha256": "4fc7b119aaf4e34faec84f0a575fe3aa4f8733e31ba7f48d8b31287612278269"
+    },
+    "west-wall-0": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/west-wall-0",
+      "width": 81,
+      "height": 625,
+      "sha256": "6f1962b42fc90895bdc563619a99bc21b865f656b5eb35073210752c76f24958"
+    },
+    "west-wall-1": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/west-wall-1",
+      "width": 81,
+      "height": 592,
+      "sha256": "40bca7eb7d67aaeddb901559d64dfb308c84a675d7701b2bf1b341ed97e5c398"
+    },
+    "west-wall-2": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/west-wall-2",
+      "width": 81,
+      "height": 499,
+      "sha256": "38555b27b22bf9c4e82f18ab581f5d0c6c21ce57d6b5a8f785d461834df671aa"
+    },
+    "west-wall-3": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/west-wall-3",
+      "width": 81,
+      "height": 583,
+      "sha256": "b64056a0fa8ab909065c38efb9b0ba56155196aeffc8883f03a9c12c78971de8"
+    },
+    "west-wall-4": {
+      "texture": "maps/mengzhong-perimeter-redraw-20261205/west-wall-4",
+      "width": 81,
+      "height": 715,
+      "sha256": "39bee899c41cca6fd3bd20325d647ffdb625aacf1e14fe2e2837f1f3309b6f24"
+    }
+  },
+  "propPatches": {},
+  "extraction": {
+    "tower": [
+      1065,
+      11,
+      345,
+      665
+    ],
+    "gate": [
+      66,
+      12,
+      948,
+      656
+    ],
+    "vertical": [
+      1448,
+      637,
+      47,
+      359
+    ],
+    "horizontal": [
+      43,
+      802,
+      1297,
+      161
+    ]
+  },
+  "verticalPeriod": [
+    73,
+    347
+  ],
+  "candidates": [
+    [
+      "tower",
+      160876,
+      [
+        1065,
+        11,
+        345,
+        665
+      ]
+    ],
+    [
+      "gate",
+      474195,
+      [
+        66,
+        12,
+        948,
+        656
+      ]
+    ],
+    [
+      "vertical",
+      16391,
+      [
+        1448,
+        637,
+        47,
+        359
+      ]
+    ],
+    [
+      "horizontal",
+      188480,
+      [
+        43,
+        802,
+        1297,
+        161
+      ]
+    ]
+  ]
+}

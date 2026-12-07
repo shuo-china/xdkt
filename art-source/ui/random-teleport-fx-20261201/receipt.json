@@ -1,0 +1,73 @@
+{
+  "art_source": "host_image",
+  "tool": "image_gen",
+  "model": "not reported by host",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sourceSHA256": "30f259aade1c770e359dfe3f589bdbc6712254bab74ba3106e4a91c0818ef095",
+  "runtime": "assets/resources/art/random-teleport-effect.png",
+  "runtimeSHA256": "82b8febfcbcf0fd0f649f47ab5e205c53a2371219c1859180ec6c38f978120f6",
+  "frameSize": [
+    256,
+    120
+  ],
+  "groundAnchor": [
+    0.5,
+    0.32
+  ],
+  "reference": [
+    {
+      "file": "TeleportEffect_0_2065026364326095860.png",
+      "sha256": "42f51e45429fe85d1eb2d3214b06795c07d7753f538fe631a03d807f4165fc10"
+    },
+    {
+      "file": "TeleportEffect_1_2354228471759842292.png",
+      "sha256": "48092201009175255c61b0cbc2d4b411a8276c47d1cd777c45900e741f215781"
+    },
+    {
+      "file": "TeleportEffect_2_3256958177466788852.png",
+      "sha256": "642b6b885f00f10816e61e862b37d30feb946cda56fd0509c805406813b5bb32"
+    },
+    {
+      "file": "TeleportEffect_3_-1565512169454883852.png",
+      "sha256": "0f6505b21284e38da51e4a8fa379fa648f6288f249632545d22188f8da61494a"
+    },
+    {
+      "file": "TeleportEffect_4_7901737380890881012.png",
+      "sha256": "df96df7d758f2ef562dd0f64c9d906122c573d86cf1fe9ad8aad8718b565304c"
+    },
+    {
+      "file": "TeleportEffect_5_6035945886827949044.png",
+      "sha256": "9bf26c5fae4b851659fb21ae864df3e1fa350473ce99506b8970237bac619a98"
+    },
+    {
+      "file": "TeleportEffect_6_7329390453355981812.png",
+      "sha256": "159d48354d32f603b35ea645a6fdc3d6dcb77eb6f235d9d27c6620c4d1771467"
+    },
+    {
+      "file": "TeleportEffect_7_1604268753893141492.png",
+      "sha256": "642de946b07098da2bc9398dabd7bf2e57daeceb6e2c6d16c58b60b40ef68694"
+    }
+  ],
+  "externalApiCalls": 0,
+  "sourceFrameCrop": [
+    43,
+    340,
+    540,
+    253
+  ],
+  "alphaFloor": 4,
+  "removedLowAlphaPixels": 2461,
+  "displayWidth": 144,
+  "departureMs": [
+    70,
+    105
+  ],
+  "arrivalMs": [
+    75,
+    85,
+    120
+  ]
+}

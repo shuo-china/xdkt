@@ -1,9 +1,9 @@
 import { previewPixelDensity } from './DisplaySettings';
 import { equipmentIconLayout, equipmentTier } from './EquipmentPresentation';
-import { Color, Graphics, Label, Mask, Node, ScrollView, sp, Sprite, UITransform, Vec2 } from 'cc';
-import { detailEnhancementLevel, weaponAffixCount } from './EquipmentDetailModel';
+import { Color, Label, Mask, Node, ScrollView, sp, Sprite, UITransform, Vec2 } from 'cc';
+import { detailEnhancementLevel, hasExceptionalAttributes, weaponAffixCount } from './EquipmentDetailModel';
 import { EquipmentItem, EquipmentStore, ItemKind } from './ProjectUIState';
-import { equipmentLevelBadge, PopupSkin, setEquipmentLevelBadge, tap, uiNode, uiText } from './PopupSkin';
+import { PopupSkin, tap, uiNode, uiText } from './PopupSkin';
 import { OutfitBackAccessory } from './OutfitBackAccessory';
 import { createOutfitSkeleton, replaceOutfitSkeleton } from './HeroAppearance';
 import { backpackColumnX, backpackEquipmentIconLayout, BACKPACK_GRID_COLUMNS, BACKPACK_GRID_CELL, BACKPACK_GRID_STEP, BACKPACK_GRID_WIDTH } from './BackpackIconLayout';
@@ -13,7 +13,7 @@ export const KIND_NAMES:Record<ItemKind,string>={weapon:'武器',outfit:'衣服'
 
 
 export function bindEquipmentArt(skin:PopupSkin,frame:Node,icon:Node,item:EquipmentItem,size:number,fitVisibleSubject=true){
-    frame.getComponent(Sprite).spriteFrame=skin.frames[equipmentTier(item).frame];
+    frame.getComponent(Sprite).spriteFrame=skin.frames['gear-'+equipmentTier(item).frame];
     bindEquipmentIcon(skin,icon,item,size,fitVisibleSubject);
 }
 
@@ -25,52 +25,70 @@ export function bindEquipmentIcon(skin:PopupSkin,icon:Node,item:EquipmentItem,si
     icon.setPosition(geometry.x,geometry.y);icon.angle=geometry.rotation;
 }
 
-/** The mount sits inside the painted rim. Its width follows the actual one-, two- or three-bead artwork. */
-export function bindWeaponAffixMount(skin:PopupSkin,parent:Node,item:EquipmentItem|null,size:number,bottom=-size*.425){
-    const count=weaponAffixCount(item);
-    let mount=parent.getChildByName('WeaponAffixMount');
-    if(!count){
-        if(mount)mount.active=false;
-        return;
+export class EquipmentBadges {
+    private lock:Node;
+    private worn:Node;
+    private level:Label;
+    private affixDots:Node[]=[];
+    constructor(private skin:PopupSkin,private parent:Node,private size:number){
+        this.lock=skin.icon('EquipmentLocked',parent,'gear-lock',-size*.313,size*.317,size*.207);
+        this.worn=skin.icon('EquipmentWorn',parent,'gear-worn',-size*.32,-size*.317,size*.222);
+        const levelSize=size*.19*1.08;
+        this.level=uiText('EnhancementLevel',parent,'',size*.42,size*.416,levelSize,size*.58,Color.WHITE);
+        const bounds=this.level.node.getComponent(UITransform);
+        bounds.setAnchorPoint(1,1);bounds.height=levelSize;
+        this.level.font=skin.equipmentLevelFont;this.level.isBold=false;this.level.lineHeight=levelSize;
+        this.level.enableWrapText=false;this.level.horizontalAlign=Label.HorizontalAlign.RIGHT;
+        this.level.verticalAlign=Label.VerticalAlign.TOP;
+        this.bind(null,false,0);
     }
-    const frame=skin.frames['weapon-affix-mount-'+count];
-    if(!mount){
-        mount=uiNode('WeaponAffixMount',parent);
-        const sprite=mount.addComponent(Sprite);
-        sprite.sizeMode=Sprite.SizeMode.CUSTOM;sprite.trim=false;
-        mount.getComponent(UITransform).setAnchorPoint(.5,0);
-        mount.setSiblingIndex(parent.getChildByName('EquipmentIcon').getSiblingIndex()+1);
+    bind(item:EquipmentItem|null,equipped:boolean,level:number|null=item?detailEnhancementLevel(item):0,showLock=true){
+        this.lock.active=showLock&&!!item?.locked;
+        this.worn.active=!!item&&equipped;
+        this.level.node.active=!!item&&level>0;
+        this.level.string=this.level.node.active?'+'+level:'';
+        const count=weaponAffixCount(item)||(hasExceptionalAttributes(item)?1:0);
+        // Start at the original right-hand anchor; additional dots extend to the left.
+        const step=Math.min(.166,.48/Math.max(1,count-1)),scale=step/.166;
+        while(this.affixDots.length<count){
+            const index=this.affixDots.length;
+            this.affixDots.push(this.skin.icon('EquipmentAffixDot-'+index,this.parent,'gear-affix-dot',0,0,this.size*.15));
+        }
+        this.affixDots.forEach((dot,index)=>{
+            dot.active=index<count;
+            if(dot.active){
+                dot.setPosition(this.size*(.332-index*step),-this.size*.349);
+                dot.setScale(scale,scale,1);
+            }
+        });
     }
-    mount.active=true;mount.getComponent(Sprite).spriteFrame=frame;
-    const height=size*.15;
-    mount.getComponent(UITransform).setContentSize(height*frame.rect.width/frame.rect.height,height);
-    mount.setPosition(0,bottom);
 }
 
 export class EquipmentCell {
-    readonly root:Node;private icon:Node;private selected:Node;private placeholder:Node;private level:Label;
+    readonly root:Node;private icon:Node;private selected:Node;private placeholder:Node;private badges:EquipmentBadges;
     item:EquipmentItem|null=null;
     constructor(parent:Node,private skin:PopupSkin,name:string,readonly size:number,private select:()=>void,private fitVisibleSubject=true,relativeScale:number|null=1){
-        this.root=skin.image(name,parent,'empty',0,0,size,size);tap(this.root,()=>this.select());
+        this.root=skin.image(name,parent,'gear-empty',0,0,size,size);tap(this.root,()=>this.select());
         // A grid that scales its viewport already sets the visible size of every cell.
         if(relativeScale!==null)skin.registerEquipmentFrame(this.root,size,relativeScale);
         this.icon=uiNode('EquipmentIcon',this.root);this.icon.addComponent(Sprite).sizeMode=Sprite.SizeMode.CUSTOM;
         this.selected=uiNode('Selected',this.root,0,0,size,size);this.selected.active=false;
-        const outline=this.selected.addComponent(Graphics);
-        const x=-size*.45,y=-size*.43,width=size*.90,height=size*.86,radius=size*.12;
-        outline.lineWidth=size*.064;outline.strokeColor=new Color(35,57,91);
-        outline.roundRect(x,y,width,height,radius);outline.stroke();
-        outline.lineWidth=size*.030;outline.strokeColor=new Color(152,220,252);
-        outline.roundRect(x,y,width,height,radius);outline.stroke();
+        // The selected draft uses the original 80px gold ornament on a 350px slot.
+        // Mirror that ornament at each corner without tinting the tier frame or icon.
+        for(const [name,x,y] of [['TopLeft',-1,1],['TopRight',1,1],['BottomLeft',-1,-1],['BottomRight',1,-1]] as const){
+            const corner=skin.icon('Selection'+name,this.selected,'gear-selection-corner',0,0,size*80/350);
+            const {width,height}=corner.getComponent(UITransform);
+            corner.setPosition(x*(size-width)/2,y*(size-height)/2);
+            corner.setScale(-x,y,1);
+        }
         this.placeholder=uiNode('Placeholder',this.root);
-        this.level=equipmentLevelBadge(this.root,size);
+        this.badges=new EquipmentBadges(skin,this.root,size);
     }
-    bind(item:EquipmentItem|null,_equipped=false,selected=false,emptyKind?:ItemKind,locked=false,level=item?detailEnhancementLevel(item):0){
+    bind(item:EquipmentItem|null,equipped=false,selected=false,emptyKind?:ItemKind,locked=false,level=item?detailEnhancementLevel(item):0){
         this.item=item;
-        if(!item){this.root.getComponent(Sprite).spriteFrame=this.skin.frames.empty;this.icon.getComponent(Sprite).spriteFrame=null;}
+        if(!item){this.root.getComponent(Sprite).spriteFrame=this.skin.frames['gear-empty'];this.skin.itemIcons.clear(this.icon.getComponent(Sprite));}
         this.icon.active=!!item;this.selected.active=selected;
-        setEquipmentLevelBadge(this.level,level);
-        bindWeaponAffixMount(this.skin,this.root,item,this.size);
+        this.badges.bind(item,equipped,level);
         // Keep the empty-slot artwork stable when an item is equipped or removed.
         this.placeholder.active=!item;
         if(!item&&!this.placeholder.children.length){
@@ -109,7 +127,7 @@ export class EquipmentGrid {
     private resizeContent(){
         this.content.getComponent(UITransform).height=Math.max(this.height,Math.ceil(this.items.length/BACKPACK_GRID_COLUMNS)*BACKPACK_GRID_STEP-(BACKPACK_GRID_STEP-BACKPACK_GRID_CELL));
         const count=Math.max(Math.ceil(this.height/BACKPACK_GRID_STEP),Math.ceil(this.items.length/BACKPACK_GRID_COLUMNS))*BACKPACK_GRID_COLUMNS;
-        while(this.emptyCells.length<count){const n=this.skin.image('EmptyInventoryCell',this.backdrop,'empty',0,0,BACKPACK_GRID_CELL,BACKPACK_GRID_CELL);this.skin.registerEquipmentFrame(n,BACKPACK_GRID_CELL);this.emptyCells.push(n);}
+        while(this.emptyCells.length<count){const n=this.skin.image('EmptyInventoryCell',this.backdrop,'gear-empty',0,0,BACKPACK_GRID_CELL,BACKPACK_GRID_CELL);this.skin.registerEquipmentFrame(n,BACKPACK_GRID_CELL);this.emptyCells.push(n);}
         const width=this.content.getComponent(UITransform).width;
         this.emptyCells.forEach((n,i)=>{n.active=i<count;if(n.active)n.setPosition(backpackColumnX(i,width),-BACKPACK_GRID_CELL/2-Math.floor(i/BACKPACK_GRID_COLUMNS)*BACKPACK_GRID_STEP);});
     }
@@ -170,7 +188,7 @@ export class CharacterPreview {
     private previewX=-14;private previewY=-240;
     // Calibrated once against all 18 weapons x 8 outfits, including the largest wings.
     readonly scale=previewPixelDensity();
-    constructor(parent:Node,private game:any){
+    constructor(parent:Node,private game:any,private readonly magnification=1){
         this.root=uiNode('CharacterPreview',parent,-14,-430,400,340);
         const shadow=uiNode('Shadow',this.root,0,-2,160,35),sprite=shadow.addComponent(Sprite);sprite.spriteFrame=game.sprites.shadow;sprite.sizeMode=Sprite.SizeMode.CUSTOM;shadow.getComponent(UITransform).setContentSize(160,35);
         this.refresh();
@@ -196,7 +214,7 @@ export class CharacterPreview {
     fitToWidth(width:number){
         this.availableHalfWidth=Math.max(1,width/2);
         const extent=Math.max(120,this.game.weaponId?(PREVIEW_WEAPON_EXTENT[this.game.weaponId]??201):0,PREVIEW_OUTFIT_EXTENT[this.game.outfitId]??201);
-        const fit=Math.min(1,this.availableHalfWidth/extent);
+        const fit=Math.min(1,this.availableHalfWidth/extent)*this.magnification;
         this.root.setScale(fit,fit,1);this.root.setPosition(this.previewX,this.previewY);
     }
     setPlacement(x:number,y:number){this.previewX=x;this.previewY=y;this.root.setPosition(x,y);}

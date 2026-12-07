@@ -1,0 +1,30 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guardian",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "A compact charcoal-steel armored cave sentinel with paired inward curling smoky ram horns, a dark angular face with ember eyes, aged copper armor trim, short worn red umber tabard, a relaxed ordinary right claw, an integral tapered metal spike in place of the left hand and forearm, and two broad cloven hooves. Hand-painted shading and a moderately bold warm-charcoal outline.",
+  "pose": "Grounded neutral idle, facing screen-left and slightly down, with the near foot lower in the image",
+  "recap": "Thunder Cave Temple Guardian (A compact charcoal-steel armored cave sentinel with paired inward curling smoky ram horns, a dark angular face with ember eyes, aged copper armor trim, short worn red umber tabard, a relaxed ordinary right claw, an integral tapered metal spike in place of the left hand and forearm, and two broad cloven hooves. Hand-painted shading and a moderately bold warm-charcoal outline)",
+  "facing": "left",
+  "facing_parts": null,
+  "view": "Shallow elevated orthographic front three-quarter view",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+    "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+    "what": "Catalog study for broad identity cues"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+    "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+    "what": "Zuma Guardian camera, facing and rendering"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

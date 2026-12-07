@@ -8,7 +8,10 @@
   "npcBubbleSizing": {
     "referencePrefab": "BuildingBubble_Forge",
     "artScale": 0.88,
-    "tapSize": [76, 89],
+    "tapSize": [
+      76,
+      89
+    ],
     "pivot": "tail"
   },
   "teleportBadgeSizing": {
@@ -16,5 +19,6 @@
     "tapWidth": 92,
     "pivot": "tail"
   },
-  "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json"
+  "modalTemplateSource": "art-source/ui/scene-modal-template-topheroes-20261113/registration.json",
+  "bestiaryIconSource": "art-source/ui/bestiary-npc-icon-20261202/source.json"
 }

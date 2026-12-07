@@ -1,0 +1,117 @@
+{
+  "revision": "fire-dragon-god-bold-outline-master-20261130",
+  "displayName": "火龙神",
+  "scope": "static master for visual review",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generation": {
+    "completedImages": 1,
+    "preflightRejectedByAttachmentLimit": 1,
+    "nativeAlphaPreserved": true,
+    "originalBytesPreserved": true,
+    "hostFile": "D:/Codex/Home/generated_images/01a22a6c-d976-74b2-9d90-c9483426ebf0/exec-1123edf0-4fe1-46fc-b25e-6c9615119768.png"
+  },
+  "catalogIndex": {
+    "path": "传奇图鉴/AI索引/怪物详情/fire-hall-boss-reference.json",
+    "sha256": "cfe1ecfdbadac7982c8562b4f694fee3a423c54c2246f0fc5e656fdde9139a50"
+  },
+  "references": [
+    {
+      "role": "Mir catalog Crystal EvilMir / Appr 800, broad identity",
+      "path": "传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+      "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892"
+    },
+    {
+      "role": "Project new Steel Fang Spider, game camera and style",
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+      "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+    },
+    {
+      "role": "Project Black Jaw Spider, game camera and style",
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+      "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+    },
+    {
+      "role": "Project Bull Demon King, painted form and shading",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+    },
+    {
+      "role": "Project Zuma Guardian, painted form and shading",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+    },
+    {
+      "role": "Top Heroes Red Dragon texture study",
+      "path": "Top-Heroes-Original/resources/textures/map_boss_005.prefab(8c8da82dce0808dab38131063e0afd54)_99b913122193/RedDragon_2682898900860280425.png",
+      "sha256": "3eeb1e91d64bc3e37ad4777196d027e248ab4e16dc33d7b4d096969df665e714"
+    },
+    {
+      "role": "Top Heroes troll painted style study",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    }
+  ],
+  "attachmentOrder": [
+    {
+      "path": "传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+      "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892"
+    },
+    {
+      "path": "outputs/fire-dragon-god-bold-outline-master-20261130/project-spider-view.png",
+      "sha256": "da2a89a514647d2d01013c81b9fa12a15bb056fb653161b62d36942a571f0628"
+    },
+    {
+      "path": "outputs/fire-dragon-god-bold-outline-master-20261130/project-boss-style.png",
+      "sha256": "080bb8498aac509ff581905fff074e1185532b55f1c79c6b630dcb50017a1498"
+    },
+    {
+      "path": "Top-Heroes-Original/resources/textures/map_boss_005.prefab(8c8da82dce0808dab38131063e0afd54)_99b913122193/RedDragon_2682898900860280425.png",
+      "sha256": "3eeb1e91d64bc3e37ad4777196d027e248ab4e16dc33d7b4d096969df665e714"
+    },
+    {
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    }
+  ],
+  "camera": "shallow elevated three-quarter side, screen right and slightly down",
+  "finish": "HD hand-painted, slightly heavier warm outer contour, finer interior edges",
+  "master": {
+    "path": "Project/art-source/monsters/fire-dragon-god-bold-outline-master-20261130/fire-dragon-god-master.png",
+    "sha256": "e05807bf96befd517b3483cd35464dc995054b92e0d73b0f5cda912591491336"
+  },
+  "prompt": {
+    "path": "Project/art-source/monsters/fire-dragon-god-bold-outline-master-20261130/prompt.txt",
+    "sha256": "cd99804946db3785715e8e66d1fe757e99ef42d416a2248c88aa3ad2b3d0028d"
+  },
+  "preview": {
+    "path": "outputs/fire-dragon-god-bold-outline-master-20261130/light-dark-preview.png",
+    "sha256": "86be2ddbd7b8a6629808c6cb843567eb46557ca9f94cf155377caad892b6f62b"
+  },
+  "qa": {
+    "format": "PNG RGBA",
+    "sizePx": [
+      1254,
+      1254
+    ],
+    "visibleBoundsAtAlpha16LTRB": [
+      40,
+      40,
+      1181,
+      1169
+    ],
+    "visibleMarginsAtAlpha16LTRB": [
+      40,
+      40,
+      73,
+      85
+    ],
+    "visibleComponentsAtAlpha16": 1,
+    "transparentPixels": 742842,
+    "outermostMaxAlpha": 1,
+    "reviewSilhouetteHeightPx": 140,
+    "runtimeIntegration": false
+  }
+}

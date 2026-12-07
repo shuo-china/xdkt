@@ -9,6 +9,8 @@ export function compareShopEquipment(first:EquipmentItem,second:EquipmentItem){
     return tier(first)-tier(second)||first.rank-second.rank||first.id.localeCompare(second.id);
 }
 
+export type RecycleMode='manual'|'automatic';
+
 export class EquipmentMarket {
     readonly items:ReadonlyMap<string,EquipmentItem>;
     readonly prices:ReadonlyMap<string,Price>;
@@ -32,12 +34,22 @@ export class EquipmentMarket {
         return {gold,yuanbao:0};
     }
 
-    recycleQuote(ids:readonly string[],instances:readonly EquipmentInstance[],worn:readonly string[]):Money{
+    recycleBlockReason(item:EquipmentInstance,equipped:boolean,mode:RecycleMode='manual'):string|null{
+        if(item.locked||equipped)return '装备已佩戴或锁定';
+        const base=this.items.get(item.catalogId);
+        if(base?.kind==='bloodstone')return '血石不可回收';
+        if(mode==='automatic'&&(item.weaponLuck??0)>0)return '幸运武器不可自动回收';
+        if(mode==='automatic'&&item.enhancement>0)return '强化装备不可自动回收';
+        return null;
+    }
+
+    recycleQuote(ids:readonly string[],instances:readonly EquipmentInstance[],worn:readonly string[],mode:RecycleMode='manual'):Money{
         const pending=new Set(ids),equipped=new Set(worn),total={gold:0,yuanbao:0};
         if(pending.size!==ids.length)throw new Error('回收清单包含重复装备');
         for(const item of instances){
             if(!pending.delete(item.instanceId))continue;
-            if(item.locked||equipped.has(item.instanceId))throw new Error('装备已佩戴或锁定');
+            const blocked=this.recycleBlockReason(item,equipped.has(item.instanceId),mode);
+            if(blocked)throw new Error(blocked);
             const row=this.prices.get(item.catalogId);
             total.gold+=row.gold;
             if(!item.shopPurchased)total.yuanbao+=row.yuanbao;

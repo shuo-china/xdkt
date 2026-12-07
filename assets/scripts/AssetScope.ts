@@ -4,6 +4,7 @@ import { Asset, AssetManager, resources } from 'cc';
 export class AssetScope {
     private entries=new Map<string,{ready:Promise<Asset>;asset?:Asset}>();
     private closed=false;
+    get isClosed(){return this.closed;}
 
     load<T extends Asset>(path:string,type:new(...args:any[])=>T,bundle:AssetManager.Bundle=resources):Promise<T>{
         if(this.closed)return Promise.reject(new Error('Resource owner closed'));

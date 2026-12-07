@@ -80,7 +80,7 @@ Project — 第一阶段战斗工程（2026-11-01）
 验证
   npm run typecheck
   npm test
-  掉落大样本和首领胜率、耗时分别用 npm run test:loot-samples 和 npm run test:boss-balance 检查。
+  npm run test:loot-samples 检查掉落大样本，npm run test:balance 检查战斗、装备属性、强化和怪物奖励。
   npm run verify:resources
   npm run test:navigation 在双浏览器桌面及 390/320 触屏宽度下检查四个等宽入口、贴底、原位关闭、暂停与取消拖动。
   npm run test:top-hud：双浏览器三尺寸，检查经验/金币/元宝实时更新、初始0值、顶部贴边及点击阻断。

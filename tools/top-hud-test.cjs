@@ -42,15 +42,18 @@ async function uiPoint(page,name){return page.evaluate(name=>{
    await p.mouse.move(empty.x,empty.y);await p.mouse.down();assert.equal(await p.evaluate(()=>window.__project.game.pointer),true);
    await p.mouse.move(empty.x+8,empty.y+8);await p.mouse.up();assert.equal(await p.evaluate(()=>window.__project.game.pointer),false);
    const demo=await p.evaluate(()=>{const g=window.__project.game,h=g.topHud,before={range:[...g.battle.attackRange],heroAttack:g.battle.hero.attack};h.setValues({experienceProgress:.5766,gold:395600,yuanbao:370});return{values:h.values,labels:[h.experienceLabel.string,h.goldLabel.string,h.yuanbaoLabel.string],fill:h.progress.fillRange,before,after:{range:[...g.battle.attackRange],heroAttack:g.battle.hero.attack}};});
-   assert.deepEqual(demo.labels,['57.7%','395.6K','370']);assert.equal(demo.fill,.5766);assert.deepEqual(demo.before,demo.after);
+   assert.deepEqual(demo.labels,['57.7%','39.5W','370']);assert.equal(demo.fill,.5766);assert.deepEqual(demo.before,demo.after);
    await p.screenshot({path:path.join(report,`${channel}-${width}-example-values.png`)});
    const edge=await p.evaluate(()=>{
-    const h=window.__project.game.topHud;h.setValues({experienceProgress:2,gold:999999,yuanbao:999});const full={values:h.values,fill:h.progress.fillRange,labels:[h.goldLabel.string,h.yuanbaoLabel.string]};
+    const h=window.__project.game.topHud;
+    h.setValues({experienceProgress:.999999});const near={label:h.experienceLabel.string,fill:h.progress.fillRange};
+    h.setValues({experienceProgress:2,gold:999999,yuanbao:999});const full={values:h.values,fill:h.progress.fillRange,labels:[h.goldLabel.string,h.yuanbaoLabel.string]};
     h.setValues({experienceProgress:-1,gold:-100,yuanbao:NaN});const low={values:h.values,fill:h.progress.fillRange};
     h.setValues({experienceProgress:.25,gold:1234.9,yuanbao:90});h.setValues({gold:3000});const snapshot=h.values;snapshot.gold=5;
-    return{full,low,partial:h.values};
+    return{near,full,low,partial:h.values};
    });
-   assert.equal(edge.full.fill,1);assert.deepEqual(edge.full.labels,['1M','999']);assert.deepEqual(edge.low,{values:{experienceProgress:0,gold:0,yuanbao:0},fill:0});assert.deepEqual(edge.partial,{experienceProgress:.25,gold:3000,yuanbao:90});
+   assert.deepEqual(edge.near,{label:'99.9%',fill:.999999});
+   assert.equal(edge.full.fill,1);assert.deepEqual(edge.full.labels,['99.9W','999']);assert.deepEqual(edge.low,{values:{experienceProgress:0,gold:0,yuanbao:0},fill:0});assert.deepEqual(edge.partial,{experienceProgress:.25,gold:3000,yuanbao:90});
    const anchor=await p.evaluate(()=>{const g=window.__project.game;g.paused=true;const before={top:g.topHud.root.worldPosition.y,bottom:g.bottomNavigation.root.worldPosition.y,world:g.world.position.x};g.battle.hero.x+=3;g.updateWorld(.2);const after={top:g.topHud.root.worldPosition.y,bottom:g.bottomNavigation.root.worldPosition.y,world:g.world.position.x};return{before,after};});
    assert.equal(anchor.before.top,anchor.after.top);assert.equal(anchor.before.bottom,anchor.after.bottom);assert.notEqual(anchor.before.world,anchor.after.world);
    await p.reload();await p.waitForFunction(()=>window.__demoReady);assert.deepEqual(await p.evaluate(()=>window.__project.game.topHud.values),{experienceProgress:0,gold:0,yuanbao:0});

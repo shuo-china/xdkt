@@ -1,0 +1,31 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "fire-dragon-god",
+  "subject": "a coiled fire dragon god",
+  "identity": "a scarlet wingless serpent with a long S-curved neck, split swept-back ivory horns, a narrow amber eye, flame-shaped orange cheek and back ridges, antique gold throat and belly plates, two clawed forelimbs and heavy layered coils",
+  "pose": "grounded combat idle, claws resting on the forward coil, head held up and extended screen right, tail curled at the left",
+  "recap": "coiled fire dragon god (a scarlet wingless serpent with a long S-curved neck, split swept-back ivory horns, a narrow amber eye, flame-shaped orange cheek and back ridges, antique gold throat and belly plates, two clawed forelimbs and heavy layered coils)",
+  "facing": "right",
+  "facing_parts": null,
+  "view": "low elevated near-profile orthographic game camera, facing screen right",
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../../../../传奇图鉴/07_怪物/原始图像/crystal-dragon/frames/000000.png",
+    "sha256": "d7c16da8232f19e2a3864f8f84a0e3d5d24ee29b0177fae22f93698b668e9892",
+    "what": "Mir catalog EvilMir, broad archetype only",
+    "copy": "the broad scarlet coiled fire serpent archetype and gold belly, with original individual forms"
+  },
+  "style_ref": {
+    "path": "../../../../../outputs/fire-dragon-god-bold-outline-master-20261130/project-spider-view.png",
+    "sha256": "da2a89a514647d2d01013c81b9fa12a15bb056fb653161b62d36942a571f0628",
+    "what": "the Project Steel Fang and Black Jaw camera and warm line treatment"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

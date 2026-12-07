@@ -1,0 +1,69 @@
+{
+  "revision": "mengzhong-outdoor-forge-dragon-20261204",
+  "previousSource": "art-source/maps/mengzhong-reference-replica-20261204/registration.json",
+  "mapSha256": "326bf8a4174056bec585ea099a13178c21a78663c3c79adf7d19ad0ca3e0c3ff",
+  "serviceSha256": "5aed964851c2053e070e6b4da393ea472cc56c763735232519d69e84e9c12b70",
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204.meta",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/directory.meta",
+      "sha256": "cbc14cc606febd17f9686dda99946542c90fc520afffc153ee5b14b9404be77b"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/courtyard-sandstone-dragon.png",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/courtyard-sandstone-dragon.png",
+      "sha256": "fed6537885b1b0e4d5b1752b3fcade8d846e15d528e38b6f699e35c663894f96"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/courtyard-sandstone-dragon.png.meta",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/courtyard-sandstone-dragon.png.meta",
+      "sha256": "7d6a9dd1771ff7624f77e29aafc2d44c540a7e8b1a14335e33a3660ffbf2cb43"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/forge-empty-threshold.png",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/forge-empty-threshold.png",
+      "sha256": "18fa91cc4aa820a2e4a9fcea61fd46072285b50afd884428df01bd91f4ac4eb9"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/forge-empty-threshold.png.meta",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/forge-empty-threshold.png.meta",
+      "sha256": "63a8e51c41e703e67598b6ed36af53a034385fbb9129a746887a4dfe019e20fb"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/outdoor-forge-contact.png",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/outdoor-forge-contact.png",
+      "sha256": "2043ac2db890586a9d08fa6766a19f5212915cf321f8fc502e3887cf21dae6c5"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-outdoor-forge-dragon-20261204/outdoor-forge-contact.png.meta",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/outdoor-forge-contact.png.meta",
+      "sha256": "bea099a9fccb2ea3510ec950385ced8544188951aac62dcd6a39205b4eafaeec"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/installed-map.json",
+      "sha256": "326bf8a4174056bec585ea099a13178c21a78663c3c79adf7d19ad0ca3e0c3ff"
+    },
+    {
+      "runtime": "assets/resources/data/mengzhong-npcs.json",
+      "master": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/services.json",
+      "sha256": "5aed964851c2053e070e6b4da393ea472cc56c763735232519d69e84e9c12b70"
+    }
+  ],
+  "sourceSha256": {
+    "art-source/maps/mengzhong-dragon-square-20261203/dragon-court.png": "621aa3def01eb0c2c45664e0be579ad3ddb93fc881d5eb5e1dc820a95f348182",
+    "art-source/maps/mengzhong-reference-replica-20261204/restored.png": "64292adea3d4a868ede7e299f132089a80ef64af22228c47f9241542b6eb7118",
+    "art-source/maps/mengzhong-reference-replica-20261204/textures/subject-smith-building.png": "3c58df9b5773181a463de078b931f8ef592c56733c37f208e9505822f7ec0081",
+    "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/originals/forge.png": "5dae167ecb70ddbbece85f427feb50f79c2f62d8210f9519c267d706dc9b4686",
+    "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/originals/dragon.png": "9ab71d21929ee4338ee9452066db5e9e0d6f668b7ca030bd5ec72fe460584caf",
+    "assets/resources/art/shadow.png": "f8a4d81639ab6277e454cf6d8745dabb8298b89190409638e9680526b203a9ca",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-smith-npc.png": "ec9af36bcfb1170cf2c57501d5b3f777c61eff873853efef897c3321c1f99d9c",
+    "assets/resources/maps/mengzhong-portal-court-20261203/subject-smith-npc-frames.png": "f647bc9fb810b7c6a42fa66dc650b9bb5f5bdee33d3c7e31c52ec4ba99d9f933"
+  },
+  "art_source": [
+    "existing",
+    "host_image"
+  ],
+  "route": "built-in ImageGen; original coiled relief and original game striking poses",
+  "prompts": "prompts.json"
+}

@@ -1,0 +1,53 @@
+{
+  "revision": "equipment-detail-sage-20261205",
+  "approvedReference": {
+    "path": "art-source/ui/equipment-detail-sage-20261205/approved-reference.png",
+    "sha256": "657d872ee2d2fdba19e931fc3155941c1f36bd4cc1f749fb586296203339a626",
+    "dimensions": [
+      1088,
+      1445
+    ]
+  },
+  "badge": {
+    "generator": "built-in ImageGen",
+    "original": "exceptional-badge-generated.png",
+    "prompt": "exceptional-badge-prompt.txt",
+    "crop": [
+      154,
+      117,
+      1574,
+      801
+    ],
+    "dimensions": [
+      352,
+      170
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/sage-detail-body.png",
+      "master": "art-source/ui/equipment-detail-sage-20261205/sage-detail-body.png",
+      "sha256": "9256187a113093cd104dc11a79afb737d44e797a09f4b9298bd916aa728f9171"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/sage-detail-body.png.meta",
+      "master": "art-source/ui/equipment-detail-sage-20261205/sage-detail-body.png.meta",
+      "sha256": "f1964d7ff1eea023c9cc51e6bd4dd7f8e454dc1743ed9d9b56464db2adf2d508"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/sage-detail-badge.png",
+      "master": "art-source/ui/equipment-detail-sage-20261205/sage-detail-badge.png",
+      "sha256": "63e9462b00c9aa466b2724e2704d6324a1c912f16f59a3c37db9514518acfeb0"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/sage-detail-badge.png.meta",
+      "master": "art-source/ui/equipment-detail-sage-20261205/sage-detail-badge.png.meta",
+      "sha256": "2568171560e43d5393f877397600c9cd7f3cd6dab98de7300cfa2b568afcf706"
+    },
+    {
+      "runtime": "assets/resources/data/equipment-detail-faithful.json",
+      "master": "art-source/ui/equipment-detail-sage-20261205/equipment-detail-faithful.json",
+      "sha256": "beef0177850797e10f2f667e7f02ecde04bc9cc6c222eb6ed4945189eaf49fec"
+    }
+  ]
+}

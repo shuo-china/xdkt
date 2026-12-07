@@ -1,0 +1,76 @@
+{
+  "source": "User-supplied local reference crops. Interior numeral removed for live stock.",
+  "atlas_size": [
+    96,
+    48
+  ],
+  "frames": {
+    "stock": {
+      "crop": [
+        40,
+        4,
+        78,
+        43
+      ],
+      "center": [
+        58.95,
+        22.45
+      ],
+      "radius": [
+        16.25,
+        16.45
+      ],
+      "at": [
+        4,
+        4
+      ],
+      "reference_sha256": "f9d2208e306be41ab4ab3686173bc7aa736915f425e41e1e6a78d87f1e1f3bbf",
+      "atlas_rect": [
+        4,
+        4,
+        38,
+        39
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        38,
+        39
+      ]
+    },
+    "purchase": {
+      "crop": [
+        37,
+        3,
+        73,
+        40
+      ],
+      "center": [
+        54.65,
+        19.55
+      ],
+      "radius": [
+        14.65,
+        15.35
+      ],
+      "at": [
+        48,
+        4
+      ],
+      "reference_sha256": "9851c5ee3cf875079eccea1ef85eecb61176d59698b6bf42500424165023044e",
+      "atlas_rect": [
+        48,
+        4,
+        36,
+        37
+      ],
+      "alpha_bbox": [
+        3,
+        1,
+        35,
+        36
+      ]
+    }
+  },
+  "atlas_sha256": "95965e2b61de626160a9ff9ece5426861a44c3e1acd12f27ba60501baf182dab"
+}

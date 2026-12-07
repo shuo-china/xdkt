@@ -1,0 +1,31 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "temple-guardian",
+  "subject": "Thunder Cave Temple Guardian",
+  "identity": "a low-set slate-gray cavern guardian with two swept bronze-brown ram horn curls, a sharp angular face and amber eye, graphite-violet iron armor with aged copper and oxidized teal accents, a short tan waist tab, two split-toed armored feet, an open far anatomical right claw and one integrated short tapered iron spike replacing the near anatomical left forearm",
+  "pose": "Grounded staggered idle with bent knees and both feet planted, body and face oriented toward screen left, far right claw relaxed and near left spike pointed out and down to screen right",
+  "recap": "Thunder Cave Temple Guardian (a low-set slate-gray cavern guardian with two swept bronze-brown ram horn curls, a sharp angular face and amber eye, graphite-violet iron armor with aged copper and oxidized teal accents, a short tan waist tab, two split-toed armored feet, an open far anatomical right claw and one integrated short tapered iron spike replacing the near anatomical left forearm)",
+  "facing": "left",
+  "facing_parts": null,
+  "view": "slightly elevated orthographic three-quarter front",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "it",
+  "identity_ref": {
+    "path": "../../temple-guard-master-20261130/references/legend-temple-guard.png",
+    "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042",
+    "what": "Legend of Mir bestiary board, broad visual identity cues",
+    "copy": "curled ram horns, hunched stance and forearm spike as broad design cues"
+  },
+  "style_ref": {
+    "path": "../../temple-guard-master-20261130/references/bull-demon-king.png",
+    "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693",
+    "what": "project Bull Demon King, game camera, facing and painterly finish"
+  },
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

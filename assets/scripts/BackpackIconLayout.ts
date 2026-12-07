@@ -4,6 +4,10 @@ import type { EquipmentItem } from './ProjectUIState';
 
 /** Shared visible-subject fit for backpack icons and the character's worn slots. */
 export const BACKPACK_SUBJECT_RATIO=0.60;
+/** The reference sword occupies 52% of the slot, clear of both diagonal badges. */
+export function equipmentSubjectRatio(kind:EquipmentItem['kind']){
+    return kind==='weapon'?.52:BACKPACK_SUBJECT_RATIO;
+}
 export const BACKPACK_GRID_COLUMNS=5;
 export const BACKPACK_GRID_CELL=124;
 export const BACKPACK_GRID_STEP=138;
@@ -12,7 +16,7 @@ export const BACKPACK_GRID_WIDTH=BACKPACK_GRID_COLUMNS*BACKPACK_GRID_CELL+(BACKP
 export function backpackColumnX(index:number,width:number){
     return (index%BACKPACK_GRID_COLUMNS/(BACKPACK_GRID_COLUMNS-1)-.5)*(width-BACKPACK_GRID_CELL);
 }
-// Measured from 63 equipment and eight bloodstone PNGs at alpha>3; refresh after icon changes.
+// Measured from the equipment and bloodstone PNGs at alpha>3; refresh after icon changes.
 export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number,number,number]>>={
     "weapon-wood-sword-192-width2-20261028": [
         7,
@@ -134,6 +138,7 @@ export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number
         408,
         511
     ],
+    "outfit-heavy-armor-20261202": [1, 10, 512, 503],
     "outfit-war-god-armor-male-8x-20261030": [
         1,
         10,
@@ -224,12 +229,6 @@ export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number
         466,
         465
     ],
-    "bracelet-strengthened-thunder-wristguard-8x-20261030": [
-        46,
-        46,
-        466,
-        466
-    ],
     "bracelet-war-god-bracelet-8x-20261030": [
         46,
         86,
@@ -302,12 +301,6 @@ export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number
         440,
         466
     ],
-    "ring-strengthened-thunder-war-ring-8x-20261030": [
-        65,
-        46,
-        446,
-        466
-    ],
     "ring-war-god-ring-8x-20261030": [
         60,
         46,
@@ -368,12 +361,6 @@ export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number
         466,
         466
     ],
-    "necklace-enhanced-thunder-necklace-8x-20261103": [
-        46,
-        46,
-        466,
-        466
-    ],
     "necklace-blue-jade-necklace-8x-20261103": [
         76,
         46,
@@ -392,6 +379,7 @@ export const BACKPACK_ICON_BOUNDS:Readonly<Record<string,readonly [number,number
         462,
         466
     ],
+    "necklace-wangzhe-necklace-8x-20261130": [46, 70, 466, 441],
     "recovery-stone-tier-01-20261104": [
         0,
         0,
@@ -449,7 +437,7 @@ export function backpackEquipmentIconLayout(item:EquipmentItem,base:{baseWidth:n
     const angle=(item.displayRotation||0)*Math.PI/180,cos=Math.cos(angle),sin=Math.sin(angle);
     const visibleWidth=(right-left)*Math.abs(cos)+(bottom-top)*Math.abs(sin);
     const visibleHeight=(right-left)*Math.abs(sin)+(bottom-top)*Math.abs(cos);
-    const scale=size*BACKPACK_SUBJECT_RATIO*displayMultiplier('equipmentIcons')/Math.max(visibleWidth,visibleHeight);
+    const scale=size*equipmentSubjectRatio(item.kind)*displayMultiplier('equipmentIcons')/Math.max(visibleWidth,visibleHeight);
     const centerX=(left+right)/2-item.width/2,centerY=item.height/2-(top+bottom)/2;
     const offset=item.displayOffset||[0,0];
     return {width:item.width*scale,height:item.height*scale,

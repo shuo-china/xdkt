@@ -1,0 +1,252 @@
+{
+  "revision": "mengzhong-five-buildings-20261205",
+  "baselineRevision": "mengzhong-shop-apron-width-20261205",
+  "art_source": "existing",
+  "route": "User-supplied transparent artwork",
+  "removedProps": [
+    "court-home-blossom",
+    "court-home-gate",
+    "court-home-main",
+    "court-home-plate",
+    "court-home-tea",
+    "court-home-wall-left",
+    "court-home-wall-right",
+    "court-home-wing",
+    "court-inn-plate",
+    "court-inn-roofs",
+    "courtyard-stepping-stone",
+    "laundry-line",
+    "south-residence",
+    "subject-merchant-building"
+  ],
+  "removedBlockers": [
+    "cottage-east",
+    "cottage-west",
+    "courtyard-front-left-tree",
+    "courtyard-front-right-tree",
+    "courtyard-north-tree",
+    "inn-cookware",
+    "inn-front-left",
+    "inn-front-right",
+    "inn-left",
+    "inn-right",
+    "inn-table-east",
+    "inn-table-west",
+    "laundry-east",
+    "laundry-west",
+    "merchant-building",
+    "south-residence",
+    "vip-fence-left",
+    "vip-fence-right",
+    "vip-left",
+    "vip-right",
+    "vip-wing",
+    "workshop-wing"
+  ],
+  "buildings": [
+    {
+      "id": "town-inn",
+      "name": "客栈",
+      "art_source": "existing",
+      "original": "originals/town-inn.png",
+      "attachment": "codex-clipboard-07dc7b81-3cf9-44d2-8e5e-12869c9cc2ef.png",
+      "originalSha256": "479be626b6d8654f20bc45407bf49c6cd04cda8f70052162f0500e637f19951e",
+      "sourceCrop": [
+        91,
+        10,
+        1409,
+        1047
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-five-buildings-20261205/town-inn",
+        "width": 1318,
+        "height": 1037,
+        "sha256": "9b9fde82321315c6e2057e45856fd68cd527c854383afba5a518961469fcc84f"
+      },
+      "doorApproach": [
+        5619.84,
+        3875
+      ]
+    },
+    {
+      "id": "town-home-wide",
+      "name": "双窗平房",
+      "art_source": "existing",
+      "original": "originals/town-home-wide.png",
+      "attachment": "codex-clipboard-f41b8adf-4893-4a4e-bfeb-b6ae87ab9e70.png",
+      "originalSha256": "e21ba007503e69c93fc87aaae6d59a28fa55d891dec62455487037ed543d4588",
+      "sourceCrop": [
+        61,
+        94,
+        1474,
+        961
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-five-buildings-20261205/town-home-wide",
+        "width": 1413,
+        "height": 867,
+        "sha256": "31b2b2f591c543bb37ca03409c3ce8a33103a42f8d6869b752574b8dfd68b358"
+      },
+      "doorApproach": [
+        5545.96,
+        5873
+      ]
+    },
+    {
+      "id": "town-home-balcony",
+      "name": "双层带侧屋民居",
+      "art_source": "existing",
+      "original": "originals/town-home-balcony.png",
+      "attachment": "codex-clipboard-b3e87298-c003-464c-b7a9-4dce9406359c.png",
+      "originalSha256": "64a86de4fe15cde9454992982e2484c3c5d51745cd80ba687d1bfc9def20b943",
+      "sourceCrop": [
+        7,
+        7,
+        1032,
+        654
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-five-buildings-20261205/town-home-balcony",
+        "width": 1025,
+        "height": 647,
+        "sha256": "bf77df43ad20126ef0547c17d975ba70a07cd6829ed3d378538d476701a18094"
+      },
+      "doorApproach": [
+        3849.8,
+        3833
+      ]
+    }
+  ],
+  "laundryRack": {
+    "id": "town-laundry-rack",
+    "art_source": "host_image",
+    "route": "Built-in ImageGen",
+    "original": "originals/town-laundry-rack.png",
+    "originalSha256": "ac8e8a230c7308ad027bf91e87029084c32dc6fa2f215b0306cb5c0e4a2a3ed5",
+    "sourceCrop": [
+      188,
+      165,
+      1587,
+      713
+    ],
+    "prompt": "laundry-prompt.txt",
+    "runtime": {
+      "texture": "maps/mengzhong-five-buildings-20261205/town-laundry-rack",
+      "width": 640,
+      "height": 251,
+      "sha256": "39b9c382a59827b4452fae05eaf352c10002d124d52f61c6931b7fc8a5f07e65"
+    },
+    "postFootprints": [
+      {
+        "id": "town-laundry-rack-west",
+        "kind": "polygon",
+        "points": [
+          [
+            5798.02,
+            6089.98
+          ],
+          [
+            5816.02,
+            6089.98
+          ],
+          [
+            5816.02,
+            6109.98
+          ],
+          [
+            5798.02,
+            6109.98
+          ]
+        ]
+      },
+      {
+        "id": "town-laundry-rack-east",
+        "kind": "polygon",
+        "points": [
+          [
+            6014.47,
+            6089.98
+          ],
+          [
+            6032.47,
+            6089.98
+          ],
+          [
+            6032.47,
+            6109.98
+          ],
+          [
+            6014.47,
+            6109.98
+          ]
+        ]
+      }
+    ]
+  },
+  "collision": {
+    "reopenedCells": 1166,
+    "newlyBlockedCells": 437
+  },
+  "floorRepairs": [
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-2-3",
+      "changedPixels": 15832
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-3-3",
+      "changedPixels": 100855
+    },
+    {
+      "tile": [
+        4,
+        3
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-4-3",
+      "changedPixels": 204907
+    },
+    {
+      "tile": [
+        5,
+        3
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-5-3",
+      "changedPixels": 2352
+    },
+    {
+      "tile": [
+        4,
+        4
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-4-4",
+      "changedPixels": 81768
+    },
+    {
+      "tile": [
+        5,
+        4
+      ],
+      "previous": "maps/mengzhong-shop-apron-width-20261205/shop-width-5-4",
+      "changedPixels": 1784
+    },
+    {
+      "tile": [
+        4,
+        5
+      ],
+      "previous": "maps/mengzhong-detail-review-20261205/gate-grass-4-5",
+      "changedPixels": 60146
+    }
+  ],
+  "omittedAttachments": [
+    "codex-clipboard-d87d2422-f7e4-401f-8bb8-30d589db3341.png",
+    "codex-clipboard-e626df13-d3c4-4da7-9692-0af9edb6af39.png"
+  ]
+}

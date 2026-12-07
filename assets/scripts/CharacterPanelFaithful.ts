@@ -8,7 +8,8 @@ import { modalContentWidth, popupBounds, PopupPresentation } from './PopupPresen
 
 const PANEL_WIDTH=892,ART_SCALE=.9,SCENE_TOP=18,SCENE_HEIGHT=536,STATS_TOP=634;
 const DETAIL_HALF_WIDTH=438,EXPERIENCE_Y=-494;
-const INK=new Color(87,45,22),GREEN=new Color(50,132,24);
+const COMPACT_STAT_FONT_SCALE=.9;
+const INK=new Color(87,45,22);
 
 /** The shared modal owns its frame and return control; this page supplies only live content. */
 export class CharacterPanel {
@@ -38,11 +39,10 @@ export class CharacterPanel {
     private experienceFill:Sprite;
     private attributesTitle:Label;
     private values:ReturnType<typeof characterStats>;
-    private labelSize=43;
-    private valueSize=43;
+    private statFontSize=43;
     private minimumFont=43;
     private rowStep=117;
-    private singleColumn=false;
+    private fullWidthRows=0;
     private signature='';
     private canvasCssSize='';
     private measureContext=document.createElement('canvas').getContext('2d');
@@ -74,12 +74,13 @@ export class CharacterPanel {
         this.attributesTitle.node.active=false;
         this.lines=uiNode('CharacterAttributeDividers',this.artwork).addComponent(Graphics);
         const definitions=[['maxHp','生命值'],['hpRegen','生命恢复'],['attack','攻击'],['defense','防御'],
-            ['critical','暴击率'],['criticalDamage','暴击伤害'],['attackSpeed','攻击速度'],['dropRate','装备爆率']];
+            ['critical','暴击率'],['criticalDamage','暴击伤害'],['attackSpeed','攻击速度'],['moveSpeed','移速'],
+            ['monsterDamage','对怪增伤'],['dropRate','装备爆率']];
         for(const [i,[key,text]] of definitions.entries()){
             const icon=statIcon(skin,'CharacterIcon-'+key,this.artwork,key,0,0,64);
             const label=uiText(key==='maxHp'?'CharacterMaxHpLabel':'CharacterLabel-'+key,this.artwork,text,0,0,43,260,INK);
             label.horizontalAlign=Label.HorizontalAlign.LEFT;label.enableWrapText=false;
-            const value=uiText('CharacterValue-'+key,this.artwork,'',0,0,43,260,key==='dropRate'?GREEN:INK);
+            const value=uiText('CharacterValue-'+key,this.artwork,'',0,0,43,260,INK);
             value.horizontalAlign=Label.HorizontalAlign.RIGHT;value.enableWrapText=false;
             this.rows.push({key,text,column:i%2,row:Math.floor(i/2),icon,label:label.node,value});
             this.staticText.push({name:label.node.name,text,size:43});
@@ -117,9 +118,15 @@ export class CharacterPanel {
         this.artwork.setScale(artScale,artScale,1);
         const cssPerSource=cssPerWorld*scale*artScale;
         this.minimumFont=Math.ceil(10/cssPerSource);
-        this.labelSize=Math.max(30,this.minimumFont);this.valueSize=Math.max(30,this.minimumFont);
-        this.singleColumn=804*cssPerSource<200;
-        this.rowStep=this.singleColumn?Math.max(96,Math.ceil(this.minimumFont*1.8)):Math.max(112,Math.ceil(this.minimumFont*2.3));
+        this.statFontSize=Math.max(30,this.minimumFont);
+        // Narrow canvases give the leading stats a whole row. The two speed and farming pairs stay together.
+        this.fullWidthRows=804*cssPerSource<200?this.rows.findIndex(row=>row.key==='attackSpeed'):0;
+        this.rows.forEach((row,i)=>{
+            const pairedIndex=i-this.fullWidthRows;
+            row.column=pairedIndex<0?0:pairedIndex%2;
+            row.row=pairedIndex<0?i:this.fullWidthRows+Math.floor(pairedIndex/2);
+        });
+        this.rowStep=Math.max(112,Math.ceil(this.minimumFont*(this.fullWidthRows?2.8:2.3)));
         this.identity.fontSize=Math.max(43,this.minimumFont);this.identity.lineHeight=this.identity.fontSize*1.2;
         this.identity.node.getComponent(UITransform).setContentSize(380,this.identity.fontSize*1.4);
         this.identity.node.setPosition(0,-Math.max(30,this.identity.fontSize*.65));
@@ -129,7 +136,7 @@ export class CharacterPanel {
         this.experience.node.getComponent(UITransform).setContentSize(290,this.experience.fontSize*1.4);
         this.level.fontSize=this.experience.fontSize;this.level.lineHeight=this.experience.lineHeight;
         this.level.node.getComponent(UITransform).setContentSize(180,this.level.fontSize*1.4);
-        const rowCount=this.singleColumn?this.rows.length:Math.ceil(this.rows.length/2);
+        const rowCount=this.rows[this.rows.length-1].row+1;
         const artTop=navigation?0:Math.min(17,43-this.level.node.getComponent(UITransform).height/2);
         this.artwork.setPosition(0,artTop*artScale);
         // The centre diamond extends seven units below the last table border.
@@ -164,33 +171,39 @@ export class CharacterPanel {
     }
     private arrangeRows(){
         this.lines.clear();this.lines.lineWidth=4;this.lines.strokeColor=new Color(163,116,46,255);
-        for(const [i,row] of this.rows.entries()){
-            const column=this.singleColumn?0:i%2,index=this.singleColumn?i:Math.floor(i/2);
-            row.column=column;row.row=index;
-            const y=-STATS_TOP-index*this.rowStep,start=column===0?113-DETAIL_HALF_WIDTH:84;
-            const right=this.singleColumn||column===1?DETAIL_HALF_WIDTH-39:-20;
-            let labelSize=this.labelSize,valueSize=this.valueSize;
+        const lastRow=this.rows[this.rows.length-1].row;
+        for(const row of this.rows){
+            const {column,row:index}=row,fullWidth=index<this.fullWidthRows;
+            const y=-STATS_TOP-index*this.rowStep,start=column===0?113-DETAIL_HALF_WIDTH:96;
+            const right=fullWidth||column===1?DETAIL_HALF_WIDTH-39:-20;
             const estimate=(size:number)=>{
                 if(this.measureContext){this.measureContext.font='bold '+size+'px "Microsoft YaHei"';return this.measureContext.measureText(row.value.string).width*1.08+8;}
                 return Array.from(row.value.string).reduce((sum,ch)=>sum+(/[\u3400-\u9fff–—]/.test(ch)?size:size*.68),0)+8;
             };
-            if(row.text.length*labelSize+4+estimate(valueSize)+14>right-start){labelSize=this.minimumFont;valueSize=this.minimumFont;}
-            const labelWidth=row.text.length*labelSize+4,stacked=labelWidth+estimate(valueSize)+14>right-start;
-            const label=row.label.getComponent(Label);label.fontSize=labelSize;label.lineHeight=labelSize*1.15;
-            row.value.fontSize=valueSize;row.value.lineHeight=valueSize*1.15;
+            const fits=(size:number)=>row.text.length*size+4+estimate(size)+14<=right-start;
+            let fontSize=this.statFontSize;
+            let stacked=!fits(fontSize);
+            if(stacked&&fontSize>this.minimumFont){fontSize=this.minimumFont;stacked=!fits(fontSize);}
+            if(stacked){
+                const compactSize=Math.round(fontSize*COMPACT_STAT_FONT_SCALE);
+                if(fits(compactSize)){fontSize=compactSize;stacked=false;}
+            }
+            const labelWidth=row.text.length*fontSize+4;
+            const label=row.label.getComponent(Label);label.fontSize=fontSize;label.lineHeight=fontSize*1.15;
+            row.value.fontSize=fontSize;row.value.lineHeight=fontSize*1.15;
             row.icon.setPosition(start-42,y+(stacked?this.rowStep*.23:0));
             row.label.setPosition(start+labelWidth/2,y+(stacked?this.rowStep*.23:0));
-            row.label.getComponent(UITransform).setContentSize(labelWidth,labelSize*1.25);
-            const valueLeft=stacked?start-(this.singleColumn?0:78):start+labelWidth+12;
+            row.label.getComponent(UITransform).setContentSize(labelWidth,fontSize*1.25);
+            const valueLeft=stacked?start-(fullWidth?0:78):start+labelWidth+12;
             row.value.node.setPosition((valueLeft+right)/2,y-(stacked?this.rowStep*.23:0));
-            row.value.node.getComponent(UITransform).setContentSize(right-valueLeft,valueSize*1.25);
-            if((this.singleColumn||column===0)&&index<(this.singleColumn?this.rows.length-1:Math.ceil(this.rows.length/2)-1)){this.lines.moveTo(18-DETAIL_HALF_WIDTH,y-this.rowStep/2);this.lines.lineTo(DETAIL_HALF_WIDTH-18,y-this.rowStep/2);}
+            row.value.node.getComponent(UITransform).setContentSize(right-valueLeft,fontSize*1.25);
+            if(column===0&&index<lastRow){this.lines.moveTo(18-DETAIL_HALF_WIDTH,y-this.rowStep/2);this.lines.lineTo(DETAIL_HALF_WIDTH-18,y-this.rowStep/2);}
         }
         this.lines.stroke();
-        const top=-STATS_TOP+this.rowStep/2,bottom=-STATS_TOP-(this.singleColumn?this.rows.length-1:Math.ceil(this.rows.length/2)-1)*this.rowStep-this.rowStep/2;
+        const top=-STATS_TOP+this.rowStep/2,bottom=-STATS_TOP-lastRow*this.rowStep-this.rowStep/2;
         const outline=(inset:number)=>{const x=DETAIL_HALF_WIDTH-inset,t=top-inset,b=bottom+inset,c=13;this.lines.moveTo(-x+c,t);this.lines.lineTo(x-c,t);this.lines.lineTo(x,t-c);this.lines.lineTo(x,b+c);this.lines.lineTo(x-c,b);this.lines.lineTo(-x+c,b);this.lines.lineTo(-x,b+c);this.lines.lineTo(-x,t-c);this.lines.close();this.lines.stroke();};outline(0);outline(7);
         this.lines.fillColor=new Color(190,145,65);const diamond=(y:number)=>{this.lines.moveTo(0,y+7);this.lines.lineTo(7,y);this.lines.lineTo(0,y-7);this.lines.lineTo(-7,y);this.lines.close();this.lines.fill();};diamond(top);diamond(bottom);
-        if(!this.singleColumn){for(let i=0;i<Math.ceil(this.rows.length/2);i++){const y=-STATS_TOP-i*this.rowStep;this.lines.moveTo(0,y-this.rowStep*.29);this.lines.lineTo(0,y+this.rowStep*.29);this.lines.stroke();if(i<Math.ceil(this.rows.length/2)-1)diamond(y-this.rowStep/2);}}
+        for(let i=this.fullWidthRows;i<=lastRow;i++){const y=-STATS_TOP-i*this.rowStep;this.lines.moveTo(0,y-this.rowStep*.29);this.lines.lineTo(0,y+this.rowStep*.29);this.lines.stroke();if(i<lastRow)diamond(y-this.rowStep/2);}
     }
     private placeAvatar(){
         this.preview.fitToWidth(644/1.85);const fit=this.preview.root.scale.x*1.85;

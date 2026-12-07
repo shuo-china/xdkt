@@ -14,12 +14,12 @@ async function verify(browser,width,height){
     const locate = async (name,child) => page.evaluate(([name,child])=>{
         const {game,ui}=window.__project;
         function find(node){if(!node.activeInHierarchy)return null;if(node.name===name)return node;for(const child of [...node.children].reverse()){const match=find(child);if(match)return match;}return null;}
-        const target=find(game.canvas),node=child?target?.getChildByName(child):target;if(!node)throw Error('Missing: '+name);
+        const target=find(game.canvas),node=child?(target?.getChildByName(child)??target?.getChildByName('ActionArtwork')?.getChildByName(child)):target;if(!node)throw Error('Missing: '+name);
         const camera=game.canvas.getComponent('cc.Canvas').cameraComponent, canvas=document.getElementById('GameCanvas'), rect=canvas.getBoundingClientRect();
         const pos=camera.worldToScreen(node.worldPosition), bounds=node.getComponent('cc.UITransform');
-        const face=node.getChildByName('ActionFace')?.getComponent('cc.Sprite');
+        const face=(node.getChildByName('ActionFace')??node.getChildByName('ActionArtwork')?.getChildByName('ActionFace'))?.getComponent('cc.Sprite');
         return {x:rect.left+pos.x*rect.width/canvas.width,y:rect.bottom-pos.y*rect.height/canvas.height,
-            height:bounds.height*node.worldScale.y*rect.height/(camera.orthoHeight*2),text:node.getComponent('cc.Label')?.string,
+            height:bounds.height*node.worldScale.y*rect.height/(camera.orthoHeight*2),text:node.getComponent('cc.Label')?.string.replace(/\u200a/g,''),
             role:Object.keys(ui.skin?.actions||{}).find(key=>ui.skin.actions[key]===face?.spriteFrame),dangerArt:!!face&&face.spriteFrame===ui.skin?.actions.danger,gray:face?.grayscale};
     },[name,child]);
     const click = async name => {const point=await locate(name);assert(point.x>=0&&point.x<width&&point.y>=0&&point.y<height,name+': '+JSON.stringify(point));
@@ -79,7 +79,8 @@ async function verify(browser,width,height){
             });
             assert.ok(paper,section+' uses the navigation parchment');await locate('BottomNav-'+section);
             if(section==='skills'){
-                const list=await locate('SkillsViewport'),first=await locate('SkillCard-cisha'),last=await locate('SkillCard-zhuri');
+                const list=await locate('SkillsViewport'),first=await locate('SkillCard-gongsha'),second=await locate('SkillCard-cisha'),last=await locate('SkillCard-zhuri');
+                assert(first.y<second.y,'Gongsha is above Cisha');
                 assert(first.y-first.height/2>=list.y-list.height/2-1&&last.y+last.height/2<=list.y+list.height/2+1,'all collapsed skill rows fit');
             }
             if(section==='equipment'){
@@ -121,7 +122,7 @@ async function verify(browser,width,height){
         assert.equal(after.instances.length,before.instances.length+1);assert.equal(before.gold-after.gold,item.quote.gold);assert.equal(before.yuanbao-after.yuanbao,item.quote.yuanbao);
         const purchased=after.instances.find(row=>!before.instances.some(old=>row.instanceId===old.instanceId)).instanceId;
         await escape();await closed();checked.push('shop:buy');
-        await npc('north');await panel('enhancementPanel');await click('EnhancementCategory-weapon');await click('EnhancementItem-'+purchased);
+        await npc('north');await panel('enhancementPanel');await click('EnhancementItem-'+purchased);
         assert.equal((await locate('EquipmentEnhance')).role,'primary');await shot('enhancement');before=await snap();
         const fee=await page.evaluate(()=>window.__project.ui.enhancementPanel.snapshot().preview);await click('EquipmentEnhance');after=await snap();
         assert.equal(before.gold-after.gold,fee.goldCost);assert.equal(before.yuanbao-after.yuanbao,fee.yuanbaoCost);
@@ -145,7 +146,7 @@ async function verify(browser,width,height){
         await page.goto(origin+'/?map=squareForest');await ready(page);await page.evaluate(()=>{const battle=window.__project.game.battle,enemy=battle.units.find(unit=>unit.kind!=='hero');battle.applyHit({...enemy,attrs:{...enemy.attrs,3:100000}},battle.hero,{dmg:10000});});
         await page.waitForFunction(()=>window.__project.game.deathRecovery?.root.activeInHierarchy);await frame(page);await escape();assert(await page.evaluate(()=>window.__project.game.deathRecovery.root.activeInHierarchy));
         assert.equal(await page.evaluate(()=>window.__project.game.deathRecovery.template?.close.active??window.__project.game.deathRecovery.panel.getChildByName('ModalTemplate').getChildByName('ModalClose').active),false);
-        await shot('death');before=await snap();await click('DeathReviveInPlace');after=await snap();assert.equal(before.yuanbao-after.yuanbao,5);checked.push('death:no dismiss,paid revive');
+        await shot('death');before=await snap();await click('DeathReviveInPlace');after=await snap();assert.equal(before.yuanbao-after.yuanbao,10);checked.push('death:no dismiss,paid revive');
         await page.evaluate(()=>{
             const game=window.__project.game;game.economy.transaction(save=>{save.yuanbao=0;});
             const battle=game.battle,enemy=battle.units.find(unit=>unit.kind!=='hero');

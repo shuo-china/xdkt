@@ -13,7 +13,7 @@ export async function characterPublicLifecycle({cdp,viewport,tab,fs,report}){
  check(await run('__project.game.popups.character.root.activeInHierarchy'),'Successful retry did not show the new character sheet');
  const stats=await run('__project.game.popups.character.snapshot()');
  await viewport.set({width:640,height:920});await frame();await frame();
- await wait('__project.game.popups.character.singleColumn');await frame();
+ await wait('__project.game.popups.character.fullWidthRows>0');await frame();
  check(await run('innerWidth')===320&&await run('innerHeight')===460,'Live CSS resize mismatch');
  const resized=await run('(()=>{let g=__project.game,c=g.popups.character;return{stats:c.snapshot(),scroll:c.scroll.getMaxScrollOffset().y,paused:g.paused}})()');
  check(JSON.stringify(resized.stats)===JSON.stringify(stats)&&resized.paused,'Live resize changed character data/pause');

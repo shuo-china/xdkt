@@ -5,11 +5,47 @@ export type PopupOrigin='navigation'|'npc'|'scene';
 export const MODAL_CONTENT_PADDING = { horizontal: 76, top: 172, bottom: 92 } as const;
 // Straight inner gold lines in the 991 x 1469 sliced card.
 export const MODAL_PAPER = {top:165/991, bottom:59/991, side:35/991} as const;
-export interface FooterButtonSize {buttonWidth:number;buttonHeight:number;buttonFont:number;hitWidth?:number;hitHeight?:number;}
+export interface FooterButtonSize {buttonWidth:number;buttonHeight:number;buttonFont:number;hitWidth?:number;hitHeight?:number;faceSize?:ActionButtonSize;}
 export const SYSTEM_FOOTER_BUTTON:FooterButtonSize={buttonWidth:482,buttonHeight:115,buttonFont:52};
 export const RECYCLE_LAYOUT = {width:1024,height:1636,bodyWidth:884,buttonWidth:426,buttonHeight:102,
     buttonFont:46,hitWidth:448,hitHeight:107,resourceGap:29.5,buttonGap:24} as const;
 export const MODAL_MIN_ACTION_HIT=44.5;
+// Match the on-screen title of the approved weapon enhancement list, not the size of each card.
+export const ENHANCEMENT_LIST_CARD={width:1039,height:1514,titleSize:54} as const;
+export function modalTitleCssSize(canvasWidth:number,canvasHeight:number){
+    const {width,height,titleSize}=ENHANCEMENT_LIST_CARD;
+    return titleSize*modalAssemblyLayout(width,height,Math.min(canvasWidth,canvasHeight*720/1280),canvasHeight).scale;
+}
+export const ACTION_BUTTON_HEIGHT_SCALE=1.09;
+export const ACTION_BUTTON_FONT_RATIO=.44;
+export const ACTION_BUTTON_SMALL_FONT_RATIO=.455;
+export const ACTION_CAPTION_TRACKING_EM=.04;
+export const ACTION_BUTTON_PRESS_DEPTH=.0275;
+const REGULAR_ACTION_HEIGHT=.09*ACTION_BUTTON_HEIGHT_SCALE;
+export const SMALL_ACTION_FACE_SCALE=.93;
+const ACTION_BUTTON_PROPORTIONS={
+    regular:{width:.42,height:REGULAR_ACTION_HEIGHT},
+    compact:{width:.22,height:REGULAR_ACTION_HEIGHT},
+    small:{width:.175,height:.074},
+} as const;
+export type ActionButtonSize=keyof typeof ACTION_BUTTON_PROPORTIONS;
+
+export function actionButtonFontRatio(size:ActionButtonSize){
+    return size==='small'?ACTION_BUTTON_SMALL_FONT_RATIO:ACTION_BUTTON_FONT_RATIO;
+}
+
+export function actionButtonMetrics(canvasWidth:number,size:ActionButtonSize='regular'){
+    const basis=Math.min(canvasWidth,490),proportions=ACTION_BUTTON_PROPORTIONS[size];
+    const faceScale=size==='small'?SMALL_ACTION_FACE_SCALE:1;
+    return {width:basis*proportions.width*faceScale,height:basis*proportions.height*faceScale};
+}
+
+/** Physical spacing keeps adjacent touch targets disjoint on narrow screens. */
+export function stackedActionMetrics(canvasWidth:number){
+    const faceHeight=actionButtonMetrics(canvasWidth).height;
+    const hitHeight=Math.max(faceHeight,MODAL_MIN_ACTION_HIT);
+    return {faceHeight,hitHeight,step:Math.max(hitHeight,faceHeight+10)};
+}
 export const RESOURCE_HEADING_WIDTH=686;
 const MEMBERSHIP_CARD_WIDTH=817;
 
@@ -47,22 +83,25 @@ export function modalContentWidth(panelWidth:number){
 }
 
 /** Fit the travel card in CSS pixels, using the same footer proportions as the NPC body. */
-export function travelModalLayout(panelWidth:number,upperHeight:number,resourceHeight:number,viewportWidth:number,viewportHeight:number){
-    const reference=modalReferenceMetrics(viewportWidth,viewportHeight),closeSize=52,closeGap=14;
+export function travelModalLayout(panelWidth:number,upperHeight:number,resourceHeadingHeight:number,viewportWidth:number,viewportHeight:number,resourceRowCssHeight=0){
+    const reference=modalReferenceMetrics(viewportWidth,viewportHeight),closeSize=52,closeGap=14,confirmBottomGap=4;
     reference.bottomGap=Math.min(reference.bottomGap,6);
     const footerUnit=Math.min(panelWidth*reference.unit/Math.max(.001,reference.membershipCardWidth),
         modalContentWidth(panelWidth)/RESOURCE_HEADING_WIDTH);
-    const bodyAboveAction=upperHeight+(RECYCLE_LAYOUT.resourceGap+resourceHeight)*footerUnit;
+    const bodyAboveAction=upperHeight+(RECYCLE_LAYOUT.resourceGap+resourceHeadingHeight)*footerUnit;
     const touchHeight=RECYCLE_LAYOUT.hitHeight*footerUnit;
     const aboveAction=bodyAboveAction+panelWidth*(MODAL_PAPER.top+MODAL_PAPER.bottom);
-    const available=viewportHeight-48-closeSize-closeGap-reference.topGap-reference.bottomGap;
+    const available=viewportHeight-48-closeSize-closeGap-reference.topGap-reference.bottomGap-resourceRowCssHeight-confirmBottomGap;
     // Reserve the whole touch target, also in landscape.
+    const faceHeight=actionButtonMetrics(Math.min(viewportWidth,viewportHeight*720/1280)).height;
+    const minHit=Math.max(faceHeight,MODAL_MIN_ACTION_HIT);
     const scale=Math.max(.01,Math.min(viewportWidth*.76/panelWidth,360/panelWidth,
-        available/(aboveAction+touchHeight),(available-MODAL_MIN_ACTION_HIT)/aboveAction));
-    const hitBottom=bodyAboveAction+Math.max(touchHeight,MODAL_MIN_ACTION_HIT/scale);
+        available/(aboveAction+touchHeight),(available-minHit)/aboveAction));
+    const actionTop=bodyAboveAction+resourceRowCssHeight/scale;
+    const hitBottom=actionTop+Math.max(touchHeight,minHit/scale);
     // The invisible lower part of the touch target can use the card's bottom padding.
     const bottomPadding=panelWidth*MODAL_PAPER.bottom+reference.bottomGap/scale;
-    const bodyHeight=Math.max(bodyAboveAction+RECYCLE_LAYOUT.buttonHeight*footerUnit,hitBottom-bottomPadding);
+    const bodyHeight=Math.max(actionTop+faceHeight/scale,hitBottom-bottomPadding)+confirmBottomGap/scale;
     return {scale,bodyHeight,hitBottom,reference:{...reference,unit:footerUnit*scale},closeSize,closeGap};
 }
 

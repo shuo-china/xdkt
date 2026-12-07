@@ -89,7 +89,7 @@ async function checkFirstLearn(page) {
     await page.waitForFunction(()=>window.__project.game.economy.level('cisha')===1);
     const learned={...unlearned,cisha:1};
     await checkSkillPage(page,learned);
-    assert.deepEqual(await page.evaluate(()=>window.__project.game.economy.wallet),{gold:before.gold-10_000,yuanbao:before.yuanbao-10});
+    assert.deepEqual(await page.evaluate(()=>window.__project.game.economy.wallet),{gold:before.gold-20_000,yuanbao:before.yuanbao-20});
     await page.reload();
     await ready(page);
     await checkSkillPage(page,learned);

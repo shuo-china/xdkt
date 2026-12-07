@@ -16,6 +16,7 @@ CCEffect %{
         cullMode: none
       properties:
         flowParams: { value: [0, 0.035, 8, 1] }
+        flowHighlight: { value: [1, 1, 1, 0.72] }
 }%
 CCProgram loot-flow-vs %{
   precision highp float;
@@ -45,6 +46,7 @@ CCProgram loot-flow-fs %{
   in vec2 uv0;
   uniform LootFlow {
     vec4 flowParams;
+    vec4 flowHighlight;
   };
   #pragma builtin(local)
   layout(set = 2, binding = 12) uniform sampler2D cc_spriteTexture;
@@ -69,7 +71,7 @@ CCProgram loot-flow-fs %{
     o.a*=smoothstep(0.0,0.12,p.y);
     if(flowParams.w<0.5){
       float value=max(o.r,max(o.g,o.b));
-      o.rgb=value*mix(color.rgb,vec3(1.0),smoothstep(0.72,0.98,o.a)*0.72);
+      o.rgb=value*mix(color.rgb,flowHighlight.rgb,smoothstep(0.72,0.98,o.a)*flowHighlight.a);
     }
     o.a*=color.a;
     return o;

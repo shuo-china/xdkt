@@ -1,0 +1,854 @@
+[
+  {
+    "key": "north-wall-east",
+    "role": "city-wall",
+    "depth": 100,
+    "editor": "",
+    "box": [
+      694,
+      59,
+      461,
+      41
+    ]
+  },
+  {
+    "key": "north-wall-west",
+    "role": "city-wall",
+    "depth": 100,
+    "editor": "",
+    "box": [
+      98,
+      65,
+      461,
+      35
+    ]
+  },
+  {
+    "key": "tower-nw",
+    "role": "city-wall",
+    "depth": 109,
+    "editor": "",
+    "box": [
+      59,
+      42,
+      44,
+      68
+    ]
+  },
+  {
+    "key": "tower-ne",
+    "role": "city-wall",
+    "depth": 110,
+    "editor": "",
+    "box": [
+      1151,
+      43,
+      47,
+      68
+    ]
+  },
+  {
+    "key": "north-gate",
+    "role": "gate",
+    "depth": 129,
+    "editor": "north-gate",
+    "box": [
+      556,
+      22,
+      142,
+      112
+    ]
+  },
+  {
+    "key": "orchard-west",
+    "role": "tree",
+    "depth": 227,
+    "editor": "",
+    "box": [
+      195,
+      176,
+      52,
+      48
+    ]
+  },
+  {
+    "key": "east-wall-0",
+    "role": "city-wall",
+    "depth": 230,
+    "editor": "",
+    "box": [
+      1172,
+      88,
+      23,
+      142
+    ]
+  },
+  {
+    "key": "west-wall-0",
+    "role": "city-wall",
+    "depth": 230,
+    "editor": "",
+    "box": [
+      54,
+      91,
+      27,
+      139
+    ]
+  },
+  {
+    "key": "workshop-north-pine",
+    "role": "tree",
+    "depth": 235,
+    "editor": "",
+    "box": [
+      1026,
+      182,
+      52,
+      50
+    ]
+  },
+  {
+    "key": "orchard-east",
+    "role": "tree",
+    "depth": 256,
+    "editor": "",
+    "box": [
+      477,
+      198,
+      59,
+      56
+    ]
+  },
+  {
+    "key": "orchard-yard",
+    "role": "tree",
+    "depth": 277,
+    "editor": "",
+    "box": [
+      224,
+      219,
+      59,
+      55
+    ]
+  },
+  {
+    "key": "workshop-wing",
+    "role": "courtyard-building",
+    "depth": 279,
+    "editor": "",
+    "box": [
+      749,
+      200,
+      71,
+      79
+    ]
+  },
+  {
+    "key": "vip-side-west",
+    "role": "yard-wall",
+    "depth": 280,
+    "editor": "",
+    "box": [
+      198,
+      243,
+      86,
+      47
+    ]
+  },
+  {
+    "key": "cottage-west",
+    "role": "building",
+    "depth": 281,
+    "editor": "cottage-west",
+    "box": [
+      270,
+      171,
+      218,
+      126
+    ]
+  },
+  {
+    "key": "cottage-east",
+    "role": "building",
+    "depth": 309,
+    "editor": "cottage-east",
+    "box": [
+      783,
+      180,
+      228,
+      145
+    ]
+  },
+  {
+    "key": "vip-potted-pine",
+    "role": "tree",
+    "depth": 318,
+    "editor": "",
+    "box": [
+      319,
+      270,
+      24,
+      43
+    ]
+  },
+  {
+    "key": "workshop-kilns",
+    "role": "courtyard-detail",
+    "depth": 342,
+    "editor": "",
+    "box": [
+      943,
+      291,
+      55,
+      51
+    ]
+  },
+  {
+    "key": "courtyard-blossom",
+    "role": "tree",
+    "depth": 342,
+    "editor": "",
+    "box": [
+      432,
+      277,
+      66,
+      63
+    ]
+  },
+  {
+    "key": "workshop-east-wall",
+    "role": "yard-wall",
+    "depth": 347,
+    "editor": "",
+    "box": [
+      997,
+      286,
+      16,
+      72
+    ]
+  },
+  {
+    "key": "workshop-table-left",
+    "role": "courtyard-detail",
+    "depth": 347,
+    "editor": "",
+    "box": [
+      822,
+      324,
+      43,
+      25
+    ]
+  },
+  {
+    "key": "workshop-west-wall",
+    "role": "yard-wall",
+    "depth": 348,
+    "editor": "",
+    "box": [
+      742,
+      252,
+      13,
+      104
+    ]
+  },
+  {
+    "key": "workshop-table-right",
+    "role": "courtyard-detail",
+    "depth": 350,
+    "editor": "",
+    "box": [
+      896,
+      329,
+      43,
+      25
+    ]
+  },
+  {
+    "key": "vip-side-east",
+    "role": "yard-wall",
+    "depth": 350,
+    "editor": "",
+    "box": [
+      473,
+      251,
+      56,
+      138
+    ]
+  },
+  {
+    "key": "vip-tea-table",
+    "role": "courtyard-detail",
+    "depth": 351,
+    "editor": "",
+    "box": [
+      408,
+      320,
+      47,
+      30
+    ]
+  },
+  {
+    "key": "north-yard-greenery",
+    "role": "tree",
+    "depth": 359,
+    "editor": "",
+    "box": [
+      471,
+      331,
+      44,
+      27
+    ]
+  },
+  {
+    "key": "vip-wing",
+    "role": "courtyard-building",
+    "depth": 361,
+    "editor": "",
+    "box": [
+      187,
+      276,
+      155,
+      86
+    ]
+  },
+  {
+    "key": "yard-tree-west",
+    "role": "tree",
+    "depth": 362,
+    "editor": "",
+    "box": [
+      150,
+      309,
+      47,
+      50
+    ]
+  },
+  {
+    "key": "east-wall-1",
+    "role": "city-wall",
+    "depth": 370,
+    "editor": "",
+    "box": [
+      1174,
+      228,
+      23,
+      144
+    ]
+  },
+  {
+    "key": "west-wall-1",
+    "role": "city-wall",
+    "depth": 370,
+    "editor": "",
+    "box": [
+      53,
+      229,
+      27,
+      140
+    ]
+  },
+  {
+    "key": "workshop-east-pine",
+    "role": "tree",
+    "depth": 373,
+    "editor": "",
+    "box": [
+      1033,
+      307,
+      66,
+      63
+    ]
+  },
+  {
+    "key": "workshop-front-east",
+    "role": "yard-wall",
+    "depth": 375,
+    "editor": "",
+    "box": [
+      862,
+      352,
+      152,
+      25
+    ]
+  },
+  {
+    "key": "workshop-front-west",
+    "role": "yard-wall",
+    "depth": 375,
+    "editor": "",
+    "box": [
+      743,
+      352,
+      76,
+      28
+    ]
+  },
+  {
+    "key": "vip-front-west",
+    "role": "yard-wall",
+    "depth": 395,
+    "editor": "",
+    "box": [
+      194,
+      348,
+      142,
+      51
+    ]
+  },
+  {
+    "key": "vip-front-east",
+    "role": "yard-wall",
+    "depth": 397,
+    "editor": "",
+    "box": [
+      403,
+      344,
+      121,
+      54
+    ]
+  },
+  {
+    "key": "vip-arch",
+    "role": "yard-gate",
+    "depth": 399,
+    "editor": "vip-yard",
+    "box": [
+      330,
+      336,
+      78,
+      67
+    ]
+  },
+  {
+    "key": "east-gate-shrub",
+    "role": "tree",
+    "depth": 411,
+    "editor": "",
+    "box": [
+      417,
+      366,
+      46,
+      42
+    ]
+  },
+  {
+    "key": "west-gate-shrub",
+    "role": "tree",
+    "depth": 415,
+    "editor": "",
+    "box": [
+      245,
+      370,
+      45,
+      42
+    ]
+  },
+  {
+    "key": "lamp-ne",
+    "role": "lantern",
+    "depth": 444,
+    "editor": "",
+    "box": [
+      672,
+      404,
+      20,
+      40
+    ]
+  },
+  {
+    "key": "lamp-nw",
+    "role": "lantern",
+    "depth": 444,
+    "editor": "",
+    "box": [
+      564,
+      404,
+      20,
+      40
+    ]
+  },
+  {
+    "key": "east-wall-2",
+    "role": "city-wall",
+    "depth": 516,
+    "editor": "",
+    "box": [
+      1174,
+      372,
+      28,
+      145
+    ]
+  },
+  {
+    "key": "west-wall-2",
+    "role": "city-wall",
+    "depth": 516,
+    "editor": "",
+    "box": [
+      51,
+      368,
+      28,
+      151
+    ]
+  },
+  {
+    "key": "gemshop-building",
+    "role": "building",
+    "depth": 558,
+    "editor": "gemshop-building",
+    "box": [
+      811,
+      444,
+      183,
+      129
+    ]
+  },
+  {
+    "key": "weapon-storefront",
+    "role": "building",
+    "depth": 558,
+    "editor": "weapon-shop",
+    "box": [
+      256,
+      444,
+      175,
+      128
+    ]
+  },
+  {
+    "key": "east-gate",
+    "role": "gate",
+    "depth": 661,
+    "editor": "east-gate",
+    "box": [
+      1141,
+      507,
+      94,
+      169
+    ]
+  },
+  {
+    "key": "west-gate",
+    "role": "gate",
+    "depth": 661,
+    "editor": "west-gate",
+    "box": [
+      20,
+      504,
+      94,
+      171
+    ]
+  },
+  {
+    "key": "tailor-back-tree",
+    "role": "tree",
+    "depth": 726,
+    "editor": "",
+    "box": [
+      998,
+      688,
+      41,
+      35
+    ]
+  },
+  {
+    "key": "pond-north-pear",
+    "role": "tree",
+    "depth": 731,
+    "editor": "",
+    "box": [
+      140,
+      688,
+      41,
+      40
+    ]
+  },
+  {
+    "key": "tailor-building",
+    "role": "building",
+    "depth": 765,
+    "editor": "tailor-building",
+    "box": [
+      814,
+      654,
+      209,
+      127
+    ]
+  },
+  {
+    "key": "subject-smith-building",
+    "role": "building",
+    "depth": 765,
+    "editor": "smith-building",
+    "box": [
+      224,
+      654,
+      213,
+      127
+    ]
+  },
+  {
+    "key": "east-wall-3",
+    "role": "city-wall",
+    "depth": 803,
+    "editor": "",
+    "box": [
+      1181,
+      649,
+      24,
+      155
+    ]
+  },
+  {
+    "key": "west-wall-3",
+    "role": "city-wall",
+    "depth": 803,
+    "editor": "",
+    "box": [
+      45,
+      646,
+      26,
+      158
+    ]
+  },
+  {
+    "key": "lamp-se",
+    "role": "lantern",
+    "depth": 820,
+    "editor": "",
+    "box": [
+      672,
+      782,
+      20,
+      38
+    ]
+  },
+  {
+    "key": "lamp-sw",
+    "role": "lantern",
+    "depth": 820,
+    "editor": "",
+    "box": [
+      564,
+      782,
+      20,
+      38
+    ]
+  },
+  {
+    "key": "residence-back-tree",
+    "role": "tree",
+    "depth": 869,
+    "editor": "",
+    "box": [
+      978,
+      807,
+      70,
+      60
+    ]
+  },
+  {
+    "key": "pond-west-ash",
+    "role": "tree",
+    "depth": 871,
+    "editor": "",
+    "box": [
+      169,
+      813,
+      56,
+      55
+    ]
+  },
+  {
+    "key": "subject-merchant-building",
+    "role": "building",
+    "depth": 926,
+    "editor": "merchant-building",
+    "box": [
+      744,
+      822,
+      304,
+      127
+    ]
+  },
+  {
+    "key": "east-wall-4",
+    "role": "city-wall",
+    "depth": 956,
+    "editor": "",
+    "box": [
+      1183,
+      803,
+      24,
+      152
+    ]
+  },
+  {
+    "key": "west-wall-4",
+    "role": "city-wall",
+    "depth": 956,
+    "editor": "",
+    "box": [
+      44,
+      803,
+      25,
+      151
+    ]
+  },
+  {
+    "key": "pond-south-ash",
+    "role": "tree",
+    "depth": 967,
+    "editor": "",
+    "box": [
+      153,
+      918,
+      52,
+      46
+    ]
+  },
+  {
+    "key": "residence-ash",
+    "role": "tree",
+    "depth": 1005,
+    "editor": "",
+    "box": [
+      1043,
+      942,
+      60,
+      60
+    ]
+  },
+  {
+    "key": "laundry-line",
+    "role": "courtyard-detail",
+    "depth": 1036,
+    "editor": "",
+    "box": [
+      937,
+      976,
+      100,
+      63
+    ]
+  },
+  {
+    "key": "south-residence",
+    "role": "courtyard-building",
+    "depth": 1036,
+    "editor": "",
+    "box": [
+      737,
+      951,
+      164,
+      95
+    ]
+  },
+  {
+    "key": "east-wall-5",
+    "role": "city-wall",
+    "depth": 1094,
+    "editor": "",
+    "box": [
+      1185,
+      954,
+      27,
+      123
+    ]
+  },
+  {
+    "key": "west-wall-5",
+    "role": "city-wall",
+    "depth": 1094,
+    "editor": "",
+    "box": [
+      44,
+      954,
+      25,
+      129
+    ]
+  },
+  {
+    "key": "south-wall-east",
+    "role": "city-wall",
+    "depth": 1147,
+    "editor": "",
+    "box": [
+      708,
+      1105,
+      465,
+      41
+    ]
+  },
+  {
+    "key": "south-wall-west",
+    "role": "city-wall",
+    "depth": 1147,
+    "editor": "",
+    "box": [
+      82,
+      1105,
+      466,
+      41
+    ]
+  },
+  {
+    "key": "tower-se",
+    "role": "city-wall",
+    "depth": 1169,
+    "editor": "",
+    "box": [
+      1164,
+      1071,
+      58,
+      100
+    ]
+  },
+  {
+    "key": "tower-sw",
+    "role": "city-wall",
+    "depth": 1169,
+    "editor": "",
+    "box": [
+      33,
+      1072,
+      59,
+      99
+    ]
+  },
+  {
+    "key": "south-gate",
+    "role": "gate",
+    "depth": 1183,
+    "editor": "south-gate",
+    "box": [
+      543,
+      1057,
+      170,
+      131
+    ]
+  },
+  {
+    "key": "lamp-south-east",
+    "role": "lantern",
+    "depth": 1218,
+    "editor": "",
+    "box": [
+      664,
+      1178,
+      19,
+      40
+    ]
+  },
+  {
+    "key": "lamp-south-west",
+    "role": "lantern",
+    "depth": 1218,
+    "editor": "",
+    "box": [
+      573,
+      1178,
+      19,
+      40
+    ]
+  }
+]

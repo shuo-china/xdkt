@@ -1,0 +1,132 @@
+{
+  "revision": "scythe-spider-fire-lizard-masters-right-ink-20261130",
+  "status": "draft-masters-for-review",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "image_calls": {
+    "generate": 2,
+    "local_angle_edit": 1
+  },
+  "camera": "shallow elevated three-quarter side, facing screen right and slightly down",
+  "outline": "slightly heavier warm dark silhouette, thinner interior separation",
+  "references": {
+    "project_steel_fang_camera": {
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+      "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+    },
+    "project_black_jaw_camera": {
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+      "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+    },
+    "top_heroes_materials_and_shapes": {
+      "path": "outputs/thunder-cave-monster-masters-20261130/references/top-heroes-scorpion-atlas.png",
+      "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+    }
+  },
+  "scythe_angle_edit_input": {
+    "path": "outputs/scythe-spider-fire-lizard-masters-right-ink-20261130/scythe-spider-before-angle-edit.png",
+    "sha256": "e4ad8ff2e8bcaa84cf77a537df77b0401ba4c0ae39f615bfaacd8ec8107ddf96"
+  },
+  "masters": [
+    {
+      "name": "巨镰蜘蛛",
+      "master": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/scythe-spider-master.png",
+        "sha256": "5be96699f6389c207e5df571701be1b4b335dd2d03785a17b954029f4937ef62"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/scythe-spider-prompt.txt",
+          "sha256": "d18e830419767cc4ad566aac95b508307d6ab877079817688f39f3ec8c4e8c85"
+        },
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/scythe-spider-angle-edit-prompt.txt",
+          "sha256": "671482290a286cf6d7df8eeeb7c3c801bab96ded2fe56f8d713155c8f4088e56"
+        }
+      ],
+      "identity_reference": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/scythe-mir-original-stand.png",
+        "sha256": "f69a7114ae45dbf1276dded45194b8abe202e15b5e834f887927dd875e2ba04d"
+      },
+      "identity_catalog": {
+        "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-scythe.json",
+        "sha256": "c0843e79c9101b6f5eaf535d5355819785144abec8ecf1314eed7759f3aeebf8"
+      },
+      "native_alpha_preserved": true,
+      "generator_bytes_preserved": true,
+      "image_qa": {
+        "size_px": [
+          1254,
+          1254
+        ],
+        "format": "PNG RGBA",
+        "visible_bounds_alpha_16": [
+          68,
+          241,
+          1203,
+          1046
+        ],
+        "visible_margins_ltrb_px": [
+          68,
+          241,
+          51,
+          208
+        ],
+        "transparent_pixels": 1133622,
+        "outermost_alpha_max": 1,
+        "median_alpha_in_subject": 253,
+        "visible_components_at_least_24_px": 1
+      }
+    },
+    {
+      "name": "狂热火蜥蜴",
+      "master": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "3d1fff63ffa68d447f418fad4a9e34c14095a920225d1e2b9dd4b9a66a87bd82"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-masters-right-ink-20261130/frenzied-fire-lizard-prompt.txt",
+          "sha256": "f7ce141423fda9fde6024ce9882309f94af7c321333e36055017ad69b4aa618c"
+        }
+      ],
+      "identity_reference": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/lizard-mir-original-stand.png",
+        "sha256": "ed07da4a62b318b869ca8819c1ec2ba3ae8daa9a24489478ed8add143224148e"
+      },
+      "identity_catalog": {
+        "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-lizard.json",
+        "sha256": "706679aa64072be6800d357b94b93b55af197bc3a687983ffdbf20a13699c2d2"
+      },
+      "native_alpha_preserved": true,
+      "generator_bytes_preserved": true,
+      "image_qa": {
+        "size_px": [
+          1254,
+          1254
+        ],
+        "format": "PNG RGBA",
+        "visible_bounds_alpha_16": [
+          42,
+          235,
+          1147,
+          1037
+        ],
+        "visible_margins_ltrb_px": [
+          42,
+          235,
+          107,
+          217
+        ],
+        "transparent_pixels": 1244009,
+        "outermost_alpha_max": 1,
+        "median_alpha_in_subject": 253,
+        "visible_components_at_least_24_px": 1
+      }
+    }
+  ],
+  "preview": {
+    "path": "outputs/scythe-spider-fire-lizard-masters-right-ink-20261130/masters-review.jpg",
+    "sha256": "9baf8c74279ce7f5f44c94d1d068f9e0db64b3df426674f333f89457de90debb"
+  }
+}

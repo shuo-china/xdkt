@@ -72,17 +72,36 @@ def install():
 def verify(compiled=False):
  reg=read(S/'registration.json');cat=read(CAT);old=read(S/'inventory-original.json');approved_path=R/'art-source/ui/outfit-approved-512-20261110/registration.json';approved={v['id']:v['sha256'] for v in read(approved_path)['records']} if approved_path.exists() else {};weapon_approved_path=R/'art-source/ui/weapon-approved-hd-20261110/registration.json';weapon_approved={v['id']:v['sha256'] for v in read(weapon_approved_path)['records']} if weapon_approved_path.exists() else {};mutable={'texture','width','height','displayRotation','displayOffset','displayOffsetAdjustment','displayScale','iconCanvasSize','dropIconScale','attack','attributes'}
  # Wear levels belong to the gameplay catalog and postdate the icon registration.
- mutable.add('requiredLevel')
- assert len(reg['receipts'])==len(cat['items'])==63
+ mutable.update({'requiredLevel','tier','legacyAffixTier'})
+ active=read(ACTIVE)
+ additional=[(R/path,read(R/path)) for path in active.get('additionalSources',[])]
+ base_count=len(reg['receipts'])
+ assert base_count==len(old['items'])==63
+ aliases=active.get('appearanceAliases',{})
+ retired=set(active.get('retiredCatalogIds',[]))
+ assert retired <= {row['id'] for row in reg['receipts']}
+ active_rows=[row for row in reg['receipts'] if row['id'] not in retired]
+ original_by_id={item['id']:item for item in old['items']}
+ base_count=len(active_rows)
+ assert len(cat['items'])==base_count+len(additional)+len(aliases)==active['count']
+ assert not retired.intersection(item['id'] for item in cat['items'])
  thunder_approved={}
  for key in ('thunderBracersOverrideSource','thunderGloveOverrideSource','thunderGlovesPairOverrideSource'):
-  thunder_source=read(ACTIVE).get(key)
+  thunder_source=active.get(key)
   if thunder_source:thunder_approved.update({r['id']:r['sha256'] for r in read(R/thunder_source)['receipts']})
  assert len({r['sha256'] for r in reg['receipts']})==63
- for row,item,prior in zip(reg['receipts'],cat['items'],old['items']):
+ for row,item in zip(active_rows,cat['items']):
+  prior=original_by_id[row['id']]
   assert row['id']==item['id']==prior['id']
+  # Keep the archived label intact, but allow this approved display rename for the same item ID.
+  if item['id']=='necklace-blue-jade-necklace-8x-20261103':
+   assert prior['name']=='蓝色翡翠项链'
+   prior={**prior,'name':'蓝翡翠项链'}
   assert type(item.get('requiredLevel')) is int and item['requiredLevel']>=1,item['id']
-  assert {k:v for k,v in item.items() if k not in mutable}=={k:v for k,v in prior.items() if k not in mutable},item['id']
+  gameplay_overrides={'outfit-war-god-armor-male-8x-20261030':{'tier','rank'},
+                      'ring-black-crystal-ring-8x-20261030':{'tier','requiredLevel'}}
+  gameplay_fields=mutable | gameplay_overrides.get(item['id'],set())
+  assert {k:v for k,v in item.items() if k not in gameplay_fields}=={k:v for k,v in prior.items() if k not in gameplay_fields},item['id']
   assert sha(R/row['previousRuntime'])==row['previousSha256']
   assert sha(R/row['master'])==sha(R/row['runtime'])==row['sha256']
   assert sha(R/row['source'])==row['sourceSha256']
@@ -90,9 +109,37 @@ def verify(compiled=False):
   a=im.getchannel('A');assert a.getextrema()==(0,255);b=a.getbbox();assert (row.get('normalization')=='approved-edge-512-20261110' and approved.get(row['id'])==row['sha256'] and row['kind']=='outfit' and list(b)==row['alphaBounds'] and max(b[2]-b[0],b[3]-b[1])==512) or (row.get('normalization')=='approved-hd-weapon-512-20261110' and row['kind']=='weapon' and weapon_approved.get(row['id'])==row['sha256'] and list(b)==row['alphaBounds'] and min(b[0],b[1],512-b[2],512-b[3])==0) or (row.get('normalization') in ['approved-thunder-handpaint-edge512-20261112','approved-thunder-glove-edge512-20261112'] and row['kind']=='bracelet' and thunder_approved.get(row['id'])==row['sha256'] and list(b)==row['alphaBounds'] and max(b[2]-b[0],b[3]-b[1])==512) or (row.get('normalization') not in ['approved-edge-512-20261110','approved-hd-weapon-512-20261110','approved-thunder-handpaint-edge512-20261112','approved-thunder-glove-edge512-20261112'] and min(b[0],b[1],512-b[2],512-b[3])>=40)
   assert item['width']==item['height']==item['iconCanvasSize']==512 and item['displayRotation']==0
   assert abs(max(b[2]-b[0],b[3]-b[1])*item['dropIconScale']-row['legacyVisibleExtent'])<1e-6
-  if compiled:
+ receipts=list(active_rows)
+ for item,(path,addition) in zip(cat['items'][base_count:base_count+len(additional)],additional):
+  assert addition['approvedForRuntime']
+  assert {k:v for k,v in item.items() if k not in mutable}=={k:v for k,v in addition['item'].items() if k not in mutable},item['id']
+  row,=addition['receipts']
+  assert row['runtime']=='assets/resources/'+item['texture']+'.png',item['id']
+  assert sha(R/row['master'])==sha(R/row['runtime'])==row['sha256']
+  assert sha(path.parent/'approved-272x240.png')==addition['selectedAssetSha256']
+  with Image.open(R/row['runtime']) as icon:
+   assert icon.mode=='RGBA' and icon.size==(item['width'],item['height'])==(512,512)
+   alpha=icon.getchannel('A')
+   assert alpha.getextrema()==(0,255) and list(alpha.getbbox())==addition['runtimeAlphaBounds']
+  assert item['iconCanvasSize']==512 and item['displayRotation']==0 and item['displayOffset']==[0,0]
+  l,t,r,b=addition['runtimeAlphaBounds']
+  assert min(l,t,512-r,512-b)>=40
+  assert abs(max(r-l,b-t)*item['dropIconScale']-max(addition['outputSize']))<1e-6
+  receipts.append(row)
+ canonical={item['id']:item for item in cat['items'][:base_count+len(additional)]}
+ alias_items=cat['items'][base_count+len(additional):]
+ assert {item['id'] for item in alias_items}==set(aliases)
+ alias_gameplay_keys={'legacyAffixTier','id','name','rank','tier','requiredLevel','attack','attributes'}
+ for item in alias_items:
+  model=canonical[aliases[item['id']]]
+  assert item['kind']==model['kind']=='outfit'
+  assert {k:v for k,v in item.items() if k not in alias_gameplay_keys}=={k:v for k,v in model.items() if k not in alias_gameplay_keys}
+ count=len(receipts)
+ assert len({row['sha256'] for row in receipts})==count
+ if compiled:
+  for row in receipts:
    uid=read(R/(row['runtime']+'.meta'))['uuid'];p=R/f'build/web-desktop/assets/resources/native/{uid[:2]}/{uid}.png';assert sha(p)==row['sha256'],str(p)
- save(REPORT/('compiled-validation.json' if compiled else 'validation.json'),dict(passed=True,count=63,all512=True,uniqueImages=63,transparentAlpha=True,approvedEdge512Outfits=len(approved),allLegacyTexturesUnchanged=True,equipmentAttributesValidatedSeparately=True,worldDropVisibleExtentPreserved=True,compiled=compiled))
- print('PASS: 63 unique512 RGBA, registered alpha bounds, immutable masters/originals, unchanged item identity, preserved world-drop extents'+('; compiled bytes match' if compiled else ''))
+ save(REPORT/('compiled-validation.json' if compiled else 'validation.json'),dict(passed=True,count=count,all512=True,uniqueImages=count,transparentAlpha=True,approvedEdge512Outfits=len(approved),allLegacyTexturesUnchanged=True,equipmentAttributesValidatedSeparately=True,worldDropVisibleExtentPreserved=True,compiled=compiled))
+ print(f'PASS: {count} unique512 RGBA, registered alpha bounds, immutable masters/originals, unchanged item identity, preserved world-drop extents'+('; compiled bytes match' if compiled else ''))
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('action',choices=['build','install','verify','compiled']);a=p.parse_args();{'build':build,'install':install,'verify':verify,'compiled':lambda:verify(True)}[a.action]()

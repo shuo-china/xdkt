@@ -1,0 +1,124 @@
+{
+  "revision": "zuma-leader-sprite-master-r2-20261130",
+  "displayName": "祖玛教主",
+  "scope": "Static master for visual review",
+  "facing": "right",
+  "camera": "mildly elevated orthographic front three-quarter view facing screen right",
+  "runtimeInstalled": false,
+  "generation": {
+    "art_source": "host_image",
+    "route": "host-image_gen",
+    "model": null,
+    "estimateUsd": null,
+    "nativeOutputs": 1,
+    "hostOriginal": {
+      "path": "D:/Codex/Home/generated_images/01a22b75-c13a-7842-a94f-31f21974f47a/exec-c5528b3a-afe4-4417-afb9-caaa49ac5c95.png",
+      "bytes": 994700,
+      "sha256": "065b3aea7d4d5f5227c9c6025f6c648d66b0d4d889ed6d67529c898e37c8f87f"
+    },
+    "prompt": {
+      "path": "Project/art-source/monsters/zuma-leader-sprite-master-r2-20261130/prompt.txt",
+      "bytes": 3196,
+      "sha256": "26099dd00bd073089e04ac4eec0e49ee34ab8d63353cb68f92c5fb2f1c9be738"
+    },
+    "referencesInOrder": [
+      {
+        "path": "outputs/zuma-leader-master-20261130/catalog-zuma-leader-1380-1390.png",
+        "bytes": 29732,
+        "sha256": "901ca1a09d67bd63024ac33a7593f52d66ff7399a615022f164e19b09b85eece",
+        "role": "Mir catalog appr-63, mon7 standing frames 1380 and 1390, identity motif study"
+      },
+      {
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/bull-demon-king.png",
+        "bytes": 1137339,
+        "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d",
+        "role": "Project Bull Demon King, camera and rendering"
+      },
+      {
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+        "bytes": 1270248,
+        "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+        "role": "Project Zuma Guardian, camera and rendering"
+      },
+      {
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/top-heroes-troll.png",
+        "bytes": 107777,
+        "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49",
+        "role": "Top Heroes Troll assembled study, shape grouping and shading"
+      },
+      {
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/top-heroes-ogre.png",
+        "bytes": 95411,
+        "sha256": "cb56c24550371f390e8f850802d62fb3da7606fc05d93ec8d6f6a195ba7b259b",
+        "role": "Top Heroes Ogre assembled study, shape grouping and shading"
+      }
+    ]
+  },
+  "delivery": {
+    "original": {
+      "path": "Project/art-source/monsters/zuma-leader-sprite-master-r2-20261130/master/source.png",
+      "bytes": 994700,
+      "sha256": "065b3aea7d4d5f5227c9c6025f6c648d66b0d4d889ed6d67529c898e37c8f87f"
+    },
+    "transparentMaster": {
+      "path": "Project/art-source/monsters/zuma-leader-sprite-master-r2-20261130/master/master_rgba.png",
+      "bytes": 414171,
+      "sha256": "6d508293595ba7ca0073e2ae25072317ff6ea20ac212b77ad1d8701073398212"
+    },
+    "motionInput": {
+      "path": "Project/art-source/monsters/zuma-leader-sprite-master-r2-20261130/master/master.png",
+      "bytes": 358579,
+      "sha256": "e106f269a0561c888c98e117b3405aff151199af62e40b5dad74705f1fba9605"
+    },
+    "metadata": {
+      "path": "Project/art-source/monsters/zuma-leader-sprite-master-r2-20261130/master/master.json",
+      "bytes": 4954,
+      "sha256": "dfc3557b656fa48ad0309af3147b0e75e929679aad71a1e3cf21969b4c0d1c36"
+    },
+    "preview": {
+      "path": "outputs/zuma-leader-sprite-master-r2-20261130/preview-light-dark.png",
+      "bytes": 156675,
+      "sha256": "d96a17c148e999499c6f2bf199dace5b7d123a9d4cb693a7cde6aa7c65abf836"
+    }
+  },
+  "qa": {
+    "source": {
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha128Bounds": [
+        174,
+        13,
+        1091,
+        1228
+      ],
+      "connectedComponentsAtAlpha128": 1,
+      "componentsAtAlpha128OfAtLeast24Px": 1,
+      "fullyTransparentPixels": 989251,
+      "maxBorderAlpha": 1
+    },
+    "transparentMaster": {
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha128Bounds": [
+        237,
+        221,
+        787,
+        949
+      ],
+      "connectedComponentsAtAlpha128": 1,
+      "componentsAtAlpha128OfAtLeast24Px": 1,
+      "fullyTransparentPixels": 843615,
+      "maxBorderAlpha": 0
+    },
+    "masterWarnings": [],
+    "matteQuality": "native_alpha",
+    "previewHeightsPx": [
+      304,
+      96
+    ]
+  }
+}

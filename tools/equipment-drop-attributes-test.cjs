@@ -7,8 +7,9 @@ const {enhancedAttribute}=require('../assets/scripts/EquipmentEnhancementRules.t
 const {EquipmentEnhancementModel}=require('../assets/scripts/EquipmentEnhancementModel.ts');
 const {EquipmentRecycleModel}=require('../assets/scripts/EquipmentRecycleModel.ts');
 const {EconomyStore,ECONOMY_KEY}=require('../assets/scripts/EconomyStore.ts');
+const {validFieldDropAffixes}=require('../assets/scripts/WeaponAffixes.ts');
 const config=require('../assets/resources/data/economy-config.json');
-assert.deepEqual(config.dropAttributeChanceBps,{normal:2000,boss:4000});
+
 const catalog=require('../assets/resources/data/backpack-catalog.json').items;
 const stones=require('../assets/resources/data/recovery-stones.json').items;
 
@@ -24,7 +25,9 @@ assert.equal(percentages.length,0);
 assert.equal(rollDropBonus({attack:[0,1],defense:[1,1]},()=>50),undefined);
 const points={attack:[1,2],defense:[0,2],maxHp:7};
 const projected=projectDropAttributes(base,points,1,config.enhancement);
-assert.deepEqual(projected.attributes,{attack:[7,43],defense:[0,8],maxHp:24});
+assert.deepEqual(projected.attributes,{attack:[7,40],defense:[0,8],maxHp:24});
+assert.deepEqual(projectDropAttributes(base,points,1,config.enhancement,[],'weapon').attributes,
+    {attack:[6,38],defense:[0,7],maxHp:22});
 assert.deepEqual(projectDropAttributes({defense:[0,1],maxHp:2},undefined,1,config.enhancement).attributes,
     {defense:[0,2],maxHp:3});
 // Percentage contributions are fixed and rounded in combat units.
@@ -63,13 +66,10 @@ const saved=new Map();
 let failWrite=false;
 const storage={getItem:k=>saved.get(k)??null,setItem:(k,v)=>{if(failWrite)throw Error('quota');saved.set(k,v);}};
 // Different fixture rates make crossed normal/BOSS branches observable at exact boundaries.
-const rules={...config,dropAttributeChanceBps:{normal:4000,boss:8000}};
+const rules=config;
 const create=(loot)=>new EconomyStore(rules,catalog,stones,storage,{},ECONOMY_KEY,()=>123456789,loot);
-for(const invalid of [null,{normal:1},{normal:10001,boss:0},{normal:0,boss:.5}]){
-    assert.throws(()=>new EconomyStore({...rules,dropAttributeChanceBps:invalid},catalog,stones,storage),/附加属性概率/);
-}
 let store=create();
-store.transaction(s=>{s.gold=100000;s.experienceMilli=100000000000;});
+store.transaction(s=>{s.gold=100000;s.yuanbao=1000;s.experienceMilli=100000000000;});
 const sword=catalog.find(i=>i.name==='木剑'),starter=store.equipped.weapon;
 const necklace=catalog.find(i=>i.name==='绿色项链');
 const purchased=store.buyEquipment(sword.id);
@@ -91,10 +91,12 @@ assert.deepEqual(sections(oldDrop.instanceId).additional,purchaseRows);
 
 const tableId=store.rewardPlan('squareForest','deer').reward.lootTableId;
 const loot=structuredClone(store.monsterLoot);
+// This fixture changes group membership across the catalog and exercises the equal-weight table format.
+for(const table of Object.values(loot.tables))delete table.itemBaseBps;
 const group=Object.keys(loot.groups).find(k=>loot.groups[k].includes(necklace.id));
 loot.groups[group]=loot.groups[group].filter(id=>id!==necklace.id);
 loot.groups.necklaceFixture=[necklace.id];
-Object.assign(loot.tables[tableId],{chanceBps:10000,weights:{necklaceFixture:100},weightTotal:100,independent:[]});
+Object.assign(loot.tables[tableId],{chanceBps:10000,itemBaseBps:undefined,mode:'singleWeighted',weights:{necklaceFixture:100},weightTotal:100,independent:[],lowerBand:undefined});
 store=create(loot);
 const before=store.snapshot;
 failWrite=true;
@@ -106,7 +108,7 @@ assert.equal(receipt.items.length,1);
 assert.deepEqual(create(loot).snapshot,store.snapshot);
 assert.equal(store.claimKill('write-retry',0,'squareForest','deer'),null);
 
-// Non-weapons still roll their separate, source-specific natural bonus.
+// Each new drop receives its own roll, with the same distribution for both sources.
 function grant(key,map,kind,draws){
     const count=store.snapshot.instances.length,original=store.random,queue=draws.slice();
     store.random=(s,stream)=>{
@@ -116,83 +118,127 @@ function grant(key,map,kind,draws){
     };
     let receipt;
     try{receipt=store.claimKill(key,0,map,kind);}finally{store.random=original;}
-    assert.equal(queue.length,0,'expected a separate roll for every stat and copy');
+    assert.equal(queue.length,0,'expected a separate quality roll for each drop');
     const copies=store.snapshot.instances.slice(count);
     assert.deepEqual(copies.map(i=>i.catalogId),receipt.items);
     return copies;
 }
 const forest=(key,draws)=>grant(key,'squareForest','deer',draws);
-const [miss]=forest('normal-at-boundary',[.4]);
+const [miss]=forest('normal-below-boundary',[.899999]);
 assert.equal(miss.naturalBonus,undefined);
-const [excellent]=forest('normal-just-below',[.399999,.999999]);
-assert.deepEqual(excellent.naturalBonus,{attack:[1,2]});
-assert.deepEqual(sections(excellent.instanceId).additional,[{key:'attack',label:'攻击',value:'1-2'}]);
+assert.deepEqual(miss.dropAffixesV5,[]);
+assert.deepEqual(sections(miss.instanceId).additional,[]);
+const [excellent]=forest('normal-at-boundary',[.90,0,0]);
+assert.deepEqual(excellent.dropAffixesV5,[{stat:'attack',value:[0,1]}]);
+assert.deepEqual(sections(excellent.instanceId).additional,[{key:'attack',label:'攻击',value:'0-1'}]);
 assert.equal(store.ownedItem(excellent.instanceId).detail.hasNaturalBonus,true);
 const recycling=new EquipmentRecycleModel();
 const refreshRecycle=()=>recycling.setItems(store.ownedItems,Object.values(store.equipped));
 refreshRecycle();recycling.toggleTier(necklace.tier);
-assert.ok(recycling.has(excellent.instanceId)&&recycling.has(miss.instanceId));
+assert.ok(!recycling.has(excellent.instanceId)&&recycling.has(miss.instanceId));
 assert.ok(!recycling.items.some(item=>item.id===starter));
-const [rounded]=forest('rounded-to-zero',[0,0]);
+const [rounded]=forest('no-lines',[0]);
 assert.equal(rounded.naturalBonus,undefined);assert.deepEqual(sections(rounded.instanceId).additional,[]);
 
 Object.assign(loot.tables[store.rewardPlan('lostDesert','niumoKing').reward.lootTableId],
-    {chanceBps:10000,weights:{necklaceFixture:100},weightTotal:100,independent:[]});
+    {chanceBps:10000,itemBaseBps:undefined,mode:'singleWeighted',weights:{necklaceFixture:100},weightTotal:100,independent:[],lowerBand:undefined});
 const boss=(key,draws)=>grant(key,'lostDesert','niumoKing',draws);
-assert.equal(boss('boss-at-boundary',[.8])[0].naturalBonus,undefined);
-assert.deepEqual(boss('boss-just-below',[.799999,.999999])[0].naturalBonus,{attack:[1,2]});
+assert.deepEqual(boss('boss-below-boundary',[.899999])[0].dropAffixesV5,[]);
+assert.deepEqual(boss('boss-at-boundary',[.90,0,0])[0].dropAffixesV5,[{stat:'attack',value:[0,1]}]);
 
-// The independent-copy fixture exercises attributes after Tianlong eligibility.
-store.transaction(s=>{s.receivedDragon=true;s.activePlayMs=540000000;s.experienceMilli=12566680000;});
+// Independent drops roll their attributes separately for each copy, including Tianlong.
 const outfit=catalog.find(i=>i.name==='天龙圣衣'),bracelet=catalog.find(i=>i.name==='铁手镯');
 const entry=(item,quantity)=>({id:item.id,catalogId:item.id,quantity,chanceBps:10000,bonusScope:'none'});
 Object.assign(loot.tables[tableId],{chanceBps:0,independent:[entry(necklace,3),entry(outfit,1),entry(bracelet,1)]});
-const extras=forest('independent-copies',[0,.999999, .4, 0,.45, 0,.39,.999999, 0,.999999]);
-assert.deepEqual(extras.map(i=>i.naturalBonus),[{attack:[1,2]},undefined,{attack:[0,1]},{attack:[1,2],defense:[9,12]},undefined]);
+const extras=forest('independent-copies',[
+    .95,0,.9999,
+    .85,
+    .90,0,0,
+    .99,0,.9999,
+    0,
+]);
+assert.deepEqual(extras.map(i=>i.dropAffixesV5.length),[1,0,1,1,0]);
 assert.equal(new Set(extras.map(i=>i.instanceId)).size,5);
 
+const weaponId=store.transaction(s=>{
+    const item=store.addInstance(s,sword.id);
+    item.dropAffixesV5=[{stat:'attack',value:[1,1]}];
+    return item.instanceId;
+});
 const id=excellent.instanceId,snapshot=store.snapshot,preview=new EquipmentEnhancementModel();
-preview.setItems(store.ownedItems);preview.setCategory('necklace');assert(preview.select(id));
-assert.deepEqual(preview.preview('legacy',store).nextAttributes[0].total,[4,8]);
+preview.setItems(store.ownedItems);assert(!preview.select(id));assert(preview.select(weaponId));
+assert.deepEqual(preview.preview('legacy',store).nextAttributes[0].total,[3,7]);
+assert.throws(()=>store.enhance(id),/仅武器/);
 assert.deepEqual(store.snapshot,snapshot);
 store.random=(s,key)=>{assert.equal(key,'enhancementRng');return 0;};
-assert(store.enhance(id).success);assert.deepEqual(store.ownedItem(id).attack,[4,8]);
-refreshRecycle();assert.ok(!recycling.has(id),'tier selection drops a newly enhanced item');
-assert.equal(equipmentDetailSections(store.enhancementQuote(id).next,'legacy').basic[0].value,'4-7');
-assert(store.enhance(id).success);assert.deepEqual(store.ownedItem(id).attack,[5,9]);
-assert.equal(sections(id).additional[0].value,'1-2');
+assert(store.enhance(weaponId).success);assert.deepEqual(store.ownedItem(weaponId).attack,[3,7]);
+assert.equal(equipmentDetailSections(store.enhancementQuote(weaponId).next,'legacy').basic[0].value,'2-7');
+assert(store.enhance(weaponId).success);assert.deepEqual(store.ownedItem(weaponId).attack,[3,8]);
+assert.equal(sections(weaponId).additional[0].value,'1-1');
 store.random=(s,key)=>{assert.equal(key,'enhancementRng');return .999999;};
-assert.equal(store.enhance(id).success,false);assert.deepEqual(store.ownedItem(id).attack,[4,8]);
+assert.equal(store.enhance(weaponId).success,false);assert.deepEqual(store.ownedItem(weaponId).attack,[3,7]);
 store=create(loot);
-assert.deepEqual(store.snapshot.instances.find(i=>i.instanceId===id).naturalBonus,excellent.naturalBonus);
+assert.deepEqual(store.ownedItem(weaponId).attack,[3,7]);
+assert.deepEqual(store.snapshot.instances.find(i=>i.instanceId===id).dropAffixesV5,excellent.dropAffixesV5);
+store.transaction(s=>{s.instances.find(i=>i.instanceId===id).enhancement=1;});
+refreshRecycle();assert.ok(!recycling.has(id),'tier selection skips previously enhanced equipment');
 // Previously saved gear contains just the enhancement level and the awarded integer points.
 const priorSave=store.snapshot;
 priorSave.instances.find(i=>i.instanceId===id).enhancement=10;
 const priorBytes=JSON.stringify(priorSave);
 const restoredGear=new EconomyStore(rules,catalog,stones,{getItem:()=>priorBytes,setItem:()=>assert.fail('unexpected migration write')},{},ECONOMY_KEY,()=>123456789,loot).ownedItem(id);
-assert.deepEqual(restoredGear.attack,[13,17]);
-assert.deepEqual(equipmentDetailSections(restoredGear,'legacy').additional,[{key:'attack',label:'攻击',value:'1-2'}]);
+assert.deepEqual(restoredGear.attack,[12,16]);
+assert.deepEqual(equipmentDetailSections(restoredGear,'legacy').additional,[{key:'attack',label:'攻击',value:'0-1'}]);
+// An off-slot stat from the old 60% band can fall below today's minimum.
+const savedAffixes=[{stat:'attack',value:1},{stat:'maxHp',value:9}];
+const olderInstance=priorSave.instances.find(i=>i.instanceId===id);
+delete olderInstance.dropAffixesV5;olderInstance.equipmentAffixes=savedAffixes;
+const olderBytes=JSON.stringify(priorSave);
+const olderStore=new EconomyStore(rules,catalog,stones,{getItem:()=>olderBytes,setItem:()=>assert.fail('unexpected migration write')},{},ECONOMY_KEY,()=>123456789,loot);
+assert.deepEqual(olderStore.snapshot.instances.find(i=>i.instanceId===id).equipmentAffixes,savedAffixes);
+assert.deepEqual(olderStore.ownedItem(id).attack,[13,16]);
+assert.equal(olderStore.ownedItem(id).attributes.maxHp,9);
 store.equip('necklace',id);assert.equal(create(loot).equipped.necklace,id);
 refreshRecycle();assert.ok(!recycling.items.some(item=>item.id===id));
 const whileWorn=store.snapshot;
 assert.throws(()=>store.recycle([miss.instanceId,id]),/佩戴/);
 assert.deepEqual(store.snapshot,whileWorn);
 store.equip('necklace',null);
-refreshRecycle();assert.ok(recycling.items.some(item=>item.id===id));
-assert.deepEqual(store.recycleQuote([id]),store.recycleQuote([miss.instanceId]));
+refreshRecycle();assert.ok(!recycling.items.some(item=>item.id===id));
+assert.throws(()=>store.recycleQuote([id]),/极品/);
+const beforeExceptional=store.snapshot;
+assert.throws(()=>store.recycle([miss.instanceId,id]),/极品/);
+assert.deepEqual(store.snapshot,beforeExceptional);
+assert.equal(olderStore.isRecyclable(id),false);
 recycling.clear();recycling.toggleTier(necklace.tier);
-assert.ok(!recycling.has(id));assert.ok(recycling.has(extras[0].instanceId)&&recycling.has(miss.instanceId));
-recycling.toggle(id);recycling.toggleTier(necklace.tier);
-assert.deepEqual(recycling.selectedIds,[id]);
-recycling.toggleTier(necklace.tier);refreshRecycle();
-assert.ok(recycling.has(id)&&recycling.has(extras[0].instanceId)&&recycling.has(miss.instanceId));
+assert.ok(!recycling.has(id)&&!recycling.has(extras[0].instanceId)&&recycling.has(extras[1].instanceId)&&recycling.has(miss.instanceId));
+const selectedBefore=recycling.selectedIds;
+recycling.toggle(id);refreshRecycle();
+assert.deepEqual(recycling.selectedIds,selectedBefore);
 assert.deepEqual(sections(starter).additional,starterRows);assert.deepEqual(sections(purchased).additional,purchaseRows);
 const selected=recycling.selectedIds,quote=store.recycleQuote(selected),wallet=store.wallet;
 assert.deepEqual(store.recycle(selected),quote);
 const afterRecycle=create(loot);
 assert.ok(selected.every(itemId=>afterRecycle.ownedItem(itemId)===null));
+assert.ok(afterRecycle.ownedItem(id)&&afterRecycle.ownedItem(extras[0].instanceId));
 assert.equal(afterRecycle.equipped.weapon,starter);
 assert.deepEqual(afterRecycle.wallet,{gold:wallet.gold+quote.gold,yuanbao:wallet.yuanbao+quote.yuanbao});
+
+// Every slot in a tier draws from the same pool and gets a single attribute at most.
+const king=catalog.filter(item=>item.tier==='王者');
+assert.equal(new Set(king.map(item=>item.kind)).size,5);
+Object.assign(loot.tables[tableId],{independent:king.map(item=>entry(item,1))});
+const sameTier=forest('affix-slot-parity',king.flatMap(()=>[.99,0,.9999]));
+assert.equal(sameTier.length,king.length);
+for(const drop of sameTier){
+    const item=catalog.find(i=>i.id===drop.catalogId);
+    assert(validFieldDropAffixes(drop.dropAffixesV5,item.tier));
+    assert.deepEqual(drop.dropAffixesV5,[{stat:'attack',value:[3,3]}]);
+    const owned=store.ownedItem(drop.instanceId);
+    const base=item.attributes?.attack??item.attack??[0,0];
+    assert.deepEqual(owned.attack,[base[0]+3,base[1]+3]);
+    assert.deepEqual(equipmentDetailSections(owned,'legacy').additional.map(i=>i.value),['3-3']);
+}
 
 // Bonus RNG consumption must not change currency, drop identities, quantity, XP or respawn.
 const seed=store.snapshot;
@@ -200,9 +246,9 @@ function simulate(streamSeed){
     saved.set(ECONOMY_KEY,JSON.stringify({...seed,dropBonusRng:streamSeed}));const e=create(loot);
     const receipts=Array.from({length:40},(_,i)=>e.claimKill('rng-isolation-'+i,0,'squareForest','deer'));
     const s=e.snapshot;
-    return {receipts,rng:s.rng,bonusRng:s.dropBonusRng,natural:s.instances.slice(seed.instances.length).map(i=>i.naturalBonus)};
+    return {receipts,rng:s.rng,bonusRng:s.dropBonusRng,affixes:s.instances.slice(seed.instances.length).map(i=>i.dropAffixesV5)};
 }
 const a=simulate(1),b=simulate(121314);
 assert.deepEqual(a.receipts,b.receipts);assert.equal(a.rng,b.rng);
-assert.notDeepEqual(a.natural,b.natural);assert.notEqual(a.bonusRng,b.bonusRng);
-console.log('PASS dropped equipment attributes: source, per-stat rolls, floor/cap, normal/BOSS, independent copies, enhancement, recycle, legacy saves, rollback and RNG isolation');
+assert.notDeepEqual(a.affixes,b.affixes);assert.notEqual(a.bonusRng,b.bonusRng);
+console.log('PASS 90% plain / 10% one exceptional attribute for normal and boss drops, independent copies, enhancement, recycling, legacy saves, rollback and RNG isolation');

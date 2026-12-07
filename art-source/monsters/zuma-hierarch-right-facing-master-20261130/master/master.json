@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T07:59:04.750Z",
+  "name": "zuma-hierarch-right-facing",
+  "subject": "Zuma Hierarch",
+  "identity_recap": "Zuma Hierarch (A heavy bare-chested warm umber biped temple demon with a small charcoal-slate mask-like face, two high narrow S-curved aged-bone horns, ember-amber eyes, ivory fangs, outward steel shoulder spikes on dark iron rings, spiked wrist cuffs, a rust-red temple waistcloth, open clawed hands and bare clawed feet)",
+  "facing": "right",
+  "view": "slightly elevated orthographic front three-quarter view, facing diagonally toward screen bottom-right",
+  "finish": "hd",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      230,
+      221,
+      795,
+      949
+    ],
+    "anchor": [
+      384.0,
+      949.0
+    ],
+    "opaque_area_px": 209840,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "27db61404d487268270685cebbab48dcf6cb1d66401fe5a1f088c97e7e5ef0ec",
+      "bytes": 391234,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "fa1d41061abf7b8cfe75e45fa02b516b9c2661b4c3dab1d4b845583bb4167bdb",
+      "bytes": 450267,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "255f7d4ff508bc9d6d977ae84c45ede5a052fa59a621f20aa4caa98ba70a3e76",
+      "bytes": 1178194,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "0d4433f07137c08f1dd7b51fd61e777db09c56b09bb91b4b412b42b8a054ce4c",
+      "bytes": 2128
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "296c82471a6b7959c97f769f8c38266cad4ea274e0adc62ef6bb14354c992859",
+      "bytes": 3702
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../zuma-leader-bold-outline-master-20261130/references/catalog-appr-63.png",
+      "sha256": "2bcf29fcc548d6f8b64c7d2a462729b2f04610dd7ee445476566bd08e9bdd323",
+      "bytes": 197357,
+      "what": "Classic local atlas standing frame of the horned temple demon; broad identity cues for an original reinterpretation."
+    },
+    {
+      "role": "style",
+      "path": "../../zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e",
+      "bytes": 1270248,
+      "what": "Project Zuma Guardian master, the primary camera and rendering reference."
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      116,
+      11,
+      1066,
+      1236
+    ],
+    "crop_box": [
+      110,
+      5,
+      1072,
+      1242
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.5942857142857143,
+    "offset": [
+      160.77714285714285,
+      214.46285714285713
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 5711,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "exec-2215e0eb-f998-4c07-bc82-df1ec624da89.png",
+    "source_sha256": "255f7d4ff508bc9d6d977ae84c45ede5a052fa59a621f20aa4caa98ba70a3e76",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0017024349979364425,
+      "semitransparent_fraction": 0.9964750301158551,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 618445,
+      "outer_ring_px": 19384,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

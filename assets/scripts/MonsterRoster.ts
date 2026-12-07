@@ -18,7 +18,6 @@ export function mapForMonster(base: MapConfig, option: MonsterOption): MapConfig
     const result=copyMonsterMap(base);
     if(option.id==='mixed'||(option.previewOnly&&!option.spawnKey))return result;
     if(!option.spawnKey||!option.spawnKey.endsWith('Spawns')||!option.skeleton)throw new Error('Incomplete monster option: '+option.id);
-    delete result.starterMeadow;
     const positions:Point[]=[];
     for(const key of Object.keys(base)){
         const value=(base as any)[key];
@@ -33,12 +32,13 @@ export function mapForMonster(base: MapConfig, option: MonsterOption): MapConfig
 }
 
 /** The game and the monster test share this roster. */
-export const APPROVED_DISPLAY_MONSTERS:readonly string[]=['deer','evilCentipede','sheep','scorpionSnake','redBoar','whiteBoar','magicDragonLord','womaLeader','demonDragonBladesman','zumaGuardian','zumaStatue','orc','niumoKing','bloodZombie','demonDragonBruiser','scorpion','huangquanLeader','womaGuard','womaWarlord','steelFangSpiderNew','blackJawSpider','corpseKing','niutoumo','niumoGuard'];
+export const APPROVED_DISPLAY_MONSTERS:readonly string[]=['fireLizard','templeGuard','giantScytheSpider','deer','evilCentipede','sheep','scorpionSnake','redBoar','whiteBoar','magicDragonLord','womaLeader','demonDragonBladesman','zumaGuardian','zumaStatue','orc','niumoKing','bloodZombie','demonDragonBruiser','scorpion','zumaLeader','womaGuard','womaWarlord','steelFangSpiderNew','blackJawSpider','corpseKing','niutoumo','niumoGuard','dragonMoth'];
 
 /** Filter a copy, preserving authoritative map positions and all saved data. */
 export function approvedDisplayMap(base:MapConfig):MapConfig {
     const result=copyMonsterMap(base);
     for(const key of Object.keys(result)){
+        if(base.id==='scorchingCanyon'&&key==='fireDragonGodSpawns')continue;
         if(key.endsWith('Spawns')&&Array.isArray((result as any)[key])
             &&!APPROVED_DISPLAY_MONSTERS.includes(key.slice(0,-6)))(result as any)[key]=[];
     }

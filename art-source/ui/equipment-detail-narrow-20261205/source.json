@@ -1,0 +1,48 @@
+{
+  "revision": "equipment-detail-narrow-20261205",
+  "approvedReference": {
+    "path": "art-source/ui/equipment-detail-narrow-20261205/approved-reference.png",
+    "sha256": "318a86b22d5f58e2a19b516f910b64a674a624ddbc9e55fb5dd6632b50bec9f7",
+    "dimensions": [
+      1037,
+      1517
+    ]
+  },
+  "prep": {
+    "exceptional-badge": {
+      "crop": [
+        528,
+        444,
+        142,
+        74
+      ],
+      "process": "Approved reference pixels, with transparent edge matte."
+    },
+    "name-ribbon": {
+      "crop": [
+        224,
+        550,
+        598,
+        145
+      ],
+      "process": "ImageGen removed the reference text and prepared the isolated ribbon for the live equipment name."
+    }
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/exceptional-badge.png",
+      "master": "art-source/ui/equipment-detail-narrow-20261205/exceptional-badge.png",
+      "sha256": "4a05119215113af845f3def1fd50771fdec466e9e8dd5e6105941883675a01d1"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/name-ribbon.png",
+      "master": "art-source/ui/equipment-detail-narrow-20261205/name-ribbon.png",
+      "sha256": "d34bb0002ef1c226958810e241961984a2e5f287a048b6e4831c760949bcce9c"
+    },
+    {
+      "runtime": "assets/resources/data/equipment-detail-faithful.json",
+      "master": "art-source/ui/equipment-detail-narrow-20261205/equipment-detail-faithful.json",
+      "sha256": "9d6a6a385a84f743df6a5e95a69569fd5f80d8ec5d6ec6bb0397cbddc12a4b89"
+    }
+  ]
+}

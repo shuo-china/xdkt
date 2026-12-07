@@ -1,0 +1,107 @@
+{
+  "revision": "temple-guard-thick-outline-master-20261130",
+  "displayName": "圣殿卫士",
+  "scope": "static master for visual review",
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "catalog": {
+    "id": "thunder-cave-guard",
+    "index": {
+      "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-guard.json",
+      "sha256": "907227e8edb4b78f77fe15d5b7ad5e77b30a56bf4d57f1376d4e0b00b00931ee"
+    },
+    "representativeFrame": {
+      "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000470.png",
+      "sha256": "47b815440246e2a138dcb571d75b04d263dff41917b6d01fd360805a35ff9535"
+    }
+  },
+  "references": [
+    {
+      "role": "catalog identity research montage",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/legend-temple-guard.png",
+      "sha256": "1de537da2432f5c737f6ca2dcc99aa26764c1ef2022547ab3279712ca4608042"
+    },
+    {
+      "role": "project Bull Demon King camera and stance",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/bull-demon-king.png",
+      "sha256": "7192cd140d7dd7eb7288c8d9108bf86ba1a650d20d571362672b646f3f313693"
+    },
+    {
+      "role": "project Zuma Guardian camera and facing",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb"
+    },
+    {
+      "role": "Top Heroes troll painting style",
+      "path": "Project/art-source/monsters/temple-guard-master-20261130/references/top-heroes-m-troll.png",
+      "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+    }
+  ],
+  "prompt": {
+    "path": "Project/art-source/monsters/temple-guard-thick-outline-master-20261130/prompt.txt",
+    "sha256": "98191f9c0a7fee0aefb5e2c00ded3063931c3b6e219c52538a1a2fb6c5998938"
+  },
+  "source": {
+    "path": "Project/art-source/monsters/temple-guard-thick-outline-master-20261130/temple-guard-master.png",
+    "sha256": "55cef81139cf2f0cf2549a9cd4ae626a2419360964d14ea2040fb52c61b68843"
+  },
+  "transparentMaster": {
+    "path": "Project/art-source/monsters/temple-guard-thick-outline-master-20261130/master/master_rgba.png",
+    "sha256": "2dd4013e515e24b3dbfd251d2251b11363e7141734a3b15a6e74882dffcc3d13"
+  },
+  "masterMetadata": {
+    "path": "Project/art-source/monsters/temple-guard-thick-outline-master-20261130/master/master.json",
+    "sha256": "4226107a3fbc1fb002283c692ff246048059615a9700a87dd209c965fcfbdde7"
+  },
+  "qa": {
+    "source": {
+      "size": [
+        1254,
+        1254
+      ],
+      "bboxAtAlpha128": [
+        51,
+        55,
+        1169,
+        1201
+      ],
+      "partCountAtAlpha128": 1,
+      "partAreasAtAlpha128": [
+        785098
+      ],
+      "transparentPixels": 754758,
+      "edgeMaxAlpha": 1
+    },
+    "transparentMaster": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bboxAtAlpha128": [
+        283,
+        406,
+        741,
+        876
+      ],
+      "partCountAtAlpha128": 1,
+      "partAreasAtAlpha128": [
+        132135
+      ],
+      "transparentPixels": 914280,
+      "edgeMaxAlpha": 0
+    },
+    "thumbnailSpriteHeightPx": 96,
+    "previews": [
+      {
+        "path": "outputs/temple-guard-thick-outline-master-20261130/preview.png",
+        "sha256": "e85d37f4e785895d6453db46bf9723222f59c7ff36d0c05ef08e1f8fcdbaa8d9"
+      },
+      {
+        "path": "outputs/temple-guard-thick-outline-master-20261130/thumbnail-light-dark.png",
+        "sha256": "25d27e7e6ce6410fbbf3a62d95a03800812c070f0fffa69d279146323fe025c3"
+      }
+    ]
+  }
+}

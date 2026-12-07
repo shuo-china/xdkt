@@ -63,7 +63,10 @@ function seedSave(){
         save.experienceMilli=p.totalExperience*1000;save.gold=1000000;
         delete save.equipped.weapon;
         const catalogId=e.catalog.find(i=>i.name==='天龙圣剑').id;
-        function add(draws,level=0){
+        const kinds=['attack','defense','maxHp','criticalRateBps','criticalDamageBps','attackSpeedBps','monsterDamageBonusBps'];
+        function add(lines,level=0){
+            const draws=[[.2,.5,.8,.95][lines.length]];
+            for(const [stat,valueRoll=.9999] of lines)draws.push((kinds.indexOf(stat)+.5)/kinds.length,valueRoll);
             const random=e.random;
             try{
                 e.random=(state,key)=>key==='weaponAffixRng'?draws.shift():random.call(e,state,key);
@@ -74,11 +77,11 @@ function seedSave(){
             }finally{e.random=random;}
         }
         return {
-            plain:add([0]),single:add([.5,.65,.9999]),double:add([.8,.65,.9999,.65,.9999]),
-            triple:add([.95,.65,.9999,.65,.9999,.65,.9999]),
-            hybrid:add([.95,.65,.9999,.65,.9999,.75,.9999],10),
-            survival:add([.95,.25,.9999,.45,.9999,.45,0]),
-            speed:add([.95,.95,.9999,.95,.9999,.95,.9999])
+            plain:add([]),single:add([['criticalRateBps']]),double:add(Array(2).fill(['criticalRateBps'])),
+            triple:add(Array(3).fill(['criticalRateBps'])),
+            hybrid:add([['criticalRateBps'],['criticalRateBps'],['criticalDamageBps']],10),
+            survival:add([['defense'],['maxHp'],['maxHp',0]]),
+            speed:add(Array(3).fill(['attackSpeedBps'])),monster:add(Array(3).fill(['monsterDamageBonusBps']))
         };
     });
 }
@@ -118,12 +121,14 @@ async function jadeView(page,id,detailOpen){
         const mount=tile.getChildByName('WeaponAffixMount'),shown=mount?.activeInHierarchy;
         const sprite=shown?mount.getComponent('cc.Sprite').spriteFrame:null;
         const count=shown?[1,2,3].find(n=>modal.skin.frames['weapon-affix-mount-'+n]===sprite):0;
-        const marks=detailOpen?modal.attributeContent.children.filter(n=>n.activeInHierarchy&&n.name.startsWith('DetailAffixJade-')):[];
+        const heading=detailOpen?modal.attributeContent.getChildByName('DetailSectionHeading-additional'):null;
+        const headingIcons=detailOpen?modal.attributeContent.children.filter(n=>n.activeInHierarchy&&
+            (n.name==='DetailSectionAccent-additional'||n.name.startsWith('DetailAffixJade-'))):[];
         return {count,tile:rect(tile),mount:rect(mount),level:rect(tile.getChildByName('EnhancementLevel')),
             panel:detailOpen?rect(modal.root):null,
-            marks:marks.map(n=>rect(n)),allJade:marks.every(n=>n.getComponent('cc.Sprite').spriteFrame===modal.skin.frames['weapon-affix-jade']),
+            headingText:heading?.activeInHierarchy?heading.getComponent('cc.Label').string:null,headingIcons:headingIcons.length,
             emptyText:detailOpen?modal.attributeContent.getChildByName('DetailAffixEmpty')?.getComponent('cc.Label')?.string:null,
-            hasHeading:detailOpen&&modal.attributeContent.children.some(n=>n.activeInHierarchy&&n.name==='DetailSectionHeading-additional')};
+            hasHeading:!!heading?.activeInHierarchy};
     },{id,detailOpen});
 }
 
@@ -210,16 +215,15 @@ async function verify(browser,width,height){
             const grid=await jadeView(page,id,false);assert.equal(grid.count,count);
             const sections=await inspect(id);await paint(page);
             const detail=await jadeView(page,id,true);
-            assert.equal(detail.count,count);assert.equal(detail.marks.length,count);assert(detail.allJade);
-            assert.equal(detail.hasHeading,count>0);assert.equal(detail.emptyText,undefined);
-            assert.equal(sections.additional.length,count);assert.equal(basicValue(sections,'attack'),'10-62');
+            assert.equal(detail.count,count);assert.equal(detail.headingIcons,0);
+            assert.equal(detail.headingText,count?'极品属性':null);assert.equal(detail.emptyText,undefined);
+            assert.equal(sections.additional.length,count);assert.equal(basicValue(sections,'attack'),'10-52');
             for(const view of [grid,detail]){
                 if(!count){assert.equal(view.mount,null);continue;}
                 const {tile,mount}=view;
                 assert(mount.x>=tile.x&&mount.x+mount.width<=tile.x+tile.width);
                 assert(mount.y>tile.y+tile.height*.70&&mount.y+mount.height<=tile.y+tile.height);
             }
-            assert(detail.marks.every(mark=>mark.width>=8&&mark.x>=0&&mark.x+mark.width<=width));
             await capture(page,width+'-affix-'+count);
             jade.push({count,grid,detail});
             if(count===3)triple=sections;
@@ -266,27 +270,44 @@ async function verify(browser,width,height){
             const panel=window.__project.ui.character;panel.scroll.scrollToBottom(0);
             return panel.rows.find(row=>row.key==='attackSpeed').value.string;
         });
-        assert.equal(displayed,(1000/faster.attackIntervalMs).toFixed(1)+'次/秒');
+        assert.equal(displayed,'109%');
         await capture(page,width+'-speed-character');
         const withSpeed=await stored(page);await page.reload();await ready(page);
         assert.deepEqual(await stored(page),withSpeed);assert.equal((await attributes()).attackIntervalMs,faster.attackIntervalMs);
         await tap(page,'BottomNav-equipment',touch);await equipmentList(page);await tap(page,'Category-weapon',touch);
+        const monsterDetail=await inspect(ids.monster);
+        assert.deepEqual(monsterDetail.basic.map(r=>r.key),['attack']);
+        assert.deepEqual(monsterDetail.additional,Array(3).fill({key:'monsterDamageBonusBps',label:'对怪增伤',value:'5.0%'}));
+        await capture(page,width+'-monster-damage-detail');
+        await tap(page,'EquipAction-weapon',touch);await equipmentList(page);
+        assert.equal((await attributes()).monsterDamageBonusBps,bare.monsterDamageBonusBps+1500);
+        await page.evaluate(()=>window.__project.ui.close());await tap(page,'BottomNav-character',touch);
+        await page.waitForFunction(()=>window.__project.ui.state.page==='character');
+        const shown=await page.evaluate(()=>{
+            const panel=window.__project.ui.character;panel.scroll.scrollToBottom(0);
+            return panel.rows.find(r=>r.key==='monsterDamage').value.string;
+        });
+        assert.equal(shown,'+15%');await capture(page,width+'-monster-damage-character');
+        await page.reload();await ready(page);
+        assert.equal((await attributes()).monsterDamageBonusBps,bare.monsterDamageBonusBps+1500);
+        await tap(page,'BottomNav-equipment',touch);await equipmentList(page);await tap(page,'Category-weapon',touch);
         await wear(page,touch,ids.hybrid,'weapon');assert.deepEqual(await rates(page),[600,21000]);
+        assert.equal((await attributes()).monsterDamageBonusBps,bare.monsterDamageBonusBps);
         assert.equal((await attributes()).attackIntervalMs,bare.attackIntervalMs);
         await tap(page,'Worn-weapon',touch);await detail(page,ids.hybrid);
         const upgraded=await jadeView(page,ids.hybrid,true);
         assert.equal(upgraded.count,3);assert(upgraded.level.y+upgraded.level.height<upgraded.mount.y);
         await page.keyboard.press('Escape');await equipmentList(page);
         await page.evaluate(()=>window.__project.ui.showEquipmentEnhancement());
-        await tap(page,'EnhancementCategory-weapon',touch);await tap(page,'EnhancementItem-'+ids.triple,touch);
+        await tap(page,'EnhancementItem-'+ids.triple,touch);
         const enhancement=()=>page.evaluate(()=>{
             const p=window.__project.ui.enhancementPanel;
             return [p.currentRows,p.nextRows].map(rows=>rows.map(label=>label.string));
         });
-        assert.deepEqual(await enhancement(),[['基本攻击 10-62'],['基本攻击 11-73']]);
+        assert.deepEqual(await enhancement(),[['基本攻击 10-52'],['基本攻击 11-57']]);
         await tap(page,'EquipmentEnhance',touch);
         await page.waitForFunction(id=>window.__project.game.economy.ownedItem(id).detail.enhancementLevel===1,ids.triple);
-        assert.deepEqual(await enhancement(),[['基本攻击 11-73'],['基本攻击 13-84']]);
+        assert.deepEqual(await enhancement(),[['基本攻击 11-57'],['基本攻击 12-62']]);
         const fixed=await page.evaluate(id=>window.__project.game.economy.ownedItem(id).attributes,ids.triple);
         assert.equal(fixed.criticalRateBps,900);await capture(page,width+'-enhancement');
         assert.deepEqual(await page.evaluate(()=>{
@@ -309,7 +330,7 @@ async function verify(browser,width,height){
             const panel=window.__project.ui.character;panel.scroll.scrollToBottom(0);
             return panel.rows.filter(r=>r.key==='critical'||r.key==='criticalDamage').map(r=>r.value.string);
         });
-        assert.deepEqual(visible,['6.0%','210.0%']);await capture(page,width+'-character');
+        assert.deepEqual(visible,['6%','210%']);await capture(page,width+'-character');
         await page.evaluate(()=>{const ui=window.__project.ui;ui.close();ui.openEquipmentShop('weapon');});
         const axe=await page.evaluate(()=>{
             const {game,ui}=window.__project,shop=ui.equipmentShop;

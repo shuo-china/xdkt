@@ -1,0 +1,87 @@
+{
+  "revision": "mengzhong-shop-npcs-installed-20261205",
+  "art_source": "host_image",
+  "route": "Built-in ImageGen",
+  "assets": {
+    "subject-smith-npc": {
+      "original": "outputs/mengzhong-shop-npcs-installed-20261205/blacksmith-large-hammer.png",
+      "originalSha256": "52ae1e5741e71d399b754bb4f0fd510857fbf093b2ba1fc2670a1fa4d5daf5cf",
+      "originalCrop": [
+        376,
+        162,
+        874,
+        1151
+      ],
+      "pivot": [
+        0.5077519,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-shop-npcs-installed-20261205/subject-smith-npc",
+        "width": 129,
+        "height": 256,
+        "sha256": "88e153441860181d5eba7b504c93d2897fb29d2eaab6d63431b4d5629fc746f7"
+      }
+    },
+    "tailor-visitor": {
+      "original": "outputs/mengzhong-tailor-nov29-concepts-20261205/B-indigo-workwear-soft-left.png",
+      "originalSha256": "ec65cdca4d51510777cdeb557ce7ff66dd032d966b7fcc9636e39f90e2a1962e",
+      "originalCrop": [
+        378,
+        175,
+        860,
+        1102
+      ],
+      "pivot": [
+        0.4699248,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-shop-npcs-installed-20261205/tailor-visitor",
+        "width": 133,
+        "height": 256,
+        "sha256": "87d2b54a13a501c35ea62868afce572e04f52ec740e2fac8cfcfa141039a12be"
+      }
+    },
+    "gemshop-npc": {
+      "original": "outputs/mengzhong-shop-npc-set-new-faces-20261205/jewellery-merchant.png",
+      "originalSha256": "ac5c5266fdd4e7d5caaee604bf7fe6354ce90f038b57719ad3b76fd9e4b9e027",
+      "originalCrop": [
+        392,
+        165,
+        867,
+        1141
+      ],
+      "pivot": [
+        0.436,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-shop-npcs-installed-20261205/gemshop-npc",
+        "width": 125,
+        "height": 256,
+        "sha256": "6b030b42677a06d28ca901eac32ca256a94da386ddeaeca514b75e8527fcaca5"
+      }
+    },
+    "weapon-seller-npc": {
+      "original": "outputs/mengzhong-shop-npc-set-new-faces-20261205/weapon-merchant.png",
+      "originalSha256": "1f40cd5abcdf16b9a95fcf9ff047737f7a4ffe1995abd8f64f5cd66cccc93527",
+      "originalCrop": [
+        394,
+        122,
+        875,
+        1166
+      ],
+      "pivot": [
+        0.4745763,
+        1.0
+      ],
+      "runtime": {
+        "texture": "maps/mengzhong-shop-npcs-installed-20261205/weapon-seller-npc",
+        "width": 118,
+        "height": 256,
+        "sha256": "f256967d95ba8d83543e49b9255e49229a6fa0d393984178c2e8a1fd504f32cb"
+      }
+    }
+  }
+}

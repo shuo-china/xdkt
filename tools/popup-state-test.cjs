@@ -21,9 +21,9 @@ const wearing=restored.equipment.range();restored.equip('necklace',null);assert.
 assert.equal(new EquipmentStore(items,makeGame()).get('necklace'),undefined);
 const unequipped=restored.equipment.range();
 for(const item of necklaces){restored.equip('necklace',item.id);assert.deepEqual(restored.equipment.range(),[unequipped[0]+(item.attack?.[0]??0),unequipped[1]+(item.attack?.[1]??0)]);assert.equal(new EquipmentStore(items,makeGame()).get('necklace').id,item.id);}
-const unverified=necklaces.find(i=>i.id==='necklace-enhanced-thunder-necklace-8x-20261103');
-assert.deepEqual(unverified.attack,[3,8],'Approved enhanced thunder necklace attack');
-restored.equip('necklace',unverified.id);assert.deepEqual(restored.equipment.range(),[unequipped[0]+3,unequipped[1]+8],'Approved attack must affect damage');
+const unverified=necklaces.find(i=>i.id==='necklace-thunder-necklace-8x-20261103');
+assert.deepEqual(unverified.attack,[3,7],'Approved thunder necklace attack');
+restored.equip('necklace',unverified.id);assert.deepEqual(restored.equipment.range(),[unequipped[0]+3,unequipped[1]+7],'Approved attack must affect damage');
 assert.throws(()=>restored.equip('ringLeft',necklace.id));assert.throws(()=>restored.equip('necklace',ring.id));
 restored.equip('necklace',necklace.id);assert.equal(restored.equippedSlots(necklace.id).length,1);
 off();const n=changes;s.sync();assert.equal(changes,n);

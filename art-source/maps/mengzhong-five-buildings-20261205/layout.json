@@ -1,0 +1,150 @@
+{
+  "revision": "mengzhong-five-buildings-20261205",
+  "previousSource": "art-source/maps/mengzhong-sandstone-replica-20261205/layout.json",
+  "entities": [
+    {
+      "id": "north-gate",
+      "kind": "gate",
+      "x": 4790.76,
+      "y": 3285.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-building",
+      "kind": "building",
+      "x": 5786.04,
+      "y": 4570.8,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-shop",
+      "kind": "building",
+      "x": 3751.8,
+      "y": 4573.92,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-building",
+      "kind": "building",
+      "x": 3770.52,
+      "y": 5313.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-building",
+      "kind": "building",
+      "x": 5820.36,
+      "y": 5313.36,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "south-gate",
+      "kind": "gate",
+      "x": 4797,
+      "y": 6570.72,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "smith-npc",
+      "kind": "npc",
+      "x": 3893.76,
+      "y": 5328.96,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "bloodstone-npc",
+      "kind": "npc",
+      "x": 5781.36,
+      "y": 3921.84,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "vip-npc",
+      "kind": "npc",
+      "x": 4087.2,
+      "y": 3818.88,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "recycle-npc",
+      "kind": "npc",
+      "x": 5669.04,
+      "y": 5840.64,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "tailor-visitor",
+      "kind": "npc",
+      "x": 5450.64,
+      "y": 5332.08,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "gemshop-npc",
+      "kind": "npc",
+      "x": 5478.72,
+      "y": 4598.88,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "weapon-seller-npc",
+      "kind": "npc",
+      "x": 4077.84,
+      "y": 4595.76,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "town-inn",
+      "kind": "building",
+      "x": 5618,
+      "y": 3822,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "town-home-wide",
+      "kind": "building",
+      "x": 5545,
+      "y": 5820,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    },
+    {
+      "id": "town-home-balcony",
+      "kind": "building",
+      "x": 3905,
+      "y": 3780,
+      "hidden": false,
+      "rotation": 0,
+      "facingAxis": "south"
+    }
+  ]
+}

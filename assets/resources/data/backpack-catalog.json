@@ -26,7 +26,7 @@
     {
       "id": "weapon-bronze-sword-192-width16-smooth-20261028",
       "name": "青铜剑",
-      "requiredLevel": 5,
+      "requiredLevel": 3,
       "kind": "weapon",
       "equipId": "bronze-sword-192-width16-smooth-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-bronze-sword-192-width16-smooth-20261028",
@@ -49,7 +49,7 @@
     {
       "id": "weapon-iron-sword-238-width14-20261028",
       "name": "铁剑",
-      "requiredLevel": 10,
+      "requiredLevel": 6,
       "kind": "weapon",
       "equipId": "iron-sword-238-width14-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-iron-sword-238-width14-20261028",
@@ -72,7 +72,7 @@
     {
       "id": "weapon-bronze-axe-210-width16-broad-root-20261029",
       "name": "青铜斧",
-      "requiredLevel": 13,
+      "requiredLevel": 9,
       "kind": "weapon",
       "equipId": "bronze-axe-210-width16-broad-root-20261029",
       "texture": "art/backpack/redesign-20261110/weapon-bronze-axe-210-width16-broad-root-20261029",
@@ -95,7 +95,7 @@
     {
       "id": "weapon-bahuang-283-width125-coaxial-20261028",
       "name": "八荒",
-      "requiredLevel": 15,
+      "requiredLevel": 12,
       "kind": "weapon",
       "equipId": "bahuang-283-width125-coaxial-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-bahuang-283-width125-coaxial-20261028",
@@ -118,7 +118,7 @@
     {
       "id": "weapon-lingfeng-332-width14-20261028",
       "name": "凌风",
-      "requiredLevel": 19,
+      "requiredLevel": 15,
       "kind": "weapon",
       "equipId": "lingfeng-332-width14-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-lingfeng-332-width14-20261028",
@@ -141,7 +141,7 @@
     {
       "id": "weapon-zhanmadao-326-width13-coaxial-v8-20261028",
       "name": "斩马刀",
-      "requiredLevel": 20,
+      "requiredLevel": 18,
       "kind": "weapon",
       "equipId": "zhanmadao-326-width13-coaxial-v8-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-zhanmadao-326-width13-coaxial-v8-20261028",
@@ -164,7 +164,7 @@
     {
       "id": "weapon-shura-262-width14-wide-socket-grip12-20261029",
       "name": "修罗",
-      "requiredLevel": 22,
+      "requiredLevel": 21,
       "kind": "weapon",
       "equipId": "shura-262-width14-wide-socket-grip12-20261029",
       "texture": "art/backpack/redesign-20261110/weapon-shura-262-width14-wide-socket-grip12-20261029",
@@ -187,7 +187,7 @@
     {
       "id": "weapon-frost-sword-305-width128-20261028",
       "name": "凝霜",
-      "requiredLevel": 25,
+      "requiredLevel": 24,
       "kind": "weapon",
       "equipId": "frost-sword-305-width128-20261028",
       "texture": "art/backpack/redesign-20261110/weapon-frost-sword-305-width128-20261028",
@@ -199,13 +199,14 @@
         0
       ],
       "rank": 9,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         10,
         13
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.462890625
+      "dropIconScale": 0.462890625,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-lianyu-270-width12-shorttail-20261029",
@@ -222,13 +223,14 @@
         0
       ],
       "rank": 10,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         0,
         25
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5234375
+      "dropIconScale": 0.5234375,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-crimson-magic-sword-405-width15-20261028",
@@ -245,13 +247,14 @@
         0
       ],
       "rank": 11,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         10,
         15
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.47460937500000006
+      "dropIconScale": 0.47460937500000006,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-fate-blade-360-width13-revised-20261028",
@@ -268,13 +271,14 @@
         0
       ],
       "rank": 12,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": [
         12,
         16
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.4609375
+      "dropIconScale": 0.4609375,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-jingzhongyue-308-stateitem-ratio-v5-20261028",
@@ -291,13 +295,14 @@
         0
       ],
       "rank": 13,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": [
         7,
         22
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5185185185185185
+      "dropIconScale": 0.5185185185185185,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-judgement-rod-192-width13-nocord-20261028",
@@ -314,13 +319,14 @@
         0
       ],
       "rank": 14,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": [
         0,
         30
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5078125
+      "dropIconScale": 0.5078125,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "weapon-dragon-slayer-378-width12-20261029",
@@ -337,13 +343,14 @@
         0
       ],
       "rank": 15,
-      "tier": "名器",
+      "tier": "赤月",
       "attack": [
         5,
         35
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.48330058939096265
+      "dropIconScale": 0.48330058939096265,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "weapon-kaitian-423-width125-edge-20261029",
@@ -360,13 +367,14 @@
         0
       ],
       "rank": 16,
-      "tier": "名器",
+      "tier": "战神",
       "attack": [
         6,
         40
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5
+      "dropIconScale": 0.5,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "weapon-king-blade-381-width12-v2-20261028",
@@ -386,7 +394,7 @@
       "tier": "王者",
       "attack": [
         8,
-        42
+        45
       ],
       "iconCanvasSize": 512,
       "dropIconScale": 0.47656250000000006
@@ -408,8 +416,8 @@
       "rank": 18,
       "tier": "天龙",
       "attack": [
-        10,
-        62
+        8,
+        52
       ],
       "iconCanvasSize": 512,
       "dropIconScale": 0.47265624999999994
@@ -435,7 +443,7 @@
       "dropIconScale": 0.515625,
       "attributes": {
         "defense": [
-          2,
+          0,
           2
         ]
       }
@@ -443,7 +451,7 @@
     {
       "id": "outfit-light-armor-male-items-8x-20261030",
       "name": "轻型盔甲",
-      "requiredLevel": 11,
+      "requiredLevel": 9,
       "kind": "outfit",
       "equipId": "light-armor-male-20261028",
       "texture": "art/backpack/redesign-20261110/outfit-light-armor-male-items-8x-20261030",
@@ -451,7 +459,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 2,
-      "tier": "入门",
+      "tier": "成长",
       "attack": null,
       "displayOffset": [
         0,
@@ -464,7 +472,8 @@
           3,
           3
         ]
-      }
+      },
+      "legacyAffixTier": "入门"
     },
     {
       "id": "outfit-war-god-armor-male-8x-20261030",
@@ -476,8 +485,8 @@
       "width": 512,
       "height": 512,
       "displayRotation": 0,
-      "rank": 3,
-      "tier": "成长",
+      "rank": 3.5,
+      "tier": "祖玛",
       "attack": null,
       "displayOffset": [
         0,
@@ -490,12 +499,13 @@
           5,
           9
         ]
-      }
+      },
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "outfit-tianmo-armor-male-8x-20261030",
       "name": "天魔神甲",
-      "requiredLevel": 40,
+      "requiredLevel": 35,
       "kind": "outfit",
       "equipId": "tianmo-male-r3-20261029",
       "texture": "art/backpack/redesign-20261110/outfit-tianmo-armor-male-8x-20261030",
@@ -503,7 +513,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 4,
-      "tier": "名器",
+      "tier": "赤月",
       "attack": [
         1,
         2
@@ -519,7 +529,8 @@
           5,
           12
         ]
-      }
+      },
+      "legacyAffixTier": "名器"
     },
     {
       "id": "outfit-thunder-armor-male-8x-20261030",
@@ -532,7 +543,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 5,
-      "tier": "名器",
+      "tier": "雷霆",
       "attack": [
         1,
         3
@@ -548,7 +559,8 @@
           5,
           12
         ]
-      }
+      },
+      "legacyAffixTier": "名器"
     },
     {
       "id": "outfit-fengtian-armor-male-8x-20261030",
@@ -561,7 +573,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 6,
-      "tier": "名器",
+      "tier": "战神",
       "attack": [
         2,
         2
@@ -575,9 +587,10 @@
       "attributes": {
         "defense": [
           8,
-          12
+          15
         ]
-      }
+      },
+      "legacyAffixTier": "名器"
     },
     {
       "id": "outfit-wangzhe-armor-male-8x-20261030",
@@ -593,7 +606,7 @@
       "tier": "王者",
       "attack": [
         2,
-        4
+        3
       ],
       "displayOffset": [
         0,
@@ -603,8 +616,8 @@
       "dropIconScale": 0.515625,
       "attributes": {
         "defense": [
-          10,
-          15
+          9,
+          16
         ]
       }
     },
@@ -621,8 +634,8 @@
       "rank": 8,
       "tier": "天龙",
       "attack": [
-        5,
-        10
+        2,
+        5
       ],
       "displayOffset": [
         0,
@@ -632,8 +645,8 @@
       "dropIconScale": 0.515625,
       "attributes": {
         "defense": [
-          18,
-          25
+          10,
+          17
         ]
       }
     },
@@ -650,7 +663,7 @@
       "rank": 1,
       "tier": "入门",
       "attack": [
-        1,
+        0,
         1
       ],
       "displayOffset": [
@@ -663,7 +676,7 @@
     {
       "id": "bracelet-large-bracelet-20261030",
       "name": "大手镯",
-      "requiredLevel": 9,
+      "requiredLevel": 7,
       "kind": "bracelet",
       "equipId": "large-bracelet-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-large-bracelet-20261030",
@@ -689,7 +702,7 @@
     {
       "id": "bracelet-gold-bracelet-8x-20261030",
       "name": "金手镯",
-      "requiredLevel": 23,
+      "requiredLevel": 18,
       "kind": "bracelet",
       "equipId": "gold-bracelet-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-gold-bracelet-8x-20261030",
@@ -699,7 +712,7 @@
       "rank": 3,
       "tier": "成长",
       "attack": [
-        1,
+        0,
         1
       ],
       "displayOffset": [
@@ -710,15 +723,15 @@
       "dropIconScale": 0.5333333333333333,
       "attributes": {
         "defense": [
-          0,
-          1
+          1,
+          2
         ]
       }
     },
     {
       "id": "bracelet-death-glove-8x-20261030",
       "name": "死神手套",
-      "requiredLevel": 22,
+      "requiredLevel": 15,
       "kind": "bracelet",
       "equipId": "death-glove-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-death-glove-8x-20261030",
@@ -741,7 +754,7 @@
     {
       "id": "bracelet-ghost-glove-8x-20261030",
       "name": "幽灵手套",
-      "requiredLevel": 25,
+      "requiredLevel": 21,
       "kind": "bracelet",
       "equipId": "ghost-glove-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-ghost-glove-8x-20261030",
@@ -767,7 +780,7 @@
     {
       "id": "bracelet-knight-bracelet-8x-20261030",
       "name": "骑士手镯",
-      "requiredLevel": 28,
+      "requiredLevel": 24,
       "kind": "bracelet",
       "equipId": "knight-bracelet-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-knight-bracelet-8x-20261030",
@@ -775,7 +788,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 6,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         2,
         2
@@ -785,7 +798,8 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5714285714285714
+      "dropIconScale": 0.5714285714285714,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "bracelet-yanluo-glove-8x-20261030",
@@ -798,7 +812,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 7,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": null,
       "displayOffset": [
         0,
@@ -811,12 +825,13 @@
           0,
           4
         ]
-      }
+      },
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "bracelet-shengzhan-bracelet-8x-20261030",
       "name": "圣战手镯",
-      "requiredLevel": 40,
+      "requiredLevel": 34,
       "kind": "bracelet",
       "equipId": "shengzhan-bracelet-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-shengzhan-bracelet-8x-20261030",
@@ -824,7 +839,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 8,
-      "tier": "进阶",
+      "tier": "赤月",
       "attack": [
         2,
         3
@@ -839,13 +854,14 @@
         "defense": [
           0,
           1
-        ]
-      }
+        ]
+      },
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "bracelet-thunder-wristguard-8x-20261030",
       "name": "雷霆护腕",
-      "requiredLevel": 42,
+      "requiredLevel": 40,
       "kind": "bracelet",
       "equipId": "thunder-wristguard-8x-20261030",
       "texture": "art/backpack/redesign-20261110/bracelet-thunder-wristguard-8x-20261030",
@@ -853,7 +869,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 9,
-      "tier": "名器",
+      "tier": "雷霆",
       "attack": [
         1,
         4
@@ -869,36 +885,8 @@
           0,
           2
         ]
-      }
-    },
-    {
-      "id": "bracelet-strengthened-thunder-wristguard-8x-20261030",
-      "name": "强化雷霆护腕",
-      "requiredLevel": 44,
-      "kind": "bracelet",
-      "equipId": "strengthened-thunder-wristguard-8x-20261030",
-      "texture": "art/backpack/redesign-20261110/bracelet-strengthened-thunder-wristguard-8x-20261030",
-      "width": 512,
-      "height": 512,
-      "displayRotation": 0,
-      "rank": 10,
-      "tier": "名器",
-      "attack": [
-        1,
-        5
-      ],
-      "displayOffset": [
-        0,
-        0
-      ],
-      "iconCanvasSize": 512,
-      "dropIconScale": 0.5333333333333333,
-      "attributes": {
-        "defense": [
-          0,
-          2
-        ]
-      }
+      },
+      "legacyAffixTier": "名器"
     },
     {
       "id": "bracelet-war-god-bracelet-8x-20261030",
@@ -911,7 +899,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 11,
-      "tier": "名器",
+      "tier": "战神",
       "attack": [
         1,
         5
@@ -924,10 +912,11 @@
       "dropIconScale": 0.5714285714285714,
       "attributes": {
         "defense": [
-          1,
-          2
+          0,
+          1
         ]
-      }
+      },
+      "legacyAffixTier": "名器"
     },
     {
       "id": "bracelet-wangzhe-wristguard-20261030",
@@ -943,14 +932,20 @@
       "tier": "王者",
       "attack": [
         1,
-        8
+        6
       ],
       "displayOffset": [
         0,
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5714285714285714
+      "dropIconScale": 0.5714285714285714,
+      "attributes": {
+        "defense": [
+          0,
+          1
+        ]
+      }
     },
     {
       "id": "bracelet-tianlong-bracer-8x-20261030",
@@ -965,8 +960,8 @@
       "rank": 13,
       "tier": "天龙",
       "attack": [
-        0,
-        12
+        1,
+        7
       ],
       "displayOffset": [
         0,
@@ -976,9 +971,9 @@
       "dropIconScale": 0.6285714285714286,
       "attributes": {
         "defense": [
-          3,
-          5
-        ]
+          0,
+          2
+        ]
       }
     },
     {
@@ -1007,7 +1002,7 @@
     {
       "id": "ring-black-crystal-ring-8x-20261030",
       "name": "黑色水晶戒指",
-      "requiredLevel": 20,
+      "requiredLevel": 7,
       "kind": "ring",
       "equipId": "black-crystal-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-black-crystal-ring-8x-20261030",
@@ -1015,7 +1010,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 2,
-      "tier": "成长",
+      "tier": "入门",
       "attack": [
         0,
         2
@@ -1030,7 +1025,7 @@
     {
       "id": "ring-gold-ring-8x-20261030",
       "name": "金戒指",
-      "requiredLevel": 22,
+      "requiredLevel": 15,
       "kind": "ring",
       "equipId": "gold-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-gold-ring-8x-20261030",
@@ -1041,7 +1036,7 @@
       "tier": "成长",
       "attack": [
         1,
-        1
+        2
       ],
       "displayOffset": [
         0,
@@ -1053,7 +1048,7 @@
     {
       "id": "ring-skull-ring-8x-20261030",
       "name": "骷髅戒指",
-      "requiredLevel": 24,
+      "requiredLevel": 18,
       "kind": "ring",
       "equipId": "skull-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-skull-ring-8x-20261030",
@@ -1076,7 +1071,7 @@
     {
       "id": "ring-coral-ring-8x-20261030",
       "name": "珊瑚戒指",
-      "requiredLevel": 25,
+      "requiredLevel": 21,
       "kind": "ring",
       "equipId": "coral-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-coral-ring-8x-20261030",
@@ -1099,7 +1094,7 @@
     {
       "id": "ring-dragon-ring-8x-20261030",
       "name": "龙之戒指",
-      "requiredLevel": 28,
+      "requiredLevel": 24,
       "kind": "ring",
       "equipId": "dragon-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-dragon-ring-8x-20261030",
@@ -1107,7 +1102,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 6,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         0,
         5
@@ -1117,12 +1112,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5333333333333333
+      "dropIconScale": 0.5333333333333333,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "ring-power-ring-8x-20261030",
       "name": "力量戒指",
-      "requiredLevel": 32,
+      "requiredLevel": 30,
       "kind": "ring",
       "equipId": "power-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-power-ring-8x-20261030",
@@ -1130,7 +1126,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 7,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": [
         0,
         6
@@ -1140,12 +1136,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5333333333333333
+      "dropIconScale": 0.5333333333333333,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "ring-shengzhan-ring-8x-20261030",
       "name": "圣战戒指",
-      "requiredLevel": 40,
+      "requiredLevel": 34,
       "kind": "ring",
       "equipId": "shengzhan-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-shengzhan-ring-8x-20261030",
@@ -1153,7 +1150,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 8,
-      "tier": "进阶",
+      "tier": "赤月",
       "attack": [
         0,
         7
@@ -1163,12 +1160,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.3238095238095238
+      "dropIconScale": 0.3238095238095238,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "ring-thunder-war-ring-8x-20261030",
       "name": "雷霆战戒",
-      "requiredLevel": 42,
+      "requiredLevel": 40,
       "kind": "ring",
       "equipId": "thunder-war-ring-8x-20261030",
       "texture": "art/backpack/redesign-20261110/ring-thunder-war-ring-8x-20261030",
@@ -1176,7 +1174,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 9,
-      "tier": "名器",
+      "tier": "雷霆",
       "attack": [
         0,
         8
@@ -1186,30 +1184,8 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.41904761904761906
-    },
-    {
-      "id": "ring-strengthened-thunder-war-ring-8x-20261030",
-      "name": "强化雷霆战戒",
-      "requiredLevel": 44,
-      "kind": "ring",
-      "equipId": "strengthened-thunder-war-ring-8x-20261030",
-      "texture": "art/backpack/redesign-20261110/ring-strengthened-thunder-war-ring-8x-20261030",
-      "width": 512,
-      "height": 512,
-      "displayRotation": 0,
-      "rank": 10,
-      "tier": "名器",
-      "attack": [
-        0,
-        9
-      ],
-      "displayOffset": [
-        0,
-        0
-      ],
-      "iconCanvasSize": 512,
-      "dropIconScale": 0.45714285714285713
+      "dropIconScale": 0.41904761904761906,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "ring-war-god-ring-8x-20261030",
@@ -1222,9 +1198,9 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 11,
-      "tier": "名器",
+      "tier": "战神",
       "attack": [
-        0,
+        1,
         9
       ],
       "displayOffset": [
@@ -1232,7 +1208,8 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5333333333333333
+      "dropIconScale": 0.5333333333333333,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "ring-wangzhe-war-ring-approved-20261030",
@@ -1247,8 +1224,8 @@
       "rank": 12,
       "tier": "王者",
       "attack": [
-        0,
-        12
+        1,
+        10
       ],
       "displayOffset": [
         0,
@@ -1270,26 +1247,20 @@
       "rank": 13,
       "tier": "天龙",
       "attack": [
-        0,
-        18
+        2,
+        12
       ],
       "displayOffset": [
         0,
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.6285714285714286,
-      "attributes": {
-        "defense": [
-          3,
-          5
-        ]
-      }
+      "dropIconScale": 0.6285714285714286
     },
     {
       "id": "necklace-ghost-necklace-8x-20261103",
       "name": "幽灵项链",
-      "requiredLevel": 24,
+      "requiredLevel": 21,
       "kind": "necklace",
       "equipId": "ghost-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-ghost-necklace-8x-20261103",
@@ -1297,7 +1268,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 1,
-      "tier": "进阶",
+      "tier": "沃玛",
       "attack": [
         0,
         5
@@ -1307,12 +1278,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5714285714285714
+      "dropIconScale": 0.5714285714285714,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "necklace-green-necklace-8x-20261103",
       "name": "绿色项链",
-      "requiredLevel": 28,
+      "requiredLevel": 27,
       "kind": "necklace",
       "equipId": "green-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-green-necklace-8x-20261103",
@@ -1320,7 +1292,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 2,
-      "tier": "进阶",
+      "tier": "祖玛",
       "attack": [
         2,
         5
@@ -1330,7 +1302,8 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5333333333333333
+      "dropIconScale": 0.5333333333333333,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "necklace-tianlong-necklace-8x-20261103",
@@ -1345,9 +1318,10 @@
       "rank": 3,
       "tier": "天龙",
       "attack": [
-        5,
-        11
+        3,
+        10
       ],
+      "attributes": { "luck": 2 },
       "displayOffset": [
         0,
         0
@@ -1376,13 +1350,7 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.45714285714285713,
-      "attributes": {
-        "defense": [
-          1,
-          1
-        ]
-      }
+      "dropIconScale": 0.45714285714285713
     },
     {
       "id": "necklace-war-god-necklace-8x-20261103",
@@ -1395,22 +1363,24 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 3,
-      "tier": "名器",
+      "tier": "战神",
       "attack": [
-        4,
-        9
+        3,
+        8
       ],
+      "attributes": { "luck": 1 },
       "displayOffset": [
         0,
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5714285714285714
+      "dropIconScale": 0.5714285714285714,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "necklace-shengzhan-necklace-8x-20261103",
       "name": "圣战项链",
-      "requiredLevel": 40,
+      "requiredLevel": 34,
       "kind": "necklace",
       "equipId": "shengzhan-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-shengzhan-necklace-8x-20261103",
@@ -1418,7 +1388,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 3,
-      "tier": "进阶",
+      "tier": "赤月",
       "attack": [
         3,
         6
@@ -1428,12 +1398,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5904761904761905
+      "dropIconScale": 0.5904761904761905,
+      "legacyAffixTier": "进阶"
     },
     {
       "id": "necklace-thunder-necklace-8x-20261103",
       "name": "雷霆项链",
-      "requiredLevel": 42,
+      "requiredLevel": 40,
       "kind": "necklace",
       "equipId": "thunder-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-thunder-necklace-8x-20261103",
@@ -1441,7 +1412,7 @@
       "height": 512,
       "displayRotation": 0,
       "rank": 3,
-      "tier": "名器",
+      "tier": "雷霆",
       "attack": [
         3,
         7
@@ -1451,35 +1422,13 @@
         0
       ],
       "iconCanvasSize": 512,
-      "dropIconScale": 0.5904761904761905
-    },
-    {
-      "id": "necklace-enhanced-thunder-necklace-8x-20261103",
-      "name": "强化雷霆项链",
-      "requiredLevel": 44,
-      "kind": "necklace",
-      "equipId": "enhanced-thunder-necklace-8x-20261103",
-      "texture": "art/backpack/redesign-20261110/necklace-enhanced-thunder-necklace-8x-20261103",
-      "width": 512,
-      "height": 512,
-      "displayRotation": 0,
-      "rank": 3,
-      "tier": "名器",
-      "attack": [
-        3,
-        8
-      ],
-      "displayOffset": [
-        0,
-        0
-      ],
-      "iconCanvasSize": 512,
-      "dropIconScale": 0.6476190476190476
+      "dropIconScale": 0.5904761904761905,
+      "legacyAffixTier": "名器"
     },
     {
       "id": "necklace-blue-jade-necklace-8x-20261103",
-      "name": "蓝色翡翠项链",
-      "requiredLevel": 23,
+      "name": "蓝翡翠项链",
+      "requiredLevel": 15,
       "kind": "necklace",
       "equipId": "blue-jade-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-blue-jade-necklace-8x-20261103",
@@ -1502,7 +1451,7 @@
     {
       "id": "necklace-traditional-necklace-8x-20261103",
       "name": "传统项链",
-      "requiredLevel": 3,
+      "requiredLevel": 4,
       "kind": "necklace",
       "equipId": "traditional-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-traditional-necklace-8x-20261103",
@@ -1525,7 +1474,7 @@
     {
       "id": "necklace-devil-necklace-8x-20261103",
       "name": "魔鬼项链",
-      "requiredLevel": 17,
+      "requiredLevel": 9,
       "kind": "necklace",
       "equipId": "devil-necklace-8x-20261103",
       "texture": "art/backpack/redesign-20261110/necklace-devil-necklace-8x-20261103",
@@ -1544,6 +1493,57 @@
       ],
       "iconCanvasSize": 512,
       "dropIconScale": 0.6095238095238096
+    },
+    {
+      "id": "necklace-wangzhe-necklace-8x-20261130",
+      "name": "王者项链",
+      "requiredLevel": 52,
+      "kind": "necklace",
+      "equipId": "wangzhe-necklace-8x-20261130",
+      "texture": "art/backpack/redesign-20261110/necklace-wangzhe-necklace-8x-20261130",
+      "width": 512,
+      "height": 512,
+      "displayRotation": 0,
+      "rank": 6,
+      "tier": "王者",
+      "attack": [
+        3,
+        9
+      ],
+      "attributes": { "luck": 1 },
+      "displayOffset": [
+        0,
+        0
+      ],
+      "iconCanvasSize": 512,
+      "dropIconScale": 0.6476190476190476
+    },
+    {
+      "id": "outfit-heavy-armor-20261202",
+      "name": "重盔甲",
+      "requiredLevel": 21,
+      "kind": "outfit",
+      "equipId": "war-god-male-r2-20261028",
+      "texture": "art/backpack/redesign-20261110/outfit-war-god-armor-male-8x-20261030",
+      "width": 512,
+      "height": 512,
+      "displayRotation": 0,
+      "rank": 3,
+      "tier": "沃玛",
+      "attack": null,
+      "displayOffset": [
+        0,
+        0
+      ],
+      "iconCanvasSize": 512,
+      "dropIconScale": 0.53125,
+      "attributes": {
+        "defense": [
+          4,
+          7
+        ]
+      },
+      "legacyAffixTier": "成长"
     }
   ],
   "equipmentDisplay": {

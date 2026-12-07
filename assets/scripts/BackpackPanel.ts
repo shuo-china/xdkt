@@ -1,13 +1,13 @@
 import { BlockInputEvents, Color, Label, Mask, Node, ScrollView, Sprite, UITransform, Vec2 } from 'cc';
 import { EquipmentStore } from './ProjectUIState';
-import { detailEnhancementLevel } from './EquipmentDetailModel';
-import { bindEquipmentArt } from './EquipmentViews';
+import { bindEquipmentArt, EquipmentBadges } from './EquipmentViews';
+import { equipmentTier, equipmentTierInk } from './EquipmentPresentation';
 import { backpackColumnX, BACKPACK_GRID_COLUMNS as COLUMNS, BACKPACK_GRID_STEP as STEP, BACKPACK_GRID_CELL as CELL, BACKPACK_GRID_WIDTH } from './BackpackIconLayout';
 import { InventoryItem, InventoryStack, InventoryStore } from './InventoryStore';
-import { equipmentLevelBadge, hitArea, PopupSkin, resizeShade, setEquipmentLevelBadge, shade, tap, uiNode, uiText } from './PopupSkin';
+import { hitArea, PopupSkin, resizeShade, shade, tap, uiNode, uiText } from './PopupSkin';
 import { ModalTemplate, ModalTemplateAssets } from './ModalTemplate';
 
-interface BagCell {root:Node;icon:Node;fallback:Label;quantity:Label;level:Label;stack:InventoryStack|null;}
+interface BagCell {root:Node;icon:Node;fallback:Label;quantity:Label;badges:EquipmentBadges;stack:InventoryStack|null;}
 
 /** Displays owned non-equipment items. */
 export class BackpackPanel {
@@ -49,8 +49,8 @@ export class BackpackPanel {
         fallback.enableOutline=true;fallback.outlineWidth=2;fallback.outlineColor=new Color(66,32,16);
         const quantity=uiText('BackpackItemQuantity',root,'',0,-34,20,92,new Color(255,244,211));quantity.horizontalAlign=Label.HorizontalAlign.RIGHT;
         quantity.enableOutline=true;quantity.outlineWidth=2;quantity.outlineColor=new Color(66,32,16);
-        const level=equipmentLevelBadge(root,CELL);
-        return {root,icon,fallback,quantity,level,stack:null};
+        const badges=new EquipmentBadges(this.skin,root,CELL);
+        return {root,icon,fallback,quantity,badges,stack:null};
     }
     private bind(cell:BagCell,stack:InventoryStack|null){
         cell.stack=stack;
@@ -58,8 +58,8 @@ export class BackpackPanel {
         cell.quantity.string=stack?String(stack.quantity):'';cell.icon.active=false;
         cell.fallback.string='';cell.fallback.node.active=false;
         cell.icon.angle=0;cell.icon.setPosition(0,0);
-        const equipment=stack&&this.equipment.items.find(item=>item.id===stack.item.id);
-        setEquipmentLevelBadge(cell.level,equipment?detailEnhancementLevel(equipment):0);
+        const equipment=stack&&this.equipment.findItem(stack.item.id);
+        cell.badges.bind(equipment??null,!!equipment&&this.equipment.equippedSlots(equipment.id).length>0);
         if(equipment){
             bindEquipmentArt(this.skin,cell.root,cell.icon,equipment,CELL);
             cell.icon.active=true;cell.fallback.node.active=false;
@@ -67,8 +67,8 @@ export class BackpackPanel {
             return;
         }
         cell.quantity.fontSize=20;
-        if(!stack?.item.texture)return;
         const sprite=cell.icon.getComponent(Sprite);
+        if(!stack?.item.texture){this.skin.itemIcons.clear(sprite);return;}
         this.skin.itemIcons.bind(sprite,stack.item,frame=>{
             const ratio=82/Math.max(frame.rect.width,frame.rect.height);
             sprite.trim=false;cell.icon.getComponent(UITransform).setContentSize(frame.rect.width*ratio,frame.rect.height*ratio);
@@ -115,8 +115,9 @@ export class BackpackPanel {
     private renderDetail(){
         const stack=this.stacks.find(s=>s.item.id===this.selectedId);if(!stack){this.closeDetail();return;}
         this.detailName.string=stack.item.name;this.detailCount.string=`拥有数量：${stack.quantity}`;
-        const equipment=this.equipment.items.find(item=>item.id===stack.item.id);
+        const equipment=this.equipment.findItem(stack.item.id);
         if(equipment)this.detailCount.string=stack.quantity?'已拥有 · 装备效果预览':'装备效果预览';
+        this.detailDescription.color=equipment?new Color(...equipmentTierInk(equipmentTier(equipment).color)):new Color(91,57,31);
         this.detailDescription.string=equipment?`${equipment.tier} · ${equipment.name}\n仅查看装备图标，不改变穿戴或存档。`:(stack.item.description||'暂无物品说明');this.bind(this.detailCell,stack);
     }
     get detailOpen(){return this.detailRoot.active;}

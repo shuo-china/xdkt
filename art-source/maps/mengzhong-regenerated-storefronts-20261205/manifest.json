@@ -1,0 +1,44 @@
+{
+  "assets": {
+    "weapon-storefront": {
+      "texture": "maps/mengzhong-regenerated-storefronts-20261205/weapon-storefront",
+      "width": 742,
+      "height": 473,
+      "sha256": "bb4ace5cd23acfd6aaf643c98ca5eae6e933f3c754e3f2a6c703b2e8511f63a4"
+    },
+    "subject-smith-building": {
+      "texture": "maps/mengzhong-regenerated-storefronts-20261205/subject-smith-building",
+      "width": 745,
+      "height": 461,
+      "sha256": "4a36adc653c0a9d31da28f8b06e53eebed819d1a9a58b8d7bc5fcb5fee7bfd4a"
+    },
+    "gemshop-building": {
+      "texture": "maps/mengzhong-regenerated-storefronts-20261205/gemshop-building",
+      "width": 739,
+      "height": 476,
+      "sha256": "1fa56dc1a1687fc9d50fd34914c1f3389f9682a505ff624644f0d9b298250ecb"
+    },
+    "tailor-building": {
+      "texture": "maps/mengzhong-regenerated-storefronts-20261205/tailor-building",
+      "width": 749,
+      "height": 476,
+      "sha256": "47c3587da716a8706df7deb97fadb6a1b642962646e6279b6acf2bc2aab961d1"
+    }
+  },
+  "propPatches": {
+    "gemshop-building": {
+      "x": 5735.2257
+    },
+    "weapon-storefront": {
+      "x": 3737.2645
+    },
+    "subject-smith-building": {
+      "x": 3776.2393
+    },
+    "tailor-building": {
+      "x": 5844.6056
+    }
+  },
+  "art_source": "new host ImageGen transparent 4-sprite atlas",
+  "notes": "Door center x offsets preserve existing doorway stone approach; width, height, depth, y, collider and interactions unchanged."
+}

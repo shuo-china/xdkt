@@ -5,7 +5,12 @@ const config=require('../assets/resources/data/economy-config.json'),catalog=req
 for(const def of [0,1,2,10,25,49,50,100])assert.equal(crystalPhysicalDamage(50,[def,def],10000,()=>.5).amount,Math.max(0,50-def));
 for(let n=0;n<20;n++)assert.equal(crystalPhysicalDamage(50,[30,49],10000,()=>n/20).amount,20-n);
 assert.equal(crystalPhysicalDamage(20,[5,5],14000,()=>0).amount,23);
-function fixture(vip=0,sheepSpawns=[{x:1.5,y:0}]){let raw=null;const storage={getItem:()=>raw,setItem:(k,v)=>raw=v};const e=new EconomyStore(config,catalog,stones,storage);e.transaction(s=>s.vip=vip);
+function fixture(vip=0,sheepSpawns=[{x:1.5,y:0}]){let raw=null;const storage={getItem:()=>raw,setItem:(k,v)=>raw=v};const e=new EconomyStore(config,catalog,stones,storage);
+ e.transaction(s=>{
+  s.vip=vip;
+  // This fixture measures skill and VIP formulas with a plain starting sword.
+  assert.deepEqual(s.instances.find(item=>item.instanceId===s.equipped.weapon).equipmentAffixes,[]);
+ });
  const map={id:'speed-fixture',width:100,height:100,heroSpawn:{x:0,y:0},wolfSpawns:[],sheepSpawns,obstacles:[],seed:123};const b=new Battle(data,map);b.attachEconomy(e,map,false);b.applyEquipment([...Object.values(e.equipped).map(id=>e.ownedItem(id)),e.stoneItem]);b.hero.hp=b.hero.maxHp=1000000;b.units[1].hp=b.units[1].maxHp=1000000;return {b,e,raw:()=>raw};}
 const intervals=[];
 for(let vip=0;vip<=10;vip++){const {b,e,raw}=fixture(vip),saved=raw();for(let i=0;i<12000;i++)b.step();const times=b.events.filter(x=>x.type==='attack'&&x.unit===0).map(x=>x.time),period=b.characterAttributes.attackIntervalMs;
@@ -38,7 +43,7 @@ function checkSwordSwing(level,gongshaRoll,cishaRoll,attack=40,active=false){
  // Toggling the switches after windup must not alter an already-started swing.
  b.gongshaEnabled=false;b.cishaEnabled=false;
  for(let i=0;i<30&&!b.events.some(ev=>ev.type==='hit');i++)b.step();
- const power=active?Math.floor(attack*2.67):attack+(gongsha?5:0);
+ const power=active?Math.floor(attack*1.4):attack+(gongsha?[0,3,6,9,12][level]:0);
  const hits=b.events.filter(ev=>ev.type==='hit'&&ev.unit===0);
  const ids=cisha?[1,2,3]:[1];
  assert.deepEqual(hits.map(ev=>[ev.target,ev.amount]),ids.map(id=>[id,Math.max(0,power-id)]));
@@ -52,15 +57,14 @@ for(let level=0;level<=4;level++){
 for(const attack of [0,1,2,5,30,50,100,500])checkSwordSwing(4,.9999,.9999,attack);
 checkSwordSwing(4,0,0,40,true);
 for(const [id,gold,yuanbao] of [
- ['cisha',80_000,80],['gongsha',160_000,160],['liehuo',300_000,300],['kaitian',800_000,600],['zhuri',1_200_000,1000],
+ ['gongsha',1140,6],['cisha',9170,64],['liehuo',56600,575],['kaitian',182000,1780],['zhuri',278000,3430],
 ]){
- const row=config.skills.find(x=>x.skillId===id&&x.toLevel===4),prior=config.skills.find(x=>x.skillId===id&&x.toLevel===3);
+ const row=config.skills.find(x=>x.skillId===id&&x.toLevel===4);
  assert.deepEqual([row.gold,row.yuanbao],[gold,yuanbao],id);
- assert.deepEqual([row.gold,row.yuanbao],[2*prior.gold,2*prior.yuanbao],id);
 }
 console.log('PASS independent 0–4 sword procs, captured attack and VFX flags, single and group damage, active exclusion, final-rank fees');
 // Price changes do not reset/refund existing memberships, learned skills, wallets, or gear.
-const expectedVip=[100,300,600,1000,2000,3000,4500,6000,8000,10000];let total=0;
-config.membership.forEach((r,i)=>{assert.equal(r.yuanbao,expectedVip[i]);assert.equal(r.cumulativeYuanbao,total+=expectedVip[i]);});assert.equal(total,35500);
-for(const vip of [1,5,9,10]){let raw=null;const storage={getItem:()=>raw,setItem:(k,v)=>raw=v};let e=new EconomyStore(config,catalog,stones,storage);e.transaction(s=>{s.vip=vip;s.gold=123456;s.yuanbao=12345;s.skills.gongsha=4;});const before=raw;e=new EconomyStore(config,catalog,stones,storage);assert.equal(raw,before);assert.equal(e.vip,vip);assert.deepEqual(e.wallet,{gold:123456,yuanbao:12345});assert.equal(e.level('gongsha'),4);assert.equal(e.nextMembership?.yuanbao,expectedVip[vip]);}
+const expectedVip=[12, 41, 171, 488, 826, 2800, 5400, 14500, 29400, 48500];let total=0;
+config.membership.forEach((r,i)=>{assert.equal(r.yuanbao,expectedVip[i]);assert.equal(r.cumulativeYuanbao,total+=expectedVip[i]);});assert.equal(total,102138);
+for(const vip of [1,5,9,10]){let raw=null;const storage={getItem:()=>raw,setItem:(k,v)=>raw=v};let e=new EconomyStore(config,catalog,stones,storage);e.transaction(s=>{s.vip=vip;s.gold=123456;s.yuanbao=12345;s.skills.gongsha=4;});const before=raw;e=new EconomyStore(config,catalog,stones,storage);assert.equal(raw,before);assert.equal(e.vip,vip);assert.deepEqual(e.wallet,{gold:123456,yuanbao:12345});assert.equal(e.level('gongsha'),4);assert.equal(e.nextMembership?.yuanbao,expectedVip[vip]>=10000?Math.floor(expectedVip[vip]/1000)*1000:expectedVip[vip]>=100?Math.floor(expectedVip[vip]/10)*10:expectedVip[vip]);}
 console.log('PASS approved VIP price/cumulative table and old membership/wallet/skills preserved without refund');

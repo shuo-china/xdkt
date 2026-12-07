@@ -64,17 +64,17 @@
         "trimType": "none",
         "vertices": {
           "rawPosition": [
-            -627.0,
-            -627.0,
+            -627,
+            -627,
             0,
-            627.0,
-            -627.0,
+            627,
+            -627,
             0,
-            -627.0,
-            627.0,
+            -627,
+            627,
             0,
-            627.0,
-            627.0,
+            627,
+            627,
             0
           ],
           "indexes": [
@@ -106,13 +106,13 @@
             1
           ],
           "minPos": [
-            -627.0,
-            -627.0,
+            -627,
+            -627,
             0
           ],
           "maxPos": [
-            627.0,
-            627.0,
+            627,
+            627,
             0
           ]
         }
@@ -128,7 +128,7 @@
   "userData": {
     "type": "sprite-frame",
     "fixAlphaTransparencyArtifacts": false,
-    "hasAlpha": true,
+    "hasAlpha": false,
     "redirect": "f4dc7349-f963-5526-9039-db138a2a7495@6c48a"
   }
 }

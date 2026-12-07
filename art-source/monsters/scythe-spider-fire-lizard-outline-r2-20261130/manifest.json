@@ -1,0 +1,50 @@
+{
+  "status": "superseded-outline-guide",
+  "route": "built-in image_gen",
+  "imageCalls": 4,
+  "usedBy": "scythe-spider-fire-lizard-outline-clean-r3-20261130",
+  "masters": [
+    {
+      "id": "scythe-spider",
+      "firstPass": {
+        "path": "outputs/scythe-spider-fire-lizard-outline-r2-20261130/first-pass/scythe-spider-overweight.png",
+        "sha256": "80deee8738635a2eea1b10e8d70dfc6b0f9bc233139d6df0d1d6ba4a9fc8ad31"
+      },
+      "guide": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/scythe-spider-master.png",
+        "sha256": "28cdf6bc2f5a3756f74a8ccdbed10ec5da80b5ad1b5d26f7e45dc62c5b8a96bd"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/scythe-spider-prompt.txt",
+          "sha256": "093e3858bf61c704444fce9dac38d97a10c743160a22b241d3121927a3c330a2"
+        },
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/scythe-spider-refine.txt",
+          "sha256": "b40b7f8456b7910feb5c51923f2f5f285c26adba7a39ca294fa81e59135cb7fe"
+        }
+      ]
+    },
+    {
+      "id": "frenzied-fire-lizard",
+      "firstPass": {
+        "path": "outputs/scythe-spider-fire-lizard-outline-r2-20261130/first-pass/frenzied-fire-lizard-overweight.png",
+        "sha256": "7d4c6827a604f47baada681316772d124910514f04a2e10d2b2097e89cf832ca"
+      },
+      "guide": {
+        "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "c9a1df2a99883ff0f50051bd73e2fb3a285a9674cbe9131a251c1f0b8f39067c"
+      },
+      "prompts": [
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/frenzied-fire-lizard-prompt.txt",
+          "sha256": "7555d316097204fb30b7b2548d624e29a21b29435512e9c0e53c531ceef60957"
+        },
+        {
+          "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-r2-20261130/frenzied-fire-lizard-refine.txt",
+          "sha256": "f25a9c7207a385b12151205993d735d6ee86b94a22d77065b0388d8265673cf3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,9 @@
+import { FIELD_BALANCE } from './FieldBalance';
 import { MONSTER_TEMPLATES } from './MonsterTemplates';
 import { populateField } from './FieldPopulation';
 import type { MonsterReward } from './MonsterRewards';
 import type { MapConfig } from './Battle';
-export interface MapMonsterSpawn {spawnId:string;mapId:string;monsterId:string;location:{x:number;y:number};count:1;populationSpacing?:'clearanceOnly';rewardOverride?:Partial<MonsterReward>;respawn:{mode:'afterDeath';delayMs:number;jitterMs:0;persist:true}}
+export interface MapMonsterSpawn {spawnId:string;mapId:string;monsterId:string;location:{x:number;y:number};count:1;populationMode?:'fixed'|'supplemental';populationSpacing?:'clearanceOnly';rewardOverride?:Partial<MonsterReward>;respawn:{mode:'afterDeath';delayMs:number;jitterMs:0;persist:true}}
 /** Authored placements and species weights. Their original IDs are also persistent save keys.
  * Tied shares follow species order. In the trial field, the twelfth ordinary slot goes to an orc. */
 export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
@@ -18,7 +19,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.deer.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -34,7 +35,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.deer.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -50,7 +51,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.deer.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -66,7 +67,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.orc.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -82,7 +83,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.sheep.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -98,7 +99,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.sheep.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -114,7 +115,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.sheep.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -130,7 +131,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.orc.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -146,7 +147,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.orc.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -162,7 +163,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 8000,
+        "delayMs": FIELD_BALANCE.deer.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -178,7 +179,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 300000,
+        "delayMs": FIELD_BALANCE.evilCentipede.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -194,10 +195,28 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 300000,
+        "delayMs": FIELD_BALANCE.evilCentipede.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
+    },
+    {
+      "spawnId": "squareForest|deer|starter-extra",
+      "mapId": "squareForest",
+      "monsterId": "deer",
+      "location": {"x": -10.25, "y": -4.25},
+      "count": 1,
+      "populationMode": "fixed",
+      "respawn": {"mode": "afterDeath", "delayMs": FIELD_BALANCE.deer.respawnMs, "jitterMs": 0, "persist": true}
+    },
+    {
+      "spawnId": "squareForest|sheep|starter-extra",
+      "mapId": "squareForest",
+      "monsterId": "sheep",
+      "location": {"x": 5.75, "y": -4.25},
+      "count": 1,
+      "populationMode": "fixed",
+      "respawn": {"mode": "afterDeath", "delayMs": FIELD_BALANCE.sheep.respawnMs, "jitterMs": 0, "persist": true}
     }
   ],
   "centipedeCave": [
@@ -212,7 +231,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 600000,
+        "delayMs": FIELD_BALANCE.corpseKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -228,7 +247,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.steelFangSpiderNew.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -244,7 +263,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.steelFangSpiderNew.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -260,7 +279,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.steelFangSpiderNew.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -276,7 +295,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.blackJawSpider.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -292,7 +311,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.blackJawSpider.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -308,7 +327,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.blackJawSpider.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -324,7 +343,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.scorpion.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -340,7 +359,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.scorpion.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -356,7 +375,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.scorpion.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -372,7 +391,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 10000,
+        "delayMs": FIELD_BALANCE.scorpion.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -388,7 +407,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 600000,
+        "delayMs": FIELD_BALANCE.corpseKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -404,7 +423,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 600000,
+        "delayMs": FIELD_BALANCE.corpseKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -423,7 +442,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.redBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -439,7 +458,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.redBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -455,7 +474,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.redBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -471,7 +490,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.whiteBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -487,7 +506,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.whiteBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -503,7 +522,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.whiteBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -519,7 +538,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 900000,
+        "delayMs": FIELD_BALANCE.niumoKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -535,7 +554,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.scorpionSnake.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -551,7 +570,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.scorpionSnake.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -567,7 +586,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.scorpionSnake.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -583,7 +602,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 12000,
+        "delayMs": FIELD_BALANCE.redBoar.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -599,7 +618,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 900000,
+        "delayMs": FIELD_BALANCE.niumoKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -615,7 +634,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 900000,
+        "delayMs": FIELD_BALANCE.niumoKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -632,14 +651,117 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 900000,
+        "delayMs": FIELD_BALANCE.niumoKing.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
       "populationSpacing": "clearanceOnly"
     }
   ],
-  "scorchingCanyon": [],
+  "scorchingCanyon": [
+    {"spawnId": "scorchingCanyon|fireLizard|-115.25|3.25","mapId": "scorchingCanyon","monsterId": "fireLizard","location": {"x": -115.25,"y": 3.25},"count": 1,"respawn": {"mode": "afterDeath","delayMs": FIELD_BALANCE.fireLizard.respawnMs,"jitterMs": 0,"persist": true},"populationMode": "supplemental"},
+    {"spawnId": "scorchingCanyon|fireLizard|-106.25|-5.25","mapId": "scorchingCanyon","monsterId": "fireLizard","location": {"x": -106.25,"y": -5.25},"count": 1,"respawn": {"mode": "afterDeath","delayMs": FIELD_BALANCE.fireLizard.respawnMs,"jitterMs": 0,"persist": true},"populationMode": "supplemental"},
+    {"spawnId": "scorchingCanyon|fireLizard|-84.25|-40.25","mapId": "scorchingCanyon","monsterId": "fireLizard","location": {"x": -84.25,"y": -40.25},"count": 1,"respawn": {"mode": "afterDeath","delayMs": FIELD_BALANCE.fireLizard.respawnMs,"jitterMs": 0,"persist": true},"populationMode": "supplemental"},
+    {
+      "spawnId": "scorchingCanyon|templeGuard|-119.75|15.25",
+      "mapId": "scorchingCanyon",
+      "monsterId": "templeGuard",
+      "location": {
+        "x": -119.75,
+        "y": 15.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.templeGuard.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "scorchingCanyon|giantScytheSpider|-103.75|3.25",
+      "mapId": "scorchingCanyon",
+      "monsterId": "giantScytheSpider",
+      "location": {
+        "x": -103.75,
+        "y": 3.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.giantScytheSpider.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "scorchingCanyon|fireDragonGod|-88.25|-45.25",
+      "mapId": "scorchingCanyon",
+      "monsterId": "fireDragonGod",
+      "location": {
+        "x": -88.25,
+        "y": -45.25
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.fireDragonGod.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      }
+    },
+    {
+      "spawnId": "scorchingCanyon|fireDragonGod|-24.5|48.5",
+      "mapId": "scorchingCanyon",
+      "monsterId": "fireDragonGod",
+      "location": {
+        "x": -24.5,
+        "y": 48.5
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.fireDragonGod.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    },
+    {
+      "spawnId": "scorchingCanyon|fireDragonGod|85.5|-5.5",
+      "mapId": "scorchingCanyon",
+      "monsterId": "fireDragonGod",
+      "location": {
+        "x": 85.5,
+        "y": -5.5
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.fireDragonGod.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    },
+    {
+      "spawnId": "scorchingCanyon|fireDragonGod|-79.5|33.5",
+      "mapId": "scorchingCanyon",
+      "monsterId": "fireDragonGod",
+      "location": {
+        "x": -79.5,
+        "y": 33.5
+      },
+      "count": 1,
+      "respawn": {
+        "mode": "afterDeath",
+        "delayMs": FIELD_BALANCE.fireDragonGod.respawnMs,
+        "jitterMs": 0,
+        "persist": true
+      },
+      "populationSpacing": "clearanceOnly"
+    }
+  ],
   "demonDragonWasteland": [
     {
       "spawnId": "demonDragonWasteland|demonDragonBladesman|-77.75|-45.75",
@@ -652,7 +774,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBladesman.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -668,7 +790,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBladesman.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -684,7 +806,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBladesman.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -700,7 +822,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1320000,
+        "delayMs": FIELD_BALANCE.magicDragonLord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -716,7 +838,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBruiser.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -732,7 +854,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBruiser.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -748,7 +870,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBruiser.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -764,7 +886,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 18000,
+        "delayMs": FIELD_BALANCE.demonDragonBladesman.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -780,7 +902,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1320000,
+        "delayMs": FIELD_BALANCE.magicDragonLord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -796,7 +918,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1320000,
+        "delayMs": FIELD_BALANCE.magicDragonLord.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -813,7 +935,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1320000,
+        "delayMs": FIELD_BALANCE.magicDragonLord.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -830,18 +952,19 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1320000,
+        "delayMs": FIELD_BALANCE.magicDragonLord.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
       "populationSpacing": "clearanceOnly"
     }
   ],
+  // Preserve these IDs from existing saves: old Huangquan slots now spawn Zuma Leader.
   "womaTemple": [
     {
       "spawnId": "womaTemple|huangquanLeader|31.125|1.875",
       "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
+      "monsterId": "zumaLeader",
       "location": {
         "x": 31.125,
         "y": 1.875
@@ -849,7 +972,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1500000,
+        "delayMs": FIELD_BALANCE.zumaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -865,7 +988,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaStatue.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -881,7 +1004,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaStatue.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -897,7 +1020,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaStatue.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -913,7 +1036,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaGuardian.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -929,7 +1052,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaGuardian.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -945,7 +1068,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.zumaGuardian.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -961,7 +1084,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.bloodZombie.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -977,7 +1100,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.bloodZombie.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -993,7 +1116,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.bloodZombie.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1009,7 +1132,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.bloodZombie.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1017,7 +1140,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
     {
       "spawnId": "womaTemple|huangquanLeader|44.875|16.125",
       "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
+      "monsterId": "zumaLeader",
       "location": {
         "x": 44.875,
         "y": 16.125
@@ -1025,7 +1148,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1500000,
+        "delayMs": FIELD_BALANCE.zumaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1033,7 +1156,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
     {
       "spawnId": "womaTemple|huangquanLeader|-19.375|82.625",
       "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
+      "monsterId": "zumaLeader",
       "location": {
         "x": -19.375,
         "y": 82.625
@@ -1041,7 +1164,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1500000,
+        "delayMs": FIELD_BALANCE.zumaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -1050,7 +1173,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
     {
       "spawnId": "womaTemple|huangquanLeader|-86.125|6.875",
       "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
+      "monsterId": "zumaLeader",
       "location": {
         "x": -86.125,
         "y": 6.875
@@ -1058,7 +1181,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1500000,
+        "delayMs": FIELD_BALANCE.zumaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -1067,7 +1190,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
     {
       "spawnId": "womaTemple|huangquanLeader|-67.375|-70.875",
       "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
+      "monsterId": "zumaLeader",
       "location": {
         "x": -67.375,
         "y": -70.875
@@ -1075,24 +1198,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1500000,
-        "jitterMs": 0,
-        "persist": true
-      },
-      "populationSpacing": "clearanceOnly"
-    },
-    {
-      "spawnId": "womaTemple|huangquanLeader|73.625|-68.375",
-      "mapId": "womaTemple",
-      "monsterId": "huangquanLeader",
-      "location": {
-        "x": 73.625,
-        "y": -68.375
-      },
-      "count": 1,
-      "respawn": {
-        "mode": "afterDeath",
-        "delayMs": 1500000,
+        "delayMs": FIELD_BALANCE.zumaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -1111,7 +1217,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1200000,
+        "delayMs": FIELD_BALANCE.womaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1127,7 +1233,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaGuard.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1143,7 +1249,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaGuard.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1159,7 +1265,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaGuard.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1175,7 +1281,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaWarlord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1191,7 +1297,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaWarlord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1207,7 +1313,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaWarlord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1223,7 +1329,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.womaWarlord.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1239,7 +1345,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.niutoumo.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1255,7 +1361,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.niutoumo.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1271,7 +1377,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.niumoGuard.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1287,7 +1393,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 15000,
+        "delayMs": FIELD_BALANCE.niumoGuard.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1303,7 +1409,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1200000,
+        "delayMs": FIELD_BALANCE.womaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       }
@@ -1319,7 +1425,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1200000,
+        "delayMs": FIELD_BALANCE.womaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -1336,7 +1442,7 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
       "count": 1,
       "respawn": {
         "mode": "afterDeath",
-        "delayMs": 1200000,
+        "delayMs": FIELD_BALANCE.womaLeader.respawnMs,
         "jitterMs": 0,
         "persist": true
       },
@@ -1344,6 +1450,61 @@ export const MAP_MONSTER_SPAWNS:Record<string,MapMonsterSpawn[]>={
     }
   ]
 };
+// Keep the historical moth IDs for old cooldowns. Their slots now spawn across the map.
+MAP_MONSTER_SPAWNS.demonDragonWasteland.push(...[
+  {
+    "spawnId": "demonDragonWasteland|dragonMoth|fixed|0",
+    "mapId": "demonDragonWasteland",
+    "monsterId": "dragonMoth",
+    "location": {
+      "x": -106.75,
+      "y": -52.25
+    },
+    "count": 1,
+    "populationMode": "supplemental",
+    "respawn": {
+      "mode": "afterDeath",
+      "delayMs": FIELD_BALANCE.dragonMoth.respawnMs,
+      "jitterMs": 0,
+      "persist": true
+    }
+  },
+  {
+    "spawnId": "demonDragonWasteland|dragonMoth|fixed|1",
+    "mapId": "demonDragonWasteland",
+    "monsterId": "dragonMoth",
+    "location": {
+      "x": -82.25,
+      "y": -53.25
+    },
+    "count": 1,
+    "populationMode": "supplemental",
+    "respawn": {
+      "mode": "afterDeath",
+      "delayMs": FIELD_BALANCE.dragonMoth.respawnMs,
+      "jitterMs": 0,
+      "persist": true
+    }
+  },
+  {
+    "spawnId": "demonDragonWasteland|dragonMoth|fixed|2",
+    "mapId": "demonDragonWasteland",
+    "monsterId": "dragonMoth",
+    "location": {
+      "x": -95.75,
+      "y": -39.25
+    },
+    "count": 1,
+    "populationMode": "supplemental",
+    "respawn": {
+      "mode": "afterDeath",
+      "delayMs": FIELD_BALANCE.dragonMoth.respawnMs,
+      "jitterMs": 0,
+      "persist": true
+    }
+  }
+] as MapMonsterSpawn[]);
+
 export function applyConfiguredMonsterSpawns(map:MapConfig, monsterSpawnSeed=map.seed):MapConfig {
  validateMapMonsterSpawns();
  const rows=MAP_MONSTER_SPAWNS[map.id];if(!rows)return map;const result={...map,monsterSpawnSeed};
@@ -1351,7 +1512,13 @@ export function applyConfiguredMonsterSpawns(map:MapConfig, monsterSpawnSeed=map
  delete result.fieldSpawnGround;
  for(const key of Object.keys(result))if(key.endsWith('Spawns')&&Array.isArray(result[key]))result[key]=[];
  for(const row of rows){const key=row.monsterId+'Spawns';(result[key]||(result[key]=[])).push({...row.location,spawnId:row.spawnId});}
- populateField(result,rows);
+ const balanced=map.id==='scorchingCanyon'||map.id==='demonDragonWasteland';
+ populateField(result,rows.filter(row=>row.populationMode!=='fixed'),balanced);
+ // A fixed normal camp is an extra slot, not part of the automatic density quota.
+ for(const row of rows.filter(row=>row.populationMode==='fixed')){
+    const spawns=(result[row.monsterId+'Spawns']??=[]) as Array<{x:number;y:number;spawnId?:string}>;
+    if(!spawns.some(point=>point.spawnId===row.spawnId))spawns.push({...row.location,spawnId:row.spawnId});
+ }
  return result;
 }
 

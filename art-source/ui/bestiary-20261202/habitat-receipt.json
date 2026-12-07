@@ -1,0 +1,31 @@
+{
+  "tool": "ImageGen",
+  "reference": "outputs/monster-bestiary-concepts-20261202/two-column-scroll/illustrated-bestiary.png",
+  "referenceSha256": "ABFF8F0FC084895152AD3E9397EEAC13797563C0116AD00905570DA6E45C1BED",
+  "referenceCropXYWH": [
+    684,
+    250,
+    515,
+    358
+  ],
+  "input": "habitat-reference-crop.png",
+  "prompt": "habitat-prompt.txt",
+  "generation": "habitat-generated.png",
+  "generatedSize": [
+    1505,
+    1045
+  ],
+  "generatedSha256": "C07D3A24E3D37FA6E5C74F5C10D173D1740408CFD7D8B59176B30A25EFC65E4B",
+  "asset": "assets/resources/art/bestiary/habitat.png",
+  "assetSha256": "145779698ED8B39DE8348683F64730A3BFA8EFB14CEFC653C88FAF356FB9A245",
+  "size": [
+    515,
+    358
+  ],
+  "feetFromTopLeft": [
+    269,
+    318
+  ],
+  "assembly": "Reference crop retained outside orc/contact-shadow and clipped back-button footprints; the ImageGen inpaint was registered to the source and feathered inside those regions.",
+  "maskTouchedPixels": 104963
+}

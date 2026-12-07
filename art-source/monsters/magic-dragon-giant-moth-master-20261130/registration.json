@@ -1,0 +1,106 @@
+{
+  "revision": "magic-dragon-giant-moth-master-20261130",
+  "displayName": "魔龙巨蛾",
+  "status": "static master for review",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generation": {
+    "nativeOutputs": 1,
+    "priorApiAttempt": "insufficient_quota/credit_balance_exhausted"
+  },
+  "runtimeInstalled": false,
+  "catalog": {
+    "id": "appr-210",
+    "entry": {
+      "path": "传奇图鉴/07_怪物/怪物形象/appr-210/动作索引.json",
+      "sha256": "72957452750be220cceb63f4d3b519d3a720870ad1edc2f43709a4785ff7b617"
+    },
+    "preview": {
+      "path": "传奇图鉴/07_怪物/怪物形象/appr-210/预览.png",
+      "sha256": "92c56890436fbbe27bba4bac6eff8a0d580763b6976d0583feb42f0ec0808bb9"
+    },
+    "studyFrames": [
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000001.png",
+        "sha256": "533b6da231eb42b127b5462a9b1538c3f735e2c0a4d16167da12a7836e148519"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000011.png",
+        "sha256": "daf11fb28a964273964139291ced0d42bf9f6086f621c2ae1f9f51d01bbfb80c"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000021.png",
+        "sha256": "414de8958ba1d16d0b6461e421739105e0773900949e85369f380816dd456cbf"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000031.png",
+        "sha256": "2f8c8dc35e04b515febfd8e1b77bf5b1b2b374eec2fbcb13b737d7b84f5068c1"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000041.png",
+        "sha256": "21af70c1b68e7c31aa24f19b047d46fb51bc6d2f865a4458e95f0556d08d4287"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000051.png",
+        "sha256": "5aa5ee3079c19f44dff91be2214f4bd3ca6808fe5e1e9d470a742bebdd4856ae"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000061.png",
+        "sha256": "f3aa8a13f41e99220c084465e3c93017889db6e0b8c959c3fefbe6b8d085f12f"
+      },
+      {
+        "path": "传奇图鉴/07_怪物/原始图像/mon22/frames/000071.png",
+        "sha256": "a3a1c972e0d59732b3b4304374c59baf875a3662e6f4ea2f06054babe71637d3"
+      }
+    ]
+  },
+  "referencesInOrder": [
+    {
+      "role": "catalog identity study",
+      "path": "Project/art-source/monsters/magic-dragon-giant-moth-master-20261130/references/catalog-study.png",
+      "sha256": "a7200709a9873b55dede2831508fb8a16b09cbcd37f768ad804074ed67c8a0ff"
+    },
+    {
+      "role": "project Bull Demon King camera, facing and sprite style",
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/niumo-king.png",
+      "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d"
+    },
+    {
+      "role": "project Zuma Guardian camera, facing and sprite style",
+      "path": "Project/art-source/monsters/temple-guard-bold-contour-20261130/references/zuma-guardian.png",
+      "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e"
+    },
+    {
+      "role": "Top Heroes scorpion paint and color blocking",
+      "path": "outputs/black-jaw-spider-master-20261113/references/topheroes-scorpion-style.png",
+      "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+    },
+    {
+      "role": "project Scythe Spider chitin and outline rendering",
+      "path": "Project/art-source/monsters/scythe-spider-fire-lizard-outline-clean-r3-20261130/scythe-spider-master.png",
+      "sha256": "cd4f42ae81ecb034ee92aa1759c3d299da684d3ace7bc6b5a08da470383d2832"
+    }
+  ],
+  "spec": {
+    "path": "Project/art-source/monsters/magic-dragon-giant-moth-master-20261130/spec.json",
+    "sha256": "b15029b99ecc1d7669c8e0acd9c1c9ae940951e0f07c4c3615814a5840ffc84d"
+  },
+  "prompt": {
+    "path": "Project/art-source/monsters/magic-dragon-giant-moth-master-20261130/prompt.txt",
+    "sha256": "54c2f2500628136ce8ccb69222c69ffa31ceea57fd2167193288af67556e3ce3"
+  },
+  "master": {
+    "path": "Project/art-source/monsters/magic-dragon-giant-moth-master-20261130/magic-dragon-giant-moth-master.png",
+    "sha256": "ef5d7e82862a3c594d8f1c66c27760323e74b077c9dd20d9ec6dfc328f816128"
+  },
+  "preview": {
+    "path": "outputs/magic-dragon-giant-moth-master-20261130/light-dark-review.png",
+    "sha256": "e32043b4cea03eac5415045e1cb1717f6c9f72b54adfae23d15f5b12a0c4959f"
+  },
+  "qa": {
+    "path": "outputs/magic-dragon-giant-moth-master-20261130/qa.json",
+    "sha256": "fcdf74f83295cdaeb7f15c11314194f567d1e7ecbb0e558cb47092b69a27eea5"
+  }
+}

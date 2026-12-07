@@ -1,7 +1,9 @@
-import { AttributeBonus, AttributeRange, roundCriticalBps } from './CharacterAttributes';
+import { AttributeBonus, AttributeRange, baseItemAttributes, roundCriticalBps } from './CharacterAttributes';
+import type { EquipmentInstance } from './EconomyStore';
 import type { DetailBreakdown } from './EquipmentDetailModel';
-import { enhancedAttribute, EnhancementRules } from './EquipmentEnhancementRules';
-import { EquipmentBonusLine, WeaponAffix, weaponAffixLine } from './WeaponAffixes';
+import { enhancedAttribute, enhancedWeaponAttackMaximum, EnhancementRules } from './EquipmentEnhancementRules';
+import type { EquipmentItem, ItemKind } from './ProjectUIState';
+import { EquipmentAffix, EquipmentBonusLine, weaponAffixLine } from './WeaponAffixes';
 
 export const MAX_DROP_BONUS_PERCENT=50;
 export type EquipmentDropBonus=Pick<AttributeBonus,'attack'|'defense'|'maxHp'>;
@@ -39,9 +41,11 @@ export function validDropBonus(value:unknown):boolean{
     });
 }
 
-/** Reuse each instance's original points at every enhancement level, including previews. */
-export function projectDropAttributes(base:AttributeBonus,rolled:EquipmentDropBonus|undefined,level:number,rules:EnhancementRules,affixes:readonly WeaponAffix[]=[]){
-    const attributes={...base},breakdown:Partial<Record<keyof AttributeBonus,DetailBreakdown>>={};
+export function savedEquipmentAffixes(item:EquipmentInstance) {
+    return item.dropAffixesV5??item.dropAffixesV4??item.dropAffixesV3??item.dropAffixesV2??item.equipmentAffixes??item.weaponAffixes;
+}
+
+function legacyDropBonusLines(base:AttributeBonus,rolled:EquipmentDropBonus|undefined){
     const additional:EquipmentBonusLine[]=[];
     // A later catalog rebalance may lower the cap on points already present in a save.
     const capped=(points:number|undefined,original:number)=>Math.min(points??0,dropBonusPoints(original,MAX_DROP_BONUS_PERCENT));
@@ -53,7 +57,20 @@ export function projectDropAttributes(base:AttributeBonus,rolled:EquipmentDropBo
     }
     const hp=capped(rolled?.maxHp,base.maxHp??0);
     if(hp)additional.push({key:'maxHp',value:hp});
-    additional.push(...affixes.map(weaponAffixLine));
+    return additional;
+}
+
+export function hasEquipmentInstanceBonus(item:EquipmentInstance,catalogItem:EquipmentItem):boolean {
+    return !!savedEquipmentAffixes(item)?.length
+        || (!!item.naturalBonus&&legacyDropBonusLines(baseItemAttributes(catalogItem,'classic'),item.naturalBonus).length>0);
+}
+
+/** Reuse each instance's original points at every enhancement level, including previews. */
+export function projectDropAttributes(base:AttributeBonus,rolled:EquipmentDropBonus|undefined,level:number,rules:EnhancementRules,affixes:readonly EquipmentAffix[]=[],kind?:ItemKind,currentMonsterDamage=false){
+    const attributes={...base},breakdown:Partial<Record<keyof AttributeBonus,DetailBreakdown>>={};
+    const legacyLevel=kind==='weapon'?0:level;
+    const additional=legacyDropBonusLines(base,rolled);
+    additional.push(...affixes.map(affix=>weaponAffixLine(affix,currentMonsterDamage)));
 
     const totals:AttributeBonus={};
     for(const line of additional){
@@ -67,14 +84,17 @@ export function projectDropAttributes(base:AttributeBonus,rolled:EquipmentDropBo
     for(const key of rangeStats){
         if(!base[key]&&!totals[key])continue;
         const range=base[key]??[0,0],natural:AttributeRange=totals[key]??[0,0];
-        attributes[key]=[enhancedAttribute(range[0],level,rules,natural[0]),enhancedAttribute(range[1],level,rules,natural[1])];
+        const upper=kind==='weapon'&&key==='attack'
+            ?enhancedWeaponAttackMaximum(range[1],level,natural[1])
+            :enhancedAttribute(range[1],legacyLevel,rules,natural[1]);
+        attributes[key]=[enhancedAttribute(range[0],legacyLevel,rules,natural[0]),upper];
         breakdown[key]={base:[...range],natural,exceptionalCurrent:natural};
     }
-    for(const key of ['maxHp','criticalRateBps','criticalDamageBps','attackSpeedBps'] as const){
+    for(const key of ['maxHp','criticalRateBps','criticalDamageBps','attackSpeedBps','monsterDamageBonusBps'] as const){
         if(base[key]===undefined&&totals[key]===undefined)continue;
         const original=base[key]??0,natural=totals[key]??0;
         let current=original+natural;
-        if(key==='maxHp')current=enhancedAttribute(original,level,rules,natural);
+        if(key==='maxHp')current=enhancedAttribute(original,legacyLevel,rules,natural);
         if(key==='criticalRateBps'||key==='criticalDamageBps')current=roundCriticalBps(current);
         attributes[key]=current;
         breakdown[key]={base:original,natural,exceptionalCurrent:natural};

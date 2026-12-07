@@ -1,0 +1,241 @@
+{
+  "revision": "thunder-cave-monster-masters-20261130",
+  "status": "draft-masters-for-review",
+  "scope": "original standalone master stills",
+  "art_source": "host_image",
+  "route": "built-in image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "imageCalls": 2,
+  "camera": "shallow elevated orthographic three-quarter side view, facing screen right and slightly down",
+  "references": [
+    {
+      "role": "primary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-steel-fang-camera-style.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      },
+      "original": {
+        "path": "outputs/spider-masters-20261113/selected-B-outline-r4/钢牙蜘蛛-选定版-轻微加粗.png",
+        "sha256": "6bb8eef03852f7b209d4070700da6de70846006151cc69c3717ecb2b72731b7f"
+      }
+    },
+    {
+      "role": "secondary project camera, right facing, painted style and stroke weight",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/new-black-jaw-camera-style.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      },
+      "original": {
+        "path": "outputs/black-jaw-spider-master-20261113/黑锷蜘蛛-母图-羊视角-描边加粗-r2.png",
+        "sha256": "af68004faec204124a1b5757100d28150c3974f7f477bbc4ef25208bceaaeb43"
+      }
+    },
+    {
+      "role": "painted material planes and shape simplification",
+      "attached": {
+        "path": "outputs/thunder-cave-monster-masters-20261130/references/top-heroes-scorpion-atlas.png",
+        "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+      },
+      "original": {
+        "path": "Top-Heroes-Original/resources/textures/Scorpion.prefab(652577e138d3285701ea06eaf801b9ef)_8c72f0d29305/JX_-5044081822524653651.png",
+        "sha256": "1cdfd45d07e8e4cf1ba5d9da41f68873e27f4bfa3b0c7a4aa8d690c9cccdc92c"
+      }
+    }
+  ],
+  "masters": [
+    {
+      "name": "巨镰蜘蛛",
+      "asset": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/scythe-spider-master.png",
+        "sha256": "de3430862ce3babb7d1ca4fe52b0c958f31c6fdd06ac6d50f0914b7cba85c07d"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/scythe-spider-prompt.txt",
+        "sha256": "1d360760e8011c418bff81c7e83aa91f763e3e805df3f5e3a553e62453d2f302"
+      },
+      "identityReference": {
+        "role": "identity and anatomy",
+        "attached": {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/scythe-mir-original-stand.png",
+          "sha256": "f69a7114ae45dbf1276dded45194b8abe202e15b5e834f887927dd875e2ba04d"
+        },
+        "index": {
+          "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-scythe.json",
+          "sha256": "c0843e79c9101b6f5eaf535d5355819785144abec8ecf1314eed7759f3aeebf8"
+        },
+        "originalStandFrames": [
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon24/frames/000020.png",
+            "sha256": "a7ec7b4164242591139a836961359aebe70ef2213bb6dbe342080750c07a3228"
+          },
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon24/frames/000030.png",
+            "sha256": "e9c750defb8de8c9f2528129bd6309f115087383efb97a6f36cb0eb4c26df021"
+          }
+        ]
+      },
+      "nativeAlphaPreserved": true,
+      "generatorOutputByteIdentityVerified": true,
+      "visualInspection": "Integrated armored torso, eight visible feet and one handheld scythe with a clearly separated crescent blade.",
+      "imageQA": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "size": [
+          1254,
+          1254
+        ],
+        "fullyTransparentPixels": 1182925,
+        "fullyOpaquePixels": 2060,
+        "edgeAlphaMax": 1,
+        "geometryByAlphaCutoff": {
+          "3": {
+            "bbox": [
+              37,
+              264,
+              1226,
+              1003
+            ],
+            "edgeMarginsLTRB": [
+              37,
+              264,
+              28,
+              251
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 373206
+          },
+          "16": {
+            "bbox": [
+              39,
+              266,
+              1224,
+              1001
+            ],
+            "edgeMarginsLTRB": [
+              39,
+              266,
+              30,
+              253
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 368853
+          },
+          "128": {
+            "bbox": [
+              40,
+              267,
+              1223,
+              1001
+            ],
+            "edgeMarginsLTRB": [
+              40,
+              267,
+              31,
+              253
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 363489
+          }
+        }
+      }
+    },
+    {
+      "name": "狂热火蜥蜴",
+      "asset": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/frenzied-fire-lizard-master.png",
+        "sha256": "a883d81e3a1a5b222c92b7f8a3319ea919e0cc03ae46013d0b2632d3dde7cc55"
+      },
+      "prompt": {
+        "path": "Project/art-source/monsters/thunder-cave-monster-masters-20261130/frenzied-fire-lizard-prompt.txt",
+        "sha256": "d56ebba47df62ab4971e2f4521f5d5a84f06800a60b0844ccb54594fb32964f2"
+      },
+      "identityReference": {
+        "role": "identity and anatomy",
+        "attached": {
+          "path": "outputs/thunder-cave-monster-masters-20261130/references/lizard-mir-original-stand.png",
+          "sha256": "ed07da4a62b318b869ca8819c1ec2ba3ae8daa9a24489478ed8add143224148e"
+        },
+        "index": {
+          "path": "传奇图鉴/AI索引/怪物详情/thunder-cave-lizard.json",
+          "sha256": "706679aa64072be6800d357b94b93b55af197bc3a687983ffdbf20a13699c2d2"
+        },
+        "originalStandFrames": [
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000020.png",
+            "sha256": "e3f7a6af7600961eef1103772bea621977a2eebf9e8eb304c13808836aa0a1fa"
+          },
+          {
+            "path": "传奇图鉴/07_怪物/原始图像/rol-mon23/frames/000030.png",
+            "sha256": "e64b7804c7550051b4f4ad18fbe0cfb193e441d37d6e13c67bf7c1249fd161e9"
+          }
+        ]
+      },
+      "nativeAlphaPreserved": true,
+      "generatorOutputByteIdentityVerified": true,
+      "visualInspection": "Four planted support legs, two raised forelimb hooks, red-orange dorsal plates and one stinging tail.",
+      "imageQA": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "size": [
+          1254,
+          1254
+        ],
+        "fullyTransparentPixels": 1328715,
+        "fullyOpaquePixels": 1877,
+        "edgeAlphaMax": 1,
+        "geometryByAlphaCutoff": {
+          "3": {
+            "bbox": [
+              36,
+              350,
+              1213,
+              920
+            ],
+            "edgeMarginsLTRB": [
+              36,
+              350,
+              41,
+              334
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 221314
+          },
+          "16": {
+            "bbox": [
+              38,
+              350,
+              1211,
+              919
+            ],
+            "edgeMarginsLTRB": [
+              38,
+              350,
+              43,
+              335
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 218002
+          },
+          "128": {
+            "bbox": [
+              39,
+              351,
+              1210,
+              918
+            ],
+            "edgeMarginsLTRB": [
+              39,
+              351,
+              44,
+              336
+            ],
+            "componentsAtLeast24Px": 1,
+            "largestComponentPx": 213402
+          }
+        }
+      }
+    }
+  ],
+  "review": "outputs/thunder-cave-monster-masters-20261130/masters-review.jpg"
+}

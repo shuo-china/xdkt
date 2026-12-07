@@ -1,0 +1,78 @@
+{
+  "mobile": {
+    "found": {
+      "listing": true,
+      "field": false,
+      "key": null
+    },
+    "actions": {
+      "idle": {
+        "frames": 12,
+        "loop": true,
+        "tail": "idle_00",
+        "duration": 3.4000000953674316
+      },
+      "move": {
+        "frames": 12,
+        "loop": true,
+        "tail": "move_00",
+        "duration": 1.0499999523162842
+      },
+      "attack": {
+        "frames": 12,
+        "loop": true,
+        "tail": "attack_11",
+        "duration": 1.100000023841858
+      },
+      "die": {
+        "frames": 6,
+        "loop": true,
+        "tail": "die_05",
+        "duration": 1.0299999713897705
+      }
+    },
+    "orient": {
+      "right": 0.28,
+      "left": -0.28
+    },
+    "errors": []
+  },
+  "desktop": {
+    "found": {
+      "listing": true,
+      "field": false,
+      "key": null
+    },
+    "actions": {
+      "idle": {
+        "frames": 12,
+        "loop": true,
+        "tail": "idle_00",
+        "duration": 3.4000000953674316
+      },
+      "move": {
+        "frames": 12,
+        "loop": true,
+        "tail": "move_00",
+        "duration": 1.0499999523162842
+      },
+      "attack": {
+        "frames": 12,
+        "loop": true,
+        "tail": "attack_11",
+        "duration": 1.100000023841858
+      },
+      "die": {
+        "frames": 6,
+        "loop": true,
+        "tail": "die_05",
+        "duration": 1.0299999713897705
+      }
+    },
+    "orient": {
+      "right": 0.28,
+      "left": -0.28
+    },
+    "errors": []
+  }
+}

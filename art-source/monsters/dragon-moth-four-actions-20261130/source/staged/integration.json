@@ -1,0 +1,226 @@
+{
+  "metrics": {
+    "height": 640,
+    "width": 630,
+    "shadowWidth": 220,
+    "shadowX": 0,
+    "previewBounds": [
+      -460.7917,
+      -9.507800000000003,
+      312.3542,
+      743.8125
+    ]
+  },
+  "actions": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 6
+  },
+  "sourceFrames": {
+    "idle": [
+      30,
+      32,
+      33,
+      35,
+      37,
+      38,
+      40,
+      42,
+      43,
+      45,
+      47,
+      48
+    ],
+    "move": [
+      30,
+      32,
+      33,
+      35,
+      37,
+      38,
+      40,
+      42,
+      43,
+      45,
+      47,
+      48
+    ],
+    "attack": [
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68
+    ]
+  },
+  "videoAnchors": {
+    "idle": [
+      [
+        650.0,
+        717.0
+      ],
+      [
+        650.0,
+        712.0
+      ],
+      [
+        649.0,
+        709.0
+      ],
+      [
+        649.0,
+        702.0
+      ],
+      [
+        649.0,
+        696.0
+      ],
+      [
+        649.0,
+        695.0
+      ],
+      [
+        650.0,
+        696.0
+      ],
+      [
+        652.0,
+        701.0
+      ],
+      [
+        652.0,
+        704.0
+      ],
+      [
+        652.0,
+        709.0
+      ],
+      [
+        651.0,
+        714.0
+      ],
+      [
+        650.0,
+        715.0
+      ]
+    ],
+    "move": [
+      [
+        542.0,
+        705.0
+      ],
+      [
+        552.0,
+        703.0
+      ],
+      [
+        557.0,
+        703.0
+      ],
+      [
+        569.0,
+        704.0
+      ],
+      [
+        581.0,
+        707.0
+      ],
+      [
+        587.0,
+        710.0
+      ],
+      [
+        599.0,
+        715.0
+      ],
+      [
+        611.0,
+        718.0
+      ],
+      [
+        616.0,
+        719.0
+      ],
+      [
+        629.0,
+        717.0
+      ],
+      [
+        642.0,
+        711.0
+      ],
+      [
+        647.0,
+        707.0
+      ]
+    ],
+    "attack": [
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ],
+      [
+        650.0,
+        709.0
+      ]
+    ]
+  },
+  "scale": 0.5726872246696035,
+  "d2BodyHeightWithoutShadow": 130,
+  "targetTextureHeight": 210,
+  "d2BodyReference": "appr-210 mon22 slot20; non-shadow RGB!=16,8,8 bounds x0..85,y0..129; ground shadow extends to y159",
+  "spineGeometryPerPixel": 2,
+  "deathArtSource": "OpenAI ImageGen",
+  "videoArtSource": "MiniMax H3-Lite",
+  "scope": "demonDragonWastelandOnly",
+  "hoverGapTexturePixels": 60,
+  "moveWorldTravel": "Removed from sprite frames so the engine alone supplies map movement; approved original video travels right 515 px; tracked face anchor removes it."
+}

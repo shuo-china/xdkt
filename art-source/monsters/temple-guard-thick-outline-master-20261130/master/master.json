@@ -1,0 +1,174 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T02:53:53.624Z",
+  "name": "temple-guard-thick-outline",
+  "subject": "an original cave-forged temple sentinel, full body",
+  "identity_recap": "gray-brown stone Temple Guardian with curled slate horns, a warm amber eye, charcoal and copper armor, oxblood cloth, one claw, one integrated steel forearm spike, and cloven hooves",
+  "facing": "left",
+  "view": "shallow elevated orthographic front three-quarter facing screen left",
+  "finish": "hd",
+  "class": "mob",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 471,
+    "top_margin_px": 406,
+    "lead_px": 0,
+    "preset": "custom",
+    "subject_bbox": [
+      282,
+      406,
+      742,
+      877
+    ],
+    "anchor": [
+      603.0,
+      877.0
+    ],
+    "opaque_area_px": 132135,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "6c71d05689d1fff7818c6b4a54173d142d037eeeaa6e339a1af6cb3998806182",
+      "bytes": 280531,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "2dd4013e515e24b3dbfd251d2251b11363e7141734a3b15a6e74882dffcc3d13",
+      "bytes": 324883,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "55cef81139cf2f0cf2549a9cd4ae626a2419360964d14ea2040fb52c61b68843",
+      "bytes": 1613005,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "1b14a2e7906950e2aff8a5ebc4079cb10f1f7f9bd294be11c67b225661883515",
+      "bytes": 1056
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "98191f9c0a7fee0aefb5e2c00ded3063931c3b6e219c52538a1a2fb6c5998938",
+      "bytes": 3689
+    }
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      50,
+      54,
+      1170,
+      1202
+    ],
+    "crop_box": [
+      44,
+      48,
+      1176,
+      1208
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.4102787456445993,
+    "offset": [
+      261.7299651567944,
+      383.8449477351916
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "box",
+    "premultiplied": true,
+    "alpha_floor_px": 4153,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "temple-guard-master.png",
+    "source_sha256": "55cef81139cf2f0cf2549a9cd4ae626a2419360964d14ea2040fb52c61b68843",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0027184466019417475,
+      "semitransparent_fraction": 0.9985276817836084,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 817758,
+      "outer_ring_px": 23175,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

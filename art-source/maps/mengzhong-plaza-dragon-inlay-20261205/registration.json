@@ -1,0 +1,30 @@
+{
+  "revision": "mengzhong-plaza-dragon-inlay-20261205",
+  "art_source": "existing",
+  "previousSource": "art-source/maps/mengzhong-plaza-grass-corners-20261205/registration.json",
+  "source": "art-source/maps/mengzhong-outdoor-forge-dragon-20261204/textures/courtyard-sandstone-dragon.png",
+  "sourceSha256": "fed6537885b1b0e4d5b1752b3fcade8d846e15d528e38b6f699e35c663894f96",
+  "mapSha256": "29f1116b53c152f7e3331ea257dd39bbb893f9868999db8989cb51fa55b92cf2",
+  "receipts": [
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-dragon-inlay-20261205.meta",
+      "master": "art-source/maps/mengzhong-plaza-dragon-inlay-20261205/directory.meta",
+      "sha256": "4c82c7f3b36d5f1da81706b08e1803a3bada2898d52395d02671cbf41a8a59aa"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-dragon-inlay-20261205/plaza-dragon-inlay.png",
+      "master": "art-source/maps/mengzhong-plaza-dragon-inlay-20261205/plaza-dragon-inlay.png",
+      "sha256": "632e2d74621a47f110c86038b072c8b6b432902f7d8c414549710d44525502f3"
+    },
+    {
+      "runtime": "assets/resources/maps/mengzhong-plaza-dragon-inlay-20261205/plaza-dragon-inlay.png.meta",
+      "master": "art-source/maps/mengzhong-plaza-dragon-inlay-20261205/plaza-dragon-inlay.png.meta",
+      "sha256": "d874dcd6b14120dfb8f631b2f3dd5ec55779ccc31bddae26d6e8e5738879e121"
+    },
+    {
+      "runtime": "assets/resources/data/maps/mengzhong.json",
+      "master": "art-source/maps/mengzhong-plaza-dragon-inlay-20261205/installed-map.json",
+      "sha256": "29f1116b53c152f7e3331ea257dd39bbb893f9868999db8989cb51fa55b92cf2"
+    }
+  ]
+}

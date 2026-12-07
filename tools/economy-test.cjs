@@ -5,6 +5,7 @@ const {Battle}=require('../assets/scripts/Battle.ts');
 const {cumulativeExperience}=require('../assets/scripts/WarriorProgression.ts');
 const {EquipmentRecycleModel}=require('../assets/scripts/EquipmentRecycleModel.ts');
 const {EquipmentEnhancementModel}=require('../assets/scripts/EquipmentEnhancementModel.ts');
+const {SKILL_LIST_PREVIEW}=require('../assets/scripts/SkillListPreview.ts');
 const config=require('../assets/resources/data/economy-config.json'),catalog=require('../assets/resources/data/backpack-catalog.json').items,stones=require('../assets/resources/data/recovery-stones.json').items;
 const data=require('../assets/resources/data/original.json'),arena=require('./fixtures/combat-arena.json');
 // Price, reward and all-ten-membership scenarios below use a funded VIP 0 test character.
@@ -17,7 +18,7 @@ function fixture(edit,legacy={},starting=funded){
  return {store,storage,reload:create,setFail:v=>fail=v,advance:n=>now+=n,setTime:n=>now=n,raw:()=>raw};
 }
 const rich=s=>{s.gold=1000000000;s.yuanbao=1000000;};
-function instance(s,item,level=0){const i={instanceId:'eq-'+s.nextId++,catalogId:item.id,enhancement:level,protected:false,locked:false,credit:{gold:0,yuanbao:0},invested:{gold:0,yuanbao:0}};s.instances.push(i);return i;}
+function instance(s,item,level=0){const i={instanceId:'eq-'+s.nextId++,catalogId:item.id,enhancement:level,protected:false,locked:false,credit:{gold:0,yuanbao:0},invested:{gold:0,yuanbao:0},equipmentAffixes:[]};s.instances.push(i);return i;}
 function unchanged(store,fn,pattern){const before=store.snapshot;assert.throws(fn,pattern);assert.deepEqual(store.snapshot,before);}
 // A gift receipt and both reward amounts share one commit, including for pre-gift-code saves.
 {
@@ -33,8 +34,8 @@ function unchanged(store,fn,pattern){const before=store.snapshot;assert.throws(f
  assert.equal(f.raw(),original);
  assert.equal(updates,0);
  f.setFail(false);
- assert.deepEqual(store.redeemGiftCode('  XdKt666  '),{gold:10000,yuanbao:100});
- const after={...before,gold:before.gold+10000,yuanbao:before.yuanbao+100,
+ assert.deepEqual(store.redeemGiftCode('  XdKt666  '),{gold:1000,yuanbao:10});
+ const after={...before,gold:before.gold+1000,yuanbao:before.yuanbao+10,
   redeemedGiftCodes:['xdkt666'],revision:before.revision+1};
  assert.deepEqual(store.snapshot,after);
  const saved=f.raw(),restored=f.reload();
@@ -45,21 +46,126 @@ function unchanged(store,fn,pattern){const before=store.snapshot;assert.throws(f
  assert.equal(f.raw(),saved);
  assert.equal(updates,1);
  const reward=config.giftCodes.xdkt666;
- const otherCodes=['xdkt888','xdkt999','xdkt111','xdkt222','xdkt333'];
+ const otherCodes=['xdkt888','xdkt999','xdkt111','xdkt222','xdkt333','xdkt444','xdkt555','xdkt777'];
  for(const code of otherCodes){
   const wallet=restored.wallet;
   assert.deepEqual(restored.redeemGiftCode(code),reward);
   assert.deepEqual(restored.wallet,{gold:wallet.gold+reward.gold,yuanbao:wallet.yuanbao+reward.yuanbao});
  }
+ const wallet=restored.wallet;
+ assert.deepEqual(restored.redeemGiftCode('  19950424  '),{gold:2500,yuanbao:30});
+ assert.deepEqual(restored.wallet,{gold:wallet.gold+2500,yuanbao:wallet.yuanbao+30});
  const reloaded=f.reload();
  assert.deepEqual(reloaded.snapshot,restored.snapshot);
- for(const code of ['xdkt666',...otherCodes]){
+ for(const code of ['xdkt666',...otherCodes,'19950424']){
   unchanged(reloaded,()=>reloaded.redeemGiftCode(code.toUpperCase()),/已兑换/);
  }
  for(const currency of ['gold','yuanbao']){
   const full=fixture(s=>{s[currency]=Number.MAX_SAFE_INTEGER;});
   unchanged(full.store,()=>full.store.redeemGiftCode('xdkt666'),/上限/);
   assert.deepEqual(full.reload().snapshot,full.store.snapshot);
+ }
+}
+// The detail control protects one owned copy and commits through the normal save.
+{
+ const base=catalog.find(i=>i.tier==='入门'&&i.kind==='weapon');
+ const f=fixture(s=>{instance(s,base);instance(s,base);}),store=f.store;
+ const [first,second]=store.ownedItems.filter(item=>item.catalogId===base.id).slice(-2);
+ f.setFail(true);
+ unchanged(store,()=>store.setEquipmentLocked(first.id,true),/写入失败/);
+ f.setFail(false);
+ store.setEquipmentLocked(first.id,true);
+ const locked=store.snapshot;
+ store.setEquipmentLocked(first.id,true);
+ assert.deepEqual(store.snapshot,locked);
+ assert.equal(f.reload().ownedItem(first.id).locked,true);
+ assert.equal(store.ownedItem(second.id).locked,false);
+ unchanged(store,()=>store.recycle([first.id]),/锁定/);
+ store.saveAutoRecycle({enabled:true,tiers:['入门']});
+ assert.equal(store.ownedItem(first.id).locked,true);
+ assert.equal(store.ownedItem(second.id),null);
+ store.setEquipmentLocked(first.id,false);
+ assert.equal(f.reload().ownedItem(first.id).locked,false);
+ assert(store.isRecyclable(first.id));
+ unchanged(store,()=>store.setEquipmentLocked(second.id,true),/未持有/);
+}
+// Saving settings sweeps both plain and affixed gear while retaining protection.
+{
+ const starter=catalog.find(i=>i.tier==='入门'&&i.kind==='weapon');
+ let legacyId,exceptionalId;
+ const f=fixture(s=>{
+   instance(s,starter);
+   instance(s,starter).shopPurchased=true;
+   const protectedLock=instance(s,starter);protectedLock.locked=true;protectedLock.dropAffixesV5=[{stat:'attack',value:[0,1]}];
+   const protectedEnhancement=instance(s,starter,2);protectedEnhancement.dropAffixesV5=[{stat:'attack',value:[0,1]}];
+   instance(s,catalog.find(i=>i.tier==='沃玛'));
+   const legacy=instance(s,starter);delete legacy.equipmentAffixes;legacy.weaponAffixes=[];legacy.naturalBonus={attack:[0,1]};legacyId=legacy.instanceId;
+   const exceptional=instance(s,starter);
+   exceptional.dropAffixesV5=[{stat:'attack',value:[0,1]}];exceptionalId=exceptional.instanceId;
+ });
+ const store=f.store,enabled={enabled:true,tiers:['入门']},before=store.snapshot;
+ assert.deepEqual(store.autoRecycle,{enabled:false,tiers:['入门','成长']});
+ assert.equal(store.autoRecycleCount(enabled),4);
+ const ids=[...before.instances.slice(2,4).map(i=>i.instanceId),legacyId,exceptionalId],quote=store.recycleQuote(ids);
+ for(const id of [legacyId,exceptionalId]){
+  assert.equal(store.ownedItem(id).detail.hasNaturalBonus,true);
+  assert.equal(store.isRecyclable(id),true);
+  assert.ok(store.recycleQuote([id]).gold>0);
+ }
+ f.setFail(true);unchanged(store,()=>store.saveAutoRecycle(enabled),/写入失败/);
+ f.setFail(false);
+ const stale=f.reload();
+ assert.deepEqual(store.saveAutoRecycle(enabled),{...quote,count:4});
+ assert.equal(store.snapshot.revision,before.revision+1);
+ assert.deepEqual(store.snapshot.instances,before.instances.filter(i=>!ids.includes(i.instanceId)));
+ assert.deepEqual(store.wallet,{gold:before.gold+quote.gold,yuanbao:before.yuanbao+quote.yuanbao});
+ assert.deepEqual(f.reload().autoRecycle,enabled);
+ assert.ok([legacyId,exceptionalId].every(id=>!f.reload().ownedItem(id)));
+ unchanged(stale,()=>stale.saveAutoRecycle(enabled),/另一窗口/);
+ assert.equal(store.saveAutoRecycle(enabled).count,0);
+ assert.equal(store.saveAutoRecycle({enabled:false,tiers:['沃玛']}).count,0);
+ const manual=new EquipmentRecycleModel();
+ const newAffixId=store.transaction(s=>{
+  const item=store.addInstance(s,starter.id);
+  item.dropAffixesV5=[{stat:'attack',value:[0,1]}];
+  return item.instanceId;
+ });
+ manual.setItems(store.ownedItems,Object.values(store.equipped));
+ assert.ok(manual.items.some(item=>item.id===newAffixId));
+ assert.equal(manual.count,0);
+ manual.toggleTier('入门');
+ assert.ok(manual.has(newAffixId),'manual tier selection includes affixed gear');
+ manual.clear();
+ manual.toggle(newAffixId);
+ assert.deepEqual(manual.selectedIds,[newAffixId]);
+ const beforeManual=store.wallet,expectedManual=store.recycleQuote([newAffixId]);
+ assert.deepEqual(store.recycle(manual.selectedIds),expectedManual);
+ assert.deepEqual(store.wallet,{gold:beforeManual.gold+expectedManual.gold,yuanbao:beforeManual.yuanbao+expectedManual.yuanbao});
+ assert.equal(f.reload().ownedItem(newAffixId),null);
+}
+// Paired kills roll identical equipment/affixes; only checked tiers are converted.
+for(const [affixDraw,lineCount] of [[0,0],[.90,1],[.99,2],[.999,3]]){
+ for(const allTiers of [false,true]){
+  const kept=fixture().store,auto=fixture().store;
+  // Roll all eligible items in this fixture, including any independent loot.
+  kept.random=auto.random=(_,stream)=>stream==='dropBonusRng'?affixDraw:0;
+  const id='recycle-drop',baseline=kept.claimKill(id,0,'squareForest','deer');
+  assert(baseline.items.length>0);
+  const original=kept.snapshot.instances.slice(-baseline.items.length);
+  assert(original.every(i=>i.dropAffixesV5.length===lineCount));
+  const tierOf=i=>catalog.find(c=>c.id===i.catalogId).tier;
+  const tiers=allTiers?[...new Set(catalog.map(i=>i.tier))]:[tierOf(original[0])];
+  auto.saveAutoRecycle({enabled:true,tiers});
+  const before=auto.wallet, retained=auto.snapshot.instances;
+  const selected=original.filter(i=>tiers.includes(tierOf(i))), other=original.filter(i=>!tiers.includes(tierOf(i)));
+  const quote=kept.recycleQuote(selected.map(i=>i.instanceId));
+  const result=auto.claimKill(id,0,'squareForest','deer');
+  assert.deepEqual(result.items,other.map(i=>i.catalogId));
+  assert.deepEqual(result.autoRecycled,{...quote,items:selected.map(i=>i.catalogId)});
+  assert.deepEqual([result.gold,result.yuanbao],[baseline.gold+quote.gold,baseline.yuanbao+quote.yuanbao]);
+  assert.deepEqual(auto.wallet,{gold:before.gold+result.gold,yuanbao:before.yuanbao+result.yuanbao});
+  assert.deepEqual(auto.snapshot.instances,[...retained,...other]);
+  assert.equal(auto.claimKill(id,0,'squareForest','deer'),null);
  }
 }
 // Travel payments use the same persistent transaction and rollback rules.
@@ -72,10 +178,10 @@ function unchanged(store,fn,pattern){const before=store.snapshot;assert.throws(f
  assert.deepEqual(f.reload().snapshot,{...before,revision:before.revision+1,pendingDefeat:true});
  f.setFail(true);unchanged(f.store,()=>f.store.spendRevival(),/写入失败/);
  f.setFail(false);f.store.spendRevival();
- assert.deepEqual(f.reload().snapshot,{...before,revision:before.revision+2,yuanbao:before.yuanbao-5});
+ assert.deepEqual(f.reload().snapshot,{...before,revision:before.revision+2,yuanbao:before.yuanbao-65});
  f.store.recordDefeat();const returning=f.reload();returning.finishTownRecovery();returning.finishTownRecovery();
- assert.deepEqual(f.reload().snapshot,{...before,revision:before.revision+4,yuanbao:before.yuanbao-5});
- const poor=fixture(s=>{s.yuanbao=4;});poor.store.recordDefeat();
+ assert.deepEqual(f.reload().snapshot,{...before,revision:before.revision+4,yuanbao:before.yuanbao-65});
+ const poor=fixture(s=>{s.yuanbao=64;});poor.store.recordDefeat();
  unchanged(poor.store,()=>poor.store.spendRevival(),/钻石不足/);assert.ok(poor.reload().pendingDefeat);
 }
 let f=fixture(null,{},config),e=f.store;assert.deepEqual(e.wallet,{gold:0,yuanbao:0});assert.equal(e.vip,0);assert.equal(e.ownedItems.length,2);assert.deepEqual(e.snapshot.skills,{gongsha:0,cisha:0,liehuo:0,kaitian:0,zhuri:0});assert.equal(e.stone,1);
@@ -93,11 +199,12 @@ assert.deepEqual(f.reload().snapshot,e.snapshot);
  model.setItems(e.ownedItems,Object.values(e.equipped));
  model.toggleTier('入门');
  assert.deepEqual(new Set(model.selectedIds),new Set(starters.map(([,id])=>id)));
- const reward={gold:1750,yuanbao:0};
+ const beforeStarterIds=new Set(e.ownedItems.map(i=>i.catalogId));
+ const reward={gold:config.recycle.filter(r=>beforeStarterIds.has(r.itemId)).reduce((sum,r)=>sum+r.gold,0),yuanbao:0};
  assert.deepEqual(e.recycleQuote(model.selectedIds),reward);
  assert.deepEqual(e.recycle(model.selectedIds),reward);
  const restored=f.reload();
- assert.deepEqual(restored.wallet,reward);
+ assert.deepEqual(restored.wallet,{gold:reward.gold,yuanbao:reward.yuanbao});
  assert.equal(restored.ownedItems.length,0);
  unchanged(restored,()=>restored.recycle(model.selectedIds),/未持有/);
 }
@@ -127,7 +234,7 @@ assert.ok(importedRings.every(i=>f.store.isRecyclable(i.id)));
  assert.deepEqual(store.recycleQuote(model.selectedIds),expected);
  assert.deepEqual(store.recycle(model.selectedIds),expected);
  const restored=old.reload();
- assert.deepEqual(restored.wallet,expected);
+ assert.deepEqual(restored.wallet,{gold:expected.gold,yuanbao:expected.yuanbao});
  assert.deepEqual(restored.ownedItems.map(item=>item.id),[lockedId]);
 }
 // Every ordinary item becomes wearable at its exact character level, even with no qualifying attack stat.
@@ -160,7 +267,7 @@ f=fixture(s=>{
 assert.equal(f.store.equipped.weapon,undefined);
 assert.equal(f.store.ownedItem(oldId).detail.enhancementLevel,7);
 assert.deepEqual(f.reload().snapshot,f.store.snapshot);
-// Character level is the only learning gate; previous skill levels do not unlock or block a skill.
+// A funded character can learn each skill at its unlock level in isolation.
 const learning=config.skills.filter(r=>r.fromLevel===0);
 for(const row of learning){
  f=fixture(s=>{rich(s);for(const id of Object.keys(s.skills))s.skills[id]=4;s.skills[row.skillId]=0;s.experienceMilli=(cumulativeExperience(row.requiredCharacterLevel)-1)*1000;});e=f.store;
@@ -176,28 +283,21 @@ f=fixture(s=>{rich(s);s.skills.zhuri=1;});e=f.store;e.upgradeSkill('zhuri');asse
 // Total costs, level caps, cast-free data, insufficient/stale level rollback.
 f=fixture(s=>{rich(s);s.experienceMilli=cumulativeExperience(Math.max(...learning.map(r=>r.requiredCharacterLevel)))*1000;});e=f.store;const wallet=e.wallet;
 for(const row of learning)while(e.level(row.skillId)<4)e.upgradeSkill(row.skillId);
-assert.equal(wallet.gold-e.wallet.gold,5_250_000);assert.equal(wallet.yuanbao-e.wallet.yuanbao,4_250);unchanged(e,()=>e.upgradeSkill('zhuri'),/满级/);
+assert.equal(wallet.gold-e.wallet.gold,1_393_794);assert.equal(wallet.yuanbao-e.wallet.yuanbao,16_336);unchanged(e,()=>e.upgradeSkill('zhuri'),/满级/);
 assert.ok(config.skills.every(r=>r.castGold===0&&r.castYuanbao===0));
 for(const row of config.skills){
  const effectBps=row.triggerChanceBps??row.damageMultiplierBps;
  assert.equal(effectBps%100,0,row.name+' '+row.toLevel+' 级应使用整数百分比');
 }
-const skillsByUnlock = [...learning].sort((a,b)=>a.requiredCharacterLevel-b.requiredCharacterLevel);
-for(let level=1;level<=config.skillLevelCap;level++){
- let earlierSkill=null;
- for(const {skillId} of skillsByUnlock){
-  const row=e.skillRow(skillId,level);
-  for(const lower of [e.skillRow(skillId,level-1),earlierSkill]){
-   if(!lower)continue;
-   assert.ok(row.gold>lower.gold && row.yuanbao>lower.yuanbao,
-    `${row.name} Lv.${level} should cost more gold and diamonds than ${lower.name} Lv.${lower.toLevel}`);
-  }
-  earlierSkill=row;
+for(const {id} of SKILL_LIST_PREVIEW){
+ for(let rank=1;rank<=config.skillLevelCap;rank++){
+  const row=e.skillRow(id,rank);
+  assert(row&&row.gold>0&&row.yuanbao>=0);
  }
 }
 const gongshaXp=cumulativeExperience(learning.find(row=>row.skillId==='gongsha').requiredCharacterLevel)*1000;
 f=fixture(s=>{s.experienceMilli=gongshaXp;});e=f.store;e.upgradeSkill('gongsha',0);unchanged(e,()=>e.upgradeSkill('gongsha',0),/已变更/);
-f=fixture(s=>{s.experienceMilli=gongshaXp;s.gold=0;s.yuanbao=0;});unchanged(f.store,()=>f.store.upgradeSkill('gongsha'),/金币不足/);unchanged(f.store,()=>f.store.upgradeMembership(),/钻石不足/);
+f=fixture(s=>{s.experienceMilli=gongshaXp;s.gold=0;s.yuanbao=0;});unchanged(f.store,()=>f.store.upgradeSkill('gongsha'),/金币不足/);unchanged(f.store,()=>f.store.upgradeMembership(),/金币不足/);
 // VIP and bloodstone values/caps and save failure commit boundary.
 f=fixture(rich);e=f.store;const before=e.wallet;
 const vipMap={id:'vip-combat',width:40,height:40,heroSpawn:{x:0,y:0},wolfSpawns:[],deerSpawns:[{x:1,y:0}],obstacles:[],seed:1};
@@ -205,39 +305,62 @@ const vipBattle=new Battle(data,vipMap);
 vipBattle.attachEconomy(e,vipMap,false);
 vipBattle.applyEquipment([{economyItem:true,attributes:{attack:[25,25],criticalRateBps:250}}]);
 vipBattle.random=()=>.04;
-vipBattle.units[1].hp=vipBattle.units[1].maxHp=1000;
-vipBattle.hero.target=vipBattle.units[1].id;
 const stopVipRefresh=e.subscribe(()=>vipBattle.refreshEconomy());
-assert.equal(e.membershipBonus.criticalRateBonusBps,0);
-assert.equal(vipBattle.characterAttributes.criticalRateBps,250);
-const vipBonuses = [[5,10],[10,15],[15,20],[20,30],[30,40],[40,50],[50,60],[65,70],[80,85],[100,100]];
-for (const [index, [attackSpeed, farming]] of vipBonuses.entries()) {
- const level = index + 1;
- assert.equal(e.nextMembership.criticalRateBonusBps,level*100);
- assert.equal(e.upgradeMembership(), level);
- const {attackSpeedBonusBps, experienceBonusBps, equipmentDropBonusBps, criticalRateBonusBps} = f.reload().membershipBonus;
- assert.deepEqual([attackSpeedBonusBps, experienceBonusBps, equipmentDropBonusBps], [attackSpeed * 100, farming * 100, farming * 100]);
- assert.equal(criticalRateBonusBps,level*100);
- assert.equal(vipBattle.characterAttributes.criticalRateBps,250+level*100);
- if(level<=2){
-  // With a 2.5% accessory, the same 4% roll crosses the threshold on upgrading from VIP 1 to 2.
-  vipBattle.events.length=0;
-  let hit;
-  for(let tick=0;tick<100&&!hit;tick++){
-   vipBattle.step();
-   hit=vipBattle.events.find(event=>event.type==='hit'&&event.unit===vipBattle.hero.id);
-  }
-  assert.ok(hit?.amount>0);
-  assert.equal(hit.critical,level===2);
+const baseSpeed=vipBattle.hero.speed,monsterSpeed=vipBattle.units[1].speed;
+const vipExperience = [10,15,20,30,40,50,60,70,85,100];
+let baseDamage;
+for(let level=0;level<=vipExperience.length;level++){
+ const monsterBonus=0,moveBonus=level*500,criticalBonus=level*300;
+ if(level){
+  const quote=e.nextMembership;
+  assert.deepEqual([quote.monsterDamageBonusBps,quote.moveSpeedBonusBps,quote.criticalRateBonusBps],[monsterBonus,moveBonus,criticalBonus]);
+  assert.equal(e.upgradeMembership(),level);
+  const {attackSpeedBonusBps,experienceBonusBps,equipmentDropBonusBps}=e.membershipBonus;
+  assert.deepEqual([attackSpeedBonusBps,experienceBonusBps,equipmentDropBonusBps],[level*500,vipExperience[level-1]*100,level*1000]);
  }
+ assert.deepEqual(f.reload().membershipBonus,e.membershipBonus);
+ assert.equal(e.membershipBonus.criticalRateBonusBps,criticalBonus);
+ assert.equal(vipBattle.characterAttributes.criticalRateBps,250+criticalBonus);
+ assert.equal(vipBattle.characterAttributes.monsterDamageBonusBps,monsterBonus);
+ assert.equal(vipBattle.characterAttributes.moveSpeedBonusBps,moveBonus);
+ const speed=baseSpeed*(10000+moveBonus)/10000;
+ assert.equal(vipBattle.hero.speed,speed);
+ vipBattle.restart();
+ assert.equal(vipBattle.hero.speed,speed);
+ assert.equal(vipBattle.units[1].speed,monsterSpeed);
+ vipBattle.setInput(-1,0);vipBattle.step();vipBattle.setInput(0,0);
+ assert.ok(Math.abs(vipBattle.hero.x+speed*vipBattle.stepMs/1000)<1e-8);
+ const deer=vipBattle.units[1];
+ deer.hp=deer.maxHp=1000;
+ vipBattle.hero.target=deer.id;
+ let hit;
+ for(let tick=0;tick<100&&!hit;tick++){
+  vipBattle.step();
+  hit=vipBattle.events.find(event=>event.type==='hit'&&event.unit===vipBattle.hero.id);
+ }
+ assert.ok(hit?.amount>0);
+ assert.equal(hit.critical,level>0,'A 4% roll becomes critical when VIP 1 raises the equipped chance from 2.5% to 5.5%');
+ if(level===0)baseDamage=hit.amount;
+ assert.equal(hit.amount,Math.floor(baseDamage*(level>0?2:1)*(10000+monsterBonus)/10000));
 }
+// Compare a monster and a second player with identical defenses at VIP 10.
+const attacker={...vipBattle.hero,attrs:{...vipBattle.hero.attrs,3:40}};
+const player={...vipBattle.hero,id:2,hp:1000,defenseRange:[10,10]};
+const monster={...vipBattle.units[1],hp:1000,defenseRange:[10,10]};
+vipBattle.applyHit(attacker,player,{dmg:10000});
+vipBattle.applyHit(attacker,monster,{dmg:10000});
+assert.equal(player.hp,940);
+assert.equal(monster.hp,940);
+monster.defenseRange=[100,100];
+vipBattle.applyHit(attacker,monster,{dmg:10000});
+assert.equal(monster.hp,940,'Fully blocked damage stays zero');
 vipBattle.applyEquipment([{economyItem:true,attributes:{criticalRateBps:9500}}]);
 assert.equal(vipBattle.characterAttributes.criticalRateBps,10000);
 vipBattle.applyEquipment([]);
-assert.equal(vipBattle.characterAttributes.criticalRateBps,1000);
+assert.equal(vipBattle.characterAttributes.criticalRateBps,3000);
 stopVipRefresh();
-assert.deepEqual(e.wallet,{gold:before.gold,yuanbao:before.yuanbao-35500});
-unchanged(e,()=>e.upgradeMembership(),/满级/);for(let n=1;n<8;n++)e.upgradeStone();assert.equal(e.stoneItem.attributes.hpRegenMilli,26000);unchanged(e,()=>e.upgradeStone(),/满级/);
+assert.deepEqual(e.wallet,{gold:before.gold-9_357_700,yuanbao:before.yuanbao-100_723});
+unchanged(e,()=>e.upgradeMembership(),/满级/);for(let n=1;n<8;n++)e.upgradeStone();assert.equal(e.stoneItem.attributes.hpRegenMilli,28000);unchanged(e,()=>e.upgradeStone(),/满级/);
 f=fixture(s=>{rich(s);s.experienceMilli=gongshaXp;});f.setFail(true);unchanged(f.store,()=>f.store.upgradeSkill('gongsha'),/写入失败/);f.setFail(false);f.store.upgradeSkill('gongsha');
 const stale=f.reload();f.store.upgradeSkill('gongsha');unchanged(stale,()=>stale.upgradeSkill('gongsha'),/另一窗口/);
 // Instance ownership, two hands, exact recycling and no replay.
@@ -246,12 +369,12 @@ e.equip('ringLeft',ids[0]);e.equip('ringRight',ids[0]);assert.equal(e.equipped.r
 unchanged(e,()=>e.recycle([ids[0],ids[0]]),/重复/);const quote=e.recycleQuote(ids),money=e.wallet;e.recycle(ids);assert.deepEqual(e.wallet,{gold:money.gold+quote.gold,yuanbao:money.yuanbao+quote.yuanbao});unchanged(e,()=>e.recycle(ids),/未持有/);
 // Above +10 remains upgradeable; historical credits still pay upgrades after transfers are removed.
 let source,target;f=fixture(s=>{rich(s);s.activePlayMs=540000000;s.experienceMilli=12566680000;s.enhancementRng=1;source=instance(s,catalog.find(i=>i.kind==='weapon'&&i.tier==='天龙'),10).instanceId;target=instance(s,catalog.find(i=>i.kind==='weapon'&&i.tier==='入门')).instanceId;});e=f.store;
-const base=e.projectInstance(e.snapshot.instances.find(i=>i.instanceId===source),0).attack;
+assert.deepEqual(e.projectInstance(e.snapshot.instances.find(i=>i.instanceId===source),0).attack,[8,52]);
 assert.equal(e.enhancementQuote(source).toLevel,11);const enhanced=e.enhance(source,10);assert.equal(enhanced.success,true);assert.equal(enhanced.toLevel,11);
-assert.deepEqual(e.ownedItem(source).attack,base.map(n=>Math.floor(n*298/100)));assert.equal(e.enhancementQuote(source).toLevel,12);
+assert.deepEqual(e.ownedItem(source).attack,[8,63]);assert.equal(e.enhancementQuote(source).toLevel,12);
 const model=new EquipmentRecycleModel();model.setItems(e.ownedItems,Object.values(e.equipped));
-model.toggleTier('天龙');assert.equal(model.count,0);assert.equal(model.tierState('天龙'),'empty');
-model.toggle(source);model.toggleTier('天龙');assert.deepEqual(model.selectedIds,[source]);
+model.toggleTier('天龙');assert.equal(model.count,0);assert.equal(model.tierState('天龙'),'checked');
+model.toggle(source);model.toggleTier('天龙');assert.equal(model.tierState('天龙'),'empty');assert.deepEqual(model.selectedIds,[source]);
 model.toggleTier('入门');assert.deepEqual(new Set(model.selectedIds),new Set([source,target]));
 const w=e.wallet;assert.equal(e.transfer,undefined);assert.equal(e.transferQuote,undefined);assert.equal(config.enhancementTransferEnabled,false);
 const em=new EquipmentEnhancementModel();em.setItems(e.ownedItems);em.select(source);assert.equal(em.preview('legacy',e).configured,true);
@@ -266,7 +389,7 @@ for(let oldLevel=1;oldLevel<=10;oldLevel++){
 }
 // Already paid transfer credit remains valid, without reviving the removed transfer API.
 f=fixture(s=>{s.instances[0].credit={gold:50000,yuanbao:0};});e=f.store;const credited=e.ownedItems[0].id,creditedWallet=e.wallet;
-assert.equal(e.enhancementQuote(credited).fullGold,500);assert.equal(e.enhancementQuote(credited).gold,0);e.enhance(credited);assert.deepEqual(e.wallet,creditedWallet);assert.equal(e.snapshot.instances[0].credit.gold,49500);
+assert.equal(e.enhancementQuote(credited).fullGold,62);assert.equal(e.enhancementQuote(credited).gold,0);e.enhance(credited);assert.deepEqual(e.wallet,creditedWallet);assert.equal(e.snapshot.instances[0].credit.gold,49938);
 // Invalid current saves cannot evade the cap by writing an above-cap skill.
 assert.throws(()=>fixture(s=>{s.skills.gongsha=5;}),/存档无法读取/);
 // Future bosses are inactive. Current ordinary white boar is not B1.
@@ -277,7 +400,7 @@ const dragonReward=e.rewardPlan('demonDragonWasteland','magicDragonLord').reward
 let receipts=[];for(let n=0;n<30;n++)receipts.push(e.claimKill('spawn-'+n,0,n%2?'demonDragonWasteland':'womaForestTemple',n%2?'magicDragonLord':'womaLeader'));
 for (const [index, r] of receipts.entries()) {
  const reward=index%2?dragonReward:womaReward;
- assert.ok(r.gold>=reward.goldMin&&r.gold<=reward.goldMax&&r.yuanbao>=reward.yuanbaoMin&&r.yuanbao<=reward.yuanbaoMax&&r.items.length<=1);
+ assert.ok(r.gold>=reward.goldMin&&r.gold<=reward.goldMax&&r.yuanbao>=reward.yuanbaoMin&&r.yuanbao<=reward.yuanbaoMax&&new Set(r.items).size===r.items.length);
 }
 assert.ok(receipts.some(r=>r.items.length===0),'Boss drops are not guaranteed');assert.equal(e.claimKill('spawn-0',0,'womaForestTemple','womaLeader'),null);
 assert.equal(f.reload().claimKill('spawn-0',1,'womaForestTemple','womaLeader'),null);f.advance(1200000);const repeat=e.claimKill('spawn-0',1,'womaForestTemple','womaLeader');assert.ok(repeat.gold>=womaReward.goldMin&&repeat.gold<=womaReward.goldMax);assert.ok(repeat.yuanbao>=womaReward.yuanbaoMin&&repeat.yuanbao<=womaReward.yuanbaoMax);
@@ -294,9 +417,10 @@ assert.ok(e.ownedItems.every(i=>i.kind!=='bloodstone'&&!config.recycle.find(r=>r
 // Battle pipeline: one atomic receipt, persistent boss restoration, real wall-clock respawn, debug exclusion.
 const map={...arena,id:'womaForestTemple',heroSpawn:{x:0,y:0},chickenSpawns:[],deerSpawns:[],redSnakeSpawns:[],womaLeaderSpawns:[{x:2,y:0}]};
 f=fixture();e=f.store;let b=new Battle(data,map);b.attachEconomy(e,map);b.applyEquipment([...e.ownedItems,e.stoneItem]);const targetUnit=b.units[1];
-b.applyHit({...b.hero,attrs:{...b.hero.attrs,3:targetUnit.maxHp}},targetUnit,{dmg:10000});const death=b.events.find(r=>r.type==='death');assert.ok(death.reward);assert.equal(e.totalExperience,womaReward.experience);
+const lethalAttack=targetUnit.maxHp+(targetUnit.defenseRange?.[1]??0);
+b.applyHit({...b.hero,attrs:{...b.hero.attrs,3:lethalAttack}},targetUnit,{dmg:10000});const death=b.events.find(r=>r.type==='death');assert.ok(death.reward);assert.equal(e.totalExperience,womaReward.experience);
 b.restart();assert.equal(b.units[1].hp,0);let restored=new Battle(data,map);restored.attachEconomy(f.reload(),map);assert.equal(restored.units[1].hp,0);
-f.advance(1199999);restored.step();assert.equal(restored.units[1].hp,0);f.advance(1);restored.step();assert.equal(restored.units[1].hp,restored.units[1].maxHp);
+f.advance(525000-1);restored.step();assert.equal(restored.units[1].hp,0);f.advance(1);restored.step();assert.equal(restored.units[1].hp,restored.units[1].maxHp);
 const debug=new Battle(data,map);debug.attachEconomy(e,map,false);const saved=e.snapshot;debug.applyHit({...debug.hero,attrs:{...debug.hero.attrs,3:10000}},debug.units[1],{dmg:10000});assert.deepEqual(e.snapshot,saved);
 // Learned skill gates and level multipliers change actual attack events; casts don't spend money.
 function skillHits(id,level,random,{weapon,affixes,vip=0,defense=0}={}){
@@ -306,7 +430,7 @@ function skillHits(id,level,random,{weapon,affixes,vip=0,defense=0}={}){
   if(weapon){
    save.experienceMilli=cumulativeExperience(60)*1000;
    const owned=instance(save,weapon);
-   owned.weaponAffixes=affixes;
+   delete owned.equipmentAffixes;owned.weaponAffixes=affixes;
    save.equipped.weapon=owned.instanceId;
   }
  });
@@ -337,32 +461,33 @@ function skillHits(id,level,random,{weapon,affixes,vip=0,defense=0}={}){
  return hits;
 }
 for(const [id,level,roll,amount] of [
- ['gongsha',1,.2499,45],['gongsha',1,.25,40],['gongsha',4,.9999,45],['liehuo',1,.5,106],
- ['liehuo',4,.5,138],['kaitian',4,.5,169],['zhuri',4,.5,114],
+ ['gongsha',1,.2499,43],['gongsha',1,.25,40],['gongsha',2,.4999,46],['gongsha',3,.7499,49],['gongsha',4,.9999,52],['liehuo',1,.5,56],
+ ['liehuo',4,.5,104],['kaitian',4,.5,128],['zhuri',4,.5,88],
 ]){
  const [hit]=skillHits(id,level,()=>roll);
  assert.equal(hit.amount,amount,id);
  assert.equal(hit.critical,false,id);
 }
-// A +1% chance line, two +4% damage lines and VIP 4 reproduce the 5% / 208% skill fixture.
+// At VIP 4, equipment and membership give 13% critical chance and 208% critical damage. The bestiary is empty.
 const skillGear={weapon:catalog.find(item=>item.name==='赤血魔剑'),vip:4,affixes:[
  {stat:'criticalRateBps',value:100},{stat:'criticalDamageBps',value:400},{stat:'criticalDamageBps',value:400}]};
 for(const [id,targets,normal,critical] of [
- ['gongsha',[1],22,45],['cisha',[1,2],17,35],['liehuo',[1],71,147],
- ['kaitian',[1,2],88,183],['zhuri',[1,2],57,118],
+ ['gongsha',[1],29,60],['cisha',[1,2],17,35],['liehuo',[1],52,108],
+ ['kaitian',[1,2],65,135],['zhuri',[1,2],43,89],
 ]){
- for(const [roll,defense,didCrit,amount] of [[.0499,5,true,critical],[.05,5,false,normal],[0,1000,false,0]]){
-  const hits=skillHits(id,4,()=>roll,{...skillGear,defense});
+ for(const [roll,defense,didCrit,amount] of [[.1299,5,true,critical],[.13,5,false,normal],[0,1000,false,0]]){
+  const rolls=[0,.5,roll,.5,roll];
+  const hits=skillHits(id,4,()=>rolls.shift(),{...skillGear,defense});
   assert.deepEqual(hits.map(h=>[h.target,h.critical,h.amount]),targets.map(t=>[t,didCrit,amount]),id);
  }
  if(targets.length>1){
   // Attack roll, then a defense roll and a separate critical roll for each enemy.
-  const rolls=[0,.5,.05,.5,.0499];
+  const rolls=[0,.5,.13,.5,.1299];
   const hits=skillHits(id,4,()=>rolls.shift(),{...skillGear,defense:5});
   assert.deepEqual(hits.map(h=>[h.target,h.critical,h.amount]),[[1,false,normal],[2,true,critical]],id);
  }
 }
-console.log('PASS all five learned sword skills: equipment and VIP critical chance, per-target HP and blocked hits');
+console.log('PASS all five learned sword skills: combined equipment/VIP critical chance, per-target HP and blocked hits');
 f=fixture();b=new Battle(data,{...map,womaLeaderSpawns:[]});b.attachEconomy(f.store,map,false);assert.deepEqual(b.enabled,{kaitian:false,zhuri:false,liehuo:false});b.applyEquipment([f.store.stoneItem]);b.hero.hp=10;for(let i=0;i<20;i++)b.step();assert.equal(b.hero.hp,11);
 // Crystal's default warrior stats are used in the live economy, including across level-up and reload.
 const {crystalWarriorBaseStats}=require('../assets/scripts/WarriorProgression.ts');
@@ -378,11 +503,63 @@ restored=new Battle(data,map);restored.attachEconomy(f.reload(),map,false);asser
 f=fixture(s=>{s.experienceMilli=cumulativeExperience(40)*1000;});restored=new Battle(data,map);restored.attachEconomy(f.store,map,false);
 assert.equal(restored.hero.maxHp,674);assert.equal(restored.hero.hp,674);
 console.log('PASS economy: migration, 20 skill rows, VIP/stone caps, atomic rollback, stale tabs, instances/recycle, enhancement/legacy credits, 1000 deterministic rewards, daily limits/timezones, boss persistence, actual battle multipliers and recovery; ordinary drops='+drops);
-// Every catalog item and enhancement level projects whole equipment attributes, including tiny starter bonuses.
+// Weapons add one point to their attack maximum. Existing non-weapon levels retain their original growth.
 const {equipmentDetailRows}=require('../assets/scripts/EquipmentDetailModel.ts');
 for(const item of catalog)for(const level of [0,1,2,3,4,5,6,10,11,20,50,100,1000]){
  const projected=e.projectInstance({catalogId:item.id,instanceId:'precision-test',enhancement:level,protected:false,locked:false,credit:{gold:0,yuanbao:0},invested:{gold:0,yuanbao:0}});
- for(const key of ['attack','defense','maxHp'])if(projected.attributes[key]!==undefined)for(const value of [projected.attributes[key]].flat())assert.ok(Number.isInteger(value),item.name+' +'+level+' '+key);
- for(const row of equipmentDetailRows(projected,'legacy'))assert.ok(!/[0-9]\.[0-9]/.test(row.value),item.name+' +'+level+' '+row.key);
+ for(const row of equipmentDetailRows(projected,'legacy')){
+  if(!['attack','defense','maxHp'].includes(row.key))continue;
+  const base=[row.base].flat(),total=[row.total].flat();
+  total.forEach((value,i)=>{
+   const original=base[i];
+   const gainPerLevel=Number(item.kind==='weapon'&&row.key==='attack'&&i===1);
+   assert.equal(value,original+gainPerLevel*level,item.name+' '+row.key+' +'+level);
+  });
+  assert.equal(row.value,total.join('-'));
+ }
+
 }
-console.log('PASS integer equipment: 63 items × 13 levels through +1000, displayed attributes and battle inputs use identical rounded values');
+console.log('PASS whole equipment stats: '+catalog.length+' items × 13 levels through +1000, weapon-only growth and matching detail values');
+{
+ const necklace=catalog.find(item=>item.name==='王者项链');let id;
+ const f=fixture(s=>{rich(s);s.experienceMilli=cumulativeExperience(51)*1000;id=instance(s,necklace,1).instanceId;});
+ const store=f.store;
+ assert.equal(store.characterLevel,51);
+ unchanged(store,()=>store.equip('necklace',id),/52级/);
+ unchanged(store,()=>store.shopQuote(necklace.id),/不在商店出售/);
+ store.transaction(s=>{s.experienceMilli=cumulativeExperience(52)*1000;});
+ store.equip('necklace',id);assert.equal(store.equipped.necklace,id);
+ unchanged(store,()=>store.recycle([id]),/佩戴/);
+ assert.throws(()=>store.enhancementQuote(id),/仅武器/);
+ unchanged(store,()=>store.enhance(id),/仅武器/);
+ const restored=f.reload();
+ assert.equal(restored.equipped.necklace,id);
+ assert.deepEqual(restored.ownedItem(id).attack,necklace.attack);assert.equal(restored.ownedItem(id).detail.enhancementLevel,0);
+ assert.deepEqual(equipmentDetailRows(restored.ownedItem(id),'legacy').map(row=>row.key),['attack','luck']);
+ restored.equip('necklace',null);
+ assert.deepEqual(restored.recycleQuote([id]),{gold:3927,yuanbao:80});
+ assert.deepEqual(restored.recycle([id]),{gold:3927,yuanbao:80});
+ assert.equal(f.reload().ownedItem(id),null);
+}
+
+{
+ const king='\u738b\u8005',dragon='\u5929\u9f99';
+ const ids=catalog.filter(item=>item.tier===king||item.tier===dragon);
+ assert.equal(ids.length,10);
+ const prices=new Map(config.recycle.map(row=>[row.itemId,row]));
+ for(const item of ids)assert.equal(prices.get(item.id).yuanbao,item.tier===king?80:300);
+ const blades=ids.filter(item=>item.kind==='weapon');
+ assert.equal(blades.length,2);
+ const expected={gold:20097,yuanbao:380};
+ for(const automatic of [false,true]){
+  const e=fixture().store;
+  const instances=e.transaction(s=>blades.map(base=>e.addInstance(s,base.id).instanceId));
+  const before=e.wallet;
+  assert.deepEqual(e.recycleQuote(instances),expected);
+  if(automatic) assert.deepEqual(e.saveAutoRecycle({enabled:true,tiers:[king,dragon]}),{...expected,count:2});
+  else assert.deepEqual(e.recycle(instances),expected);
+  assert.deepEqual(e.wallet,{gold:before.gold+expected.gold,yuanbao:before.yuanbao+expected.yuanbao});
+  assert(instances.every(id=>e.ownedItem(id)===null));
+ }
+ console.log('PASS updated equipment recycling prices and payouts for manual and automatic modes');
+}

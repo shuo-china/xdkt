@@ -40,8 +40,17 @@ for (const map of [dragon,desert]) {
     const configured=applyConfiguredMonsterSpawns(map);
     for (const [kind,locations] of Object.entries(map.areaSpawnLocations)) {
         const slots=new Map(configured[kind+'Spawns'].map(p=>[p.spawnId,p]));
-        locations.forEach(({x,y},i)=>{
+        // The balanced dragon roster retires the former surplus area slots.
+        const areaSlots=[...slots.keys()].filter(id=>id.includes('|area|'));
+        const retained=map===dragon?locations.slice(0,areaSlots.length):locations;
+        retained.forEach(({x,y},i)=>{
             const id=[map.id,kind,'area',i].join('|');
+            if(map===dragon&&kind==='demonDragonBladesman'&&i===8){
+                // A former moth camp now participates in population clearance.
+                const replacement=slots.get(id);
+                assert(replacement&&configured.fieldSpawnGround.contains(replacement),id);
+                return;
+            }
             assert.deepEqual(slots.get(id),{x,y,spawnId:id});
         });
     }

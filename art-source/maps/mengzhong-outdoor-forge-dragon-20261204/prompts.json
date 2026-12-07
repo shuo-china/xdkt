@@ -1,0 +1,15 @@
+{
+  "forge": {
+    "prompt": "Edit the supplied game shop crop as a strictly local inpaint. REMOVE the single dark steel anvil and its cast shadow currently sitting on the open shop's threshold between the two wooden columns, to the right of the center stair. Continue the existing warm sandy ochre stone floor, narrow wooden base rail and masonry course behind it. The open front must read as empty paving with daylight and the counter at the BACK of the shop. Exactly the same front view, framing, architecture, warm painted game brushwork, existing golden crossed-hammer sign, tiled eaves, brick oven flames, striped awning, side racks, masonry step and colors. Do not create any people, tools, blocks, anvils, boxes, seats or stools in this repaired area. No text, no crop or resizing of the scene, original aspect ratio, opaque background. A minimal retouch of this exact building.",
+    "refs": [
+      "E:/game/Project/art-source/maps/mengzhong-outdoor-forge-dragon-20261204/references/forge-front.png"
+    ]
+  },
+  "dragon": {
+    "prompt": "Material recolor of the first reference: an authentic Chinese coiled dragon relief set into flat town paving. The dragon is the SAME unique original carving: long serpentine S-shaped body, right-facing horned head at the upper right, three clawed feet, mane, flowing tail and small traditional clouds, arranged exactly as the first image inside its thin circular chiseled rim. Retain the original dragon proportions, linework, pose, circular rim, original square image and every carving contour. Use the SECOND reference only for the warm sandy-peach pavement colors and painted Chinese RPG lighting. Warm blush-ochre sandstone inlay with honey-buff highlights and slightly darker cinnamon incisions. Keep it matte, grounded and lightly weathered, near the same brightness as the existing paving: crisply legible yet completely flush like a carving in the existing courtyard floor. Uniform diffused warm daylight. Do not turn it into a shiny gold object, coin, raised platform, bright glow, blue or grey slabs. No text, jewelry or gems, figures or buildings. Orthographic overhead centered square, opaque.",
+    "refs": [
+      "E:/game/Project/art-source/maps/mengzhong-dragon-square-20261203/dragon-court.png",
+      "E:/game/Project/art-source/maps/mengzhong-outdoor-forge-dragon-20261204/references/plaza.png"
+    ]
+  }
+}

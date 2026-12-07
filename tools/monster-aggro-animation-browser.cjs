@@ -102,13 +102,12 @@ async function checkMonster(option) {
         game.updateWorld(.05);
         check(name() === 'attack' && !current().loop, 'recovery pose should hold');
         if (option.id === 'deer') check(held && hits === 2, 'deer cooldown or damage');
-        enemy.target = -1;
-        enemy.state = 'return';
+        hero.x = enemy.x + enemy.alert + 1;
+        const stop = {x: enemy.x, y: enemy.y};
+        for (let tick = 0; tick < 100; tick++) battle.step();
         game.updateWorld(.05);
-        check(name() === 'move' && current().timeScale === 1, 'return to spawn');
-        enemy.state = 'idle';
-        game.updateWorld(.05);
-        check(name() === 'idle', 'disengagement');
+        check(enemy.target < 0 && name() === 'idle', 'disengagement');
+        check(enemy.x === stop.x && enemy.y === stop.y, 'movement after disengagement');
         enemy.target = hero.id;
         game.updateWorld(.05);
         hero.hp = 0;

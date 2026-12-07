@@ -1,0 +1,189 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "0.5.0"
+  },
+  "created": "2026-11-30T07:53:42.178Z",
+  "name": "zuma-leader",
+  "subject": "a horned temple demon boss",
+  "identity_recap": "horned temple demon boss with a bronze-brown bare body, compact angular slate demon mask with narrow ochre eyes and ivory fangs, two slender swept-up aged-bone horns, dark steel spiked shoulders and cuffs, a short rust-red woven tabard, open clawed hands, and broad clawed feet",
+  "facing": "left",
+  "view": "mildly elevated orthographic front three-quarter",
+  "finish": "hd",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      258,
+      221,
+      765,
+      949
+    ],
+    "anchor": [
+      628.5,
+      949.0
+    ],
+    "opaque_area_px": 194319,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "0e3993cfaff0c895c764ab2aa56430cb3e11958d99e4ff36bb7af7a95cd9e280",
+      "bytes": 366974,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "e12bd9f7658d1eea14c5d17dc388a62715b2babda8e0bbcffe6c93518772bd96",
+      "bytes": 425001,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "0194f091f0ed3a5a085fe511949e19d0ae18c9f7ad3a1cca67610e8968a7e21e",
+      "bytes": 941457,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "78f4aac1b666801c5d66b7e91f038c3692331be7ce99c343661cea777e4f5d03",
+      "bytes": 1685
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "f508f564f0cf1683f198347c64ed42589f259a8a72b0db0a1adf03aac8ad644b",
+      "bytes": 3984
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../../../../outputs/zuma-leader-master-20261130/catalog-zuma-leader-1380-1390.png",
+      "sha256": "901ca1a09d67bd63024ac33a7593f52d66ff7399a615022f164e19b09b85eece",
+      "bytes": 29732,
+      "what": "catalog visuals used only for broad identity cues in an original redesign"
+    },
+    {
+      "role": "style",
+      "path": "../../temple-guard-master-20261130/references/zuma-guardian.png",
+      "sha256": "7dc9dcfcfc7c759970cdbe6b63223fc7f05a84e97cedcd8ab36eedfd5b0e69bb",
+      "bytes": 128756,
+      "what": "the project Zuma Guardian, used for the camera, left-facing angle and rendering"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      220,
+      60,
+      1004,
+      1187
+    ],
+    "crop_box": [
+      214,
+      54,
+      1010,
+      1193
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.6459627329192547,
+    "offset": [
+      116.67080745341616,
+      182.24223602484471
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 5683,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "exec-c1723e2f-2f63-4d97-9f24-95553227444f.png",
+    "source_sha256": "0194f091f0ed3a5a085fe511949e19d0ae18c9f7ad3a1cca67610e8968a7e21e",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0029246747045481676,
+      "semitransparent_fraction": 0.9963574232354604,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 488116,
+      "outer_ring_px": 16754,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

@@ -8,6 +8,8 @@ const HUD_SCALE = GAME_DESIGN_SIZE.width / 390;
 const SKIN_DENSITY = 3;
 const LOCAL_WORLD_WIDTH = 35;
 const EXPANDED_LONG_EDGE = 200;
+const COLLAPSE_WIDTH = 56;
+const COLLAPSE_RIGHT_INSET = 4;
 const TIMER_WIDTH = 32;
 const TIMER_HEIGHT = 12.5;
 const TIMER_OFFSETS: Point[] = [
@@ -17,13 +19,16 @@ const TIMER_OFFSETS: Point[] = [
 
 type PinPool = { root: Node; frame: SpriteFrame; nodes: Node[]; used: number };
 type RespawnTimer = { node: Node; label: Label; seconds: number };
-
 /** North-up terrain, living units and the defeat positions of bosses. */
 export class CombatMinimap {
     readonly root: Node;
     private expanded = false;
     private button: Node;
+    private collapseArt: Node;
+    private collapseButton: Node;
+    private cancelCollapseTap: () => void;
     private expandedInput: Node;
+    private cancelExpandedTap: () => void;
     private viewport: Node;
     private surface: Graphics;
     private terrain: Sprite;
@@ -46,12 +51,14 @@ export class CombatMinimap {
     private innerWidth = 0;
     private innerHeight = 0;
     private scale = 1;
+    private rimBounds = new Rect();
     private frameObserver?: ResizeObserver;
 
-    constructor(parent: Node, terrain: SpriteFrame, skin: Texture2D, private battle: () => Battle,
+    constructor(parent: Node, terrain: SpriteFrame, skin: Texture2D, collapseFrame: SpriteFrame, private battle: () => Battle,
         private canToggle: () => boolean) {
         this.root = uiNode('CombatMinimap', parent);
         this.root.setScale(HUD_SCALE, HUD_SCALE, 1);
+        this.collapseArt = uiNode('MinimapCollapseArt', this.root);
         this.surface = uiNode('MinimapBacking', this.root).addComponent(Graphics);
         this.viewport = uiNode('MinimapClip', this.root);
         this.viewport.addComponent(Mask).type = Mask.Type.GRAPHICS_STENCIL;
@@ -64,25 +71,37 @@ export class CombatMinimap {
         this.defeatedBosses = {root: uiNode('DefeatedBosses', this.viewport), frame: this.bosses.frame, nodes: [], used: 0};
         this.timerLayer = uiNode('BossRespawnTimes', this.viewport);
         this.player = this.sprite('PlayerArrow', this.viewport, this.cut(skin, 40, 0, 20, 20)).node;
-        this.rim = this.sprite('MinimapRim', this.root, this.smallFrame);
-        this.rim.type = Sprite.Type.SLICED;
-        this.rim.node.setScale(1 / SKIN_DENSITY, 1 / SKIN_DENSITY, 1);
+        const collapseHeight = COLLAPSE_WIDTH * collapseFrame.originalSize.height / collapseFrame.originalSize.width;
+        this.collapseArt.getComponent(UITransform).setContentSize(COLLAPSE_WIDTH, collapseHeight);
+        const face = this.sprite('MinimapCollapseFace', this.collapseArt, collapseFrame);
+        face.node.getComponent(UITransform).setContentSize(COLLAPSE_WIDTH, collapseHeight);
+        // Hide the top of the shared rim beneath the map so the tab joins its bottom edge.
+        const seam = 7;
+        const collapseRim = this.makeRim('MinimapCollapseRim', this.collapseArt, this.fullFrame);
+        collapseRim.node.setPosition(0, seam / 2);
+        this.sizeRim(collapseRim, COLLAPSE_WIDTH, collapseHeight + seam);
+        this.rim = this.makeRim('MinimapRim', this.root, this.smallFrame);
         // Use childless hit areas so the cropped terrain never enlarges their bounds.
         this.button = hitArea('MinimapToggle', this.root, 0, 0, 0, 0);
-        this.expandedInput = hitArea('MinimapExpandedInput', parent.parent, 0, 0, 0, 0);
+        this.collapseButton = hitArea('MinimapCollapse', this.root, 0, 0, COLLAPSE_WIDTH, collapseHeight);
+        this.collapseButton.active = false;
+        this.cancelCollapseTap = tap(this.collapseButton, () => {
+            if (this.expanded && this.canToggle()) this.reset();
+        });
+        // Follow the minimap's HUD anchor and let the other top HUD controls take precedence.
+        this.expandedInput = hitArea('MinimapExpandedInput', parent, 0, 0, 0, 0);
+        this.expandedInput.setSiblingIndex(0);
         this.expandedInput.active = false;
         tap(this.button, () => {
             if (!this.canToggle()) return;
             this.expanded = true;
-            this.expandedInput.active = true;
-            this.expandedInput.setSiblingIndex(this.expandedInput.parent.children.length - 1);
+            this.root.setSiblingIndex(this.root.parent.children.length - 1);
             this.layout();
+            this.setExpandedInputActive(true);
         });
-        tap(this.expandedInput, point => {
-            if (!this.canToggle() || !this.expanded) return;
-            const bounds = this.button.getComponent(UITransform).getBoundingBoxToWorld();
-            if (!bounds.contains(point)) { this.reset(); return; }
-            const p = this.button.worldPosition, scale = this.button.worldScale;
+        this.cancelExpandedTap = tap(this.expandedInput, point => {
+            if (!this.expanded || !this.canToggle()) return;
+            const p = this.root.worldPosition, scale = this.root.worldScale;
             this.battle().navigateTo({x:(point.x - p.x) / (scale.x * this.scale),
                 y:(point.y - p.y) / (scale.y * this.scale)});
             this.sync();
@@ -107,31 +126,61 @@ export class CombatMinimap {
     }
 
     reset() {
+        this.setExpandedInputActive(false);
         this.expanded = false;
-        this.expandedInput.active = false;
         this.layout();
     }
 
-    setVisible(visible:boolean) {
+    get isExpanded() { return this.expanded; }
+
+    setVisible(visible: boolean, interactive: boolean) {
         if (!visible && this.expanded) this.reset();
         this.root.active = visible;
+        this.setExpandedInputActive(visible && interactive && this.expanded);
+    }
+
+    private setExpandedInputActive(active: boolean) {
+        if (this.expandedInput.active === active) return;
+        if (!active) {
+            this.cancelExpandedTap();
+            this.cancelCollapseTap();
+        }
+        this.collapseButton.active = active;
+        this.expandedInput.active = active;
     }
 
     contains(point: Point) {
-        if (!this.root.activeInHierarchy) return false;
-        if (this.expanded) return true;
-        const b = this.button.getComponent(UITransform).getBoundingBoxToWorld();
-        return point.x >= b.x && point.x <= b.xMax && point.y >= b.y && point.y <= b.yMax;
+        return [this.button, this.expandedInput, this.collapseButton].some(node =>
+            node.activeInHierarchy && this.containsPoint(node, point));
+    }
+
+    private containsPoint(node: Node, point: Point) {
+        const bounds = node.getComponent(UITransform).getBoundingBoxToWorld();
+        return point.x >= bounds.xMin && point.x <= bounds.xMax && point.y >= bounds.yMin && point.y <= bounds.yMax;
+    }
+
+    get boundsInTopHud(): Readonly<Rect> | null {
+        return this.root.activeInHierarchy ? this.rimBounds : null;
     }
 
     private layout() {
         const {width, height} = this.battle().map;
         const longest = Math.max(width, height);
-        const w = this.expanded ? EXPANDED_LONG_EDGE * width / longest : 92;
-        const h = this.expanded ? EXPANDED_LONG_EDGE * height / longest : 86;
+        const w = this.expanded ? EXPANDED_LONG_EDGE * width / longest : 98;
+        const h = this.expanded ? EXPANDED_LONG_EDGE * height / longest : 92;
         this.root.setPosition((195 - 10 - w / 2) * HUD_SCALE, -(59 + h / 2) * HUD_SCALE);
         this.root.getComponent(UITransform).setContentSize(w, h);
         this.button.getComponent(UITransform).setContentSize(w, h);
+        this.button.active = !this.expanded;
+        if (this.expanded) {
+            this.expandedInput.setPosition(this.root.position);
+            this.expandedInput.getComponent(UITransform).setContentSize(w * HUD_SCALE, h * HUD_SCALE);
+        }
+        this.collapseArt.active = this.expanded;
+        const collapseHeight = this.collapseArt.getComponent(UITransform).height;
+        const collapseX = (w - COLLAPSE_WIDTH) / 2 - COLLAPSE_RIGHT_INSET, collapseY = -(h + collapseHeight) / 2;
+        this.place(this.collapseArt, collapseX, collapseY);
+        this.place(this.collapseButton, collapseX, collapseY);
         this.timerLayer.active = this.expanded;
         this.route.node.active = this.expanded;
         this.drawnPath = null;
@@ -150,7 +199,10 @@ export class CombatMinimap {
         this.terrain.color = this.expanded ? new Color(230,230,230,250) : new Color(232,232,232,166);
         this.terrain.node.getComponent(UITransform).setContentSize(width * this.scale, height * this.scale);
         this.rim.spriteFrame = this.expanded ? this.fullFrame : this.smallFrame;
-        this.rim.node.getComponent(UITransform).setContentSize((w + 12) * SKIN_DENSITY, (h + 12) * SKIN_DENSITY);
+        this.sizeRim(this.rim, w, h);
+        const rimWidth = (w + 12) * HUD_SCALE, rimHalfHeight = (h / 2 + 6) * HUD_SCALE;
+        const bottom = rimHalfHeight + (this.expanded ? collapseHeight * HUD_SCALE : 0);
+        this.rimBounds.set(this.root.position.x - rimWidth / 2, this.root.position.y - bottom, rimWidth, rimHalfHeight + bottom);
         const arrow = 20 * (this.expanded ? 11.5 / 13 : 1);
         this.player.getComponent(UITransform).setContentSize(arrow, arrow);
         this.sync();
@@ -159,12 +211,7 @@ export class CombatMinimap {
     sync() {
         if (!this.root.activeInHierarchy) return;
         const battle = this.battle(), {hero, map} = battle, s = this.scale;
-        if (this.expanded) {
-            const hud = this.expandedInput.parent.getComponent(UITransform);
-            const hit = this.expandedInput.getComponent(UITransform);
-            if (hit.width !== hud.width || hit.height !== hud.height) hit.setContentSize(hud.width, hud.height);
-            this.drawRoute(hero, battle.navigationPath);
-        }
+        if (this.expanded) this.drawRoute(hero, battle.navigationPath);
         const limitX = Math.max(0, (map.width - this.innerWidth / s) / 2);
         const limitY = Math.max(0, (map.height - this.innerHeight / s) / 2);
         const cx = this.expanded ? 0 : clamp(hero.x, -limitX, limitX);
@@ -317,6 +364,17 @@ export class CombatMinimap {
         const sprite = uiNode(name, parent).addComponent(Sprite);
         sprite.sizeMode = Sprite.SizeMode.CUSTOM; sprite.trim = false; sprite.spriteFrame = frame;
         return sprite;
+    }
+
+    private makeRim(name: string, parent: Node, frame: SpriteFrame) {
+        const rim = this.sprite(name, parent, frame);
+        rim.type = Sprite.Type.SLICED;
+        rim.node.setScale(1 / SKIN_DENSITY, 1 / SKIN_DENSITY, 1);
+        return rim;
+    }
+
+    private sizeRim(rim: Sprite, width: number, height: number) {
+        rim.node.getComponent(UITransform).setContentSize((width + 12) * SKIN_DENSITY, (height + 12) * SKIN_DENSITY);
     }
 
     private cut(texture: Texture2D, x: number, y: number, w: number, h: number, inset = 0) {

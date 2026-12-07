@@ -9,7 +9,7 @@ export class ReturnToTown {
     private returning=false;
     private alignToScreen:()=>void;
 
-    constructor(parent:Node,frame:SpriteFrame,canReturn:()=>boolean,returnHome:()=>Promise<void>,bottomInset:()=>number,private messages:TopMessageToast){
+    constructor(parent:Node,frame:SpriteFrame,canReturn:()=>boolean,returnHome:()=>Promise<void>,bottomInset:()=>number,private messages:TopMessageToast,keepVisible=()=>false){
         this.root=hitArea('ReturnToTown',parent,0,0,118*FIELD_ACTION_SCALE,122*FIELD_ACTION_SCALE);
         const {label}=fieldActionArt(this.root,frame,'回城',100);
 
@@ -20,7 +20,7 @@ export class ReturnToTown {
         widget.alignMode=Widget.AlignMode.ON_WINDOW_RESIZE;
         let lastWidth=0,lastHeight=0;
         this.alignToScreen=()=>{
-            this.root.active=canReturn();
+            this.root.active=canReturn()||keepVisible();
             const ui=parent.getComponent(UITransform);
             if(Math.abs(ui.width-lastWidth)<.01&&Math.abs(ui.height-lastHeight)<.01)return;
             lastWidth=ui.width;lastHeight=ui.height;

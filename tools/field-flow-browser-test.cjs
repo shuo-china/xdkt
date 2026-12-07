@@ -104,7 +104,7 @@ async function recovery(page) {
     await fallInCombat(page, { wall: true });
     await clickGameButton(page, 'revive');
     await page.waitForFunction(() => !__project.game.deathRecovery.root.active && !__project.game.economy.pendingDefeat);
-    const paid = { ...before, yuanbao: before.yuanbao - 5 };
+    const paid = { ...before, yuanbao: before.yuanbao - 10 };
     assert.deepEqual(await wallet(page), paid);
     await page.reload();
     await ready(page, 'womaForestTemple');

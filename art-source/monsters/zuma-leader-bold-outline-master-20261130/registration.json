@@ -1,0 +1,75 @@
+{
+  "revision": "zuma-leader-bold-outline-master-20261130",
+  "displayName": "祖玛教主",
+  "scope": "Original static mother image for review",
+  "runtimeInstalled": false,
+  "art_source": "host_image",
+  "route": "host-image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "generation": {
+    "apiAttemptResult": "credit_balance_exhausted",
+    "nativeOutputs": 1,
+    "hostOriginal": {
+      "path": "D:/Codex/Home/generated_images/01a22b6d-daa0-7420-bcdd-826102beca4d/exec-42046fb8-9442-4b6c-bea6-db334948025f.png",
+      "sha256": "a1078a3cd3f902a5e4df7b5a7a25d3972540fa6fc3a3192d5199ae83d9dde6f7"
+    },
+    "prompt": {
+      "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/prompt.txt",
+      "sha256": "81ff8372eff90bb5b126d0374ed2e78c89a05de380756c1539eb775b3fdafa0b"
+    },
+    "referencesInOrder": [
+      {
+        "role": "Catalog identity motifs",
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/catalog-appr-63.png",
+        "sha256": "2bcf29fcc548d6f8b64c7d2a462729b2f04610dd7ee445476566bd08e9bdd323"
+      },
+      {
+        "role": "Project Bull Demon King, camera and rendering",
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/bull-demon-king.png",
+        "sha256": "9bf9dfd61c082cbc5cd618ffb316771dde8064c0a4577be98e9db169d57a8b7d"
+      },
+      {
+        "role": "Project Zuma Guardian, camera and rendering",
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/zuma-guardian.png",
+        "sha256": "1a72e9f3615af590e68afe085892108a042a4cb368d83079675a5d0bc77df81e"
+      },
+      {
+        "role": "Top Heroes Troll, rendering",
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/top-heroes-troll.png",
+        "sha256": "649a0c7b5b71b9b1df8dc0cd3dba95c08dc4aeac5c77efa6ee8e5572ec71cb49"
+      },
+      {
+        "role": "Top Heroes Ogre, rendering",
+        "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/references/top-heroes-ogre.png",
+        "sha256": "cb56c24550371f390e8f850802d62fb3da7606fc05d93ec8d6f6a195ba7b259b"
+      }
+    ]
+  },
+  "delivery": {
+    "generatedOriginal": {
+      "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/master/source.png",
+      "sha256": "a1078a3cd3f902a5e4df7b5a7a25d3972540fa6fc3a3192d5199ae83d9dde6f7"
+    },
+    "transparentMaster": {
+      "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/master/master_rgba.png",
+      "sha256": "bf6983d98b2f42855b00d26969978446e1e236e9db00c1ddcb8d34b00c5b122c"
+    },
+    "animationInput": {
+      "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/master/master.png",
+      "sha256": "e07284eb83ea2176663b64a5071af2929d88f13759f5d951fe1064089f09efd6"
+    },
+    "metadata": {
+      "path": "Project/art-source/monsters/zuma-leader-bold-outline-master-20261130/master/master.json",
+      "sha256": "f7dcc214844b228fa5307420a64a9da1374897ef1963a2d9dfd1eba64022da89"
+    },
+    "preview": {
+      "path": "outputs/zuma-leader-bold-outline-master-20261130/preview-light-dark.png",
+      "sha256": "be6813b3173b71df2cfa5af57ea3e6c2c32ad773697343c14c1a1b63c254ded9"
+    },
+    "qa": {
+      "path": "outputs/zuma-leader-bold-outline-master-20261130/qa.json",
+      "sha256": "b5c2c51db6bdef6800acaaa544585bf77776c4c4986b6243ea3fe23be623d919"
+    }
+  }
+}

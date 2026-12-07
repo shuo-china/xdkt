@@ -4,25 +4,29 @@ import { loadUI, uiNode } from './PopupSkin';
 /** Derived frames used by the enhancement list and detail panel. */
 export class EquipmentEnhancementAssets {
     readonly frames:Record<string,SpriteFrame>={};
+    readonly reference:Record<string,{x:number;y:number;width:number;height:number}>={};
     font:Font;
     static async load(){
         const art=new EquipmentEnhancementAssets();
         try{
-            const [controls,layout,selected,font]=await Promise.all([
+            const [controls,layout,approved,approvedLayout,sparks,font]=await Promise.all([
                 loadUI('art/equipment-enhancement-panel/controls/texture',Texture2D),
                 loadUI('data/equipment-enhancement-art',JsonAsset),
-                loadUI('art/equipment-enhancement-selected-second-20261115/selected-design/texture',Texture2D),
+                loadUI('art/equipment-enhancement-panel/approved-detail/texture',Texture2D),
+                loadUI('data/equipment-enhancement-approved-layout',JsonAsset),
+                loadUI('art/equipment-enhancement-panel/forge-burst-20261201/texture',Texture2D),
                 loadUI('art/equipment-detail-pixel-faithful-20261113/detail-bold',Font)]);
             art.font=font;
+            art.add('forge-sparks',sparks,[0,0,sparks.width,sparks.height]);
             for(const [key,rect] of Object.entries(layout.json.frames))art.add(key,controls,rect as number[]);
-            // Original pixels from the second image actually displayed in this chat.
-            // Only blank controls and isolated decorations are used, never its sample text or item.
-            for(const [key,rect] of Object.entries({
-                'progress-arrow':[559,358,77,78],'divider-diamond':[580,651,30,29],
-                'chance-left':[231,693,48,73],'chance-middle':[278,693,18,73],'chance-right':[911,693,48,73],
-                'caption-left':[340,542,22,41],'caption-middle':[362,542,6,41],
-                'button-left':[328,899,42,112],'button-middle':[387,899,18,112],'button-right':[820,899,42,112]
-            }))art.add(key,selected,rect);
+            for(const [key,part] of Object.entries(approvedLayout.json.frames) as [string,{rect:number[];source:number[]}][]){
+                if(key==='forge-vignette')continue;
+                art.add(key,approved,part.rect);
+                const [x,y,right,bottom]=part.source;
+                art.reference[key]={x,y,width:right-x,height:bottom-y};
+            }
+            const surface=art.frames.surface;
+            [surface.insetLeft,surface.insetRight,surface.insetTop,surface.insetBottom]=[52,52,151,55];
             return art;
         }catch(error){art.destroy();throw error;}
     }

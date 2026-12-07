@@ -125,11 +125,12 @@ function configurePlayerContent(routes, importMapPath, importMap) {
         async function prepare(progress) {
             let percent = -1, lastReport = 0;
             const bypass = new Set();
-            function report(value) {
+            function report(value, detail) {
                 const next = Math.floor(value);
                 const now = Date.now();
                 if (next > percent || now - lastReport >= 5000) {
                     lastReport = now;
+                    window.gameLoading?.resourceDetail?.(detail || '');
                     progress(percent = Math.max(next, percent));
                 }
             }
@@ -148,12 +149,13 @@ function configurePlayerContent(routes, importMapPath, importMap) {
                 if (!window.gameLoading?.waitForResourceRetry) throw error;
                 await window.gameLoading.waitForResourceRetry(message);
             }
-            report(0);
+            const manifestDetail = '正在加载资源清单…';
+            report(0, manifestDetail);
             let index;
             while (!index) {
                 try {
                     index = await fetchAndRead(new URL(routes.startup, releaseBase).href,
-                        bytes => report(Math.min(2, Math.ceil(2 * bytes / routes.startupBytes))),
+                        bytes => report(Math.min(2, Math.ceil(2 * bytes / routes.startupBytes)), manifestDetail),
                         async blob => {
                             const data = await new Response(blob).json();
                             if (!data?.files || !data.packs) throw Error('Invalid startup index');
@@ -161,7 +163,7 @@ function configurePlayerContent(routes, importMapPath, importMap) {
                         });
                 } catch (error) { await waitForPlayer('资源清单下载失败', error); }
             }
-            report(2);
+            report(2, '正在检查本地资源缓存…');
             let cache;
             async function optionalCache(operation) {
                 try { return await withDeadline(2000, operation); }
@@ -179,6 +181,11 @@ function configurePlayerContent(routes, importMapPath, importMap) {
             let bytes = 0;
             async function load(path, size) {
                 const url = contentUrl(path);
+                // A public manifest key, not the resolved request URL or its query string.
+                const basename = path.split('/').pop();
+                const shortName = basename.length > 28 ? basename.slice(0, 12) + '…' + basename.slice(-11) : basename;
+                const detail = /^[a-zA-Z0-9_.-]{1,72}$/.test(basename)
+                    ? '正在读取：' + shortName : '正在读取游戏资源…';
                 function count(value) {
                     const previous = received.get(path) || 0;
                     if (value > size) throw Error('Unexpected game resource size: ' + path);
@@ -186,7 +193,7 @@ function configurePlayerContent(routes, importMapPath, importMap) {
                         received.set(path, value);
                         bytes += value - previous;
                     }
-                    report(2 + 96 * bytes / total);
+                    report(2 + 96 * bytes / total, detail);
                 }
                 async function install(blob) {
                     if (blob.size !== size) throw Error('Incomplete game resource: ' + path);
@@ -229,6 +236,7 @@ function configurePlayerContent(routes, importMapPath, importMap) {
                 if (failure) await waitForPlayer('部分游戏资源下载失败', failure);
             }
             const bundles = new Set(Object.values(window.__mapTextureBundles || {}).flat());
+            window.gameLoading?.resourceDetail?.('正在初始化地图资源…', true);
             function loadBundle(name) {
                 return retry(() => withDeadline(20000, () => new Promise((resolve, reject) => {
                     engine.assetManager.loadBundle(name, {xhrTimeout: 15000, maxRetryCount: 0},
@@ -241,7 +249,7 @@ function configurePlayerContent(routes, importMapPath, importMap) {
                 window.gameLoading?.fail('H5-MAP');
                 throw error;
             }
-            report(100);
+            report(100, '地图资源加载完成。');
             if (cache) {
                 const current = new Set(entries.map(([path]) => contentUrl(path)));
                 const expired = Array.from(stored.urls).filter(url => !current.has(url));

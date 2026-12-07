@@ -1,26 +1,28 @@
 import { BlockInputEvents, Color, director, Director, Graphics, Label, Mask, Node, screen, Sprite, UITransform, view } from 'cc';
-import { hitArea, PopupSkin, resizeShade, shade, tap, uiNode, uiText, popupFooterAction } from './PopupSkin';
+import { actionCaptionText, hitArea, PopupSkin, resizeShade, setActionCaption, shade, tap, uiNode, uiText, popupFooterAction } from './PopupSkin';
 import { TopMessageToast } from './TopMessageToast';
-import { formatCriticalPercent, formatPercent } from './CharacterAttributes';
+import { formatPercent } from './CharacterAttributes';
 import { EconomyStore, Money } from './EconomyStore';
 import { EquipmentDetailAssets } from './EquipmentDetailFaithful';
 import { ModalPanelSkin, ModalTemplateAssets } from './ModalTemplate';
 import { resourceEntry, resourceHeading, centerResourceAmounts, setResourceValue, layoutResourceFooter, RESOURCE_FOOTER_HEIGHT } from './ResourceSummary';
 import { MEMBERSHIP_REFERENCE_WIDTH, MODAL_PAPER, modalCloseMetrics } from './PopupPresentation';
 
-const REV='membership-critical-rate-20261129';
+const REV='membership-benefit-order-20261130';
 const PANEL=[18,234,817,1231],WIDTH=PANEL[2],HEIGHT=PANEL[3];
 const BODY_WIDTH=734,BODY_TOP=379;
+const RESOURCE_LIFT_CSS=7,RESOURCE_MIN_GAP_CSS=6;
 const INK=new Color(101,49,20),GREEN=new Color(0,102,48);
 // The paper begins one source pixel inside the template's inner gold line.
 const CARD_UNIT=WIDTH/991;
 const BANNER_WIDTH=WIDTH*(1-2*MODAL_PAPER.side)-2*CARD_UNIT;
 const BANNER_HEIGHT=BANNER_WIDTH/3;
 const BENEFITS = [
-    {id:'attackSpeed', key:'attackSpeedBonusBps', title:'攻击速度', format:formatPercent},
-    {id:'experience', key:'experienceBonusBps', title:'打怪经验', format:formatPercent},
-    {id:'equipmentDrop', key:'equipmentDropBonusBps', title:'装备爆率', format:formatPercent},
-    {id:'criticalRate', key:'criticalRateBonusBps', title:'暴击率', format:formatCriticalPercent},
+    {id:'experience', key:'experienceBonusBps', title:'打怪经验'},
+    {id:'equipmentDrop', key:'equipmentDropBonusBps', title:'装备爆率'},
+    {id:'attackSpeed', key:'attackSpeedBonusBps', title:'攻击速度'},
+    {id:'criticalRate', key:'criticalRateBonusBps', title:'暴击率'},
+    {id:'moveSpeed', key:'moveSpeedBonusBps', title:'移速'},
 ] as const;
 const COST_ITEMS = [
     { key: 'gold', name: 'MembershipGold', icon: 'currency-gold' },
@@ -68,7 +70,7 @@ export class MembershipUpgradePanel {
             uiText('MembershipColumn-'+name,this.body,caption,this.x(center),this.y(804),35,200,INK);
         }
         for(const [i,benefit] of BENEFITS.entries()){
-            const y=846+i*76;
+            const y=846+i*64;
             const title=uiText('MembershipBenefit-'+i,this.body,benefit.title,this.x(260),this.y(y+23),39,205,INK);
             if(font){title.font=font;title.isBold=false;}
             for(const [prefix,x,color] of [['MembershipCurrent-',480,INK],['MembershipNext-',675,GREEN]] as const){
@@ -112,12 +114,12 @@ export class MembershipUpgradePanel {
         this.amount=Number.isFinite(value)?Math.min(Number.MAX_SAFE_INTEGER,Math.max(0,Math.floor(value))):0;
         this.values.get('MembershipLevel').string=e?'Lv.'+e.vip:'未开通';
         this.values.get('MembershipNextLevel').string=next?'Lv.'+next.level:e?'已满级':'待配置';
-        BENEFITS.forEach(({key,format},i)=>{
-            this.values.get('MembershipCurrent-'+i).string=current?'+'+format(current[key]):'—';
-            this.values.get('MembershipNext-'+i).string=next?'+'+format(next[key]):'—';
+        BENEFITS.forEach(({key},i)=>{
+            this.values.get('MembershipCurrent-'+i).string=current?'+'+formatPercent(current[key]):'—';
+            this.values.get('MembershipNext-'+i).string=next?'+'+formatPercent(next[key]):'—';
         });
         this.refreshCosts(next,e?.wallet);
-        this.actionLabel.string=next?'升级会员':e?'已满级':'暂未开放';
+        setActionCaption(this.actionLabel,next?'升级会员':e?'已满级':'暂未开放');
         this.control.setState(next&&e.wallet.gold>=next.gold&&e.wallet.yuanbao>=next.yuanbao?'enabled':'explain');
     }
     private refreshCosts(quote:Money|null,wallet?:Money){
@@ -155,6 +157,12 @@ export class MembershipUpgradePanel {
             this.bannerClip.setPosition(0,top-BANNER_HEIGHT/2);
             this.modal.template.layoutActions([this.action],BODY_WIDTH,bottom);
             layoutResourceFooter(this.modal.template,this.heading,this.costRow,this.control.sprite.node);
+            if(this.costSection.active){
+                const lastLabel=this.values.get('MembershipNext-'+(BENEFITS.length-1)).node.getComponent(UITransform);
+                const gap=lastLabel.getBoundingBoxToWorld().yMin-this.heading.getComponent(UITransform).getBoundingBoxToWorld().yMax;
+                const lift=Math.max(0,Math.min(RESOURCE_LIFT_CSS/css,gap-RESOURCE_MIN_GAP_CSS/css))/this.costSection.worldScale.y;
+                for(const node of [this.heading,this.costRow])node.setPosition(node.position.x,node.position.y+lift,node.position.z);
+            }
             const close=this.modal.template.close;
             close.setPosition(this.x(427),-this.panel.getComponent(UITransform).height/2-(14/css+hit/2)/scale);
             this.modal.template.sizeClose(hit/scale,artwork/scale);
@@ -170,7 +178,7 @@ export class MembershipUpgradePanel {
     }
     hide(){this.root.active=false;this.messages.dismiss(this);}
     snapshot(){
-        const values:Record<string,{value:string;sourceGlyphs:boolean}>={MembershipUpgradeLabel:{value:this.actionLabel.string,sourceGlyphs:false}};
+        const values:Record<string,{value:string;sourceGlyphs:boolean}>={MembershipUpgradeLabel:{value:actionCaptionText(this.actionLabel),sourceGlyphs:false}};
         this.values.forEach((label,name)=>{values[name]={value:label.string,sourceGlyphs:false};});
         this.costItems.forEach(({label})=>{values[label.node.name]={value:label.string,sourceGlyphs:false};});
         return{open:this.active,revision:REV,configured:!!this.economy,level:this.economy?.vip??null,nextLevel:this.economy?.nextMembership?.level??null,

@@ -1,0 +1,26 @@
+{
+  "revision": "equipment-detail-reference-rows-20261205",
+  "approvedReference": {
+    "path": "art-source/ui/equipment-detail-sage-20261205/approved-reference.png",
+    "sha256": "657d872ee2d2fdba19e931fc3155941c1f36bd4cc1f749fb586296203339a626"
+  },
+  "prep": "prepare.py",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/reference-rows.png",
+      "master": "art-source/ui/equipment-detail-reference-rows-20261205/reference-rows.png",
+      "sha256": "f368232a647bc8030f113a474be732e9be5a2e57af2e433b37fe9e5e09fa1cc1"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-detail-faithful/reference-rows.png.meta",
+      "master": "art-source/ui/equipment-detail-reference-rows-20261205/reference-rows.png.meta",
+      "sha256": "c71f4ff541f7da1fcd984d7dd861befc9c9d53ab973eb092941b82c0a6e5df3f"
+    },
+    {
+      "runtime": "assets/resources/data/equipment-detail-faithful.json",
+      "master": "art-source/ui/equipment-detail-reference-rows-20261205/equipment-detail-faithful.json",
+      "sha256": "17844e940903333461a489e55eb8be6ffca87098a908a57de775837fe5b1d1ca"
+    }
+  ],
+  "rowFinish": "No perimeter stroke. Rounded edges use coverage only and extend the fill through the atlas sampling gutter."
+}

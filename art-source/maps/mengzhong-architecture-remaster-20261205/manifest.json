@@ -1,0 +1,271 @@
+{
+  "art_source": "host image generation; three native-alpha masters",
+  "assets": {
+    "court-inn-roofs": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-inn-roofs",
+      "width": 515,
+      "height": 291,
+      "sha256": "865007fb4ac23b1416dcfd8c22d34522d1a1182eaf3b5aaedc90300b26b1692a"
+    },
+    "subject-merchant-building": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/subject-merchant-building",
+      "width": 846,
+      "height": 351,
+      "sha256": "d62a6433e9a6c2ebffa6f25ad5b7431b2511bf41e6cf7fdc21add009b6e1baa4"
+    },
+    "south-residence": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/south-residence",
+      "width": 414,
+      "height": 261,
+      "sha256": "28ec67b9f1e0740237f3e466d4afca90119c7cb57ccc0a16c41425af1c390992"
+    },
+    "court-home-main": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-home-main",
+      "width": 358,
+      "height": 226,
+      "sha256": "6e73415410e5c0d4c5f74e003f593aad6f10e3729932788c05a6d6d7a7ffab5a"
+    },
+    "court-home-wing": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-home-wing",
+      "width": 266,
+      "height": 164,
+      "sha256": "e8c2b004ad80e1926813c082926a8e0c2fa254219e7f278cf888a9cf4a565c91"
+    },
+    "court-home-gate": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-home-gate",
+      "width": 128,
+      "height": 119,
+      "sha256": "04f0583b5a7f655bd74fe9ac77ef337ef71e26e57d8f55e47899120d61184a24"
+    },
+    "north-gate": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/north-gate",
+      "width": 435,
+      "height": 333,
+      "sha256": "4b9b40abba6487befa0eadc7337da9ad7aefb13e1848775c609b54ec72ba75fc"
+    },
+    "south-gate": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/south-gate",
+      "width": 513,
+      "height": 387,
+      "sha256": "b4ad23d57f59c991c788e58fd2840a0230be173cb16f3227e408a7240d675911"
+    },
+    "tower-nw": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/tower-nw",
+      "width": 135,
+      "height": 204,
+      "sha256": "a34a27855cecd65ea900e208cf30d697505d3226889caa9e960400f5300a71f1"
+    },
+    "tower-ne": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/tower-ne",
+      "width": 156,
+      "height": 201,
+      "sha256": "26e46d0f4f177afd63e9f713a2f16c5d8bb2cd0d47a7e1ce5c5dd60a589b20fb"
+    },
+    "tower-sw": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/tower-sw",
+      "width": 171,
+      "height": 297,
+      "sha256": "87ed60027cc47c3b1f3c0e929ad848de1887a33a68f26e47d5d0fe2be578979d"
+    },
+    "tower-se": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/tower-se",
+      "width": 171,
+      "height": 297,
+      "sha256": "feccedf85dd5f97611f1ef431d58d86f0dd144161e60191efc59d4ee1fa7fd34"
+    },
+    "court-inn-plate": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-inn-plate",
+      "width": 523,
+      "height": 417,
+      "sha256": "97716e133049e62c884d0fea1f329219623c22459a6b2ded03c69e4b98697bac"
+    },
+    "court-home-plate": {
+      "texture": "maps/mengzhong-architecture-remaster-20261205/court-home-plate",
+      "width": 566,
+      "height": 422,
+      "sha256": "7261b7b4dd3064620ece552c408a6a0d4703fe45efcb56a14a3cc04a1fd07fe8"
+    }
+  },
+  "qa": {
+    "court-inn-roofs": {
+      "bounds": [
+        20,
+        23,
+        1076,
+        506
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        1087,
+        540
+      ],
+      "alphaZeroRatio": 0.3007
+    },
+    "subject-merchant-building": {
+      "bounds": [
+        19,
+        127,
+        863,
+        442
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        875,
+        500
+      ],
+      "alphaZeroRatio": 0.2605
+    },
+    "south-residence": {
+      "bounds": [
+        13,
+        94,
+        624,
+        450
+      ],
+      "sheetCrop": [
+        877,
+        0,
+        1536,
+        500
+      ],
+      "alphaZeroRatio": 0.1787
+    },
+    "court-home-main": {
+      "bounds": [
+        29,
+        38,
+        786,
+        457
+      ],
+      "sheetCrop": [
+        0,
+        524,
+        811,
+        1024
+      ],
+      "alphaZeroRatio": 0.2136
+    },
+    "court-home-wing": {
+      "bounds": [
+        23,
+        66,
+        706,
+        425
+      ],
+      "sheetCrop": [
+        812,
+        535,
+        1536,
+        1024
+      ],
+      "alphaZeroRatio": 0.184
+    },
+    "court-home-gate": {
+      "bounds": [
+        9,
+        84,
+        435,
+        497
+      ],
+      "sheetCrop": [
+        1088,
+        0,
+        1536,
+        540
+      ],
+      "alphaZeroRatio": 0.5604
+    },
+    "north-gate": {
+      "bounds": [
+        36,
+        4,
+        756,
+        501
+      ],
+      "sheetCrop": [
+        0,
+        0,
+        764,
+        504
+      ],
+      "alphaZeroRatio": 0.2749
+    },
+    "south-gate": {
+      "bounds": [
+        5,
+        4,
+        725,
+        501
+      ],
+      "sheetCrop": [
+        767,
+        0,
+        1536,
+        504
+      ],
+      "alphaZeroRatio": 0.2719
+    },
+    "tower-nw": {
+      "bounds": [
+        43,
+        6,
+        351,
+        511
+      ],
+      "sheetCrop": [
+        200,
+        503,
+        610,
+        1024
+      ],
+      "alphaZeroRatio": 0.3631
+    },
+    "tower-ne": {
+      "bounds": [
+        43,
+        6,
+        351,
+        511
+      ],
+      "sheetCrop": [
+        200,
+        503,
+        610,
+        1024
+      ],
+      "alphaZeroRatio": 0.3605
+    },
+    "tower-sw": {
+      "bounds": [
+        64,
+        8,
+        314,
+        506
+      ],
+      "sheetCrop": [
+        925,
+        503,
+        1330,
+        1024
+      ],
+      "alphaZeroRatio": 0.354
+    },
+    "tower-se": {
+      "bounds": [
+        64,
+        8,
+        314,
+        506
+      ],
+      "sheetCrop": [
+        925,
+        503,
+        1330,
+        1024
+      ],
+      "alphaZeroRatio": 0.354
+    }
+  }
+}

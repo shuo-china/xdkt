@@ -7,9 +7,8 @@ const NAV_WIDTH=1207, NAV_HEIGHT=160;
 const STRIP_HEIGHT=207, WOOD_TOP=15, ART_SCALE=.8;
 
 const ICON_HEIGHT=103, ICON_BOTTOM=77;
-// The standalone helmet has no upgrade badge; keep its registered height and position.
 const EQUIPMENT_ICON_RECT=new Rect(756,397,291,299);
-const EQUIPMENT_ICON_SCALE=.4667*ICON_HEIGHT/145;
+const EQUIPMENT_ICON_HEIGHT=110;
 const iconRects={
     character:new Rect(17,3,139,139),
     skills:new Rect(166,2,279,278),
@@ -17,10 +16,9 @@ const iconRects={
 const printedCaptions={
     character:new Rect(2,163,103,53),
     equipment:new Rect(454,163,105,53),
-    shop:new Rect(951,163,107,53),
 };
 
-const pages=['character','skills','equipment','shop'] as const;
+const pages=['character','skills','equipment','recycle'] as const;
 export type NavigationPage=typeof pages[number];
 
 export function isNavigationPage(page:PopupPage|null):page is NavigationPage {
@@ -35,9 +33,9 @@ export class BottomNavigation {
     private normalArt:Node[]=[];
     private overrideArt:Node;
     private override:{page:NavigationPage;close:()=>void}|null=null;
-    private alignToScreen:()=>void;
+    readonly alignToScreen:()=>void;
 
-    constructor(parent:Node,strip:Texture2D,icons:Texture2D,cleanIcons:Texture2D,shopIcon:SpriteFrame,open:(page:NavigationPage)=>void){
+    constructor(parent:Node,strip:Texture2D,icons:Texture2D,cleanIcons:Texture2D,recycleIcon:SpriteFrame,close:SpriteFrame,open:(page:NavigationPage)=>void){
         this.root=uiNode('BottomNavigation',parent);
         const transform=this.root.getComponent(UITransform);
         transform.setAnchorPoint(.5,0);
@@ -59,18 +57,18 @@ export class BottomNavigation {
             if(page==='equipment'){
                 const r=uiTextureRect('art/bottom-navigation',cleanIcons,EQUIPMENT_ICON_RECT);
                 const icon=this.cut(cleanIcons,r.x,r.y,r.width,r.height);
-                this.image('BottomNavIcon-'+page,group,icon,5.273,ICON_BOTTOM+ICON_HEIGHT/2-1.604,
-                    r.width*EQUIPMENT_ICON_SCALE,r.height*EQUIPMENT_ICON_SCALE);
-            }else if(page==='shop'){
-                this.image('BottomNavIcon-'+page,group,shopIcon,0,ICON_BOTTOM+ICON_HEIGHT/2,ICON_HEIGHT,ICON_HEIGHT);
+                this.image('BottomNavIcon-'+page,group,icon,0,ICON_BOTTOM+ICON_HEIGHT/2,
+                    EQUIPMENT_ICON_HEIGHT*r.width/r.height,EQUIPMENT_ICON_HEIGHT);
+            }else if(page==='recycle'){
+                this.image('BottomNavIcon-'+page,group,recycleIcon,0,ICON_BOTTOM+ICON_HEIGHT/2,ICON_HEIGHT,ICON_HEIGHT);
             }else{
                 const r=iconRects[page],icon=this.cut(icons,r.x,r.y,r.width,r.height);
                 this.image('BottomNavIcon-'+page,group,icon,0,ICON_BOTTOM+ICON_HEIGHT/2,
                     ICON_HEIGHT*r.width/r.height,ICON_HEIGHT);
             }
-            if(page==='skills'){
+            if(page==='skills'||page==='recycle'){
                 const label=uiNode('BottomNavLabel-'+page,group,0,36,178,68).addComponent(Label);
-                label.string='技能';
+                label.string=page==='skills'?'技能':'回收';
                 label.fontFamily='Microsoft YaHei';label.isBold=true;label.fontSize=41;label.lineHeight=52;
                 label.color=new Color(255,238,196);label.enableOutline=true;label.outlineWidth=4;
                 label.enableShadow=true;label.shadowColor=new Color(92,48,20);label.shadowOffset=new Vec2(0,-3);label.shadowBlur=1;
@@ -86,8 +84,7 @@ export class BottomNavigation {
             this.buttons.push(button);
             tap(button,()=>{if(this.override?.page===page)this.override.close();else open(page);});
         });
-        // The close socket occupies a fixed rectangle in the copper source artwork.
-        const close=this.cut(strip,260,0,226,200);
+        // The replacement artwork retains the original copper socket bounds.
         const {width:closeWidth,height:closeHeight}=close.rect;
         this.overrideArt=uiNode('PopupNavigationClose',art,0,0,closeWidth,closeHeight);
         this.overrideArt.getComponent(UITransform).setAnchorPoint(.5,0);
