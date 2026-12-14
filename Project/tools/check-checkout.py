@@ -1,9 +1,13 @@
 """Check the editable Cocos project and live asset references in a clean checkout."""
+import argparse
 import hashlib
 import json
 import re
 from pathlib import Path
 
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--dev', action='store_true', help='Check runtime and attack inputs without historical media')
+args = parser.parse_args()
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / 'assets/resources'
 TEX = ('.png', '.webp', '.jpg', '.jpeg', '.gif', '.plist')
@@ -84,7 +88,7 @@ for path in RES.rglob('*'):
         *TEX, '.atlas', '.json', '.skel', '.bin', '.mp3', '.wav', '.ogg', '.otf', '.ttf', '.effect'
     }:
         verify(path)
-for folder in ('art-source', 'inputs', 'web'):
+for folder in (('web',) if args.dev else ('art-source', 'inputs', 'web')):
     for path in (ROOT / folder).rglob('*'):
         if path.is_file() and path.suffix.lower() in {
             *TEX, '.psd', '.aseprite', '.blend', '.mp4', '.webm', '.mov', '.mkv', '.wav', '.mp3',

@@ -6,21 +6,33 @@
 
 以下命令使用 Windows PowerShell。安装 Git、Git LFS、Node.js 22、Python 3.11、Cocos Creator 3.8.8 和 MySQL。本项目用 MySQL 5.7.26 验证。请选择较短的克隆路径。GitHub 的网页 ZIP 不能代替 Git LFS 校验。
 
-如果拿到的是完整离线包 `xdkt-2.0.1-offline.zip`，可校验旁边的 SHA-256 后直接解压到短路径。进入同时包含 `Project` 和 `server` 的目录，从下面第一条 `npm` 命令开始。离线包已包含实际大文件，不含 Git 历史。使用 GitHub 时先确认目标分支已有这两个目录。
+### 日常开发
+
+以下命令拉取最新一版，安装两端依赖，再下载运行资源、构建校验所需的母版和全部怪物攻击原件。当前需要下载约 2.63 GB 的 Git LFS 文件。其余美术档案暂时只保留指针，编辑这些文件前先按下一节补齐。
 
 ```powershell
 git lfs install
-git clone -c core.longpaths=true https://github.com/shuo-china/xdkt.git xdkt
+git -c "lfs.fetchexclude=**" clone --depth 1 -c core.longpaths=true https://github.com/shuo-china/xdkt.git xdkt
 cd xdkt
-git lfs pull
-git lfs fsck --objects HEAD
 npm --prefix server ci
 npm --prefix Project ci
 python -m pip install Pillow==12.3.0 -r Project/tools/mobile-font-requirements.txt
-npm --prefix Project run verify:checkout
-python -X utf8 Project/tools/archive-production-art.py verify
+python -X utf8 Project/tools/pull-dev-assets.py
 python -X utf8 Project/tools/v2-rules.py
 ```
+
+### 补齐全部美术档案
+
+在仓库根目录执行下列命令。当前完整版本约有 6.20 GB 的独立 LFS 文件，Git LFS 会复用已下载的内容。需要查看更早的提交时再运行 `git fetch --unshallow`。
+
+```powershell
+git lfs pull
+git lfs fsck --objects HEAD
+npm --prefix Project run verify:checkout
+python -X utf8 Project/tools/archive-production-art.py verify
+```
+
+如果使用离线包 `xdkt-2.0.1-offline.zip`，请对照旁边的 SHA-256 校验后解压到短路径。进入同时包含 `Project` 和 `server` 的目录。离线包已包含实际大文件，不含 Git 历史。执行上面两节中安装依赖和校验的命令，跳过 Git 命令和 `pull-dev-assets.py`。
 
 如果提示 Git LFS 无权下载或配额不足，请先解决下载问题再导入 Creator。后续换分支或恢复旧版时，客户端和服务端一起切换。早期只有客户端的提交以仓库根目录为 Creator 工程。
 
