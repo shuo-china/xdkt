@@ -1,0 +1,15 @@
+{
+  "source": "host_image",
+  "route": "image_gen",
+  "art_source": "host_image",
+  "model": null,
+  "estimateUsd": null,
+  "original": "dust.png",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "outputs/boss-home-gate-footing-20261214/studies/worn.png",
+    "Project/assets/resources/maps/mengzhong-warm-daylight-20261205/floor-10.png",
+    "outputs/boss-home-gate-town-fit-20261214/forge-detail.png"
+  ],
+  "prompt": "Create ONE TRANSPARENT 2D ground-wear overlay sprite for this painted Chinese RPG. The references show the game environment. Keep every object and the existing road INVISIBLE in your output: paint ONLY a translucent decal of ground patina we will place underneath the bottom step of the gatehouse in reference 1. The ground already exists, our original warm paving and straight mortar lines must continue to show through the decal.\n\nOne wide LOW horizontal brushstroke, 6 times wider than its depth. It depicts the faded ochre dust, fine worn stone grit and a soft dusty umber contact seam tucked into the outline where a heavy ancient stone threshold meets warm sandstone paving, with a few short irregular hairline mortar cracks and limestone crumbs near the outside ends. Form a roughly horizontal organic band with deeper brown soft earth caught at each outer end in small uneven patches and fine warm scuffs tapering off on the left and right. Its middle is worn smoother, lighter, largely TRANSLUCENT from footsteps, a delicate dusting of beige at the threshold. The top edge is a softly shaded horizontal recess touching the unseen bottom step. A few subtle worn sandstone chips in the foreground, and thin short broken soft-edged brown cracks reach outward a little. Make the low wisps of dust fade naturally away into complete TRANSPARENCY in every direction so that the original tiles always show through. Very understated but tangible painterly wear, smooth, matte, fine detail, matching the sandy neutral tan and warm taupe of reference floor 2 and the shaded area directly beneath the shop steps of reference 3, picked up from the ground. Tiny and simple game-environment prop made for drawing at only 180x25 px. Extremely low relief. Look from the same elevated frontal camera as game.\n\nNO building, NO actual step or stone base, NO pebble piles, NO plants, no wall, no illustration of pavers, no slabs or bricks, NO drawn tile pattern, no large holes, no continuous opaque area, no hard edged floating object. NO glow, no symbols, no characters, no text, no UI. Empty transparent image EXCEPT for a single wide thin scuffed dusty grounding wash with small stone chips, isolated on true alpha, no backdrop. Wide horizontal canvas."
+}

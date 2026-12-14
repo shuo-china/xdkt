@@ -1,0 +1,69 @@
+
+#///////////////////////////
+# Cocos Creator Project
+#///////////////////////////
+
+/library/
+/temp/
+/local/
+/build/
+/profiles/
+/native/engine/android/**/*/assets
+
+# Local build, verification and generation output
+/.forge/
+/outputs/
+/reports/
+/docs/reports/
+/tools/town-map-editor/qa/
+/art-source/**/before/
+/art-source/**/after/
+/art-source/**/qa/
+/art-source/**/verification-build/
+/art-source/**/archived-preview/
+/art-source/**/archived-preview.meta
+/art-source/**/all-actions-preview.html
+/art-source/**/installed-seven-actions.html
+/art-source/**/*.b64
+*.log
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+
+# Archived Creator web builds stored alongside the editable art
+/art-source/ui/equipment-enhancement-selected-second-20261115/build-accepted*/
+/art-source/ui/equipment-frames-flat-first-20261113/verification-build/
+/art-source/ui/weapon-approved-hd-20261110/before/build/
+
+#//////////////////////////
+# NPM
+#//////////////////////////
+node_modules/
+
+#//////////////////////////
+# VSCode
+#//////////////////////////
+.vscode/
+
+#//////////////////////////
+# WebStorm
+#//////////////////////////
+.idea/
+# Local credentials, player data and temporary exports (synthetic test fixtures are tracked).
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.keystore
+*.jks
+*.key
+*.har
+*.part
+*.tmp
+*.bak
+/player-saves/
+/save-exports/
+/secrets/

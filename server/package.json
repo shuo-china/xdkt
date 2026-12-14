@@ -1,0 +1,41 @@
+{
+  "name": "xdkt-game-server",
+  "version": "2.0.1",
+  "private": true,
+  "description": "小刀开天 Node.js 联机服务端（多端登录、实时存档、版本控制与长连接网关）",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start:prod": "node dist/server/src/index.js",
+    "migrate": "tsx src/migrate.ts",
+    "migrate:prod": "node dist/server/src/migrate.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/online-flow.test.ts",
+    "test:pacing": "tsx tests/player-pacing.test.ts",
+    "test:ownership": "tsx tests/monster-ownership.test.ts",
+    "test:aggro": "tsx tests/monster-aggro.test.ts",
+    "test:v2": "node tests/strict-v2.cjs && node --require tsx/cjs tests/v2-contract.test.cjs && node --require tsx/cjs tests/monster-life-reconcile.test.ts && node --require tsx/cjs tests/monster-visibility.test.cjs && node --require tsx/cjs tests/boss-home.test.ts && node --require tsx/cjs tests/battle-link.test.cjs",
+    "test:settlement": "node --require tsx/cjs tests/v2-settlement.test.cjs",
+    "test:retention": "node --require tsx/cjs tests/command-retention.test.cjs",
+    "test:binlog": "node --require tsx/cjs tests/binlog-check.test.cjs",
+    "check:binlog": "tsx src/binlogCheck.ts",
+    "check:binlog:prod": "node dist/server/src/binlogCheck.js",
+    "test:history": "node --require tsx/cjs tests/history-compression.test.cjs",
+    "test:load": "node --require tsx/cjs tests/load-v2.cjs",
+    "storage:prod": "node dist/server/src/roleStorageMaintenance.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/websocket": "^11.0.2",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.0",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

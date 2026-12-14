@@ -1,0 +1,211 @@
+{
+  "revision": "boss-home-gate-footing-20261214",
+  "sourceRevision": "boss-home-gate-town-fit-20261214",
+  "sourceMapSha256": "bcf513d1ca06ab2b1df80926a4bea39be70d2d9853fc53fad00fa4c76ebc3620",
+  "mapSha256": "c690f875427b804fdae76037a6ec13bdd85f6d7b0bb0851ac16fcf9f21e69a5b",
+  "source": "host_image",
+  "art_source": "host_image",
+  "route": "image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "originals": [
+    "originals/prompts.json",
+    "originals/dust-prompt.json"
+  ],
+  "packing": {
+    "source": "originals/footing.png",
+    "sha256": "6a9c300b611aae1933635027292f5e302cab512ea794c21a2c83c32d2ab5a79a",
+    "frame": [
+      2172,
+      724
+    ],
+    "pieces": [
+      {
+        "name": "west",
+        "box": {
+          "left": 134,
+          "top": 326,
+          "width": 592,
+          "height": 110
+        },
+        "frame": [
+          296,
+          55
+        ],
+        "sha256": "79a015e0dd86fd5c32452f98eb258ebe71a7c38f9d05bb18ee66e363babe0946",
+        "bytes": 19630
+      },
+      {
+        "name": "east",
+        "box": {
+          "left": 1480,
+          "top": 326,
+          "width": 550,
+          "height": 110
+        },
+        "frame": [
+          275,
+          55
+        ],
+        "sha256": "1fbc708bd69214711e4221336e3f9e2099d8439f84c7bb3cdf7c8a0474d83453",
+        "bytes": 14687
+      }
+    ],
+    "dust": {
+      "source": "originals/dust.png",
+      "sourceSha256": "40e7572abf9077a7e34ec5615020178923a78e0f430d1a71f1c7e75b1d6111bb",
+      "name": "dust",
+      "box": {
+        "left": 174,
+        "top": 283,
+        "width": 1844,
+        "height": 188
+      },
+      "frame": [
+        650,
+        66
+      ],
+      "sha256": "b63282133ecc2ad93dd7de3b7165d10adb9da5cc3f1c9b9900db7e8fb6af5420",
+      "bytes": 64819
+    }
+  },
+  "choice": "grounded",
+  "gateArt": "existing",
+  "markerArt": "existing",
+  "pavement": "existing",
+  "shadowArt": "existing",
+  "files": [
+    {
+      "path": "assets/resources/maps/boss-home-gate-town-fit-20261214/gate.png",
+      "sha256": "9147ab8ab428d1e2bc2a30a788490f980c096aae0746c328b6a1140725d8a30f"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-approved-service-icons-20261205/boss-home.png",
+      "sha256": "a36a0b5f689658af1d1854540db3a224fa619f32562561925de6320db319209d"
+    },
+    {
+      "path": "assets/resources/maps/mengzhong-warm-daylight-20261205/floor-10.png",
+      "sha256": "eb9db7496c9c5678ff3cb95b01818d17c93d34d5659b5d5e2e362815c69bdfe5"
+    },
+    {
+      "path": "assets/resources/art/player-foot-shadow.png",
+      "sha256": "a56e9702f08daa06e9e768b2cd173e35a56e95a9060eeb607664821cca401141"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214.meta",
+      "sha256": "af2eabfe84f42bc78ab99e2927edd48ebc575d1ee17840f923a2301abfa0ef61"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/west.png",
+      "sha256": "79a015e0dd86fd5c32452f98eb258ebe71a7c38f9d05bb18ee66e363babe0946"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/west.png.meta",
+      "sha256": "c5c76d0e0230524a913cb776926bccbe3289d6a08a700515e42d3d7645452944"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/east.png",
+      "sha256": "1fbc708bd69214711e4221336e3f9e2099d8439f84c7bb3cdf7c8a0474d83453"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/east.png.meta",
+      "sha256": "f19022c84f855c2e2fed8d5bfc134cc463a01f3a03acd5a58d8883a5479ae677"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/dust.png",
+      "sha256": "b63282133ecc2ad93dd7de3b7165d10adb9da5cc3f1c9b9900db7e8fb6af5420"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-footing-20261214/dust.png.meta",
+      "sha256": "35883b052ba942bafd67ed78251ceb97beb7602ff037746be39212b8b1160342"
+    }
+  ],
+  "placement": [
+    {
+      "assetId": "mengzhong-boss-home-gate-seam-west",
+      "x": 4375.857599999999,
+      "y": 5363.424,
+      "width": 148,
+      "height": 27.5,
+      "scale": 0.5,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "depth": 5328.462399999999,
+      "role": "ground-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "mengzhong-boss-home-gate-seam-east",
+      "x": 4545.857599999999,
+      "y": 5364.424,
+      "width": 125,
+      "height": 25,
+      "scale": 0.45454545454545453,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "depth": 5328.462399999999,
+      "role": "ground-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects"
+    },
+    {
+      "assetId": "mengzhong-boss-home-gate-seam-dust",
+      "x": 4456.857599999999,
+      "y": 5379.424,
+      "width": 344,
+      "height": 34.92923076923077,
+      "scale": 0.5292307692307693,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "depth": 5345.424,
+      "role": "ground-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear"
+    },
+    {
+      "assetId": "mengzhong-boss-home-gate-shadow",
+      "x": 4461.857599999999,
+      "y": 5343.424,
+      "width": 510,
+      "height": 136,
+      "scale": 3.984375,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "role": "ground-detail",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "rear",
+      "depth": 5346.424
+    },
+    {
+      "assetId": "mengzhong-boss-home-gate",
+      "x": 4456.857599999999,
+      "y": 5356.424,
+      "width": 240,
+      "height": 235.9375,
+      "scale": 0.3125,
+      "pivot": [
+        0.5,
+        1
+      ],
+      "role": "landmark",
+      "rotation": 0,
+      "flipX": false,
+      "layer": "objects",
+      "depth": 5327.462399999999,
+      "editorId": "boss-home-gate"
+    }
+  ]
+}

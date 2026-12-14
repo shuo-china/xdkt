@@ -1,0 +1,1124 @@
+{
+  "revision": "boss-home-four-crypts-20261213",
+  "sourceMap": "boss-home-sylvan-isles-20261213",
+  "confirmed": "31015cf3c57933a77ac832d1ad484f6225cdde2ec6846f9ee7bfcc869d732983",
+  "originalJson": "282088e190e25fd0f70ab86a5f1435ebc1715adee44096374968e13b8fb20cd0",
+  "sources": [
+    {
+      "name": "tomb-plan",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "31dec924df71a564e203d621b3a1934220b372a87c49dbedfd8af0e21329d443",
+      "image": "originals/tomb-plan.png",
+      "request": "originals/tomb-plan.json"
+    },
+    {
+      "name": "four-guardians",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6bf3205277a4d4fa6d0fa7ed4ead0f0a0ca8f99e2470fe0a0befc3b53402a52c",
+      "image": "originals/four-guardians.png",
+      "request": "originals/four-guardians.json"
+    },
+    {
+      "name": "stone-gates",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "679b81b149641dc7dba0c9f43613cf2e7c5886cd27139eb4997bdf2eb595b257",
+      "image": "originals/stone-gates.png",
+      "request": "originals/stone-gates.json"
+    },
+    {
+      "name": "jade-floor",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "77596e0d1e7ebe129ff19f745203b7a00730dc303c1f8134e646a14950cce55d",
+      "image": "originals/jade-floor.png",
+      "request": "originals/jade-floor.json"
+    },
+    {
+      "name": "terraces",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "39a991cff5527b0c5028e40645a1c712f05f9299ff393c9bc864e1e0feaf0234",
+      "image": "originals/terraces.png",
+      "request": "originals/terraces.json"
+    },
+    {
+      "name": "eternal-lamps",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6a5282a8e99f75f57e6d5a8520e9b96a02157bd219f8aa6700dce9a9cb9255e0",
+      "image": "originals/eternal-lamps.png",
+      "request": "originals/eternal-lamps.json"
+    },
+    {
+      "name": "cliffs",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "fd9a150be4570edc28d20b9b82f65dfefce28c01fc90f6d1fe38b6d52e55f4fb",
+      "image": "originals/cliffs.png",
+      "request": "originals/cliffs.json"
+    },
+    {
+      "name": "jade-bi",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "e6b3c48dc36424722ba6472f0dd8e9a9c671cf89639bfbb414afd45ebcc5fb98",
+      "image": "originals/jade-bi.png",
+      "request": "originals/jade-bi.json"
+    },
+    {
+      "image": "maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "art_source": "existing",
+      "sha256": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9"
+    }
+  ],
+  "stampRegions": {
+    "dragon": {
+      "sheet": "four-guardians",
+      "left": 82,
+      "top": 19,
+      "width": 626,
+      "height": 484
+    },
+    "tiger": {
+      "sheet": "four-guardians",
+      "left": 805,
+      "top": 19,
+      "width": 652,
+      "height": 485
+    },
+    "bird": {
+      "sheet": "four-guardians",
+      "left": 72,
+      "top": 507,
+      "width": 644,
+      "height": 508
+    },
+    "turtle": {
+      "sheet": "four-guardians",
+      "left": 806,
+      "top": 507,
+      "width": 650,
+      "height": 511
+    },
+    "redDoor": {
+      "sheet": "stone-gates",
+      "left": 61,
+      "top": 17,
+      "width": 447,
+      "height": 440
+    },
+    "stoneDoor": {
+      "sheet": "stone-gates",
+      "left": 563,
+      "top": 49,
+      "width": 446,
+      "height": 407
+    },
+    "lion": {
+      "sheet": "stone-gates",
+      "left": 1070,
+      "top": 19,
+      "width": 399,
+      "height": 444
+    },
+    "pillar": {
+      "sheet": "stone-gates",
+      "left": 145,
+      "top": 485,
+      "width": 264,
+      "height": 506
+    },
+    "minister": {
+      "sheet": "stone-gates",
+      "left": 603,
+      "top": 476,
+      "width": 285,
+      "height": 518
+    },
+    "tablet": {
+      "sheet": "stone-gates",
+      "left": 1073,
+      "top": 497,
+      "width": 328,
+      "height": 492
+    },
+    "crag": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 25,
+      "width": 336,
+      "height": 372
+    },
+    "block": {
+      "sheet": "cliffs",
+      "left": 422,
+      "top": 87,
+      "width": 397,
+      "height": 282
+    },
+    "spire": {
+      "sheet": "cliffs",
+      "left": 889,
+      "top": 25,
+      "width": 340,
+      "height": 361
+    },
+    "wall": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 474,
+      "width": 356,
+      "height": 325
+    },
+    "stump": {
+      "sheet": "cliffs",
+      "left": 476,
+      "top": 585,
+      "width": 285,
+      "height": 215
+    },
+    "stele": {
+      "sheet": "cliffs",
+      "left": 846,
+      "top": 486,
+      "width": 385,
+      "height": 293
+    },
+    "stones": {
+      "sheet": "cliffs",
+      "left": 30,
+      "top": 879,
+      "width": 365,
+      "height": 313
+    },
+    "crystal": {
+      "sheet": "cliffs",
+      "left": 455,
+      "top": 910,
+      "width": 331,
+      "height": 277
+    },
+    "roof": {
+      "sheet": "cliffs",
+      "left": 856,
+      "top": 844,
+      "width": 383,
+      "height": 376
+    },
+    "flame": {
+      "sheet": "eternal-lamps",
+      "left": 58,
+      "top": 16,
+      "width": 246,
+      "height": 329
+    },
+    "lantern": {
+      "sheet": "eternal-lamps",
+      "left": 440,
+      "top": 33,
+      "width": 209,
+      "height": 315
+    },
+    "spirit": {
+      "sheet": "eternal-lamps",
+      "left": 771,
+      "top": 30,
+      "width": 271,
+      "height": 316
+    },
+    "wax": {
+      "sheet": "eternal-lamps",
+      "left": 1137,
+      "top": 60,
+      "width": 268,
+      "height": 279
+    },
+    "jars": {
+      "sheet": "eternal-lamps",
+      "left": 35,
+      "top": 438,
+      "width": 292,
+      "height": 240
+    },
+    "ding": {
+      "sheet": "eternal-lamps",
+      "left": 404,
+      "top": 419,
+      "width": 282,
+      "height": 249
+    },
+    "bell": {
+      "sheet": "eternal-lamps",
+      "left": 744,
+      "top": 405,
+      "width": 324,
+      "height": 280
+    },
+    "offering": {
+      "sheet": "eternal-lamps",
+      "left": 1121,
+      "top": 438,
+      "width": 298,
+      "height": 247
+    },
+    "chips": {
+      "sheet": "eternal-lamps",
+      "left": 32,
+      "top": 796,
+      "width": 301,
+      "height": 222
+    },
+    "clay": {
+      "sheet": "eternal-lamps",
+      "left": 398,
+      "top": 789,
+      "width": 289,
+      "height": 235
+    },
+    "coins": {
+      "sheet": "eternal-lamps",
+      "left": 748,
+      "top": 796,
+      "width": 307,
+      "height": 227
+    },
+    "paper": {
+      "sheet": "eternal-lamps",
+      "left": 1114,
+      "top": 821,
+      "width": 308,
+      "height": 201
+    },
+    "bi": {
+      "sheet": "jade-bi",
+      "left": 36,
+      "top": 38,
+      "width": 1174,
+      "height": 1185
+    }
+  },
+  "geometry": {
+    "world": [
+      168,
+      112
+    ],
+    "source": [
+      6720,
+      4480
+    ],
+    "loops": 5,
+    "contourSha256": "6b9897255620b3b82a19149a77c8a2bb50f49489e62af9a3189bc66555c88ebc",
+    "groundCells": 105240,
+    "sourceWalkPixels": 10524000,
+    "minMargin": 45.52000045776367,
+    "inlays": [
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          0,
+          43.4
+        ],
+        [
+          33,
+          21.7
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          33,
+          -21.7
+        ],
+        [
+          0,
+          -43.4
+        ],
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -66,
+          0
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          33,
+          -21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          33,
+          21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          -52.4,
+          35.55
+        ]
+      ],
+      [
+        [
+          33,
+          21.7
+        ],
+        [
+          51.9,
+          35.55
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -51.9,
+          -34.9
+        ]
+      ],
+      [
+        [
+          33,
+          -21.7
+        ],
+        [
+          51.9,
+          -34.9
+        ]
+      ]
+    ],
+    "groundPixels": 10524000,
+    "ledgeOverWalkPixels": 0,
+    "lowLanterns": [
+      "3659,1009",
+      "232,2348",
+      "1421,3007",
+      "4123,3757",
+      "923,3801",
+      "5178,3886"
+    ],
+    "details": 1122,
+    "depthProps": 106,
+    "edgeProps": 106,
+    "crypts": [
+      {
+        "x": 3356,
+        "y": 1395,
+        "n": "turtle"
+      },
+      {
+        "x": 2066,
+        "y": 2230,
+        "n": "tiger"
+      },
+      {
+        "x": 4628,
+        "y": 2246,
+        "n": "dragon"
+      },
+      {
+        "x": 3370,
+        "y": 3075,
+        "n": "bird"
+      }
+    ],
+    "anchorWalkOverlap": 0
+  },
+  "groundPixelsVerified": 30105600,
+  "bytes": 51777100,
+  "textures": [
+    {
+      "x": 0,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "9f92983f72c04e493c2524b32f755fb5a8455bd253e06e856d049f4dcafd6a09",
+      "art_source": "host_image",
+      "bytes": 741478
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "8af7d6b69ae05f83cd22f2061307f2cd3be41740c6c1c99d7144f74a70f16912",
+      "art_source": "host_image",
+      "bytes": 1003694
+    },
+    {
+      "x": 1600,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "2a16b3e00138e5a7ef5a8834cf7b0160b6e0cb914ffd2cf7cec3369f3b9c6140",
+      "art_source": "host_image",
+      "bytes": 945824
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "18ce20d16e975632d742b5751dfeb3d58cb324a411d891c272b3287039002fc1",
+      "art_source": "host_image",
+      "bytes": 1003593
+    },
+    {
+      "x": 3200,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "94cfecd8b6c1991df0b2beddaa86ab2c593a9c54ce0057592673ab2543ed9669",
+      "art_source": "host_image",
+      "bytes": 1030264
+    },
+    {
+      "x": 4000,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "6352db70e25b69b61cdff3d46767e37ca072ba78c4311b71756e2243bc7b4360",
+      "art_source": "host_image",
+      "bytes": 939715
+    },
+    {
+      "x": 4800,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "dd8f0a3550fcaf48c2e9a6ec874092f402f40fcd2cf6560d9428613e18417d22",
+      "art_source": "host_image",
+      "bytes": 1009935
+    },
+    {
+      "x": 5600,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "a6e3f3ba990a348253797ae92b71f973acabe0369312c225f46b61443c394b14",
+      "art_source": "host_image",
+      "bytes": 880074
+    },
+    {
+      "x": 6400,
+      "y": 0,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-00",
+      "width": 320,
+      "height": 800,
+      "sha256": "4dbf22eca0f450da33b8118cb78b38259387b20bfe50ab5d6d6a817252115d1b",
+      "art_source": "host_image",
+      "bytes": 197013
+    },
+    {
+      "x": 0,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "875d8ffae0efc478abf772d157ea18b80c782e81730208c5e58f366e6787ad3c",
+      "art_source": "host_image",
+      "bytes": 869909
+    },
+    {
+      "x": 800,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "f5b35569b3e1484aff4de04a664ded37f5eaf691bea4302da4bf7c7f512f8ae9",
+      "art_source": "host_image",
+      "bytes": 1147351
+    },
+    {
+      "x": 1600,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "9cb0275a841a4e4907dc6f8727f20ad42b4e43102de74a9940473b588b4762a8",
+      "art_source": "host_image",
+      "bytes": 1112048
+    },
+    {
+      "x": 2400,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "4c37521bbec7e2e7dcaeb03ee72eee0a5af05e47f8135a0006a9804c89bdbb4a",
+      "art_source": "host_image",
+      "bytes": 1213069
+    },
+    {
+      "x": 3200,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "adb395967d89dff994389d0f39b0d4d4f53515269970d3ae3f1e8fe2102ed7ef",
+      "art_source": "host_image",
+      "bytes": 1248224
+    },
+    {
+      "x": 4000,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "c42a646a53ec9a5b2d0dd5fa8bb357b1dc40bd82d33106dd033b5b12657d86e9",
+      "art_source": "host_image",
+      "bytes": 1115468
+    },
+    {
+      "x": 4800,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "70e2cfc4a95378d160e76063f98ccb6ec81eac342d56b2d235707b5677363bec",
+      "art_source": "host_image",
+      "bytes": 1138786
+    },
+    {
+      "x": 5600,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "359c0d1224a773a7df71ff48d908ab7f69eb893da2a3e1edf840b0dc7c73a954",
+      "art_source": "host_image",
+      "bytes": 1011302
+    },
+    {
+      "x": 6400,
+      "y": 800,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-01",
+      "width": 320,
+      "height": 800,
+      "sha256": "88739d6965cf2b247734affa121e3594e373877a0a95802754d2ed037c7a0070",
+      "art_source": "host_image",
+      "bytes": 241345
+    },
+    {
+      "x": 0,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "5e39756519be9c1efd61abb7fa3828be8b8c3cfb27098156ceae9b2d626cbdd9",
+      "art_source": "host_image",
+      "bytes": 1032274
+    },
+    {
+      "x": 800,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "4596a1e8fcefff87410324f35f6135e34091b93b63372a7a2118569de3e9cef9",
+      "art_source": "host_image",
+      "bytes": 1163424
+    },
+    {
+      "x": 1600,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "01775472c95debb71f9c65bb77acce647399948dbc82d1f774712234d5d8006c",
+      "art_source": "host_image",
+      "bytes": 1262554
+    },
+    {
+      "x": 2400,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "081e36afb0eb6ff1085718525a1d69a1e792e565895f0f1ea430e3d611b6864c",
+      "art_source": "host_image",
+      "bytes": 1195031
+    },
+    {
+      "x": 3200,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "c336969863aa5e276a3b7b17c997d889be3286503df074f4d3a69180821b100b",
+      "art_source": "host_image",
+      "bytes": 1246445
+    },
+    {
+      "x": 4000,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "1bc8aeadf272c8ae63008e8b68dda6425839e4c91c32fa8db999dc17892b7dd8",
+      "art_source": "host_image",
+      "bytes": 1270512
+    },
+    {
+      "x": 4800,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "6a85f8d145e5729228fcd23ee4d6aa64fcbdc7ea9b9a860373785dbe0c210617",
+      "art_source": "host_image",
+      "bytes": 1187216
+    },
+    {
+      "x": 5600,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "1cc2a44c007e33bfa993d81d7d9af55bf5fb4749b8ac243b1920e26eb6ea43c7",
+      "art_source": "host_image",
+      "bytes": 1092318
+    },
+    {
+      "x": 6400,
+      "y": 1600,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-02",
+      "width": 320,
+      "height": 800,
+      "sha256": "0e658671557b3ddd522b7bb2f9fb28ba3acf3d8925ad4a77787a3e99ecc5ad68",
+      "art_source": "host_image",
+      "bytes": 349478
+    },
+    {
+      "x": 0,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "b8317e10322b78358207dcb744f874c274fa7b8f8fbe5c30bd075ae7ebca9322",
+      "art_source": "host_image",
+      "bytes": 945357
+    },
+    {
+      "x": 800,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "f69684602499c5cd9797443a0fd8b928550323351a811df3ef112842c0e35d27",
+      "art_source": "host_image",
+      "bytes": 1214497
+    },
+    {
+      "x": 1600,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "e92bd1314d40aacea6bb86404dfa22686ee04176af0f31a887bb56b6f885a6d7",
+      "art_source": "host_image",
+      "bytes": 1135162
+    },
+    {
+      "x": 2400,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "cc60025cf99a62f98a1e5c238e2d3683f3f108cb4ce7721fcde16c609fcaaca0",
+      "art_source": "host_image",
+      "bytes": 1200275
+    },
+    {
+      "x": 3200,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "5fd4ee99fa2e43aee6bb31180ac75e8e738c8f6b9df3a45280a19e2af88988af",
+      "art_source": "host_image",
+      "bytes": 1269342
+    },
+    {
+      "x": 4000,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "39ebe28cb21a9268df176ebc203bf36d384ded65f845368314d4f3fe6b26e835",
+      "art_source": "host_image",
+      "bytes": 1160767
+    },
+    {
+      "x": 4800,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "b048aef37bd8072c8490a2a0fe3cab1a7191b034350b07a5cb6f5b2374fe9878",
+      "art_source": "host_image",
+      "bytes": 1170023
+    },
+    {
+      "x": 5600,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "17b07859b376d1c80f5fbc4a0a03835d5fc072699badac3f2b24270b53ea375d",
+      "art_source": "host_image",
+      "bytes": 1064602
+    },
+    {
+      "x": 6400,
+      "y": 2400,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-03",
+      "width": 320,
+      "height": 800,
+      "sha256": "78138dcb68fbaceae7e931c007cfc78f4ca948738bb0d7d55cccd13f470de4c7",
+      "art_source": "host_image",
+      "bytes": 286909
+    },
+    {
+      "x": 0,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "9140e65fdea2b7fb8c88b2473361242ae3433817160598626176a271b6ea6488",
+      "art_source": "host_image",
+      "bytes": 813407
+    },
+    {
+      "x": 800,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "b50ad98a19d7a13640bf9d59fdc7fe2f51d4459efc886ac245b9efb987e81609",
+      "art_source": "host_image",
+      "bytes": 1179217
+    },
+    {
+      "x": 1600,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "f6ab8d2d1f0e9ebd02093a204be05ba489f5cc7b393206baec66016181c60c6f",
+      "art_source": "host_image",
+      "bytes": 1157895
+    },
+    {
+      "x": 2400,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "299c7d3be99992ac7e1c7ed4519df537b345ae753e6154e155fafccea7c83f27",
+      "art_source": "host_image",
+      "bytes": 1145163
+    },
+    {
+      "x": 3200,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "477c58e057ee49082e3c2aff6a14d01826807cd08e5746e5f5a1d74ef3722367",
+      "art_source": "host_image",
+      "bytes": 1149279
+    },
+    {
+      "x": 4000,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "f20a842fd98f00ffc762f5658f89164cc5b759ede5505f821a91c4bcadd26995",
+      "art_source": "host_image",
+      "bytes": 1131013
+    },
+    {
+      "x": 4800,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "e0e2adcf62efa1f425355f6db5cb8736ad8d3964679fdaffed2dc25884307d3f",
+      "art_source": "host_image",
+      "bytes": 1168184
+    },
+    {
+      "x": 5600,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "9b5d23e3e28d02a56492c041289a16e0eb2fba097e72102d5968e697394bca01",
+      "art_source": "host_image",
+      "bytes": 1070332
+    },
+    {
+      "x": 6400,
+      "y": 3200,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-04",
+      "width": 320,
+      "height": 800,
+      "sha256": "4f8fcfd78e4c4d7eceda107071f88af2f4438c6ae571b6d0a3358c2e5661230e",
+      "art_source": "host_image",
+      "bytes": 239185
+    },
+    {
+      "x": 0,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-00-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "e40df1b0cf08936ddaef1680eff7bc97e557422b72cebb9fe840f93fc49c06c1",
+      "art_source": "host_image",
+      "bytes": 361229
+    },
+    {
+      "x": 800,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-01-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "f4803fed682fe586e0b369be5027a775678b5463690e4ceedd51abf17fbdd1b5",
+      "art_source": "host_image",
+      "bytes": 532231
+    },
+    {
+      "x": 1600,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-02-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "d85a07d48a3d9ef8b21d3498e6dd3a187d713a60b5ee0969a7694a0f67e2cc1c",
+      "art_source": "host_image",
+      "bytes": 445121
+    },
+    {
+      "x": 2400,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-03-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "06db4db6e0d84ce41d1b627aa814c2cff08b50ec1157c06eed329410dbfe55b2",
+      "art_source": "host_image",
+      "bytes": 644258
+    },
+    {
+      "x": 3200,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-04-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "6a285d424f5720ddb5668c507bf2c76b76a78f2281cb62d44411507d2bd987d1",
+      "art_source": "host_image",
+      "bytes": 612375
+    },
+    {
+      "x": 4000,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-05-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "bd3d98ce132ab08e558195c49da593ff54b3de31c948cf047cc4c8f9eb8898d4",
+      "art_source": "host_image",
+      "bytes": 492815
+    },
+    {
+      "x": 4800,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-06-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "3d298ddaed0c96a728b075bb7469ed10b9d6dbd94ffecf2ac799a6a859c50f72",
+      "art_source": "host_image",
+      "bytes": 518847
+    },
+    {
+      "x": 5600,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-07-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "3e99b493ce32eeb7842353e132048a3a0adf1b74a9a27f5a2e0f432eed7ed497",
+      "art_source": "host_image",
+      "bytes": 465369
+    },
+    {
+      "x": 6400,
+      "y": 4000,
+      "texture": "maps/boss-home-four-crypts-20261213/ground-08-05",
+      "width": 320,
+      "height": 480,
+      "sha256": "f0ac906aff544c1cac9280d2c90f02ac91334fedda827446255163e4e3752b22",
+      "art_source": "host_image",
+      "bytes": 105656
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/tablet",
+      "width": 328,
+      "height": 492,
+      "sha256": "f0563ab3f80ade14dfe1ad95133a61d22ecd614c62aa8e71a03f6300d2cbfe23",
+      "art_source": "host_image",
+      "bytes": 391307
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/flame",
+      "width": 187,
+      "height": 250,
+      "sha256": "c0f302646eac79d744d860f0f4fd274e737203d2c6f634c1667c91f9603ff724",
+      "art_source": "host_image",
+      "bytes": 97498
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/lion",
+      "width": 359,
+      "height": 399,
+      "sha256": "d3ad194ad2bd7830c8f2d2c299c47a44ddfcb55af54822269cb7cf1d2922e65f",
+      "art_source": "host_image",
+      "bytes": 287443
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/wax",
+      "width": 187,
+      "height": 195,
+      "sha256": "d358db91a49550508edefeef84e433e18ab45e4fad6f44abdb554ca32742e814",
+      "art_source": "host_image",
+      "bytes": 62517
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/redDoor",
+      "width": 359,
+      "height": 353,
+      "sha256": "774a047097ee696c1b3c5547511ebe5827eb35243979992e65984930eda7531d",
+      "art_source": "host_image",
+      "bytes": 296121
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/stump",
+      "width": 187,
+      "height": 141,
+      "sha256": "4cc2a7677a5c6b05da6833a581c937e785b1dc372e31f8acbd3c1dfccc394a91",
+      "art_source": "host_image",
+      "bytes": 41026
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/lantern",
+      "width": 187,
+      "height": 282,
+      "sha256": "0a74e5f194ea415979997d16739f6ff51ede3c1db4d0e84ae297ba49a811d3ae",
+      "art_source": "host_image",
+      "bytes": 98571
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/bell",
+      "width": 187,
+      "height": 162,
+      "sha256": "74cab0e4d098e14cd78512edb3bf28aa572c4579abc12d1c11f98dfa1d7cf9d2",
+      "art_source": "host_image",
+      "bytes": 67839
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/minister",
+      "width": 285,
+      "height": 518,
+      "sha256": "b1a38b26fef361cf3155ca22b75aeae9ced207e9fce049434e6b7a36a9d35767",
+      "art_source": "host_image",
+      "bytes": 331855
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/offering",
+      "width": 187,
+      "height": 155,
+      "sha256": "05bd84cbbfbfc34663da9605be1a35bf0d8b90e2903e9bc6841056170edc5410",
+      "art_source": "host_image",
+      "bytes": 57658
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/jars",
+      "width": 187,
+      "height": 154,
+      "sha256": "02e321595619f9f72a9e416eef96aa402841d1dfb187b69529a5212da5b2ecd3",
+      "art_source": "host_image",
+      "bytes": 61784
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/ding",
+      "width": 187,
+      "height": 165,
+      "sha256": "25e823e7040703580e08d0ac95fbb6fc7cc3e6348e4fe0b349e048eb6ad06627",
+      "art_source": "host_image",
+      "bytes": 59922
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/stoneDoor",
+      "width": 359,
+      "height": 328,
+      "sha256": "9d8e84a3bdc3ec6524e7d38e3c13e68401f06a685c242c0e7d69bcb62d57b930",
+      "art_source": "host_image",
+      "bytes": 283060
+    },
+    {
+      "texture": "maps/boss-home-four-crypts-20261213/pillar",
+      "width": 264,
+      "height": 506,
+      "sha256": "2dd9c8f0f04835f9201a3a265f53c67f48fad1ab52926aa8d137c1d79c08bcc5",
+      "art_source": "host_image",
+      "bytes": 313645
+    }
+  ],
+  "mini": "27304c0855efcacb702c360781c858b3f7d859a523deb4e720a94aac72423eb4",
+  "map": "7677daf12ff38ce71ce343e04a456a5b7414540e80155c246d0c41f1afc3d494"
+}

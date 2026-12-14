@@ -1,0 +1,19 @@
+{
+  "description": "小刀开天微信小游戏",
+  "miniprogramRoot": "./",
+  "compileType": "game",
+  "libVersion": "widelyUsed",
+  "appid": "",
+  "projectname": "legend-project",
+  "setting": {
+    "urlCheck": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": false,
+    "enhance": true,
+    "useIsolateContext": true
+  },
+  "packOptions": {
+    "ignore": [{ "type": "folder", "value": "remote" }]
+  }
+}

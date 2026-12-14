@@ -1,0 +1,61 @@
+import { POPUP_THEME, MAP_DIALOG_STYLE } from './PopupTheme';
+import { MapCatalogData, MapDefinition, mapUrl } from './MapCatalog';
+import { PauseController } from './core/ProjectUIState';
+import { SpriteFrame, Texture2D } from 'cc';
+import { loadUI } from './PopupSkin';
+import { MODAL_TEMPLATE_REVISION } from './ModalTemplate';
+
+/** A single map chooser for field maps, safe towns, and the retained test arena. */
+export class MapSelection {
+    private root:HTMLDivElement; private button:HTMLButtonElement; private dialog:HTMLDialogElement;
+    private timer:ReturnType<typeof setInterval>;
+    private disposed=false;
+    readonly ready:Promise<void>;
+    constructor(private game:any,private catalog:MapCatalogData,private current:MapDefinition,private pause:PauseController){
+        this.root=document.createElement('div');this.root.id='project-map-selection';
+        this.root.style.cssText=`position:fixed;left:max(10px,calc(50vw - 28.125vh + 10px));top:${current.mode==='safe'?142:96}px;z-index:79;font:14px GameUI,sans-serif`;
+        this.button=document.createElement('button');this.button.textContent='地图 · '+current.name;this.button.setAttribute('aria-haspopup','dialog');
+        this.button.style.cssText='background:#263c2eed;border:1px solid #8a9a66;border-radius:7px;color:#f5e8bc;padding:9px 12px';
+        this.button.onclick=()=>this.open();
+        if(new URLSearchParams(window.location.search).get('test')==='1')this.root.append(this.button);
+        document.body.append(this.root);
+        this.dialog=document.createElement('dialog');this.dialog.id='project-map-dialog';this.dialog.setAttribute('aria-label','选择地图');
+        this.dialog.style.cssText='box-sizing:border-box;width:min(430px,calc(100vw - 28px));max-height:calc(100dvh - 140px);overflow:visible;padding:0;background:transparent;border:0;color:#5b3113;font:bold 16px/1.6 GameUI,sans-serif;outline:none';
+        this.dialog.style.color=POPUP_THEME.ink;this.dialog.dataset.modalTemplate=MODAL_TEMPLATE_REVISION;
+        const style=document.createElement('style');style.textContent=MAP_DIALOG_STYLE;this.dialog.append(style);
+        const panel=document.createElement('div');panel.className='modal-map-panel';this.dialog.append(panel);
+        const head=document.createElement('div');head.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px';
+        const title=document.createElement('strong');title.textContent='选择地图';title.className='modal-map-title';head.append(title);panel.append(head);
+        const close=document.createElement('button');close.textContent='关闭';close.setAttribute('aria-label','关闭地图选择');close.className='modal-map-close';close.onclick=()=>this.close();panel.append(close);
+        const list=document.createElement('div');list.className='modal-map-list';panel.append(list);
+        this.ready=Promise.all([loadUI(POPUP_THEME.card,SpriteFrame),loadUI(POPUP_THEME.close,SpriteFrame)]).then(frames=>{
+            if(this.disposed)return;
+            frames.forEach((frame,i)=>{const image=(frame.texture as Texture2D).image,url=image.nativeUrl||(image.data as HTMLImageElement)?.src;
+                if(url)this.dialog.style.setProperty(i?'--modal-close':'--modal-panel','url("'+url+'")');});
+        });
+        for(const map of catalog.maps){
+            const link=document.createElement('a');link.href=mapUrl(catalog,map.id,window.location.href);link.dataset.mapId=map.id;
+            link.style.cssText='display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#5b3113;text-decoration:none;padding:12px;margin-top:10px;border:1px solid #c18c3a;border-radius:9px;background:transparent;min-height:44px;box-sizing:border-box';
+            link.style.color=POPUP_THEME.ink;const name=document.createElement('strong');name.textContent=map.name+(map.id===current.id?' · 当前':'');
+            const description=document.createElement('span');description.textContent=map.description;description.style.cssText='display:block;color:#805229;font-size:14px;font-weight:normal';
+            link.append(name,description);
+            if(map.id===current.id){link.setAttribute('aria-current','page');link.onclick=e=>{e.preventDefault();this.close();};}
+            list.append(link);
+        }
+        this.dialog.addEventListener('cancel',e=>{e.preventDefault();this.close();});
+        for(const node of [this.root,this.dialog])for(const event of ['pointerdown','pointerup','pointermove','touchstart','touchmove','touchend'])node.addEventListener(event,e=>e.stopPropagation());
+        for(const event of ['keydown','keyup'])this.dialog.addEventListener(event,e=>e.stopPropagation());
+        document.body.append(this.dialog);
+        this.timer=setInterval(()=>{this.root.hidden=this.pause.inputBlocked&&!this.dialog.open;},100);
+    }
+    open(){
+        if(this.dialog.open||this.pause.inputBlocked)return;
+        this.dialog.showModal();this.pause.setModal('map-selection',true);
+    }
+    close(){
+        if(!this.dialog.open)return;
+        this.dialog.close();this.pause.setModal('map-selection',false);
+        document.getElementById('GameCanvas')?.focus?.();
+    }
+    destroy(){this.disposed=true;clearInterval(this.timer);this.dialog.remove();this.root.remove();this.pause.setModal('map-selection',false);}
+}

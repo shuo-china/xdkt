@@ -1,0 +1,58 @@
+{
+  "revision": "paralysis-ring-drop-20261211",
+  "previousSource": "art-source/effects/tianlong-drop-redder-20261201/source.json",
+  "art_source": "host_image",
+  "tool": "Built-in OpenAI ImageGen",
+  "estimateUsd": null,
+  "generation": {
+    "raw": "art-source/effects/paralysis-ring-drop-20261211/generated.png",
+    "sha256": "26a65d6811e03d7ead95582e7654be4a70544c89585a62ec432db86e505f2e6f",
+    "prompt": "art-source/effects/paralysis-ring-drop-20261211/prompt.txt",
+    "reference": "assets/resources/art/equipment-drop-selected-pillar.png",
+    "apiAttempt": "HTTP 401 expired_secret_key",
+    "rawSize": [
+      1254,
+      1254
+    ]
+  },
+  "treatment": {
+    "runtimeSize": [
+      512,
+      512
+    ],
+    "nativeAlpha": true,
+    "widthScale": 0.92,
+    "normalizedAnchor": [
+      0.48883572567783096,
+      0.7440191387559809
+    ],
+    "alphaBounds": [
+      147,
+      1,
+      346,
+      432
+    ]
+  },
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/equipment-drop-pillar-topheroes.png",
+      "master": "art-source/effects/equipment-drop-pillar-20261102/equipment-drop-pillar-topheroes.png",
+      "sha256": "82adcfa457982e6a57ddc547ff4f4b17a16e3d01279a4d2d46a0841f3bce6898"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-drop-selected-pillar.png",
+      "master": "art-source/effects/equipment-drop-pillar-20261102/equipment-drop-selected-pillar.png",
+      "sha256": "d321f80cacb8640dc9629184b85bf4c6ed59480d488ab5e17cde90e356a59811"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-drop-flow.effect",
+      "master": "art-source/effects/tianlong-drop-redder-20261201/equipment-drop-flow.effect",
+      "sha256": "950656916516f0e3163bcecf15eeb983d07ac3744859616a881f9194bd8e2a4d"
+    },
+    {
+      "runtime": "assets/resources/art/equipment-drop-paralysis-pillar.png",
+      "master": "art-source/effects/paralysis-ring-drop-20261211/equipment-drop-paralysis-pillar.png",
+      "sha256": "6fb6bd388296dcd4bd60f56d075a2143b27e1cf93d88f83fd8302991c65dbae6"
+    }
+  ]
+}

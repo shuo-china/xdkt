@@ -1,0 +1,157 @@
+{
+  "outfitId": "cloth-male-r2-20261028",
+  "defaultId": "cloth-male-r2-20261028",
+  "backAccessory": null,
+  "outfits": [
+    {
+      "id": "cloth-male-r2-20261028",
+      "name": "布衣·男·新稿",
+      "skeleton": "spine/outfits/cloth-male-r2-20261028/human",
+      "backAccessory": null
+    },
+    {
+      "id": "light-armor-male-20261028",
+      "name": "轻型盔甲·男",
+      "skeleton": "spine/outfits/light-armor-male-20261028/human",
+      "backAccessory": null
+    },
+    {
+      "id": "war-god-male-r2-20261028",
+      "name": "战神盔甲·男·新稿2",
+      "skeleton": "spine/outfits/war-god-male-r2-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.9205298013245033,
+          0.9290322580645162
+        ],
+        "displaySize": [
+          151,
+          155
+        ],
+        "rotationOffset": 0,
+        "texture": "art/outfits/war-god-male-r2-20261028/back",
+        "spriteSha256": "3d9d075bf62885aa94f688ef22e1b8da59c6959b241d9cc1d210020bdd561432"
+      }
+    },
+    {
+      "id": "tianmo-male-r3-20261029",
+      "name": "天魔神甲·男·新稿3",
+      "skeleton": "spine/outfits/tianmo-male-r3-20261029/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          45
+        ],
+        "anchor": [
+          0.6397694524495677,
+          0.7033997655334114
+        ],
+        "displaySize": [
+          296,
+          145.52622478386166
+        ],
+        "rotationOffset": 0,
+        "texture": "art/clarity-unified-20261207/outfits/tianmo-male-r3-20261029-back",
+        "spriteSha256": "7690c4354f24693625aad467fd1f09053fdf89cf0792ac06983578da0fbe40df"
+      }
+    },
+    {
+      "id": "thunder-male-r2-20261028",
+      "name": "雷霆战甲·男·新稿",
+      "skeleton": "spine/outfits/thunder-male-r2-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.6777027027027027,
+          0.2491730981256891
+        ],
+        "displaySize": [
+          443.51902173913055,
+          271.80523832256176
+        ],
+        "rotationOffset": 0,
+        "texture": "art/clarity-unified-20261207/outfits/thunder-male-r2-20261028-back",
+        "spriteSha256": "c704686633a57e49204372ad7d6f04eb1b2f6adc94a2516b557e265a01cd362f"
+      }
+    },
+    {
+      "id": "fengtian-armor-male-20261028",
+      "name": "凤天魔甲·男",
+      "skeleton": "spine/outfits/fengtian-armor-male-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.9228215767634855,
+          0.9361880772460117
+        ],
+        "displaySize": [
+          136.58690176322418,
+          135
+        ],
+        "rotationOffset": 0,
+        "texture": "art/clarity-unified-20261207/outfits/fengtian-armor-male-20261028-back",
+        "spriteSha256": "ff06f812efa95aad93f4ec83196636077dd2466662f4f388a95c79af3224433b"
+      }
+    },
+    {
+      "id": "wangzhe-armor-male-20261028",
+      "name": "王者战甲·男",
+      "skeleton": "spine/outfits/wangzhe-armor-male-20261028/human",
+      "backAccessory": {
+        "texture": "art/clarity-unified-20261207/outfits/wangzhe-armor-male-20261028-back",
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.8321263989466754,
+          0.9402347918890075
+        ],
+        "displaySize": [
+          254.11232657417284,
+          156.75
+        ],
+        "rotationOffset": 0,
+        "spriteSha256": "7f8805133e2efbaa8a4e746f34f61bca5bd7a6e07c9cc724d4d987275b0e0042"
+      }
+    },
+    {
+      "id": "tianlong-holy-robe-male-20261028",
+      "name": "天龙圣衣·男",
+      "skeleton": "spine/outfits/tianlong-holy-robe-male-20261028/human",
+      "backAccessory": {
+        "followBone": "archer2",
+        "offset": [
+          -24,
+          65
+        ],
+        "anchor": [
+          0.6205943331029716,
+          0.2960893854748603
+        ],
+        "displaySize": [
+          420,
+          259.77885279889426
+        ],
+        "rotationOffset": 0,
+        "texture": "art/clarity-unified-20261207/outfits/tianlong-holy-robe-male-20261028-back",
+        "spriteSha256": "9b93b6b8fcf311c639497152f8a2970cbf7134a79877b5f3fc27db604fe3021f"
+      }
+    }
+  ]
+}

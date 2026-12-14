@@ -1,0 +1,142 @@
+{
+  "revision": "boss-home-timber-lodge-20261214",
+  "sourceRevision": "boss-home-gate-town-fit-20261214",
+  "sourceMapSha256": "bcf513d1ca06ab2b1df80926a4bea39be70d2d9853fc53fad00fa4c76ebc3620",
+  "mapSha256": "c798c2b7ebd6afce3fbb7facb4f7a43271bb681bb604b206652345ae9deffae4",
+  "source": "host_image",
+  "art_source": "host_image",
+  "route": "image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "originals": "originals/prompts.json",
+  "packing": {
+    "source": [
+      1345,
+      1169
+    ],
+    "sourceSha256": "dec1cb509c9e4425a2e89839220452a723ae27ba30a5a061b06f3b61ebb03a29",
+    "crop": {
+      "left": 18,
+      "top": 28,
+      "width": 1313,
+      "height": 1110
+    },
+    "frame": {
+      "width": 960,
+      "height": 812
+    },
+    "sha256": "5c5851adb535098807f8cc9e4cd67e8735db5d1eb01c83e09f8d64c304c0eb18",
+    "alpha": true,
+    "bytes": 1782444
+  },
+  "markerArt": "existing",
+  "shadowArt": "existing",
+  "gate": {
+    "assetId": "mengzhong-boss-home-gate",
+    "x": 4520.7552,
+    "y": 5356.424,
+    "width": 376,
+    "height": 318.0333333333333,
+    "scale": 0.39166666666666666,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "role": "landmark",
+    "rotation": 0,
+    "flipX": false,
+    "layer": "objects",
+    "depth": 5319.4752,
+    "editorId": "boss-home-gate"
+  },
+  "shadow": {
+    "assetId": "mengzhong-boss-home-gate-shadow",
+    "x": 4549.3312,
+    "y": 5341.424,
+    "width": 419.61600000000004,
+    "height": 101.57371428571429,
+    "scale": 0.8325714285714286,
+    "pivot": [
+      0.5,
+      1
+    ],
+    "role": "ground-detail",
+    "rotation": 0,
+    "flipX": false,
+    "layer": "rear",
+    "depth": 5333.424
+  },
+  "collisionCells": {
+    "oldBox": [
+      272,
+      331,
+      286,
+      335
+    ],
+    "foundation": [
+      273,
+      330,
+      293,
+      334
+    ],
+    "stairs": [
+      276,
+      334,
+      290,
+      335
+    ],
+    "endExclusive": true
+  },
+  "replaces": {
+    "texture": "maps/boss-home-gate-town-fit-20261214/gate",
+    "width": 768,
+    "height": 755,
+    "sha256": "9147ab8ab428d1e2bc2a30a788490f980c096aae0746c328b6a1140725d8a30f"
+  },
+  "active": {
+    "texture": "maps/boss-home-timber-lodge-20261214/gate",
+    "width": 960,
+    "height": 812,
+    "sha256": "5c5851adb535098807f8cc9e4cd67e8735db5d1eb01c83e09f8d64c304c0eb18"
+  },
+  "references": [
+    {
+      "file": "Project/assets/resources/maps/clarity-unified-20261207/mengzhong/subject-smith-building.png",
+      "sha256": "2ca620e1a2fc6c694989bba23b0dcba3317f699493500dd25acf7730e952feae"
+    },
+    {
+      "file": "Project/assets/resources/maps/clarity-unified-20261207/mengzhong/weapon-storefront.png",
+      "sha256": "f40f9437a214db41f86aafbeea67063a16c39549428df5db377b0066e630f599"
+    },
+    {
+      "file": "outputs/boss-home-gate-town-fit-20261214/forge-detail.png",
+      "sha256": "a1bc49d3409110dd65ca3d511031b443d393ccf911c45a8778d248199629fe22"
+    }
+  ],
+  "files": [
+    {
+      "path": "art-source/maps/boss-home-timber-lodge-20261214/originals/timber.png",
+      "sha256": "dec1cb509c9e4425a2e89839220452a723ae27ba30a5a061b06f3b61ebb03a29"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-timber-lodge-20261214/gate.png",
+      "sha256": "5c5851adb535098807f8cc9e4cd67e8735db5d1eb01c83e09f8d64c304c0eb18"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-timber-lodge-20261214/gate.png.meta",
+      "sha256": "ff7074e20bdfd6018487aeab17454f83c3f4d50030ca5b61aa78e46fc9ca5875"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-timber-lodge-20261214.meta",
+      "sha256": "66dc5d39d792af21fcba79c7f672383f0bc3df41a41e3c811026785d2d0d9183"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-approved-service-icons-20261205/boss-home.png",
+      "sha256": "a36a0b5f689658af1d1854540db3a224fa619f32562561925de6320db319209d"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-rising-dragon-20261210/ranking-ground-shadow.png",
+      "sha256": "2b3a579d8355b1bedc3ad290c67360e695db82eeb3f26e3fb4dced34f3768fe8"
+    }
+  ]
+}

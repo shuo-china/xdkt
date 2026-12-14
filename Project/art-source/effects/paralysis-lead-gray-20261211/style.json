@@ -1,0 +1,71 @@
+{
+  "name": "麻痹持续态 · 02 铅灰",
+  "status": "用户确认",
+  "approvedOn": "2026-12-11",
+  "scope": "麻痹持续期间，角色及随身武器保持触发姿势，静态铅灰着色，无电纹、粒子或闪烁。",
+  "preview": "lead-gray.png",
+  "previewSha256": "3f163b179d1d0f38659f5bad57e5dab17ad6d296112677bfc5666d55b189c57d",
+  "colorMapping": {
+    "input": "未预乘的 sRGB 字节值（0–255）",
+    "luminance": "Pillow ImageOps.grayscale (BT.601 luma)",
+    "weightsRGB": [
+      0.299,
+      0.587,
+      0.114
+    ],
+    "stops": [
+      {
+        "luma": 0,
+        "rgb": [
+          20,
+          23,
+          29
+        ]
+      },
+      {
+        "luma": 60,
+        "rgb": [
+          66,
+          73,
+          85
+        ]
+      },
+      {
+        "luma": 132,
+        "rgb": [
+          138,
+          148,
+          155
+        ]
+      },
+      {
+        "luma": 195,
+        "rgb": [
+          199,
+          208,
+          208
+        ]
+      },
+      {
+        "luma": 255,
+        "rgb": [
+          235,
+          238,
+          233
+        ]
+      }
+    ],
+    "interpolation": "在相邻节点之间逐通道线性插值，取最近整数字节（Python round）。",
+    "opacity": "沿用原图 alpha"
+  },
+  "previewActor": {
+    "atlas": "assets/resources/spine/orc-frames/OrcFrames.png",
+    "region": "attack_003",
+    "cropXYWH": [
+      462,
+      346,
+      182,
+      161
+    ]
+  }
+}

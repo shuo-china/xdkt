@@ -1,0 +1,28 @@
+{
+  "maps": [
+    {
+      "id": "unknownHall",
+      "name": "未知暗殿",
+      "resource": "data/maps/unknown-hall",
+      "minimapTexture": "art/combat-minimap/unknown-hall",
+      "mode": "field",
+      "previewOnly": true,
+      "description": "赤岩六环相连，中央沙地可直接穿行。",
+      "background": [26, 39, 44]
+    },
+    {
+      "id": "bossHome",
+      "name": "BOSS之家",
+      "resource": "data/maps/boss-home",
+      "minimapTexture": "art/combat-minimap/boss-home",
+      "mode": "field",
+      "previewOnly": true,
+      "description": "林间猎场。沿四湖小径寻找十个首领，不刷新普通怪物。",
+      "background": [
+        24,
+        47,
+        37
+      ]
+    }
+  ]
+}

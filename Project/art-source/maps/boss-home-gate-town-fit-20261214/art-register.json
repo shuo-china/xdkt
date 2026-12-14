@@ -1,0 +1,97 @@
+{
+  "revision": "boss-home-gate-town-fit-20261214",
+  "sourceRevision": "boss-home-plaza-gate-20261214",
+  "sourceMapSha256": "e77c1eb724b36f960ca8c012644c909a99987f0b0c0693594fd4bb548a5704ae",
+  "mapSha256": "bcf513d1ca06ab2b1df80926a4bea39be70d2d9853fc53fad00fa4c76ebc3620",
+  "source": "host_image",
+  "route": "image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "originals": "originals/prompts.json",
+  "packing": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceSha256": "4c4cc985896169d9d315d8378dcb61be7e9fa0a0dc9258db6d66b594da0b6063",
+    "crop": {
+      "left": 23,
+      "top": 9,
+      "width": 1209,
+      "height": 1237
+    },
+    "frame": {
+      "width": 768,
+      "height": 755
+    },
+    "sha256": "9147ab8ab428d1e2bc2a30a788490f980c096aae0746c328b6a1140725d8a30f",
+    "alpha": true,
+    "bytes": 1205881
+  },
+  "markerArt": "existing",
+  "shadowArt": "existing",
+  "shadowOffsetSourcePixels": [
+    0,
+    6
+  ],
+  "replaces": {
+    "texture": "maps/boss-home-plaza-gate-20261214/gate",
+    "width": 768,
+    "height": 755,
+    "sha256": "5455ca9b02e446e287af166f96e857f1d8c2922e3ef81ab228e1e8a39dbdb6ea"
+  },
+  "active": {
+    "texture": "maps/boss-home-gate-town-fit-20261214/gate",
+    "width": 768,
+    "height": 755,
+    "sha256": "9147ab8ab428d1e2bc2a30a788490f980c096aae0746c328b6a1140725d8a30f"
+  },
+  "references": [
+    {
+      "file": "Project/assets/resources/maps/boss-home-plaza-gate-20261214/gate.png",
+      "sha256": "5455ca9b02e446e287af166f96e857f1d8c2922e3ef81ab228e1e8a39dbdb6ea"
+    },
+    {
+      "file": "Project/assets/resources/maps/clarity-unified-20261207/mengzhong/tailor-building.png",
+      "sha256": "0af6b9c9de2b05c64db1e25d16f8d6ce2c7f08d613ad6c564d0e37874650e46b"
+    },
+    {
+      "file": "Project/assets/resources/maps/clarity-unified-20261207/mengzhong/subject-smith-building.png",
+      "sha256": "2ca620e1a2fc6c694989bba23b0dcba3317f699493500dd25acf7730e952feae"
+    },
+    {
+      "file": "Project/assets/resources/art/mengzhong-rising-dragon-20261210/rising-dragon.png",
+      "sha256": "4a512e060efa14d769a91012e8a2940c9dca9e1d1e36e09b97660fbfd958e8dd"
+    },
+    {
+      "file": "outputs/boss-home-public-popup-20261214/h5-gate-390.png",
+      "sha256": "76b757b97b7de3c56e2d423f00fc4d683ef0975d011cdff46d98431518929aff"
+    }
+  ],
+  "files": [
+    {
+      "path": "art-source/maps/boss-home-gate-town-fit-20261214/originals/gate.png",
+      "sha256": "4c4cc985896169d9d315d8378dcb61be7e9fa0a0dc9258db6d66b594da0b6063"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-town-fit-20261214/gate.png",
+      "sha256": "9147ab8ab428d1e2bc2a30a788490f980c096aae0746c328b6a1140725d8a30f"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-town-fit-20261214/gate.png.meta",
+      "sha256": "fa354fa42f23ac18af7a2ff655a609a7840968d8c6b99570d672174add74af0b"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-gate-town-fit-20261214.meta",
+      "sha256": "6963f4b056e9a3d19b4f8e64e3f19646e9077651821c9be34c2f24436bf58e23"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-approved-service-icons-20261205/boss-home.png",
+      "sha256": "a36a0b5f689658af1d1854540db3a224fa619f32562561925de6320db319209d"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-rising-dragon-20261210/ranking-ground-shadow.png",
+      "sha256": "2b3a579d8355b1bedc3ad290c67360e695db82eeb3f26e3fb4dced34f3768fe8"
+    }
+  ]
+}

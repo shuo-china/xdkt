@@ -1,0 +1,15 @@
+{
+  "platform": "wechatgame",
+  "buildPath": "project://build",
+  "outputName": "wechatgame",
+  "debug": false,
+  "md5Cache": true,
+  "server": "https://api.linyunzhi.net/wechatgame/",
+  "startScene": "f01b4c8b-081a-43c0-8c21-20df5e761002",
+  "scenes": [
+    { "url": "db://assets/scenes/Forest.scene", "uuid": "f01b4c8b-081a-43c0-8c21-20df5e761002" }
+  ],
+  "packages": {
+    "wechatgame": { "orientation": "portrait", "appid": "wx3dd63318911f5012" }
+  }
+}

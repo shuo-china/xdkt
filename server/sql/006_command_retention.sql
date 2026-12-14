@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS game_v2_command_window (
+  id TINYINT UNSIGNED NOT NULL PRIMARY KEY,
+  closed_through INT UNSIGNED NOT NULL
+) ENGINE=InnoDB;

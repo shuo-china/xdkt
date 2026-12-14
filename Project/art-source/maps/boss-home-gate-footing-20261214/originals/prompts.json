@@ -1,0 +1,16 @@
+{
+  "source": "host_image",
+  "route": "image_gen",
+  "art_source": "host_image",
+  "model": null,
+  "estimateUsd": null,
+  "original": "footing.png",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "outputs/boss-home-gate-town-fit-20261214/gate-detail.png",
+    "Project/assets/resources/maps/mengzhong-warm-daylight-20261205/floor-10.png",
+    "Project/assets/resources/maps/clarity-unified-20261207/props-3x/mengzhong-warm-daylight-20261205__field-grass-1_164x66.png",
+    "Project/assets/resources/maps/clarity-unified-20261207/props-3x/mengzhong-warm-daylight-20261205__field-rock_173x115.png"
+  ],
+  "prompt": "Paint ONE isolated ultra-wide transparent ground detail decal for an existing hand-painted Chinese RPG town, designed for layering right where the two stone foundations of a gate would touch the pavement. We already have the gate, steps and pavement. ONLY paint the tiny bits of weathering and rubble at TWO corners of the footprint. The gate and road themselves must be INVISIBLE and NOT in the output. Reference 1 shows where we will place the ground detail, 2 is the existing floor which must remain visible through all the gaps, refs 3 and 4 show the muted warm colors and simple painting style of the grass and stone. \n\nTransparent wide landscape image. Strict asset layout: two DIFFERENT separated, VERY low little flat patches of worn grit and short grass on a SINGLE horizontal baseline, a LEFT footing cluster at 18% of image width and a RIGHT footing cluster at 82% of image width. Each should be wider than tall, a feathered very flat little smudge of dusty warm khaki soil speckled with a handful of small chipped warm greige stone flakes, a few very short muted olive and ochre blades and moss tiny tufts emerging from a THIN dark irregular contact crevice. One little sprig at the far outer left catches light; at the right a flatter scattering of two or three little stones and only sparse short grass on the outer right. Left and right streaks of dirt and crumbs trail horizontally INWARD, fading to almost nothing. Whole middle 42% width fully TRANSPARENT, for unseen steps. Left and right patches at same height. Occupy one narrow horizontal band in the middle, like this: a thin low streak of detail on left, a wide gap, then a thinner low patch on right. NO vertical stacking.\n\nSlightly elevated top-down view as in the game, dusty warm grey-brown and olive colors, soft daylight from upper left. Rounded hand-painted simple clusters and clean edges on stones, matte informal stroke shapes, shallow translucent soft ochre ambient shadow at their feet. Very understated organic details, designed to render at tiny 50-pixel wide scale each. No large bushes, no boulders, NO chunks of floor, NO stairs, NO foundation blocks, NO pavers, NO building, NO pillars, no grass-covered island, no tile, no character, UI or text. No background at all, pure alpha transparency including between the two and around edges. Output only this small game environment garnish."
+}

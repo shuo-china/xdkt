@@ -1,0 +1,879 @@
+{
+  "id": "niumoGuard",
+  "atlasSize": [
+    4091,
+    2329
+  ],
+  "atlasPages": 1,
+  "canvasWH": [
+    1276,
+    729
+  ],
+  "nativeScale": 1,
+  "anchorCanvasXY": [
+    570,
+    683
+  ],
+  "counts": {
+    "idle": 12,
+    "move": 12,
+    "attack": 12,
+    "die": 8,
+    "hurt": 1
+  },
+  "durations": {
+    "idle": 1.8,
+    "move": 0.96,
+    "attack": 1.0,
+    "die": 1.2,
+    "hurt": 0.35
+  },
+  "previewBoundsSuggestion": [
+    -307,
+    -4,
+    349,
+    596
+  ],
+  "entries": [
+    {
+      "name": "idle_000",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\000.png",
+      "sourceSha256": "60f6e87be4a4e10ffc0eef4ea3f1e3d902eb96503a60eeb99f985115762411d0",
+      "startMs": 0,
+      "durationMs": 150,
+      "atlasXYWH": [
+        3,
+        598,
+        422,
+        440
+      ],
+      "bounds": [
+        410,
+        243,
+        832,
+        683
+      ]
+    },
+    {
+      "name": "idle_001",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\001.png",
+      "sourceSha256": "fd74e05d8a5f6322228880b95257e00b8c70599d434436cc3eafc5659a223f69",
+      "startMs": 150,
+      "durationMs": 150,
+      "atlasXYWH": [
+        2965,
+        598,
+        422,
+        435
+      ],
+      "bounds": [
+        410,
+        247,
+        832,
+        682
+      ]
+    },
+    {
+      "name": "idle_002",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\002.png",
+      "sourceSha256": "ef120043f66ff5c7489dec15143ddb9610785b7514dc20d01f80cd18e4eb3654",
+      "startMs": 300,
+      "durationMs": 150,
+      "atlasXYWH": [
+        1289,
+        1044,
+        420,
+        432
+      ],
+      "bounds": [
+        410,
+        250,
+        830,
+        682
+      ]
+    },
+    {
+      "name": "idle_003",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\003.png",
+      "sourceSha256": "230b6d5248893bb9cc7984da294abd2969de152335380d5b366dff1a55e78773",
+      "startMs": 450,
+      "durationMs": 150,
+      "atlasXYWH": [
+        2821,
+        3,
+        430,
+        441
+      ],
+      "bounds": [
+        406,
+        241,
+        836,
+        682
+      ]
+    },
+    {
+      "name": "idle_004",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\004.png",
+      "sourceSha256": "9ddb2c8004bee574f88dfe595743f13a867112a21da365d3f8d3c60e49db37d0",
+      "startMs": 600,
+      "durationMs": 150,
+      "atlasXYWH": [
+        3257,
+        3,
+        430,
+        441
+      ],
+      "bounds": [
+        406,
+        241,
+        836,
+        682
+      ]
+    },
+    {
+      "name": "idle_005",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\005.png",
+      "sourceSha256": "5b913adbef170cacf43d8c56a309fc71922acca81df4ab851c3e450cd0f16ded",
+      "startMs": 750,
+      "durationMs": 150,
+      "atlasXYWH": [
+        859,
+        1044,
+        424,
+        434
+      ],
+      "bounds": [
+        410,
+        248,
+        834,
+        682
+      ]
+    },
+    {
+      "name": "idle_006",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\006.png",
+      "sourceSha256": "748949e822aef432680ee6980e88e77081562f75212b8c2add2fa02574e0eb35",
+      "startMs": 900,
+      "durationMs": 150,
+      "atlasXYWH": [
+        1715,
+        1044,
+        420,
+        432
+      ],
+      "bounds": [
+        410,
+        250,
+        830,
+        682
+      ]
+    },
+    {
+      "name": "idle_007",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\007.png",
+      "sourceSha256": "d85532408530a5fa2fff4f7e55200b9a4ee023d7965d8d53fca8722c5e70d417",
+      "startMs": 1050,
+      "durationMs": 150,
+      "atlasXYWH": [
+        431,
+        598,
+        424,
+        439
+      ],
+      "bounds": [
+        410,
+        243,
+        834,
+        682
+      ]
+    },
+    {
+      "name": "idle_008",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\008.png",
+      "sourceSha256": "a0dc612f5e242f4dfa702cc712d6964061191bf6d0eeb9d6e7afb8f22c78fa34",
+      "startMs": 1200,
+      "durationMs": 150,
+      "atlasXYWH": [
+        861,
+        598,
+        424,
+        439
+      ],
+      "bounds": [
+        410,
+        243,
+        834,
+        682
+      ]
+    },
+    {
+      "name": "idle_009",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\009.png",
+      "sourceSha256": "cfaf87d066cedb435577fa53059022fed74ec43e4d99f5583dc46c23cd7d1d15",
+      "startMs": 1350,
+      "durationMs": 150,
+      "atlasXYWH": [
+        3393,
+        598,
+        424,
+        435
+      ],
+      "bounds": [
+        410,
+        247,
+        834,
+        682
+      ]
+    },
+    {
+      "name": "idle_010",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\010.png",
+      "sourceSha256": "287eaa54149c17470b8318d0deb43496e4eaa97f02f8f3a9d9a61b0d5374c272",
+      "startMs": 1500,
+      "durationMs": 150,
+      "atlasXYWH": [
+        3,
+        1044,
+        422,
+        435
+      ],
+      "bounds": [
+        410,
+        247,
+        832,
+        682
+      ]
+    },
+    {
+      "name": "idle_011",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\idle\\011.png",
+      "sourceSha256": "4a45b4659ff61fd46845e3ae450c17d166b60552b7648fd530db766d2237e0f7",
+      "startMs": 1650,
+      "durationMs": 150,
+      "atlasXYWH": [
+        431,
+        1044,
+        422,
+        435
+      ],
+      "bounds": [
+        410,
+        247,
+        832,
+        682
+      ]
+    },
+    {
+      "name": "move_000",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\000.png",
+      "sourceSha256": "95820748a859559209d652eac981da52b6156cf4b03b3519591121b8403f89c6",
+      "startMs": 0,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2134,
+        598,
+        404,
+        436
+      ],
+      "bounds": [
+        407,
+        250,
+        811,
+        686
+      ]
+    },
+    {
+      "name": "move_001",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\001.png",
+      "sourceSha256": "227562e6622c1e404e749138ee2a9fd6bcf986a80c0bc87f6c193210ed96294d",
+      "startMs": 80,
+      "durationMs": 80,
+      "atlasXYWH": [
+        1291,
+        598,
+        408,
+        439
+      ],
+      "bounds": [
+        407,
+        247,
+        815,
+        686
+      ]
+    },
+    {
+      "name": "move_002",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\002.png",
+      "sourceSha256": "57881e4b320dba062e7cc95fe19fe55be06650f2a738580bbee39e30bcf8de27",
+      "startMs": 160,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2402,
+        3,
+        413,
+        443
+      ],
+      "bounds": [
+        408,
+        243,
+        821,
+        686
+      ]
+    },
+    {
+      "name": "move_003",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\003.png",
+      "sourceSha256": "119f57baa48b5f893e1283871835f6df93f0321255191da8bb5aa8668e9e3560",
+      "startMs": 240,
+      "durationMs": 80,
+      "atlasXYWH": [
+        1976,
+        3,
+        420,
+        444
+      ],
+      "bounds": [
+        411,
+        240,
+        831,
+        684
+      ]
+    },
+    {
+      "name": "move_004",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\004.png",
+      "sourceSha256": "351dbd46503d05f83b04967d0b8e411abe02a64ca19b2c19a274ae663c70ffec",
+      "startMs": 320,
+      "durationMs": 80,
+      "atlasXYWH": [
+        1705,
+        598,
+        423,
+        439
+      ],
+      "bounds": [
+        413,
+        243,
+        836,
+        682
+      ]
+    },
+    {
+      "name": "move_005",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\005.png",
+      "sourceSha256": "fb195cdfe7c8ea8174b79161644344f6d906752c576bccfa2e6a0707572945c0",
+      "startMs": 400,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2967,
+        1044,
+        427,
+        430
+      ],
+      "bounds": [
+        414,
+        249,
+        841,
+        679
+      ]
+    },
+    {
+      "name": "move_006",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\006.png",
+      "sourceSha256": "5c187017ac8a0d70d8c9a9412d0f6ede14fa3635cc225fadc4009262cc1ec54e",
+      "startMs": 480,
+      "durationMs": 80,
+      "atlasXYWH": [
+        1712,
+        1485,
+        427,
+        426
+      ],
+      "bounds": [
+        414,
+        252,
+        841,
+        678
+      ]
+    },
+    {
+      "name": "move_007",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\007.png",
+      "sourceSha256": "cbcf7f12ec05ec3bcb741cecbf6d7bf6a3b45544cc978ae13c9053d0bde7f9e3",
+      "startMs": 560,
+      "durationMs": 80,
+      "atlasXYWH": [
+        3,
+        1485,
+        425,
+        428
+      ],
+      "bounds": [
+        414,
+        250,
+        839,
+        678
+      ]
+    },
+    {
+      "name": "move_008",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\008.png",
+      "sourceSha256": "5286906f8568553f8959837667fab1627c2177671d8fb116eb718f2f4a2c30b4",
+      "startMs": 640,
+      "durationMs": 80,
+      "atlasXYWH": [
+        3400,
+        1044,
+        421,
+        430
+      ],
+      "bounds": [
+        413,
+        246,
+        834,
+        676
+      ]
+    },
+    {
+      "name": "move_009",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\009.png",
+      "sourceSha256": "41872cac6f658770ad9f7d726bcd590e425cdd4a3ba4cd61263edab69c2ad4a7",
+      "startMs": 720,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2544,
+        598,
+        415,
+        436
+      ],
+      "bounds": [
+        411,
+        240,
+        826,
+        676
+      ]
+    },
+    {
+      "name": "move_010",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\010.png",
+      "sourceSha256": "cb8c9ef322c5392a366f03bcea3b11e3134af588ad5d40e9a77860497e32f76c",
+      "startMs": 800,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2141,
+        1044,
+        409,
+        432
+      ],
+      "bounds": [
+        410,
+        242,
+        819,
+        674
+      ]
+    },
+    {
+      "name": "move_011",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\move\\011.png",
+      "sourceSha256": "d1f0c7815d59be96be0fb99d63e5d948dcc5cad00a88b7721eb0d4bdf252fce4",
+      "startMs": 880,
+      "durationMs": 80,
+      "atlasXYWH": [
+        2556,
+        1044,
+        405,
+        431
+      ],
+      "bounds": [
+        408,
+        246,
+        813,
+        677
+      ]
+    },
+    {
+      "name": "attack_000",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\000.png",
+      "sourceSha256": "eddc1b4c56f982e6420eebd405f2b5ac1ff0761dd3b48e987b6bc7cf52a59745",
+      "startMs": 0,
+      "durationMs": 70,
+      "atlasXYWH": [
+        2145,
+        1485,
+        418,
+        423
+      ],
+      "bounds": [
+        416,
+        253,
+        834,
+        676
+      ]
+    },
+    {
+      "name": "attack_001",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\001.png",
+      "sourceSha256": "6b5574735d59d7ddd9a5216d43f125e1d373e00c2b6f1fbb80d523f5670495ee",
+      "startMs": 70,
+      "durationMs": 70,
+      "atlasXYWH": [
+        2569,
+        1485,
+        427,
+        421
+      ],
+      "bounds": [
+        422,
+        255,
+        849,
+        676
+      ]
+    },
+    {
+      "name": "attack_002",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\002.png",
+      "sourceSha256": "91a938173956e6a4e2aa4b8804bc8564bdb774ce29384561e8508ec86f0948fa",
+      "startMs": 140,
+      "durationMs": 70,
+      "atlasXYWH": [
+        1627,
+        3,
+        343,
+        532
+      ],
+      "bounds": [
+        442,
+        144,
+        785,
+        676
+      ]
+    },
+    {
+      "name": "attack_003",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\003.png",
+      "sourceSha256": "fd78102aff763b0cb2823de92d6ca2b483acae7b58e2355eb408193064dcdf44",
+      "startMs": 210,
+      "durationMs": 70,
+      "atlasXYWH": [
+        3,
+        3,
+        392,
+        589
+      ],
+      "bounds": [
+        299,
+        87,
+        691,
+        676
+      ]
+    },
+    {
+      "name": "attack_004",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\004.png",
+      "sourceSha256": "2c8e2592830cb5a4bc03d62e8b8475d233750822cbda02078a6d9f678432d37d",
+      "startMs": 280,
+      "durationMs": 50,
+      "atlasXYWH": [
+        1193,
+        3,
+        428,
+        536
+      ],
+      "bounds": [
+        263,
+        140,
+        691,
+        676
+      ]
+    },
+    {
+      "name": "attack_005",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\005.png",
+      "sourceSha256": "69fac24297242379f03b3b68ecb006e3987770b797c63cd5f1e0dfe605415f2d",
+      "startMs": 330,
+      "durationMs": 30,
+      "atlasXYWH": [
+        401,
+        3,
+        382,
+        576
+      ],
+      "bounds": [
+        313,
+        100,
+        695,
+        676
+      ]
+    },
+    {
+      "name": "attack_006",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\006.png",
+      "sourceSha256": "e26c6ccd7a02affc827fbb309c2e4b705cb1e8ca21892e9cef51f3ab7ab71008",
+      "startMs": 360,
+      "durationMs": 20,
+      "atlasXYWH": [
+        789,
+        3,
+        398,
+        537
+      ],
+      "bounds": [
+        396,
+        139,
+        794,
+        676
+      ]
+    },
+    {
+      "name": "attack_007",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\007.png",
+      "sourceSha256": "7fcc4dec6e70eb2cece8c9e242ca631c2154aea6c92988cbc204adf96d5a4cf7",
+      "startMs": 380,
+      "durationMs": 20,
+      "atlasXYWH": [
+        3392,
+        1485,
+        530,
+        411
+      ],
+      "bounds": [
+        389,
+        265,
+        919,
+        676
+      ]
+    },
+    {
+      "name": "attack_008",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\008.png",
+      "sourceSha256": "9c3e4d5d41481fa2621cee0b57f76ae7ba7dfabe5393e48a5e8f6ff0100af2dd",
+      "startMs": 400,
+      "durationMs": 150,
+      "atlasXYWH": [
+        3,
+        1919,
+        504,
+        407
+      ],
+      "bounds": [
+        408,
+        269,
+        912,
+        676
+      ]
+    },
+    {
+      "name": "attack_009",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\009.png",
+      "sourceSha256": "030209a93b0b431a27217183b0c869267b839397d4e6f4a52b0429bd9e0d907b",
+      "startMs": 550,
+      "durationMs": 150,
+      "atlasXYWH": [
+        434,
+        1485,
+        420,
+        427
+      ],
+      "bounds": [
+        414,
+        249,
+        834,
+        676
+      ]
+    },
+    {
+      "name": "attack_010",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\010.png",
+      "sourceSha256": "cb61ff553821e9837653669bf7e50f68537b50115da6b942513c40085c7d8d6f",
+      "startMs": 700,
+      "durationMs": 150,
+      "atlasXYWH": [
+        860,
+        1485,
+        420,
+        427
+      ],
+      "bounds": [
+        414,
+        249,
+        834,
+        676
+      ]
+    },
+    {
+      "name": "attack_011",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\attack\\011.png",
+      "sourceSha256": "383125cc54e2f673856805c309325bc03fd07029156a6a4de5e782b637aea5d4",
+      "startMs": 850,
+      "durationMs": 150,
+      "atlasXYWH": [
+        1286,
+        1485,
+        420,
+        427
+      ],
+      "bounds": [
+        414,
+        249,
+        834,
+        676
+      ]
+    },
+    {
+      "name": "die_000",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\000.png",
+      "sourceSha256": "ecd05103287fde22386abf675352d0a9020a6bb97fcbcd59699e09862ca1ee2e",
+      "startMs": 0,
+      "durationMs": 120,
+      "atlasXYWH": [
+        3693,
+        3,
+        395,
+        441
+      ],
+      "bounds": [
+        435,
+        242,
+        830,
+        683
+      ]
+    },
+    {
+      "name": "die_001",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\001.png",
+      "sourceSha256": "f65a072ffef1e1cb2ce54b87de37f9996a06c9519e7da1860b3ef84d9ebb18a4",
+      "startMs": 120,
+      "durationMs": 120,
+      "atlasXYWH": [
+        3002,
+        1485,
+        384,
+        415
+      ],
+      "bounds": [
+        437,
+        268,
+        821,
+        683
+      ]
+    },
+    {
+      "name": "die_002",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\002.png",
+      "sourceSha256": "15715e9422b87c8cb78a757dd526b5b4562e645823485a1e21b84106ef7fd704",
+      "startMs": 240,
+      "durationMs": 120,
+      "atlasXYWH": [
+        513,
+        1919,
+        387,
+        394
+      ],
+      "bounds": [
+        429,
+        288,
+        816,
+        682
+      ]
+    },
+    {
+      "name": "die_003",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\003.png",
+      "sourceSha256": "53cc85d64be51d188a39ede568ebb09f19d47f5bbc0710d52d2d89c85e0fec57",
+      "startMs": 360,
+      "durationMs": 120,
+      "atlasXYWH": [
+        906,
+        1919,
+        399,
+        358
+      ],
+      "bounds": [
+        417,
+        324,
+        816,
+        682
+      ]
+    },
+    {
+      "name": "die_004",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\004.png",
+      "sourceSha256": "02704ade018bb0a56a4df3019d36936bdd09c01ad0d01221db0f2da1bcfac8f9",
+      "startMs": 480,
+      "durationMs": 120,
+      "atlasXYWH": [
+        1311,
+        1919,
+        416,
+        342
+      ],
+      "bounds": [
+        399,
+        338,
+        815,
+        680
+      ]
+    },
+    {
+      "name": "die_005",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\005.png",
+      "sourceSha256": "65fef2c150d8e2600bb131d25165ee39d1d9fa55a0e14a69d25ab6647bb68514",
+      "startMs": 600,
+      "durationMs": 120,
+      "atlasXYWH": [
+        1733,
+        1919,
+        439,
+        274
+      ],
+      "bounds": [
+        372,
+        404,
+        811,
+        678
+      ]
+    },
+    {
+      "name": "die_006",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\006.png",
+      "sourceSha256": "48f084d7bc7d7dbf1fb586c6678b29627cf7eec055d074644413b432f92b7726",
+      "startMs": 720,
+      "durationMs": 120,
+      "atlasXYWH": [
+        2178,
+        1919,
+        468,
+        210
+      ],
+      "bounds": [
+        359,
+        475,
+        827,
+        685
+      ]
+    },
+    {
+      "name": "die_007",
+      "source": "D:\\art-output\\niumo-guard-runtime-20261111\\prepared\\die\\007.png",
+      "sourceSha256": "fea3268297b6d9f11d6d30f34d85c8f69cd8fd5a669e8f2e1e5e5d74b511d575",
+      "startMs": 840,
+      "durationMs": 360,
+      "atlasXYWH": [
+        2652,
+        1919,
+        467,
+        175
+      ],
+      "bounds": [
+        363,
+        512,
+        830,
+        687
+      ]
+    }
+  ],
+  "runtimeAttackTimeScale": 1,
+  "attackContactSeconds": 0.4,
+  "heightSource": "mon21 D3 1110 alpha110x4=440",
+  "publicationPerformed": false
+}

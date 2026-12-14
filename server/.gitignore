@@ -1,0 +1,15 @@
+node_modules/
+dist/
+/data/
+/backups/
+/logs/
+/secrets/
+/web.config
+/deploy/web.config
+/coverage/
+*.sql
+!/sql/[0-9][0-9][0-9]_*.sql
+.env
+.env.*
+!.env.example
+*.log

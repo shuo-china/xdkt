@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "ring-paralysis",
+    "name": "麻痹戒指",
+    "requiredLevel": 16,
+    "kind": "ring",
+    "equipId": "paralysis",
+    "texture": "art/backpack/redesign-20261110/ring-paralysis",
+    "width": 512,
+    "height": 512,
+    "displayRotation": 0,
+    "rank": 16,
+    "tier": "特戒",
+    "attack": [
+      0,
+      1
+    ],
+    "displayOffset": [
+      0,
+      0
+    ],
+    "iconCanvasSize": 512,
+    "dropIconScale": 0.55
+  },
+  "approvedForRuntime": true,
+  "approvedFile": "approved.png",
+  "selectedAssetSha256": "cc8ed5dd21a6b78ee9722c52e7fbbea514a034d69f90cb93ea7f39dbfe9af1a7",
+  "runtimeAlphaBounds": [
+    57,
+    58,
+    451,
+    457
+  ],
+  "outputSize": [
+    216.70000000000002,
+    219.45000000000002
+  ],
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/backpack/redesign-20261110/ring-paralysis.png",
+      "master": "art-source/accessories/paralysis-ring/inventory-512.png",
+      "sha256": "2afa462629ce2b4451df577769a51c579b928a5b283b95b76c9d06e13bf635cd"
+    }
+  ]
+}

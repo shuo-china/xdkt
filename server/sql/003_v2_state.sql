@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS game_role_v2_state (
+  role_id INT UNSIGNED NOT NULL,
+  domain_id TINYINT UNSIGNED NOT NULL,
+  entity_key VARBINARY(240) NOT NULL,
+  ordinal INT UNSIGNED NOT NULL,
+  payload MEDIUMTEXT NOT NULL,
+  PRIMARY KEY (role_id, domain_id, entity_key),
+  CONSTRAINT fk_v2_role FOREIGN KEY (role_id) REFERENCES game_role(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS game_v2_command (
+  command_id BINARY(16) NOT NULL PRIMARY KEY,
+  expires_at INT UNSIGNED NOT NULL,
+  result MEDIUMBLOB NULL
+) ENGINE=InnoDB;

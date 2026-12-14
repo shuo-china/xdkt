@@ -1,0 +1,49 @@
+{
+  "revision": "boss-home-plaza-gate-20261214",
+  "sourceRevision": "mengzhong-depth-20261213",
+  "mapSha256": "e77c1eb724b36f960ca8c012644c909a99987f0b0c0693594fd4bb548a5704ae",
+  "source": "host_image",
+  "route": "image_gen",
+  "model": null,
+  "estimateUsd": null,
+  "originals": "originals/prompts.json",
+  "markerSource": "../outputs/boss-home-icon-concepts-20261214/png/01-crimson-160.png",
+  "markerArt": "existing",
+  "markerPrompt": "originals/icon-prompts.json",
+  "shadowArt": "existing",
+  "shadowSource": "art/mengzhong-rising-dragon-20261210/ranking-ground-shadow",
+  "wardenUsage": "alternate offline preview only",
+  "cells": {
+    "cols": [
+      272,
+      286
+    ],
+    "rows": [
+      331,
+      335
+    ],
+    "endExclusive": true
+  },
+  "files": [
+    {
+      "path": "art-source/maps/boss-home-plaza-gate-20261214/originals/gate.png",
+      "sha256": "dcb35ac4965ac1eba68549d4fc02dc06aeef4f85f779b70f8374924840fc3650"
+    },
+    {
+      "path": "art-source/maps/boss-home-plaza-gate-20261214/originals/marker.png",
+      "sha256": "a36a0b5f689658af1d1854540db3a224fa619f32562561925de6320db319209d"
+    },
+    {
+      "path": "art-source/maps/boss-home-plaza-gate-20261214/originals/warden.png",
+      "sha256": "d7d46b25c369de80231d19f3b4d3921fe98145db80936ef3ed071b6d4c05a896"
+    },
+    {
+      "path": "assets/resources/maps/boss-home-plaza-gate-20261214/gate.png",
+      "sha256": "5455ca9b02e446e287af166f96e857f1d8c2922e3ef81ab228e1e8a39dbdb6ea"
+    },
+    {
+      "path": "assets/resources/art/mengzhong-approved-service-icons-20261205/boss-home.png",
+      "sha256": "a36a0b5f689658af1d1854540db3a224fa619f32562561925de6320db319209d"
+    }
+  ]
+}

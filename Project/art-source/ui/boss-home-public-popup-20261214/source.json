@@ -1,0 +1,20 @@
+{
+  "version": "boss-home-public-popup-20261214",
+  "source": "User-selected first built-in ImageGen design",
+  "design": "../outputs/boss-home-popup-diamond-20261214/01-paired-cost.png",
+  "original": "approved.png",
+  "originalSha256": "7a6a85bb2416758ee841f8ab82263f7cf9d2113e996cd596ba5f37ba2b621a0a",
+  "prompt": "prompt.txt",
+  "detailToReplace": "divider-reference.png",
+  "detailSha256": "b18cf6858ac75efadcf6acb6f5854e8297fb2ee345d4864da5cecc3f99431a50",
+  "cropXYWH": [66, 420, 720, 606],
+  "borderTop": 600,
+  "usage": "Illustration and shared benefit lettering only. The lower six pixels extend the paper. The scene modal, resource summary, two prices and actions are native. A straight 1 CSS px divider replaces the faceted ornament.",
+  "receipts": [
+    {
+      "runtime": "assets/resources/art/boss-home-entry.png",
+      "master": "art-source/ui/boss-home-public-popup-20261214/boss-home-entry.png",
+      "sha256": "28df7b7d595e6c8c4716ed9adc474ec247eccaea751c376ffc7df8961094e6ce"
+    }
+  ]
+}

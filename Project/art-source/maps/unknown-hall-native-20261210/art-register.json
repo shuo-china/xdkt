@@ -1,0 +1,224 @@
+{
+  "art_source": "host_image",
+  "generator": "ImageGen",
+  "sourcePixelsPerWorldUnit": 64,
+  "sourceImages": {
+    "dressing.png": "a8fd3e12410c11e9ab9da16b143a2c5240fb3c1872b2d28c4435e58d3a78288f",
+    "landmarks.png": "16baeea7bd83b6ddbd536c6c8430c21ba6ba0cc44b3d99e7ef680e4f2bc24531",
+    "rocks.png": "fa5e9e126df25a79ecf556401f183c62b15c50110e621994313575f021651868",
+    "ruins.png": "4e338e441679327e60738d492a752c8528b0c13bd6c0a7c717e6e128dab108f0",
+    "sand.png": "c5b31fe99973a50c5d72a8706dce7c1672c43e7260a425b9afb2a332ffaffc16",
+    "wall.png": "48e4084166eda110d07685725272020a43f2aa91a41e3f1b0d08af97f63c210d"
+  },
+  "sprites": [
+    {
+      "asset": "butte",
+      "original": "rocks.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "74e362437ada36c6fa2038659d59d12a1db7be614bc0bd176214c99565402b6c"
+    },
+    {
+      "asset": "spires",
+      "original": "rocks.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "6a3c74f8cae900b137e6e7549124822d6df14257ae2481728534410c2b730435"
+    },
+    {
+      "asset": "ledge",
+      "original": "rocks.png",
+      "cell": [
+        2,
+        0
+      ],
+      "sha256": "a6127609759cb555d757e6adf2905bc92b81702561db37ae6617b12eb4a86d8d"
+    },
+    {
+      "asset": "boulders",
+      "original": "rocks.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "3809807d8848275f531b61d84fb14a0357977f2b1c31edff130e1f9307b5fd8c"
+    },
+    {
+      "asset": "terrace",
+      "original": "rocks.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "0048988cedf02133244089f55cc93e3bcc58dd6aaae23775b11a6c80dcab54f3"
+    },
+    {
+      "asset": "rock-arch",
+      "original": "rocks.png",
+      "cell": [
+        2,
+        1
+      ],
+      "sha256": "4d260a3da77a874c101c622c0a8f89fb241998f17d43318c8803629ac0f32554"
+    },
+    {
+      "asset": "jade-gate",
+      "original": "ruins.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "30519ce654106efcd7fb98fc2e33eab18f25cfe97e19caeffe45acc882d82790"
+    },
+    {
+      "asset": "silk-gate",
+      "original": "ruins.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "d13dbd651dd4c000390a8a4e072eb950c44039f9383e40e93402639792a325d2"
+    },
+    {
+      "asset": "well",
+      "original": "ruins.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "eb19201f79c8d7760eda583ec04cda4e1fc14110ce8a763638b84ebc9bf3f717"
+    },
+    {
+      "asset": "indigo-camp",
+      "original": "ruins.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "7c4e16eb2849c0592f26a26560b573e8974e627e4964a7d22978470138be1e64"
+    },
+    {
+      "asset": "needlegrass",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "25d6f083ce0e4f8e465bbe4cd5b2d9cb30ee645026af7b83b783d5095272cd0a"
+    },
+    {
+      "asset": "sage",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "0b0c3752c8b56625a4e07f204c35d6608be3eb195cb59698285eb5ac01853dba"
+    },
+    {
+      "asset": "dry-thorn",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        0
+      ],
+      "sha256": "96ec67bbc42ef713604ad248ee15c409a2d570062bcc755dbfcfdce544e380ee"
+    },
+    {
+      "asset": "shale",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "17bfced2f11361a8e94d54ed9fcea2742ae03274e1464d19f7e12f601c4c9089"
+    },
+    {
+      "asset": "pebbles",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "71df8dd49f044d03527fdd2a97e2c9d796dea708a0d0a942e8392fe50e67fd94"
+    },
+    {
+      "asset": "crystal",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        1
+      ],
+      "sha256": "71e70f585d85dd6d447e94676a32fc97106a02b42e90cf39cd59ea004351daef"
+    },
+    {
+      "asset": "stele",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        2
+      ],
+      "sha256": "9bd72716ef519a73eb1418c2cbfad5bb2a5d4e2472bb3db9feb2b4f4770aebbf"
+    },
+    {
+      "asset": "plinth",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        2
+      ],
+      "sha256": "0d86322ec5031c54f893f4f32911f472b3b9dd514536fd5c2e5eaa2b67bd342b"
+    },
+    {
+      "asset": "stairs",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        2
+      ],
+      "sha256": "11c4a29402ac5693033363f36f305603a06f7bb6bd2aee5446ee5190db384ccc"
+    },
+    {
+      "asset": "dais",
+      "original": "landmarks.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "8a50e96259d3ece9a9fe904993ea0202d71cf54187149b5d7503a82075c61664"
+    },
+    {
+      "asset": "column",
+      "original": "landmarks.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "7383b09c0d660eb5b5bc7babaef19c6c08c0e3073f488c6eac00075cd5ad3669"
+    },
+    {
+      "asset": "ochre-camp",
+      "original": "landmarks.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "5c77b1ba4b6f60d213c9cd8108a6039e1c7a60992872410cb302b598d039ab46"
+    },
+    {
+      "asset": "copper-ore",
+      "original": "landmarks.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "065b09d6d501824e084dbe096c316d4228586927320eb89d3a9eaf272a9ab056"
+    }
+  ],
+  "terrainChunks": 48,
+  "placements": 578
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024",
+    "background": "transparent"
+  },
+  "promptSha256": "bc181db69ec9cfba3a40ceb5fe0691b37106b67d1bdf126e231c1b90e4332099",
+  "references": [
+    {
+      "path": "E:\\game\\Project\\assets\\resources\\art\\equipment-drop-selected-pillar.png",
+      "sha256": "d321f80cacb8640dc9629184b85bf4c6ed59480d488ab5e17cde90e356a59811",
+      "size": [
+        1254,
+        1254
+      ],
+      "mime": "image/png",
+      "bytes": 715901
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\game\\Project\\art-source\\effects\\paralysis-ring-drop-20261211\\generation",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "b69b69177d4e6e3349504209969972196a33f1aaea336f1f679d123d4bac7121",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "7f3b231cafe744db9eb3a3d2ed91c371",
+  "receipt": {
+    "startedAt": "2026-12-11T06:53:40.317Z",
+    "submittedAt": "2026-12-11T06:53:40.322Z",
+    "completedAt": "2026-12-11T06:54:03.349Z",
+    "wallMs": 23032,
+    "providerMs": 23031,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/0.5.0",
+    "outcomeCode": "auth"
+  },
+  "ledger": {
+    "projectDir": "E:\\game\\Project",
+    "reservationId": "e715dd1ee0264963b9f49bc99fa9555d",
+    "status": "failed"
+  },
+  "providerRequestId": "req_66142888bbef45eca87c01dbfc5a2a24",
+  "error": {
+    "httpStatus": 401,
+    "code": "expired_secret_key",
+    "type": "invalid_request_error",
+    "message": "Your API key has expired. Create a new API key to continue.",
+    "requestId": "req_66142888bbef45eca87c01dbfc5a2a24"
+  },
+  "errorType": "MediaError"
+}

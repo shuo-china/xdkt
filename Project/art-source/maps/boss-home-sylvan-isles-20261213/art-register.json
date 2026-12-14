@@ -1,0 +1,1623 @@
+{
+  "revision": "boss-home-sylvan-isles-20261213",
+  "sourceMap": "boss-home-restyle-20261213",
+  "confirmed": "31015cf3c57933a77ac832d1ad484f6225cdde2ec6846f9ee7bfcc869d732983",
+  "originalJson": "7edef3bb97d9fe4f9c0a9e62d449a8d7a156a00aaaf466763e10dfe12b9dcea0",
+  "sources": [
+    {
+      "name": "vision",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "28ebafcb44b8ce944a021153e23d6e719b0eb2aa2ac5f5fbcaeda936c56712e6",
+      "image": "originals/vision.png",
+      "request": "originals/vision.json"
+    },
+    {
+      "name": "biomes",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "48dc3429cd7357c48a9b5a0c886d6bcbca7deb61b33ca9550786bdeb2e92cd3b",
+      "image": "originals/biomes.png",
+      "request": "originals/biomes.json"
+    },
+    {
+      "name": "canopy",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "4e2c734b2db8c982ee60115d4cd91a05242ef404debf5f3e42c16b070f8779f9",
+      "image": "originals/canopy.png",
+      "request": "originals/canopy.json"
+    },
+    {
+      "name": "hunters",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "faaa98a16a79e0789e223cd879f8f4aded592ad91ffc471c1a342da72dbe3b17",
+      "image": "originals/hunters.png",
+      "request": "originals/hunters.json"
+    },
+    {
+      "name": "understory",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "f48b532b832088423c51ebb4714301de757b0931c2998c085cab203536b8f6b6",
+      "image": "originals/understory.png",
+      "request": "originals/understory.json"
+    },
+    {
+      "name": "wetland",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "667a3ccde94dfe14a5cffbdee0db99cd71b3f743490448d92e14f5bb05f835fc",
+      "image": "originals/wetland.png",
+      "request": "originals/wetland.json"
+    },
+    {
+      "image": "maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "art_source": "existing",
+      "sha256": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9"
+    }
+  ],
+  "stampRegions": {
+    "oak": {
+      "sheet": "canopy",
+      "left": 19,
+      "top": 102,
+      "width": 347,
+      "height": 434
+    },
+    "grove": {
+      "sheet": "canopy",
+      "left": 416,
+      "top": 83,
+      "width": 362,
+      "height": 454
+    },
+    "linden": {
+      "sheet": "canopy",
+      "left": 807,
+      "top": 109,
+      "width": 373,
+      "height": 426
+    },
+    "pine": {
+      "sheet": "canopy",
+      "left": 22,
+      "top": 660,
+      "width": 314,
+      "height": 488
+    },
+    "elder": {
+      "sheet": "canopy",
+      "left": 340,
+      "top": 667,
+      "width": 503,
+      "height": 477
+    },
+    "birch": {
+      "sheet": "canopy",
+      "left": 856,
+      "top": 657,
+      "width": 325,
+      "height": 488
+    },
+    "camp": {
+      "sheet": "hunters",
+      "left": 58,
+      "top": 112,
+      "width": 493,
+      "height": 380
+    },
+    "tower": {
+      "sheet": "hunters",
+      "left": 627,
+      "top": 17,
+      "width": 352,
+      "height": 495
+    },
+    "eagle": {
+      "sheet": "hunters",
+      "left": 1088,
+      "top": 73,
+      "width": 385,
+      "height": 424
+    },
+    "sign": {
+      "sheet": "hunters",
+      "left": 158,
+      "top": 560,
+      "width": 252,
+      "height": 426
+    },
+    "campfire": {
+      "sheet": "hunters",
+      "left": 609,
+      "top": 706,
+      "width": 309,
+      "height": 226
+    },
+    "standard": {
+      "sheet": "hunters",
+      "left": 1130,
+      "top": 523,
+      "width": 286,
+      "height": 475
+    },
+    "lotus": {
+      "sheet": "wetland",
+      "left": 103,
+      "top": 94,
+      "width": 326,
+      "height": 213
+    },
+    "goldLily": {
+      "sheet": "wetland",
+      "left": 597,
+      "top": 105,
+      "width": 306,
+      "height": 194
+    },
+    "pads": {
+      "sheet": "wetland",
+      "left": 1093,
+      "top": 121,
+      "width": 321,
+      "height": 160
+    },
+    "reeds": {
+      "sheet": "wetland",
+      "left": 103,
+      "top": 368,
+      "width": 312,
+      "height": 279
+    },
+    "bulrush": {
+      "sheet": "wetland",
+      "left": 642,
+      "top": 393,
+      "width": 245,
+      "height": 244
+    },
+    "sedge": {
+      "sheet": "wetland",
+      "left": 1096,
+      "top": 404,
+      "width": 317,
+      "height": 243
+    },
+    "shoal": {
+      "sheet": "wetland",
+      "left": 89,
+      "top": 773,
+      "width": 342,
+      "height": 172
+    },
+    "boulder": {
+      "sheet": "wetland",
+      "left": 577,
+      "top": 723,
+      "width": 363,
+      "height": 219
+    },
+    "driftwood": {
+      "sheet": "wetland",
+      "left": 1082,
+      "top": 721,
+      "width": 354,
+      "height": 216
+    },
+    "grass": {
+      "sheet": "understory",
+      "left": 88,
+      "top": 142,
+      "width": 217,
+      "height": 161
+    },
+    "daisy": {
+      "sheet": "understory",
+      "left": 429,
+      "top": 165,
+      "width": 223,
+      "height": 120
+    },
+    "marigold": {
+      "sheet": "understory",
+      "left": 774,
+      "top": 151,
+      "width": 234,
+      "height": 137
+    },
+    "lavender": {
+      "sheet": "understory",
+      "left": 1134,
+      "top": 143,
+      "width": 224,
+      "height": 144
+    },
+    "mushroom": {
+      "sheet": "understory",
+      "left": 97,
+      "top": 481,
+      "width": 201,
+      "height": 131
+    },
+    "fern": {
+      "sheet": "understory",
+      "left": 407,
+      "top": 459,
+      "width": 262,
+      "height": 167
+    },
+    "berry": {
+      "sheet": "understory",
+      "left": 758,
+      "top": 463,
+      "width": 267,
+      "height": 162
+    },
+    "shrub": {
+      "sheet": "understory",
+      "left": 1123,
+      "top": 451,
+      "width": 254,
+      "height": 180
+    },
+    "pebbles": {
+      "sheet": "understory",
+      "left": 95,
+      "top": 838,
+      "width": 185,
+      "height": 103
+    },
+    "rocks": {
+      "sheet": "understory",
+      "left": 406,
+      "top": 796,
+      "width": 239,
+      "height": 167
+    },
+    "stump": {
+      "sheet": "understory",
+      "left": 773,
+      "top": 809,
+      "width": 219,
+      "height": 154
+    },
+    "log": {
+      "sheet": "understory",
+      "left": 1115,
+      "top": 800,
+      "width": 253,
+      "height": 166
+    }
+  },
+  "geometry": {
+    "tracks": [
+      [
+        [
+          -52.375,
+          36.625
+        ],
+        [
+          -52.8,
+          38.6
+        ],
+        [
+          -51.95,
+          40.4
+        ],
+        [
+          -52.8,
+          42.3
+        ]
+      ],
+      [
+        [
+          51.125,
+          36.625
+        ],
+        [
+          50.6,
+          38.66
+        ],
+        [
+          51.9,
+          41.1
+        ],
+        [
+          52.8,
+          42.45
+        ]
+      ],
+      [
+        [
+          0.125,
+          43.125
+        ],
+        [
+          0.78,
+          45.55
+        ],
+        [
+          3.36,
+          47.78
+        ],
+        [
+          4.25,
+          49.74
+        ]
+      ],
+      [
+        [
+          65.875,
+          -0.125
+        ],
+        [
+          67.4,
+          2.6
+        ],
+        [
+          67.2,
+          5.3
+        ],
+        [
+          66,
+          7
+        ],
+        [
+          66.12,
+          9.25
+        ]
+      ],
+      [
+        [
+          -65.875,
+          -0.125
+        ],
+        [
+          -67.45,
+          2.8
+        ],
+        [
+          -67.2,
+          5.15
+        ],
+        [
+          -68.3,
+          8.45
+        ]
+      ],
+      [
+        [
+          -51.625,
+          -34.375
+        ],
+        [
+          -52,
+          -31.9
+        ],
+        [
+          -53.55,
+          -30.8
+        ],
+        [
+          -53.9,
+          -28.35
+        ]
+      ],
+      [
+        [
+          51.375,
+          -34.375
+        ],
+        [
+          51.7,
+          -31.7
+        ],
+        [
+          53.56,
+          -30.4
+        ],
+        [
+          54.1,
+          -28.35
+        ]
+      ],
+      [
+        [
+          0.125,
+          -43.375
+        ],
+        [
+          -1.23,
+          -40.6
+        ],
+        [
+          -0.46,
+          -38
+        ],
+        [
+          -1.91,
+          -35.44
+        ],
+        [
+          -1.1,
+          -33.9
+        ]
+      ]
+    ],
+    "world": [
+      168,
+      112
+    ],
+    "source": [
+      6720,
+      4480
+    ],
+    "loops": 5,
+    "contourSha256": "6b9897255620b3b82a19149a77c8a2bb50f49489e62af9a3189bc66555c88ebc",
+    "groundCells": 105240,
+    "sourceWalkPixels": 10524000,
+    "clearanceMin": 13.513229370117188,
+    "trailSamples": 46540,
+    "paths": [
+      [
+        [
+          -33,
+          21.9
+        ],
+        [
+          -28,
+          25.4
+        ],
+        [
+          -23.7,
+          27.2
+        ],
+        [
+          -18,
+          31.1
+        ],
+        [
+          -13,
+          34.8
+        ],
+        [
+          -7.8,
+          37.1
+        ],
+        [
+          -4.8,
+          40.1
+        ],
+        [
+          0.125,
+          43.125
+        ]
+      ],
+      [
+        [
+          0.125,
+          43.125
+        ],
+        [
+          5.7,
+          39.8
+        ],
+        [
+          10.6,
+          36.1
+        ],
+        [
+          16,
+          33.7
+        ],
+        [
+          21.7,
+          29.8
+        ],
+        [
+          28,
+          25.9
+        ],
+        [
+          33,
+          21.9
+        ]
+      ],
+      [
+        [
+          33,
+          21.9
+        ],
+        [
+          37.3,
+          19.6
+        ],
+        [
+          42,
+          15.45
+        ],
+        [
+          49,
+          12.2
+        ],
+        [
+          54,
+          9.55
+        ],
+        [
+          58.6,
+          5.7
+        ],
+        [
+          65.875,
+          -0.125
+        ]
+      ],
+      [
+        [
+          65.875,
+          -0.125
+        ],
+        [
+          59,
+          -4.9
+        ],
+        [
+          56.5,
+          -7.6
+        ],
+        [
+          51.3,
+          -10.6
+        ],
+        [
+          46.9,
+          -14.4
+        ],
+        [
+          39,
+          -17.7
+        ],
+        [
+          33,
+          -22
+        ]
+      ],
+      [
+        [
+          33,
+          -22
+        ],
+        [
+          27.9,
+          -25.5
+        ],
+        [
+          22.1,
+          -27.6
+        ],
+        [
+          15.5,
+          -33
+        ],
+        [
+          10.6,
+          -35.2
+        ],
+        [
+          5.5,
+          -40
+        ],
+        [
+          0.125,
+          -43.375
+        ]
+      ],
+      [
+        [
+          0.125,
+          -43.375
+        ],
+        [
+          -5.1,
+          -40.7
+        ],
+        [
+          -10,
+          -36.6
+        ],
+        [
+          -16,
+          -32.65
+        ],
+        [
+          -22.3,
+          -29.8
+        ],
+        [
+          -27.4,
+          -25.1
+        ],
+        [
+          -33,
+          -21.8
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.8
+        ],
+        [
+          -38,
+          -18.5
+        ],
+        [
+          -45,
+          -15.3
+        ],
+        [
+          -50.5,
+          -11.2
+        ],
+        [
+          -56.8,
+          -8
+        ],
+        [
+          -61,
+          -3.5
+        ],
+        [
+          -65.875,
+          -0.125
+        ]
+      ],
+      [
+        [
+          -65.875,
+          -0.125
+        ],
+        [
+          -61.8,
+          3.5
+        ],
+        [
+          -54.7,
+          7.6
+        ],
+        [
+          -49.7,
+          12.3
+        ],
+        [
+          -43.6,
+          15.5
+        ],
+        [
+          -38.7,
+          19.1
+        ],
+        [
+          -33,
+          21.9
+        ]
+      ],
+      [
+        [
+          -33,
+          21.9
+        ],
+        [
+          -27.6,
+          18.1
+        ],
+        [
+          -21.4,
+          14.9
+        ],
+        [
+          -16.6,
+          11.5
+        ],
+        [
+          -12,
+          9.35
+        ],
+        [
+          -5.3,
+          3.7
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6.7,
+          -4.7
+        ],
+        [
+          10.6,
+          -8.5
+        ],
+        [
+          17.3,
+          -11.8
+        ],
+        [
+          22.8,
+          -16.3
+        ],
+        [
+          28,
+          -18.6
+        ],
+        [
+          33,
+          -22
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.8
+        ],
+        [
+          -27.9,
+          -18.6
+        ],
+        [
+          -22.1,
+          -14.1
+        ],
+        [
+          -17.375,
+          -11.375
+        ],
+        [
+          -11.9,
+          -7
+        ],
+        [
+          -5.3,
+          -4.1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          5.7,
+          4.65
+        ],
+        [
+          12,
+          7.7
+        ],
+        [
+          18.875,
+          13.125
+        ],
+        [
+          24.2,
+          16.1
+        ],
+        [
+          28,
+          19.55
+        ],
+        [
+          33,
+          21.9
+        ]
+      ],
+      [
+        [
+          -33,
+          21.9
+        ],
+        [
+          -38,
+          24.55
+        ],
+        [
+          -42.6,
+          29.15
+        ],
+        [
+          -47.3,
+          31.9
+        ],
+        [
+          -52.375,
+          36.625
+        ]
+      ],
+      [
+        [
+          33,
+          21.9
+        ],
+        [
+          38.8,
+          25.6
+        ],
+        [
+          42.25,
+          29.65
+        ],
+        [
+          47,
+          32.15
+        ],
+        [
+          51.125,
+          36.625
+        ]
+      ],
+      [
+        [
+          33,
+          -22
+        ],
+        [
+          38,
+          -24.3
+        ],
+        [
+          43.6,
+          -29.7
+        ],
+        [
+          48.25,
+          -31.7
+        ],
+        [
+          51.375,
+          -34.375
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.8
+        ],
+        [
+          -38,
+          -25.3
+        ],
+        [
+          -42.5,
+          -27.8
+        ],
+        [
+          -46.5,
+          -31.8
+        ],
+        [
+          -51.625,
+          -34.375
+        ]
+      ]
+    ],
+    "waterOverWalkPixels": 0,
+    "waterPixels": 3617092,
+    "trees": 2444,
+    "details": 6505,
+    "interactiveDepthProps": 101,
+    "campProps": 22,
+    "anchorWalkOverlap": 0
+  },
+  "groundPixelsVerified": 30105600,
+  "bytes": 55459865,
+  "textures": [
+    {
+      "x": 0,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "54748d5e88529ea95ea2008202aea4fc025f41802e05e98361fca7aaa7675989",
+      "art_source": "host_image",
+      "bytes": 1046165
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "850535b5c47aba4cc51d3ba9cc459570a705763ebcf31555d638458781622d3d",
+      "art_source": "host_image",
+      "bytes": 1172884
+    },
+    {
+      "x": 1600,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "9c76a252f901619329d3e8adbe2ee43854dbe4ea9d5d122e200d7e5521f592e5",
+      "art_source": "host_image",
+      "bytes": 1239742
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "aa9779fc84651485cb70f642bdf1e04f37e190239278a50f7ad8a8bbdd0ac505",
+      "art_source": "host_image",
+      "bytes": 1212819
+    },
+    {
+      "x": 3200,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "41464bcf0ddbc247ef2e528104e23dc1999549283da2ed5a1dc38e98c37eeefe",
+      "art_source": "host_image",
+      "bytes": 1108842
+    },
+    {
+      "x": 4000,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "caa223b01fc71eca8c165bb86aca30b87e9c981822ec78fcc8a72109839d1c4a",
+      "art_source": "host_image",
+      "bytes": 1240229
+    },
+    {
+      "x": 4800,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "c97178ae48bcbdb68290da8b1b44049f98bbe24f0f9b15c2f26f87dacfd82b4e",
+      "art_source": "host_image",
+      "bytes": 1243891
+    },
+    {
+      "x": 5600,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "7a96c6a565c28108e714042c15a08fa829429b0cc83138296909fce94f201b7c",
+      "art_source": "host_image",
+      "bytes": 1256475
+    },
+    {
+      "x": 6400,
+      "y": 0,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-00",
+      "width": 320,
+      "height": 800,
+      "sha256": "3a01c00bb47fcf78f340f33d6557973e00ea3ff57f17d1506f86969f3bcfe960",
+      "art_source": "host_image",
+      "bytes": 290021
+    },
+    {
+      "x": 0,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "0a8f3796a740e1930a9d8849248f3db0d7cb08e9199ab7ed1ee8229d1e24f22f",
+      "art_source": "host_image",
+      "bytes": 1138197
+    },
+    {
+      "x": 800,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "44326da970053af67b66f726af58ed7eee6016329ea1844a5c3624940ed17c1e",
+      "art_source": "host_image",
+      "bytes": 1356192
+    },
+    {
+      "x": 1600,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "09b2760c909c75bf4f8b99edebcae1c1d8b3b9d742c18d8df533074265531b09",
+      "art_source": "host_image",
+      "bytes": 1115808
+    },
+    {
+      "x": 2400,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "5ff9b09312c3c505f8c9b4885a13e284b08f883ebc772e13144ee95c6a199498",
+      "art_source": "host_image",
+      "bytes": 1027808
+    },
+    {
+      "x": 3200,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "dc2567f268ac949072d12b85da887a140490db9d4d02f572ef8463f67b3b4296",
+      "art_source": "host_image",
+      "bytes": 860255
+    },
+    {
+      "x": 4000,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "26b7aba89154dfed81893d64778a77600828defcd74ce7fc5a2d85e1026c08da",
+      "art_source": "host_image",
+      "bytes": 1165668
+    },
+    {
+      "x": 4800,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "5fe0a5f0f27b257c9704257c48d8a85b6557f60fed6983731eaa9f000b6c8ac7",
+      "art_source": "host_image",
+      "bytes": 1271952
+    },
+    {
+      "x": 5600,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "e00d20a2d2dbe644fd80cfcf5d62cb6494f3f11cb00535dfd4590f59d2828de7",
+      "art_source": "host_image",
+      "bytes": 1367592
+    },
+    {
+      "x": 6400,
+      "y": 800,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-01",
+      "width": 320,
+      "height": 800,
+      "sha256": "d355dc026ef310c231c51885d2c7b8d160716482268dacad7f3ed25186c9e006",
+      "art_source": "host_image",
+      "bytes": 329920
+    },
+    {
+      "x": 0,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "300cad536cfa34064a77f1270e3cc2d15ba4151eca0bbc976309ec445d1972fb",
+      "art_source": "host_image",
+      "bytes": 1219616
+    },
+    {
+      "x": 800,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "9ddd5abbb417e6c90d35b8244376657c95b1ecdf097c12d16c55c025f4d89033",
+      "art_source": "host_image",
+      "bytes": 1126555
+    },
+    {
+      "x": 1600,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "3d1b4c7b22f0f55abb737afd795c2c9bb61d236af3caba4936cb8f586c64b4d3",
+      "art_source": "host_image",
+      "bytes": 807651
+    },
+    {
+      "x": 2400,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "9d814ad18371f3b47ad933f3955dc1ac010f94ffa89fabb072a809decda2f1e5",
+      "art_source": "host_image",
+      "bytes": 1088505
+    },
+    {
+      "x": 3200,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "8d0ecb64d5ce75e21ced5141ebd625e8b28c7e407b35f52b826c5465928d8be5",
+      "art_source": "host_image",
+      "bytes": 1094368
+    },
+    {
+      "x": 4000,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "470dea2750d4c552f494f3deb0c4865225e986db647a2217f46cc55cd088a887",
+      "art_source": "host_image",
+      "bytes": 893783
+    },
+    {
+      "x": 4800,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "b3973e67f8c5a13390ae576097be4faf1848e4328caed2bb679718e0d908062e",
+      "art_source": "host_image",
+      "bytes": 1020596
+    },
+    {
+      "x": 5600,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "9d88a3b78a377081c83322428accbb0224133c3deaeba21abb2c91d23f1a88fb",
+      "art_source": "host_image",
+      "bytes": 1169189
+    },
+    {
+      "x": 6400,
+      "y": 1600,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-02",
+      "width": 320,
+      "height": 800,
+      "sha256": "11fac96a0a6211712f70acae5b305a4e9c25ee2758268f0e1e11237adee2a449",
+      "art_source": "host_image",
+      "bytes": 497575
+    },
+    {
+      "x": 0,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "650cd8309654a98b00f015e0e43b975ea8baacc22fd49eaee7003a7f161919b9",
+      "art_source": "host_image",
+      "bytes": 1171657
+    },
+    {
+      "x": 800,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "29e4473f7ef579bcf1b37fde3175ab3516bb22f145207159c41ca227ebddbc1f",
+      "art_source": "host_image",
+      "bytes": 1249486
+    },
+    {
+      "x": 1600,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "064200e1947d78c1725162c2ed1adc356e0f232483ee4b0e78fba4254349d432",
+      "art_source": "host_image",
+      "bytes": 1015536
+    },
+    {
+      "x": 2400,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "88fc3a7b815e44e0f86acb398cef975ee11d6f581bf362e3b0b5b23b4a362c0a",
+      "art_source": "host_image",
+      "bytes": 1051264
+    },
+    {
+      "x": 3200,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "25e921df7cf6423b4232eca7b990a2b933e0f9fdff8640b7e92eb3b02c9b9716",
+      "art_source": "host_image",
+      "bytes": 895213
+    },
+    {
+      "x": 4000,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "c95de4627226504adf0d17dc32aa2243b460ad7f9b47a459e441d55b41132b24",
+      "art_source": "host_image",
+      "bytes": 1036506
+    },
+    {
+      "x": 4800,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "7c053444e049758e29906f95bf503a7ccdb3d8ee9c46665713db4bc611fe0d4c",
+      "art_source": "host_image",
+      "bytes": 1174916
+    },
+    {
+      "x": 5600,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "1e706ac0f55ff050d88bf64fc3b72b1469aa7d6ca0e4035a11e741fbbdc91c91",
+      "art_source": "host_image",
+      "bytes": 1287388
+    },
+    {
+      "x": 6400,
+      "y": 2400,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-03",
+      "width": 320,
+      "height": 800,
+      "sha256": "19a715bf6024519a9983108f30e2447339b2f39b4a9d29b6581e5ae173901e72",
+      "art_source": "host_image",
+      "bytes": 387424
+    },
+    {
+      "x": 0,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "0a3917c5dcd4c8bd1c4f37ac7cb19340e34c57207099bfd5d1c88379c251af76",
+      "art_source": "host_image",
+      "bytes": 1124458
+    },
+    {
+      "x": 800,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "47d7806440bd3d857ef1a49a0e3f0076bda7a1f811487fffc2de0143639b4ea2",
+      "art_source": "host_image",
+      "bytes": 1219095
+    },
+    {
+      "x": 1600,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "5b8bdd4bdfb87de554c701da508d7e8c165b3722ec2ce74444788f47ff185680",
+      "art_source": "host_image",
+      "bytes": 1303979
+    },
+    {
+      "x": 2400,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "160e757fb456e14af1570695a1ec28a2baa7ef4d71650baa16a91d71b289eda4",
+      "art_source": "host_image",
+      "bytes": 1153904
+    },
+    {
+      "x": 3200,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "5ea6bb6436b8c0e796096fe35790f11c865ebb202cf97c5dbce12c2a30a7d70e",
+      "art_source": "host_image",
+      "bytes": 1056783
+    },
+    {
+      "x": 4000,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "78ee66d7ab8947145c339551a514ac6a028670d1249b45192f6cc82e876d592a",
+      "art_source": "host_image",
+      "bytes": 1290316
+    },
+    {
+      "x": 4800,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "b6d4fb3214fa734c906e5c3a1ac0cdfc953576edec7afeabab99af1f21b58111",
+      "art_source": "host_image",
+      "bytes": 1233413
+    },
+    {
+      "x": 5600,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "d323a96e1557bb90b02483af2d71746b3f3d1301833ff701143fc3b8d881ff21",
+      "art_source": "host_image",
+      "bytes": 1323548
+    },
+    {
+      "x": 6400,
+      "y": 3200,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-04",
+      "width": 320,
+      "height": 800,
+      "sha256": "b64fb6f27eda8036adf10f36a7bc5b701ea6d5695bc9ac3c7372f69c7aa0cdd4",
+      "art_source": "host_image",
+      "bytes": 320882
+    },
+    {
+      "x": 0,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-00-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "52ccf2f2e9187c2cd5f7aa8f342f91d5334ca69aa5a23b5280657e21fbf67365",
+      "art_source": "host_image",
+      "bytes": 469911
+    },
+    {
+      "x": 800,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-01-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "2b97ac14faf4c9ff977e2b6fb4b7b0545026b2dd28b3eba1aa8a315208a9cf37",
+      "art_source": "host_image",
+      "bytes": 689622
+    },
+    {
+      "x": 1600,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-02-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "e0adc785cebd0368ed6ce04619b8d6985ec08b0c074f7dc643232c9c03eacf33",
+      "art_source": "host_image",
+      "bytes": 598685
+    },
+    {
+      "x": 2400,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-03-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "13bc4691cc156c4c1bd8d79efc6760c4263e0d6f0aa0cb51892de8dc451c0150",
+      "art_source": "host_image",
+      "bytes": 743476
+    },
+    {
+      "x": 3200,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-04-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "305be8d7dfdeb6f668fd8a65d5972af02e3c417c0f0b2c1567614b2a0dda008a",
+      "art_source": "host_image",
+      "bytes": 730839
+    },
+    {
+      "x": 4000,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-05-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "c743a2d2c8d7667ed4cdb0c401f1394c8f94aa811719a3846212678dec64d4d4",
+      "art_source": "host_image",
+      "bytes": 593028
+    },
+    {
+      "x": 4800,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-06-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "c278d5938508cbfcc386bf2b3abc015f7b834cf7a6074cac0d258e4dd08cad3f",
+      "art_source": "host_image",
+      "bytes": 668624
+    },
+    {
+      "x": 5600,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-07-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "1667165ddf6f5a63ce66cf5646de56c5de2deafd2cbf54f8cd865059c38d105e",
+      "art_source": "host_image",
+      "bytes": 585245
+    },
+    {
+      "x": 6400,
+      "y": 4000,
+      "texture": "maps/boss-home-sylvan-isles-20261213/ground-08-05",
+      "width": 320,
+      "height": 480,
+      "sha256": "1fea42c59d85d914fb57de9e52496b6894672a74255fbdff3a07861ede1edba0",
+      "art_source": "host_image",
+      "bytes": 134659
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/standard",
+      "width": 286,
+      "height": 475,
+      "sha256": "4bb6edd2f0803b6e4fe4aebe17d7ef4300d9c66b3adcc920837a96ffee7953ea",
+      "art_source": "host_image",
+      "bytes": 316714
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/tower",
+      "width": 336,
+      "height": 473,
+      "sha256": "475517edbf15ea20119b1853fe4abecd8c632fb7ffb67e02f66f2e34846afee0",
+      "art_source": "host_image",
+      "bytes": 267417
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/eagle",
+      "width": 336,
+      "height": 370,
+      "sha256": "5e24dbffc7c9facea322dded0f78700d2eaf2cde98926d42c4db3bbd75619c6a",
+      "art_source": "host_image",
+      "bytes": 210946
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/pine",
+      "width": 244,
+      "height": 379,
+      "sha256": "6564c521a9ecb9589c2c57e7a026a37d64c7d5073bce4c24f09faa4567f82794",
+      "art_source": "host_image",
+      "bytes": 140508
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/grove",
+      "width": 244,
+      "height": 306,
+      "sha256": "af74f1e23b8bf5f5784c6a373d62353f78061dcd1f2e5d9befb3e5321ee05fb5",
+      "art_source": "host_image",
+      "bytes": 112431
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/fern",
+      "width": 244,
+      "height": 156,
+      "sha256": "2b8235e1e7dccc84b7ea7f5cbd0f22170a85ddf0747f03c83f2c0aed95c95c2a",
+      "art_source": "host_image",
+      "bytes": 70585
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/oak",
+      "width": 244,
+      "height": 305,
+      "sha256": "94ea213b55190857cbc4b4bc5dbe2bdf0e98ecc5a16da594b76127fc6649287b",
+      "art_source": "host_image",
+      "bytes": 112089
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/camp",
+      "width": 336,
+      "height": 259,
+      "sha256": "1845cf0f29456eb3e886b37ae1e973852f359dc6c69cdc66f60102b92a73dd44",
+      "art_source": "host_image",
+      "bytes": 150916
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/campfire",
+      "width": 309,
+      "height": 226,
+      "sha256": "a982efd2d5640be8541da057fb4c8df476dcd053817269fe9d00171479f354ef",
+      "art_source": "host_image",
+      "bytes": 190437
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/birch",
+      "width": 244,
+      "height": 366,
+      "sha256": "99609b01f65c9f75c8cb8ce7a55592930c2c922ac9cca89a6a211619bf1bc41d",
+      "art_source": "host_image",
+      "bytes": 146058
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/berry",
+      "width": 244,
+      "height": 148,
+      "sha256": "24ae7b47312f858620272f30192435ae5e0afce6cb714759c92f900c81c8ae00",
+      "art_source": "host_image",
+      "bytes": 64688
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/rocks",
+      "width": 239,
+      "height": 167,
+      "sha256": "cc519e4be3e9746dc11295aa3f6ceb3e5b1d597fd72aa6d77eee201be4aa48a4",
+      "art_source": "host_image",
+      "bytes": 59978
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/elder",
+      "width": 244,
+      "height": 231,
+      "sha256": "f44a1353aeb5dc7c77c7af7fe8d428763768a117a402339ad2b44cf0e4fa5749",
+      "art_source": "host_image",
+      "bytes": 94528
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/shrub",
+      "width": 244,
+      "height": 173,
+      "sha256": "9579a1bf7a38e1b270796c3c784b12a7af06e935ae66f4e297f89f7d5b50ebff",
+      "art_source": "host_image",
+      "bytes": 73495
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/stump",
+      "width": 219,
+      "height": 154,
+      "sha256": "460193fceda84f22393ab12327fca484f4b47c8d6dd60b5f7f10c0bd046aca48",
+      "art_source": "host_image",
+      "bytes": 64641
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/linden",
+      "width": 244,
+      "height": 279,
+      "sha256": "98e0eba9f000a92e51e72372dc650cf126df982d41818ff3ec9b7cbfe045e7df",
+      "art_source": "host_image",
+      "bytes": 111213
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/log",
+      "width": 244,
+      "height": 160,
+      "sha256": "02de8f1121f2f6f8d94c738dec149b9ab9dd2a8ae76a01af6d6700726a2bd4f3",
+      "art_source": "host_image",
+      "bytes": 77145
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/boulder",
+      "width": 244,
+      "height": 147,
+      "sha256": "0166babc4b0a89886b47b7a003c8966042c10299b7ea7c3b29586c341604e1ed",
+      "art_source": "host_image",
+      "bytes": 70713
+    },
+    {
+      "texture": "maps/boss-home-sylvan-isles-20261213/sign",
+      "width": 252,
+      "height": 426,
+      "sha256": "b83da16921423db3ee0aeea7f29d7afd6a05e3b92ab79ae544a480c9cbda269a",
+      "art_source": "host_image",
+      "bytes": 253208
+    }
+  ],
+  "mini": "c9a7b43a69aa21882289ccb7a6d0357f1aa21a69cb5750bacbc97b31a15d1785",
+  "map": "282088e190e25fd0f70ab86a5f1435ebc1715adee44096374968e13b8fb20cd0"
+}

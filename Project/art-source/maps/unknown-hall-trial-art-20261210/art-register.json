@@ -1,0 +1,245 @@
+{
+  "art_source": "host_image",
+  "styleReference": "square-forest",
+  "sourceHashes": {
+    "core.png": "1853b9520afae7f881bc58b5fc30d186a5e7176cc960d1b4dcecf43d6064de7a",
+    "flora.png": "8838105d108ee64cb0c8171f302d69e4f7d8a468979d31ba6c2cf08b1b1e8ebe",
+    "rim.png": "f4bc964af590ea0232bf3ab504fb359eac770a7237d5e1e7a9a6bf6fe8160858",
+    "rock.png": "7aa0829fb1c357c032cf91c2953b7b925b472faf9a1d8458e346156062203f8b",
+    "sand.png": "0f8f3b759fad8946e33bcfc3f0aebb99110422fc79fbb0485ab17106916dddea",
+    "wall.png": "8063b02029db1cfd9056e2a82f43f85ab9836dff45c746c6a16ecaeadaa31e73"
+  },
+  "sprites": [
+    {
+      "asset": "butte",
+      "source": "rock.png",
+      "width": 356,
+      "height": 253,
+      "sha256": "e8f09c7390049d8e51947e2489d2e392c2b4f8ef021e67deada602ea9619a48b"
+    },
+    {
+      "asset": "spires",
+      "source": "rock.png",
+      "width": 325,
+      "height": 360,
+      "sha256": "3d161d7d3ad41d2adffc9c4e2d1886b0d5dd4a48f6c5645f091ef67448b96111"
+    },
+    {
+      "asset": "ledge",
+      "source": "rock.png",
+      "width": 393,
+      "height": 183,
+      "sha256": "3e71ab3887c9cc52309ea0ff59bbbed2a75fa0708e45220ef58eaeec29fd9e02"
+    },
+    {
+      "asset": "boulders",
+      "source": "rock.png",
+      "width": 336,
+      "height": 261,
+      "sha256": "17f7fbf318cedee327e12bee37ac72e571a8d20bc68d201e6fc75f164ca4e8c2"
+    },
+    {
+      "asset": "terrace",
+      "source": "rock.png",
+      "width": 394,
+      "height": 232,
+      "sha256": "96bc23bfb5f466bbac539f8a48d442fb442586b6acc33549748df577edd957e0"
+    },
+    {
+      "asset": "rock-arch",
+      "source": "rock.png",
+      "width": 174,
+      "height": 122,
+      "sha256": "f02c8b4583929b158a663c0abea1c528d9b6f2d4932bf28af6a7c02555157b46"
+    },
+    {
+      "asset": "rim-three",
+      "source": "rim.png",
+      "width": 188,
+      "height": 108,
+      "sha256": "d4449e9539e51715439643272bcef555d39994a219c1ebd1dffe806b09420273"
+    },
+    {
+      "asset": "rim-short",
+      "source": "rim.png",
+      "width": 166,
+      "height": 105,
+      "sha256": "8872474d6bd4f5ae3f062a46a16ba615969280ff5022606fdac57625a08912fb"
+    },
+    {
+      "asset": "rim-end",
+      "source": "rim.png",
+      "width": 161,
+      "height": 187,
+      "sha256": "e5e7fc5d22d7224c105f3cb36cb32194e9f61ff08b547fa5bd14b8b701298fb2"
+    },
+    {
+      "asset": "rim-high",
+      "source": "rim.png",
+      "width": 185,
+      "height": 139,
+      "sha256": "009160a2593803212ead32e4d23f33b4a5cb839df8698dbe6676506981c3632f"
+    },
+    {
+      "asset": "rim-elbow",
+      "source": "rim.png",
+      "width": 176,
+      "height": 119,
+      "sha256": "66176071bb56ce472fc2ea6bd72384c15e0c8e1820e21ad62c135e7551c72572"
+    },
+    {
+      "asset": "rim-low",
+      "source": "rim.png",
+      "width": 183,
+      "height": 60,
+      "sha256": "73587b2decef6cd4a9d7832aa4929854475224293ecae5db60993d42b25ac0e8"
+    },
+    {
+      "asset": "jade-gate",
+      "source": "core.png",
+      "width": 317,
+      "height": 270,
+      "sha256": "6c1582544625968b019f6ec70aa2bc9f191ad9f30bbb075533465f17dcceef6c"
+    },
+    {
+      "asset": "silk-gate",
+      "source": "core.png",
+      "width": 375,
+      "height": 319,
+      "sha256": "27f8acb16e9a6a4d62602a23bb9055076452d7961e0133615371aeac93384f81"
+    },
+    {
+      "asset": "well",
+      "source": "core.png",
+      "width": 238,
+      "height": 208,
+      "sha256": "a6aeecfc0561292d3a0620e987a1c353010fa91a60496fa40789b758b6c1af76"
+    },
+    {
+      "asset": "indigo-camp",
+      "source": "core.png",
+      "width": 319,
+      "height": 295,
+      "sha256": "fd0460a666c28e34bba353ea81c34cf1c88fd7f502ccbd18797af038f6d84537"
+    },
+    {
+      "asset": "dais",
+      "source": "core.png",
+      "width": 329,
+      "height": 202,
+      "sha256": "fbc720a96dd38ca31f5476ba8fe944d0700dc2f53d6552343e8577f653e8c724"
+    },
+    {
+      "asset": "column",
+      "source": "core.png",
+      "width": 142,
+      "height": 323,
+      "sha256": "b4fc723506606cc0f114741793e886eb3f02a9ce3450fa693fb408baeb9596e4"
+    },
+    {
+      "asset": "ochre-camp",
+      "source": "core.png",
+      "width": 318,
+      "height": 294,
+      "sha256": "2a6f1878449b2a78dfc3bda376cf0ff21676d66cc6bca58eea149bf8b9e6b52f"
+    },
+    {
+      "asset": "copper-ore",
+      "source": "core.png",
+      "width": 210,
+      "height": 174,
+      "sha256": "64cc1a58bbddb41f683c83b8845e1e4473c8c01c5aeae07f862baf291a20e53b"
+    },
+    {
+      "asset": "needlegrass",
+      "source": "flora.png",
+      "width": 74,
+      "height": 51,
+      "sha256": "4407dce122c707162456badf6bc3001d7a38a4408846cb3275eaa6f5e29f679d"
+    },
+    {
+      "asset": "sage",
+      "source": "flora.png",
+      "width": 74,
+      "height": 53,
+      "sha256": "1087cf08debee32de52d9a1b403ab5f27e05b71170321e3a58e15e66fbc9aaa6"
+    },
+    {
+      "asset": "dry-thorn",
+      "source": "flora.png",
+      "width": 112,
+      "height": 99,
+      "sha256": "82d996a1d96fc3e375233b0c5207632a032053cc8f8f5b12ac5d595fa78f5c1f"
+    },
+    {
+      "asset": "shale",
+      "source": "flora.png",
+      "width": 89,
+      "height": 55,
+      "sha256": "77741a18b636f67f3e6daaca90fa98c105d2eb4803e2721f01609c262b5a8251"
+    },
+    {
+      "asset": "pebbles",
+      "source": "flora.png",
+      "width": 72,
+      "height": 60,
+      "sha256": "21dfe61c425d9dd5040c7d493a1a09d87358784fd0aee253d2229456f4f41eea"
+    },
+    {
+      "asset": "crystal",
+      "source": "flora.png",
+      "width": 145,
+      "height": 153,
+      "sha256": "16d1900e6c803b2a66f0d362648f1f25db3d015f0f5bb05cf022bad4d7f92840"
+    },
+    {
+      "asset": "stele",
+      "source": "flora.png",
+      "width": 141,
+      "height": 193,
+      "sha256": "f065c1e6fb3f2821f4b357d4d0de02316f717cecd4c0d3efbc81612c368fdb00"
+    },
+    {
+      "asset": "plinth",
+      "source": "flora.png",
+      "width": 145,
+      "height": 107,
+      "sha256": "e2d17f1e5bd6be2b5d38dce933c4bad81595b77772eb55f920def42f560f0b31"
+    },
+    {
+      "asset": "stairs",
+      "source": "flora.png",
+      "width": 197,
+      "height": 135,
+      "sha256": "a6658545b9fce72abcdb9d096bdfeafccd218cb67ad378f1317307492775725a"
+    },
+    {
+      "asset": "cactus-pair",
+      "source": "flora.png",
+      "width": 113,
+      "height": 127,
+      "sha256": "74dd628b61885cc3218cb7cc8b2e1248afac8ab86e2e2d1c10c4a3b0803baca5"
+    },
+    {
+      "asset": "cactus-pad",
+      "source": "flora.png",
+      "width": 116,
+      "height": 104,
+      "sha256": "e39252e4abe2f4c0f4e2643625eef794d470f8d7ad98e2ff95f59ba3f1d0ae61"
+    },
+    {
+      "asset": "silt-plates",
+      "source": "flora.png",
+      "width": 217,
+      "height": 124,
+      "sha256": "de0c938b79a456d3ba4483c93127b976056a3701ce252f3ab79ee3925fe56c16"
+    },
+    {
+      "asset": "sand-wash",
+      "source": "sand.png + prior wash silhouette",
+      "width": 160,
+      "height": 76,
+      "sha256": "8b478104c3eea1ff1750d6b76cc7d3e74e8b2220c478bdf719f68aca60b68ab1"
+    }
+  ]
+}

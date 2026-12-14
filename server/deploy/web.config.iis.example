@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  V2 游戏 API 与 WSS 站点示例（仅放入网关站点根目录，重命名为 web.config；游戏资源独立托管）
+  前置条件：
+  1. 已安装 IIS URL Rewrite 模块 + Application Request Routing (ARR) 3.0，并在 ARR Server Proxy Settings 中勾选 Enable proxy（Proxy Time-out 建议 >= 90 秒）。
+  2. 服务器管理器 -> 添加角色和功能 -> Web 服务器(IIS) -> 应用程序开发 -> 已勾选「WebSocket 协议」。
+  3. 已为站点申请并部署 HTTPS 证书。
+-->
+<configuration>
+  <system.webServer>
+    <webSocket enabled="true" />
+    <!-- 移除默认 WebDAV 模块，避免 PUT /api/v1/role/save 兜底存档请求被 IIS 拦截返回 405 -->
+    <modules>
+      <remove name="WebDAVModule" />
+    </modules>
+    <handlers>
+      <remove name="WebDAV" />
+    </handlers>
+
+    <rewrite>
+      <rules>
+        <!-- V2 的 WebSocket 握手不携带任何查询参数。请同时在 IIS W3C 日志中取消 URI Query。 -->
+        <rule name="RejectLegacyWsQuery" stopProcessing="true">
+          <match url="^ws/?$" />
+          <conditions>
+            <add input="{QUERY_STRING}" pattern=".+" />
+          </conditions>
+          <action type="CustomResponse" statusCode="400" statusReason="Invalid WebSocket URL" statusDescription="Reconnect using protocol v2" />
+        </rule>
+
+        <!-- 0. HTTP 自动跳转 HTTPS -->
+        <rule name="http_toHttps" stopProcessing="true">
+          <match url="(.*)" />
+          <conditions>
+            <add input="{HTTPS}" pattern="off" />
+          </conditions>
+          <action type="Redirect" url="https://{HTTP_HOST}/{R:1}" redirectType="Permanent" />
+        </rule>
+
+        <!-- 1. 禁止公网访问内部刷新接口 -->
+        <rule name="BlockInternalApi" stopProcessing="true">
+          <match url="^api/v1/internal(/|$)" ignoreCase="true" />
+          <action type="CustomResponse" statusCode="403" statusReason="Forbidden" statusDescription="Forbidden" />
+        </rule>
+
+        <!-- 2. 反向代理 HTTP API 到本机 Node.js 9500 -->
+        <rule name="ProxyGameApi" stopProcessing="true">
+          <match url="^api/(.*)" />
+          <action type="Rewrite" url="http://127.0.0.1:9500/api/{R:1}" />
+        </rule>
+
+        <!-- 3. 反向代理 WebSocket (/ws) 到本机 Node.js 9500 -->
+        <rule name="ProxyGameWs" stopProcessing="true">
+          <match url="^ws/?$" />
+          <action type="Rewrite" url="http://127.0.0.1:9500/ws" />
+        </rule>
+      </rules>
+    </rewrite>
+
+    <!-- 静态与动态 HTTP 压缩（注意：下方 <location path="ws"> 已单独关闭压缩以保护 WebSocket 握手） -->
+    <urlCompression doStaticCompression="true" doDynamicCompression="true" />
+
+    <!-- 静态资源 MIME 补全（Cocos H5 全部扩展名） -->
+    <staticContent>
+      <remove fileExtension=".webp" />
+      <mimeMap fileExtension=".webp" mimeType="image/webp" />
+      <remove fileExtension=".wasm" />
+      <mimeMap fileExtension=".wasm" mimeType="application/wasm" />
+      <remove fileExtension=".bin" />
+      <mimeMap fileExtension=".bin" mimeType="application/octet-stream" />
+      <remove fileExtension=".atlas" />
+      <mimeMap fileExtension=".atlas" mimeType="text/plain" />
+      <remove fileExtension=".json" />
+      <mimeMap fileExtension=".json" mimeType="application/json" />
+      <remove fileExtension=".mp3" />
+      <mimeMap fileExtension=".mp3" mimeType="audio/mpeg" />
+      <remove fileExtension=".wav" />
+      <mimeMap fileExtension=".wav" mimeType="audio/wav" />
+      <remove fileExtension=".ttf" />
+      <mimeMap fileExtension=".ttf" mimeType="font/ttf" />
+      <remove fileExtension=".svg" />
+      <mimeMap fileExtension=".svg" mimeType="image/svg+xml" />
+      <remove fileExtension=".ico" />
+      <mimeMap fileExtension=".ico" mimeType="image/x-icon" />
+    </staticContent>
+
+    <!-- 透传 Node.js 返回的 426(强制更新)/503(维护)/401/409/429 JSON 响应体，避免被 IIS 默认错误页替换 -->
+    <httpErrors existingResponse="PassThrough" />
+
+    <httpProtocol>
+      <customHeaders>
+        <remove name="X-Powered-By" />
+      </customHeaders>
+    </httpProtocol>
+  </system.webServer>
+
+  <!-- WebSocket 网关单独关闭 IIS 动态/静态压缩，防止 DynamicCompressionModule 干扰 101 升级导致 502.3/1006 断连 -->
+  <location path="ws">
+    <system.webServer>
+      <urlCompression doStaticCompression="false" doDynamicCompression="false" />
+    </system.webServer>
+  </location>
+
+  <!-- 入口 HTML、无哈希资源清单、无哈希加载页与 shader 清单禁用缓存，确保发版立刻生效 -->
+  <location path="index.html">
+    <system.webServer>
+      <httpProtocol>
+        <customHeaders>
+          <add name="Cache-Control" value="no-cache, no-store, must-revalidate" />
+        </customHeaders>
+      </httpProtocol>
+    </system.webServer>
+  </location>
+  <location path="content-routes.json">
+    <system.webServer>
+      <httpProtocol>
+        <customHeaders>
+          <add name="Cache-Control" value="no-cache, no-store, must-revalidate" />
+        </customHeaders>
+      </httpProtocol>
+    </system.webServer>
+  </location>
+  <location path="loading">
+    <system.webServer>
+      <httpProtocol>
+        <customHeaders>
+          <add name="Cache-Control" value="no-cache, no-store, must-revalidate" />
+        </customHeaders>
+      </httpProtocol>
+    </system.webServer>
+  </location>
+  <location path="src/effect.bin">
+    <system.webServer>
+      <httpProtocol>
+        <customHeaders>
+          <add name="Cache-Control" value="no-cache, no-store, must-revalidate" />
+        </customHeaders>
+      </httpProtocol>
+    </system.webServer>
+  </location>
+</configuration>

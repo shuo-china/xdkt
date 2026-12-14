@@ -1,0 +1,707 @@
+{
+  "revision": "boss-home-restyle-20261213",
+  "sourceMap": "boss-home-rounded-walls-20261130",
+  "confirmed": "31015cf3c57933a77ac832d1ad484f6225cdde2ec6846f9ee7bfcc869d732983",
+  "originalJson": "9157be8df61ce08890acc1ab227944543c5a5d89759732df5a5d470486916adb",
+  "sources": [
+    {
+      "name": "slate",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "b637c2d646c1da12b097f2e838b03a4ef2921694cdae97c40464589ad8a593f6",
+      "image": "originals/slate.png",
+      "request": "originals/slate.json"
+    },
+    {
+      "name": "seal",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "5f52bac0874c8bf74202e6fc2ef6b26007fbcb3326549048e87a571c6d337d0a",
+      "image": "originals/seal.png",
+      "request": "originals/seal.json"
+    },
+    {
+      "name": "relics",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "243605c520e03e284858b034913e676301edfb2cf5b380432aef27cad3e173d4",
+      "image": "originals/relics.png",
+      "request": "originals/relics.json"
+    },
+    {
+      "name": "dressing",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "d1b61745de183e9aa427dbe3b25a628515d72982aa03c01af4ddf77ff132b5ed",
+      "image": "originals/dressing.png",
+      "request": "originals/dressing.json"
+    },
+    {
+      "name": "stone",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "e54f8467ce7fad04b1fcf2e19a97e437e0c220f6c0d0f9acca4177b63ecb60c6",
+      "image": "originals/stone.png",
+      "request": "originals/stone.json"
+    },
+    {
+      "name": "frieze",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "e76f032559dbc03230fc5fb47be82ba261a52ab75b40e3347a91e7642d9c5ccb",
+      "image": "originals/frieze.png",
+      "request": "originals/frieze.json"
+    },
+    {
+      "name": "footing",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "0d7a79ec6e276a7fafc330c0250912f77e2f8579ccf27e0f8a5982148d757ef4",
+      "image": "originals/footing.png",
+      "request": "originals/footing.json"
+    },
+    {
+      "image": "maps/zuma-natural-design-installed-20261115/floor-a70213a95ebe1c7d.png",
+      "art_source": "existing",
+      "sha256": "8c92bf5272c2d12baddd7f03027bc0556923e81d2291fba6559fdd237fd89ec2"
+    },
+    {
+      "image": "maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "art_source": "existing",
+      "sha256": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9"
+    }
+  ],
+  "stampRegions": {
+    "relics-0": {
+      "left": 29,
+      "top": 338,
+      "width": 536,
+      "height": 503
+    },
+    "relics-1": {
+      "left": 629,
+      "top": 74,
+      "width": 238,
+      "height": 799
+    },
+    "relics-2": {
+      "left": 924,
+      "top": 149,
+      "width": 587,
+      "height": 728
+    },
+    "seal-0": {
+      "left": 32,
+      "top": 33,
+      "width": 1186,
+      "height": 1180
+    },
+    "dressing-0": {
+      "left": 59,
+      "top": 240,
+      "width": 407,
+      "height": 170
+    },
+    "dressing-1": {
+      "left": 592,
+      "top": 232,
+      "width": 355,
+      "height": 181
+    },
+    "dressing-2": {
+      "left": 1092,
+      "top": 214,
+      "width": 367,
+      "height": 193
+    },
+    "dressing-3": {
+      "left": 84,
+      "top": 626,
+      "width": 365,
+      "height": 230
+    },
+    "dressing-4": {
+      "left": 562,
+      "top": 646,
+      "width": 384,
+      "height": 190
+    },
+    "dressing-5": {
+      "left": 1096,
+      "top": 637,
+      "width": 354,
+      "height": 185
+    },
+    "footing-0": {
+      "left": 121,
+      "top": 101,
+      "width": 1239,
+      "height": 862
+    }
+  },
+  "geometry": {
+    "world": [
+      168,
+      112
+    ],
+    "source": [
+      6720,
+      4480
+    ],
+    "loops": 5,
+    "contourSha256": "6b9897255620b3b82a19149a77c8a2bb50f49489e62af9a3189bc66555c88ebc",
+    "wallHeight": 54,
+    "foot": [
+      6.5,
+      32
+    ],
+    "lengths": [
+      24398.903227375085,
+      3546.5190486725696,
+      3472.8741667608456,
+      3453.5029654776895,
+      3370.971733875044
+    ],
+    "groundCells": 105240,
+    "footOverWalkPixels": 0,
+    "clearanceMin": 13.110042572021484,
+    "props": 33,
+    "details": 155,
+    "minVisualInnerLimit": 12.01004409790039,
+    "contourFit": true
+  },
+  "groundPixelsVerified": 30105600,
+  "bytes": 24750086,
+  "textures": [
+    {
+      "x": 0,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-00-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "5603a4708bb07ff0b00cb9e50dda015ae3f813d0d33df94d394aae45fbe62222",
+      "art_source": "host_image",
+      "bytes": 33853
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "be9d451f3e3a3588cc13cb5fb165ef9009e00763d60dec7579f693c4b1ec4fe1",
+      "art_source": "host_image",
+      "bytes": 415940
+    },
+    {
+      "x": 1600,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "6e4c8b03173db35e9a4f64e26a02910db9b9bc4d654536f3b4c5805cb4e659f0",
+      "art_source": "host_image",
+      "bytes": 99414
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "f4809eda60453ea3aef5f4408d007402d2c67eb63f45e60e21840ca251daad5a",
+      "art_source": "host_image",
+      "bytes": 506445
+    },
+    {
+      "x": 3200,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "09c8609bdbb900fbe3a26405e94e1a662521a0f0753c91d153d6ee08b2346b76",
+      "art_source": "host_image",
+      "bytes": 725563
+    },
+    {
+      "x": 4000,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "b76e6a5dcce208be84da6d5fb03144eb577a6a370f2005ee0b6804fd2d5c6197",
+      "art_source": "host_image",
+      "bytes": 116191
+    },
+    {
+      "x": 4800,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "e7fb56d0b3224fd033b67ca45aeee2745c1b538447eed938f46827fba4ebda8e",
+      "art_source": "host_image",
+      "bytes": 375129
+    },
+    {
+      "x": 5600,
+      "y": 0,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "71d00d73faf5c0d4af9c6c5171df7146ce50fa14457469c737ca636863ace275",
+      "art_source": "host_image",
+      "bytes": 155791
+    },
+    {
+      "x": 0,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-00-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "2c15a8e6ff58fff6cfbd84752fa42baf9cd011b46622b0912009457fc23b4d15",
+      "art_source": "host_image",
+      "bytes": 25107
+    },
+    {
+      "x": 800,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "03b74c740c48f449103d9e6ff3b13012314f3d6a71266887b49ba5b678a9e26e",
+      "art_source": "host_image",
+      "bytes": 655047
+    },
+    {
+      "x": 1600,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "bc83552bcec79f3b4067f9214217d18035ed4839649ecf0f5ab36356ab1d25c3",
+      "art_source": "host_image",
+      "bytes": 876343
+    },
+    {
+      "x": 2400,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "13d2adc69cb5aaaec12d1c61aba56870b98aee0a95adb19a2e1178cf6641be4a",
+      "art_source": "host_image",
+      "bytes": 718818
+    },
+    {
+      "x": 3200,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "71551fdc3a05492b536323acd15203ff26e91a6863fd38559fb07b81f80e81b6",
+      "art_source": "host_image",
+      "bytes": 453588
+    },
+    {
+      "x": 4000,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "efce0c0fb7b7caf454f2b4b02d747af596a6f4ac8e016ec12e34dfac07a9d0f0",
+      "art_source": "host_image",
+      "bytes": 947674
+    },
+    {
+      "x": 4800,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "7b246d4580ce632a408e8677729d024c164a30d6db1f767ef041d7b825232ee9",
+      "art_source": "host_image",
+      "bytes": 868199
+    },
+    {
+      "x": 5600,
+      "y": 800,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "2345e85a1a5a193b93cc3a460eff8e22862ea06dbce045bc0e3a03d760478e47",
+      "art_source": "host_image",
+      "bytes": 136190
+    },
+    {
+      "x": 0,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-00-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "fe828f0554cb8ff702cdce0c264ac1206211e0b4d04e1dd685f1bbe7dcbd8234",
+      "art_source": "host_image",
+      "bytes": 606017
+    },
+    {
+      "x": 800,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "2b4eaa72753489eb99c50ece20c2e43692a85a1de872fc596c24bd80bb03ce1a",
+      "art_source": "host_image",
+      "bytes": 907186
+    },
+    {
+      "x": 1600,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "7898198a719e00b8afb9aa6d8b6d8107e0be571ee0b37f2e565edb0ca0105664",
+      "art_source": "host_image",
+      "bytes": 453543
+    },
+    {
+      "x": 2400,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "941deecd3710e89a24c45c578dea4c762ce4b433fdf87f96e5b7462860fb7c86",
+      "art_source": "host_image",
+      "bytes": 852551
+    },
+    {
+      "x": 3200,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "683f026a090078fa0106a6dc5f32826008e293d830077775be71e4312bf09ac0",
+      "art_source": "host_image",
+      "bytes": 882049
+    },
+    {
+      "x": 4000,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "67d82c13843160cdb0bc2e2c4d9be7799fc6746589362fb2adc3229a71bf5724",
+      "art_source": "host_image",
+      "bytes": 555912
+    },
+    {
+      "x": 4800,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "77d17b483a90956570ecc1369c7c579aa14bd6897c6c18b1fe3fe6d22069bfe4",
+      "art_source": "host_image",
+      "bytes": 773042
+    },
+    {
+      "x": 5600,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "1718ef8b3bb0b6490d7f28d99283c23fd9be7853d632e2bf137a99449b0826a7",
+      "art_source": "host_image",
+      "bytes": 734017
+    },
+    {
+      "x": 6400,
+      "y": 1600,
+      "texture": "maps/boss-home-restyle-20261213/ground-08-02",
+      "width": 320,
+      "height": 800,
+      "sha256": "d115f83ebd77af0c987f9338b6590ebf00266824e80b325abce2fcd5c80373a1",
+      "art_source": "host_image",
+      "bytes": 117057
+    },
+    {
+      "x": 0,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-00-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "7079f9793d25f050b5263f0df21fecbd7be91f4f06536f85afc8846d856a6c38",
+      "art_source": "host_image",
+      "bytes": 200593
+    },
+    {
+      "x": 800,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "553317e956b2f4529647cc7d1372f605049b096da2304d9da167c2fb7e877aad",
+      "art_source": "host_image",
+      "bytes": 723756
+    },
+    {
+      "x": 1600,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "c15ad7b71cec23016b550fcf04ec56eb5ac80e6319b4fa611a9020c913b50001",
+      "art_source": "host_image",
+      "bytes": 757914
+    },
+    {
+      "x": 2400,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "55c5b0c623e837d3442ef559629f0e521860ddc2cc53d6d11b21e5c698c70863",
+      "art_source": "host_image",
+      "bytes": 794759
+    },
+    {
+      "x": 3200,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "54d709b956496462cae505383940803f20f85e9ef19345181413fa02998e229d",
+      "art_source": "host_image",
+      "bytes": 556458
+    },
+    {
+      "x": 4000,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "6946012c37cbf26018de42ddca04698f3a3a904c714d2cfbc85ad87484f67464",
+      "art_source": "host_image",
+      "bytes": 807126
+    },
+    {
+      "x": 4800,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "48bf6bc3b705bcf10d143cfd7cae5e5c1b6afecd7a0b42bdd87ebd18305cc4c0",
+      "art_source": "host_image",
+      "bytes": 886220
+    },
+    {
+      "x": 5600,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "2518519d92f8018a1abe196fe7c650854fad68d5ee54b652bd1d8f5fa103af3e",
+      "art_source": "host_image",
+      "bytes": 385943
+    },
+    {
+      "x": 6400,
+      "y": 2400,
+      "texture": "maps/boss-home-restyle-20261213/ground-08-03",
+      "width": 320,
+      "height": 800,
+      "sha256": "2b8204d97609622f2d0e2aed67f714749879881383277a60498b1c45901e5483",
+      "art_source": "host_image",
+      "bytes": 8286
+    },
+    {
+      "x": 0,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-00-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "8a166b41c4eba9edf98a68ff531a17c0a8a31713dc7a6fc5241f380bf075215f",
+      "art_source": "host_image",
+      "bytes": 22595
+    },
+    {
+      "x": 800,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "cf66080c78138acaf9bed316c5f431d2de42feaca12ad82d1ebf3c22d209825c",
+      "art_source": "host_image",
+      "bytes": 826237
+    },
+    {
+      "x": 1600,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "154069d8dddfbc41f6d744b6ec4ba54f5f411d0bf9aaf15a89f9ee6f220e808c",
+      "art_source": "host_image",
+      "bytes": 647580
+    },
+    {
+      "x": 2400,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "2d6cf71b7c957ec952ec001ec1c055d711652b4e63e26d75924de0e64719071a",
+      "art_source": "host_image",
+      "bytes": 837771
+    },
+    {
+      "x": 3200,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "d19f28afb6521a8ad536316d86cf081a836a0e605b1a716b2399963d007be8b3",
+      "art_source": "host_image",
+      "bytes": 748452
+    },
+    {
+      "x": 4000,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "b7ae29628e6a3de6c0b94e74045f631c620ff129f65c8b654ed791064da1a200",
+      "art_source": "host_image",
+      "bytes": 639183
+    },
+    {
+      "x": 4800,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "e6b6e7511a7418da423666b683b91729ada5bfd81f66d2f61cf5b53df4ba9e8b",
+      "art_source": "host_image",
+      "bytes": 910289
+    },
+    {
+      "x": 5600,
+      "y": 3200,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "debc88671395f48fdaed7cab313adc248f3b7e4c60a54a1ecae19c9c3650833c",
+      "art_source": "host_image",
+      "bytes": 325863
+    },
+    {
+      "x": 800,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-01-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "1e304d08664a9a83a1bfd73c52990bf57f569fcee8b97282ef6d17873b6344ee",
+      "art_source": "host_image",
+      "bytes": 31683
+    },
+    {
+      "x": 1600,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-02-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "ec3d5b12a00b3c471b0eafddf6efd58c4e3176eab348454d0e0b46f3edef670b",
+      "art_source": "host_image",
+      "bytes": 2270
+    },
+    {
+      "x": 2400,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-03-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "4471108136fd2764f99b9d7861fa509b7bbff131d65ce4273c455799cb26ce88",
+      "art_source": "host_image",
+      "bytes": 209831
+    },
+    {
+      "x": 3200,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-04-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "712cf014790c96e036bca563eb2a45f73dc4ac5cca5d5f203ec4f8a7502f43c7",
+      "art_source": "host_image",
+      "bytes": 415534
+    },
+    {
+      "x": 4000,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-05-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "605cfdb045fed9ca06f72a17a143479069b539530d57e586b84f50feff70dd31",
+      "art_source": "host_image",
+      "bytes": 2481
+    },
+    {
+      "x": 4800,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-06-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "98a011806cb6a3f15f9801f1fc531f4495e59d5f2b69334c9efcd4a2ab9b8458",
+      "art_source": "host_image",
+      "bytes": 27206
+    },
+    {
+      "x": 5600,
+      "y": 4000,
+      "texture": "maps/boss-home-restyle-20261213/ground-07-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "e23ef8e790a63d244be0e491b8511a3cb273f546639f2f11241156e13f0727f7",
+      "art_source": "host_image",
+      "bytes": 3139
+    },
+    {
+      "texture": "maps/boss-home-restyle-20261213/urns",
+      "width": 228,
+      "height": 205,
+      "sha256": "af1f894940a55e080732d5e2b62ec4cde81bf903b7598c5a20c6b31826cae3ac",
+      "art_source": "host_image",
+      "bytes": 103726
+    },
+    {
+      "texture": "maps/boss-home-restyle-20261213/torch",
+      "width": 89,
+      "height": 266,
+      "sha256": "ca719a13df652e3148b5c61f7163919366532a0d1f2b57ecd7252477c4155e75",
+      "art_source": "host_image",
+      "bytes": 45260
+    },
+    {
+      "texture": "maps/boss-home-restyle-20261213/broken",
+      "width": 591,
+      "height": 695,
+      "sha256": "def4bb2b977e195d1dd015e77d60f24bf30fb97c9c25fcff2d9dd035e6f111b3",
+      "art_source": "host_image",
+      "bytes": 839265
+    }
+  ],
+  "mini": "1a0e8dfaedd12c911cad500edbe5187088c4d120e2920f20f4bd9780af3fe5fb",
+  "map": "7edef3bb97d9fe4f9c0a9e62d449a8d7a156a00aaaf466763e10dfe12b9dcea0"
+}

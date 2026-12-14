@@ -1,35 +1,56 @@
-# 小刀开天：换机开发
+# 小刀开天
 
-## 第一次拉取
+客户端与联机服在同一个提交中发布。用 Cocos Creator 3.8.8 打开 `Project/`，保留同级的 `server/`。服务端从 `Project/assets/scripts/core` 引用战斗规则和协议，并读取 `Project/assets/resources/data`。单独下载一个目录无法运行完整联机版。
 
-1. 安装 Git、Git LFS、Node.js（本项目以 22.x 验证）、Python 3.11 和 Cocos Creator 3.8.8。
-2. 先运行 `git lfs install`，再用 GitHub 仓库页面的 Clone URL 克隆。不要用 Download ZIP 代替克隆：美术大文件由 Git LFS 管理。
-3. 进入克隆目录，执行：
+## 在新电脑恢复项目
+
+以下命令使用 Windows PowerShell。安装 Git、Git LFS、Node.js 22、Python 3.11、Cocos Creator 3.8.8 和 MySQL。本项目用 MySQL 5.7.26 验证。请选择较短的克隆路径。GitHub 的网页 ZIP 不能代替 Git LFS 校验。
+
+如果拿到的是完整离线包 `xdkt-2.0.1-offline.zip`，可校验旁边的 SHA-256 后直接解压到短路径。进入同时包含 `Project` 和 `server` 的目录，从下面第一条 `npm` 命令开始。离线包已包含实际大文件，不含 Git 历史。使用 GitHub 时先确认目标分支已有这两个目录。
 
 ```powershell
+git lfs install
+git clone -c core.longpaths=true https://github.com/shuo-china/xdkt.git xdkt
+cd xdkt
 git lfs pull
-npm ci
-python -m pip install Pillow -r tools/mobile-font-requirements.txt
-npm run verify:checkout
+git lfs fsck --objects HEAD
+npm --prefix server ci
+npm --prefix Project ci
+python -m pip install Pillow==12.3.0 -r Project/tools/mobile-font-requirements.txt
+npm --prefix Project run verify:checkout
+python -X utf8 Project/tools/archive-production-art.py verify
+python -X utf8 Project/tools/v2-rules.py
 ```
 
-在 Cocos Dashboard 中添加这个目录，选择 3.8.8 打开。等编辑器首次导入资源、生成类型定义后，再运行 `npm run typecheck`。运行 H5 构建时设置实际安装路径，例如：
+如果提示 Git LFS 无权下载或配额不足，请先解决下载问题再导入 Creator。后续换分支或恢复旧版时，客户端和服务端一起切换。早期只有客户端的提交以仓库根目录为 Creator 工程。
+
+## 本地联机
+
+1. 在本机 MySQL 新建隔离的开发库，例如 `CREATE DATABASE xdkt_dev CHARACTER SET utf8mb4;`。给本地开发账号授予该库的建表、迁移和读写权限。
+2. 首次运行 `Copy-Item server/.env.example server/.env`。填写 `DB_HOST`、`DB_PORT`、`DB_USER`、`DB_PASSWORD` 和 `DB_NAME=xdkt_dev`。可用 `node -p "require('node:crypto').randomBytes(48).toString('hex')"` 生成独立的 `JWT_SECRET`。开发环境保持 `HOST=127.0.0.1`、`PORT=9500`，本地调试账号无需平台凭据。
+3. 用 Creator 打开 `Project/` 并等待首次导入完成。编辑器会生成客户端类型检查所需的 `temp/tsconfig.cocos.json`。回到仓库根目录运行下列命令，把编辑器路径换成实际位置。
 
 ```powershell
+npm --prefix server run migrate
+npm --prefix server run typecheck
+npm --prefix server run build
+npm --prefix Project run typecheck
+npm --prefix Project test
 $env:COCOS_CREATOR = 'C:\CocosEditors\Creator\3.8.8\CocosCreator.exe'
-npm run build
-npm run serve
+npm --prefix Project run build
+powershell -NoProfile -ExecutionPolicy Bypass -File .\start-online.ps1
 ```
 
-浏览器打开 `http://127.0.0.1:9400/`。布局工具可用 `node tools/town-layout-web/server.cjs` 启动，访问 `http://127.0.0.1:18769/`。两个流程都不需要同级 Demo 项目、本地备份或玩家存档。
+打开 [本地游戏](http://127.0.0.1:9400/?devAccount=local1)，检查 [服务端健康状态](http://127.0.0.1:9500/api/v1/health)。也可在两个终端分别执行 `npm --prefix server run dev` 与 `npm --prefix Project run serve`。前端脚本修改后需要重新构建 H5。
 
-## 素材与提交范围
+## 测试与发布
 
-- `assets/`：游戏代码、地图、实际运行的美术与音效、Creator 的 `.meta`；修改资源时应保留已有 UUID 和配套 `.meta`。
-- `art-source/`：可编辑原图、母版、动作帧生成源和动作原视频；新增归档集中在 `art-source/originals/`。原素材不进入游戏构建。
-- `inputs/`：本项目历史录入的源输入。文件名或字节相同的素材不需要再从临时输出目录复制一份。
-- `tools/`、`web/`、`settings/`、`extensions/`：构建、开发及本地布局。旧的 `verify:resources` 是历史来源比对，涉及本机旧 Demo 和外部图鉴数据；换机使用上面的 `verify:checkout`，不需要复制那些参考项目。
-- 不跟踪打包目录、运行日志、测试截图、编辑器缓存、依赖缓存、玩家存档或任何凭据。回归测试用的合成存档位于 `tools/fixtures/`，不是玩家存档。
+- 服务端的 `npm --prefix server test` 会创建和删除临时测试库。仅在独立的本地测试实例运行，测试账号需有相应权限。旧联机用例需要在当前终端设置 `$env:STRICT_FIELD_ENTRY='false'`。不要把测试设置写进生产配置。协议与多人战斗回归使用 `npm --prefix server run test:v2`。
+- 修改共享规则或数据后用 `python -X utf8 Project/tools/v2-rules.py --write` 更新规则指纹，再一起构建两端。请查阅 [联机协议与升级](server/deploy/RC2.md)、[部署与回退](server/deploy/V2.md) 和 [客户端工具](Project/README.md)。服务端发布脚本为 [package-v2.py](server/deploy/package-v2.py)。
+- 仓库提供代码、SQL 迁移和示例配置。生产环境的数据库、玩家存档、待发奖励、域名证书、平台密钥及 JWT 密钥单独保管。换机前请确认这些内容能从独立备份或管理后台恢复。新建空库仅用于本地开发。
 
-若素材只有几行文本（开头为 `version https://git-lfs.github.com/spec/v1`），先确认账号权限和 Git LFS 下载成功，再打开 Creator。
+## 美术原件
 
+[怪物攻击来源表](Project/art-source/monster-attacks.md) 按当前怪物 ID 链接视频或原始连续帧。[装备及历史动作目录](Project/art-source/preserved-20261118/素材目录.md) 保存批准稿、衣服和武器母版。地图、界面、特效的原件和制作记录在 `Project/art-source/`，补录的母图与早期动作片源见 `originals/supplement/index.json`。
+
+保持 Creator 的 `.meta` 与对应资源成对提交。素材验证会读取原始文件，不能只提交 LFS 指针。构建产物、依赖、日志、录屏和临时对比图无需提交。

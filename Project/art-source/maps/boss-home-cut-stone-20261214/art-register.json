@@ -1,0 +1,1066 @@
+{
+  "revision": "boss-home-cut-stone-20261214",
+  "sourceMap": "boss-home-four-crypts-20261213",
+  "confirmed": "31015cf3c57933a77ac832d1ad484f6225cdde2ec6846f9ee7bfcc869d732983",
+  "originalJson": "7677daf12ff38ce71ce343e04a456a5b7414540e80155c246d0c41f1afc3d494",
+  "sources": [
+    {
+      "name": "angled-gate",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "8a834f4131221e2c2bce3dea87b285f2cdd633ba72970e8953b9f02ea83ed111",
+      "image": "originals/angled-gate.png",
+      "request": "originals/angled-gate.json"
+    },
+    {
+      "name": "corner-kit",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "7bea8fcc59af03bdc9b3473baf7a7c9d3366b99e865903f1e7dac8241d5edbcb",
+      "image": "originals/corner-kit.png",
+      "request": "originals/corner-kit.json"
+    },
+    {
+      "name": "four-guardians",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6bf3205277a4d4fa6d0fa7ed4ead0f0a0ca8f99e2470fe0a0befc3b53402a52c",
+      "image": "../boss-home-four-crypts-20261213/originals/four-guardians.png",
+      "request": "../boss-home-four-crypts-20261213/originals/four-guardians.json"
+    },
+    {
+      "name": "cliffs",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "fd9a150be4570edc28d20b9b82f65dfefce28c01fc90f6d1fe38b6d52e55f4fb",
+      "image": "../boss-home-four-crypts-20261213/originals/cliffs.png",
+      "request": "../boss-home-four-crypts-20261213/originals/cliffs.json"
+    },
+    {
+      "name": "eternal-lamps",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6a5282a8e99f75f57e6d5a8520e9b96a02157bd219f8aa6700dce9a9cb9255e0",
+      "image": "../boss-home-four-crypts-20261213/originals/eternal-lamps.png",
+      "request": "../boss-home-four-crypts-20261213/originals/eternal-lamps.json"
+    },
+    {
+      "name": "jade-bi",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "e6b3c48dc36424722ba6472f0dd8e9a9c671cf89639bfbb414afd45ebcc5fb98",
+      "image": "../boss-home-four-crypts-20261213/originals/jade-bi.png",
+      "request": "../boss-home-four-crypts-20261213/originals/jade-bi.json"
+    },
+    {
+      "name": "jade-floor",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "77596e0d1e7ebe129ff19f745203b7a00730dc303c1f8134e646a14950cce55d",
+      "image": "../boss-home-four-crypts-20261213/originals/jade-floor.png",
+      "request": "../boss-home-four-crypts-20261213/originals/jade-floor.json"
+    },
+    {
+      "name": "terraces",
+      "art_source": "host_image",
+      "route": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "39a991cff5527b0c5028e40645a1c712f05f9299ff393c9bc864e1e0feaf0234",
+      "image": "../boss-home-four-crypts-20261213/originals/terraces.png",
+      "request": "../boss-home-four-crypts-20261213/originals/terraces.json"
+    },
+    {
+      "image": "maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "art_source": "existing",
+      "sha256": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9"
+    }
+  ],
+  "stampRegions": {
+    "gate": {
+      "sheet": "angled-gate",
+      "left": 75,
+      "top": 11,
+      "width": 1414,
+      "height": 1003
+    },
+    "pier": {
+      "sheet": "corner-kit",
+      "left": 143,
+      "top": 165,
+      "width": 342,
+      "height": 418
+    },
+    "torch": {
+      "sheet": "corner-kit",
+      "left": 760,
+      "top": 10,
+      "width": 338,
+      "height": 573
+    },
+    "beacon": {
+      "sheet": "corner-kit",
+      "left": 144,
+      "top": 657,
+      "width": 343,
+      "height": 580
+    },
+    "guardian": {
+      "sheet": "corner-kit",
+      "left": 755,
+      "top": 653,
+      "width": 349,
+      "height": 584
+    },
+    "dragon": {
+      "sheet": "four-guardians",
+      "left": 82,
+      "top": 19,
+      "width": 626,
+      "height": 484
+    },
+    "tiger": {
+      "sheet": "four-guardians",
+      "left": 805,
+      "top": 19,
+      "width": 652,
+      "height": 485
+    },
+    "bird": {
+      "sheet": "four-guardians",
+      "left": 72,
+      "top": 507,
+      "width": 644,
+      "height": 508
+    },
+    "turtle": {
+      "sheet": "four-guardians",
+      "left": 806,
+      "top": 507,
+      "width": 650,
+      "height": 511
+    },
+    "crag": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 25,
+      "width": 336,
+      "height": 372
+    },
+    "block": {
+      "sheet": "cliffs",
+      "left": 422,
+      "top": 87,
+      "width": 397,
+      "height": 282
+    },
+    "spire": {
+      "sheet": "cliffs",
+      "left": 889,
+      "top": 25,
+      "width": 340,
+      "height": 361
+    },
+    "wall": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 474,
+      "width": 356,
+      "height": 325
+    },
+    "stump": {
+      "sheet": "cliffs",
+      "left": 476,
+      "top": 585,
+      "width": 285,
+      "height": 215
+    },
+    "stele": {
+      "sheet": "cliffs",
+      "left": 846,
+      "top": 486,
+      "width": 385,
+      "height": 293
+    },
+    "stones": {
+      "sheet": "cliffs",
+      "left": 30,
+      "top": 879,
+      "width": 365,
+      "height": 313
+    },
+    "crystal": {
+      "sheet": "cliffs",
+      "left": 455,
+      "top": 910,
+      "width": 331,
+      "height": 277
+    },
+    "roof": {
+      "sheet": "cliffs",
+      "left": 856,
+      "top": 844,
+      "width": 383,
+      "height": 376
+    },
+    "flame": {
+      "sheet": "eternal-lamps",
+      "left": 58,
+      "top": 16,
+      "width": 246,
+      "height": 329
+    },
+    "lantern": {
+      "sheet": "eternal-lamps",
+      "left": 440,
+      "top": 33,
+      "width": 209,
+      "height": 315
+    },
+    "spirit": {
+      "sheet": "eternal-lamps",
+      "left": 771,
+      "top": 30,
+      "width": 271,
+      "height": 316
+    },
+    "wax": {
+      "sheet": "eternal-lamps",
+      "left": 1137,
+      "top": 60,
+      "width": 268,
+      "height": 279
+    },
+    "jars": {
+      "sheet": "eternal-lamps",
+      "left": 35,
+      "top": 438,
+      "width": 292,
+      "height": 240
+    },
+    "ding": {
+      "sheet": "eternal-lamps",
+      "left": 404,
+      "top": 419,
+      "width": 282,
+      "height": 249
+    },
+    "bell": {
+      "sheet": "eternal-lamps",
+      "left": 744,
+      "top": 405,
+      "width": 324,
+      "height": 280
+    },
+    "offering": {
+      "sheet": "eternal-lamps",
+      "left": 1121,
+      "top": 438,
+      "width": 298,
+      "height": 247
+    },
+    "chips": {
+      "sheet": "eternal-lamps",
+      "left": 32,
+      "top": 796,
+      "width": 301,
+      "height": 222
+    },
+    "clay": {
+      "sheet": "eternal-lamps",
+      "left": 398,
+      "top": 789,
+      "width": 289,
+      "height": 235
+    },
+    "coins": {
+      "sheet": "eternal-lamps",
+      "left": 748,
+      "top": 796,
+      "width": 307,
+      "height": 227
+    },
+    "paper": {
+      "sheet": "eternal-lamps",
+      "left": 1114,
+      "top": 821,
+      "width": 308,
+      "height": 201
+    },
+    "bi": {
+      "sheet": "jade-bi",
+      "left": 36,
+      "top": 38,
+      "width": 1174,
+      "height": 1185
+    }
+  },
+  "geometry": {
+    "world": [
+      168,
+      112
+    ],
+    "source": [
+      6720,
+      4480
+    ],
+    "loops": 5,
+    "contourSha256": "6b9897255620b3b82a19149a77c8a2bb50f49489e62af9a3189bc66555c88ebc",
+    "visualContourSha256": "5d4e33bf5291623df6c8689d8e8a646acdd2a3956d5b0302a27757e3345e50b3",
+    "straightSegments": [
+      76,
+      8,
+      8,
+      8,
+      8
+    ],
+    "groundCells": 105240,
+    "sourceWalkPixels": 10524000,
+    "minMargin": 56.31531524658203,
+    "copingWidth": 34,
+    "minimumWalkClearance": 14.315315246582031,
+    "centres": [
+      [
+        3336,
+        1398
+      ],
+      [
+        2076,
+        2216
+      ],
+      [
+        4644,
+        2264
+      ],
+      [
+        3384,
+        3082
+      ]
+    ],
+    "inlays": [
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          0,
+          43.4
+        ],
+        [
+          33,
+          21.7
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          33,
+          -21.7
+        ],
+        [
+          0,
+          -43.4
+        ],
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -66,
+          0
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          33,
+          -21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          33,
+          21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          -52.6,
+          34.6
+        ]
+      ],
+      [
+        [
+          33,
+          21.7
+        ],
+        [
+          52.6,
+          34.6
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -52.6,
+          -34.6
+        ]
+      ],
+      [
+        [
+          33,
+          -21.7
+        ],
+        [
+          52.6,
+          -34.6
+        ]
+      ]
+    ],
+    "gate": {
+      "pitch": 0.328,
+      "projectedSize": [
+        1414,
+        1467
+      ],
+      "pivot": 0.7463428766189503,
+      "spread": 4.9500000000000455
+    },
+    "groundPixels": 10524000,
+    "ledgeOverWalkPixels": 0,
+    "details": 761,
+    "depthProps": 48,
+    "edgeProps": 48,
+    "crypts": [
+      {
+        "x": 3336,
+        "y": 1398,
+        "n": "turtle"
+      },
+      {
+        "x": 2076,
+        "y": 2216,
+        "n": "tiger"
+      },
+      {
+        "x": 4644,
+        "y": 2264,
+        "n": "dragon"
+      },
+      {
+        "x": 3384,
+        "y": 3082,
+        "n": "bird"
+      }
+    ],
+    "anchorWalkOverlap": 0
+  },
+  "groundPixelsVerified": 30105600,
+  "bytes": 48056355,
+  "textures": [
+    {
+      "x": 0,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "8c3f65b69d3fa4a812a0c3b6598124c7495e0a24ae634b5c5adecd6b78511101",
+      "art_source": "host_image",
+      "bytes": 688964
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "ac5a2f813402ce85ffe6dfbbc2815bfaf13a2afe65a524a3faba4192d023a982",
+      "art_source": "host_image",
+      "bytes": 942423
+    },
+    {
+      "x": 1600,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "1781a01818d9bd073037a5716ec5d167f396a987f7185f09893bd6ab4f8ace62",
+      "art_source": "host_image",
+      "bytes": 804887
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "5254fafec2468c2b4600b925593183cabd7a3a53692793ac276fc17d1d5bc120",
+      "art_source": "host_image",
+      "bytes": 980501
+    },
+    {
+      "x": 3200,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "cfb25cdee3406f1fac5c52fd4bc70866e43ace12f8a4ca72688c0a8e70ab33f3",
+      "art_source": "host_image",
+      "bytes": 1005347
+    },
+    {
+      "x": 4000,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "0e792ea5e624e6ba92832599c8850bd09902197162f92d5fd9bdac26b7ab3f5a",
+      "art_source": "host_image",
+      "bytes": 855528
+    },
+    {
+      "x": 4800,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "5762e984ebed0bbe1f9fb868283006bb97652c6aa559cf77aced99d358848e74",
+      "art_source": "host_image",
+      "bytes": 888373
+    },
+    {
+      "x": 5600,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "c9dffc49df86f7939abd3aa3708b919a5533b3206a510824eb564583f112ddc2",
+      "art_source": "host_image",
+      "bytes": 926719
+    },
+    {
+      "x": 6400,
+      "y": 0,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-00",
+      "width": 320,
+      "height": 800,
+      "sha256": "01e9dcfb3f6e70b62df9b5b0c49ba5053c1e4384b0aba92009cb2ec5047d4bc8",
+      "art_source": "host_image",
+      "bytes": 199613
+    },
+    {
+      "x": 0,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "cca6c1f24c9e847688daee3bc1c851a74f4f5ea65e68b65bfb3f8751bb6d7a23",
+      "art_source": "host_image",
+      "bytes": 807601
+    },
+    {
+      "x": 800,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "5ebe27daccc56aa15e614f426cb15ea60c69a492f17b3e7c24f1e9f55958c0af",
+      "art_source": "host_image",
+      "bytes": 1098667
+    },
+    {
+      "x": 1600,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "fca915a29a3b192a782e437626a428ad9393664d5d3a199b198ff7914875b015",
+      "art_source": "host_image",
+      "bytes": 1099250
+    },
+    {
+      "x": 2400,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "30acf8f4ddb61bca8648d79834c8ee16af0d78f00687930a0df389a6aae19c61",
+      "art_source": "host_image",
+      "bytes": 1155074
+    },
+    {
+      "x": 3200,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "95214e58d28196414c5cb9d77dec6f7758f5b33910e359deaa6c97921700d0dd",
+      "art_source": "host_image",
+      "bytes": 1244853
+    },
+    {
+      "x": 4000,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "db01cda26389178337399ef90fda2454fd1f057e1e9da5cebb63fe84eaa722b1",
+      "art_source": "host_image",
+      "bytes": 1068050
+    },
+    {
+      "x": 4800,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "a15bd1dd99f1e1e09a3c3074352018539619a8e803fef1d02329324a0be88a93",
+      "art_source": "host_image",
+      "bytes": 1122896
+    },
+    {
+      "x": 5600,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "6aeabf840489a7baa2fa925b9e00927753a01c16202f730834070ff513d66a9b",
+      "art_source": "host_image",
+      "bytes": 977218
+    },
+    {
+      "x": 6400,
+      "y": 800,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-01",
+      "width": 320,
+      "height": 800,
+      "sha256": "15e7d8673656450eeaea153ff0e070afb740fb088f7361a14eee31e2b2aa830c",
+      "art_source": "host_image",
+      "bytes": 234835
+    },
+    {
+      "x": 0,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "23ba56295a5cd2872b341bdc97e514f845018703d381b164c91d192e543ec407",
+      "art_source": "host_image",
+      "bytes": 976237
+    },
+    {
+      "x": 800,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "5eac7141de9accce3c7e941263187d0f3cbd9fe8522bebe05cfbba23959dedb7",
+      "art_source": "host_image",
+      "bytes": 1095081
+    },
+    {
+      "x": 1600,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "d14003adbd59e58378480d1972cd7d6065a7c0ecc06074f6eeed9c1cffa480f0",
+      "art_source": "host_image",
+      "bytes": 1242093
+    },
+    {
+      "x": 2400,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "5b74d1ddd7c2bd85295d74a12837f702b7d395eda78de30caecbfb667287dd04",
+      "art_source": "host_image",
+      "bytes": 1150185
+    },
+    {
+      "x": 3200,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "0aa05b0ad3e0b7817af161cdb4296c3e1f72cdacaca0de5afe07f81d1403986d",
+      "art_source": "host_image",
+      "bytes": 1169865
+    },
+    {
+      "x": 4000,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "cf94d810f59f161fa5c04501b1f47a4b612cb8f6c6eeee410e07d758cb0bacbd",
+      "art_source": "host_image",
+      "bytes": 1225540
+    },
+    {
+      "x": 4800,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "27b7464733ac5dd934c865f57940d6c34de25af996f2d88c0b7c44480a99d970",
+      "art_source": "host_image",
+      "bytes": 1148340
+    },
+    {
+      "x": 5600,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "38a39e7e2386c698d5c318379f7d16bcc9d3177745bb7113730a2ecfcb641796",
+      "art_source": "host_image",
+      "bytes": 1032645
+    },
+    {
+      "x": 6400,
+      "y": 1600,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-02",
+      "width": 320,
+      "height": 800,
+      "sha256": "1c408cc5bb7ededd4e157ecf35fdc208a3106fbdb0dddd9fe773f7e122075d62",
+      "art_source": "host_image",
+      "bytes": 344352
+    },
+    {
+      "x": 0,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "0f6a17757cfd00bdebf453e907000d19a300161af5f85ade230ee5da55eb0b0b",
+      "art_source": "host_image",
+      "bytes": 946835
+    },
+    {
+      "x": 800,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "e1ca7cea9b27f3440584e9ca368cc2fd83ef41c4098ed9fc0150d9854a3f8c3e",
+      "art_source": "host_image",
+      "bytes": 1111487
+    },
+    {
+      "x": 1600,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "4997c5b40c33d4c086c7a3af6951029ce40f55454742b530488400efc4cfc64d",
+      "art_source": "host_image",
+      "bytes": 1115582
+    },
+    {
+      "x": 2400,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "3e38bd2c192803d9aba39a37c0485ec4d5328165c22d669e82fa7c5f958567c8",
+      "art_source": "host_image",
+      "bytes": 1131163
+    },
+    {
+      "x": 3200,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "adc8ff7341cf170042ddf93de916a85e5a9ea9c165605586775bc728cf3eb64b",
+      "art_source": "host_image",
+      "bytes": 1242406
+    },
+    {
+      "x": 4000,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "c30812030ef0f4ee9be9643a69e3aa7c047c207df3b6589c755f58e101839b5d",
+      "art_source": "host_image",
+      "bytes": 1137441
+    },
+    {
+      "x": 4800,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "604769c895b90d99e12ab0d6b7451043bad7aeee91bc8aa440d2bdad7d1531b5",
+      "art_source": "host_image",
+      "bytes": 1105796
+    },
+    {
+      "x": 5600,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "5da963e9dc340249c7c2a43c3d67e986ce5055d41b2b776d2d0ef54617a90cba",
+      "art_source": "host_image",
+      "bytes": 1023147
+    },
+    {
+      "x": 6400,
+      "y": 2400,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-03",
+      "width": 320,
+      "height": 800,
+      "sha256": "707078d8e70fe6b55df410b6786db9ff58f6d7495c5c8b37fa8aac1ef8fd66e3",
+      "art_source": "host_image",
+      "bytes": 303357
+    },
+    {
+      "x": 0,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "87879a60ea524e3e3350f6515286589f540f0175e6498f3e25efc90483534135",
+      "art_source": "host_image",
+      "bytes": 814360
+    },
+    {
+      "x": 800,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "ce3e35458810fe63797cffcc180e29f316b301400202765b668c52679e8b86a4",
+      "art_source": "host_image",
+      "bytes": 1085694
+    },
+    {
+      "x": 1600,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "0f006a173846d4bdaa9f18d9af43ca1c6dde4dc690b66aaf12ac243bd5ff180d",
+      "art_source": "host_image",
+      "bytes": 1123521
+    },
+    {
+      "x": 2400,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "f2084ff4319fba34f07803a520b4a7fdf359b7b7d3d54a1049c74a5a87a63d2f",
+      "art_source": "host_image",
+      "bytes": 1104507
+    },
+    {
+      "x": 3200,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "8c23d20ef07e18534185ac28733870b29a389012191d694de68b3ab92bddbd7e",
+      "art_source": "host_image",
+      "bytes": 1121227
+    },
+    {
+      "x": 4000,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "0d1d05bcdb0b1e3a97c6949f60ddd807456451e0c4ca4172eaac267c13f7a247",
+      "art_source": "host_image",
+      "bytes": 1099145
+    },
+    {
+      "x": 4800,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "07da9b98138719e01be9cefc156790798a8e79939d99fe581fa2be295b3ffa17",
+      "art_source": "host_image",
+      "bytes": 1136957
+    },
+    {
+      "x": 5600,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "c9e1549fbce2afe884e354d45cdc8bec7546a29e9616cf22dff0f247994edab8",
+      "art_source": "host_image",
+      "bytes": 1001472
+    },
+    {
+      "x": 6400,
+      "y": 3200,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-04",
+      "width": 320,
+      "height": 800,
+      "sha256": "cdd519ffb4a126874182bf46502f92dcc291f64ef9d7fbc88dc36c17d890c900",
+      "art_source": "host_image",
+      "bytes": 232187
+    },
+    {
+      "x": 0,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-00-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "4bcbdb9925f208f8c842f59d536f2ca3b40255f2f41fbe453c5447cf31bf57da",
+      "art_source": "host_image",
+      "bytes": 361899
+    },
+    {
+      "x": 800,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-01-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "e6f25dc06183b3949ebba229af08e2995ef74c031e4ad2b5f1191b6408850d57",
+      "art_source": "host_image",
+      "bytes": 515976
+    },
+    {
+      "x": 1600,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-02-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "0df431ec41dae8db0c340beaf27f5905a6aabf9d669f9fa8a14c529811de6f8c",
+      "art_source": "host_image",
+      "bytes": 441649
+    },
+    {
+      "x": 2400,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-03-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "76439b0ae8056bf98c6c92ebbc26ea0ce068c7ea035533f4b815bca9a89c49f2",
+      "art_source": "host_image",
+      "bytes": 588064
+    },
+    {
+      "x": 3200,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-04-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "abd6b1475aa40978e5c114b3f00539d971bfae45f64682fc0c3888158b2eb885",
+      "art_source": "host_image",
+      "bytes": 621921
+    },
+    {
+      "x": 4000,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-05-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "fe5c259b0043a9934b628117c04e80d70f91e651d44138c161fffea0809bb46d",
+      "art_source": "host_image",
+      "bytes": 463494
+    },
+    {
+      "x": 4800,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-06-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "d039ec6ccaf41a0ba6de904eaab6e249b8a1308923643acf8a153fdfdf01955b",
+      "art_source": "host_image",
+      "bytes": 511549
+    },
+    {
+      "x": 5600,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-07-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "b074824013ce95cf5d43d385df4e34a04f5ad42c9b0036ec4b8089e5e7f5988f",
+      "art_source": "host_image",
+      "bytes": 450655
+    },
+    {
+      "x": 6400,
+      "y": 4000,
+      "texture": "maps/boss-home-cut-stone-20261214/ground-08-05",
+      "width": 320,
+      "height": 480,
+      "sha256": "a2aa1ea6fe1b8ff00dd36cb3f0628d690689e75afd158b9b0c908885901b1d0e",
+      "art_source": "host_image",
+      "bytes": 113447
+    },
+    {
+      "texture": "maps/boss-home-cut-stone-20261214/torch",
+      "width": 187,
+      "height": 317,
+      "sha256": "fe9b9dabcd5a1fdd5532bb517eea915bc4b4e2f74141344d11a5397cbf9fdfc0",
+      "art_source": "host_image",
+      "bytes": 107747
+    },
+    {
+      "texture": "maps/boss-home-cut-stone-20261214/pier",
+      "width": 187,
+      "height": 229,
+      "sha256": "09aa8ca0b64940bf9a205d0b041c3a797317d58f1f1cb311ca75346f5414a94f",
+      "art_source": "host_image",
+      "bytes": 82316
+    },
+    {
+      "texture": "maps/boss-home-cut-stone-20261214/gate",
+      "width": 510,
+      "height": 529,
+      "sha256": "dd92e620e888d02a99acb9f0a5fa487f9abd4598330f5c2cca31b909d1c437dc",
+      "art_source": "host_image",
+      "bytes": 357736
+    },
+    {
+      "texture": "maps/boss-home-cut-stone-20261214/beacon",
+      "width": 187,
+      "height": 316,
+      "sha256": "d10188db7c018040bb80c8d12c510583685bdafcc047d021f4a8da38b710c877",
+      "art_source": "host_image",
+      "bytes": 118481
+    }
+  ],
+  "mini": "882f49fcbf3de27f4c8452baab4936144f9cb3a6675e77b610cb76e5fd420fe8",
+  "map": "4dfd38c0a286e31ec70e09e69205e81900b1ba750e958d584711ca35cc9fffe2"
+}

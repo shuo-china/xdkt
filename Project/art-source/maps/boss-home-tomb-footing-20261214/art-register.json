@@ -1,0 +1,1025 @@
+{
+  "revision": "boss-home-tomb-footing-20261214",
+  "sourceMap": "boss-home-cut-stone-20261214",
+  "confirmed": "31015cf3c57933a77ac832d1ad484f6225cdde2ec6846f9ee7bfcc869d732983",
+  "originalJson": "4dfd38c0a286e31ec70e09e69205e81900b1ba750e958d584711ca35cc9fffe2",
+  "sources": [
+    {
+      "name": "angled-gate",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "8a834f4131221e2c2bce3dea87b285f2cdd633ba72970e8953b9f02ea83ed111",
+      "image": "../boss-home-cut-stone-20261214/originals/angled-gate.png",
+      "request": "../boss-home-cut-stone-20261214/originals/angled-gate.json"
+    },
+    {
+      "name": "four-guardians",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6bf3205277a4d4fa6d0fa7ed4ead0f0a0ca8f99e2470fe0a0befc3b53402a52c",
+      "image": "../boss-home-four-crypts-20261213/originals/four-guardians.png",
+      "request": "../boss-home-four-crypts-20261213/originals/four-guardians.json"
+    },
+    {
+      "name": "cliffs",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "fd9a150be4570edc28d20b9b82f65dfefce28c01fc90f6d1fe38b6d52e55f4fb",
+      "image": "../boss-home-four-crypts-20261213/originals/cliffs.png",
+      "request": "../boss-home-four-crypts-20261213/originals/cliffs.json"
+    },
+    {
+      "name": "eternal-lamps",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "6a5282a8e99f75f57e6d5a8520e9b96a02157bd219f8aa6700dce9a9cb9255e0",
+      "image": "../boss-home-four-crypts-20261213/originals/eternal-lamps.png",
+      "request": "../boss-home-four-crypts-20261213/originals/eternal-lamps.json"
+    },
+    {
+      "name": "jade-bi",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "e6b3c48dc36424722ba6472f0dd8e9a9c671cf89639bfbb414afd45ebcc5fb98",
+      "image": "../boss-home-four-crypts-20261213/originals/jade-bi.png",
+      "request": "../boss-home-four-crypts-20261213/originals/jade-bi.json"
+    },
+    {
+      "name": "jade-floor",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "77596e0d1e7ebe129ff19f745203b7a00730dc303c1f8134e646a14950cce55d",
+      "image": "../boss-home-four-crypts-20261213/originals/jade-floor.png",
+      "request": "../boss-home-four-crypts-20261213/originals/jade-floor.json"
+    },
+    {
+      "name": "terraces",
+      "art_source": "existing",
+      "route": "existing",
+      "originalRoute": "image_gen",
+      "model": null,
+      "estimateUsd": null,
+      "sha256": "39a991cff5527b0c5028e40645a1c712f05f9299ff393c9bc864e1e0feaf0234",
+      "image": "../boss-home-four-crypts-20261213/originals/terraces.png",
+      "request": "../boss-home-four-crypts-20261213/originals/terraces.json"
+    },
+    {
+      "image": "maps/zuma-open-sanctuary-installed-20261113/contact-shadow.png",
+      "art_source": "existing",
+      "sha256": "26b35faf801b74b9bc804d484f5c9204234e564f2eb070a6ac400fb9be7d7fa9"
+    }
+  ],
+  "stampRegions": {
+    "gate": {
+      "sheet": "angled-gate",
+      "left": 75,
+      "top": 11,
+      "width": 1414,
+      "height": 1003
+    },
+    "dragon": {
+      "sheet": "four-guardians",
+      "left": 82,
+      "top": 19,
+      "width": 626,
+      "height": 484
+    },
+    "tiger": {
+      "sheet": "four-guardians",
+      "left": 805,
+      "top": 19,
+      "width": 652,
+      "height": 485
+    },
+    "bird": {
+      "sheet": "four-guardians",
+      "left": 72,
+      "top": 507,
+      "width": 644,
+      "height": 508
+    },
+    "turtle": {
+      "sheet": "four-guardians",
+      "left": 806,
+      "top": 507,
+      "width": 650,
+      "height": 511
+    },
+    "crag": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 25,
+      "width": 336,
+      "height": 372
+    },
+    "block": {
+      "sheet": "cliffs",
+      "left": 422,
+      "top": 87,
+      "width": 397,
+      "height": 282
+    },
+    "spire": {
+      "sheet": "cliffs",
+      "left": 889,
+      "top": 25,
+      "width": 340,
+      "height": 361
+    },
+    "wall": {
+      "sheet": "cliffs",
+      "left": 36,
+      "top": 474,
+      "width": 356,
+      "height": 325
+    },
+    "stump": {
+      "sheet": "cliffs",
+      "left": 476,
+      "top": 585,
+      "width": 285,
+      "height": 215
+    },
+    "stele": {
+      "sheet": "cliffs",
+      "left": 846,
+      "top": 486,
+      "width": 385,
+      "height": 293
+    },
+    "stones": {
+      "sheet": "cliffs",
+      "left": 30,
+      "top": 879,
+      "width": 365,
+      "height": 313
+    },
+    "crystal": {
+      "sheet": "cliffs",
+      "left": 455,
+      "top": 910,
+      "width": 331,
+      "height": 277
+    },
+    "roof": {
+      "sheet": "cliffs",
+      "left": 856,
+      "top": 844,
+      "width": 383,
+      "height": 376
+    },
+    "flame": {
+      "sheet": "eternal-lamps",
+      "left": 58,
+      "top": 16,
+      "width": 246,
+      "height": 329
+    },
+    "lantern": {
+      "sheet": "eternal-lamps",
+      "left": 440,
+      "top": 33,
+      "width": 209,
+      "height": 315
+    },
+    "spirit": {
+      "sheet": "eternal-lamps",
+      "left": 771,
+      "top": 30,
+      "width": 271,
+      "height": 316
+    },
+    "wax": {
+      "sheet": "eternal-lamps",
+      "left": 1137,
+      "top": 60,
+      "width": 268,
+      "height": 279
+    },
+    "jars": {
+      "sheet": "eternal-lamps",
+      "left": 35,
+      "top": 438,
+      "width": 292,
+      "height": 240
+    },
+    "ding": {
+      "sheet": "eternal-lamps",
+      "left": 404,
+      "top": 419,
+      "width": 282,
+      "height": 249
+    },
+    "bell": {
+      "sheet": "eternal-lamps",
+      "left": 744,
+      "top": 405,
+      "width": 324,
+      "height": 280
+    },
+    "offering": {
+      "sheet": "eternal-lamps",
+      "left": 1121,
+      "top": 438,
+      "width": 298,
+      "height": 247
+    },
+    "chips": {
+      "sheet": "eternal-lamps",
+      "left": 32,
+      "top": 796,
+      "width": 301,
+      "height": 222
+    },
+    "clay": {
+      "sheet": "eternal-lamps",
+      "left": 398,
+      "top": 789,
+      "width": 289,
+      "height": 235
+    },
+    "coins": {
+      "sheet": "eternal-lamps",
+      "left": 748,
+      "top": 796,
+      "width": 307,
+      "height": 227
+    },
+    "paper": {
+      "sheet": "eternal-lamps",
+      "left": 1114,
+      "top": 821,
+      "width": 308,
+      "height": 201
+    },
+    "bi": {
+      "sheet": "jade-bi",
+      "left": 36,
+      "top": 38,
+      "width": 1174,
+      "height": 1185
+    }
+  },
+  "geometry": {
+    "world": [
+      168,
+      112
+    ],
+    "source": [
+      6720,
+      4480
+    ],
+    "loops": 5,
+    "contourSha256": "5d4e33bf5291623df6c8689d8e8a646acdd2a3956d5b0302a27757e3345e50b3",
+    "legacyRegistry": "6b9897255620b3b82a19149a77c8a2bb50f49489e62af9a3189bc66555c88ebc",
+    "collisionSha256": "2176b7aa8e9ae9080a00d3544f9b5918a138fb06310fa4d28e079afb11bc6e13",
+    "visualContourSha256": "5d4e33bf5291623df6c8689d8e8a646acdd2a3956d5b0302a27757e3345e50b3",
+    "straightSegments": [
+      76,
+      8,
+      8,
+      8,
+      8
+    ],
+    "groundCells": 135336,
+    "sourceWalkPixels": 13533600,
+    "minMargin": 35.8572883605957,
+    "copingWidth": 34,
+    "fullyPavedRestored": 27786,
+    "added": 30096,
+    "legacy": 105240,
+    "oldBlockedEdgeGap": [
+      7.398155212402344,
+      43.8914794921875,
+      59.475975036621094,
+      95.61708068847656,
+      147.05713500976563,
+      241.5906982421875
+    ],
+    "maxCellError": 7.17,
+    "centres": [
+      [
+        3336,
+        1398
+      ],
+      [
+        2076,
+        2216
+      ],
+      [
+        4644,
+        2264
+      ],
+      [
+        3384,
+        3082
+      ]
+    ],
+    "inlays": [
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          0,
+          43.4
+        ],
+        [
+          33,
+          21.7
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          33,
+          -21.7
+        ],
+        [
+          0,
+          -43.4
+        ],
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -66,
+          0
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          33,
+          -21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          33,
+          21.7
+        ]
+      ],
+      [
+        [
+          -33,
+          21.7
+        ],
+        [
+          -52.6,
+          34.6
+        ]
+      ],
+      [
+        [
+          33,
+          21.7
+        ],
+        [
+          52.6,
+          34.6
+        ]
+      ],
+      [
+        [
+          -33,
+          -21.7
+        ],
+        [
+          -52.6,
+          -34.6
+        ]
+      ],
+      [
+        [
+          33,
+          -21.7
+        ],
+        [
+          52.6,
+          -34.6
+        ]
+      ]
+    ],
+    "gate": {
+      "pitch": 0.328,
+      "projectedSize": [
+        1414,
+        1467
+      ],
+      "pivot": 0.7463428766189503,
+      "spread": 4.9500000000000455
+    },
+    "groundPixels": 13533600,
+    "centreOverCoping": 0,
+    "details": 707,
+    "depthProps": 2,
+    "removedFixtures": 46,
+    "removedBowls": 16,
+    "crypts": [
+      {
+        "x": 3336,
+        "y": 1398,
+        "n": "turtle"
+      },
+      {
+        "x": 2076,
+        "y": 2216,
+        "n": "tiger"
+      },
+      {
+        "x": 4644,
+        "y": 2264,
+        "n": "dragon"
+      },
+      {
+        "x": 3384,
+        "y": 3082,
+        "n": "bird"
+      }
+    ],
+    "anchorWalkOverlap": 0
+  },
+  "groundPixelsVerified": 30105600,
+  "bytes": 46887677,
+  "textures": [
+    {
+      "x": 0,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "a14480d5234145d44886fb2e49ecf28e4dcfc5cd9299e5118453a05764113241",
+      "art_source": "existing",
+      "bytes": 683909
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "da88198588aa024aaa6e0adc5af0a717c8338bd1dd9ccaea2cb059018003758f",
+      "art_source": "existing",
+      "bytes": 938559
+    },
+    {
+      "x": 1600,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "986516e9fb441005f618514f33af2b3d5bb85e988284189022ae8563800350a2",
+      "art_source": "existing",
+      "bytes": 803578
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "9dd0c9ba6d57de9e602d29c477861eda87724f105fb77015e6f9f300cc0ea792",
+      "art_source": "existing",
+      "bytes": 950289
+    },
+    {
+      "x": 3200,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "72b12676e786b96bf98ec86e90e02406b3b7dd2f3f3972632bd8afd332ebe6d9",
+      "art_source": "existing",
+      "bytes": 968934
+    },
+    {
+      "x": 4000,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "bf3ccf4e759eb2954a3fb8e51a44b80e2570378ded0fc24e8faa46b35481ad61",
+      "art_source": "existing",
+      "bytes": 855291
+    },
+    {
+      "x": 4800,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "94e4481cb1da079bd84807de9a0208fb122fb566b1253dc6fe6ffed756e0a8d5",
+      "art_source": "existing",
+      "bytes": 886212
+    },
+    {
+      "x": 5600,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-00",
+      "width": 800,
+      "height": 800,
+      "sha256": "ab7c411fff6ce140ab01aa4be60f63a18cd81a59efb3caf78a15884db841d0a1",
+      "art_source": "existing",
+      "bytes": 921045
+    },
+    {
+      "x": 6400,
+      "y": 0,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-00",
+      "width": 320,
+      "height": 800,
+      "sha256": "01e9dcfb3f6e70b62df9b5b0c49ba5053c1e4384b0aba92009cb2ec5047d4bc8",
+      "art_source": "existing",
+      "bytes": 199613
+    },
+    {
+      "x": 0,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "bb938b712187b2e1e8ef505a65ca6fd38c550f8dfba32220345d3e7bd3ffe57c",
+      "art_source": "existing",
+      "bytes": 803560
+    },
+    {
+      "x": 800,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "b44fd3bab5f0ee109254dcd2cd4bac3a6f9d21fb0642c9562407f1b94e3cdebe",
+      "art_source": "existing",
+      "bytes": 1097233
+    },
+    {
+      "x": 1600,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "82a542deaa76b33edbcd84eee92916b10e7e36b86b1e73c5976ce101129f7ce6",
+      "art_source": "existing",
+      "bytes": 1084689
+    },
+    {
+      "x": 2400,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "619045445c91cb8aa9b53ee05c51fff6680265c66e87d814a2b0fc174c02cb69",
+      "art_source": "existing",
+      "bytes": 1114556
+    },
+    {
+      "x": 3200,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "03e03d53fae891d82109f40fb8c1e3caca89565b688ae3571107f638d48def39",
+      "art_source": "existing",
+      "bytes": 1201884
+    },
+    {
+      "x": 4000,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "58a1124d9378a6781f34d283dae3fb395543eb02a8c5730ed0fc3b874e2b4deb",
+      "art_source": "existing",
+      "bytes": 1050833
+    },
+    {
+      "x": 4800,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "d1984c1110eaf7aaa73852b024bfbf3f8edb236445d12a01f69ab4f9ebe3c1ef",
+      "art_source": "existing",
+      "bytes": 1117877
+    },
+    {
+      "x": 5600,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-01",
+      "width": 800,
+      "height": 800,
+      "sha256": "d2e84a1aa38823573bd867baa45bfb4c9cd875c9050533b0253c1eabbbd15d09",
+      "art_source": "existing",
+      "bytes": 973917
+    },
+    {
+      "x": 6400,
+      "y": 800,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-01",
+      "width": 320,
+      "height": 800,
+      "sha256": "15e7d8673656450eeaea153ff0e070afb740fb088f7361a14eee31e2b2aa830c",
+      "art_source": "existing",
+      "bytes": 234835
+    },
+    {
+      "x": 0,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "e42af3f7b993dcedcf3635960292d126a78f12b1770ec9543ed6bf737999a949",
+      "art_source": "existing",
+      "bytes": 952593
+    },
+    {
+      "x": 800,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "c403dc37ea139f0c52f6a0fbc15d746e35d036490dfd00c06db5bd64b6cbbb8b",
+      "art_source": "existing",
+      "bytes": 1073787
+    },
+    {
+      "x": 1600,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "3215ed78feba849d2a992743ee5cd816ae25f43d18496a30034d8c28a2c59211",
+      "art_source": "existing",
+      "bytes": 1200032
+    },
+    {
+      "x": 2400,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "c79dd1115ba45d04739bf302ad35dbd45b65894e0e4ba4f5ca6fcf61d9c146e0",
+      "art_source": "existing",
+      "bytes": 1116793
+    },
+    {
+      "x": 3200,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "6b6050f5ac1d41b687aed5e326562ed1c14437d6ee3679730341a78350bc5890",
+      "art_source": "existing",
+      "bytes": 1116925
+    },
+    {
+      "x": 4000,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "520429862f19ee52b76f0f24b3025a443c50e66e54b909db8d41887c2bae8f0f",
+      "art_source": "existing",
+      "bytes": 1192049
+    },
+    {
+      "x": 4800,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "acc840b7b89730acfed39e40faba5341ed2b065b3c3e5b3634363d81a0d595e2",
+      "art_source": "existing",
+      "bytes": 1113957
+    },
+    {
+      "x": 5600,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-02",
+      "width": 800,
+      "height": 800,
+      "sha256": "5ff7cf624bd1e6ecf8f1c2f7cad6305e80487375c74afb6767fa837c09a92aaf",
+      "art_source": "existing",
+      "bytes": 1010614
+    },
+    {
+      "x": 6400,
+      "y": 1600,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-02",
+      "width": 320,
+      "height": 800,
+      "sha256": "b632ee12c82ff02a903fd7dc913dd83df75460528c016d9b59a68fa8624309f0",
+      "art_source": "existing",
+      "bytes": 333125
+    },
+    {
+      "x": 0,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "e5ab002e01c8a65bdaff1b51040c62dc5c5ca513f054c8b75c42ec10cdd73908",
+      "art_source": "existing",
+      "bytes": 936044
+    },
+    {
+      "x": 800,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "31f9783c88d1fbaefdb89f345f58c5ef22f8033eeb1d4f5f7724cb496427548f",
+      "art_source": "existing",
+      "bytes": 1104104
+    },
+    {
+      "x": 1600,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "477391ff17492c2bc2e5597fde4755ebffc5f02a277569c145d99867a7665bea",
+      "art_source": "existing",
+      "bytes": 1061238
+    },
+    {
+      "x": 2400,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "50c991d3355c0b12b7cc2a4358588ab9e3cc4f370486999b9f8df458b01e0974",
+      "art_source": "existing",
+      "bytes": 1096931
+    },
+    {
+      "x": 3200,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "ff7ef3c5b2e86a7a595b257fe6542ebe4cfaf243562ad1961d50eb60e1b2ed49",
+      "art_source": "existing",
+      "bytes": 1213178
+    },
+    {
+      "x": 4000,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "4861f092be760ae8e0423235197ac40ec04cff139d3635ad76fe217e0258b3a7",
+      "art_source": "existing",
+      "bytes": 1073486
+    },
+    {
+      "x": 4800,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "ae97c88e7f3476917bf442686aeed28721842d175a084bc353788e418e2d1fe1",
+      "art_source": "existing",
+      "bytes": 1097892
+    },
+    {
+      "x": 5600,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-03",
+      "width": 800,
+      "height": 800,
+      "sha256": "ef9f01d330dfc3000e5ee1187fbd3859f1951cea63b4ed60b00bd348cb050af2",
+      "art_source": "existing",
+      "bytes": 1004373
+    },
+    {
+      "x": 6400,
+      "y": 2400,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-03",
+      "width": 320,
+      "height": 800,
+      "sha256": "707078d8e70fe6b55df410b6786db9ff58f6d7495c5c8b37fa8aac1ef8fd66e3",
+      "art_source": "existing",
+      "bytes": 303357
+    },
+    {
+      "x": 0,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "a185b4a3e2c2cbb5a99d7dcf385f26f8ebcf29154bf77036b24253b52928264e",
+      "art_source": "existing",
+      "bytes": 803172
+    },
+    {
+      "x": 800,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "642da568de02cacd1fd8bdd7fd287765bdc35cdde2681a54bd55ce29f053cb58",
+      "art_source": "existing",
+      "bytes": 1082375
+    },
+    {
+      "x": 1600,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "3d3d9b8f82c51b86b334e22b44a6ccc58d241ffe193ac10e37f2b790573c3bac",
+      "art_source": "existing",
+      "bytes": 1111534
+    },
+    {
+      "x": 2400,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "37a988f79f947d1a0b0e35dd33f29e87705548094b18eb1a46a73ba7042f2101",
+      "art_source": "existing",
+      "bytes": 1097059
+    },
+    {
+      "x": 3200,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "dcb43d39d01e69d12db69b0d5ff41ef2c672456b21c06c67c3656feb7fa22d47",
+      "art_source": "existing",
+      "bytes": 1061532
+    },
+    {
+      "x": 4000,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "c421d9828acfcb3d4222b243aa7139ca20aa42e749b12bb107fd7992058541d0",
+      "art_source": "existing",
+      "bytes": 1088414
+    },
+    {
+      "x": 4800,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "2205e8ef764537cd41fcd2c0cd8f819f18b3f3c763a5b5b0b980b454cd9b8c97",
+      "art_source": "existing",
+      "bytes": 1135344
+    },
+    {
+      "x": 5600,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-04",
+      "width": 800,
+      "height": 800,
+      "sha256": "4ce3d556acaf93c155c94beb05876a695e88941c72e370136fce7f0b8e188a22",
+      "art_source": "existing",
+      "bytes": 987885
+    },
+    {
+      "x": 6400,
+      "y": 3200,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-04",
+      "width": 320,
+      "height": 800,
+      "sha256": "cdd519ffb4a126874182bf46502f92dcc291f64ef9d7fbc88dc36c17d890c900",
+      "art_source": "existing",
+      "bytes": 232187
+    },
+    {
+      "x": 0,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-00-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "4bcbdb9925f208f8c842f59d536f2ca3b40255f2f41fbe453c5447cf31bf57da",
+      "art_source": "existing",
+      "bytes": 361899
+    },
+    {
+      "x": 800,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-01-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "317138ecfd65f245fee86118f745c147370a4c799ec77ed4173d7567983e3719",
+      "art_source": "existing",
+      "bytes": 515526
+    },
+    {
+      "x": 1600,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-02-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "0df431ec41dae8db0c340beaf27f5905a6aabf9d669f9fa8a14c529811de6f8c",
+      "art_source": "existing",
+      "bytes": 441649
+    },
+    {
+      "x": 2400,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-03-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "d65ebc1316f26d288fad63dda6d13512dd3da4b40094522f6024ea44ad3bae37",
+      "art_source": "existing",
+      "bytes": 575710
+    },
+    {
+      "x": 3200,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-04-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "ad00e106949fdc5918d6acf6b81ec6da3ebe27b0e8a9b42111e3fd55a3b9af88",
+      "art_source": "existing",
+      "bytes": 609676
+    },
+    {
+      "x": 4000,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-05-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "fe5c259b0043a9934b628117c04e80d70f91e651d44138c161fffea0809bb46d",
+      "art_source": "existing",
+      "bytes": 463494
+    },
+    {
+      "x": 4800,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-06-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "e7c3af9c3314421330cb297c64f16c47dd840a1744baa4e460749af185e8771e",
+      "art_source": "existing",
+      "bytes": 511091
+    },
+    {
+      "x": 5600,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-07-05",
+      "width": 800,
+      "height": 480,
+      "sha256": "b074824013ce95cf5d43d385df4e34a04f5ad42c9b0036ec4b8089e5e7f5988f",
+      "art_source": "existing",
+      "bytes": 450655
+    },
+    {
+      "x": 6400,
+      "y": 4000,
+      "texture": "maps/boss-home-tomb-footing-20261214/ground-08-05",
+      "width": 320,
+      "height": 480,
+      "sha256": "a2aa1ea6fe1b8ff00dd36cb3f0628d690689e75afd158b9b0c908885901b1d0e",
+      "art_source": "existing",
+      "bytes": 113447
+    },
+    {
+      "texture": "maps/boss-home-tomb-footing-20261214/gate",
+      "width": 510,
+      "height": 529,
+      "sha256": "dd92e620e888d02a99acb9f0a5fa487f9abd4598330f5c2cca31b909d1c437dc",
+      "art_source": "existing",
+      "bytes": 357736
+    }
+  ],
+  "mini": "bfc9e33207936b5d95da0891e893b8328f8249fbd3a1a0f8501142da54abafa9",
+  "map": "4edd9ded45620eb509057e7cf80615e385dbbe4c698bc617c8bec2b785ef6b35"
+}

@@ -1,0 +1,406 @@
+@charset "UTF-8";
+@font-face { font-family: GameUI; src: url("./source-han-medium.woff2") format("woff2"); font-style: normal; font-weight: 100 599; font-display: swap; }
+@font-face { font-family: GameUI; src: url("./source-han-bold.woff2") format("woff2"); font-style: normal; font-weight: 600 1000; font-display: swap; }
+body, input, textarea, select, button { font-family: GameUI, sans-serif; }
+button { font-weight: 700; }
+/* Progress captions use ASCII CSS escapes for hosts that serve the wrong charset. */
+.cloud-role-shade {
+    position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 10010; display: grid; place-items: center;
+    padding: 12px 8px 64px;
+    padding: max(12px,env(safe-area-inset-top)) 8px max(64px,calc(env(safe-area-inset-bottom) + 64px));
+    box-sizing: border-box; background: #20180e70; color: #603416;
+    font-family: GameUI, sans-serif;
+}
+.cloud-role-panel {
+    border: solid transparent; border-width: 53px 15px 19px;
+    border-image: url("./receipt-frame.webp") 83 20 35 fill / 53px 15px 19px stretch;
+    box-sizing: border-box; color: #603416; text-align: center;
+    position: relative; width: 94vw; max-width: 460px; width: min(94vw, 460px, 62vh);
+    max-height: calc(100vh - 86px); max-height: calc(100dvh - 86px);
+    display: flex; flex-direction: column; padding: 7px 7px 10px; outline: none;
+}
+.cloud-role-panel h2 {
+    position: absolute; top: -52px; left: 0; right: 0; margin: 0; line-height: 44px;
+    font-size: 20px; font-size: clamp(18px,5vw,23px); color: #643011;
+}
+.receipt-body {min-height: 0; overflow: auto; overscroll-behavior: contain;}
+.receipt-body p {margin: 10px 0; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere;}
+.receipt-actions {display:grid;justify-items:center;padding-top:5px;}
+.cloud-role-panel .receipt-close {position:absolute;left:50%;bottom:-78px;transform:translateX(-50%);width:48px;height:48px;padding:0;border:0;background:transparent url("./action-close.webp") center/contain no-repeat;cursor:pointer;}
+.cloud-role-panel :focus-visible {outline:3px solid #24729d;outline-offset:1px;}
+.game-loading {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10000;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 40%, #453239, #17121b 66%, #100e13);
+    color: #fff6dd;
+    font-family: GameUI, sans-serif;
+    text-align: center;
+    isolation: isolate;
+}
+.game-loading[hidden], .game-loading [hidden] { display: none; }
+.loading-poster {
+    position: relative;
+    width: 100%;
+    max-width: 62vh;
+    width: min(100%, 62vh);
+    height: 100%;
+    isolation: isolate;
+    background: #44303c;
+    box-shadow: 0 0 70px #09080bb3;
+}
+.loading-art, .loading-poster::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.loading-art { z-index: -2; object-fit: cover; object-position: 50% 50%; }
+/* Keep the left-hand sword visible on tall phone crops. */
+.loading-art.loading-travel { object-position: 8% 50%; }
+.loading-poster::after {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(0deg, #17101bea 0%, #21142449 15%, transparent 32%);
+}
+.loading-travel, .loading-destination { display: none; }
+[data-phase="travel"] .loading-travel, [data-phase="travel"] .loading-destination { display: block; }
+[data-phase="travel"] .loading-home, [data-phase="travel"] .loading-title { display: none; }
+.loading-title {
+    position: absolute;
+    top: 6.5%;
+    top: max(6.5%, env(safe-area-inset-top));
+    left: 0;
+    right: 0;
+    margin: 0;
+    color: #ffd25c;
+    font-family: GameUI, sans-serif;
+    font-weight: 1000;
+    font-size: 48px;
+    font-size: clamp(34px, min(14vw, 8vh), 84px);
+    line-height: 1.18;
+    letter-spacing: .025em;
+    -webkit-text-stroke: .10em #60301b;
+    paint-order: stroke fill;
+    text-shadow: 0 .09em #853513, 0 .13em #fff0ae, 0 .18em .12em #3d231665;
+    transform: skew(-6deg) rotate(-3deg);
+}
+.loading-footer {
+    position: absolute;
+    left: 11%;
+    right: 11%;
+    bottom: 5.7%;
+    bottom: max(5.7%, calc(env(safe-area-inset-bottom) + 14px));
+    text-shadow: 0 1px 4px #1c111b, 0 0 9px #261524;
+}
+.loading-destination { margin: 0 0 .6em; font-size: clamp(22px, 3.6vh, 34px); font-weight: 800; letter-spacing: .09em; }
+.loading-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.loading-status, .loading-percent { font-size: clamp(13px, 2vh, 18px); font-weight: 500; }
+.loading-percent { font-variant-numeric: tabular-nums; color: #ffe49c; }
+.loading-progress {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: clamp(9px, 1.45vh, 14px);
+    margin: 6px 0 0;
+    appearance: none;
+    -webkit-appearance: none;
+    overflow: hidden;
+    border: 1px solid #edbe79;
+    border-radius: 100px;
+    background: #2d2028;
+    box-shadow: 0 0 0 2px #412c25, 0 2px 6px #150d16;
+}
+.loading-progress::-webkit-progress-bar { background: #30232a; box-shadow: inset 0 2px 4px #140e15; }
+.loading-progress::-webkit-progress-value { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
+.loading-progress::-moz-progress-bar { background: linear-gradient(#fff2ac, #ffbf45 52%, #dd8129); border-radius: 100px; }
+.receipt-actions {
+    --action-canvas: min(100vw, 56.25vh, 490px);
+    --action-height: calc(var(--action-canvas) * .0981);
+    --action-hit-height: max(44.5px, var(--action-height));
+    --action-press-depth: calc(var(--action-height) * .0275);
+    row-gap: clamp(0px, calc(var(--action-height) + 10px - var(--action-hit-height)), 7px);
+}
+.receipt-actions button {
+    --action-face: url("./action-primary.png");
+    --caption-edge: #083865;
+    position: relative; isolation: isolate; box-sizing: border-box;
+    width: min(100%, calc(var(--action-canvas) * .42)); min-height: var(--action-hit-height);
+    padding: 0 5px; border: 0; background: none;
+    color: #fff0d3; text-shadow: 0 1px var(--caption-edge); cursor: pointer;
+    font: 700 calc(var(--action-height) * .44)/1.3 GameUI, sans-serif;
+    letter-spacing: .04em;
+    transition: padding-top .10s ease-out;
+}
+.receipt-actions button::before {
+    content: ""; position: absolute; z-index: -1; pointer-events: none;
+    top: 50%; right: 0; left: 0; transform: translateY(-50%); height: var(--action-height);
+    border-image: var(--action-face) 0 15 fill / 0 calc(var(--action-height) * .234375) stretch;
+    transition: transform .10s ease-out;
+}
+.receipt-actions .receipt-secondary {
+    --action-face: url("./action-secondary.png"); --caption-edge: #633612;
+    color: #fff;
+    -webkit-text-stroke: 2px var(--caption-edge);
+    paint-order: stroke fill;
+}
+.receipt-actions button:disabled {
+    --action-face: url("./action-disabled.png"); cursor: default;
+}
+.receipt-actions button:active:not(:disabled) {
+    padding-top: calc(var(--action-press-depth) * 2); transition-duration: 0s;
+}
+.receipt-actions button:active:not(:disabled)::before {
+    transform: translateY(calc(-50% + var(--action-press-depth))) scale(.99); transition-duration: 0s;
+}
+
+/* The home screen matches the approved 852 x 1846 portrait. The map keeps its own art. */
+.game-loading[data-phase="home"] {
+    background: linear-gradient(#12373b, #183338 80%, #172e33);
+}
+.game-loading[data-phase="home"] .loading-poster {
+    width: 100%;
+    max-width: 46.15384615vh;
+    height: 100%;
+    container-type: inline-size;
+    background: #193538;
+    box-shadow: none;
+}
+@supports (aspect-ratio: 852 / 1846) {
+    .game-loading[data-phase="home"] .loading-poster {
+        width: min(100%, 46.15384615vh);
+        max-width: none;
+        height: auto;
+        aspect-ratio: 852 / 1846;
+    }
+}
+.game-loading[data-phase="home"] .loading-home {
+    object-fit: fill;
+}
+.game-loading[data-phase="home"] .loading-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+.game-loading[data-phase="home"] .loading-poster::after {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 16.6%;
+    background: linear-gradient(180deg, #1e363a00, #1c3337 10%, #1b3337 65%, #1a3236);
+}
+.game-loading[data-phase="home"] .loading-progress,
+.game-loading[data-phase="travel"] .loading-progress {
+    --track-height: 22px;
+    height: var(--track-height);
+    margin: 0;
+    border: 2px solid #efb65f;
+    border: max(2px, .78cqw) solid #efb65f;
+    background: #342822;
+    box-shadow: 0 1px 1px #3e2713, inset 0 0 0 1px #6b4522;
+}
+@supports (height: 1cqw) {
+    .game-loading[data-phase="home"] .loading-progress,
+    .game-loading[data-phase="travel"] .loading-progress {
+        --track-height: 6.22cqw;
+    }
+}
+.game-loading[data-phase="home"] .loading-progress::-webkit-progress-bar,
+.game-loading[data-phase="travel"] .loading-progress::-webkit-progress-bar {
+    background: #392c25;
+    box-shadow: inset 0 2px 3px #211710;
+}
+.game-loading[data-phase="home"] .loading-progress::-webkit-progress-value,
+.game-loading[data-phase="travel"] .loading-progress::-webkit-progress-value {
+    background: linear-gradient(#70eaff 4%, #2dd1ff 22%, #1ea8fa 55%, #208ce6 59%, #1371cf 95%);
+}
+.game-loading[data-phase="home"] .loading-progress::-moz-progress-bar,
+.game-loading[data-phase="travel"] .loading-progress::-moz-progress-bar {
+    background: linear-gradient(#70eaff 4%, #2dd1ff 22%, #1ea8fa 55%, #208ce6 59%, #1371cf 95%);
+}
+/* The original frame anchors the home progress bar in all download states.
+   Live status sits underneath with no action buttons. */
+.game-loading[data-phase="home"] .loading-poster::after {
+    top: 84.25%;
+    bottom: auto;
+    height: 4.6%;
+    background: linear-gradient(#293d3f00, #26383b 22%, #1d3337 86%, #1d333700);
+}
+.game-loading[data-phase="home"] .loading-footer,
+.game-loading[data-phase="travel"] .loading-footer {
+    --loading-tip-top: calc(91.5% + 10px);
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+    text-shadow: 0 1px 2px #1b241f;
+}
+@supports (top: clamp(8px, 1.1vh, 12px)) {
+    .game-loading[data-phase="home"] .loading-footer,
+    .game-loading[data-phase="travel"] .loading-footer {
+        --loading-tip-top: calc(91.5% + clamp(8px, 1.1vh, 12px));
+    }
+}
+.game-loading[data-phase="home"] .loading-caption,
+.game-loading[data-phase="travel"] .loading-caption {
+    display: contents;
+}
+.game-loading[data-phase="home"] .loading-percent,
+.game-loading[data-phase="travel"] .loading-percent {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 84.9%;
+    color: #ffe6b6;
+    font: 500 20px/1.12 GameUI, sans-serif;
+    font: 500 clamp(14px, 5.5cqw, 38px)/1.12 GameUI, sans-serif;
+    /* Shadows keep the glyph fill legible in WebViews without CSS paint-order. */
+    text-shadow: -1px -1px 0 #2d2118, 0 -1px 0 #2d2118, 1px -1px 0 #2d2118,
+        -1px 0 0 #2d2118, 1px 0 0 #2d2118, -1px 1px 0 #2d2118,
+        0 1px 0 #2d2118, 1px 1px 0 #2d2118, 0 2px 2px #201a16;
+}
+.game-loading[data-phase="home"] .loading-percent::before {
+    content: "\006b63\005728\004e0b\008f7d\002026\000020";
+}
+.game-loading[data-phase="home"] .loading-progress,
+.game-loading[data-phase="travel"] .loading-progress {
+    position: absolute;
+    top: 89.58%;
+    left: 9.7%;
+    width: 80.65%;
+    height: 1.92%;
+    border: 0;
+    box-shadow: none;
+}
+.game-loading[data-phase="home"] .loading-status,
+.game-loading[data-phase="travel"] .loading-status {
+    position: absolute;
+    top: calc(91.5% + 10px);
+    top: var(--loading-tip-top);
+    right: 9.7%;
+    bottom: 0;
+    left: 9.7%;
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    overflow-wrap: anywhere;
+    color: #e0e9dc;
+    font: 500 14px/1.2 GameUI, sans-serif;
+    font: 500 clamp(12px, 3.45cqw, 16px)/1.2 GameUI, sans-serif;
+}
+.game-loading[data-phase="home"][data-load-notice="yes"] .loading-status,
+.game-loading[data-phase="travel"][data-load-notice="yes"] .loading-status {
+    color: #ff9c95;
+}
+.game-loading .loading-actions[hidden],
+.game-loading .loading-actions button[hidden] {
+    display: none;
+}
+.game-loading[data-phase="home"][data-can-retry="yes"] .loading-status,
+.game-loading[data-phase="travel"][data-can-retry="yes"] .loading-status {
+    right: calc(9.7% + 106px);
+    display: block;
+    overflow: auto;
+    pointer-events: auto;
+    text-align: left;
+}
+.game-loading[data-phase="home"] .loading-actions,
+.game-loading[data-phase="travel"] .loading-actions {
+    position: absolute;
+    top: calc(91.5% + 6px);
+    top: var(--loading-tip-top);
+    right: 9.7%;
+    bottom: 0;
+    left: auto;
+    display: grid;
+    justify-items: end;
+    align-content: start;
+    width: 98px;
+    margin: 0;
+    padding: 0;
+    pointer-events: none;
+}
+.game-loading[data-phase="home"]:not([data-can-retry="yes"]) .loading-actions,
+.game-loading[data-phase="travel"]:not([data-can-retry="yes"]) .loading-actions {
+    display: none;
+}
+.game-loading[data-phase="home"] .loading-actions button,
+.game-loading[data-phase="travel"] .loading-actions button {
+    width: 100%;
+    font-size: 13px;
+    pointer-events: auto;
+}
+/* Use the same portrait-sized control area without reframing the map illustration. */
+.game-loading[data-phase="travel"] .loading-footer {
+    top: 50%;
+    right: auto;
+    bottom: auto;
+    left: 50%;
+    width: 100%;
+    max-width: 46.15384615vh;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    container-type: inline-size;
+}
+@supports (aspect-ratio: 852 / 1846) {
+    .game-loading[data-phase="travel"] .loading-footer {
+        width: min(100%, 46.15384615vh);
+        max-width: none;
+        height: auto;
+        aspect-ratio: 852 / 1846;
+    }
+}
+.game-loading[data-phase="travel"] .loading-destination {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+.game-loading[data-phase="travel"] .loading-percent::before {
+    content: "\006b63\005728\0052a0\008f7d\002026\000020";
+}
+/* Home already has a painted rim in the poster. Draw the equivalent rim over the unchanged map art. */
+.game-loading[data-phase="travel"] .loading-footer::before {
+    content: "";
+    position: absolute;
+    top: 89.05%;
+    left: 8.5%;
+    width: 83%;
+    height: 2.96%;
+    border-radius: 999px;
+    background: linear-gradient(#ffdb90 0%, #ecb96f 29%, #9e5d2c 72%, #e4a043 100%);
+    box-shadow: 0 0 0 max(1px, .16cqw) #4b2c20, 0 2px 3px #1b1718;
+}
+@supports (height: 100dvh) {
+    .game-loading[data-phase="home"] .loading-poster {
+        width: min(100%, calc((100dvh - env(safe-area-inset-bottom)) * .4615384615));
+        margin-bottom: env(safe-area-inset-bottom);
+    }
+    .game-loading[data-phase="travel"] .loading-footer {
+        top: calc((100% - env(safe-area-inset-bottom)) * .5);
+        width: min(100%, calc((100dvh - env(safe-area-inset-bottom)) * .4615384615));
+    }
+}
+@font-face {
+    font-family: "Action Caption Tracking";
+    src: url("./action-caption-spacing.ttf") format("truetype");
+    font-weight: 700;
+    unicode-range: U+200A;
+}

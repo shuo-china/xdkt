@@ -1,0 +1,316 @@
+{
+  "art_source": "host_image",
+  "generator": "ImageGen",
+  "sourcePixelsPerWorldUnit": 64,
+  "sourceImages": {
+    "desert.png": "6479362c7eb8488d267bf14231f4302cd3df30aab666ebbc21fb45ab9d769fae",
+    "dressing.png": "000c5b0f6e2d167270128b679383e884d28df4b8eac422aaa2a73c4a5b08c70d",
+    "landmarks.png": "0580eebe5267a839e816f63bae2ccf6ec605f263c07da161ae485118cb8f6f16",
+    "rims.png": "8ca8e75de8910eaea6dca5e86a7d512bc93585348df8b58fe38780adc2406cca",
+    "rocks.png": "8b9f4d088c2eaa6dd80344f452dd7ee954b977f38923cb1b952e6d25b4a06789",
+    "ruins.png": "0e177376f86d263437c86ee15145e658c4da7597ca7ffbe25e8e1dd6439be443",
+    "sand.png": "a984bbae79746cd55f1a8c9b0908f9de5c216bac11e9cbcc66929fd9b07a5267",
+    "wall.png": "2c5bee3ee0f392b276619925a3acb644419d1d3bf2c26d9687ab5c1a9c807129"
+  },
+  "sprites": [
+    {
+      "asset": "butte",
+      "original": "rocks.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "7382e4e88b28cecb5bcc6e15fffc3ff017028ac61cac8b7b2a5fe4b1f46d7f68"
+    },
+    {
+      "asset": "spires",
+      "original": "rocks.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "4bb8ea9165a47291a120c9eb2103bc759fe060a1f4c5ff6fa8b86598b56ed3ea"
+    },
+    {
+      "asset": "ledge",
+      "original": "rocks.png",
+      "cell": [
+        2,
+        0
+      ],
+      "sha256": "00b849d35702d652753965c06defb72acc73c49bbda64b69445650c14b6a220d"
+    },
+    {
+      "asset": "boulders",
+      "original": "rocks.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "5d8fe31baff7a860afa50aa2198acc04a39592df03e72ee68798fec837968b63"
+    },
+    {
+      "asset": "terrace",
+      "original": "rocks.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "2fa4b482e29a5d9bc9bb3f04ef37f3767f06708b106aab3d7f8f718f03c93b2f"
+    },
+    {
+      "asset": "rock-arch",
+      "original": "rocks.png",
+      "cell": [
+        2,
+        1
+      ],
+      "sha256": "970e5d286d73d67ac8955b3bd592c53b1f0c332a1ac486e47b9d7293f09256a4"
+    },
+    {
+      "asset": "jade-gate",
+      "original": "ruins.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "67cf550bec7dae41eac19c6f86fcc74da98820d29b25b02bc34405199ca52f26"
+    },
+    {
+      "asset": "silk-gate",
+      "original": "ruins.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "369e96090596664d0278c2c65e90d8ba197545d1e0cdbc9195235585a40b4f17"
+    },
+    {
+      "asset": "well",
+      "original": "ruins.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "01c90faa84cc70a8300e94ebfd24dc31bb18ae676edad73ee4c2c5638624bf3e"
+    },
+    {
+      "asset": "indigo-camp",
+      "original": "ruins.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "11fe09879a824a51f5a1f38fb5ad7228ad48208a387ba8ddf2a20e9976e8eb91"
+    },
+    {
+      "asset": "needlegrass",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "d05c259e180dac55a8fdf619f23f04a4f7c6838d070ea1c4a4031d51fe546dea"
+    },
+    {
+      "asset": "sage",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "9816cf6b08338e935c9b8a97806414eaf96c5fb33768e3c7af8b4e3cd18c9476"
+    },
+    {
+      "asset": "dry-thorn",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        0
+      ],
+      "sha256": "0e95d2a5fca8880c4ff7d318bee2acb204266c84ddd2bfcf49e797f006253e1d"
+    },
+    {
+      "asset": "shale",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "3f38807450a7afd43186d6a1e35d42694602428b1cace96de434c5fc52060f31"
+    },
+    {
+      "asset": "pebbles",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "5cb33e1a9b0911bca694374e1c34ee18237447cb93ff07a259bdd9f522185a4c"
+    },
+    {
+      "asset": "crystal",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        1
+      ],
+      "sha256": "fc33240ae6f3549f5492936922c844d54309019e69857b58d272fd03d28b5a2c"
+    },
+    {
+      "asset": "stele",
+      "original": "dressing.png",
+      "cell": [
+        0,
+        2
+      ],
+      "sha256": "88dc2c28b0a28b1f6de75679a2704178243c959b012778e2f042d14fe16e752e"
+    },
+    {
+      "asset": "plinth",
+      "original": "dressing.png",
+      "cell": [
+        1,
+        2
+      ],
+      "sha256": "c41f868240633718882bf5837601aa1c03bb96527639ab19710ffc5a8b140f19"
+    },
+    {
+      "asset": "stairs",
+      "original": "dressing.png",
+      "cell": [
+        2,
+        2
+      ],
+      "sha256": "0087d21f9bc7bbbb2be60498961a9ef7d4e5ad06bc2f4df20c42794e3b2b91c2"
+    },
+    {
+      "asset": "dais",
+      "original": "landmarks.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "ad09c7eb1d8d535e606e267da9ba62b97b6b4bbfaeed111732b854f97b7ef91a"
+    },
+    {
+      "asset": "column",
+      "original": "landmarks.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "ec20dfc296c00c13effd18c9b7b1bae82dddc073f987e5f7cea878249721d504"
+    },
+    {
+      "asset": "ochre-camp",
+      "original": "landmarks.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "2b1945fb03c9f126312bf66d9dfa6f4e0476eeb096f68ce675eae108a0373846"
+    },
+    {
+      "asset": "copper-ore",
+      "original": "landmarks.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "339e62f66c434772073c8bfb7658a86a1c70e9e06944c9cc4666231b17f28aaf"
+    },
+    {
+      "asset": "cactus-pair",
+      "original": "desert.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "16c048224b895046a9574b17b3732d994fb93c63bd3a1ced0f71160ceb420dfc"
+    },
+    {
+      "asset": "cactus-pad",
+      "original": "desert.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "645a61251a02b28322788b72f457c95c90be3d3983c5e0622977f28b248b7c4c"
+    },
+    {
+      "asset": "sand-wash",
+      "original": "desert.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "aec085677464f0531b9ab258dd42c64291c8863955b13ac22a51c6bb888c97ff"
+    },
+    {
+      "asset": "silt-plates",
+      "original": "desert.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "9e57987a8b424b677fe04192dfe0a7bf60de2cfd50bce42794124afa67d5c944"
+    },
+    {
+      "asset": "rim-three",
+      "original": "rims.png",
+      "cell": [
+        0,
+        0
+      ],
+      "sha256": "21ae1d9a196d206706bd973aab5b03a774de246cbe6c36cb083a691970393250"
+    },
+    {
+      "asset": "rim-short",
+      "original": "rims.png",
+      "cell": [
+        1,
+        0
+      ],
+      "sha256": "ee227ab3c7b153c418772066856f61d4572f73727e7b6b9ab2ab050024f96f6b"
+    },
+    {
+      "asset": "rim-end",
+      "original": "rims.png",
+      "cell": [
+        2,
+        0
+      ],
+      "sha256": "63bee4d142cdce2af77d594c6cc04d1c8f7a573e9b118c971d7cd5b4abfaa8f1"
+    },
+    {
+      "asset": "rim-high",
+      "original": "rims.png",
+      "cell": [
+        0,
+        1
+      ],
+      "sha256": "a3fff76ba66ea306afcac8500745a7df017deb06d53c765512def0ee57eeb66a"
+    },
+    {
+      "asset": "rim-elbow",
+      "original": "rims.png",
+      "cell": [
+        1,
+        1
+      ],
+      "sha256": "00902ee2696396f3a2335dde4e4efbefd656de5d15fed560bff9780ccbb00f77"
+    },
+    {
+      "asset": "rim-low",
+      "original": "rims.png",
+      "cell": [
+        2,
+        1
+      ],
+      "sha256": "b1b538efac89f719167528e5fbbe87fa80c95b732e528944d8a60c5f3d7467d9"
+    }
+  ],
+  "terrainChunks": 48,
+  "placements": 868
+}

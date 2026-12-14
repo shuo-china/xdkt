@@ -1,0 +1,21 @@
+﻿小刀开天 2.0.1  |  IIS 现有游戏服覆盖升级
+
+适用环境
+已部署的 1.0.7 或 2.0.0 单实例 Node 游戏服，MySQL 使用原库，IIS 继续反向代理。这个包要求库里已有玩家、平台绑定和角色。全新空库会停止启动。
+所有共用该服的平台最低版本同步升到 2.0.1，已设置更高门槛的渠道保留原值。本次只提供 TapTap H5。旧微信或其他渠道如仍在运营，先备齐同版本客户端再切服。
+TapTap H5 ZIP 原样上传，游戏接口和 WSS 沿用 english.kylinsit.com。服务端部署在原应用目录，切勿把服务端放入 IIS 公开静态目录。
+
+操作
+1. 关闭外部入口，等在线结算结束，正常停止旧 Node 游戏进程及其他写库任务，暂停进程管理器的自动重启。保持 MySQL 运行。
+2. 在停写状态做可恢复的 MySQL 整库备份，另存完整旧程序目录及配置、待发奖励。检查备份能还原，磁盘有升级余量。自定义 MONSTER_REWARD_DIR、GAME_DATA_ROOT 和服务环境变量要一并保留。备份放在非网站目录，建议另盘。备份未确认前请勿继续。
+3. 在原来能同时看到 Project 和 server 的上一级目录解压服务端 ZIP。合并两个文件夹，覆盖同名文件。不要先删旧目录或镜像同步。保留原 server/.env、.env.wechat、data、node_modules、IIS web.config 和数据库连接信息。
+   如果设置了 GAME_DATA_ROOT，也将包内 Project/assets/resources/data/ 的内容同步到该目录。原设置未指定时不用处理。
+4. 在 server 目录用 npm run start:prod 或 npm start 启动单个 Node 进程，入口为 node dist/server/src/index.js。原包生产依赖相同，无需重装。不要导入初始化库或手工执行 SQL。单独重启 IIS 不会重启 Node。
+   若进程管理器直接执行 tsx src/index.ts，请改用上述 dist 入口。1.0.7 遗留的 src 目录可能仍在，不能用于启动。请确认 NODE_ENV=production、STRICT_FIELD_ENTRY=true、WS_PER_MESSAGE_DEFLATE=false。
+   首次升级检查程序和游戏数据文件，核对旧库，再逐角色转换、读回并校验历史。日志中 IIS upgrade: before 与 IIS upgrade: verified 的账号、角色、历史计数及摘要应一致。核验通过后才提升版本要求，恢复遗留待发奖并开始监听。后续启动不用重复全库比对。转换期间可能耗时，请不要反复重启。
+5. 保持外部入口关闭，核对 http://127.0.0.1:9500/api/v1/health 和 /api/v1/bootstrap?platform=taptap_mini&clientVersion=2.0.1（自定义端口请相应调整）。检查最低版本、旧号 UID、等级、装备、仓库和余额，测试进图、回城和重登，再恢复对外访问。若已开启后台维护，恢复时按原记录解除。
+   IIS 保持 WebSocket、ARR、URL Rewrite 开启，透传 426/503，关闭 WebSocket 压缩。deploy/web.config.iis.v2.example 只供对照，包不会替换现网 web.config。
+
+遇到错误
+保持停服，查看首条错误。核对原数据库地址、库名、表和备份，确认两个文件夹都已合并。缺文件或临时数据库故障排除后可以重试。摘要不同、账号异常或存档报错时请勿清表、改校验值或开新库。
+切换前需要回退时，在没有新玩家写入的前提下，一起恢复同一停写时点的整库、旧程序、配置和奖励目录。不能单独退代码或混用新旧进程。若新版已产生玩家进度，先停写并备份最新状态，从最新数据排障，直接回灌旧备份会丢掉新进度。
