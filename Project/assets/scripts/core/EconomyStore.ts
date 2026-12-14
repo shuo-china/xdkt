@@ -3,7 +3,7 @@ import { AutoRecycleSettings, RECYCLE_TIERS, defaultAutoRecycleSettings, validAu
 import { MONSTER_TEMPLATES, monsterTemplateForMap } from './MonsterTemplates';
 import { getSpawnRule, MAP_MONSTER_SPAWNS, resolveMonsterRespawnMs, tombBossRespawnMs } from './MapMonsterSpawns';
 import { LEGACY_MONSTER_ECONOMY } from './MonsterRewards';
-import { BOSS_HOME_ID, BOSS_HOME_KINDS, bossHomeSpawnId, isHomeBoss } from './BossHome';
+import { BOSS_HOME_ID, BOSS_HOME_KINDS, bossHomeSpawnIds, isHomeBoss } from './BossHome';
 import { BestiaryProgress, bestiaryRewardBps, validBestiary } from './MonsterBestiary';
 import { createMonsterLoot, MonsterLootContent, MonsterLootTable, dropChance } from './MonsterLootTables';
 import { baseItemAttributes } from './CharacterAttributes';
@@ -361,7 +361,10 @@ export class EconomyStore {
             if(MONSTER_TEMPLATES[row.monsterId]?.category==='boss')
                 retime(row.spawnId,row.respawn.delayMs,LEGACY_BOSS_MINUTES[row.mapId]*60000);
         }
-        for(const kind of BOSS_HOME_KINDS)retime(bossHomeSpawnId(kind),tombBossRespawnMs(kind));
+        for(const kind of BOSS_HOME_KINDS){
+            const interval=tombBossRespawnMs(kind);
+            for(const key of bossHomeSpawnIds(kind))retime(key,interval);
+        }
         return changes;
     }
     /** Owner-requested one-time cleanup. Never repeats after new loot is earned. */
@@ -1113,7 +1116,7 @@ export class EconomyStore {
     }
     rewardPlan(mapId:string,kind:string,spawnKey?:string){
         if(mapId===BOSS_HOME_ID){
-            if(!isHomeBoss(kind) || (spawnKey!==undefined && spawnKey!==bossHomeSpawnId(kind)))return null;
+            if(!isHomeBoss(kind) || (spawnKey!==undefined && !bossHomeSpawnIds(kind).includes(spawnKey)))return null;
             const reward=monsterTemplateForMap(mapId,kind).reward;
             return {boss:undefined,normal:undefined,drop:this.monsterLoot.tables[reward.lootTableId],
                 reward,isBoss:true,respawnMs:tombBossRespawnMs(kind),doubleAffixChance:true};

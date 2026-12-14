@@ -15,13 +15,21 @@ assert(!preview.maps.some(m=>m.id===row.id));
 assert(!catalog.maps.some(m=>m.id==='bossHome'));
 const source = require('../assets/resources/'+row.resource+'.json');
 const tomb = approvedDisplayMap(applyConfiguredMonsterSpawns(source));
-assert.throws(()=>applyConfiguredMonsterSpawns({...source,corpseKingSpawns:[]}),/station/);
+assert.throws(()=>applyConfiguredMonsterSpawns({...source,zumaLeaderSpawns:source.zumaLeaderSpawns.slice(0,1)}),/station/);
+assert.throws(()=>applyConfiguredMonsterSpawns({...source,corpseKingSpawns:[source.heroSpawn]}),/station/);
+assert.throws(()=>applyConfiguredMonsterSpawns({...source,zumaLeaderSpawns:source.fireDragonGodSpawns}),/station/);
 assert.throws(()=>applyConfiguredMonsterSpawns({...source,deerSpawns:[source.heroSpawn]}),/station/);
 const battle = new Battle(data, tomb);
 const bosses = battle.units.slice(1);
 const fieldSpawns = Object.values(MAP_MONSTER_SPAWNS).flat();
 assert.equal(bosses.length, 8);
-assert.equal(new Set(bosses.map(u => u.kind)).size, 8);
+assert.equal(new Set(bosses.map(u => u.origin.spawnId)).size, 8);
+for (const kind of ['zumaLeader','huangquanLeader','magicDragonLord','fireDragonGod']) {
+    const pair = bosses.filter(u => u.kind === kind);
+    const key = 'bossHomeTomb|'+kind+'|fixed';
+    assert.deepEqual(pair.map(u => u.origin.spawnId), [key, key+'|1']);
+    assert(pair[0].x * pair[1].x + pair[0].y * pair[1].y < 0);
+}
 
 // Let the normal attack and death paths schedule the timer, including kills away from home.
 function defeat(sim, boss) {
@@ -47,8 +55,7 @@ const deadlines = bosses.map(boss => {
     const rows = fieldSpawns.filter(r => r.monsterId === boss.kind);
     const fieldMs = rows[0]?.respawn.delayMs ?? (boss.kind === 'huangquanLeader' ? 840000 : undefined);
     assert(fieldMs > 0 && rows.every(row => row.respawn.delayMs === fieldMs));
-    const [home] = tomb[boss.kind + 'Spawns'];
-    assert.equal(home.spawnId,'bossHomeTomb|'+boss.kind+'|fixed');
+    const home = tomb[boss.kind + 'Spawns'].find(p => p.spawnId === boss.origin.spawnId);
     assert.deepEqual([boss.x, boss.y], [home.x, home.y]);
     if (boss.kind !== 'fireDragonGod') boss.x += 2;
     defeat(battle, boss);

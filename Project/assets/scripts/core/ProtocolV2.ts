@@ -3,7 +3,7 @@ import {BIN_OP_FIELD_TICK,BIN_OP_TOWN_MOVES,decodeUtf8,encodeUtf8} from './Prese
 export const PROTOCOL=2;
 export const RELEASE='2.0.1';
 export const MAGIC=0xd2;
-export const RULESET='830f072fd490726f';
+export const RULESET='91c46505ec63db46';
 const names=('type userId mapId x y hp maxHp facing moving state seq monsterId kind ownerUserId ownerName level '+
     'nickname weaponId outfitId attack ability amount critical targetKind targetId attackerKind attackerId targetHp targetMaxHp '+
     'swingId castSpeedBps direction origin hits pkMode pkPoints nameColor dead respawnRemainingMs spawnId paralysisRemainingMs '+

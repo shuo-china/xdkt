@@ -1,6 +1,6 @@
 import { hasParalysisRing, paralysisOnHit, PARALYSIS_TRAVEL_MESSAGE } from './ParalysisRing';
 import { MAP_MONSTER_SPAWNS, tombBossRespawnMs } from './MapMonsterSpawns';
-import { BOSS_HOME_ID, bossHomeSpawnId, fixedBossReturn, isHomeBoss } from './BossHome';
+import { BOSS_HOME_ID, bossHomeSpawnIds, fixedBossReturn, isHomeBoss } from './BossHome';
 import { assignNormalSpawnRegions, pickNormalSpawn } from './FieldPopulation';
 import { bossRelocationDistance, FIELD_ENTRANCE_CLEARANCE, pickBossSpawn, SPAWN_RETRY_MS } from './BossSpawn';
 import { bossMarkersConflict, expandedMapGeometry } from './MinimapGeometry';
@@ -154,9 +154,10 @@ export class Battle {
     private get activeSkills(){return this.resolvedSkills||ACTIVE_SKILLS;}
     private spawnKey(kind:string,p:Point){
         if(this.map.id===BOSS_HOME_ID && isHomeBoss(kind)){
-            const key=bossHomeSpawnId(kind);
+            const slot=this.map[kind+'Spawns']?.findIndex((s:Point)=>s.x===p.x&&s.y===p.y);
+            const key=bossHomeSpawnIds(kind)[slot];
             if(p.spawnId && p.spawnId!==key)throw new Error('Mismatched BOSS home station');
-            return key;
+            if(key)return key;
         }
         if(!p.spawnId)return [this.map.id,kind,p.x,p.y].join('|');
         if(this.map.areaSpawnKinds?.get(p.spawnId)!==kind &&

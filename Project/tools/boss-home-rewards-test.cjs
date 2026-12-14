@@ -6,7 +6,7 @@ const { approvedDisplayMap } = require('../assets/scripts/core/MonsterRoster.ts'
 const catalog = require('../assets/resources/data/backpack-catalog.json').items;
 const stones = require('../assets/resources/data/recovery-stones.json').items;
 const config = require('../assets/resources/data/economy-config.json');
-const {bossHomeSpawnId, BOSS_HOME_KINDS} = require('../assets/scripts/core/BossHome.ts');
+const {bossHomeSpawnId, bossHomeSpawnIds, BOSS_HOME_KINDS} = require('../assets/scripts/core/BossHome.ts');
 const {applyConfiguredMonsterSpawns} = require('../assets/scripts/core/MapMonsterSpawns.ts');
 const {FIELD_BALANCE} = require('../assets/scripts/core/FieldBalance.ts');
 const map = approvedDisplayMap(applyConfiguredMonsterSpawns(require('../assets/resources/data/maps/boss-home-tomb.json')));
@@ -29,6 +29,11 @@ for (const plan of [dragon,a,b]) {
 }
 assert.deepEqual(field.rewardPlan(map.id,h),a);
 assert.equal(field.rewardPlan(map.id,'deer'),null);
+for (const kind of ['evilCentipede','corpseKing','niumoKing','womaLeader']) {
+    assert.equal(field.rewardPlan(map.id,kind),null);
+    assert(field.rewardPlan(FIELD_BALANCE[kind].mapId,kind).isBoss);
+}
+assert.equal(field.rewardPlan(map.id,h,bossHomeSpawnId(h)+'|2'),null);
 assert.equal(field.claimMultiplayerKill(map.id,h,bossHomeSpawnId(m),'wrong-kind'),null);
 assert.equal(qa.claimMultiplayerKill(map.id, h, 'other', 'other'), null);
 assert.equal(qa.claimKill('field', 0, map.id, h), null);
@@ -113,7 +118,7 @@ assert.equal(saved.get(ECONOMY_KEY), before);
 
 // Exercise the real wallet, on both sides of a re-entry, with no preview-only award path.
 for(const kind of BOSS_HOME_KINDS) {
-    const key=bossHomeSpawnId(kind),plan=field.rewardPlan(map.id,kind,key);
+    const plan=field.rewardPlan(map.id,kind);
     if(kind!==h){
         const wild=field.rewardPlan(FIELD_BALANCE[kind].mapId,kind);
         assert.deepEqual(plan.drop,wild.drop);
@@ -121,22 +126,25 @@ for(const kind of BOSS_HOME_KINDS) {
         assert.equal(plan.respawnMs,wild.respawnMs/2);
     }
     field.setExternalRandom(()=>0);
-    const solo=field.claimKill(key,0,map.id,kind,0,{x:1,y:2});
-    assert(solo && solo.boss);
-    assert.equal(field.claimKill(key,0,map.id,kind),null);
-    assert.equal(field.claimKill(key,1,map.id,kind),null);
-    const timer=field.spawnState(key);
-    assert.equal(timer.availableAt,now+plan.respawnMs);
-    assert.equal(field.bestiaryState(kind),'ready');
-    assert(field.collectMonster(kind));
-    const multi=field.claimMultiplayerKill(map.id,kind,key,'test-'+kind);
-    assert.equal(field.claimMultiplayerKill(map.id,kind,key,'test-'+kind),null);
-    assert.equal(field.bestiaryState(kind),'collected');
-    assert.equal(field.collectMonster(kind),false);
-    assert.deepEqual(field.spawnState(key),timer);
-    for(const k of ['experience','gold','yuanbao','respawnMs','items'])assert.deepEqual(multi[k],solo[k],kind+' '+k);
+    for (const [slot,key] of bossHomeSpawnIds(kind).entries()) {
+        const solo=field.claimKill(key,0,map.id,kind,0,{x:1,y:2});
+        assert(solo && solo.boss);
+        assert.equal(field.claimKill(key,0,map.id,kind),null);
+        assert.equal(field.claimKill(key,1,map.id,kind),null);
+        const timer=field.spawnState(key);
+        assert.equal(timer.availableAt,now+plan.respawnMs);
+        assert.equal(field.bestiaryState(kind),slot===0?'ready':'collected');
+        assert.equal(field.collectMonster(kind),slot===0);
+        const multi=field.claimMultiplayerKill(map.id,kind,key,'test-'+key);
+        assert.equal(field.claimMultiplayerKill(map.id,kind,key,'test-'+key),null);
+        assert.equal(field.bestiaryState(kind),'collected');
+        assert.equal(field.collectMonster(kind),false);
+        assert.deepEqual(field.spawnState(key),timer);
+        for(const k of ['experience','gold','yuanbao','respawnMs','items'])assert.deepEqual(multi[k],solo[k],kind+' '+k);
+    }
 }
-assert.equal(field.bestiaryBonusBps,2400);
+assert.equal(Object.keys(field.snapshot.spawns).length,8);
+assert.equal(field.bestiaryBonusBps,1200);
 now+=1000;
 const restored=open(ECONOMY_KEY);
 assert.deepEqual(restored.snapshot,field.snapshot);
@@ -147,10 +155,10 @@ for(const boss of reentry.units.slice(1)){
     assert.equal(reentry.respawnRemainingMs(boss),restored.rewardPlan(map.id,boss.kind).respawnMs-1000);
 }
 reentry.setAutoBattle(true);
-now+=104000;
+now+=329000;
 for(let i=0;i<100;i++)reentry.step();
-assert.equal(reentry.units.slice(1).filter(u=>u.hp>0).length,1);
-assert.equal(reentry.units[reentry.hero.target].kind,'evilCentipede');
+assert.deepEqual(reentry.units.slice(1).filter(u=>u.hp>0).map(u=>u.kind),['zumaLeader','zumaLeader']);
+assert.equal(reentry.units[reentry.hero.target].kind,'zumaLeader');
 
 // Use a drop threshold between the base and boosted chances. The gold and diamond 90% misses must survive in multi.
 for(const vip of [0,10]){

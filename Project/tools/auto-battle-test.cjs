@@ -446,20 +446,23 @@ console.log('PASS: crowded Dragon exit and manual Zuma lock both sustain attacks
     const raw=require('../assets/resources/data/maps/boss-home-tomb.json');
     const tomb=configureBossHome(raw);
     const west={x:-46.875,y:7.625},east={x:48.125,y:8.625};
-    const nearEast=['corpseKing','womaLeader','niumoKing'];
-    const nearWest=['fireDragonGod','huangquanLeader','magicDragonLord'];
+    // Select by station so the nearer twin cannot mask a pathfinding failure across the tomb.
+    const [south,north]=tomb.zumaLeaderSpawns, [sw,ne]=tomb.huangquanLeaderSpawns;
+    const [nw,se]=tomb.fireDragonGodSpawns, [w,e]=tomb.magicDragonLordSpawns;
+    const nearEast=[ne,se,e], nearWest=[nw,sw,w];
+    const at=(unit,p)=>unit.origin.x===p.x&&unit.origin.y===p.y;
     for(const [map,start,living] of [
-        [tomb,east,nearWest],[tomb,west,nearEast],[tomb,west,['corpseKing']],
-        [tomb,{x:-61.125,y:4.875},['niumoKing']],[tomb,tomb.heroSpawn,['evilCentipede','zumaLeader']],
+        [tomb,east,nearWest],[tomb,west,nearEast],[tomb,west,[ne]],
+        [tomb,{x:-61.125,y:4.875},[e]],[tomb,tomb.heroSpawn,[north,south]],
         // Exercise the incremental planner independently of the precomputed terrain route.
-        [raw,west,['corpseKing']],[raw,east,nearWest],
+        [raw,west,[ne]],[raw,east,nearWest],
     ]){
         const fight=new Battle(data,map);
         fight.multiplayerAuthoritative=true;
         fight.enabled={kaitian:false,zhuri:false,liehuo:false};
         fight.relocateHero(start);
-        for(const u of fight.units.slice(1))if(!living.includes(u.kind))u.hp=0;
-        const hero=fight.hero,goal=fight.units.find(u=>u.kind===living[0]);
+        for(const u of fight.units.slice(1))if(!living.some(p=>at(u,p)))u.hp=0;
+        const hero=fight.hero,goal=fight.units.find(u=>at(u,living[0]));
         let firstMove=0,hits=0;
         fight.setAutoBattle(true);
         for(let tick=0;tick<1400&&hits<2;tick++){

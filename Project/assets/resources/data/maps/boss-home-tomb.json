@@ -1,7 +1,7 @@
 {
   "id": "bossHomeTomb",
   "name": "BOSS之家·四象古墓",
-  "revision": "huangquan-8000-20261214",
+  "revision": "boss-home-pairs-20261214",
   "width": 168,
   "height": 112,
   "heroSpawn": {
@@ -956,45 +956,33 @@
     "sourceMapId": "boss-home-tomb-footing-20261214",
     "registrySha256": "5d4e33bf5291623df6c8689d8e8a646acdd2a3956d5b0302a27757e3345e50b3"
   },
-  "evilCentipedeSpawns": [
-    {
-      "x": 0.125,
-      "y": 43.125
-    }
-  ],
-  "corpseKingSpawns": [
-    {
-      "x": 51.125,
-      "y": 36.625
-    }
-  ],
-  "niumoKingSpawns": [
-    {
-      "x": 65.875,
-      "y": -0.125
-    }
-  ],
-  "womaLeaderSpawns": [
-    {
-      "x": 51.375,
-      "y": -34.375
-    }
-  ],
   "zumaLeaderSpawns": [
     {
       "x": 0.125,
       "y": -43.375
+    },
+    {
+      "x": 0.125,
+      "y": 43.125
     }
   ],
   "huangquanLeaderSpawns": [
     {
       "x": -51.625,
       "y": -34.375
+    },
+    {
+      "x": 51.125,
+      "y": 36.625
     }
   ],
   "magicDragonLordSpawns": [
     {
       "x": -65.875,
+      "y": -0.125
+    },
+    {
+      "x": 65.875,
       "y": -0.125
     }
   ],
@@ -1002,6 +990,10 @@
     {
       "x": -52.375,
       "y": 36.625
+    },
+    {
+      "x": 51.375,
+      "y": -34.375
     }
   ]
 }

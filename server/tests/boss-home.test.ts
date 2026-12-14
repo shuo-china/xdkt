@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { mock, test } from 'node:test';
-import { BOSS_HOME_ID, BOSS_HOME_KINDS, bossHomeSpawnId } from '../../Project/assets/scripts/core/BossHome';
+import { BOSS_HOME_ID, bossHomeSpawnIds } from '../../Project/assets/scripts/core/BossHome';
 import { FIELD_BALANCE, HUANGQUAN_BALANCE } from '../../Project/assets/scripts/core/FieldBalance';
 import { monsterFootprint } from '../../Project/assets/scripts/core/MonsterConfig';
 import {
@@ -24,12 +24,15 @@ test('both BOSS home modes have eight fixed stations and half their own source r
             const room = home(multi);
             const monsters = Array.from<any>(room.monsters.values());
             assert.equal(monsters.length, 8);
-            const seconds = [105, 150, 210, 270, 330, 420, 450, 600];
-            for (const [i, kind] of BOSS_HOME_KINDS.entries()) {
-                const m = monsters.find(m => m.kind === kind);
-                assert(m && room.isBossMonster(m.id));
-                assert.equal(m.spawnId, bossHomeSpawnId(kind));
-                assert.equal(m.respawnMs, seconds[i] * 1000);
+            const seconds: Record<string, number> = { zumaLeader: 330, huangquanLeader: 420, magicDragonLord: 450, fireDragonGod: 600 };
+            for (const kind of Object.keys(seconds)) {
+                const pair = monsters.filter(m => m.kind === kind);
+                assert.deepEqual(pair.map(m => m.spawnId), bossHomeSpawnIds(kind));
+            }
+            for (const m of monsters) {
+                const kind = m.kind;
+                assert(room.isBossMonster(m.id) && m.hp === m.maxHp);
+                assert.equal(m.respawnMs, seconds[kind] * 1000);
                 if (kind === 'huangquanLeader') {
                     assert.equal(m.maxHp, 8000);
                     assert.equal(m.respawnMs * 2, HUANGQUAN_BALANCE.respawnMs);
@@ -56,7 +59,7 @@ test('both BOSS home modes have eight fixed stations and half their own source r
 
 test('solo room rebuild honors the saved station, while an empty shared room catches up independently', () => {
     const now = Date.now(), due = now + 420000;
-    const key = bossHomeSpawnId('huangquanLeader');
+    const [key, otherKey] = bossHomeSpawnIds('huangquanLeader');
     const save = { [key]: { generation: 2, availableAt: due, respawnMs: 420000, deathPosition: center } };
     const snapshots: any[] = [];
     const clock = mock.method(Date, 'now', () => now);
@@ -67,6 +70,7 @@ test('solo room rebuild honors the saved station, while an empty shared room cat
         const solo = home(false, save), shared = home(true, save);
         const boss = (room: any) => Array.from<any>(room.monsters.values()).find(m => m.spawnId === key);
         assert.equal(boss(solo).hp, 0);
+        assert.equal(Array.from<any>(solo.monsters.values()).find(m => m.spawnId === otherKey).hp, 8000);
         assert.equal(boss(solo).respawnAt, due);
         assert.deepEqual(boss(solo).deathPosition, center);
         assert.equal(boss(shared).hp, 8000);
@@ -97,7 +101,7 @@ test('solo room rebuild honors the saved station, while an empty shared room cat
 test('occupying a dragon coil delays that station only, without relocating it or extending the kill deadline', () => {
     try {
         const room = home(true);
-        const m = Array.from<any>(room.monsters.values()).find(b => b.kind === 'fireDragonGod');
+        const [m, other] = Array.from<any>(room.monsters.values()).filter(b => b.kind === 'fireDragonGod');
         const station = { ...m.origin };
         const coil = monsterFootprint(m.kind, m)[1];
         const due = Date.now() + 600000;
@@ -106,8 +110,10 @@ test('occupying a dragon coil delays that station only, without relocating it or
         Object.assign(player, { x: coil.x - .6, y: coil.y });
         assert(Math.hypot(player.x - m.x, player.y - m.y) > m.radius + .54);
         Object.assign(m, { hp: 0, state: 'die', respawnAt: due, deathPosition: center });
+        Object.assign(other, { hp: 0, state: 'die', respawnAt: due, deathPosition: center });
         room.fastForwardRespawns(due);
         assert.equal(m.hp, 0);
+        assert.equal(other.hp, other.maxHp);
         assert.equal(m.respawnAt, due);
         assert.equal(m.spawnRetryAt, due + 500);
         Object.assign(player, center);

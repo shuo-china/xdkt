@@ -5,7 +5,6 @@ import { monsterFootprint } from './MonsterConfig';
 export const BOSS_HOME_ID = 'bossHomeTomb';
 export const BOSS_HOME_FARE = {gold:0, yuanbao:100} as const;
 export const BOSS_HOME_KINDS = [
-    'evilCentipede', 'corpseKing', 'niumoKing', 'womaLeader',
     'zumaLeader', 'huangquanLeader', 'magicDragonLord', 'fireDragonGod',
 ] as const;
 
@@ -13,10 +12,15 @@ export function isHomeBoss(kind:string):kind is typeof BOSS_HOME_KINDS[number] {
     return (BOSS_HOME_KINDS as readonly string[]).includes(kind);
 }
 
-// One permanent station per kind. Its save key is independent of any field anchor or artwork edit.
+// Keep the original point first so its saved cooldown survives the addition of its opposite.
 export function bossHomeSpawnId(kind:string) {
     if(!isHomeBoss(kind))throw new Error('Unknown BOSS home station: '+kind);
     return BOSS_HOME_ID+'|'+kind+'|fixed';
+}
+
+export function bossHomeSpawnIds(kind:string) {
+    const first=bossHomeSpawnId(kind);
+    return [first,first+'|1'] as const;
 }
 
 export function configureBossHome(map:MapConfig):MapConfig {
@@ -25,11 +29,18 @@ export function configureBossHome(map:MapConfig):MapConfig {
         if(key.endsWith('Spawns') && map[key]?.length && !isHomeBoss(key.slice(0,-6)))
             throw new Error('Unexpected BOSS home station: '+key);
     }
+    const occupied=new Set<string>();
     for(const kind of BOSS_HOME_KINDS){
         const key=kind+'Spawns', points:Point[]=map[key];
-        if(points?.length!==1 || !Number.isFinite(points[0].x) || !Number.isFinite(points[0].y))
-            throw new Error('Invalid BOSS home station: '+kind);
-        result[key]=[{...points[0],spawnId:bossHomeSpawnId(kind)}];
+        const ids=bossHomeSpawnIds(kind);
+        if(!Array.isArray(points) || points.length!==ids.length)throw new Error('Invalid BOSS home stations: '+kind);
+        result[key]=ids.map((spawnId,i)=>{
+            const point=points[i], location=point?.x+'|'+point?.y;
+            if(!Number.isFinite(point?.x) || !Number.isFinite(point?.y) || occupied.has(location))
+                throw new Error('Invalid BOSS home station: '+spawnId);
+            occupied.add(location);
+            return {...point,spawnId};
+        });
     }
     // Keep the field scroll's connected landing and edge-clearance rules without populating random camps.
     const reachable=reachableGround(map,HERO_COLLISION_RADIUS);
